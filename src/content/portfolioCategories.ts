@@ -69,6 +69,22 @@ export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> 
       "Listing photography for agents, builders, and developers across Pennsylvania, New Jersey, and Delaware.",
   },
   "interior-design": {
+    // Spans five projects, so the strip alternates between them and between
+    // light and dark rooms — a run of six white kitchens reads as one job.
+    featured: [
+      "waverly-penthouse.jpg",
+      "kate-lee-lounge-1.jpg",
+      "outside-interiors-living-room-2.jpg",
+      "color-kitchen.jpg",
+      "summerhouse-living-room.jpg",
+      "outside-interiors-powder-room.jpg",
+      "waverly-kitchen.jpg",
+      "summerhouse-powder-room.jpg",
+      "outside-interiors-kids-kitchen.jpg",
+      "color-lifestyle.jpg",
+      "waverly-primary-bath.jpg",
+      "outside-interiors-bunks.jpg",
+    ],
     intro:
       "Portfolio photography for interior designers who need their finished work documented properly. Detail shots, full room compositions, and styled vignettes that hold up in print and on a design firm's website.",
     metaTitle: "Interior Design Photography in Bucks County, PA | OM Media",

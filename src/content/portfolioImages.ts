@@ -8,7 +8,10 @@ export const portfolioImages: Record<string, string[]> = {
     (_, i) =>
       `/images/portfolio/real-estate/real-estate-${String(i + 1).padStart(2, "0")}.jpg`,
   ),
-  "interior-design": ["/images/outside-interiors-1.jpg"],
+  // B2-hosted (Galleries/interior-design/) — see INTERIOR_DESIGN_FILES below
+  // for the file list and per-image alt text. Replaces the single
+  // outside-interiors-1.jpg placeholder this category ran on.
+  "interior-design": [],
   // B2-hosted (Galleries/architecture/) — replaces the old single
   // placeholder image entirely.
   architecture: Array.from({ length: 22 }, (_, i) => {
@@ -169,6 +172,60 @@ portfolioImages["golf-courses"] = GOLF_FILES.map(({ file }) =>
   getAssetUrl(`Galleries/golf-courses/${file}`, `/images/portfolio/golf-courses/${file}`),
 );
 
+// Interior design: five projects, grouped so the gallery reads as five
+// bodies of work rather than an alphabetical shuffle of rooms. Alt text
+// describes the space rather than naming the design firm — the filenames
+// carry project shorthand, but publishing a firm's name is Oscar's call,
+// not something to infer from a folder.
+const INTERIOR_DESIGN_FILES: { file: string; alt: string }[] = [
+  // Shore house — light, coastal, warm woods
+  { file: "outside-interiors-living-room-2.jpg", alt: "Vaulted great room with exposed timber trusses opening onto a marble kitchen island" },
+  { file: "outside-interiors-kitchen-2.jpg", alt: "Light oak and white kitchen with woven pendants over a long island" },
+  { file: "outside-interiors-kids-kitchen.jpg", alt: "White kitchen with a navy island, coral pendants, and a blush retro refrigerator" },
+  { file: "outside-interiors-kitchen-1.jpg", alt: "Navy and white kitchen with a black island, brass stools, and glass globe pendants" },
+  { file: "outside-interiors-living-room-1.jpg", alt: "Open living room in sage and cream with sliding doors to the outdoors" },
+  { file: "outside-interiors-living-room-3.jpg", alt: "Living room with a white sectional and patterned green rug open to the kitchen" },
+  { file: "outside-interiors-breakfast.jpg", alt: "Breakfast nook with sage green cabinetry, a round table, and a caned chair" },
+  { file: "outside-interiors-bunks.jpg", alt: "Children's bunk room with built-in navy bunks, a ladder, and a graphic rug" },
+  { file: "outside-interiors-bath.jpg", alt: "Wood-panelled bathroom with a drop-in tub beneath a window and dark hex tile" },
+  { file: "outside-interiors-powder-room.jpg", alt: "Powder room with yellow block-print wallpaper, a round mirror, and a wood vanity" },
+  { file: "outside-interiors-foyer.jpg", alt: "Entry foyer with a slatted wood screen, console table, and framed artwork" },
+  { file: "outside-interiors-stairs.jpg", alt: "White staircase and shiplap landing beneath a vaulted coastal ceiling" },
+
+  // City residences — skyline views, soft modern palette
+  { file: "waverly-penthouse.jpg", alt: "Penthouse living room with floor-to-ceiling windows over the city skyline" },
+  { file: "waverly-primary-bath.jpg", alt: "Primary bathroom with a freestanding tub and skyline views through the window" },
+  { file: "waverly-kitchen.jpg", alt: "White kitchen with a marble backsplash and globe pendants, a figure passing through" },
+  { file: "waverly-living-room-2.jpg", alt: "Living room with a plaster fireplace, round mirror, and a figure in motion" },
+  { file: "waverly-living-room.jpg", alt: "Sitting room with cream armchairs framed by tall city windows" },
+  { file: "waverly-dining-room.jpg", alt: "A woman arranging branches at a dining table beneath a modern chandelier" },
+  { file: "waverly-dining-room-2.jpg", alt: "Dining room with olive upholstered chairs and a sputnik chandelier" },
+
+  // Summer house — curved forms, blue and wood
+  { file: "summerhouse-living-room.jpg", alt: "Double-height living room with a curved staircase and a deep sectional" },
+  { file: "summerhouse-kitchen.jpg", alt: "Kitchen with warm wood cabinetry, a blue island, and caned counter stools" },
+  { file: "summerhouse-kitchen-2.jpg", alt: "Marble-topped blue island beneath globe pendants in a wood kitchen" },
+  { file: "summerhouse-bedroom-2.jpg", alt: "Primary bedroom with a curved upholstered headboard and wide-plank floors" },
+  { file: "summerhouse-foyer.jpg", alt: "Entry with a sunburst mirror, wood panelling, and a curved stair beyond" },
+  { file: "summerhouse-powder-room.jpg", alt: "Powder room with a teal trough sink, blue glass sconce, and scalloped tile" },
+
+  // Coastal transitional — brass, blue, and pattern
+  { file: "color-kitchen.jpg", alt: "White kitchen with patterned marble backsplash, brass pendants, and exposed beams" },
+  { file: "color-living-room.jpg", alt: "Vaulted living room with a fireplace and pale upholstered sofas" },
+  { file: "color-bath.jpg", alt: "Bathroom with a navy vanity, freestanding tub, and patterned floor tile" },
+  { file: "color-shower.jpg", alt: "Walk-in shower in pale blue tile with brass fixtures and a built-in niche" },
+  { file: "color-lifestyle.jpg", alt: "A woman crossing a bright living room with a mug, caught mid-stride" },
+  { file: "color-lifestyle-2.jpg", alt: "Two women talking on a grey sectional beside a leather bench" },
+
+  // Lounge — dark, layered, collected
+  { file: "kate-lee-lounge-1.jpg", alt: "Dark lounge with a cognac Chesterfield sofa, graphic rug, and backlit wine wall" },
+  { file: "kate-lee-lounge-2.jpg", alt: "Lounge seating in grey swivel chairs against a black patterned wall" },
+];
+
+portfolioImages["interior-design"] = INTERIOR_DESIGN_FILES.map(({ file }) =>
+  getAssetUrl(`Galleries/interior-design/${file}`, `/images/portfolio/interior-design/${file}`),
+);
+
 portfolioImages.hospitality = HOSPITALITY_FILES.map(({ file }) =>
   getAssetUrl(`Galleries/hospitality/${file}`, `/images/portfolio/hospitality/${file}`),
 );
@@ -181,4 +238,5 @@ export const portfolioImageAlts: Record<string, string[]> = {
   hospitality: HOSPITALITY_FILES.map(({ alt }) => alt),
   "food-and-bev": FOOD_AND_BEV_FILES.map(({ alt }) => alt),
   "golf-courses": GOLF_FILES.map(({ alt }) => alt),
+  "interior-design": INTERIOR_DESIGN_FILES.map(({ alt }) => alt),
 };
