@@ -44,7 +44,7 @@ export const industryItems: GridItem[] = [
     slug: "interior-design",
     title: "Interior Design",
     description: "Spaces styled with cinematic precision.",
-    imageSrc: "/images/outside-interiors-1.jpg",
+    imageSrc: "/images/portfolio/interior-design/outside-interiors-kitchen-2.jpg",
     className: "col-span-1 row-span-1",
   },
   {

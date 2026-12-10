@@ -179,8 +179,8 @@ portfolioImages["golf-courses"] = GOLF_FILES.map(({ file }) =>
 // not something to infer from a folder.
 const INTERIOR_DESIGN_FILES: { file: string; alt: string }[] = [
   // Shore house — light, coastal, warm woods
-  { file: "outside-interiors-living-room-2.jpg", alt: "Vaulted great room with exposed timber trusses opening onto a marble kitchen island" },
   { file: "outside-interiors-kitchen-2.jpg", alt: "Light oak and white kitchen with woven pendants over a long island" },
+  { file: "outside-interiors-living-room-2.jpg", alt: "Vaulted great room with exposed timber trusses opening onto a marble kitchen island" },
   { file: "outside-interiors-kids-kitchen.jpg", alt: "White kitchen with a navy island, coral pendants, and a blush retro refrigerator" },
   { file: "outside-interiors-kitchen-1.jpg", alt: "Navy and white kitchen with a black island, brass stools, and glass globe pendants" },
   { file: "outside-interiors-living-room-1.jpg", alt: "Open living room in sage and cream with sliding doors to the outdoors" },

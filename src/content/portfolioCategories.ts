@@ -72,10 +72,10 @@ export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> 
     // Spans five projects, so the strip alternates between them and between
     // light and dark rooms — a run of six white kitchens reads as one job.
     featured: [
+      "outside-interiors-kitchen-2.jpg",
       "waverly-penthouse.jpg",
       "kate-lee-lounge-1.jpg",
       "outside-interiors-living-room-2.jpg",
-      "color-kitchen.jpg",
       "summerhouse-living-room.jpg",
       "outside-interiors-powder-room.jpg",
       "waverly-kitchen.jpg",
