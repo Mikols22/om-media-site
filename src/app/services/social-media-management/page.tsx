@@ -6,6 +6,11 @@ import ServiceFaq from "@/components/ServiceFaq";
 import ServiceGallery from "@/components/ServiceGallery";
 import ServiceHero from "@/components/ServiceHero";
 import { reels } from "@/content/reels";
+import {
+  everyPackageIncludes,
+  socialAddOns,
+  socialPackages,
+} from "@/content/socialPackages";
 import { serviceGalleries } from "@/content/serviceGalleries";
 import { buildFaqSchema, type FaqItem } from "@/lib/faqSchema";
 import { buildBreadcrumbSchema } from "@/lib/breadcrumbSchema";
@@ -83,7 +88,7 @@ const faqItems: FaqItem[] = [
   {
     question: "Is there a contract length?",
     answer:
-      "Management runs on a monthly retainer with a 12-month minimum. Social media compounds slowly — three months is not long enough to judge it, and we would rather not take the engagement than set you up to be disappointed.",
+      "The standard agreement is six months, which is about the point where social media starts compounding — three months is not long enough to judge it. On a twelve-month agreement we waive the onboarding and ads setup fees, include a client testimonial video, and lock your rate for the year. After the first term it continues month to month with 30 days' notice.",
   },
   {
     question: "What if we already have a photographer?",
@@ -159,49 +164,21 @@ export default function SocialMediaManagementPage() {
       <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
         <div className="mx-auto max-w-6xl">
           <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-neutral-500">
-            What Management Covers
+            In Every Package
           </p>
           <h2 className="mt-5 max-w-3xl text-3xl font-bold tracking-[-0.02em] text-white lg:text-5xl">
-            You approve. We handle the rest.
+            A full in-house team, not a freelancer
           </h2>
-          <div className="mt-14 grid gap-x-12 gap-y-10 lg:grid-cols-3">
-            {[
-              {
-                title: "Account audit and setup",
-                detail:
-                  "We audit your existing Facebook and Instagram accounts, get access, and fix the groundwork — bio, highlights, link structure, and anything working against you.",
-              },
-              {
-                title: "A dedicated account manager",
-                detail:
-                  "One person owns your account and knows your business. You are not filing tickets into a queue or re-explaining your brand every month.",
-              },
-              {
-                title: "Monthly content calendar",
-                detail:
-                  "Every post is planned and loaded into a scheduling calendar ahead of the month, so you can see what is going out and when before it does.",
-              },
-              {
-                title: "Captions in your voice",
-                detail:
-                  "Written to sound like your business rather than a marketing agency. You approve the month in one pass instead of post by post.",
-              },
-              {
-                title: "Posting and engagement",
-                detail:
-                  "We publish on schedule and handle comments and DMs so new inquiries do not sit unanswered for three days.",
-              },
-              {
-                title: "Reporting",
-                detail:
-                  "What performed, what did not, and what we are changing next month. Reach and engagement, not vanity screenshots.",
-              },
-            ].map((item) => (
-              <div key={item.title}>
+          <p className="mt-8 max-w-[56ch] text-lg leading-relaxed text-neutral-400">
+            You tell us what you want. We handle the rest.
+          </p>
+          <div className="mt-14 grid gap-x-12 gap-y-10 lg:grid-cols-2">
+            {everyPackageIncludes.map((item) => (
+              <div key={item.title} className="border-t border-white/10 pt-6">
                 <h3 className="text-lg font-semibold tracking-[-0.01em] text-white">
                   {item.title}
                 </h3>
-                <p className="mt-3 text-base leading-relaxed text-neutral-400">
+                <p className="mt-3 max-w-[52ch] text-base leading-relaxed text-neutral-400">
                   {item.detail}
                 </p>
               </div>
@@ -243,36 +220,124 @@ export default function SocialMediaManagementPage() {
       <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
         <div className="mx-auto max-w-6xl">
           <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-neutral-500">
-            What It Costs
+            Packages
           </p>
           <h2 className="mt-5 max-w-3xl text-3xl font-bold tracking-[-0.02em] text-white lg:text-5xl">
-            Built around your business, not a tier
+            One content day becomes a month of marketing
           </h2>
-          <div className="mt-8 max-w-[56ch] space-y-6 text-lg leading-relaxed text-neutral-400">
+          <p className="mt-8 max-w-[58ch] text-lg leading-relaxed text-neutral-400">
+            Four monthly packages. Each one is scoped to your business — the
+            figures below are where they start.
+          </p>
+
+          <div className="mt-16 grid gap-6 lg:grid-cols-2 xl:grid-cols-4">
+            {socialPackages.map((tier) => (
+              <div
+                key={tier.name}
+                className={`flex flex-col border p-8 ${
+                  tier.featured
+                    ? "border-white/40 bg-white/[0.04]"
+                    : "border-white/15"
+                }`}
+              >
+                <div className="flex items-baseline justify-between gap-3">
+                  <h3 className="text-2xl font-bold tracking-[-0.01em] text-white">
+                    {tier.name}
+                  </h3>
+                  {tier.featured && (
+                    <span className="shrink-0 border border-white/30 px-2.5 py-1 text-[9px] uppercase tracking-[0.14em] text-neutral-300">
+                      Most popular
+                    </span>
+                  )}
+                </div>
+                <p className="mt-5 text-3xl font-bold tracking-[-0.02em] text-white">
+                  {tier.monthly}
+                  <span className="ml-1.5 text-sm font-normal text-neutral-500">
+                    /mo
+                  </span>
+                </p>
+                <p className="mt-2 text-[11px] uppercase tracking-[0.14em] text-neutral-500">
+                  {tier.setup}
+                </p>
+                <p className="mt-6 text-base leading-relaxed text-neutral-400">
+                  {tier.positioning}
+                </p>
+                <ul className="mt-8 space-y-3 border-t border-white/10 pt-8">
+                  {tier.includes.map((line) => (
+                    <li
+                      key={line}
+                      className="text-[15px] leading-relaxed text-neutral-300"
+                    >
+                      {line}
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-8 border-t border-white/10 pt-6 text-sm leading-relaxed text-neutral-500">
+                  {tier.value}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
+        <div className="mx-auto max-w-6xl">
+          <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-neutral-500">
+            Add-ons
+          </p>
+          <h2 className="mt-5 text-3xl font-bold tracking-[-0.02em] text-white lg:text-4xl">
+            Add any of these to any package, in any month
+          </h2>
+          <dl className="mt-12 divide-y divide-white/10 border-y border-white/10">
+            {socialAddOns.map((addOn) => (
+              <div
+                key={addOn.item}
+                className="grid gap-x-10 gap-y-2 py-6 lg:grid-cols-12"
+              >
+                <dt className="text-lg font-medium text-white lg:col-span-4">
+                  {addOn.item}
+                </dt>
+                <dd className="text-[11px] uppercase tracking-[0.14em] text-neutral-400 lg:col-span-2">
+                  {addOn.price}
+                </dd>
+                <dd className="max-w-[56ch] text-base leading-relaxed text-neutral-400 lg:col-span-6">
+                  {addOn.covers}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </div>
+
+      <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
+        <div className="mx-auto grid max-w-6xl gap-x-16 gap-y-10 lg:grid-cols-12">
+          <h2 className="text-3xl font-bold tracking-[-0.02em] text-white lg:col-span-4 lg:text-4xl">
+            Ad spend and terms
+          </h2>
+          <div className="max-w-[56ch] space-y-6 text-lg leading-relaxed text-neutral-400 lg:col-span-7 lg:col-start-6">
             <p>
-              We don&apos;t sell social media management off a menu. A builder
-              posting project milestones and a restaurant posting daily specials
-              need different cadences, different content, and different
-              measures of success — so every engagement is scoped to the
-              business it&apos;s for.
+              Ad spend is paid directly to Meta from your own payment method,
+              separate from our fees. We never mark it up. We recommend at
+              least $1,000 to $1,500 a month, depending on your average job
+              value and market.
             </p>
             <p>
-              What stays constant is the strategy underneath. Every shoot we do
-              for a management client is planned against your content calendar
-              and what we&apos;re trying to move, rather than gathering footage
-              and working out its purpose afterwards.
-            </p>
-            <p className="text-white">
-              Management starts at $2,500 per month.
+              The standard agreement runs six months, with onboarding and setup
+              fees due at signing. On a twelve-month agreement we waive both
+              setup fees, include a client testimonial video, and lock your
+              monthly rate for the year.
             </p>
             <p>
-              Tell us about your business and we&apos;ll put together a scope
-              and a number.
+              After the first term, packages continue month to month with 30
+              days&apos; notice. You can move up a package at any time; moving
+              down takes effect at renewal. You own all accounts, ad accounts
+              and published content.
             </p>
           </div>
 
-          <div className="mt-10 border-t border-white/10 pt-8">
-            <p className="max-w-[56ch] text-base leading-relaxed text-neutral-500">
+          <div className="lg:col-span-7 lg:col-start-6">
+            <p className="max-w-[56ch] border-t border-white/10 pt-8 text-base leading-relaxed text-neutral-500">
               Just want the content, and you&apos;ll handle the posting
               yourself? That&apos;s a Content Day —{" "}
               <Link
@@ -302,7 +367,7 @@ export default function SocialMediaManagementPage() {
       <ServiceCTA
         title="Ready to grow your presence?"
         description="Tell us about your business and we'll put together a plan for your accounts."
-        note="Packages start at a monthly retainer with a 12-month minimum."
+        note="Packages start at $2,500 a month on a six-month agreement."
       />
     </main>
   );
