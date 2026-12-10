@@ -1,4 +1,16 @@
+import type { Metadata } from "next";
 import BookingFlow from "@/components/BookingFlow";
+
+const title = "Book a Shoot | OM Media";
+const description =
+  "Build your shoot: choose packages and add-ons, pick a date, and schedule your OM Media photo and video team.";
+
+export const metadata: Metadata = {
+  title,
+  description,
+  alternates: { canonical: "/book" },
+  openGraph: { title, description, type: "website" },
+};
 
 export default function BookShootPage() {
   return (

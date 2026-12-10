@@ -13,6 +13,7 @@ import { PORTFOLIO_CATEGORY_ORDER, industryItems } from "@/content/industries";
 import { portfolioImages } from "@/content/portfolioImages";
 import { EMAIL_REGEX } from "@/lib/validation";
 import type { ClientInquiryPayload } from "@/types/submissions";
+import { markFormSubmitted } from "@/lib/visitorFlags";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 const TOTAL_STEPS = 7;
@@ -174,7 +175,7 @@ function StepNav({
           type="button"
           onClick={onBack}
           disabled={isSubmitting}
-          className="rounded-full border border-white/30 px-8 py-4 text-sm font-medium text-white transition-colors duration-300 hover:border-white disabled:cursor-not-allowed disabled:opacity-50"
+          className="border border-white/30 px-9 py-4 text-[11px] font-medium uppercase tracking-[0.16em] text-white transition-colors duration-300 hover:border-white disabled:cursor-not-allowed disabled:opacity-50"
         >
           Back
         </button>
@@ -183,7 +184,7 @@ function StepNav({
         <button
           type="submit"
           disabled={nextDisabled || isSubmitting}
-          className="rounded-full bg-white px-8 py-4 text-sm font-bold uppercase tracking-wide text-black transition-colors duration-300 hover:bg-neutral-200 disabled:cursor-not-allowed disabled:opacity-40"
+          className="bg-white px-9 py-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-black transition-colors duration-300 hover:bg-neutral-200 disabled:cursor-not-allowed disabled:opacity-40"
         >
           {isSubmitting ? "Sending..." : nextLabel}
         </button>
@@ -193,7 +194,7 @@ function StepNav({
             type="button"
             onClick={onNext}
             disabled={nextDisabled || isSubmitting}
-            className="rounded-full bg-white px-8 py-4 text-sm font-bold uppercase tracking-wide text-black transition-colors duration-300 hover:bg-neutral-200 disabled:cursor-not-allowed disabled:opacity-40"
+            className="bg-white px-9 py-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-black transition-colors duration-300 hover:bg-neutral-200 disabled:cursor-not-allowed disabled:opacity-40"
           >
             {nextLabel}
           </button>
@@ -278,6 +279,7 @@ export default function ContactFlow() {
         throw new Error(data.error ?? "Submission failed");
       }
 
+      markFormSubmitted();
       setIsSubmitted(true);
     } catch (error) {
       setSubmitError(

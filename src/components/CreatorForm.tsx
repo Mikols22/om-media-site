@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useRef, useState } from "react";
 import type { CreatorApplicationPayload } from "@/types/submissions";
 import { serviceAreaOptions } from "@/content/serviceAreas";
+import { markFormSubmitted } from "@/lib/visitorFlags";
 
 const availabilityOptions = [
   "1 day per week",
@@ -77,7 +78,7 @@ function MagneticButton({
       onMouseLeave={() => setOffset({ x: 0, y: 0 })}
       animate={{ x: disabled ? 0 : offset.x, y: disabled ? 0 : offset.y }}
       transition={{ type: "spring", stiffness: 200, damping: 18, mass: 0.6 }}
-      className="mt-10 w-full rounded-full bg-white px-8 py-5 text-base font-bold tracking-wide text-black transition-colors duration-300 hover:bg-neutral-200 disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto sm:min-w-[16rem]"
+      className="mt-10 w-full bg-white px-8 py-5 text-[11px] font-semibold uppercase tracking-[0.16em] text-black transition-colors duration-300 hover:bg-neutral-200 disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto sm:min-w-[16rem]"
     >
       {children}
     </motion.button>
@@ -134,6 +135,7 @@ export default function CreatorForm() {
         throw new Error(data.error ?? "Submission failed");
       }
 
+      markFormSubmitted();
       setIsSuccess(true);
     } catch (submitError) {
       setError(

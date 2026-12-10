@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ServiceCTA from "@/components/ServiceCTA";
+import ServiceGallery from "@/components/ServiceGallery";
 import ServiceHero from "@/components/ServiceHero";
+import { serviceGalleries } from "@/content/serviceGalleries";
+import { buildBreadcrumbSchema } from "@/lib/breadcrumbSchema";
 import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
 
 const PATH = "/services/content-creation";
@@ -12,6 +15,7 @@ const description =
 export const metadata: Metadata = {
   title,
   description,
+  alternates: { canonical: "/services/content-creation" },
   openGraph: {
     title,
     description,
@@ -68,14 +72,26 @@ export default function ContentCreationPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
       />
 
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            buildBreadcrumbSchema([
+              { name: "Services", path: "/services" },
+              { name: "Content Creation", path: PATH },
+            ]),
+          ),
+        }}
+      />
+
       <ServiceHero
         eyebrow="Content Creation"
         title="Content Creation That Gives Your Brand Something Worth Sharing"
         intro="Professional photo and video built for social, web, and advertising — one shoot, months of material."
       />
 
-      <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
-        <div className="max-w-2xl space-y-6 text-neutral-400">
+      <div className="mx-auto grid max-w-6xl gap-x-16 px-6 py-24 lg:grid-cols-12 lg:px-12 lg:py-32">
+        <div className="max-w-[52ch] space-y-6 text-lg leading-relaxed text-neutral-300 lg:col-span-7 lg:col-start-6">
           <p>
             Your brand needs more than a few photos and an occasional video.
             It needs a steady stream of professional, intentional content that
@@ -96,11 +112,13 @@ export default function ContentCreationPage() {
         </div>
       </div>
 
-      <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
-        <h2 className="text-3xl font-bold tracking-tight text-white lg:text-4xl">
+      <ServiceGallery images={serviceGalleries["content-creation"]} />
+
+      <div className="mx-auto grid max-w-6xl gap-x-16 px-6 py-24 lg:grid-cols-12 lg:px-12 lg:py-32">
+        <h2 className="text-4xl font-bold tracking-[-0.02em] text-white lg:col-span-4 lg:text-5xl">
           More than just a content shoot
         </h2>
-        <div className="mt-6 max-w-2xl space-y-6 text-neutral-400">
+        <div className="mt-8 max-w-[52ch] space-y-6 text-lg leading-relaxed text-neutral-300 lg:col-span-7 lg:col-start-6 lg:mt-0">
           <p>
             We don&apos;t show up simply to take photos. Before every shoot we
             consider what you&apos;re trying to accomplish, who you&apos;re
@@ -116,11 +134,11 @@ export default function ContentCreationPage() {
         </div>
       </div>
 
-      <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
-        <h2 className="text-3xl font-bold tracking-tight text-white lg:text-4xl">
+      <div className="mx-auto grid max-w-6xl gap-x-16 px-6 py-24 lg:grid-cols-12 lg:px-12 lg:py-32">
+        <h2 className="text-4xl font-bold tracking-[-0.02em] text-white lg:col-span-4 lg:text-5xl">
           What we create
         </h2>
-        <ul className="mt-6 grid max-w-3xl grid-cols-1 gap-x-8 gap-y-3 text-neutral-400 sm:grid-cols-2">
+        <ul className="mt-8 grid grid-cols-1 gap-x-10 gap-y-4 text-lg text-neutral-300 sm:grid-cols-2 lg:col-span-7 lg:col-start-6 lg:mt-0">
           {WHAT_WE_CREATE.map((item) => (
             <li key={item} className="flex gap-3">
               <span className="text-white">—</span>
@@ -130,11 +148,11 @@ export default function ContentCreationPage() {
         </ul>
       </div>
 
-      <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
-        <h2 className="text-3xl font-bold tracking-tight text-white lg:text-4xl">
+      <div className="mx-auto grid max-w-6xl gap-x-16 px-6 py-24 lg:grid-cols-12 lg:px-12 lg:py-32">
+        <h2 className="text-4xl font-bold tracking-[-0.02em] text-white lg:col-span-4 lg:text-5xl">
           Built for your brand
         </h2>
-        <div className="mt-6 max-w-2xl space-y-6 text-neutral-400">
+        <div className="mt-8 max-w-[52ch] space-y-6 text-lg leading-relaxed text-neutral-300 lg:col-span-7 lg:col-start-6 lg:mt-0">
           <p>
             Good content should feel like your company, not like something
             copied from another brand&apos;s feed. We take time to understand
@@ -152,30 +170,30 @@ export default function ContentCreationPage() {
         </div>
       </div>
 
-      <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
-        <h2 className="text-3xl font-bold tracking-tight text-white lg:text-4xl">
+      <div className="mx-auto grid max-w-6xl gap-x-16 px-6 py-24 lg:grid-cols-12 lg:px-12 lg:py-32">
+        <h2 className="text-4xl font-bold tracking-[-0.02em] text-white lg:col-span-4 lg:text-5xl">
           Create once. Market everywhere.
         </h2>
-        <dl className="mt-8 max-w-2xl space-y-6">
+        <dl className="mt-8 space-y-8 lg:col-span-7 lg:col-start-6 lg:mt-0">
           {CREATE_ONCE.map((item) => (
             <div key={item.label} className="border-t border-white/10 pt-6 first:border-t-0 first:pt-0">
               <dt className="font-semibold text-white">{item.label}</dt>
-              <dd className="mt-1 text-neutral-400">{item.description}</dd>
+              <dd className="mt-2 text-lg leading-relaxed text-neutral-400">{item.description}</dd>
             </div>
           ))}
         </dl>
-        <p className="mt-10 max-w-2xl text-neutral-400">
+        <p className="mt-10 max-w-[52ch] text-lg leading-relaxed text-neutral-300 lg:col-span-7 lg:col-start-6">
           Instead of wondering what to post next, you&apos;ll have an
           organized library of professional content ready to work for your
           business.
         </p>
       </div>
 
-      <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
-        <h2 className="text-3xl font-bold tracking-tight text-white lg:text-4xl">
+      <div className="mx-auto grid max-w-6xl gap-x-16 px-6 py-24 lg:grid-cols-12 lg:px-12 lg:py-32">
+        <h2 className="text-4xl font-bold tracking-[-0.02em] text-white lg:col-span-4 lg:text-5xl">
           You run the business. We&apos;ll help tell the story.
         </h2>
-        <div className="mt-6 max-w-2xl space-y-6 text-neutral-400">
+        <div className="mt-8 max-w-[52ch] space-y-6 text-lg leading-relaxed text-neutral-300 lg:col-span-7 lg:col-start-6 lg:mt-0">
           <p>
             Creating consistent content is one of the biggest challenges
             businesses face. You have projects to complete, clients to serve,
@@ -190,17 +208,17 @@ export default function ContentCreationPage() {
         </div>
         <Link
           href="/about"
-          className="mt-6 inline-block text-sm font-semibold text-white underline decoration-white/30 underline-offset-4 transition-colors duration-300 hover:decoration-white"
+          className="mt-6 inline-block text-sm font-semibold text-white underline decoration-white/30 underline-offset-4 transition-colors duration-300 hover:decoration-white lg:col-span-7 lg:col-start-6 lg:justify-self-start"
         >
           See how we work
         </Link>
       </div>
 
-      <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
-        <p className="text-sm uppercase tracking-[0.2em] text-neutral-500">
+      <div className="mx-auto grid max-w-6xl gap-x-16 px-6 py-24 lg:grid-cols-12 lg:px-12 lg:py-32">
+        <p className="text-sm uppercase tracking-[0.2em] text-neutral-500 lg:col-span-4">
           Where We Work
         </p>
-        <p className="mt-4 max-w-2xl text-neutral-400">
+        <p className="mt-4 max-w-[52ch] text-lg leading-relaxed text-neutral-300 lg:col-span-7 lg:col-start-6 lg:mt-0">
           Headquartered in Doylestown, Pennsylvania, working throughout the
           East Coast, and traveling for projects worldwide.
         </p>

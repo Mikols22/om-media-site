@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import ServiceCTA from "@/components/ServiceCTA";
+import ServiceGallery from "@/components/ServiceGallery";
 import ServiceHero from "@/components/ServiceHero";
+import { serviceGalleries } from "@/content/serviceGalleries";
 import { LOCAL_SERVICE_AREAS } from "@/content/localSeo";
+import { buildBreadcrumbSchema } from "@/lib/breadcrumbSchema";
 import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
 
 const PATH = "/services/branding-shoots";
@@ -13,6 +16,7 @@ const description =
 export const metadata: Metadata = {
   title,
   description,
+  alternates: { canonical: "/services/branding-shoots" },
   openGraph: {
     title,
     description,
@@ -78,6 +82,18 @@ export default function BrandingShootsPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
       />
 
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            buildBreadcrumbSchema([
+              { name: "Services", path: "/services" },
+              { name: "Branding Shoots", path: PATH },
+            ]),
+          ),
+        }}
+      />
+
       <ServiceHero
         eyebrow="Branding Shoots"
         title="Branding Shoots That Make Your Business More Recognizable"
@@ -100,6 +116,8 @@ export default function BrandingShootsPage() {
           </p>
         </div>
       </div>
+
+      <ServiceGallery images={serviceGalleries["branding-shoots"]} />
 
       <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
         <h2 className="text-3xl font-bold tracking-tight text-white lg:text-4xl">

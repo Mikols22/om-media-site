@@ -26,6 +26,7 @@ const navLinks: NavLink[] = [
   // Hospitality and Golf landing pages are reached via /work and the Footer,
   // not the top-level nav.
   { href: "/about", label: "About" },
+  { href: "/blog", label: "Journal" },
   { href: "/contact", label: "Contact" },
 ];
 
@@ -66,7 +67,7 @@ export default function Navbar() {
           scrolling underneath fades out instead of being cut mid-line. */}
       <div className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-40 bg-gradient-to-b from-black/90 via-black/40 to-transparent lg:h-56" />
 
-      <div className="relative mx-auto flex h-20 items-center justify-between px-6 lg:h-[100px] lg:px-12">
+      <div className="relative mx-auto flex h-24 items-center justify-between px-6 lg:h-[120px] lg:px-14">
         <Link href="/" onClick={closeMenu} className="flex items-center">
           <Image
             src={LOGO_URL}
@@ -74,11 +75,11 @@ export default function Navbar() {
             width={128}
             height={128}
             priority
-            className="h-[50px] w-[50px] lg:h-[60px] lg:w-[60px]"
+            className="h-14 w-14 lg:h-[76px] lg:w-[76px]"
           />
         </Link>
 
-        <ul className="hidden items-center gap-8 lg:flex">
+        <ul className="hidden items-center lg:flex lg:gap-7 xl:gap-11">
           {navLinks.map((link) =>
             link.children ? (
               <li
@@ -108,7 +109,7 @@ export default function Navbar() {
                 <Link
                   href={link.href}
                   onClick={closeDesktopServices}
-                  className="flex items-center gap-1 text-sm font-medium tracking-wide text-white transition-opacity duration-300 hover:opacity-70"
+                  className="flex items-center gap-1.5 whitespace-nowrap text-[11px] font-medium uppercase text-white/85 transition-colors duration-300 hover:text-white lg:tracking-[0.14em] xl:tracking-[0.2em]"
                 >
                   {link.label}
                   <ChevronIcon
@@ -119,19 +120,19 @@ export default function Navbar() {
                 </Link>
 
                 <div
-                  className={`absolute left-0 top-full z-50 w-64 pt-3 transition-opacity duration-200 ${
+                  className={`absolute left-0 top-full z-50 w-72 pt-5 transition-opacity duration-200 ${
                     isDesktopServicesOpen
                       ? "visible opacity-100"
                       : "invisible opacity-0"
                   }`}
                 >
-                  <div className="rounded-2xl border border-white/10 bg-zinc-950 p-2 shadow-xl">
+                  <div className="border border-white/15 bg-black/95 py-2 backdrop-blur-xl">
                     {link.children.map((child) => (
                       <Link
                         key={child.href}
                         href={child.href}
                         onClick={closeDesktopServices}
-                        className="block rounded-xl px-4 py-3 text-sm text-neutral-300 transition-colors duration-200 hover:bg-white/5 hover:text-white"
+                        className="block px-6 py-3.5 text-[11px] uppercase tracking-[0.16em] text-neutral-400 transition-colors duration-200 hover:bg-white/5 hover:text-white"
                       >
                         {child.label}
                       </Link>
@@ -143,7 +144,7 @@ export default function Navbar() {
               <li key={link.href}>
                 <Link
                   href={link.href}
-                  className="text-sm font-medium tracking-wide text-white transition-opacity duration-300 hover:opacity-70"
+                  className="whitespace-nowrap text-[11px] font-medium uppercase text-white/85 transition-colors duration-300 hover:text-white lg:tracking-[0.14em] xl:tracking-[0.2em]"
                 >
                   {link.label}
                 </Link>
@@ -152,23 +153,23 @@ export default function Navbar() {
           )}
         </ul>
 
-        <div className="flex items-center gap-3">
-          <Link
-            href="/book"
-            onClick={closeMenu}
-            className="rounded-full bg-white px-4 py-2 text-sm font-semibold text-black shadow-[0_0_20px_rgba(255,255,255,0.15)] transition-all duration-300 hover:bg-neutral-200 hover:shadow-[0_0_28px_rgba(255,255,255,0.25)] sm:px-5"
-          >
-            Book a Shoot
-          </Link>
-
+        <div className="flex items-center gap-6 xl:gap-8">
           <a
             href="https://portal.om-media.com/portal/login"
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden rounded-full border border-white px-5 py-2 text-sm font-medium text-white transition-colors duration-300 hover:bg-white hover:text-black lg:inline-block"
+            className="hidden whitespace-nowrap text-[11px] font-medium uppercase tracking-[0.18em] text-white/60 transition-colors duration-300 hover:text-white xl:inline-block"
           >
             Client Login
           </a>
+
+          <Link
+            href="/book"
+            onClick={closeMenu}
+            className="whitespace-nowrap bg-white px-5 py-3 text-[11px] font-semibold uppercase tracking-[0.16em] text-black transition-colors duration-300 hover:bg-neutral-200 sm:px-7"
+          >
+            Book a Shoot
+          </Link>
 
           <button
             type="button"
@@ -205,17 +206,17 @@ export default function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-            className="overflow-hidden border-t border-white/10 bg-black lg:hidden"
+            className="overflow-hidden border-t border-white/10 bg-black/95 backdrop-blur-xl lg:hidden"
           >
-            <ul className="flex flex-col px-6 py-6">
+            <ul className="flex flex-col px-6 pb-10 pt-2">
               {navLinks.map((link) =>
                 link.children ? (
-                  <li key={link.href}>
+                  <li key={link.href} className="border-b border-white/10">
                     <div className="flex items-center justify-between">
                       <Link
                         href={link.href}
                         onClick={closeMenu}
-                        className="block py-3 text-lg font-medium tracking-wide text-white"
+                        className="block py-5 text-[26px] font-semibold tracking-[-0.02em] text-white"
                       >
                         {link.label}
                       </Link>
@@ -245,14 +246,14 @@ export default function Navbar() {
                           animate={{ opacity: 1, height: "auto" }}
                           exit={{ opacity: 0, height: 0 }}
                           transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
-                          className="overflow-hidden pl-4"
+                          className="overflow-hidden pb-3 pl-1"
                         >
                           {link.children.map((child) => (
                             <li key={child.href}>
                               <Link
                                 href={child.href}
                                 onClick={closeMenu}
-                                className="block py-2.5 text-base text-neutral-300"
+                                className="block py-3 text-[11px] uppercase tracking-[0.16em] text-neutral-400"
                               >
                                 {child.label}
                               </Link>
@@ -263,24 +264,24 @@ export default function Navbar() {
                     </AnimatePresence>
                   </li>
                 ) : (
-                  <li key={link.href}>
+                  <li key={link.href} className="border-b border-white/10">
                     <Link
                       href={link.href}
                       onClick={closeMenu}
-                      className="block py-3 text-lg font-medium tracking-wide text-white"
+                      className="block py-5 text-[26px] font-semibold tracking-[-0.02em] text-white"
                     >
                       {link.label}
                     </Link>
                   </li>
                 ),
               )}
-              <li className="mt-2 border-t border-white/10 pt-5">
+              <li className="pt-8">
                 <a
                   href="https://portal.om-media.com/portal/login"
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={closeMenu}
-                  className="block py-3 text-lg font-medium tracking-wide text-white"
+                  className="block text-[11px] font-medium uppercase tracking-[0.2em] text-white/60"
                 >
                   Client Login
                 </a>

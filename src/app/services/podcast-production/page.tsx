@@ -1,10 +1,19 @@
 import type { Metadata } from "next";
 import ServiceCTA from "@/components/ServiceCTA";
 import ServiceHero from "@/components/ServiceHero";
+import VideoLibrary from "@/components/VideoLibrary";
 import { LOCAL_SERVICE_AREAS } from "@/content/localSeo";
+import { videoLibrary } from "@/content/videoLibrary";
+import { buildBreadcrumbSchema } from "@/lib/breadcrumbSchema";
 import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
+import { buildVideoListSchema } from "@/lib/videoSchema";
 
 const PATH = "/services/podcast-production";
+
+// Mirrors the VideoLibrary filter below, so the markup matches what renders.
+const episodes = videoLibrary.filter((video) =>
+  video.categories.includes("The OM hOMe Show"),
+);
 const title =
   "The OM hOMe Show | Podcast Production in Doylestown, PA | OM Media";
 const description =
@@ -13,6 +22,7 @@ const description =
 export const metadata: Metadata = {
   title,
   description,
+  alternates: { canonical: "/services/podcast-production" },
   openGraph: {
     title,
     description,
@@ -41,6 +51,30 @@ export default function PodcastProductionPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
       />
 
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            buildVideoListSchema({
+              videos: episodes,
+              path: PATH,
+              listName: "The OM hOMe Show — Episodes",
+            }),
+          ),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            buildBreadcrumbSchema([
+              { name: "Services", path: "/services" },
+              { name: "Podcast Production", path: PATH },
+            ]),
+          ),
+        }}
+      />
+
       <ServiceHero
         eyebrow="Podcast Production"
         title="The OM hOMe Show"
@@ -65,6 +99,18 @@ export default function PodcastProductionPage() {
           <p>
             Season one is available now on YouTube.
           </p>
+        </div>
+      </div>
+
+      <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
+        <h2 className="text-3xl font-bold tracking-tight text-white lg:text-4xl">
+          Watch season one
+        </h2>
+        <p className="mt-6 max-w-2xl text-neutral-400">
+          Every episode so far, in order.
+        </p>
+        <div className="mt-12">
+          <VideoLibrary only={["The OM hOMe Show"]} showFilters={false} initialCount={9} />
         </div>
       </div>
 
@@ -130,7 +176,7 @@ export default function PodcastProductionPage() {
               href={link.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-full border border-white/30 px-6 py-3 text-sm font-medium text-white transition-colors duration-300 hover:border-white"
+              className="border border-white/30 px-7 py-3 text-[11px] font-medium uppercase tracking-[0.16em] text-white transition-colors duration-300 hover:border-white"
             >
               {link.label}
             </a>

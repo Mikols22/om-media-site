@@ -77,3 +77,28 @@ export type CreatorApplicationPayload = {
   availability: string | null;
   serviceAreas: string[];
 };
+
+// Sent to the CRM's POST /api/promo/claim — see docs/crm-promo-claim-spec.md.
+export type PromoClaimPayload = {
+  source: "homepage-promo";
+  drawId: string;
+  drawnAt: string;
+  percent: 10 | 15 | 25;
+  email: string;
+  // Omitted when blank.
+  phone?: string;
+  smsConsent: boolean;
+  // Both null when smsConsent is false. smsConsentAt is set by the site's
+  // server when it receives the claim, not by the browser.
+  smsConsentAt: string | null;
+  smsConsentText: string | null;
+};
+
+// What /api/promo/claim returns to the browser on success.
+export type PromoClaimResult = {
+  success: true;
+  code: string;
+  percent: 10 | 15 | 25;
+  expiresAt: string;
+  emailSent: boolean;
+};

@@ -9,6 +9,7 @@ import type {
   InquiryBookingPayload,
   RealEstateBookingPayload,
 } from "@/types/submissions";
+import { markFormSubmitted } from "@/lib/visitorFlags";
 
 type ServiceItem = {
   id: string;
@@ -380,6 +381,7 @@ export default function BookingFlow() {
         throw new Error(data.error ?? "Submission failed");
       }
 
+      markFormSubmitted();
       setIsSubmitted(true);
     } catch (error) {
       setSubmitError(
@@ -616,7 +618,7 @@ export default function BookingFlow() {
                 <button
                   type="button"
                   onClick={backToServiceType}
-                  className="rounded-full border border-white/30 px-8 py-4 text-sm font-medium text-white transition-colors duration-300 hover:border-white"
+                  className="border border-white/30 px-9 py-4 text-[11px] font-medium uppercase tracking-[0.16em] text-white transition-colors duration-300 hover:border-white"
                 >
                   Back
                 </button>
@@ -624,7 +626,7 @@ export default function BookingFlow() {
                   type="button"
                   onClick={() => setCurrentStep(2)}
                   disabled={selectedServices.length === 0}
-                  className="rounded-full bg-white px-8 py-4 text-sm font-bold uppercase tracking-wide text-black transition-colors duration-300 hover:bg-neutral-200 disabled:cursor-not-allowed disabled:opacity-40"
+                  className="bg-white px-9 py-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-black transition-colors duration-300 hover:bg-neutral-200 disabled:cursor-not-allowed disabled:opacity-40"
                 >
                   Next: Timeline
                 </button>
@@ -663,7 +665,7 @@ export default function BookingFlow() {
                 <button
                   type="button"
                   onClick={() => setCurrentStep(1)}
-                  className="rounded-full border border-white/30 px-8 py-4 text-sm font-medium text-white transition-colors duration-300 hover:border-white"
+                  className="border border-white/30 px-9 py-4 text-[11px] font-medium uppercase tracking-[0.16em] text-white transition-colors duration-300 hover:border-white"
                 >
                   Back
                 </button>
@@ -671,7 +673,7 @@ export default function BookingFlow() {
                   type="button"
                   onClick={() => setCurrentStep(3)}
                   disabled={!realEstateTimeline}
-                  className="rounded-full bg-white px-8 py-4 text-sm font-bold uppercase tracking-wide text-black transition-colors duration-300 hover:bg-neutral-200 disabled:cursor-not-allowed disabled:opacity-40"
+                  className="bg-white px-9 py-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-black transition-colors duration-300 hover:bg-neutral-200 disabled:cursor-not-allowed disabled:opacity-40"
                 >
                   Next: Property Details
                 </button>
@@ -815,14 +817,14 @@ export default function BookingFlow() {
                     type="button"
                     onClick={backToServiceType}
                     disabled={isSubmitting}
-                    className="rounded-full border border-white/30 px-8 py-4 text-sm font-medium text-white transition-colors duration-300 hover:border-white disabled:cursor-not-allowed disabled:opacity-50"
+                    className="border border-white/30 px-9 py-4 text-[11px] font-medium uppercase tracking-[0.16em] text-white transition-colors duration-300 hover:border-white disabled:cursor-not-allowed disabled:opacity-50"
                   >
                     Back
                   </button>
                   <button
                     type="submit"
                     disabled={isSubmitting || !projectType}
-                    className="rounded-full bg-white px-8 py-4 text-sm font-bold uppercase tracking-wide text-black transition-colors duration-300 hover:bg-neutral-200 disabled:cursor-not-allowed disabled:opacity-60"
+                    className="bg-white px-9 py-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-black transition-colors duration-300 hover:bg-neutral-200 disabled:cursor-not-allowed disabled:opacity-60"
                   >
                     {isSubmitting ? "Submitting..." : "Submit Inquiry"}
                   </button>
@@ -991,7 +993,7 @@ export default function BookingFlow() {
                     type="button"
                     onClick={() => setCurrentStep(2)}
                     disabled={isSubmitting}
-                    className="rounded-full border border-white/30 px-8 py-4 text-sm font-medium text-white transition-colors duration-300 hover:border-white disabled:cursor-not-allowed disabled:opacity-50"
+                    className="border border-white/30 px-9 py-4 text-[11px] font-medium uppercase tracking-[0.16em] text-white transition-colors duration-300 hover:border-white disabled:cursor-not-allowed disabled:opacity-50"
                   >
                     Back
                   </button>
@@ -1002,7 +1004,7 @@ export default function BookingFlow() {
                       !EMAIL_REGEX.test(clientEmail) ||
                       !clientPhone.trim()
                     }
-                    className="rounded-full bg-white px-8 py-4 text-sm font-bold uppercase tracking-wide text-black transition-colors duration-300 hover:bg-neutral-200 disabled:cursor-not-allowed disabled:opacity-60"
+                    className="bg-white px-9 py-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-black transition-colors duration-300 hover:bg-neutral-200 disabled:cursor-not-allowed disabled:opacity-60"
                   >
                     {isSubmitting ? "Submitting..." : "Submit Booking"}
                   </button>

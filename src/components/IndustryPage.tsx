@@ -1,0 +1,191 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import PortfolioGallery from "@/components/PortfolioGallery";
+import ServiceCTA from "@/components/ServiceCTA";
+import { categoryHref, industryItems } from "@/content/industries";
+import {
+  type IndustrySection,
+  portfolioCategoryContent,
+} from "@/content/portfolioCategories";
+import { portfolioImageAlts, portfolioImages } from "@/content/portfolioImages";
+import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
+
+// Shared template for every industry/portfolio category — /portfolio/[slug]
+// for most, /hospitality and /golf for the two with landing URLs. All content
+// comes from portfolioCategories.ts; see the comment there for how `page` and
+// `featured` change what renders.
+
+function formatSlug(slug: string) {
+  return slug.replace(/-/g, " ").toUpperCase();
+}
+
+// Per-category base alt text PortfolioGallery appends an index to (e.g.
+// "Executive headshot 1"). Categories with a portfolioImageAlts[slug] entry
+// (e.g. hospitality) use real per-image alt text instead.
+const ALT_TEXT_OVERRIDES: Record<string, string> = {
+  headshots: "Executive headshot photographed at the OM Media studio in Doylestown, PA",
+  "real-estate": "Luxury real estate listing photography in Bucks County, PA",
+  architecture: "Architectural photography of a custom home in Bucks County, PA",
+  "golf-courses": "Golf course and clubhouse photography",
+  "interior-design": "Interior design photography of a completed residential project",
+  commercial: "Commercial photography for a business interior",
+  "food-and-bev": "Food and beverage photography for a restaurant client",
+  lifestyle: "Lifestyle brand photography on location",
+};
+
+export function isIndustrySlug(slug: string): boolean {
+  return Object.hasOwn(portfolioImages, slug);
+}
+
+export function industryMetadata(slug: string): Metadata {
+  const content = portfolioCategoryContent[slug];
+  const title = content?.metaTitle ?? `${formatSlug(slug)} | OM Media`;
+  const description =
+    content?.metaDescription ??
+    "Browse OM Media's portfolio of video production and photography.";
+
+  return {
+    title,
+    description,
+    alternates: { canonical: categoryHref(slug) },
+    openGraph: {
+      title,
+      description,
+      type: "website",
+    },
+  };
+}
+
+// Maps `featured` filenames to indexes into the category's image list.
+// Throws on a name that isn't in the list — these pages are statically
+// generated, so a typo fails the build rather than silently dropping an image.
+function resolveFeatured(slug: string, images: string[], featured?: string[]) {
+  if (!featured) return undefined;
+  const basenames = images.map((src) => src.split("/").pop());
+  return featured.map((name) => {
+    const index = basenames.indexOf(name);
+    if (index === -1) {
+      throw new Error(
+        `portfolioCategories["${slug}"].featured: "${name}" is not in portfolioImages["${slug}"]`,
+      );
+    }
+    return index;
+  });
+}
+
+function Section({ section }: { section: IndustrySection }) {
+  return (
+    <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
+      {section.heading && (
+        <h2 className="text-3xl font-bold tracking-tight text-white lg:text-4xl">
+          {section.heading}
+        </h2>
+      )}
+      {section.paragraphs && (
+        <div
+          className={`max-w-2xl space-y-6 text-neutral-400 ${section.heading ? "mt-6" : ""}`}
+        >
+          {section.paragraphs.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+        </div>
+      )}
+      {section.list && (
+        <ul className={`max-w-2xl space-y-3 ${section.heading || section.paragraphs ? "mt-6" : ""}`}>
+          {section.list.map((item) => (
+            <li key={item} className="flex items-start gap-3 text-neutral-400">
+              <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-white/40" />
+              {item}
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+}
+
+export default function IndustryPage({ slug }: { slug: string }) {
+  const images = portfolioImages[slug] ?? [];
+  const content = portfolioCategoryContent[slug];
+  const page = content?.page;
+  const featuredIndices = resolveFeatured(slug, images, content?.featured);
+  const eyebrow = industryItems.find((item) => item.slug === slug)?.title;
+
+  const schema =
+    page &&
+    buildLocalBusinessSchema({
+      path: categoryHref(slug),
+      serviceName: page.schema.serviceName,
+      description: content.metaDescription,
+      areaServed: page.schema.areaServed,
+    });
+
+  // Plain gallery pages keep the "coming soon" message when empty; pages
+  // with real copy just show their intro and skip the gallery.
+  const leadText =
+    images.length > 0 || page
+      ? (content?.intro ?? "A curated gallery of our finest work in this category.")
+      : "Gallery coming soon. Check back as we add new work.";
+
+  return (
+    <main className={`min-h-screen bg-black ${page ? "pt-24 lg:pt-32" : "py-24 lg:py-32"}`}>
+      {schema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+      )}
+
+      <div className="px-6 lg:px-12">
+        <Link
+          href="/"
+          className="inline-flex items-center text-sm font-medium uppercase tracking-[0.2em] text-neutral-500 transition-colors duration-300 hover:text-white"
+        >
+          ← Back to Home
+        </Link>
+
+        {page ? (
+          <>
+            {eyebrow && (
+              <p className="mt-12 text-sm uppercase tracking-[0.2em] text-neutral-500">
+                {eyebrow}
+              </p>
+            )}
+            <h1
+              className={`${eyebrow ? "mt-4" : "mt-12"} max-w-5xl text-5xl font-bold tracking-tighter text-white sm:text-6xl lg:text-7xl`}
+            >
+              {page.heading}
+            </h1>
+          </>
+        ) : (
+          <h1 className="mt-12 text-5xl font-bold tracking-tighter text-white sm:text-6xl md:text-7xl lg:text-8xl">
+            {formatSlug(slug)}
+          </h1>
+        )}
+
+        <p className="mt-6 max-w-2xl text-lg text-neutral-400">{leadText}</p>
+      </div>
+
+      {images.length > 0 && (
+        <div className="mt-16">
+          <PortfolioGallery
+            images={images}
+            alt={portfolioImageAlts[slug] ?? ALT_TEXT_OVERRIDES[slug] ?? formatSlug(slug)}
+            featuredIndices={featuredIndices}
+          />
+        </div>
+      )}
+
+      {page && (
+        <>
+          <div className="mt-20 lg:mt-28">
+            {page.sections.map((section, index) => (
+              <Section key={section.heading ?? index} section={section} />
+            ))}
+          </div>
+          <ServiceCTA title={page.cta.title} description={page.cta.description} />
+        </>
+      )}
+    </main>
+  );
+}

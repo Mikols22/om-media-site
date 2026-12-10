@@ -24,7 +24,7 @@ No test runner, no CI config, no `vercel.json`/`vercel.ts`. Checks: `npx tsc --n
 
 ## Routes (`src/app/`)
 
-`/` · `/work` (portfolio index) · `/portfolio/[slug]` · `/services` · `/services/{branding-shoots,content-creation,podcast-production,social-media-management,video-production}` · `/hospitality` · `/golf` · `/about` · `/contact` (`ContactFlow`) · `/creators` (`CreatorForm`) · `/book` (`BookingFlow`) · `/privacy` · `/terms` · `sitemap.ts` · `robots.ts` (environment-aware) · `opengraph-image.tsx`.
+`/` · `/work` (portfolio index) · `/portfolio/[slug]` (7 categories, unknown slugs 404) · `/services` · `/services/{branding-shoots,content-creation,podcast-production,social-media-management,video-production}` · `/hospitality` · `/golf` · `/about` · `/contact` (`ContactFlow`) · `/creators` (`CreatorForm`) · `/book` (`BookingFlow`) · `/privacy` · `/terms` · `/api/promo/{draw,claim}` · `sitemap.ts` · `robots.ts` (environment-aware) · `opengraph-image.tsx`.
 
 Root `layout.tsx` has real metadata ("OM Media | Video Production & Digital Strategy"), `SmoothScroll`, `Navbar`, `Footer`. Navbar has four top-level items — Industries (→ `/work`; every navigation label pointing at `/work` — nav, Footer, homepage and /services buttons — says "Industries", only prose says "work"), Services (dropdown), About, Contact — plus Book a Shoot (desktop and mobile drawer both render from `navLinks`). `/hospitality` and `/golf` are not in the nav; they're reached via the Footer and `/work`, whose Hospitality and Golf Courses cards — like the homepage `IndustryGrid` — link to those landing pages instead of their `/portfolio/[slug]` galleries (`LANDING_PAGE_HREFS` / `categoryHref()` in `src/content/industries.ts`, shared by both). Also an external "Client Login" at `https://portal.om-media.com/portal/login` (also in `Footer`) — keep the `/portal/login` path; bare `/login` is the staff sign-in.
 
@@ -37,13 +37,33 @@ Root `layout.tsx` has real metadata ("OM Media | Video Production & Digital Stra
 
 Payload types in `src/types/submissions.ts`; validation in `src/lib/validation.ts` (mirrors what the CRM hard-rejects).
 
+Every successful form submission calls `markFormSubmitted()` (`src/lib/visitorFlags.ts`), which suppresses the homepage promo. New forms should too.
+
+## Homepage promo (`PromoPopup`)
+
+"Pick a card" first-visit popup, homepage only (mounted in `src/app/page.tsx`). Opens after 10s or 40% scroll, once per visitor (`om:promo-seen` in localStorage), never after any form submission (`om:form-submitted`).
+
+- **The outcome is server-side.** `POST /api/promo/draw` picks the percent from `PROMO_ODDS` in `src/lib/promo.ts` (server-only) and pins it in a signed httpOnly cookie (`om_promo_draw`, HMAC with `PROMO_TOKEN_SECRET`; **required in production**, a dev secret is used otherwise). Repeat draws return the same result. The card picked is cosmetic.
+- `POST /api/promo/claim` reads the percent from the cookie (never the body), validates with `validatePromoClaimFields`, and requires `smsConsentText` to equal `SMS_CONSENT_TEXT` (`src/content/promo.ts`) when consent is given. It sets `smsConsentAt` server-side, then calls `submitOrStoreLocally("promo-claims", "/api/promo/claim", …)`.
+- In CRM mode the CRM generates the code, stores it, and emails it via Resend. The contract is in `docs/crm-promo-claim-spec.md`; keep it, `validation.ts` and `content/promo.ts` in sync. Local mode fakes `code`/`expiresAt` with `emailSent: false`.
+
 ## Assets
 
 - `getAssetUrl(remoteFilename, localPath)` (`src/lib/assets.ts`) returns `${NEXT_PUBLIC_ASSET_URL}/${remoteFilename}` (Backblaze B2, `.../om-media-site-assets`) when the env var is set — it is set in `.env.local`/`.env.example` and in production — else the local `/public` fallback.
 - **B2-hosted:** hero video (`hero.mp4`), StickyPortfolio videos, logo, and the `architecture` and `hospitality` portfolio galleries (`Galleries/<category>/`). There are no local copies of those two galleries, so they only render when `NEXT_PUBLIC_ASSET_URL` is set.
 - **Local (`public/images/`):** `real-estate` and `headshots` galleries, single-image categories, CanvasScroll frames, `hero-poster.jpg` (frame 0 of B2 `hero.mp4`).
 - `public/videos/` is gitignored — only a local fallback for when `NEXT_PUBLIC_ASSET_URL` is unset.
-- Portfolio data: `src/content/portfolioImages.ts` (image lists + per-image alt for hospitality), `portfolioCategories.ts` (intro/meta copy), `industries.ts` (category list/order). `food-and-bev` and `golf-courses` have no images → "Gallery coming soon."
+- Portfolio data: `src/content/portfolioImages.ts` (image lists + per-image alt for hospitality), `portfolioCategories.ts` (per-category page content — see below), `industries.ts` (category list/order, `LANDING_PAGE_HREFS`/`categoryHref()`). `food-and-bev` and `golf-courses` have no images yet.
+
+## Industry pages (one page per category)
+
+All nine categories render through one server template, `src/components/IndustryPage.tsx`, driven entirely by `portfolioCategories.ts`:
+
+- **URLs:** `hospitality` → `/hospitality`, `golf-courses` → `/golf` (thin route files); the other seven at `/portfolio/[slug]`. `next.config.ts` 308-redirects `/portfolio/hospitality` and `/portfolio/golf-courses` to the landing URLs — keep those redirects in sync with `LANDING_PAGE_HREFS`. `/portfolio/[slug]` uses `generateStaticParams` + `dynamicParams = false`, so unknown slugs 404. Each page sets a canonical URL via `industryMetadata()`; the sitemap lists `categoryHref()` per category, without the redirected paths.
+- **Layout:** hero → `PortfolioGallery` → (if `page`) copy sections → `ServiceCTA`, plus LocalBusiness JSON-LD from `page.schema`.
+- **Per-category fields:** `intro`, `metaTitle`, `metaDescription` (required); `featured` (optional filenames for the 8–12 image strip, full set behind "View all"; an unknown filename fails the build); `page` (optional `heading`, `sections`, `cta`, `schema`). No `page` → plain gallery page, as before. Only hospitality and golf have `page` so far; hospitality's `featured` is a provisional placeholder pick.
+- **No shared boilerplate:** the template adds no sections of its own. Every section is per-category data; if something would read the same on every page, leave it out.
+- Empty gallery: plain pages show "Gallery coming soon"; pages with `page` content show the intro and skip the gallery.
 
 ## Homepage (`src/app/page.tsx`)
 
@@ -59,3 +79,38 @@ Hero `<video>` (B2 `hero.mp4`, `poster="/images/hero-poster.jpg"`) → `HeroHead
 - `ScrollSequence.tsx` is dead code (unused; references missing `process-1/2/3.jpg`).
 - Podcast platform links: `/services/podcast-production` and the homepage podcast teaser (`ServicesIndustries.tsx`) link only YouTube (channel URL) until Apple Podcasts/Spotify URLs exist — add them back in both places.
 - `sticky-scroll/` at the repo root is untracked working material — leave it alone.
+
+## Blog
+
+Posts are typed content modules, not MDX — the project has no markdown
+toolchain and we did not add one. See `docs/blog-and-content-pipeline.md`
+for the shape of a post and how to add one, and
+`docs/blog-image-migration.md` for the outstanding Squarespace image
+dependency.
+
+## Structured data
+
+Four builders under `src/lib/`, all emitted as `<script type="application/ld+json">`:
+
+- `organizationSchema.ts` — sitewide, emitted once in the root layout
+- `localBusinessSchema.ts` — per service/industry page
+- `faqSchema.ts` — any page with an FAQ block
+- `articleSchema.ts` / `breadcrumbSchema.ts` / `videoSchema.ts`
+
+`videoSchema.ts` omits `uploadDate` because we do not hold YouTube publish
+dates locally; Search Console will flag this. See the note in that file for
+how to close it out.
+
+Every route sets `alternates.canonical`. `/golf`, `/hospitality`, and
+`/portfolio/[slug]` inherit theirs from `industryMetadata()` in
+`IndustryPage.tsx`, which routes through `categoryHref()` so the two
+landing-page categories canonicalise to `/golf` and `/hospitality` rather
+than their `/portfolio/*` paths.
+
+## Buttons
+
+Primary CTAs are squared (no `rounded-full`), white fill, `text-[11px]`
+uppercase with `tracking-[0.16em]`. Secondary CTAs are the same shape with
+a `border-white/30` outline. Small pill chips inside the form flows
+(BookingFlow, ContactFlow, CreatorForm) stay rounded — they read as
+selectable tags, which is a different control.

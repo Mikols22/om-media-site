@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
-import { industryItems } from "@/content/industries";
+import { blogPosts } from "@/content/blog";
+import { LANDING_PAGE_HREFS, industryItems } from "@/content/industries";
 import { serviceLines } from "@/content/services";
 import { SITE_URL } from "@/lib/site";
 
@@ -10,6 +11,9 @@ const staticRoutes: {
 }[] = [
   { path: "/", changeFrequency: "weekly", priority: 1 },
   { path: "/work", changeFrequency: "weekly", priority: 0.8 },
+  { path: "/blog", changeFrequency: "weekly", priority: 0.8 },
+  { path: "/studio", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/faq", changeFrequency: "monthly", priority: 0.6 },
   { path: "/services", changeFrequency: "monthly", priority: 0.8 },
   { path: "/hospitality", changeFrequency: "monthly", priority: 0.8 },
   { path: "/golf", changeFrequency: "monthly", priority: 0.8 },
@@ -38,7 +42,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       // Flagship local SEO page gets top priority among service pages.
       priority: service.slug === "social-media-management" ? 0.9 : 0.7,
     })),
-    ...industryItems.map((item) => ({
+    // Categories with a landing URL (/hospitality, /golf) are already in
+    // staticRoutes; their /portfolio/* paths redirect, so leave them out.
+    // Each post uses its own publish date as lastModified rather than "now",
+    // so crawlers aren't told every post changed on every deploy.
+    ...blogPosts.map((post) => ({
+      url: `${SITE_URL}/blog/${post.slug}`,
+      lastModified: new Date(`${post.date}T12:00:00Z`),
+      changeFrequency: "yearly" as const,
+      priority: 0.6,
+    })),
+    ...industryItems.filter((item) => !(item.slug in LANDING_PAGE_HREFS)).map((item) => ({
       url: `${SITE_URL}/portfolio/${item.slug}`,
       lastModified,
       changeFrequency: "monthly" as const,

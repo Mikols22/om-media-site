@@ -1,0 +1,33 @@
+import type { BlogPost } from "../types";
+
+export const speakeasyLowerLevel: BlogPost = {
+  slug: "a-speakeasy-downstairs-lakeside-custom-homes-renovation",
+  title: "A Speakeasy Downstairs: Inside a Lower-Level Renovation by Lakeside Custom Homes",
+  description: "A Doylestown lower level remodeled into a speakeasy-style lounge — the space, the testimonial shoot, and why client video outperforms anything a builder writes about itself.",
+  date: "2026-11-14",
+  author: "Oscar Mikols",
+  category: "Builders & Trades",
+  tags: ["Client Testimonial", "Video Production", "Bucks County", "Home Renovation", "Custom Builders"],
+  hero: { src: "https://images.squarespace-cdn.com/content/v1/6145258ff529975ae29e94a2/254e76f9-c9b2-48c5-9a9a-3c8707469a06/Screenshot+2026-11-14+at+9.53.48%E2%80%AFAM.png", alt: "Lower-level wet bar with a stone waterfall island and glass-front cabinetry in a Doylestown, PA home" },
+  blocks: [
+  { type: "p", text: "Ask most homeowners what worried them before a major renovation and you'll hear the same two things: whether the builder would actually listen, and whether the finished space would feel like the thing they imagined." },
+  { type: "p", text: "We spent a day with Lakeside Custom Homes clients in Doylestown, Pennsylvania, filming their answer to both. They'd just finished remodeling their lower level with Steve and the team at Lakeside Custom Homes & Renovations, and they were willing to talk candidly about how it went — why they chose Lakeside, what the process was like from design through punch list, and what it's been like actually living with the space." },
+  { type: "h2", text: "The Space" },
+  { type: "p", text: "The finished lower level reads less like a basement and more like a private club." },
+  { type: "p", text: "The wet bar anchors the room, built around a stone waterfall island where the slab turns the corner and runs to the floor. Glass-front cabinetry above keeps the glassware on display rather than hidden, which is the sort of decision that only works if the millwork and the lighting are both right." },
+  { type: "p", text: "The living area sits opposite, with custom built-ins framing a linear fireplace — a long, low horizontal fire that does something very different to a room than a traditional firebox." },
+  { type: "p", text: "The finishes are where the character lives. Paneled walls, warm wood tones, and a moody, speakeasy-inspired palette throughout. It's a deliberate choice, and a confident one: most lower levels get fought with, lit as brightly as possible in an attempt to pretend they aren't below grade. This one leans into it instead." },
+  { type: "image", src: "https://images.squarespace-cdn.com/content/v1/6145258ff529975ae29e94a2/13f66cbb-26e2-454c-90c2-8ade5daa85aa/Screenshot+2026-11-14+at+9.55.09%E2%80%AFAM.png", alt: "Custom built-ins framing a linear fireplace in the finished lower level" },
+  { type: "h2", text: "Why Testimonials Work Better Than Anything You Say About Yourself" },
+  { type: "p", text: "Every builder's website says the same things. Quality craftsmanship. Attention to detail. Customer-focused." },
+  { type: "p", text: "None of it lands, because the reader has no way to verify any of it and knows the company wrote it about itself." },
+  { type: "p", text: "A homeowner sitting in the room describing what the process was actually like is a fundamentally different piece of evidence. They have no obligation to be generous. When they mention the thing that went sideways and how it got handled, that moment does more for a builder's credibility than any amount of polished copy — because nobody writes that about themselves." },
+  { type: "p", text: "That's the whole case for video testimonials, and it's why we think they're one of the highest-return pieces of content a construction company can own." },
+  { type: "image", src: "https://images.squarespace-cdn.com/content/v1/6145258ff529975ae29e94a2/d011c017-c857-4d74-aa32-c670e94dd95b/Screenshot+2026-11-14+at+9.57.38%E2%80%AFAM.png", alt: "Paneled walls and warm wood tones in the speakeasy-inspired lower level" },
+  { type: "h2", text: "How We Shoot Them" },
+  { type: "p", text: "A good testimonial is mostly preparation. A few things we hold to:" },
+  { type: "ul", items: ["Shoot in the finished space. The work is the set. An interview filmed in an office is a missed opportunity, and the b-roll you capture while you're there is half the final piece.", "Conversation, not script. Scripted testimonials are obvious within five seconds. We talk with homeowners long enough that they stop performing, then build the edit from what they actually said.", "Light it properly. Lower levels are a real technical challenge — limited natural light, mixed color temperature from recessed cans and accent lighting, reflective stone and glass. Getting a space like this one to look on camera the way it looks in person takes work.", "Cut it tight. Most testimonials run long. The strongest version is usually the shortest honest one."] },
+  { type: "h2", text: "Watch the Video" },
+  { type: "video", youTubeId: "1DIrcJxS430", title: "Homeowners Share Their Lower Level Remodel Experience | Lakeside Custom Homes" },
+  ],
+};

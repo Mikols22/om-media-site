@@ -2,8 +2,15 @@ import type { Metadata } from "next";
 import PhoneFrame from "@/components/PhoneFrame";
 import ServiceCTA from "@/components/ServiceCTA";
 import ServiceFaq from "@/components/ServiceFaq";
+import ServiceGallery from "@/components/ServiceGallery";
 import ServiceHero from "@/components/ServiceHero";
+import {
+  contentDayPackages,
+  contentDayProcess,
+} from "@/content/contentDayPackages";
+import { serviceGalleries } from "@/content/serviceGalleries";
 import { buildFaqSchema, type FaqItem } from "@/lib/faqSchema";
+import { buildBreadcrumbSchema } from "@/lib/breadcrumbSchema";
 import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
 import { getAssetUrl } from "@/lib/assets";
 
@@ -23,6 +30,7 @@ const description =
 export const metadata: Metadata = {
   title,
   description,
+  alternates: { canonical: PATH },
   openGraph: {
     title,
     description,
@@ -56,6 +64,31 @@ const faqItems: FaqItem[] = [
     answer:
       "Yes. Everything runs through your content calendar, and you'll get an approval link before anything publishes. You can approve the full month at once or go post by post — whichever fits how involved you want to be.",
   },
+  {
+    question: "Which platforms do you manage?",
+    answer:
+      "Instagram and Facebook as standard, since that is where most of our clients' audiences are. We also deliver vertical cuts formatted for TikTok and YouTube Shorts, and we handle LinkedIn for B2B accounts on request.",
+  },
+  {
+    question: "How quickly do we get the content after a shoot?",
+    answer:
+      "Photos are delivered within 5 business days and reels within 10, in social-ready formats. Each reel includes one round of revisions.",
+  },
+  {
+    question: "Do we own the content you produce?",
+    answer:
+      "You get full rights to use everything we produce across your marketing — social, website, email, ads, and print. We keep the right to use the work in our own portfolio unless we agree otherwise.",
+  },
+  {
+    question: "Is there a contract length?",
+    answer:
+      "Management runs on a monthly retainer with a 12-month minimum. Social media compounds slowly — three months is not long enough to judge it, and we would rather not take the engagement than set you up to be disappointed.",
+  },
+  {
+    question: "What if we already have a photographer?",
+    answer:
+      "That is fine. We can manage the accounts and build the calendar around content you supply, though the results tend to be stronger when the shooting and the strategy are planned together.",
+  },
 ];
 
 const localBusinessSchema = buildLocalBusinessSchema({
@@ -75,6 +108,18 @@ export default function SocialMediaManagementPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            buildBreadcrumbSchema([
+              { name: "Services", path: "/services" },
+              { name: "Social Media Management", path: PATH },
+            ]),
+          ),
+        }}
       />
 
       <ServiceHero
@@ -107,6 +152,62 @@ export default function SocialMediaManagementPage() {
       </div>
 
       <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
+        <div className="mx-auto max-w-6xl">
+          <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-neutral-500">
+            What Management Covers
+          </p>
+          <h2 className="mt-5 max-w-3xl text-3xl font-bold tracking-[-0.02em] text-white lg:text-5xl">
+            You approve. We handle the rest.
+          </h2>
+          <div className="mt-14 grid gap-x-12 gap-y-10 lg:grid-cols-3">
+            {[
+              {
+                title: "Account audit and setup",
+                detail:
+                  "We audit your existing Facebook and Instagram accounts, get access, and fix the groundwork — bio, highlights, link structure, and anything working against you.",
+              },
+              {
+                title: "A dedicated account manager",
+                detail:
+                  "One person owns your account and knows your business. You are not filing tickets into a queue or re-explaining your brand every month.",
+              },
+              {
+                title: "Monthly content calendar",
+                detail:
+                  "Every post is planned and loaded into a scheduling calendar ahead of the month, so you can see what is going out and when before it does.",
+              },
+              {
+                title: "Captions in your voice",
+                detail:
+                  "Written to sound like your business rather than a marketing agency. You approve the month in one pass instead of post by post.",
+              },
+              {
+                title: "Posting and engagement",
+                detail:
+                  "We publish on schedule and handle comments and DMs so new inquiries do not sit unanswered for three days.",
+              },
+              {
+                title: "Reporting",
+                detail:
+                  "What performed, what did not, and what we are changing next month. Reach and engagement, not vanity screenshots.",
+              },
+            ].map((item) => (
+              <div key={item.title}>
+                <h3 className="text-lg font-semibold tracking-[-0.01em] text-white">
+                  {item.title}
+                </h3>
+                <p className="mt-3 text-base leading-relaxed text-neutral-400">
+                  {item.detail}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <ServiceGallery images={serviceGalleries["social-media-management"]} />
+
+      <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-16">
           <div>
             <p className="text-sm uppercase tracking-[0.2em] text-neutral-500">
@@ -131,6 +232,93 @@ export default function SocialMediaManagementPage() {
           </div>
 
           <PhoneFrame videos={reelVideos} />
+        </div>
+      </div>
+
+      <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
+        <div className="mx-auto max-w-6xl">
+          <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-neutral-500">
+            Content Days
+          </p>
+          <h2 className="mt-5 max-w-3xl text-3xl font-bold tracking-[-0.02em] text-white lg:text-5xl">
+            Where the content comes from
+          </h2>
+          <p className="mt-8 max-w-[56ch] text-lg leading-relaxed text-neutral-400">
+            Management runs on a library, and the library comes from a Content
+            Day. One shoot produces enough photo and video to post consistently
+            for months instead of scrambling every week.
+          </p>
+
+          <div className="mt-16 grid gap-6 lg:grid-cols-3">
+            {contentDayPackages.map((tier) => (
+              <div
+                key={tier.name}
+                className={`flex flex-col border p-8 ${
+                  tier.featured
+                    ? "border-white/40 bg-white/[0.04]"
+                    : "border-white/15"
+                }`}
+              >
+                <div className="flex items-baseline justify-between gap-4">
+                  <h3 className="text-2xl font-bold tracking-[-0.01em] text-white">
+                    {tier.name}
+                  </h3>
+                  {tier.featured && (
+                    <span className="border border-white/30 px-2.5 py-1 text-[9px] uppercase tracking-[0.14em] text-neutral-300">
+                      Most chosen
+                    </span>
+                  )}
+                </div>
+                <p className="mt-4 text-base leading-relaxed text-neutral-400">
+                  {tier.summary}
+                </p>
+                <ul className="mt-8 space-y-3 border-t border-white/10 pt-8">
+                  {tier.deliverables.map((item) => (
+                    <li
+                      key={item}
+                      className="text-[15px] leading-relaxed text-neutral-300"
+                    >
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+          <p className="mt-10 max-w-[56ch] text-base leading-relaxed text-neutral-500">
+            Every package is quoted against your location and the scope of the
+            shoot. Tell us which tier looks closest and we will send pricing.
+          </p>
+        </div>
+      </div>
+
+      <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
+        <div className="mx-auto max-w-6xl">
+          <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-neutral-500">
+            How a Content Day Runs
+          </p>
+          <h2 className="mt-5 max-w-3xl text-3xl font-bold tracking-[-0.02em] text-white lg:text-5xl">
+            Nothing improvised on the day
+          </h2>
+
+          <ol className="mt-14 divide-y divide-white/10 border-y border-white/10">
+            {contentDayProcess.map((phase, index) => (
+              <li
+                key={phase.title}
+                className="grid gap-x-10 gap-y-3 py-7 lg:grid-cols-12"
+              >
+                <span className="text-[11px] font-medium uppercase tracking-[0.16em] text-neutral-600 lg:col-span-1">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <h3 className="text-lg font-semibold tracking-[-0.01em] text-white lg:col-span-3">
+                  {phase.title}
+                </h3>
+                <p className="max-w-[60ch] text-base leading-relaxed text-neutral-400 lg:col-span-8">
+                  {phase.detail}
+                </p>
+              </li>
+            ))}
+          </ol>
         </div>
       </div>
 

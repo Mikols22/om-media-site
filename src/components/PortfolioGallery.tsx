@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
+import Image from "next/image";
 import {
   AnimatePresence,
   motion,
@@ -220,32 +221,110 @@ function MobileGallery({
   );
 }
 
+function AllImagesGrid({
+  id,
+  images,
+  alt,
+  onOpen,
+}: {
+  id: string;
+  images: string[];
+  alt: string[];
+  onOpen: (index: number) => void;
+}) {
+  return (
+    <div id={id} className="mt-8 grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-4 lg:gap-4">
+      {images.map((src, index) => (
+        <button
+          key={src}
+          type="button"
+          onClick={() => onOpen(index)}
+          className="group relative aspect-[4/3] overflow-hidden rounded-xl bg-zinc-900"
+        >
+          <Image
+            src={src}
+            alt={alt[index]}
+            fill
+            sizes="(max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw"
+            className="object-cover transition-transform duration-700 group-hover:scale-105"
+          />
+        </button>
+      ))}
+    </div>
+  );
+}
+
+type LightboxState = { set: "strip" | "all"; index: number };
+
+/**
+ * `featuredIndices` (indexes into `images`) picks the subset shown in the
+ * strip / mobile stack; the full set is then reachable via a "View all"
+ * toggle that expands a thumbnail grid below. Without it, every image goes in
+ * the strip and there's no toggle. The lightbox pages through whichever set
+ * it was opened from.
+ */
 export default function PortfolioGallery({
   images,
   alt,
+  featuredIndices,
 }: {
   images: string[];
   alt: string | string[];
+  featuredIndices?: number[];
 }) {
   const isTouchDevice = useIsTouchDevice();
-  const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+  const gridId = useId();
+  const [showAll, setShowAll] = useState(false);
+  const [lightbox, setLightbox] = useState<LightboxState | null>(null);
+
+  const allAlts = images.map((_, index) => getAltText(alt, index));
+  const stripImages = featuredIndices ? featuredIndices.map((i) => images[i]) : images;
+  const stripAlts = featuredIndices ? featuredIndices.map((i) => allAlts[i]) : allAlts;
+  const hasMore = stripImages.length < images.length;
+
+  const openStrip = (index: number) => setLightbox({ set: "strip", index });
+  const lightboxImages = lightbox?.set === "all" ? images : stripImages;
+  const lightboxAlts = lightbox?.set === "all" ? allAlts : stripAlts;
 
   return (
     <>
       {isTouchDevice ? (
-        <MobileGallery images={images} alt={alt} onOpen={setLightboxIndex} />
+        <MobileGallery images={stripImages} alt={stripAlts} onOpen={openStrip} />
       ) : (
-        <DesktopGallery images={images} alt={alt} onOpen={setLightboxIndex} />
+        <DesktopGallery images={stripImages} alt={stripAlts} onOpen={openStrip} />
+      )}
+
+      {hasMore && (
+        <div className="mt-10 px-6 lg:px-12">
+          <button
+            type="button"
+            onClick={() => setShowAll((value) => !value)}
+            aria-expanded={showAll}
+            aria-controls={gridId}
+            className="border border-white/30 px-7 py-3 text-[11px] font-medium uppercase tracking-[0.16em] text-white transition-colors duration-300 hover:border-white"
+          >
+            {showAll ? "Hide full gallery" : `View all ${images.length} images`}
+          </button>
+
+          {showAll && (
+            <AllImagesGrid
+              id={gridId}
+              images={images}
+              alt={allAlts}
+              onOpen={(index) => setLightbox({ set: "all", index })}
+            />
+          )}
+        </div>
       )}
 
       <AnimatePresence>
-        {lightboxIndex !== null && (
+        {lightbox !== null && (
           <Lightbox
-            images={images}
-            alt={alt}
-            index={lightboxIndex}
-            onIndexChange={setLightboxIndex}
-            onClose={() => setLightboxIndex(null)}
+            images={lightboxImages}
+            alt={lightboxAlts}
+            index={lightbox.index}
+            onIndexChange={(index) => setLightbox({ ...lightbox, index })}
+            onClose={() => setLightbox(null)}
           />
         )}
       </AnimatePresence>

@@ -9,6 +9,7 @@ const description =
 export const metadata: Metadata = {
   title,
   description,
+  alternates: { canonical: "/services" },
   openGraph: {
     title,
     description,
@@ -101,7 +102,7 @@ export default function ServicesPage() {
         </p>
         <Link
           href="/work"
-          className="mt-8 inline-block rounded-full border border-white/30 px-8 py-4 text-sm font-medium text-white transition-colors duration-300 hover:border-white"
+          className="mt-8 inline-block border border-white/30 px-9 py-4 text-[11px] font-medium uppercase tracking-[0.16em] text-white transition-colors duration-300 hover:border-white"
         >
           View All Industries
         </Link>

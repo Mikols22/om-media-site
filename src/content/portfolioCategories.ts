@@ -1,13 +1,46 @@
-// Per-category intro copy and page metadata for /portfolio/[slug], keyed by
-// the same slugs as portfolioImages.ts. Kept separate from that file since
-// portfolioImages is also consumed directly by /hospitality, /golf, /work,
-// and ContactFlow for just the raw image arrays — this is /portfolio/[slug]
-// specific content, but intro + metadata live together here so they can't
-// drift apart from each other.
+import { GOLF_SERVICE_AREAS, HOSPITALITY_SERVICE_AREAS } from "@/content/localSeo";
+
+// Per-category content for the shared industry page template
+// (src/components/IndustryPage.tsx), keyed by the same slugs as
+// portfolioImages.ts. Rendered at /portfolio/[slug], or at the category's
+// landing URL (/hospitality, /golf) — see LANDING_PAGE_HREFS in industries.ts.
+//
+// Every category needs intro + meta. `featured` and `page` are optional and
+// independent, so copy can be added one category at a time:
+// - No `page`: renders as a plain gallery page (hero, gallery, nothing else).
+// - With `page`: hero, gallery, then the copy sections, then the CTA.
+//
+// Sections are deliberately all per-category data — the template adds no
+// shared boilerplate section. If something would read the same on every
+// page, leave it out rather than repeating it.
+
+export type IndustrySection = {
+  heading?: string;
+  paragraphs?: string[];
+  list?: string[];
+};
+
+export type IndustryPageContent = {
+  // <h1>. Pages without `page` use the category name instead.
+  heading: string;
+  sections: IndustrySection[];
+  cta: { title: string; description?: string };
+  // LocalBusiness JSON-LD. areaServed defaults to the local Bucks County /
+  // Philadelphia areas when omitted.
+  schema: { serviceName: string; areaServed?: readonly string[] };
+};
+
 export type PortfolioCategoryContent = {
+  // Lead paragraph under the <h1>.
   intro: string;
   metaTitle: string;
   metaDescription: string;
+  // Filenames (last path segment, exact case, e.g. "architecture-07.jpg")
+  // of the 8–12 images shown in the horizontal strip, in display order. The
+  // full set stays reachable via "View all". Omit to show every image in the
+  // strip. An unknown filename fails the build.
+  featured?: string[];
+  page?: IndustryPageContent;
 };
 
 export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> = {
@@ -41,18 +74,122 @@ export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> 
   },
   hospitality: {
     intro:
-      "Hotel, resort, and restaurant photography for hospitality brands across the East Coast and beyond. Guest rooms, suites, amenities, dining, and the atmosphere that makes a property worth booking.",
-    metaTitle: "Hospitality Photography in Bucks County, PA | OM Media",
+      "Photography and video that makes people want to stay, dine, and come back.",
+    metaTitle: "Hospitality Production for Hotels, Resorts & Restaurants | OM Media",
     metaDescription:
-      "Hotel, resort, and restaurant photography for hospitality brands across the East Coast and beyond.",
+      "Photography and video production for hotel groups, boutique properties, resorts, and restaurants — OM Media works with hospitality brands worldwide.",
+    // [PLACEHOLDER] Provisional pick (every 4th image) so the strip isn't all
+    // 44 — replace with the final 8–12 selection.
+    featured: [
+      "DJI_20240422115219_0003_D.jpg",
+      "DJI_20240817074811_0334_D-2.jpg",
+      "DSC00979.jpg",
+      "DSC01447.jpg",
+      "DSC01645.jpg",
+      "DSC02444.jpg",
+      "DSC02823.jpg",
+      "conf 5.jpg",
+      "costa-rica-4.JPEG",
+      "hilton-tempo-bar.jpg",
+      "mason-cottage-lobby.jpg",
+    ],
+    page: {
+      heading: "Hospitality Production for Hotels, Resorts & Restaurants",
+      sections: [
+        {
+          paragraphs: [
+            "Guests choose where to stay and where to eat long before they arrive. OM Media produces the imagery and video that makes them choose your property.",
+            "We work with hotel groups, boutique properties, resorts, and restaurants — including Hyatt, Hilton, Hyatt Times Square, The Pridwin in the Hamptons, and Peddler's Village.",
+          ],
+        },
+        {
+          heading: "Capture the Experience",
+          paragraphs: [
+            "Our hospitality work goes beyond rooms and plates. We tell the story of the property: the atmosphere, the amenities, the service, the reason someone books you instead of the place down the road. Luxury suites and rooftop lounges, chef-crafted plates, full bar scenes, and the moments in between that make a property feel like somewhere worth being.",
+          ],
+        },
+        {
+          heading: "What We Produce",
+          list: [
+            "Guest room and suite photography",
+            "Food and beverage photography, styled and shot on site",
+            "Lifestyle and event coverage",
+            "Video and social reels for Instagram and TikTok",
+            "Full brand campaigns and multi-day productions",
+          ],
+        },
+        {
+          heading: "Built for Scale",
+          paragraphs: [
+            "Larger properties need more than a photographer with a camera. We scout locations, build shot lists with your marketing team, and bring a full crew when the project calls for it. Multi-day productions, coordinated across departments, delivered on an agreed timeline.",
+          ],
+        },
+        {
+          heading: "Where We Work",
+          paragraphs: [
+            "Headquartered in Doylestown, Pennsylvania. We work throughout the East Coast and travel for projects worldwide, including productions in Costa Rica.",
+          ],
+        },
+      ],
+      cta: {
+        title: "Have a property in mind?",
+        description:
+          "Tell us about your hotel, resort, or restaurant and what you're looking to create.",
+      },
+      schema: {
+        serviceName: "Hospitality Production",
+        areaServed: HOSPITALITY_SERVICE_AREAS,
+      },
+    },
   },
   "golf-courses": {
-    // [PLACEHOLDER] Write real intro copy once this gallery has images.
     intro:
-      "[PLACEHOLDER] Intro copy for golf course photography — write once this gallery has images.",
-    metaTitle: "Golf Course Photography in Bucks County, PA | OM Media",
+      "Course, clubhouse, and membership marketing for private clubs and resorts.",
+    metaTitle: "Golf Course Photography & Video | OM Media",
     metaDescription:
-      "Golf course and country club photography for properties across the region. Gallery coming soon.",
+      "Course, clubhouse, and membership marketing photography and video for private clubs and resorts — OM Media works with golf properties across the region and nationally.",
+    page: {
+      heading: "Golf Course Photography & Video",
+      sections: [
+        {
+          paragraphs: [
+            "Golf is as much about scenery as it is about sport. OM Media captures the beauty, the challenge, and the lifestyle that makes a club worth joining.",
+            "We work with private clubs and resort courses including Look Away Golf Club, Doylestown Country Club, and Rehoboth Beach Country Club.",
+          ],
+        },
+        {
+          heading: "What We Produce",
+          list: [
+            "Hole-by-hole drone flyovers",
+            "Clubhouse and amenity photography",
+            "Lifestyle imagery of members and events",
+            "Tournament coverage",
+            "Membership and recruitment marketing videos",
+          ],
+        },
+        {
+          heading: "Why It Matters",
+          paragraphs: [
+            "Professional imagery attracts new members, supports tournament promotion, and elevates how a club presents itself against the course down the road. Prospective members decide from photographs long before they schedule a tour.",
+          ],
+        },
+        {
+          heading: "Where We Work",
+          paragraphs: [
+            "Headquartered in Doylestown, Pennsylvania. Regular work from Bucks County to the New Jersey and Delaware shore, and travel for projects nationally.",
+          ],
+        },
+      ],
+      cta: {
+        title: "Have a course in mind?",
+        description:
+          "Tell us about your club or resort and what you're looking to create.",
+      },
+      schema: {
+        serviceName: "Golf Course Photography & Video",
+        areaServed: GOLF_SERVICE_AREAS,
+      },
+    },
   },
   "food-and-bev": {
     // [PLACEHOLDER] Write real intro copy once this gallery has images.

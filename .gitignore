@@ -44,3 +44,7 @@ public/videos/
 
 # local submission fallback (used when SUBMISSIONS_MODE=local, the default)
 /data/submissions/
+
+# Scratch from the build-verification run — safe to delete
+_to_delete/
+_build-verify.tgz

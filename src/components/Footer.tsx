@@ -10,6 +10,8 @@ const exploreLinks = [
   { href: "/services", label: "Services" },
   { href: "/hospitality", label: "Hospitality" },
   { href: "/golf", label: "Golf" },
+  { href: "/studio", label: "The Studio" },
+  { href: "/blog", label: "Journal" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ];
@@ -182,6 +184,12 @@ export default function Footer() {
         <div className="mt-16 flex flex-col gap-4 border-t border-white/10 pt-8 text-xs text-neutral-500 sm:flex-row sm:items-center sm:justify-between">
           <p>© {year} OM Media. All rights reserved.</p>
           <div className="flex items-center gap-6">
+            <Link
+              href="/faq"
+              className="transition-colors duration-300 hover:text-white"
+            >
+              FAQ
+            </Link>
             <Link
               href="/privacy"
               className="transition-colors duration-300 hover:text-white"

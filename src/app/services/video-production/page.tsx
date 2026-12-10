@@ -1,9 +1,18 @@
 import type { Metadata } from "next";
 import ServiceCTA from "@/components/ServiceCTA";
 import ServiceHero from "@/components/ServiceHero";
+import VideoLibrary from "@/components/VideoLibrary";
+import { videoLibrary } from "@/content/videoLibrary";
+import { buildBreadcrumbSchema } from "@/lib/breadcrumbSchema";
 import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
+import { buildVideoListSchema } from "@/lib/videoSchema";
 
 const PATH = "/services/video-production";
+
+// Mirrors the VideoLibrary filter below, so the markup matches what renders.
+const pageVideos = videoLibrary.filter(
+  (video) => !video.categories.includes("The OM hOMe Show"),
+);
 const title = "Video Production Services | Bucks County & Philadelphia | OM Media";
 const description =
   "Cinematic video production for Bucks County and Philadelphia-area brands — from concept to final cut with OM Media.";
@@ -11,6 +20,7 @@ const description =
 export const metadata: Metadata = {
   title,
   description,
+  alternates: { canonical: "/services/video-production" },
   openGraph: {
     title,
     description,
@@ -73,6 +83,30 @@ export default function VideoProductionPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
       />
 
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            buildVideoListSchema({
+              videos: pageVideos,
+              path: PATH,
+              listName: "OM Media Video Production Work",
+            }),
+          ),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            buildBreadcrumbSchema([
+              { name: "Services", path: "/services" },
+              { name: "Video Production", path: PATH },
+            ]),
+          ),
+        }}
+      />
+
       <ServiceHero
         eyebrow="Video Production"
         title="Video Production That Brings Your Brand to Life"
@@ -89,6 +123,18 @@ export default function VideoProductionPage() {
             hospitality features, testimonials, and interviews — with a clear
             purpose behind every frame.
           </p>
+        </div>
+      </div>
+
+      <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
+        <h2 className="text-3xl font-bold tracking-tight text-white lg:text-4xl">
+          Selected work
+        </h2>
+        <p className="mt-6 max-w-2xl text-neutral-400">
+          A sample of what we&apos;ve produced — filter by the kind of project you have in mind.
+        </p>
+        <div className="mt-12">
+          <VideoLibrary exclude={["The OM hOMe Show"]} initialCount={12} />
         </div>
       </div>
 

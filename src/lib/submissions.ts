@@ -3,7 +3,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { NextResponse } from "next/server";
 
-type SubmissionKind = "bookings" | "applications" | "contact-inquiries";
+type SubmissionKind = "bookings" | "applications" | "contact-inquiries" | "promo-claims";
 
 const SUBMISSIONS_ROOT = path.join(process.cwd(), "data", "submissions");
 
@@ -31,18 +31,31 @@ async function writeLocalSubmission(kind: SubmissionKind, payload: unknown) {
  *
  * `crmPath` is joined onto CRM_API_BASE_URL to form the request URL — each
  * route owns its own path since the CRM exposes separate endpoints per kind.
+ *
+ * `localExtras` stands in for fields the CRM would generate (e.g. a promo
+ * code) in local mode: they're stored alongside the payload and returned in
+ * the response. Ignored in CRM mode.
  */
 export async function submitOrStoreLocally(
   kind: SubmissionKind,
   crmPath: string,
   payload: unknown,
   failureMessage: string,
+  localExtras?: Record<string, unknown>,
 ) {
   const mode = process.env.SUBMISSIONS_MODE === "crm" ? "crm" : "local";
 
   if (mode === "local") {
-    const record = await writeLocalSubmission(kind, payload);
-    return NextResponse.json({ success: true, id: record.id, stored: "local" });
+    const record = await writeLocalSubmission(
+      kind,
+      localExtras ? { ...(payload as object), ...localExtras } : payload,
+    );
+    return NextResponse.json({
+      success: true,
+      id: record.id,
+      stored: "local",
+      ...localExtras,
+    });
   }
 
   const baseUrl = process.env.CRM_API_BASE_URL;

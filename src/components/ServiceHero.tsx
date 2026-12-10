@@ -29,7 +29,7 @@ export default function ServiceHero({
 
       <Link
         href="/contact"
-        className="mt-10 inline-block rounded-full bg-white px-8 py-4 text-sm font-bold uppercase tracking-wide text-black transition-colors duration-300 hover:bg-neutral-200"
+        className="mt-10 inline-block bg-white px-9 py-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-black transition-colors duration-300 hover:bg-neutral-200"
       >
         Get In Touch
       </Link>
