@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ContentCalendarScroll from "@/components/ContentCalendarScroll";
 import ReelGrid from "@/components/ReelGrid";
 import ServiceCTA from "@/components/ServiceCTA";
 import ServiceFaq from "@/components/ServiceFaq";
@@ -216,6 +217,8 @@ export default function SocialMediaManagementPage() {
           </div>
         </div>
       </div>
+
+      <ContentCalendarScroll />
 
       <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
         <div className="mx-auto max-w-6xl">
