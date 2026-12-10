@@ -1,13 +1,10 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import ReelGrid from "@/components/ReelGrid";
 import ServiceCTA from "@/components/ServiceCTA";
 import ServiceFaq from "@/components/ServiceFaq";
 import ServiceGallery from "@/components/ServiceGallery";
 import ServiceHero from "@/components/ServiceHero";
-import {
-  contentDayPackages,
-  contentDayProcess,
-} from "@/content/contentDayPackages";
 import { reels } from "@/content/reels";
 import { serviceGalleries } from "@/content/serviceGalleries";
 import { buildFaqSchema, type FaqItem } from "@/lib/faqSchema";
@@ -246,87 +243,47 @@ export default function SocialMediaManagementPage() {
       <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
         <div className="mx-auto max-w-6xl">
           <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-neutral-500">
-            Content Days
+            What It Costs
           </p>
           <h2 className="mt-5 max-w-3xl text-3xl font-bold tracking-[-0.02em] text-white lg:text-5xl">
-            Where the content comes from
+            Built around your business, not a tier
           </h2>
-          <p className="mt-8 max-w-[56ch] text-lg leading-relaxed text-neutral-400">
-            Management runs on a library, and the library comes from a Content
-            Day. One shoot produces enough photo and video to post consistently
-            for months instead of scrambling every week.
-          </p>
-
-          <div className="mt-16 grid gap-6 lg:grid-cols-3">
-            {contentDayPackages.map((tier) => (
-              <div
-                key={tier.name}
-                className={`flex flex-col border p-8 ${
-                  tier.featured
-                    ? "border-white/40 bg-white/[0.04]"
-                    : "border-white/15"
-                }`}
-              >
-                <div className="flex items-baseline justify-between gap-4">
-                  <h3 className="text-2xl font-bold tracking-[-0.01em] text-white">
-                    {tier.name}
-                  </h3>
-                  {tier.featured && (
-                    <span className="border border-white/30 px-2.5 py-1 text-[9px] uppercase tracking-[0.14em] text-neutral-300">
-                      Most chosen
-                    </span>
-                  )}
-                </div>
-                <p className="mt-4 text-base leading-relaxed text-neutral-400">
-                  {tier.summary}
-                </p>
-                <ul className="mt-8 space-y-3 border-t border-white/10 pt-8">
-                  {tier.deliverables.map((item) => (
-                    <li
-                      key={item}
-                      className="text-[15px] leading-relaxed text-neutral-300"
-                    >
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
+          <div className="mt-8 max-w-[56ch] space-y-6 text-lg leading-relaxed text-neutral-400">
+            <p>
+              We don&apos;t sell social media management off a menu. A builder
+              posting project milestones and a restaurant posting daily specials
+              need different cadences, different content, and different
+              measures of success — so every engagement is scoped to the
+              business it&apos;s for.
+            </p>
+            <p>
+              What stays constant is the strategy underneath. Every shoot we do
+              for a management client is planned against your content calendar
+              and what we&apos;re trying to move, rather than gathering footage
+              and working out its purpose afterwards.
+            </p>
+            <p className="text-white">
+              Management starts at $2,500 per month.
+            </p>
+            <p>
+              Tell us about your business and we&apos;ll put together a scope
+              and a number.
+            </p>
           </div>
-          <p className="mt-10 max-w-[56ch] text-base leading-relaxed text-neutral-500">
-            Every package is quoted against your location and the scope of the
-            shoot. Tell us which tier looks closest and we will send pricing.
-          </p>
-        </div>
-      </div>
 
-      <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
-        <div className="mx-auto max-w-6xl">
-          <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-neutral-500">
-            How a Content Day Runs
-          </p>
-          <h2 className="mt-5 max-w-3xl text-3xl font-bold tracking-[-0.02em] text-white lg:text-5xl">
-            Nothing improvised on the day
-          </h2>
-
-          <ol className="mt-14 divide-y divide-white/10 border-y border-white/10">
-            {contentDayProcess.map((phase, index) => (
-              <li
-                key={phase.title}
-                className="grid gap-x-10 gap-y-3 py-7 lg:grid-cols-12"
+          <div className="mt-10 border-t border-white/10 pt-8">
+            <p className="max-w-[56ch] text-base leading-relaxed text-neutral-500">
+              Just want the content, and you&apos;ll handle the posting
+              yourself? That&apos;s a Content Day —{" "}
+              <Link
+                href="/services/content-creation"
+                className="text-white underline decoration-white/30 underline-offset-4 transition-colors duration-300 hover:decoration-white"
               >
-                <span className="text-[11px] font-medium uppercase tracking-[0.16em] text-neutral-600 lg:col-span-1">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <h3 className="text-lg font-semibold tracking-[-0.01em] text-white lg:col-span-3">
-                  {phase.title}
-                </h3>
-                <p className="max-w-[60ch] text-base leading-relaxed text-neutral-400 lg:col-span-8">
-                  {phase.detail}
-                </p>
-              </li>
-            ))}
-          </ol>
+                see the packages
+              </Link>
+              .
+            </p>
+          </div>
         </div>
       </div>
 
