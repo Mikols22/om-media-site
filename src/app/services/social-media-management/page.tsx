@@ -61,9 +61,9 @@ const faqItems: FaqItem[] = [
       "Most shoots run two to four hours depending on the package and location. We work efficiently and around your schedule — the goal is to capture a full month of content in a single visit so you're not giving up time every week.",
   },
   {
-    question: "How much do additional content shoots cost?",
+    question: "Can we add an extra shoot in a busy month?",
     answer:
-      "Additional shoots range from $500 to $1,500 depending on scope — whether you need photos, video, or both, and how much we're capturing. Most clients find their package covers what they need, but if you're launching a project or opening a new location, we can add a shoot for that month.",
+      "Yes. Most clients find their package covers what they need, but if you're launching a project or opening a new location we can add a content day for that month. We'll quote it against the scope before you commit.",
   },
   {
     question: "Do we get to see content before it's posted?",
@@ -226,8 +226,9 @@ export default function SocialMediaManagementPage() {
             One content day becomes a month of marketing
           </h2>
           <p className="mt-8 max-w-[58ch] text-lg leading-relaxed text-neutral-400">
-            Four monthly packages. Each one is scoped to your business — the
-            figures below are where they start.
+            Four monthly packages. Each one is scoped to the business it is
+            for, so we quote it after we understand what you are trying to
+            move.
           </p>
 
           <div className="mt-16 grid gap-6 lg:grid-cols-2 xl:grid-cols-4">
@@ -250,16 +251,7 @@ export default function SocialMediaManagementPage() {
                     </span>
                   )}
                 </div>
-                <p className="mt-5 text-3xl font-bold tracking-[-0.02em] text-white">
-                  {tier.monthly}
-                  <span className="ml-1.5 text-sm font-normal text-neutral-500">
-                    /mo
-                  </span>
-                </p>
-                <p className="mt-2 text-[11px] uppercase tracking-[0.14em] text-neutral-500">
-                  {tier.setup}
-                </p>
-                <p className="mt-6 text-base leading-relaxed text-neutral-400">
+                <p className="mt-5 text-base leading-relaxed text-neutral-400">
                   {tier.positioning}
                 </p>
                 <ul className="mt-8 space-y-3 border-t border-white/10 pt-8">
@@ -298,10 +290,7 @@ export default function SocialMediaManagementPage() {
                 <dt className="text-lg font-medium text-white lg:col-span-4">
                   {addOn.item}
                 </dt>
-                <dd className="text-[11px] uppercase tracking-[0.14em] text-neutral-400 lg:col-span-2">
-                  {addOn.price}
-                </dd>
-                <dd className="max-w-[56ch] text-base leading-relaxed text-neutral-400 lg:col-span-6">
+                <dd className="max-w-[60ch] text-base leading-relaxed text-neutral-400 lg:col-span-8">
                   {addOn.covers}
                 </dd>
               </div>
@@ -318,9 +307,8 @@ export default function SocialMediaManagementPage() {
           <div className="max-w-[56ch] space-y-6 text-lg leading-relaxed text-neutral-400 lg:col-span-7 lg:col-start-6">
             <p>
               Ad spend is paid directly to Meta from your own payment method,
-              separate from our fees. We never mark it up. We recommend at
-              least $1,000 to $1,500 a month, depending on your average job
-              value and market.
+              separate from our fees. We never mark it up, and we will tell you
+              what we think it needs to be for your market before you commit.
             </p>
             <p>
               The standard agreement runs six months, with onboarding and setup
@@ -367,7 +355,7 @@ export default function SocialMediaManagementPage() {
       <ServiceCTA
         title="Ready to grow your presence?"
         description="Tell us about your business and we'll put together a plan for your accounts."
-        note="Packages start at $2,500 a month on a six-month agreement."
+        note="Standard agreements run six months. Twelve-month agreements waive both setup fees."
       />
     </main>
   );

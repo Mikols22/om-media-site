@@ -1,14 +1,14 @@
-// Social media management packages — 2027 pricing.
+// Social media management packages.
 //
-// Presence is $2,500 for 2027. The source rate card lists $2,250, which is
-// the pre-increase figure; the 2027 rate is the one that ships.
+// NO PRICING HERE, DELIBERATELY. Oscar's call: published rates reduce
+// inbound inquiries, so figures live only in the internal 2027 rate sheet
+// and are given in conversation. Keep it that way — a price added here
+// reaches the page's RSC payload even if it is never rendered.
 // Source of truth: "OM Media Social Media Packages & Rate Card (2027)".
 // Keep the figures here in step with that document.
 
 export type SocialPackage = {
   name: string;
-  monthly: string;
-  setup: string;
   positioning: string;
   featured?: boolean;
   /** The headline differences, not the full feature list. */
@@ -19,8 +19,6 @@ export type SocialPackage = {
 export const socialPackages: SocialPackage[] = [
   {
     name: "Presence",
-    monthly: "$2,500",
-    setup: "$750 onboarding",
     positioning:
       "For businesses that need to show up consistently and look like the established local name.",
     includes: [
@@ -32,12 +30,10 @@ export const socialPackages: SocialPackage[] = [
       "Monthly account manager check-ins",
     ],
     value:
-      "A consistent, professional brand presence for less than the cost of a part-time marketing hire — from about $125 per finished post.",
+      "A consistent, professional brand presence for less than the cost of a part-time marketing hire.",
   },
   {
     name: "Growth",
-    monthly: "$2,950",
-    setup: "$750 onboarding + $1,500 ads setup",
     positioning:
       "For businesses ready to turn their content into a steady flow of paid leads.",
     featured: true,
@@ -54,8 +50,6 @@ export const socialPackages: SocialPackage[] = [
   },
   {
     name: "Authority",
-    monthly: "$5,250",
-    setup: "$750 onboarding + $1,500 ads setup",
     positioning:
       "For businesses that want to be the obvious choice in their market, building toward long-term growth or an eventual sale.",
     includes: [
@@ -71,8 +65,6 @@ export const socialPackages: SocialPackage[] = [
   },
   {
     name: "Signature",
-    monthly: "From $7,500",
-    setup: "Custom",
     positioning:
       "For multi-location businesses, multiple brands, or companies that want OM Media as their full marketing department.",
     includes: [
@@ -132,39 +124,33 @@ export const everyPackageIncludes: { title: string; detail: string }[] = [
   },
 ];
 
-export const socialAddOns: { item: string; price: string; covers: string }[] = [
+export const socialAddOns: { item: string; covers: string }[] = [
   {
     item: "Onboarding and brand strategy",
-    price: "$750 one-time",
     covers:
       "Account audit and profile cleanup, content pillars, brand voice, first content calendar, and connecting your accounts.",
   },
   {
     item: "Meta ads setup",
-    price: "$1,500 one-time",
     covers:
       "Business Manager and ad account setup, pixel and tracking, audience building, lead forms connected to your CRM, and first campaign creative.",
   },
   {
     item: "Extra content day",
-    price: "$1,750 each",
     covers: "One more on-site shoot plus a full set of edited content.",
   },
   {
     item: "Client testimonial video",
-    price: "$1,250 each",
     covers:
       "Professional audio and lighting, an interview with your client, and a finished testimonial plus short cutdowns for ads.",
   },
   {
     item: "Google Business Profile posting",
-    price: "$250 a month",
     covers:
       "Your monthly content adapted and posted to your Google Business Profile.",
   },
   {
     item: "Branded email setup",
-    price: "$250 one-time",
     covers:
       "Professional email on your own domain, replacing Gmail or similar.",
   },
