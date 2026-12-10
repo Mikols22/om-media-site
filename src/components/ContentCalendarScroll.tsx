@@ -1,7 +1,8 @@
 "use client";
 
 import { useScroll, useSpring, useMotionValueEvent } from "framer-motion";
-import { useRef, useState, useSyncExternalStore } from "react";
+import { useRef, useState } from "react";
+import { usePrefersReducedMotion } from "@/lib/usePrefersReducedMotion";
 
 /**
  * A month of posting, filling in as the reader scrolls.
@@ -15,27 +16,8 @@ import { useRef, useState, useSyncExternalStore } from "react";
  *    scrollYProgress silently freezes when fed to a `style` prop. Avoided
  *    entirely: the spring drives React state, never a style prop.
  * 2. Reduced-motion readers, who get the finished month immediately rather
- *    than an empty grid. That check is a useSyncExternalStore subscription,
- *    not an effect — setting state from an effect trips
- *    react-hooks/set-state-in-effect, and this gives a correct SSR value too.
+ *    than an empty grid — see usePrefersReducedMotion in lib.
  */
-
-const REDUCED_MOTION_QUERY = "(prefers-reduced-motion: reduce)";
-
-function subscribeToReducedMotion(onChange: () => void) {
-  const query = window.matchMedia(REDUCED_MOTION_QUERY);
-  query.addEventListener("change", onChange);
-  return () => query.removeEventListener("change", onChange);
-}
-
-function usePrefersReducedMotion() {
-  return useSyncExternalStore(
-    subscribeToReducedMotion,
-    () => window.matchMedia(REDUCED_MOTION_QUERY).matches,
-    // Server can't know; assume motion is fine and correct after hydration.
-    () => false,
-  );
-}
 
 const DAYS = 28;
 const WEEKDAYS = ["M", "T", "W", "T", "F", "S", "S"];
