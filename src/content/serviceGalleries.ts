@@ -23,11 +23,11 @@ const architecture = (n: number) => {
   );
 };
 
-const realEstate = (n: number) =>
-  `/images/portfolio/real-estate/real-estate-${String(n).padStart(2, "0")}.jpg`;
-
 const headshot = (n: number) =>
   `/images/portfolio/headshots/larken-${String(n).padStart(2, "0")}.jpg`;
+
+const socialPost =
+  "/images/blog/social-media-marketing-for-realtors-builders-designers-and-restaurants";
 
 export type ServiceGalleryImage = { src: string; alt: string };
 
@@ -45,9 +45,22 @@ export const serviceGalleries: Record<string, ServiceGalleryImage[]> = {
     { src: headshot(11), alt: "Leadership portrait, studio lighting" },
   ],
   // Social-first: property and lifestyle frames that read well in a feed.
+  // Shared with the social media marketing post rather than duplicated —
+  // these are content-shoot frames across three client types, which is what
+  // this page is actually selling. The previous set was listing photography,
+  // correct for /work but off-topic here.
   "social-media-management": [
-    { src: realEstate(3), alt: "Listing interior shot for social" },
-    { src: hospitality("hilton-tempo-rooftop.jpg"), alt: "Rooftop bar at golden hour" },
-    { src: realEstate(21), alt: "Twilight exterior for a listing launch" },
+    {
+      src: `${socialPost}/07-DSC01868.jpg`,
+      alt: "OM Media shooting social content on location in Bucks County, PA",
+    },
+    {
+      src: `${socialPost}/03-IMG_3462.jpg`,
+      alt: "Construction progress content captured on site for a builder's social media",
+    },
+    {
+      src: `${socialPost}/05-ommedia-17.jpg`,
+      alt: "Food and beverage content produced for a restaurant's social channels",
+    },
   ],
 };
