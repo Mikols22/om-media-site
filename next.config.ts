@@ -37,17 +37,6 @@ const nextConfig: NextConfig = {
         hostname: "images.unsplash.com",
       },
       {
-        // Imagery for the posts migrated off Squarespace. These images still
-        // live on Squarespace's CDN — see docs/blog-image-migration.md. They
-        // must move to B2 before the Squarespace subscription is cancelled.
-        protocol: "https",
-        hostname: "images.squarespace-cdn.com",
-      },
-      {
-        protocol: "https",
-        hostname: "static1.squarespace.com",
-      },
-      {
         // YouTube thumbnails for the video library.
         protocol: "https",
         hostname: "i.ytimg.com",

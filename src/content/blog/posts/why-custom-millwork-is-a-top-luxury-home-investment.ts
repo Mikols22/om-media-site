@@ -8,7 +8,7 @@ export const customMillwork: BlogPost = {
   author: "Oscar Mikols",
   category: "Interior Design",
   tags: ["The OM hOMe Show", "Custom Millwork", "Luxury Homes", "Custom Cabinetry", "Bucks County"],
-  hero: { src: "https://images.squarespace-cdn.com/content/v1/6145258ff529975ae29e94a2/1782421389361-8F66LBJ1BD7O0K0YMAN2/ChatGPT+Image+Jun+25%2C+2026%2C+09_38_51+AM.png", alt: "Custom millwork detailing in a luxury home interior" },
+  hero: { src: "/images/blog/why-custom-millwork-is-a-top-luxury-home-investment/01-ChatGPT-Image-Jun-25-2026-09_38_51-AM.jpg", alt: "Custom millwork detailing in a luxury home interior" },
   blocks: [
   { type: "p", text: "When people think about luxury homes, they often picture gourmet kitchens, expansive windows, beautiful architecture, or breathtaking landscapes. While those elements certainly contribute to a home's appeal, one of the most defining features of a truly custom home is something many people don't immediately notice: custom millwork." },
   { type: "p", text: "From handcrafted cabinetry and built-in shelving to detailed trim work, coffered ceilings, and one-of-a-kind architectural features, custom millwork transforms a house into a home with character, craftsmanship, and lasting value." },
@@ -18,7 +18,7 @@ export const customMillwork: BlogPost = {
   { type: "p", text: "Examples include:" },
   { type: "ul", items: ["Custom kitchen cabinetry", "Built-in entertainment centers", "Mudroom storage systems", "Home office cabinetry", "Coffered and beam ceilings", "Crown molding and trim packages", "Library shelving", "Fireplace surrounds", "Custom staircases", "Wine cellars", "Closet systems"] },
   { type: "p", text: "Every detail is tailored to the architecture of the home and the vision of the homeowner or designer." },
-  { type: "image", src: "https://images.squarespace-cdn.com/content/v1/6145258ff529975ae29e94a2/f35fa813-6bcd-4500-b971-681a4f552616/Freedom+millwork.webp", alt: "Freedom Millwork workshop in Pipersville, PA" },
+  { type: "image", src: "/images/blog/why-custom-millwork-is-a-top-luxury-home-investment/02-Freedom-millwork.webp", alt: "Freedom Millwork workshop in Pipersville, PA" },
   { type: "h2", text: "Why Custom Millwork Defines Luxury Homes" },
   { type: "p", text: "Luxury homes are rarely defined by square footage alone. What separates exceptional homes from ordinary ones is the level of detail." },
   { type: "p", text: "Throughout our conversation, Herb emphasized that millwork is often what gives a home its personality. Custom trim profiles, integrated storage, architectural wall details, and handcrafted cabinetry create spaces that feel intentional rather than generic. These are the elements that visitors remember long after they leave the home." },

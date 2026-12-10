@@ -8,7 +8,7 @@ export const bucksCountyListingsSellFaster: BlogPost = {
   author: "Oscar Mikols",
   category: "Real Estate",
   tags: ["Real Estate Photography", "Bucks County", "Doylestown", "New Hope", "Twilight Photography", "Drone"],
-  hero: { src: "https://images.squarespace-cdn.com/content/v1/6145258ff529975ae29e94a2/1772598540198-I19VPSBSKQH3ICXNQVNG/Screenshot+2026-03-03+at+10.03.13%E2%80%AFAM.png", alt: "Professionally photographed Bucks County home listing" },
+  hero: { src: "/images/blog/why-professional-real-estate-photography-sells-homes-faster-in-bucks-county/01-Screenshot-2026-03-03-at-10.03.13-AM.jpg", alt: "Professionally photographed Bucks County home listing" },
   blocks: [
   { type: "p", text: "In today's real estate market, buyers almost always see a property online before they ever step foot inside it. Whether they're browsing Zillow, Realtor.com, or a brokerage website, the first impression of a home is almost always made through photographs." },
   { type: "p", text: "In a competitive market like Bucks County, Pennsylvania, that first impression can make or break a listing." },
