@@ -11,6 +11,7 @@ export default function ServiceCTA({
 }) {
   return (
     <div className="border-t border-white/10 px-6 py-20 text-center lg:px-12 lg:py-28">
+      <div className="mx-auto max-w-6xl">
       <h2 className="text-3xl font-bold tracking-tight text-white lg:text-4xl">
         {title}
       </h2>
@@ -24,6 +25,7 @@ export default function ServiceCTA({
         Get In Touch
       </Link>
       {note && <p className="mt-6 text-sm text-neutral-500">{note}</p>}
+      </div>
     </div>
   );
 }

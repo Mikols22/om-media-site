@@ -41,12 +41,16 @@ export default function ServiceHero({
   );
 
   if (!media) {
-    return <div className="px-6 py-20 lg:px-12 lg:py-28">{content}</div>;
+    return (
+      <div className="px-6 py-20 lg:px-12 lg:py-28">
+        <div className="mx-auto max-w-6xl">{content}</div>
+      </div>
+    );
   }
 
   return (
     <div className="px-6 py-20 lg:px-12 lg:py-28">
-      <div className="grid items-center gap-14 lg:grid-cols-12 lg:gap-16">
+      <div className="mx-auto grid max-w-6xl items-center gap-14 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-7">{content}</div>
         <div className="lg:col-span-5">{media}</div>
       </div>

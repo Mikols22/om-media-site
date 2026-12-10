@@ -142,25 +142,27 @@ export default function SocialMediaManagementPage() {
       />
 
       <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
-        <div className="max-w-2xl space-y-6 text-neutral-400">
-          <p>
-            Running a business doesn&apos;t leave time to run an Instagram
-            account. Most local businesses know they should be posting
-            consistently — they just don&apos;t have the hours, the equipment,
-            or the appetite to figure out what actually works.
-          </p>
-          <p>
-            OM Media handles it end to end. We come to you, shoot the content,
-            edit it, build the calendar, and post it. You approve, we publish.
-            No stock photos, no recycled templates, no scrambling for
-            something to put up on Thursday.
-          </p>
-          <p>
-            We&apos;ve been producing content for builders, realtors,
-            architects, and hospitality brands across Bucks County and the
-            Philadelphia region since 2017, with work featured in Dwell and
-            The New York Times.
-          </p>
+        <div className="mx-auto max-w-6xl">
+          <div className="max-w-[60ch] space-y-6 text-lg leading-relaxed text-neutral-400">
+            <p>
+              Running a business doesn&apos;t leave time to run an Instagram
+              account. Most local businesses know they should be posting
+              consistently — they just don&apos;t have the hours, the equipment,
+              or the appetite to figure out what actually works.
+            </p>
+            <p>
+              OM Media handles it end to end. We come to you, shoot the content,
+              edit it, build the calendar, and post it. You approve, we publish.
+              No stock photos, no recycled templates, no scrambling for
+              something to put up on Thursday.
+            </p>
+            <p>
+              We&apos;ve been producing content for builders, realtors,
+              architects, and hospitality brands across Bucks County and the
+              Philadelphia region since 2017, with work featured in Dwell and
+              The New York Times.
+            </p>
+          </div>
         </div>
       </div>
 
@@ -346,13 +348,15 @@ export default function SocialMediaManagementPage() {
       </div>
 
       <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
-        <p className="text-sm uppercase tracking-[0.2em] text-neutral-500">
-          Service Area
-        </p>
-        <p className="mt-4 max-w-2xl text-neutral-400">
-          Headquartered in Doylestown, PA, serving Bucks County, Philadelphia,
-          Montgomery County, and the surrounding region.
-        </p>
+        <div className="mx-auto max-w-6xl">
+          <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-neutral-500">
+            Service Area
+          </p>
+          <p className="mt-4 max-w-[60ch] text-lg leading-relaxed text-neutral-400">
+            Headquartered in Doylestown, PA, serving Bucks County,
+            Philadelphia, Montgomery County, and the surrounding region.
+          </p>
+        </div>
       </div>
 
       <ServiceFaq items={faqItems} />

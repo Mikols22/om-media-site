@@ -17,9 +17,10 @@ export default function ServiceGallery({
   if (images.length === 0) return null;
 
   return (
-    <section className="border-t border-white/10 py-20 lg:py-28">
+    <section className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
+      <div className="mx-auto max-w-6xl">
       <div
-        className="flex snap-x snap-mandatory gap-4 overflow-x-auto px-6 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:grid lg:grid-cols-3 lg:gap-6 lg:overflow-visible lg:px-12"
+        className="flex snap-x snap-mandatory gap-4 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:grid lg:grid-cols-3 lg:gap-6 lg:overflow-visible"
       >
         {images.map((image) => (
           <figure
@@ -39,6 +40,7 @@ export default function ServiceGallery({
       {caption ? (
         <p className="mt-6 px-6 text-sm text-neutral-500 lg:px-12">{caption}</p>
       ) : null}
+      </div>
     </section>
   );
 }

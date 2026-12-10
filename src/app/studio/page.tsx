@@ -114,131 +114,139 @@ export default function StudioPage() {
         />
       </div>
 
-      <section className="mx-auto grid max-w-6xl gap-x-16 px-6 py-24 lg:grid-cols-12 lg:px-12 lg:py-32">
-        <h2 className="text-4xl font-bold tracking-[-0.02em] text-white lg:col-span-4 lg:text-5xl">
-          Headshots
-        </h2>
-        <div className="mt-8 max-w-[52ch] space-y-6 text-lg leading-relaxed text-neutral-300 lg:col-span-7 lg:col-start-6 lg:mt-0">
-          <p>
-            Most professional headshots fail for the same reason: they look like
-            a document rather than a person. The lighting is flat, the
-            expression is held too long, and the result is something you use
-            because you have to.
-          </p>
-          <p>
-            We shoot tethered to a monitor so you can see the frames as we go.
-            That one change does more for the final image than any amount of
-            retouching, because you stop guessing what the camera sees and start
-            adjusting in real time.
-          </p>
-          <p>
-            Sessions are available for individuals, leadership teams, and full
-            staff rosters. Everyone on a team shoot gets the same lighting and
-            background, so the set looks deliberate on your website rather than
-            assembled from whatever each person had on file.
-          </p>
+      <section className="px-6 py-24 lg:px-12 lg:py-32">
+        <div className="mx-auto grid max-w-6xl gap-x-16 lg:grid-cols-12">
+          <h2 className="text-4xl font-bold tracking-[-0.02em] text-white lg:col-span-4 lg:text-5xl">
+            Headshots
+          </h2>
+          <div className="mt-8 max-w-[52ch] space-y-6 text-lg leading-relaxed text-neutral-300 lg:col-span-7 lg:col-start-6 lg:mt-0">
+            <p>
+              Most professional headshots fail for the same reason: they look like
+              a document rather than a person. The lighting is flat, the
+              expression is held too long, and the result is something you use
+              because you have to.
+            </p>
+            <p>
+              We shoot tethered to a monitor so you can see the frames as we go.
+              That one change does more for the final image than any amount of
+              retouching, because you stop guessing what the camera sees and start
+              adjusting in real time.
+            </p>
+            <p>
+              Sessions are available for individuals, leadership teams, and full
+              staff rosters. Everyone on a team shoot gets the same lighting and
+              background, so the set looks deliberate on your website rather than
+              assembled from whatever each person had on file.
+            </p>
+          </div>
         </div>
       </section>
 
       <ServiceGallery images={galleryImages} />
 
-      <section className="mx-auto grid max-w-6xl gap-x-16 px-6 py-24 lg:grid-cols-12 lg:px-12 lg:py-32">
-        <h2 className="text-4xl font-bold tracking-[-0.02em] text-white lg:col-span-4 lg:text-5xl">
-          Branding sessions
-        </h2>
-        <div className="mt-8 max-w-[52ch] space-y-6 text-lg leading-relaxed text-neutral-300 lg:col-span-7 lg:col-start-6 lg:mt-0">
-          <p>
-            A headshot is one image. A branding session produces the library a
-            business actually runs on: portraits, working shots, detail frames,
-            and vertical video cut for social.
-          </p>
-          <p>
-            We plan these around what you are going to publish over the next
-            quarter rather than shooting broadly and sorting it out later. That
-            means a shot list before the day, and files organized by where they
-            are going when we deliver.
-          </p>
-          <p>
-            <Link
-              href="/services/branding-shoots"
-              className="text-white underline decoration-white/30 underline-offset-4 transition-colors duration-300 hover:decoration-white"
-            >
-              More on branding shoots
-            </Link>
-          </p>
+      <section className="px-6 py-24 lg:px-12 lg:py-32">
+        <div className="mx-auto grid max-w-6xl gap-x-16 lg:grid-cols-12">
+          <h2 className="text-4xl font-bold tracking-[-0.02em] text-white lg:col-span-4 lg:text-5xl">
+            Branding sessions
+          </h2>
+          <div className="mt-8 max-w-[52ch] space-y-6 text-lg leading-relaxed text-neutral-300 lg:col-span-7 lg:col-start-6 lg:mt-0">
+            <p>
+              A headshot is one image. A branding session produces the library a
+              business actually runs on: portraits, working shots, detail frames,
+              and vertical video cut for social.
+            </p>
+            <p>
+              We plan these around what you are going to publish over the next
+              quarter rather than shooting broadly and sorting it out later. That
+              means a shot list before the day, and files organized by where they
+              are going when we deliver.
+            </p>
+            <p>
+              <Link
+                href="/services/branding-shoots"
+                className="text-white underline decoration-white/30 underline-offset-4 transition-colors duration-300 hover:decoration-white"
+              >
+                More on branding shoots
+              </Link>
+            </p>
+          </div>
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-6xl gap-x-16 border-t border-white/10 px-6 py-24 lg:grid-cols-12 lg:px-12 lg:py-32">
-        <h2 className="text-4xl font-bold tracking-[-0.02em] text-white lg:col-span-4 lg:text-5xl">
-          The podcast studio
-        </h2>
-        <div className="mt-8 max-w-[52ch] space-y-6 text-lg leading-relaxed text-neutral-300 lg:col-span-7 lg:col-start-6 lg:mt-0">
-          <p>
-            The OM hOMe Show is recorded in this room. It is a one-on-one
-            conversation series with the builders, architects, contractors,
-            designers, and agents shaping the home industry in Bucks County and
-            beyond — how they built their businesses, what went wrong, and what
-            they would tell someone starting now.
-          </p>
-          <p>
-            Episodes are recorded, edited, and published rather than streamed
-            live, which means guests are not performing and nothing has to be
-            right on the first take.
-          </p>
-          <p>
-            Guests are invited rather than booked through a form. If you lead a
-            business in the home, design, or real estate world and there is
-            something you want to talk about,{" "}
-            <Link
-              href="/contact"
-              className="text-white underline decoration-white/30 underline-offset-4 transition-colors duration-300 hover:decoration-white"
-            >
-              get in touch
-            </Link>
-            .
-          </p>
-          <p>
-            <Link
-              href="/services/podcast-production"
-              className="text-white underline decoration-white/30 underline-offset-4 transition-colors duration-300 hover:decoration-white"
-            >
-              Watch every episode
-            </Link>
-          </p>
+      <section className="border-t border-white/10 px-6 py-24 lg:px-12 lg:py-32">
+        <div className="mx-auto grid max-w-6xl gap-x-16 lg:grid-cols-12">
+          <h2 className="text-4xl font-bold tracking-[-0.02em] text-white lg:col-span-4 lg:text-5xl">
+            The podcast studio
+          </h2>
+          <div className="mt-8 max-w-[52ch] space-y-6 text-lg leading-relaxed text-neutral-300 lg:col-span-7 lg:col-start-6 lg:mt-0">
+            <p>
+              The OM hOMe Show is recorded in this room. It is a one-on-one
+              conversation series with the builders, architects, contractors,
+              designers, and agents shaping the home industry in Bucks County and
+              beyond — how they built their businesses, what went wrong, and what
+              they would tell someone starting now.
+            </p>
+            <p>
+              Episodes are recorded, edited, and published rather than streamed
+              live, which means guests are not performing and nothing has to be
+              right on the first take.
+            </p>
+            <p>
+              Guests are invited rather than booked through a form. If you lead a
+              business in the home, design, or real estate world and there is
+              something you want to talk about,{" "}
+              <Link
+                href="/contact"
+                className="text-white underline decoration-white/30 underline-offset-4 transition-colors duration-300 hover:decoration-white"
+              >
+                get in touch
+              </Link>
+              .
+            </p>
+            <p>
+              <Link
+                href="/services/podcast-production"
+                className="text-white underline decoration-white/30 underline-offset-4 transition-colors duration-300 hover:decoration-white"
+              >
+                Watch every episode
+              </Link>
+            </p>
+          </div>
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-6xl gap-x-16 border-t border-white/10 px-6 py-24 lg:grid-cols-12 lg:px-12 lg:py-32">
-        <h2 className="text-4xl font-bold tracking-[-0.02em] text-white lg:col-span-4 lg:text-5xl">
-          Or we come to you
-        </h2>
-        <div className="mt-8 max-w-[52ch] space-y-6 text-lg leading-relaxed text-neutral-300 lg:col-span-7 lg:col-start-6 lg:mt-0">
-          <p>
-            Two studios: Doylestown borough, PA and Haddonfield, NJ. When
-            neither is convenient, or when your own space is the better
-            backdrop, we bring the studio with us — lights, backdrops, and grip.
-          </p>
-          <p>
-            Travel is quoted by distance before you book. For larger teams it is
-            usually the cheaper option, because nobody loses half a day driving.
-          </p>
-          <dl className="space-y-4 pt-2 text-base">
-            <div>
-              <dt className="text-[11px] uppercase tracking-[0.16em] text-neutral-500">
-                Studio
-              </dt>
-              <dd className="mt-1 text-neutral-300">
-                87 N Broad St, Doylestown, PA 18901
-              </dd>
-            </div>
-            <div>
-              <dt className="text-[11px] uppercase tracking-[0.16em] text-neutral-500">
-                Second location
-              </dt>
-              <dd className="mt-1 text-neutral-300">Haddonfield, NJ</dd>
-            </div>
-          </dl>
+      <section className="border-t border-white/10 px-6 py-24 lg:px-12 lg:py-32">
+        <div className="mx-auto grid max-w-6xl gap-x-16 lg:grid-cols-12">
+          <h2 className="text-4xl font-bold tracking-[-0.02em] text-white lg:col-span-4 lg:text-5xl">
+            Or we come to you
+          </h2>
+          <div className="mt-8 max-w-[52ch] space-y-6 text-lg leading-relaxed text-neutral-300 lg:col-span-7 lg:col-start-6 lg:mt-0">
+            <p>
+              Two studios: Doylestown borough, PA and Haddonfield, NJ. When
+              neither is convenient, or when your own space is the better
+              backdrop, we bring the studio with us — lights, backdrops, and grip.
+            </p>
+            <p>
+              Travel is quoted by distance before you book. For larger teams it is
+              usually the cheaper option, because nobody loses half a day driving.
+            </p>
+            <dl className="space-y-4 pt-2 text-base">
+              <div>
+                <dt className="text-[11px] uppercase tracking-[0.16em] text-neutral-500">
+                  Studio
+                </dt>
+                <dd className="mt-1 text-neutral-300">
+                  87 N Broad St, Doylestown, PA 18901
+                </dd>
+              </div>
+              <div>
+                <dt className="text-[11px] uppercase tracking-[0.16em] text-neutral-500">
+                  Second location
+                </dt>
+                <dd className="mt-1 text-neutral-300">Haddonfield, NJ</dd>
+              </div>
+            </dl>
+          </div>
         </div>
       </section>
 

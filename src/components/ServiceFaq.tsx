@@ -11,6 +11,7 @@ export default function ServiceFaq({ items }: { items: FaqItem[] }) {
 
   return (
     <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
+      <div className="mx-auto max-w-6xl">
       <h2 className="text-3xl font-bold tracking-tight text-white lg:text-4xl">
         Frequently Asked Questions
       </h2>
@@ -51,6 +52,7 @@ export default function ServiceFaq({ items }: { items: FaqItem[] }) {
             </div>
           );
         })}
+      </div>
       </div>
     </div>
   );
