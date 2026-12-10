@@ -26,6 +26,8 @@ export const portfolioImages: Record<string, string[]> = {
   // B2-hosted (Galleries/food-and-bev/) — see FOOD_AND_BEV_FILES below for
   // the file list and per-image alt text (portfolioImageAlts["food-and-bev"]).
   "food-and-bev": [],
+  // B2-hosted (Galleries/golf-courses/) — see GOLF_FILES below for the file
+  // list and per-image alt text (portfolioImageAlts["golf-courses"]).
   "golf-courses": [],
   headshots: Array.from(
     { length: 15 },
@@ -118,6 +120,44 @@ portfolioImages["food-and-bev"] = FOOD_AND_BEV_FILES.map(({ file }) =>
   getAssetUrl(`Galleries/food-and-bev/${file}`, `/images/portfolio/food-and-bev/${file}`),
 );
 
+// Golf: three clubs, shot across course, clubhouse, and amenities. Ordered
+// club by club rather than by filename so the full gallery reads as three
+// bodies of work instead of an alphabetical shuffle. Web-sized exports
+// (3840px long edge); camera originals are in the gitignored _originals/.
+const GOLF_FILES: { file: string; alt: string }[] = [
+  // Look Away Golf Club — aerial course coverage, hole by hole
+  { file: "lookaway-hole-18.jpg", alt: "Aerial of the 18th fairway and bunkering at Look Away Golf Club at sunrise" },
+  { file: "lookaway-hole-12.jpg", alt: "Elevated view of the 12th green and bunkers at Look Away Golf Club in autumn" },
+  { file: "lookaway-hole-11.jpg", alt: "The 11th green framed by fall foliage at Look Away Golf Club" },
+  { file: "lookaway-hole-17.jpg", alt: "Overhead drone view of the 17th green and sand bunkers at Look Away Golf Club" },
+  { file: "lookaway-hole-3a.jpg", alt: "Aerial of the 3rd green complex at Look Away Golf Club in golden evening light" },
+  { file: "lookaway-hole-3.jpg", alt: "Aerial of the 3rd fairway and mounding at Look Away Golf Club at dawn" },
+  { file: "lookaway-hole-4.jpg", alt: "Aerial of the 4th fairway curving between tree lines at Look Away Golf Club" },
+  { file: "lookaway-hole-7.jpg", alt: "Overhead drone view of the 7th green, bunker, and stream at Look Away Golf Club" },
+
+  // Rehoboth Beach Country Club — waterfront course, clubhouse, and amenities
+  { file: "rehoboth-hole-19.jpg", alt: "Sunset over the water at Rehoboth Beach Country Club" },
+  { file: "rehoboth-clubhouse.jpg", alt: "Aerial of the waterfront clubhouse and pool at Rehoboth Beach Country Club" },
+  { file: "rehoboth-hole-10.jpg", alt: "Aerial of the 10th hole and pond at Rehoboth Beach Country Club" },
+  { file: "rehoboth-hole-3.jpg", alt: "Tree-lined 3rd fairway and bunkers at Rehoboth Beach Country Club" },
+  { file: "rehoboth-putting-green.jpg", alt: "A member putting on the practice green outside the Rehoboth Beach Country Club clubhouse" },
+  { file: "rehoboth-tee-box-shot.jpg", alt: "A golfer mid-swing from the tee box at Rehoboth Beach Country Club" },
+  { file: "rehoboth-pro-shop.jpg", alt: "Members browsing apparel in the pro shop at Rehoboth Beach Country Club" },
+  { file: "rehoboth-mens-lounge.jpg", alt: "The men's lounge and bar at Rehoboth Beach Country Club" },
+  { file: "rehoboth-pickleball-courts.jpg", alt: "Pickleball courts overlooking the water at Rehoboth Beach Country Club" },
+  { file: "rehoboth-pickle-ball-area.jpg", alt: "Shaded seating beside the pickleball courts at Rehoboth Beach Country Club" },
+
+  // Fairmount Country Club — clubhouse and outdoor amenities at twilight
+  { file: "fairmount-clubhouse.jpg", alt: "The clubhouse at Fairmount Country Club lit at twilight" },
+  { file: "fairmount-patio-twilight.jpg", alt: "Fire table and patio seating overlooking the course at Fairmount Country Club" },
+  { file: "fairmount-clubhouse-2.jpg", alt: "Clubhouse exterior and stone chimney at dusk at Fairmount Country Club" },
+  { file: "fairmount-clubhouse-3.jpg", alt: "The clubhouse and circular drive at Fairmount Country Club at dusk" },
+];
+
+portfolioImages["golf-courses"] = GOLF_FILES.map(({ file }) =>
+  getAssetUrl(`Galleries/golf-courses/${file}`, `/images/portfolio/golf-courses/${file}`),
+);
+
 portfolioImages.hospitality = HOSPITALITY_FILES.map(({ file }) =>
   getAssetUrl(`Galleries/hospitality/${file}`, `/images/portfolio/hospitality/${file}`),
 );
@@ -129,4 +169,5 @@ portfolioImages.hospitality = HOSPITALITY_FILES.map(({ file }) =>
 export const portfolioImageAlts: Record<string, string[]> = {
   hospitality: HOSPITALITY_FILES.map(({ alt }) => alt),
   "food-and-bev": FOOD_AND_BEV_FILES.map(({ alt }) => alt),
+  "golf-courses": GOLF_FILES.map(({ alt }) => alt),
 };

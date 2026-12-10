@@ -162,6 +162,23 @@ export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> 
   "golf-courses": {
     intro:
       "Course, clubhouse, and membership marketing for private clubs and resorts.",
+    // Leads with the aerials that sell a course, then works in the clubhouse,
+    // the amenities, and members actually using them — the things a
+    // prospective member is deciding on alongside the golf.
+    featured: [
+      "lookaway-hole-18.jpg",
+      "rehoboth-hole-19.jpg",
+      "fairmount-clubhouse.jpg",
+      "lookaway-hole-12.jpg",
+      "rehoboth-clubhouse.jpg",
+      "lookaway-hole-17.jpg",
+      "rehoboth-pro-shop.jpg",
+      "fairmount-patio-twilight.jpg",
+      "lookaway-hole-3a.jpg",
+      "rehoboth-putting-green.jpg",
+      "rehoboth-pickleball-courts.jpg",
+      "rehoboth-mens-lounge.jpg",
+    ],
     metaTitle: "Golf Course Photography & Video | OM Media",
     metaDescription:
       "Course, clubhouse, and membership marketing photography and video for private clubs and resorts — OM Media works with golf properties across the region and nationally.",
