@@ -7,10 +7,12 @@ import type { Reel } from "@/content/reels";
  * One vertical reel. Presentational: play state is owned by the parent, so a
  * grid can guarantee only one player is mounted at a time.
  *
- * The thumbnail is maxresdefault centre-cropped back to 9:16 — YouTube builds
- * a Short's 16:9 thumbnail as a zoomed crop rather than a letterbox, so
- * cropping back reframes the subject. oardefault (the true vertical frame)
- * isn't generated for every Short, so it can't be relied on.
+ * The thumbnail prefers reel.poster — a real 9:16 still. Without one it falls
+ * back to maxresdefault centre-cropped: YouTube builds a Short's 16:9
+ * thumbnail as a zoomed crop rather than a letterbox, so cropping back
+ * reframes the subject, but only ~405px of its width survives, which is
+ * visibly soft on a card twice that wide. oardefault (the true vertical
+ * frame) isn't generated for every Short, so it can't be relied on either.
  */
 export default function ReelCard({
   reel,
@@ -43,7 +45,10 @@ export default function ReelCard({
           className="group absolute inset-0 h-full w-full"
         >
           <Image
-            src={`https://i.ytimg.com/vi/${reel.id}/maxresdefault.jpg`}
+            src={
+              reel.poster ??
+              `https://i.ytimg.com/vi/${reel.id}/maxresdefault.jpg`
+            }
             alt={reel.title}
             fill
             priority={priority}

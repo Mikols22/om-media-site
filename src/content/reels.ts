@@ -15,6 +15,12 @@ export type Reel = {
   title: string;
   caption: string;
   client?: string;
+  /**
+   * A proper 9:16 still under /public/images/reels. Prefer one wherever we
+   * have it: the YouTube fallback is a 1280x720 frame centre-cropped to 9:16,
+   * which leaves only ~405px of real width to fill a card twice that wide.
+   */
+  poster?: string;
 };
 
 export const reels: Reel[] = [
@@ -23,6 +29,7 @@ export const reels: Reel[] = [
     title: "A Day in the Life of an Interior Designer ☕ | Lauren Grosso Designs | OM Media",
     caption: "A day in the life",
     client: "Lauren Grosso Designs",
+    poster: "/images/reels/Mukcy-6qhWg.jpg",
   },
   {
     id: "iu_NJb_7Lrw",
