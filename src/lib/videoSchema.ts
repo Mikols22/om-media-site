@@ -43,3 +43,36 @@ export function buildVideoListSchema({
     })),
   };
 }
+
+/**
+ * VideoObject for a single embedded video on a page (e.g. the Warwick Farm
+ * film on /portfolio/food-and-bev). Unlike the library list above, this one
+ * can carry a real `uploadDate` — pass it and the video is eligible for a
+ * full video rich result instead of being flagged for the missing field.
+ */
+export function buildVideoSchema({
+  youTubeId,
+  title,
+  description,
+  uploadDate,
+  duration,
+}: {
+  youTubeId: string;
+  title: string;
+  description?: string;
+  uploadDate?: string;
+  // ISO 8601, e.g. "PT2M" for two minutes.
+  duration?: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    name: title,
+    description: description ?? `${title} — produced by OM Media.`,
+    thumbnailUrl: [youTubeThumbnail(youTubeId)],
+    embedUrl: `https://www.youtube-nocookie.com/embed/${youTubeId}`,
+    contentUrl: `https://www.youtube.com/watch?v=${youTubeId}`,
+    ...(uploadDate ? { uploadDate } : {}),
+    ...(duration ? { duration } : {}),
+  };
+}

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import BlogVideo from "@/components/BlogVideo";
 import PortfolioGallery from "@/components/PortfolioGallery";
 import ServiceCTA from "@/components/ServiceCTA";
 import { categoryHref, industryItems } from "@/content/industries";
@@ -9,6 +10,7 @@ import {
 } from "@/content/portfolioCategories";
 import { portfolioImageAlts, portfolioImages } from "@/content/portfolioImages";
 import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
+import { buildVideoSchema } from "@/lib/videoSchema";
 
 // Shared template for every industry/portfolio category — /portfolio/[slug]
 // for most, /hospitality and /golf for the two with landing URLs. All content
@@ -111,6 +113,9 @@ export default function IndustryPage({ slug }: { slug: string }) {
   const featuredIndices = resolveFeatured(slug, images, content?.featured);
   const eyebrow = industryItems.find((item) => item.slug === slug)?.title;
 
+  const video = content?.video;
+  const videoSchema = video && buildVideoSchema(video);
+
   const schema =
     page &&
     buildLocalBusinessSchema({
@@ -120,10 +125,10 @@ export default function IndustryPage({ slug }: { slug: string }) {
       areaServed: page.schema.areaServed,
     });
 
-  // Plain gallery pages keep the "coming soon" message when empty; pages
-  // with real copy just show their intro and skip the gallery.
+  // "Coming soon" is only honest on a page with nothing on it. A category
+  // carrying real copy, or a video, shows its own intro instead.
   const leadText =
-    images.length > 0 || page
+    images.length > 0 || page || video
       ? (content?.intro ?? "A curated gallery of our finest work in this category.")
       : "Gallery coming soon. Check back as we add new work.";
 
@@ -133,6 +138,13 @@ export default function IndustryPage({ slug }: { slug: string }) {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+      )}
+
+      {videoSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(videoSchema) }}
         />
       )}
 
@@ -174,6 +186,20 @@ export default function IndustryPage({ slug }: { slug: string }) {
             featuredIndices={featuredIndices}
           />
         </div>
+      )}
+
+      {video && (
+        <section className="mt-20 border-t border-white/10 px-6 py-20 lg:mt-28 lg:px-12 lg:py-28">
+          <h2 className="text-3xl font-bold tracking-tight text-white lg:text-4xl">
+            {video.heading ?? "On Film"}
+          </h2>
+          <div className="mt-8 max-w-4xl">
+            <BlogVideo youTubeId={video.youTubeId} title={video.title} />
+            {video.caption && (
+              <p className="mt-5 text-sm text-neutral-500">{video.caption}</p>
+            )}
+          </div>
+        </section>
       )}
 
       {page && (

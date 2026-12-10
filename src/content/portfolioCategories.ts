@@ -20,6 +20,21 @@ export type IndustrySection = {
   list?: string[];
 };
 
+// A single embedded video on a category page, rendered as a click-to-play
+// facade below the gallery. `uploadDate` is an ISO date — Google treats it as
+// required for video rich results, so fill it from the YouTube listing rather
+// than leaving it out.
+export type CategoryVideo = {
+  youTubeId: string;
+  title: string;
+  heading?: string;
+  caption?: string;
+  uploadDate?: string;
+  // ISO 8601, e.g. "PT2M".
+  duration?: string;
+  description?: string;
+};
+
 export type IndustryPageContent = {
   // <h1>. Pages without `page` use the category name instead.
   heading: string;
@@ -40,6 +55,8 @@ export type PortfolioCategoryContent = {
   // full set stays reachable via "View all". Omit to show every image in the
   // strip. An unknown filename fails the build.
   featured?: string[];
+  // Optional embedded video, shown under the gallery.
+  video?: CategoryVideo;
   page?: IndustryPageContent;
 };
 
@@ -192,12 +209,23 @@ export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> 
     },
   },
   "food-and-bev": {
-    // [PLACEHOLDER] Write real intro copy once this gallery has images.
     intro:
-      "[PLACEHOLDER] Intro copy for food & beverage photography — write once this gallery has images.",
+      "Food and beverage photography and video for restaurants, bars, hotels, and drinks brands. Plated dishes shot on the pass while they still look the way the kitchen sent them out, cocktails and pours in the room they're actually served in, and the work behind both — built for menus, delivery platforms, and the feed.",
     metaTitle: "Food & Beverage Photography in Bucks County, PA | OM Media",
     metaDescription:
-      "Food and beverage photography for restaurants and hospitality brands. Gallery coming soon.",
+      "Food and beverage photography and video for restaurants, bars, hotels, and drinks brands across Bucks County, Philadelphia, and the surrounding region.",
+    video: {
+      youTubeId: "_tZ3G3ru2mE",
+      title:
+        "Warwick Farm Bourbon Release 2025 | Single Barrel & Small Batch Bourbon + Rye | OM Media",
+      heading: "On Film",
+      uploadDate: "2025-11-15",
+      duration: "PT2M",
+      caption:
+        "Warwick Farm Brewing's 2025 release — four new expressions of single barrel and small batch bourbon and rye. Filmed and produced by OM Media.",
+      description:
+        "Release film for Warwick Farm Brewing's 2025 bourbon and rye: Single Barrel Rye, Single Barrel Bourbon, Small Batch Bourbon, and Small Batch Rye. Filmed and produced by OM Media.",
+    },
   },
   lifestyle: {
     intro:
