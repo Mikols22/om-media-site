@@ -1,0 +1,122 @@
+[
+  {
+    "original": "ommedia-2.jpg",
+    "web": "food-and-bev-01.jpg",
+    "from": "7000x4144",
+    "to": "3840x2273",
+    "src_mb": 8.5,
+    "out_kb": 618
+  },
+  {
+    "original": "DSC01597.jpg",
+    "web": "food-and-bev-02.jpg",
+    "from": "9504x6336",
+    "to": "3840x2560",
+    "src_mb": 36.1,
+    "out_kb": 985
+  },
+  {
+    "original": "high res-4.jpg",
+    "web": "food-and-bev-03.jpg",
+    "from": "5000x3205",
+    "to": "3840x2461",
+    "src_mb": 5.4,
+    "out_kb": 523
+  },
+  {
+    "original": "DSC08463.jpg",
+    "web": "food-and-bev-04.jpg",
+    "from": "5000x3333",
+    "to": "3840x2560",
+    "src_mb": 4.5,
+    "out_kb": 596
+  },
+  {
+    "original": "ommedia-12.jpg",
+    "web": "food-and-bev-05.jpg",
+    "from": "7000x4148",
+    "to": "3840x2275",
+    "src_mb": 9.0,
+    "out_kb": 684
+  },
+  {
+    "original": "DSC01653.jpg",
+    "web": "food-and-bev-06.jpg",
+    "from": "9504x6336",
+    "to": "3840x2560",
+    "src_mb": 32.9,
+    "out_kb": 772
+  },
+  {
+    "original": "high res-15.jpg",
+    "web": "food-and-bev-07.jpg",
+    "from": "5000x3337",
+    "to": "3840x2563",
+    "src_mb": 5.8,
+    "out_kb": 588
+  },
+  {
+    "original": "DSC08465.jpg",
+    "web": "food-and-bev-08.jpg",
+    "from": "5000x3111",
+    "to": "3840x2389",
+    "src_mb": 4.0,
+    "out_kb": 540
+  },
+  {
+    "original": "ommedia-31.jpg",
+    "web": "food-and-bev-09.jpg",
+    "from": "7000x4667",
+    "to": "3840x2560",
+    "src_mb": 6.8,
+    "out_kb": 584
+  },
+  {
+    "original": "DSC01727.jpg",
+    "web": "food-and-bev-10.jpg",
+    "from": "9504x6336",
+    "to": "3840x2560",
+    "src_mb": 34.1,
+    "out_kb": 568
+  },
+  {
+    "original": "High Res-47.jpg",
+    "web": "food-and-bev-11.jpg",
+    "from": "5000x3337",
+    "to": "3840x2563",
+    "src_mb": 4.9,
+    "out_kb": 715
+  },
+  {
+    "original": "DSC08476.jpg",
+    "web": "food-and-bev-12.jpg",
+    "from": "5000x2882",
+    "to": "3840x2213",
+    "src_mb": 4.2,
+    "out_kb": 578
+  },
+  {
+    "original": "High Res-53.jpg",
+    "web": "food-and-bev-13.jpg",
+    "from": "5000x3337",
+    "to": "3840x2563",
+    "src_mb": 3.9,
+    "out_kb": 606
+  },
+  {
+    "original": "High Res-32.jpg",
+    "web": "food-and-bev-14.jpg",
+    "from": "1774x2745",
+    "to": "1774x2745",
+    "src_mb": 1.4,
+    "out_kb": 490
+  },
+  {
+    "original": "High Res-4 copy.jpg",
+    "web": "food-and-bev-15.jpg",
+    "from": "1927x2695",
+    "to": "1927x2695",
+    "src_mb": 0.8,
+    "out_kb": 241
+  }
+]

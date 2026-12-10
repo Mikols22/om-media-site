@@ -214,6 +214,22 @@ export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> 
     metaTitle: "Food & Beverage Photography in Bucks County, PA | OM Media",
     metaDescription:
       "Food and beverage photography and video for restaurants, bars, hotels, and drinks brands across Bucks County, Philadelphia, and the surrounding region.",
+    // Opens on people and a drink rather than four plates in a row, then
+    // alternates protein / pasta / bar so the strip doesn't read as one shoot.
+    featured: [
+      "food-and-bev-02.jpg",
+      "food-and-bev-15.jpg",
+      "food-and-bev-01.jpg",
+      "food-and-bev-08.jpg",
+      "food-and-bev-05.jpg",
+      "food-and-bev-13.jpg",
+      "food-and-bev-10.jpg",
+      "food-and-bev-09.jpg",
+      "food-and-bev-11.jpg",
+      "food-and-bev-04.jpg",
+      "food-and-bev-14.jpg",
+      "food-and-bev-06.jpg",
+    ],
     video: {
       youTubeId: "_tZ3G3ru2mE",
       title:

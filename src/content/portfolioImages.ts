@@ -23,6 +23,8 @@ export const portfolioImages: Record<string, string[]> = {
   // B2-hosted (Galleries/hospitality/) — see HOSPITALITY_FILES below for the
   // file list and per-image alt text (portfolioImageAlts.hospitality).
   hospitality: [],
+  // B2-hosted (Galleries/food-and-bev/) — see FOOD_AND_BEV_FILES below for
+  // the file list and per-image alt text (portfolioImageAlts["food-and-bev"]).
   "food-and-bev": [],
   "golf-courses": [],
   headshots: Array.from(
@@ -89,6 +91,33 @@ const HOSPITALITY_FILES: { file: string; alt: string }[] = [
   { file: "mirival-resort-lexus.jpg", alt: "Resort entrance and arrival experience at Mirival Resort" },
 ];
 
+// Food & beverage. Shot for restaurant and hospitality clients; these are
+// the web-sized exports (3840px long edge) — the camera originals live in
+// public/images/portfolio/food-and-bev/_originals/, which is gitignored.
+// Five of the originals were 9504px wide, over Vercel's 8192px cap for
+// source images, so they would have failed to optimize in production.
+const FOOD_AND_BEV_FILES: { file: string; alt: string }[] = [
+  { file: "food-and-bev-01.jpg", alt: "Glazed salmon fillet with sesame seeds, bok choy, and steamed rice plated for a restaurant menu" },
+  { file: "food-and-bev-02.jpg", alt: "Overhead shot of guests raising drinks over a table of shared appetizers" },
+  { file: "food-and-bev-03.jpg", alt: "Pappardelle with bolognese ragu and fresh parsley" },
+  { file: "food-and-bev-04.jpg", alt: "Gnocchi in tomato sauce with braised meat and a rosemary sprig" },
+  { file: "food-and-bev-05.jpg", alt: "Bacon cheeseburger on a brioche bun with hand-cut fries and a pickle spear" },
+  { file: "food-and-bev-06.jpg", alt: "Steak with peppercorn cream sauce and a crispy onion garnish on a branded plate" },
+  { file: "food-and-bev-07.jpg", alt: "Breaded fillets in a creamy tomato sauce, plated and garnished with parsley" },
+  { file: "food-and-bev-08.jpg", alt: "Linguine with littleneck clams and shrimp in a white bowl" },
+  { file: "food-and-bev-09.jpg", alt: "Sushi rolls plated with pickled ginger, wasabi, and a carved vegetable garnish" },
+  { file: "food-and-bev-10.jpg", alt: "Roasted half chicken with grilled zucchini, squash, and asparagus in pan jus" },
+  { file: "food-and-bev-11.jpg", alt: "Meatballs in marinara served in an oval dish with grilled garlic bread" },
+  { file: "food-and-bev-12.jpg", alt: "Chicken in pan sauce with fresh sage, sauteed spinach, and fresh mozzarella" },
+  { file: "food-and-bev-13.jpg", alt: "Filet mignon with mushroom demi-glace, roasted baby potatoes, and spinach" },
+  { file: "food-and-bev-14.jpg", alt: "Frisee salad with shaved radish and cheese in a wide white bowl" },
+  { file: "food-and-bev-15.jpg", alt: "Frozen cocktail garnished with star anise, photographed for a bar menu" },
+];
+
+portfolioImages["food-and-bev"] = FOOD_AND_BEV_FILES.map(({ file }) =>
+  getAssetUrl(`Galleries/food-and-bev/${file}`, `/images/portfolio/food-and-bev/${file}`),
+);
+
 portfolioImages.hospitality = HOSPITALITY_FILES.map(({ file }) =>
   getAssetUrl(`Galleries/hospitality/${file}`, `/images/portfolio/hospitality/${file}`),
 );
@@ -99,4 +128,5 @@ portfolioImages.hospitality = HOSPITALITY_FILES.map(({ file }) =>
 // (or formatSlug) + index in src/components/IndustryPage.tsx.
 export const portfolioImageAlts: Record<string, string[]> = {
   hospitality: HOSPITALITY_FILES.map(({ alt }) => alt),
+  "food-and-bev": FOOD_AND_BEV_FILES.map(({ alt }) => alt),
 };
