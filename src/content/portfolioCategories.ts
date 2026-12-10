@@ -161,23 +161,23 @@ export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> 
   },
   "golf-courses": {
     intro:
-      "Course, clubhouse, and membership marketing for private clubs and resorts.",
+      "Course, clubhouse, and membership marketing for private clubs and resorts — the aerials that sell the golf, and the dining rooms, pro shops, and simulator bays that sell everything around it.",
     // Leads with the aerials that sell a course, then works in the clubhouse,
     // the amenities, and members actually using them — the things a
     // prospective member is deciding on alongside the golf.
     featured: [
       "lookaway-hole-18.jpg",
       "rehoboth-hole-19.jpg",
+      "doylestown-clubhouse.jpg",
       "fairmount-clubhouse.jpg",
       "lookaway-hole-12.jpg",
+      "doylestown-bar.jpg",
       "rehoboth-clubhouse.jpg",
       "lookaway-hole-17.jpg",
-      "rehoboth-pro-shop.jpg",
+      "doylestown-golf-simulator.jpg",
       "fairmount-patio-twilight.jpg",
-      "lookaway-hole-3a.jpg",
-      "rehoboth-putting-green.jpg",
-      "rehoboth-pickleball-courts.jpg",
-      "rehoboth-mens-lounge.jpg",
+      "rehoboth-pro-shop.jpg",
+      "doylestown-couple-drinks.jpg",
     ],
     metaTitle: "Golf Course Photography & Video | OM Media",
     metaDescription:
@@ -188,14 +188,16 @@ export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> 
         {
           paragraphs: [
             "Golf is as much about scenery as it is about sport. OM Media captures the beauty, the challenge, and the lifestyle that makes a club worth joining.",
-            "We work with private clubs and resort courses including Look Away Golf Club, Doylestown Country Club, and Rehoboth Beach Country Club.",
+            "We work with private clubs and resort courses including Look Away Golf Club, Doylestown Country Club, Fairmount Country Club, and Rehoboth Beach Country Club.",
           ],
         },
         {
           heading: "What We Produce",
           list: [
-            "Hole-by-hole drone flyovers",
-            "Clubhouse and amenity photography",
+            "Hole-by-hole drone flyovers and course aerials",
+            "Clubhouse, dining room, and pro shop photography",
+            "Indoor simulator and practice facility coverage",
+            "Racquet, pool, and pickleball amenity photography",
             "Lifestyle imagery of members and events",
             "Tournament coverage",
             "Membership and recruitment marketing videos",
@@ -205,6 +207,7 @@ export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> 
           heading: "Why It Matters",
           paragraphs: [
             "Professional imagery attracts new members, supports tournament promotion, and elevates how a club presents itself against the course down the road. Prospective members decide from photographs long before they schedule a tour.",
+            "And they are rarely deciding on the golf alone. A family weighs the dining room, the pro shop, the simulator bays in January, and whether the patio looks like somewhere they would spend a Friday evening. We shoot those the way we shoot the course, because they carry the same weight in the decision.",
           ],
         },
         {

@@ -120,7 +120,7 @@ portfolioImages["food-and-bev"] = FOOD_AND_BEV_FILES.map(({ file }) =>
   getAssetUrl(`Galleries/food-and-bev/${file}`, `/images/portfolio/food-and-bev/${file}`),
 );
 
-// Golf: three clubs, shot across course, clubhouse, and amenities. Ordered
+// Golf: four clubs, shot across course, clubhouse, and amenities. Ordered
 // club by club rather than by filename so the full gallery reads as three
 // bodies of work instead of an alphabetical shuffle. Web-sized exports
 // (3840px long edge); camera originals are in the gitignored _originals/.
@@ -146,6 +146,17 @@ const GOLF_FILES: { file: string; alt: string }[] = [
   { file: "rehoboth-mens-lounge.jpg", alt: "The men's lounge and bar at Rehoboth Beach Country Club" },
   { file: "rehoboth-pickleball-courts.jpg", alt: "Pickleball courts overlooking the water at Rehoboth Beach Country Club" },
   { file: "rehoboth-pickle-ball-area.jpg", alt: "Shaded seating beside the pickleball courts at Rehoboth Beach Country Club" },
+
+  // Doylestown Country Club — membership lifestyle: dining, bar, pro shop,
+  // and the indoor simulator bays
+  { file: "doylestown-clubhouse.jpg", alt: "The clubhouse at Doylestown Country Club seen across the course in autumn" },
+  { file: "doylestown-bar.jpg", alt: "The vaulted clubhouse bar at Doylestown Country Club overlooking the course" },
+  { file: "doylestown-couple-drinks.jpg", alt: "Members with drinks in Adirondack chairs overlooking the course at Doylestown Country Club" },
+  { file: "doylestown-couple-eating.jpg", alt: "A server presenting a dish to members dining at Doylestown Country Club" },
+  { file: "doylestown-couple-bar.jpg", alt: "Wine service for members at the bar at Doylestown Country Club" },
+  { file: "doylestown-golf-simulator.jpg", alt: "A member mid-swing in the indoor golf simulator bay at Doylestown Country Club" },
+  { file: "doylestown-couple-simulator.jpg", alt: "Members practicing together in the golf simulator at Doylestown Country Club" },
+  { file: "doylestown-couple-shopping.jpg", alt: "A member being shown apparel in the pro shop at Doylestown Country Club" },
 
   // Fairmount Country Club — clubhouse and outdoor amenities at twilight
   { file: "fairmount-clubhouse.jpg", alt: "The clubhouse at Fairmount Country Club lit at twilight" },
