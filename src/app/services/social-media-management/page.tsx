@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import PhoneFrame from "@/components/PhoneFrame";
+import ReelGrid from "@/components/ReelGrid";
 import ServiceCTA from "@/components/ServiceCTA";
 import ServiceFaq from "@/components/ServiceFaq";
 import ServiceGallery from "@/components/ServiceGallery";
@@ -8,18 +8,12 @@ import {
   contentDayPackages,
   contentDayProcess,
 } from "@/content/contentDayPackages";
+import { reels } from "@/content/reels";
 import { serviceGalleries } from "@/content/serviceGalleries";
 import { buildFaqSchema, type FaqItem } from "@/lib/faqSchema";
 import { buildBreadcrumbSchema } from "@/lib/breadcrumbSchema";
 import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
-import { getAssetUrl } from "@/lib/assets";
-
-const reelVideos = [
-  getAssetUrl(
-    "Services/social+media+management/social-media-management-reel.mp4",
-    "/videos/social-media-management-reel.mp4",
-  ),
-];
+import { buildVideoListSchema } from "@/lib/videoSchema";
 
 const PATH = "/services/social-media-management";
 const title =
@@ -37,6 +31,16 @@ export const metadata: Metadata = {
     type: "website",
   },
 };
+
+const reelSchema = buildVideoListSchema({
+  videos: reels.map((reel) => ({
+    id: reel.id,
+    title: reel.title,
+    categories: ["Reels", "Social Media"],
+  })),
+  path: PATH,
+  listName: "OM Media Social Reels",
+});
 
 const faqItems: FaqItem[] = [
   {
@@ -108,6 +112,10 @@ export default function SocialMediaManagementPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(reelSchema) }}
       />
 
       <script
@@ -208,30 +216,30 @@ export default function SocialMediaManagementPage() {
       <ServiceGallery images={serviceGalleries["social-media-management"]} />
 
       <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
-        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-16">
-          <div>
-            <p className="text-sm uppercase tracking-[0.2em] text-neutral-500">
-              Why It Works
+        <div className="mx-auto max-w-6xl">
+          <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-neutral-500">
+            Why It Works
+          </p>
+          <h2 className="mt-5 max-w-3xl text-3xl font-bold tracking-[-0.02em] text-white lg:text-5xl">
+            We shoot first
+          </h2>
+          <div className="mt-8 max-w-[56ch] space-y-6 text-lg leading-relaxed text-neutral-400">
+            <p>
+              Most social media management is scheduling. Someone takes what
+              you already have and spreads it across the week.
             </p>
-            <h2 className="mt-4 text-3xl font-bold tracking-tight text-white lg:text-4xl">
-              We shoot first
-            </h2>
-            <div className="mt-6 max-w-2xl space-y-6 text-neutral-400">
-              <p>
-                Most social media management is scheduling. Someone takes what
-                you already have and spreads it across the week.
-              </p>
-              <p>
-                We shoot first. Every package starts with a content shoot at
-                your site, your project, or your listing — real footage of
-                your actual work. That&apos;s what makes the difference
-                between a feed that looks like a business and a feed that
-                looks like a template.
-              </p>
-            </div>
+            <p>
+              We shoot first. Every package starts with a content shoot at your
+              site, your project, or your listing — real footage of your actual
+              work. That&apos;s the difference between a feed that looks like a
+              business and a feed that looks like a template.
+            </p>
+            <p>These are reels we produced for clients. Tap one to play it.</p>
           </div>
 
-          <PhoneFrame videos={reelVideos} />
+          <div className="mt-14">
+            <ReelGrid reels={reels} />
+          </div>
         </div>
       </div>
 
