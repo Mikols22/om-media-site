@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
 
 export default function ServiceHero({
@@ -5,18 +6,21 @@ export default function ServiceHero({
   title,
   intro,
   serviceAreas,
+  media,
 }: {
   eyebrow: string;
   title: string;
   intro: string;
   serviceAreas?: readonly string[];
+  /** Optional visual for the right column. Without it the hero is unchanged. */
+  media?: ReactNode;
 }) {
-  return (
-    <div className="px-6 py-20 lg:px-12 lg:py-28">
+  const content = (
+    <div>
       <p className="text-sm uppercase tracking-[0.2em] text-neutral-500">
         {eyebrow}
       </p>
-      <h1 className="mt-4 max-w-4xl text-5xl font-bold tracking-tighter text-white sm:text-6xl lg:text-7xl">
+      <h1 className="mt-4 max-w-4xl text-5xl font-bold tracking-tighter text-white sm:text-6xl lg:text-6xl xl:text-7xl">
         {title}
       </h1>
       <p className="mt-6 max-w-2xl text-lg text-neutral-400">{intro}</p>
@@ -33,6 +37,19 @@ export default function ServiceHero({
       >
         Get In Touch
       </Link>
+    </div>
+  );
+
+  if (!media) {
+    return <div className="px-6 py-20 lg:px-12 lg:py-28">{content}</div>;
+  }
+
+  return (
+    <div className="px-6 py-20 lg:px-12 lg:py-28">
+      <div className="grid items-center gap-14 lg:grid-cols-12 lg:gap-16">
+        <div className="lg:col-span-7">{content}</div>
+        <div className="lg:col-span-5">{media}</div>
+      </div>
     </div>
   );
 }

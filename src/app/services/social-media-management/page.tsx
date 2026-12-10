@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ContentCalendarScroll from "@/components/ContentCalendarScroll";
+import HeroReel from "@/components/HeroReel";
 import ReelGrid from "@/components/ReelGrid";
 import ServiceCTA from "@/components/ServiceCTA";
 import ServiceFaq from "@/components/ServiceFaq";
@@ -137,6 +138,7 @@ export default function SocialMediaManagementPage() {
         eyebrow="Social Media Management"
         title="Social Media Management in Bucks County"
         intro="Consistent, professional content for builders, realtors, and local businesses who want their brand to look as good online as their work does in person."
+        media={<HeroReel reel={reels[0]} />}
       />
 
       <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
@@ -209,11 +211,11 @@ export default function SocialMediaManagementPage() {
               work. That&apos;s the difference between a feed that looks like a
               business and a feed that looks like a template.
             </p>
-            <p>These are reels we produced for clients. Tap one to play it.</p>
+            <p>More reels we produced for clients. Tap one to play it.</p>
           </div>
 
           <div className="mt-14">
-            <ReelGrid reels={reels} />
+            <ReelGrid reels={reels.slice(1)} />
           </div>
         </div>
       </div>
