@@ -129,7 +129,12 @@ export type Project = {
    * of twilight exteriors reads as a mistake.
    */
   floorPlans?: ProjectImage[];
-  video?: ProjectVideo;
+  /**
+   * A project can have several films — a client testimonial and a project
+   * highlight are different pieces doing different jobs, and a commercial
+   * client usually wants both on the page.
+   */
+  videos?: ProjectVideo[];
   /** Pulls it to the front of /work regardless of date. */
   featured?: boolean;
 };

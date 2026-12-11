@@ -65,11 +65,21 @@ export const project: Project = {
   // HDPhotoHub flags both cuts highlight:true; the horizontal one is the
   // version that belongs on a web page. The vertical FPV cut is the same
   // film framed for social.
-  video: {
-    title: "2710 River Rd — the full film",
-    streamUid: "92f2985708f0f40a3615f56917a37798",
-    orientation: "landscape",
-  },
+  // Two films, one per shoot. The Cloudflare Stream cut came with the winter
+  // aerials via HDPhotoHub; the YouTube tour is the May shoot. Both are
+  // flagged highlight in their source.
+  videos: [
+    {
+      title: "2710 River Rd — a $10 million riverfront modern home",
+      youTubeId: "4SrbEDiaUoQ",
+      orientation: "landscape",
+    },
+    {
+      title: "2710 River Rd — winter aerials, the full film",
+      streamUid: "92f2985708f0f40a3615f56917a37798",
+      orientation: "landscape",
+    },
+  ],
 
   images: [
     // February — drone only, shot at dusk over the frozen river.
@@ -84,16 +94,26 @@ export const project: Project = {
     image("winter-2026", "09-winter-through-trees.jpg", "The lit house glimpsed through bare trees along the riverbank at last light"),
     image("winter-2026", "10-winter-valley-aerial.jpg", "High aerial of the Delaware curving through the snow-covered valley, the house a point of light on the far bank"),
 
-    // May — the full property: architecture, interiors and grounds.
-    image("spring-2026", "01-spring-twilight-elevation.jpg", "The long glass elevation at twilight in spring, every room lit, landscape lighting washing the planting beds below"),
-    image("spring-2026", "02-spring-cantilever-daylight.jpg", "The cantilevered upper floor projecting over the lawn in daylight, against a blue sky"),
-    image("spring-2026", "03-spring-river-aerial.jpg", "Golden-hour aerial of the house on its green riverbank, the Delaware running past below"),
-    image("spring-2026", "04-spring-living-room-river.jpg", "Open-plan living room with leather sectional, the far wall glazed end to end onto the river and trees"),
-    image("spring-2026", "05-spring-kitchen-island.jpg", "Walnut kitchen with a long island and counter seating, daylight from the windows behind"),
-    image("spring-2026", "06-spring-living-fireplace.jpg", "Living room looking toward the linear fireplace and built-in walnut media wall"),
-    image("spring-2026", "07-spring-primary-bedroom.jpg", "Primary bedroom with a full wall of glass onto the river, artwork on the facing wall"),
-    image("spring-2026", "08-spring-pool.jpg", "The pool in its stone surround with the pool house behind, framed by mature trees"),
-    image("spring-2026", "09-spring-river-deck.jpg", "The river deck with red umbrellas and seating, the house on the bank above"),
-    image("spring-2026", "10-spring-glass-corner-dusk.jpg", "The glazed corner of the house at dusk, lit from inside, planting in the foreground"),
+    // May — the full property, selected by Oscar from the 89-frame contact sheet.
+    image("spring-2026", "01-spring-twilight-elevation.jpg", "The long glass elevation at twilight, every room lit, landscape lighting washing the planting beds, a bank of violet cloud overhead"),
+    image("spring-2026", "02-spring-meadow-sunset.jpg", "The house low on its bank at sunset, seen across the green meadow and framed by mature trees"),
+    image("spring-2026", "03-spring-aerial-golden-hour.jpg", "Golden-hour aerial close over the house, interior lights on, backlit woods falling away to the river"),
+    image("spring-2026", "04-spring-river-sunset.jpg", "The lit house on the far bank at sunset, the sun flaring through the treeline and the Delaware still below"),
+    image("spring-2026", "05-spring-valley-aerial.jpg", "High aerial of the Delaware curving through the wooded valley with the sun on the horizon"),
+    image("spring-2026", "06-spring-entry-hall.jpg", "Entry hall with a board-formed concrete wall and weathered timber, a white planter of pink anthurium, glass balustrade to the stair beyond"),
+    image("spring-2026", "07-spring-living-room-river.jpg", "Open living and dining room, leather sectional on a patterned rug, the far wall glazed end to end onto the trees"),
+    image("spring-2026", "08-spring-living-fireplace.jpg", "Living room looking to the linear fireplace and built-in walnut media wall, skylights above"),
+    image("spring-2026", "09-spring-kitchen-island.jpg", "Kitchen with a long island and leather counter stools, dark tiled splashback and built-in wall ovens"),
+    image("spring-2026", "10-spring-kitchen-range.jpg", "Kitchen from the other end, walnut cabinetry and extraction hood above the range against dark tile"),
+    image("spring-2026", "11-spring-stair.jpg", "Open-tread timber stair on a steel stringer against board-formed concrete, a low credenza and the river through the glass"),
+    image("spring-2026", "12-spring-gym.jpg", "Home gym with cardio and weight equipment, glazed on two sides into the woods"),
+    image("spring-2026", "13-spring-bedroom-river.jpg", "Bedroom with a wall of glass to the river, bold text artwork above the bed"),
+    image("spring-2026", "14-spring-roof-terrace.jpg", "Roof terrace at dusk, glazed stair enclosure and treetops under a pink sky"),
+    image("spring-2026", "15-spring-elevation-daylight.jpg", "The full length of the house from the lawn in daylight, cantilevered over its lower level"),
+    image("spring-2026", "16-spring-river-deck.jpg", "The river deck with a red umbrella and seating, the Delaware running wide beyond"),
+    image("spring-2026", "17-spring-meadow-dusk.jpg", "The house at dusk across the meadow, seen between the trunks of old trees"),
+    image("spring-2026", "18-spring-dusk-three-quarter.jpg", "Three-quarter view at dusk, the house glowing above the curve of the drive and its planting beds"),
+    image("spring-2026", "19-spring-approach-dusk.jpg", "The approach at dusk, drive sweeping past the lit house through the trees"),
+    image("spring-2026", "20-spring-lilac-dusk.jpg", "The house at dusk beyond lilac in bloom, the last colour going out of the sky"),
   ],
 };

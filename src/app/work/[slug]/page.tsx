@@ -91,23 +91,26 @@ export default async function ProjectPage({
   // YouTube gets the full helper (it knows the thumbnail and watch URLs).
   // A Cloudflare Stream film has no public watch page, so it is described by
   // its embed instead of pretending to a URL that does not exist.
-  const videoSchema = !project.video
-    ? undefined
-    : project.video.youTubeId
+  // YouTube gets the full helper (it knows the thumbnail and watch URLs).
+  // A Cloudflare Stream film has no public watch page, so it is described by
+  // its embed instead of pretending to a URL that does not exist.
+  const videoSchemas = (project.videos ?? []).map((video) =>
+    video.youTubeId
       ? buildVideoSchema({
-          youTubeId: project.video.youTubeId,
-          title: project.video.title,
+          youTubeId: video.youTubeId,
+          title: video.title,
           description: project.description,
         })
       : {
           "@context": "https://schema.org",
           "@type": "VideoObject",
-          name: project.video.title,
+          name: video.title,
           description: project.description,
-          embedUrl: `https://iframe.videodelivery.net/${project.video.streamUid}`,
+          embedUrl: `https://iframe.videodelivery.net/${video.streamUid}`,
           ...(date ? { uploadDate: date } : {}),
           ...(project.images[0] ? { thumbnailUrl: absolute(project.images[0].src) } : {}),
-        };
+        },
+  );
 
   const industryLinks = project.industries
     .map((industrySlug) => {
@@ -118,7 +121,7 @@ export default async function ProjectPage({
 
   return (
     <main className="min-h-screen bg-black pt-24 lg:pt-[120px]">
-      {[breadcrumbSchema, gallerySchema, videoSchema]
+      {[breadcrumbSchema, gallerySchema, ...videoSchemas]
         .filter(Boolean)
         .map((schema, index) => (
           <script
@@ -256,13 +259,22 @@ export default async function ProjectPage({
         </section>
       )}
 
-      {project.video && (
+      {project.videos && project.videos.length > 0 && (
         <section className="mt-20 border-t border-white/10 px-6 py-20 lg:mt-28 lg:px-12 lg:py-28">
           <h2 className="text-3xl font-bold tracking-tight text-white lg:text-4xl">
-            On Film
+            {project.videos.length > 1 ? "Films" : "On Film"}
           </h2>
-          <div className="mt-8 max-w-4xl">
-            <ProjectVideoEmbed video={project.video} />
+          <div
+            className={`mt-8 grid gap-10 ${
+              project.videos.length > 1 ? "lg:grid-cols-2" : "max-w-4xl"
+            }`}
+          >
+            {project.videos.map((video) => (
+              <div key={video.youTubeId ?? video.streamUid}>
+                <ProjectVideoEmbed video={video} />
+                <p className="mt-3 text-sm text-neutral-400">{video.title}</p>
+              </div>
+            ))}
           </div>
         </section>
       )}

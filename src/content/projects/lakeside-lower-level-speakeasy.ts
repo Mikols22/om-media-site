@@ -43,10 +43,17 @@ export const project: Project = {
       alt: "Paneled walls and warm wood tones in the speakeasy-inspired lower level",
     },
   ],
-  video: {
-    youTubeId: "1DIrcJxS430",
-    title:
-      "Homeowners Share Their Lower Level Remodel Experience | Lakeside Custom Homes",
-  },
+  videos: [
+    {
+      title: "Luxury lower level remodel — wine room, music room and more",
+      youTubeId: "E_bpmg51j4A",
+      orientation: "landscape",
+    },
+    {
+      title: "Homeowners share their lower level remodel experience",
+      youTubeId: "1DIrcJxS430",
+      orientation: "landscape",
+    },
+  ],
   featured: true,
 };

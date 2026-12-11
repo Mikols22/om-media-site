@@ -1,6 +1,8 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
+import { youTubeThumbnail } from "@/content/videoLibrary";
 import type { ProjectVideo } from "@/content/projects/types";
 
 /**
@@ -16,6 +18,14 @@ export default function ProjectVideoEmbed({ video }: { video: ProjectVideo }) {
   const src = video.streamUid
     ? `https://iframe.videodelivery.net/${video.streamUid}?autoplay=true`
     : `https://www.youtube-nocookie.com/embed/${video.youTubeId}?autoplay=1&rel=0`;
+
+  // Without a poster this is a black rectangle with a small play button, which
+  // reads as a broken section rather than a film. Both hosts publish a still.
+  const poster = video.streamUid
+    ? `https://videodelivery.net/${video.streamUid}/thumbnails/thumbnail.jpg?time=3s&width=1280`
+    : video.youTubeId
+      ? youTubeThumbnail(video.youTubeId)
+      : null;
 
   if (!video.streamUid && !video.youTubeId) return null;
 
@@ -36,10 +46,20 @@ export default function ProjectVideoEmbed({ video }: { video: ProjectVideo }) {
           aria-label={`Play: ${video.title}`}
           className="group absolute inset-0 flex h-full w-full items-center justify-center"
         >
-          <span className="flex h-16 w-16 items-center justify-center rounded-full border border-white/40 transition-colors duration-300 group-hover:border-white group-hover:bg-white/10">
+          {poster && (
+            <Image
+              src={poster}
+              alt=""
+              fill
+              sizes="(max-width: 1024px) 100vw, 60vw"
+              className="object-cover opacity-80 transition-opacity duration-500 group-hover:opacity-100"
+              unoptimized
+            />
+          )}
+          <span className="relative flex h-16 w-16 items-center justify-center rounded-full border border-white/60 bg-black/30 backdrop-blur-sm transition-colors duration-300 group-hover:border-white group-hover:bg-black/50">
             <span className="ml-1 border-y-[10px] border-l-[16px] border-y-transparent border-l-white" />
           </span>
-          <span className="absolute bottom-6 left-6 right-6 text-left text-sm uppercase tracking-[0.2em] text-neutral-400">
+          <span className="absolute bottom-6 left-6 right-6 text-left text-sm uppercase tracking-[0.2em] text-white drop-shadow">
             {video.title}
           </span>
         </button>
