@@ -14,7 +14,7 @@ type NavLink = {
 };
 
 const navLinks: NavLink[] = [
-  { href: "/work", label: "Industries" },
+  { href: "/work", label: "Work" },
   {
     href: "/services",
     label: "Services",

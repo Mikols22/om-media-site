@@ -8,11 +8,13 @@ import {
   industryItems,
 } from "@/content/industries";
 import { portfolioImages } from "@/content/portfolioImages";
+import { projects } from "@/content/projects";
+import { displayLocation } from "@/content/projects/types";
 import { OG_IMAGE } from "@/lib/ogImage";
 
-const title = "Portfolio | OM Media";
+const title = "Our Work | OM Media";
 const description =
-  "Browse OM Media's portfolio by industry — real estate, interior design, architecture, commercial, hospitality, golf courses, food & beverage, lifestyle, and headshots.";
+  "Projects by OM Media — real estate, hospitality, golf, interior design and commercial photography and video across Bucks County, Philadelphia and beyond.";
 
 export const metadata: Metadata = {
   title,
@@ -85,6 +87,39 @@ function CategoryCard({
   );
 }
 
+function ProjectCard({ project }: { project: (typeof projects)[number] }) {
+  const cover = project.images[0];
+  return (
+    <Link
+      href={`/work/${project.slug}`}
+      className="group block overflow-hidden rounded-sm bg-neutral-950"
+    >
+      <div className="relative aspect-[3/2] w-full overflow-hidden">
+        {cover && (
+          <Image
+            src={cover.src}
+            alt={cover.alt}
+            fill
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+            className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+          />
+        )}
+      </div>
+      <div className="p-6">
+        <p className="text-xs uppercase tracking-[0.2em] text-neutral-500">
+          {displayLocation(project)}
+        </p>
+        <h3 className="mt-3 text-xl font-bold leading-snug tracking-tight text-white">
+          {project.title}
+        </h3>
+        <p className="mt-3 line-clamp-2 text-sm leading-relaxed text-neutral-400">
+          {project.description}
+        </p>
+      </div>
+    </Link>
+  );
+}
+
 export default function WorkPage() {
   return (
     <main className="min-h-screen bg-black pt-24 lg:pt-[120px]">
@@ -96,11 +131,26 @@ export default function WorkPage() {
           Our Work
         </h1>
         <p className="mt-6 max-w-xl text-lg text-neutral-400">
-          Browse our portfolio by industry.
+          Projects shot for builders, designers, clubs and agents — and the
+          galleries they belong to.
         </p>
       </div>
 
-      <div className="grid grid-cols-1 gap-4 px-6 pb-20 sm:grid-cols-2 lg:grid-cols-3 lg:px-12 lg:pb-28">
+      {projects.length > 0 && (
+        <div className="grid grid-cols-1 gap-4 px-6 pb-20 sm:grid-cols-2 lg:grid-cols-3 lg:px-12 lg:pb-28">
+          {projects.map((project) => (
+            <ProjectCard key={project.slug} project={project} />
+          ))}
+        </div>
+      )}
+
+      <div className="border-t border-white/10 px-6 pt-20 lg:px-12 lg:pt-28">
+        <h2 className="text-3xl font-bold tracking-tight text-white lg:text-4xl">
+          Browse by Industry
+        </h2>
+      </div>
+
+      <div className="grid grid-cols-1 gap-4 px-6 py-10 pb-20 sm:grid-cols-2 lg:grid-cols-3 lg:px-12 lg:pb-28">
         {categories.map((category) => (
           <CategoryCard
             key={category.slug}

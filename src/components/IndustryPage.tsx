@@ -11,6 +11,8 @@ import {
 import { portfolioImageAlts, portfolioImages } from "@/content/portfolioImages";
 import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
 import { buildBreadcrumbSchema } from "@/lib/breadcrumbSchema";
+import { projectsInIndustry } from "@/content/projects";
+import { displayLocation } from "@/content/projects/types";
 import { SITE_URL } from "@/lib/site";
 import { buildVideoSchema } from "@/lib/videoSchema";
 import { OG_IMAGE } from "@/lib/ogImage";
@@ -129,6 +131,9 @@ export default function IndustryPage({ slug }: { slug: string }) {
   const videoSchema = video && buildVideoSchema(video);
 
   const href = categoryHref(slug);
+  // A project can belong to several industries, so each category page lists
+  // the ones tagged into it rather than owning them exclusively.
+  const relatedProjects = projectsInIndustry(slug);
   const label = page?.heading ?? eyebrow ?? formatSlug(slug);
 
   // Every category page sat on Organization alone — no trail back to /work and
@@ -238,6 +243,31 @@ export default function IndustryPage({ slug }: { slug: string }) {
             featuredIndices={featuredIndices}
           />
         </div>
+      )}
+
+      {relatedProjects.length > 0 && (
+        <section className="mt-20 border-t border-white/10 px-6 py-20 lg:mt-28 lg:px-12 lg:py-28">
+          <h2 className="text-3xl font-bold tracking-tight text-white lg:text-4xl">
+            Projects
+          </h2>
+          <ul className="mt-8 grid grid-cols-1 gap-x-10 gap-y-6 sm:grid-cols-2 lg:grid-cols-3">
+            {relatedProjects.map((related) => (
+              <li key={related.slug}>
+                <Link
+                  href={`/work/${related.slug}`}
+                  className="group block text-neutral-400 transition-colors hover:text-white"
+                >
+                  <span className="block text-xs uppercase tracking-[0.2em] text-neutral-600">
+                    {displayLocation(related)}
+                  </span>
+                  <span className="mt-2 block text-lg font-bold leading-snug tracking-tight text-white">
+                    {related.title}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
       )}
 
       {video && (
