@@ -6,6 +6,7 @@ import SmoothScroll from "@/components/SmoothScroll";
 import { buildOrganizationSchema } from "@/lib/organizationSchema";
 import { SITE_URL } from "@/lib/site";
 import "./globals.css";
+import { OG_IMAGE } from "@/lib/ogImage";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -30,6 +31,7 @@ export const metadata: Metadata = {
     siteName: "OM Media",
     locale: "en_US",
     type: "website",
+    images: [OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import BookingFlow from "@/components/BookingFlow";
+import { OG_IMAGE } from "@/lib/ogImage";
 
 const title = "Book a Shoot | OM Media";
 const description =
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: "/book" },
-  openGraph: { title, description, type: "website" },
+  openGraph: { title, description, type: "website", images: [OG_IMAGE] },
 };
 
 export default function BookShootPage() {

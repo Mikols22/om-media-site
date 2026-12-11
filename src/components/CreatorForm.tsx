@@ -85,7 +85,18 @@ function MagneticButton({
   );
 }
 
-export default function CreatorForm() {
+/**
+ * Rendered both as a section of the homepage and as the whole of /creators.
+ * On the homepage its heading must be an h2 under the page's own h1; on
+ * /creators it is the page's only heading and has to be the h1, or that route
+ * ships with none at all.
+ */
+export default function CreatorForm({
+  headingLevel = "h2",
+}: {
+  headingLevel?: "h1" | "h2";
+} = {}) {
+  const Heading = headingLevel;
   const [formData, setFormData] = useState<FormData>({
     name: "",
     email: "",
@@ -155,9 +166,9 @@ export default function CreatorForm() {
           <p className="text-sm uppercase tracking-[0.2em] text-neutral-500">
             Join the Team
           </p>
-          <h2 className="mt-4 text-4xl font-bold tracking-tighter text-white lg:text-5xl xl:text-6xl">
+          <Heading className="mt-4 text-4xl font-bold tracking-tighter text-white lg:text-5xl xl:text-6xl">
             Become a Creator
-          </h2>
+          </Heading>
           <p className="mt-4 max-w-lg text-base leading-relaxed text-neutral-400 lg:text-lg">
             Apply to join OM Media&apos;s network of elite videographers, editors,
             and creative professionals.

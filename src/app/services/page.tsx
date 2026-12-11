@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { serviceLines } from "@/content/services";
+import { OG_IMAGE } from "@/lib/ogImage";
 
 const title = "Services | OM Media";
 const description =
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
     title,
     description,
     type: "website",
+    images: [OG_IMAGE],
   },
 };
 

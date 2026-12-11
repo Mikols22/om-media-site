@@ -5,6 +5,7 @@ import ServiceGallery from "@/components/ServiceGallery";
 import { buildBreadcrumbSchema } from "@/lib/breadcrumbSchema";
 import { buildFaqSchema, type FaqItem } from "@/lib/faqSchema";
 import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
+import { OG_IMAGE } from "@/lib/ogImage";
 
 const PATH = "/studio";
 const title =
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: PATH },
-  openGraph: { title, description, type: "website" },
+  openGraph: { title, description, type: "website", images: [OG_IMAGE] },
 };
 
 const headshot = (n: number) =>

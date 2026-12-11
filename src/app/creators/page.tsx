@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import CreatorForm from "@/components/CreatorForm";
+import { OG_IMAGE } from "@/lib/ogImage";
 
 const title = "Become a Creator | OM Media";
 const description =
@@ -13,13 +14,14 @@ export const metadata: Metadata = {
     title,
     description,
     type: "website",
+    images: [OG_IMAGE],
   },
 };
 
 export default function CreatorsPage() {
   return (
     <main className="min-h-screen bg-black pt-20 lg:pt-[100px]">
-      <CreatorForm />
+      <CreatorForm headingLevel="h1" />
     </main>
   );
 }

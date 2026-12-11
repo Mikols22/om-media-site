@@ -5,6 +5,7 @@ import { blogPosts } from "@/content/blog";
 import { formatPostDate, readingMinutes } from "@/content/blog/types";
 import { buildBreadcrumbSchema } from "@/lib/breadcrumbSchema";
 import { SITE_URL } from "@/lib/site";
+import { OG_IMAGE } from "@/lib/ogImage";
 
 const title = "Journal | OM Media";
 const description =
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: "/blog" },
-  openGraph: { title, description, type: "website" },
+  openGraph: { title, description, type: "website", images: [OG_IMAGE] },
 };
 
 const blogSchema = {

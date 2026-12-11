@@ -8,6 +8,7 @@ import {
   industryItems,
 } from "@/content/industries";
 import { portfolioImages } from "@/content/portfolioImages";
+import { OG_IMAGE } from "@/lib/ogImage";
 
 const title = "Portfolio | OM Media";
 const description =
@@ -21,6 +22,7 @@ export const metadata: Metadata = {
     title,
     description,
     type: "website",
+    images: [OG_IMAGE],
   },
 };
 

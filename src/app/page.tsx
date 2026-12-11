@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import HomeContent from "@/components/HomeContent";
+import { OG_IMAGE } from "@/lib/ogImage";
 
 const title =
   "OM Media | Real Estate, Hospitality & Brand Photography and Video";
@@ -10,7 +11,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: "/" },
-  openGraph: { title, description, type: "website" },
+  openGraph: { title, description, type: "website", images: [OG_IMAGE] },
 };
 
 export default function Home() {

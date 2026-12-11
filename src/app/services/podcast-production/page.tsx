@@ -7,6 +7,7 @@ import { videoLibrary } from "@/content/videoLibrary";
 import { buildBreadcrumbSchema } from "@/lib/breadcrumbSchema";
 import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
 import { buildVideoListSchema } from "@/lib/videoSchema";
+import { OG_IMAGE } from "@/lib/ogImage";
 
 const PATH = "/services/podcast-production";
 
@@ -27,6 +28,7 @@ export const metadata: Metadata = {
     title,
     description,
     type: "website",
+    images: [OG_IMAGE],
   },
 };
 

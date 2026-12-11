@@ -6,6 +6,7 @@ import { serviceGalleries } from "@/content/serviceGalleries";
 import { LOCAL_SERVICE_AREAS } from "@/content/localSeo";
 import { buildBreadcrumbSchema } from "@/lib/breadcrumbSchema";
 import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
+import { OG_IMAGE } from "@/lib/ogImage";
 
 const PATH = "/services/branding-shoots";
 const title =
@@ -21,6 +22,7 @@ export const metadata: Metadata = {
     title,
     description,
     type: "website",
+    images: [OG_IMAGE],
   },
 };
 

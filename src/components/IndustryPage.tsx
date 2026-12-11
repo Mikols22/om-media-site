@@ -10,7 +10,10 @@ import {
 } from "@/content/portfolioCategories";
 import { portfolioImageAlts, portfolioImages } from "@/content/portfolioImages";
 import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
+import { buildBreadcrumbSchema } from "@/lib/breadcrumbSchema";
+import { SITE_URL } from "@/lib/site";
 import { buildVideoSchema } from "@/lib/videoSchema";
+import { OG_IMAGE } from "@/lib/ogImage";
 
 // Shared template for every industry/portfolio category — /portfolio/[slug]
 // for most, /hospitality and /golf for the two with landing URLs. All content
@@ -54,6 +57,7 @@ export function industryMetadata(slug: string): Metadata {
       title,
       description,
       type: "website",
+      images: [OG_IMAGE],
     },
   };
 }
@@ -108,6 +112,14 @@ function Section({ section }: { section: IndustrySection }) {
 
 export default function IndustryPage({ slug }: { slug: string }) {
   const images = portfolioImages[slug] ?? [];
+  // Per-image alt where we have it, else the category's base string — the same
+  // value PortfolioGallery renders, reused as ImageObject captions.
+  const galleryAlts: string[] =
+    portfolioImageAlts[slug] ??
+    images.map(
+      (_, index) =>
+        `${ALT_TEXT_OVERRIDES[slug] ?? formatSlug(slug)} ${index + 1}`,
+    );
   const content = portfolioCategoryContent[slug];
   const page = content?.page;
   const featuredIndices = resolveFeatured(slug, images, content?.featured);
@@ -115,6 +127,34 @@ export default function IndustryPage({ slug }: { slug: string }) {
 
   const video = content?.video;
   const videoSchema = video && buildVideoSchema(video);
+
+  const href = categoryHref(slug);
+  const label = page?.heading ?? eyebrow ?? formatSlug(slug);
+
+  // Every category page sat on Organization alone — no trail back to /work and
+  // nothing describing the gallery itself. Both are cheap and both are things
+  // search engines and AI crawlers read to work out what a page *is*.
+  const breadcrumbSchema = buildBreadcrumbSchema([
+    { name: "Work", path: "/work" },
+    { name: label, path: href },
+  ]);
+
+  const gallerySchema =
+    images.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "ImageGallery",
+          name: label,
+          description: content?.metaDescription ?? content?.intro,
+          url: `${SITE_URL}${href}`,
+          numberOfItems: images.length,
+          associatedMedia: images.slice(0, 25).map((src, index) => ({
+            "@type": "ImageObject",
+            contentUrl: src.startsWith("http") ? src : `${SITE_URL}${src}`,
+            caption: galleryAlts[index],
+          })),
+        }
+      : null;
 
   const schema =
     page &&
@@ -138,6 +178,18 @@ export default function IndustryPage({ slug }: { slug: string }) {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+      )}
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+
+      {gallerySchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(gallerySchema) }}
         />
       )}
 
