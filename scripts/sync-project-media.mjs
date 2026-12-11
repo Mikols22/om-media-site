@@ -1,0 +1,139 @@
+#!/usr/bin/env node
+/**
+ * Pull the chosen images for a project from HDPhotoHub and the CRM, normalise
+ * them, and upload to Backblaze B2 — without anything landing in Oscar's
+ * folders. Working files go to a temp dir and are removed on exit.
+ *
+ *   node scripts/sync-project-media.mjs 2710-river-rd-new-hope
+ *   node scripts/sync-project-media.mjs 2710-river-rd-new-hope --dry-run
+ *
+ * Credentials come from ~/.om-media/ and never from the repo:
+ *   hdphotohub.token   API token (GUID)
+ *   b2.key             keyID on line 1, applicationKey on line 2
+ *
+ * Image numbers in the manifest are the contact-sheet numbers, so the
+ * filtering and ordering here MUST match the scripts that built those sheets
+ * or the wrong photographs get published.
+ */
+import { readFileSync, writeFileSync, mkdtempSync, rmSync, readdirSync } from "node:fs";
+import { homedir, tmpdir } from "node:os";
+import { join } from "node:path";
+import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
+
+const LONG_EDGE = 2048; // matches the CRM's own delivery derivative
+const slug = process.argv[2];
+const dryRun = process.argv.includes("--dry-run");
+if (!slug) { console.error("Usage: node scripts/sync-project-media.mjs <slug> [--dry-run]"); process.exit(1); }
+
+const expand = (p) => p.replace(/^~/, homedir());
+const secret = (f) => readFileSync(join(homedir(), ".om-media", f), "utf8").trim();
+const manifest = JSON.parse(readFileSync(`.hdphotohub/manifests/${slug}.json`, "utf8"));
+const tmp = mkdtempSync(join(tmpdir(), "om-sync-"));
+process.on("exit", () => rmSync(tmp, { recursive: true, force: true }));
+
+/* ---------- sources ---------- */
+
+async function hdphotohubImages(siteId) {
+  const res = await fetch("https://api.hd.pics/auth/authtoken", {
+    method: "POST", headers: { "hd-token": secret("hdphotohub.token"), Accept: "application/json" },
+  });
+  if (!res.ok) throw new Error(`HDPhotoHub auth failed: HTTP ${res.status}`);
+  const { accessToken } = await res.json();
+  const detail = await fetch(`https://api.hd.pics/sites/${siteId}?expand=media`, {
+    headers: { Authorization: `Bearer ${accessToken}`, Accept: "application/json" },
+  });
+  if (!detail.ok) throw new Error(`HDPhotoHub site ${siteId}: HTTP ${detail.status}`);
+  const site = (await detail.json()).data ?? {};
+  // Same filter and sort as hdphotohub-fetch.mjs, which numbered the sheet.
+  return (site.media ?? [])
+    .filter((m) => m.type === "photo" && m.status === "visible" && m.use === "sitemedia")
+    .sort((a, b) => (a.order ?? 0) - (b.order ?? 0))
+    .map((m) => {
+      const sized = [...(m.images ?? [])].filter((i) => i.width).sort((a, b) => a.width - b.width);
+      const best = sized.find((i) => i.width >= LONG_EDGE) ?? sized[sized.length - 1];
+      return { url: best?.url, label: m.name };
+    });
+}
+
+function crmImages(exportPath) {
+  const project = JSON.parse(readFileSync(expand(exportPath), "utf8"));
+  // Same filter and sort as website-contact-sheet.mjs, which numbered that sheet.
+  return (project.media ?? [])
+    .filter((m) => (m.fileType ?? "").startsWith("image"))
+    .map((m) => ({ url: m.publicUrl, label: m.filename }));
+}
+
+/* ---------- B2 ---------- */
+
+async function b2Authorize() {
+  const [keyId, appKey] = secret("b2.key").split(/\r?\n/);
+  const basic = Buffer.from(`${keyId}:${appKey}`).toString("base64");
+  const res = await fetch("https://api.backblazeb2.com/b2api/v3/b2_authorize_account", {
+    headers: { Authorization: `Basic ${basic}` },
+  });
+  if (!res.ok) throw new Error(`B2 auth failed: HTTP ${res.status} — check ~/.om-media/b2.key`);
+  const body = await res.json();
+  const apiUrl = body.apiInfo?.storageApi?.apiUrl ?? body.apiUrl;
+  const bucketId = body.apiInfo?.storageApi?.bucketId ?? body.allowed?.bucketId;
+  if (!bucketId) throw new Error("B2 key is not scoped to a single bucket — recreate it for om-media-site-assets only.");
+  return { token: body.authorizationToken, apiUrl, bucketId };
+}
+
+async function b2Upload(auth, fileName, bytes) {
+  const u = await fetch(`${auth.apiUrl}/b2api/v3/b2_get_upload_url`, {
+    method: "POST", headers: { Authorization: auth.token, "Content-Type": "application/json" },
+    body: JSON.stringify({ bucketId: auth.bucketId }),
+  });
+  if (!u.ok) throw new Error(`b2_get_upload_url: HTTP ${u.status}`);
+  const { uploadUrl, authorizationToken } = await u.json();
+  const res = await fetch(uploadUrl, {
+    method: "POST",
+    headers: {
+      Authorization: authorizationToken,
+      "X-Bz-File-Name": encodeURIComponent(fileName),
+      "Content-Type": "image/jpeg",
+      "Content-Length": String(bytes.length),
+      "X-Bz-Content-Sha1": createHash("sha1").update(bytes).digest("hex"),
+    },
+    body: bytes,
+  });
+  if (!res.ok) throw new Error(`b2_upload_file ${fileName}: HTTP ${res.status} ${await res.text()}`);
+}
+
+/* ---------- run ---------- */
+
+const auth = dryRun ? null : await b2Authorize();
+if (!dryRun) console.log(`B2 authorised (bucket ${auth.bucketId}).\n`);
+
+const result = [];
+for (const shoot of manifest.shoots) {
+  const pool = shoot.source.system === "hdphotohub"
+    ? await hdphotohubImages(shoot.source.siteId)
+    : crmImages(shoot.source.exportPath);
+  console.log(`${shoot.label} (${shoot.date}) — ${pool.length} available, ${shoot.select.length} selected`);
+
+  for (const [index, pick] of shoot.select.entries()) {
+    const item = pool[pick.n - 1];
+    if (!item?.url) { console.log(`  #${pick.n} MISSING in source — skipped`); continue; }
+    const file = `${String(index + 1).padStart(2, "0")}-${pick.name}.jpg`;
+    const dest = `${manifest.b2Prefix}/${shoot.id}/${file}`;
+
+    if (dryRun) { console.log(`  #${pick.n} ${item.label} -> ${dest}`); result.push({ shootId: shoot.id, dest, label: item.label }); continue; }
+
+    const res = await fetch(item.url);
+    if (!res.ok) { console.log(`  #${pick.n} download HTTP ${res.status} — skipped`); continue; }
+    const raw = join(tmp, `raw-${file}`);
+    writeFileSync(raw, Buffer.from(await res.arrayBuffer()));
+    // One consistent size for the galleries, whichever source it came from.
+    execFileSync("sips", ["-Z", String(LONG_EDGE), "-s", "format", "jpeg", "-s", "formatOptions", "82", raw, "--out", join(tmp, file)], { stdio: "ignore" });
+    const bytes = readFileSync(join(tmp, file));
+    await b2Upload(auth, dest, bytes);
+    console.log(`  #${pick.n} ${item.label} -> ${dest}  (${(bytes.length / 1024).toFixed(0)} KB)`);
+    result.push({ shootId: shoot.id, dest, label: item.label });
+  }
+  console.log();
+}
+
+writeFileSync(`.hdphotohub/manifests/${slug}.result.json`, JSON.stringify(result, null, 2));
+console.log(`${result.length} images ${dryRun ? "would be uploaded" : "uploaded"}. Wrote .hdphotohub/manifests/${slug}.result.json`);

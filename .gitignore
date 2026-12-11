@@ -53,3 +53,7 @@ _build-verify.tgz
 # files next to them are what ships; these are 10-40MB camera exports and
 # have no business in the repo or a Vercel deploy.
 **/_originals/
+
+# HDPhotoHub API responses pulled for the gallery pipeline. These carry
+# client names, emails and phone numbers and must never be committed.
+.hdphotohub/
