@@ -21,7 +21,6 @@ import { project as p261S22ndStPhiladelphia } from "@/content/projects/261-s-22n
 import { project as p269GlenmoorRdGladwyne } from "@/content/projects/269-glenmoor-rd-gladwyne";
 import { project as p417CollegeAveHaverford } from "@/content/projects/417-college-ave-haverford";
 import { project as p42HarbourtonWoodsvilleRdPennington } from "@/content/projects/42-harbourton-woodsville-rd-pennington";
-import { project as p44BancroftMillsWilmington } from "@/content/projects/44-bancroft-mills-wilmington";
 import { project as p44854thAveAvalon } from "@/content/projects/4485-4th-ave-avalon";
 import { project as p480WhiteOakRdBlueBell } from "@/content/projects/480-white-oak-rd-blue-bell";
 import { project as p5220LoveringDrDoylestown } from "@/content/projects/5220-lovering-dr-doylestown";
@@ -47,6 +46,7 @@ import { project as homeCinemaAvMedford } from "@/content/projects/home-cinema-a
 import { project as houseDoylestownThisal } from "@/content/projects/house-doylestown-thisal";
 import { project as kitchenAndBathsDoylestownRidings } from "@/content/projects/kitchen-and-baths-doylestown-ridings";
 import { project as kitchenRenovationWarrington } from "@/content/projects/kitchen-renovation-warrington";
+import { project as millLoftWilmington } from "@/content/projects/mill-loft-wilmington";
 import { project as modernHouseDoylestownArchitecture } from "@/content/projects/modern-house-doylestown-architecture";
 import { project as oakKitchenChaddsFord } from "@/content/projects/oak-kitchen-chadds-ford";
 import { project as shingleHouseMoorestownCvl } from "@/content/projects/shingle-house-moorestown-cvl";
@@ -84,7 +84,6 @@ export const projects: Project[] = [
   p269GlenmoorRdGladwyne,
   p417CollegeAveHaverford,
   p42HarbourtonWoodsvilleRdPennington,
-  p44BancroftMillsWilmington,
   p44854thAveAvalon,
   p480WhiteOakRdBlueBell,
   p5220LoveringDrDoylestown,
@@ -110,6 +109,7 @@ export const projects: Project[] = [
   houseDoylestownThisal,
   kitchenAndBathsDoylestownRidings,
   kitchenRenovationWarrington,
+  millLoftWilmington,
   modernHouseDoylestownArchitecture,
   oakKitchenChaddsFord,
   shingleHouseMoorestownCvl,

@@ -30,7 +30,7 @@ export const project: Project = {
 
   locality: "Chadds Ford, PA",
 
-  industries: ["interior-design"],
+  industries: ["commercial"],
   services: ["Interior photography", "Detail photography"],
 
 

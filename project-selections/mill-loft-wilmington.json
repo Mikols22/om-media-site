@@ -1,28 +1,27 @@
 {
-  "slug": "44-bancroft-mills-wilmington",
+  "slug": "mill-loft-wilmington",
   "crmProjectId": "cmnnbv1ty03f33mnpvz3g7cg2",
-  "title": "44 Bancroft Mills Rd, Wilmington",
-  "address": "44 Bancroft Mills Rd, Wilmington, DE",
-  "type": "Real Estate",
+  "title": "A Mill Loft on the Brandywine",
+  "type": "Commercial",
   "locality": "Wilmington, DE",
   "date": "2024-04-08",
   "shootId": "main",
   "shootLabel": "Shoot",
   "client": {
     "name": "Joey Fragomele",
-    "role": "Listing Agent"
+    "role": "Client"
   },
   "industries": [
-    "real-estate"
+    "commercial"
   ],
   "services": [
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A converted mill on the Brandywine — a white industrial building standing in the water, with a modern loft inside it.",
+  "description": "A converted nineteenth-century mill on the Brandywine — the white building standing over the water, and the modern loft inside it.",
   "intro": [
-    "The building is the listing. A nineteenth-century mill, rebuilt in white, sitting directly over the Brandywine with the water running under it. We shot it from the far bank so the river is in the frame rather than implied.",
-    "Inside it has been taken modern without losing the volume: black steel windows, a marble fireplace wall, dark cabinetry against pale oak, and a reclaimed-timber bar. The best rooms are the ones where the river shows up through the glass."
+    "The building is the subject. A nineteenth-century mill, rebuilt in white, sitting directly over the Brandywine with the water running under it. Shot from the far bank so the river is in the frame rather than implied.",
+    "Inside it has been taken modern without losing the volume: black steel windows, a marble fireplace wall, dark cabinetry against pale oak. The best frames are the ones where the river shows up through the glass."
   ],
   "images": [
     {

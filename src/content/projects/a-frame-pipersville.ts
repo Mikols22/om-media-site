@@ -30,7 +30,7 @@ export const project: Project = {
 
   locality: "Pipersville, PA",
 
-  industries: ["interior-design"],
+  industries: ["commercial"],
   services: ["Interior photography", "Architectural photography"],
 
   credits: [

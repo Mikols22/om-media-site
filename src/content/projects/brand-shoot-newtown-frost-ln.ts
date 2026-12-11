@@ -30,7 +30,7 @@ export const project: Project = {
 
   locality: "Newtown, PA",
 
-  industries: ["lifestyle"],
+  industries: ["interior-design"],
   services: ["Lifestyle photography", "Interior photography"],
 
 

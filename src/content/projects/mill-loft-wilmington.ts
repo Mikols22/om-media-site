@@ -1,24 +1,24 @@
 import { getAssetUrl } from "@/lib/assets";
 import type { Project, ProjectImage } from "@/content/projects/types";
 
-const PREFIX = "Galleries/projects/44-bancroft-mills-wilmington";
+const PREFIX = "Galleries/projects/mill-loft-wilmington";
 
 function image(shoot: string, file: string, alt: string): ProjectImage {
   return {
-    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/44-bancroft-mills-wilmington/${shoot}/${file}`),
+    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/mill-loft-wilmington/${shoot}/${file}`),
     alt,
     shootId: shoot,
   };
 }
 
-/** Generated from project-selections/44-bancroft-mills-wilmington.json — edit that, then re-run
+/** Generated from project-selections/mill-loft-wilmington.json — edit that, then re-run
  *  scripts/generate-project-pages.mjs. Source: CRM project cmnnbv1ty03f33mnpvz3g7cg2. */
 export const project: Project = {
-  slug: "44-bancroft-mills-wilmington",
-  title: "44 Bancroft Mills Rd, Wilmington",
+  slug: "mill-loft-wilmington",
+  title: "A Mill Loft on the Brandywine",
   description:
-    "A converted mill on the Brandywine — a white industrial building standing in the water, with a modern loft inside it.",
-  type: "Real Estate",
+    "A converted nineteenth-century mill on the Brandywine — the white building standing over the water, and the modern loft inside it.",
+  type: "Commercial",
 
   shoots: [
     {
@@ -28,22 +28,21 @@ export const project: Project = {
     },
   ],
 
-  address: "44 Bancroft Mills Rd, Wilmington, DE",
   locality: "Wilmington, DE",
 
-  industries: ["real-estate"],
+  industries: ["commercial"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [
     {
       name: "Joey Fragomele",
-      role: "Listing Agent",
+      role: "Client",
     },
   ],
 
   intro: [
-    "The building is the listing. A nineteenth-century mill, rebuilt in white, sitting directly over the Brandywine with the water running under it. We shot it from the far bank so the river is in the frame rather than implied.",
-    "Inside it has been taken modern without losing the volume: black steel windows, a marble fireplace wall, dark cabinetry against pale oak, and a reclaimed-timber bar. The best rooms are the ones where the river shows up through the glass.",
+    "The building is the subject. A nineteenth-century mill, rebuilt in white, sitting directly over the Brandywine with the water running under it. Shot from the far bank so the river is in the frame rather than implied.",
+    "Inside it has been taken modern without losing the volume: black steel windows, a marble fireplace wall, dark cabinetry against pale oak. The best frames are the ones where the river shows up through the glass.",
   ],
 
   images: [
