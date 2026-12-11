@@ -124,10 +124,11 @@
   ],
   "client": {
     "name": "Susan Taylor",
-    "role": "Client"
+    "role": "Interior Designer",
+    "company": "Be Susan Design"
   },
   "industries": [
-    "commercial"
+    "interior-design"
   ],
   "services": [
     "Retail interiors",

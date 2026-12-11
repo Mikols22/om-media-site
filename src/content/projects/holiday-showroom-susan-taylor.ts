@@ -37,13 +37,14 @@ export const project: Project = {
 
   locality: "New Hope, PA",
 
-  industries: ["commercial"],
+  industries: ["interior-design"],
   services: ["Retail interiors", "Styling photography", "Detail photography"],
 
   credits: [
     {
       name: "Susan Taylor",
-      role: "Client",
+      role: "Interior Designer",
+      company: "Be Susan Design",
     },
   ],
 

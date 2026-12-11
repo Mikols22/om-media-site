@@ -37,11 +37,11 @@ export const project: Project = {
   credits: [
     {
       name: "Lavinia Smerconish",
-      role: "Co-Listing Agent",
+      role: "Dual Agent",
     },
     {
       name: "Carl Gambino",
-      role: "Co-Listing Agent",
+      role: "Dual Agent",
     },
   ],
 

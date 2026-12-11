@@ -30,13 +30,18 @@ export const project: Project = {
 
   locality: "Strathmere, NJ",
 
-  industries: ["commercial"],
+  industries: ["architecture"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [
     {
       name: "McLaughlin Construction",
       role: "Builder",
+    },
+    {
+      name: "Susan Asher",
+      role: "Architect",
+      company: "Asher + Slaunwhite Architects",
     },
   ],
 
