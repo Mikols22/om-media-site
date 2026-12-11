@@ -222,8 +222,8 @@ export default function IndustryPage({ slug }: { slug: string }) {
             </h1>
           </>
         ) : (
-          <h1 className="mt-12 text-5xl font-bold tracking-tighter text-white sm:text-6xl md:text-7xl lg:text-8xl">
-            {formatSlug(slug)}
+          <h1 className="mt-12 text-5xl font-bold uppercase tracking-tighter text-white sm:text-6xl md:text-7xl lg:text-8xl">
+            {content?.heading ?? formatSlug(slug)}
           </h1>
         )}
 

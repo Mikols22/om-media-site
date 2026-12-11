@@ -46,6 +46,13 @@ export type IndustryPageContent = {
 };
 
 export type PortfolioCategoryContent = {
+  // <h1> for a plain gallery page (one with no `page` block). Without it the
+  // heading falls back to the bare category name — "FOOD AND BEV" — which
+  // spends the page's strongest on-page signal on a label nobody searches
+  // for, while the title tag targets "Food & Beverage Photography". Pages
+  // with a `page` block use page.heading instead. Rendered uppercase by CSS,
+  // so write it in sentence case.
+  heading?: string;
   // Lead paragraph under the <h1>.
   intro: string;
   metaTitle: string;
@@ -62,6 +69,7 @@ export type PortfolioCategoryContent = {
 
 export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> = {
   "real-estate": {
+    heading: "Real Estate Photography",
     intro:
       "Listing photography for agents, builders, and developers across Pennsylvania, New Jersey, and Delaware. Interiors, exteriors, twilight, and aerial coverage — the full set a listing needs, delivered fast enough to hit your launch date.",
     metaTitle: "Real Estate Photography in Bucks County & Philadelphia | OM Media",
@@ -69,6 +77,7 @@ export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> 
       "Listing photography for agents, builders, and developers across Pennsylvania, New Jersey, and Delaware.",
   },
   "interior-design": {
+    heading: "Interior Design Photography",
     // Spans five projects, so the strip alternates between them and between
     // light and dark rooms — a run of six white kitchens reads as one job.
     featured: [
@@ -92,6 +101,7 @@ export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> 
       "Portfolio photography for interior designers who need their finished work documented properly.",
   },
   architecture: {
+    heading: "Architectural Photography",
     intro:
       "Architectural photography for firms across the Philadelphia region and beyond. Exteriors, interiors, and aerial context that shows how a building sits in its site — the images architects use for awards submissions, press, and their own portfolios.",
     metaTitle: "Architectural Photography in Bucks County, PA | OM Media",
@@ -99,6 +109,7 @@ export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> 
       "Architectural photography for firms across the Philadelphia region and beyond. Exteriors, interiors, and aerial context.",
   },
   commercial: {
+    heading: "Commercial Photography & Video",
     intro:
       "Commercial photography and video for businesses across Bucks County and Philadelphia. Team, workspace, product, and client-facing imagery for companies that need their marketing to look like the work they do.",
     metaTitle: "Commercial Photography in Bucks County, PA | OM Media",
@@ -245,6 +256,7 @@ export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> 
     },
   },
   "food-and-bev": {
+    heading: "Food & Beverage Photography",
     intro:
       "Food and beverage photography and video for restaurants, bars, hotels, and drinks brands. Plated dishes shot on the pass while they still look the way the kitchen sent them out, cocktails and pours in the room they're actually served in, and the work behind both — built for menus, delivery platforms, and the feed.",
     metaTitle: "Food & Beverage Photography in Bucks County, PA | OM Media",
@@ -280,6 +292,7 @@ export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> 
     },
   },
   lifestyle: {
+    heading: "Lifestyle & Brand Photography",
     intro:
       "Brand and lifestyle photography for businesses that need real images of real people. Shot on location, styled to your brand, built for social, web, and advertising.",
     metaTitle: "Lifestyle Photography in Bucks County, PA | OM Media",
@@ -287,6 +300,7 @@ export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> 
       "Brand and lifestyle photography for businesses that need real images of real people.",
   },
   headshots: {
+    heading: "Headshot Photography",
     intro:
       "Executive and team headshots for businesses across Bucks County, Philadelphia, and the surrounding region. Environmental portraits shot on location at your office, plus studio sessions when you need a clean backdrop. Consistent lighting and treatment across a full team, so everyone's photo looks like it belongs to the same company.",
     metaTitle: "Headshot Photography in Bucks County, PA | OM Media",
