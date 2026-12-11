@@ -1,0 +1,80 @@
+{
+  "slug": "16-dunhill-rd-jackson",
+  "crmProjectId": "cmqzmbfjs0001l404kqodbzgo",
+  "title": "16 Dunhill Rd, Jackson Township",
+  "type": "Real Estate",
+  "address": "16 Dunhill Rd, Jackson Township, NJ",
+  "locality": "Jackson Township, NJ",
+  "date": "2026-07-10",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Ben Sanford",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A timber-frame house in the woods — knotty pine to the ridge, a wraparound porch and a gazebo in the clearing.",
+  "intro": [
+    "Heavy timber and knotty pine throughout, set in its own clearing with woodland on every side.",
+    "Rooms lined entirely in timber are hard to photograph: everything goes orange, and the eye loses the structure. These are white-balanced to keep the pine honest and lit to keep the trusses legible.",
+    "A wraparound porch, a gazebo and a stone path through the garden complete it."
+  ],
+  "images": [
+    {
+      "n": 31,
+      "name": "house-in-clearing",
+      "alt": "The timber house in its woodland clearing"
+    },
+    {
+      "n": 43,
+      "name": "house-from-drive",
+      "alt": "The house from the drive through the trees"
+    },
+    {
+      "n": 2,
+      "name": "great-room-trusses",
+      "alt": "Great room with exposed timber trusses"
+    },
+    {
+      "n": 9,
+      "name": "kitchen",
+      "alt": "Kitchen with timber cabinetry and stone counters"
+    },
+    {
+      "n": 5,
+      "name": "dining-trusses",
+      "alt": "Dining room beneath the timber trusses"
+    },
+    {
+      "n": 18,
+      "name": "loft-bedroom",
+      "alt": "A loft bedroom under the timber frame"
+    },
+    {
+      "n": 29,
+      "name": "wraparound-porch",
+      "alt": "The wraparound porch with rocking chairs"
+    },
+    {
+      "n": 33,
+      "name": "gazebo",
+      "alt": "The gazebo with seating in the garden"
+    },
+    {
+      "n": 36,
+      "name": "stone-path",
+      "alt": "A stone path running through the planting"
+    },
+    {
+      "n": 26,
+      "name": "roof-structure",
+      "alt": "The open timber roof structure from below"
+    }
+  ]
+}

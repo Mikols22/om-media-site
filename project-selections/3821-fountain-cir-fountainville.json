@@ -1,0 +1,99 @@
+{
+  "slug": "3821-fountain-cir-fountainville",
+  "crmProjectId": "cmrseem430001ju049afhwax3",
+  "title": "3821 Fountain Cir, Fountainville",
+  "type": "Real Estate",
+  "address": "3821 Fountain Cir, Fountainville, PA",
+  "locality": "Fountainville, PA",
+  "date": "2026-07-25",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Lisa Povlow",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography",
+    "Floor plans"
+  ],
+  "description": "A colonial in Fountainville built around a resort-style pool — free-form water, a spa, a pergola and a stone outdoor fireplace.",
+  "intro": [
+    "The pool is the listing. Free-form, with a raised spa spilling into it, a pergola along one side, an outdoor kitchen and a stone fireplace with seating around it.",
+    "The overhead aerial is the frame that explains the whole arrangement; from the ground it reads as a series of separate things.",
+    "Lake Nockamixon is close enough to be in the drone frames. Measured plans at the bottom."
+  ],
+  "images": [
+    {
+      "n": 9,
+      "name": "aerial-pool",
+      "alt": "Overhead aerial of the free-form pool and spa"
+    },
+    {
+      "n": 4,
+      "name": "house-from-lawn",
+      "alt": "The colonial seen from the lawn"
+    },
+    {
+      "n": 13,
+      "name": "aerial-property",
+      "alt": "Aerial over the property and the countryside beyond"
+    },
+    {
+      "n": 21,
+      "name": "lake",
+      "alt": "The lake from the air"
+    },
+    {
+      "n": 35,
+      "name": "pool-pergola",
+      "alt": "The pool and spa with the pergola alongside"
+    },
+    {
+      "n": 43,
+      "name": "outdoor-kitchen",
+      "alt": "The built-in outdoor kitchen"
+    },
+    {
+      "n": 45,
+      "name": "outdoor-fireplace",
+      "alt": "The stone outdoor fireplace with seating around it"
+    },
+    {
+      "n": 65,
+      "name": "white-kitchen",
+      "alt": "White kitchen with a central island"
+    },
+    {
+      "n": 61,
+      "name": "family-stone-fireplace",
+      "alt": "Family room with a stone fireplace"
+    },
+    {
+      "n": 23,
+      "name": "aerial-lavender",
+      "alt": "Aerial over the lavender rows and a red barn nearby"
+    }
+  ],
+  "floorPlans": [
+    {
+      "n": 1,
+      "name": "floor-plan-1",
+      "alt": "OM Media measured floor plan — ground floor"
+    },
+    {
+      "n": 2,
+      "name": "floor-plan-2",
+      "alt": "OM Media measured floor plan — first floor"
+    },
+    {
+      "n": 3,
+      "name": "floor-plan-3",
+      "alt": "OM Media measured floor plan — second floor"
+    }
+  ]
+}

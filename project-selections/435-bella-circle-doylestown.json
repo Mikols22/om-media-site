@@ -1,0 +1,82 @@
+{
+  "slug": "435-bella-circle-doylestown",
+  "crmProjectId": "cmrdkztl30001jo04vdiqf11k",
+  "title": "435 Bella Circle, Doylestown",
+  "type": "Real Estate",
+  "address": "435 Bella Circle, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "date": "2026-07-20",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Sarah Peters",
+    "role": "Listing Agent",
+    "company": "eXp — Sarah Peters Team"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A cape on open ground in Doylestown, staged and shot through a clear July morning.",
+  "intro": [
+    "A long cape elevation set well back on open lawn, with a detached garage and mature planting.",
+    "Inside it has been staged with restraint — white kitchen, built-ins either side of the fireplace, a green powder room as the one piece of colour.",
+    "The cantilever umbrella on the deck is in here because on a July listing, shade is a feature."
+  ],
+  "images": [
+    {
+      "n": 9,
+      "name": "house-from-lawn",
+      "alt": "The long cape elevation seen from the lawn"
+    },
+    {
+      "n": 5,
+      "name": "aerial-overhead",
+      "alt": "Overhead aerial of the house and grounds"
+    },
+    {
+      "n": 2,
+      "name": "aerial-drive",
+      "alt": "Aerial over the house and drive"
+    },
+    {
+      "n": 33,
+      "name": "white-kitchen",
+      "alt": "White kitchen with a central island and hood"
+    },
+    {
+      "n": 30,
+      "name": "living-built-ins",
+      "alt": "Living room with a fireplace between built-ins"
+    },
+    {
+      "n": 26,
+      "name": "family-sectional",
+      "alt": "Family room with a sectional and windows to the garden"
+    },
+    {
+      "n": 43,
+      "name": "primary-blue",
+      "alt": "Primary bedroom in soft blue"
+    },
+    {
+      "n": 47,
+      "name": "primary-bath",
+      "alt": "Primary bath with a double vanity"
+    },
+    {
+      "n": 37,
+      "name": "powder-green",
+      "alt": "Powder room in deep green"
+    },
+    {
+      "n": 19,
+      "name": "deck-umbrella",
+      "alt": "The deck with a cantilever umbrella"
+    }
+  ]
+}

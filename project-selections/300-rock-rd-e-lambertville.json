@@ -1,0 +1,94 @@
+{
+  "slug": "300-rock-rd-e-lambertville",
+  "crmProjectId": "cmr3t2es60001l504kgzntvd2",
+  "title": "300 Rock Rd E, Lambertville",
+  "type": "Real Estate",
+  "address": "300 Rock Rd E, Lambertville, NJ",
+  "locality": "Lambertville, NJ",
+  "date": "2026-08-11",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Ben Sanford",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography",
+    "Floor plans"
+  ],
+  "description": "A fully renovated house outside Lambertville — white oak, a teal splashback and a chequerboard floor, staged and shot in a morning.",
+  "intro": [
+    "Taken back to the studs and finished in white oak, white paint and matte black. Staged properly, which on a renovation is what separates a flip from a house.",
+    "The chequerboard floor in the bedroom is the one decision somebody took a risk on, and it works.",
+    "Measured plans at the bottom."
+  ],
+  "images": [
+    {
+      "n": 43,
+      "name": "house-from-lawn",
+      "alt": "The house seen across the lawn"
+    },
+    {
+      "n": 51,
+      "name": "house-side",
+      "alt": "The house from the side with its stone and siding"
+    },
+    {
+      "n": 23,
+      "name": "kitchen-teal",
+      "alt": "Kitchen with a dark island and a teal tile splashback"
+    },
+    {
+      "n": 4,
+      "name": "living-room",
+      "alt": "Living room with windows on two walls"
+    },
+    {
+      "n": 15,
+      "name": "bedroom-chequerboard",
+      "alt": "Bedroom with a chequerboard floor"
+    },
+    {
+      "n": 21,
+      "name": "dining",
+      "alt": "Dining area with a round table and oak chairs"
+    },
+    {
+      "n": 37,
+      "name": "bath-navy",
+      "alt": "Bath with a navy vanity and black fittings"
+    },
+    {
+      "n": 38,
+      "name": "marble-shower",
+      "alt": "Marble shower with brass fittings"
+    },
+    {
+      "n": 50,
+      "name": "entrance-porch",
+      "alt": "The covered entrance porch"
+    },
+    {
+      "n": 48,
+      "name": "lawn",
+      "alt": "The lawn running down to the treeline"
+    }
+  ],
+  "floorPlans": [
+    {
+      "n": 52,
+      "name": "floor-plan-1",
+      "alt": "OM Media measured floor plan — main floor"
+    },
+    {
+      "n": 53,
+      "name": "floor-plan-2",
+      "alt": "OM Media measured floor plan — lower level"
+    }
+  ]
+}

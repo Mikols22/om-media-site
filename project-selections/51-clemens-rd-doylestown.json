@@ -1,0 +1,100 @@
+{
+  "slug": "51-clemens-rd-doylestown",
+  "crmProjectId": "cmqtld4440001le04kl5o7464",
+  "title": "51 Clemens Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "51 Clemens Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "date": "2026-08-12",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Clinton Polchan",
+    "role": "Listing Agent",
+    "company": "Class-Harlan Real Estate"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography",
+    "Floor plans"
+  ],
+  "description": "A renovated house on Clemens Road with a long white kitchen, a stone fireplace and a golf course beyond the treeline.",
+  "intro": [
+    "A split-level opened up and finished in white, with a kitchen island long enough to seat the family and a stone fireplace in the living room.",
+    "The drone frame over the treeline shows the golf course next door, which is the kind of thing that does not appear in any photograph taken from the ground.",
+    "Measured plans at the bottom."
+  ],
+  "images": [
+    {
+      "n": 5,
+      "name": "house-from-lawn",
+      "alt": "The house seen from the lawn"
+    },
+    {
+      "n": 8,
+      "name": "aerial-overhead",
+      "alt": "Overhead aerial of the house and garden"
+    },
+    {
+      "n": 12,
+      "name": "aerial-golf",
+      "alt": "Aerial over the golf course beyond the treeline"
+    },
+    {
+      "n": 20,
+      "name": "kitchen-island",
+      "alt": "White kitchen with a long central island"
+    },
+    {
+      "n": 17,
+      "name": "living-stone-fireplace",
+      "alt": "Living room with a stone fireplace"
+    },
+    {
+      "n": 22,
+      "name": "kitchen-dining",
+      "alt": "The kitchen from the dining end"
+    },
+    {
+      "n": 29,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom with windows on two walls"
+    },
+    {
+      "n": 25,
+      "name": "bath-navy",
+      "alt": "Bath with a navy vanity"
+    },
+    {
+      "n": 51,
+      "name": "terrace",
+      "alt": "Terrace seating under the trees"
+    },
+    {
+      "n": 49,
+      "name": "lawn",
+      "alt": "The lawn running to the treeline"
+    }
+  ],
+  "floorPlans": [
+    {
+      "n": 1,
+      "name": "floor-plan-1",
+      "alt": "OM Media measured floor plan — ground floor"
+    },
+    {
+      "n": 2,
+      "name": "floor-plan-2",
+      "alt": "OM Media measured floor plan — first floor"
+    },
+    {
+      "n": 3,
+      "name": "floor-plan-3",
+      "alt": "OM Media measured floor plan — second floor"
+    }
+  ]
+}

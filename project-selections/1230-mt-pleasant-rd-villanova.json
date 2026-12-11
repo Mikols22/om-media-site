@@ -1,0 +1,99 @@
+{
+  "slug": "1230-mt-pleasant-rd-villanova",
+  "crmProjectId": "cms67dpv40001l404x5727gbm",
+  "title": "1230 Mt Pleasant Rd, Villanova",
+  "type": "Real Estate",
+  "address": "1230 Mt Pleasant Rd, Villanova, PA",
+  "locality": "Villanova, PA",
+  "date": "2026-08-12",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography",
+    "Floor plans"
+  ],
+  "description": "A Tudor-revival house in Villanova with a turret, a pool and cabana, and arched windows through the principal rooms.",
+  "intro": [
+    "Half-timbering, a conical-roofed turret and a sweeping drive. The aerial is here because the roofscape is half the architecture on a house like this and you cannot see it from the ground.",
+    "Inside, arched windows repeat room to room, with a beamed great room at the centre.",
+    "Measured plans at the bottom."
+  ],
+  "images": [
+    {
+      "n": 6,
+      "name": "aerial",
+      "alt": "Aerial over the Tudor house and its pool"
+    },
+    {
+      "n": 11,
+      "name": "tudor-front",
+      "alt": "The half-timbered front elevation with its turret"
+    },
+    {
+      "n": 19,
+      "name": "pool-cabana",
+      "alt": "The pool with its cabana and the house behind"
+    },
+    {
+      "n": 23,
+      "name": "great-room",
+      "alt": "Great room with a beamed ceiling and arched windows"
+    },
+    {
+      "n": 27,
+      "name": "dining-arched",
+      "alt": "Dining room beneath arched windows"
+    },
+    {
+      "n": 29,
+      "name": "kitchen",
+      "alt": "Kitchen with a central island and stools"
+    },
+    {
+      "n": 36,
+      "name": "primary-vaulted",
+      "alt": "Primary bedroom under a vaulted ceiling"
+    },
+    {
+      "n": 49,
+      "name": "primary-bath",
+      "alt": "Primary bath with a corner tub"
+    },
+    {
+      "n": 51,
+      "name": "sauna",
+      "alt": "The cedar sauna"
+    },
+    {
+      "n": 63,
+      "name": "turret-gardens",
+      "alt": "The turret and gardens from the lawn"
+    }
+  ],
+  "floorPlans": [
+    {
+      "n": 1,
+      "name": "floor-plan-1",
+      "alt": "OM Media measured floor plan — ground floor"
+    },
+    {
+      "n": 2,
+      "name": "floor-plan-2",
+      "alt": "OM Media measured floor plan — first floor"
+    },
+    {
+      "n": 3,
+      "name": "floor-plan-3",
+      "alt": "OM Media measured floor plan — second floor"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "community-brand-shoot-doylestown",
+  "crmProjectId": "cmsdvdh330001l204uf6mlj5d",
+  "title": "New Community Brand Shoot — Doylestown",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "date": "2026-08-07",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Brand photography",
+    "Portraiture",
+    "Interior photography"
+  ],
+  "description": "A brand shoot for a new-home community — the sales team, the model home and the amenities, done in one day.",
+  "intro": [
+    "A brand shoot rather than a listing: the people who sell the homes, the model home they sell them from, and the things that make the community worth the drive.",
+    "Portraits were shot on location in the model home rather than against a backdrop, so they sit alongside the interiors instead of looking imported.",
+    "The lower level — golf simulator, bar, games room — is what the sales team actually walks people through, so it gets as many frames as the kitchen."
+  ],
+  "images": [
+    {
+      "n": 4,
+      "name": "community-sign",
+      "alt": "The entrance sign to the new community"
+    },
+    {
+      "n": 7,
+      "name": "aerial-community",
+      "alt": "Aerial over the new homes and streets"
+    },
+    {
+      "n": 12,
+      "name": "portrait-1",
+      "alt": "A sales team portrait shot by the model home windows"
+    },
+    {
+      "n": 20,
+      "name": "portrait-2",
+      "alt": "A second team portrait in the same light"
+    },
+    {
+      "n": 35,
+      "name": "model-kitchen",
+      "alt": "The model home kitchen with a dark island"
+    },
+    {
+      "n": 38,
+      "name": "model-living",
+      "alt": "Living room with a fireplace and art on the walls"
+    },
+    {
+      "n": 47,
+      "name": "golf-simulator",
+      "alt": "The lower-level lounge with a golf simulator"
+    },
+    {
+      "n": 65,
+      "name": "bar",
+      "alt": "The bar with backlit shelving"
+    },
+    {
+      "n": 41,
+      "name": "games-room",
+      "alt": "The games room with a pool table"
+    },
+    {
+      "n": 77,
+      "name": "covered-terrace",
+      "alt": "The covered terrace with seating"
+    }
+  ]
+}

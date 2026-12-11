@@ -1,0 +1,81 @@
+{
+  "slug": "1908-rampart-ln-lansdale",
+  "crmProjectId": "cmsgsd7gh0001jv040d7sia31",
+  "title": "1908 Rampart Ln, Lansdale",
+  "type": "Real Estate",
+  "address": "1908 Rampart Ln, Lansdale, PA",
+  "locality": "Lansdale, PA",
+  "date": "2026-08-13",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent",
+    "company": "Kurfiss Sotheby's International Realty"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A colonial on open ground in Lansdale with a detached barn and a brick-walled sunroom across the back.",
+  "intro": [
+    "A straightforward colonial, well kept, on a big open lot with a detached barn that doubles as a workshop and gym.",
+    "The sunroom is the room that makes it: exposed brick on two walls and a bank of windows looking out over the lawn.",
+    "Photographed as the house actually is, lived in."
+  ],
+  "images": [
+    {
+      "n": 5,
+      "name": "house-from-garden",
+      "alt": "The house seen from the garden"
+    },
+    {
+      "n": 3,
+      "name": "front-elevation",
+      "alt": "The front elevation from the drive"
+    },
+    {
+      "n": 7,
+      "name": "barn",
+      "alt": "The detached barn across the lawn"
+    },
+    {
+      "n": 18,
+      "name": "white-kitchen",
+      "alt": "White kitchen with a central island"
+    },
+    {
+      "n": 22,
+      "name": "family-brick-fireplace",
+      "alt": "Family room with an exposed brick fireplace"
+    },
+    {
+      "n": 24,
+      "name": "sunroom-brick",
+      "alt": "The brick-walled sunroom"
+    },
+    {
+      "n": 37,
+      "name": "sunroom-windows",
+      "alt": "The sunroom's bank of windows onto the lawn"
+    },
+    {
+      "n": 33,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom with windows on two walls"
+    },
+    {
+      "n": 41,
+      "name": "gym",
+      "alt": "The gym set up in the barn"
+    },
+    {
+      "n": 9,
+      "name": "terrace",
+      "alt": "The rear terrace with chairs"
+    }
+  ]
+}

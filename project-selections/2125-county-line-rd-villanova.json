@@ -1,0 +1,99 @@
+{
+  "slug": "2125-county-line-rd-villanova",
+  "crmProjectId": "cms4sncyb0001l20495bg1k2y",
+  "title": "2125 County Line Rd, Villanova",
+  "type": "Real Estate",
+  "address": "2125 County Line Rd, Villanova, PA",
+  "locality": "Villanova, PA",
+  "date": "2026-07-30",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography",
+    "Floor plans"
+  ],
+  "description": "A stone house on County Line Road with a pool, mature gardens and a stone-arched loggia laid for dinner.",
+  "intro": [
+    "Pointed stone, slate and a slate-roofed porch, set behind mature planting on the Main Line.",
+    "The loggia is the room worth the drive: stone arches on three sides, a long timber table under a lantern, open to the garden.",
+    "Measured plans at the bottom of the page."
+  ],
+  "images": [
+    {
+      "n": 59,
+      "name": "house-across-lawn",
+      "alt": "The stone house seen across the lawn"
+    },
+    {
+      "n": 13,
+      "name": "aerial-pool",
+      "alt": "Aerial over the house and pool"
+    },
+    {
+      "n": 30,
+      "name": "black-kitchen",
+      "alt": "Kitchen in black with a range and central island"
+    },
+    {
+      "n": 21,
+      "name": "dining-fireplace",
+      "alt": "Dining room with a fireplace and panelled walls"
+    },
+    {
+      "n": 25,
+      "name": "living-beams",
+      "alt": "Living room with exposed beams"
+    },
+    {
+      "n": 63,
+      "name": "stone-loggia",
+      "alt": "The stone-arched loggia laid for dinner"
+    },
+    {
+      "n": 70,
+      "name": "terrace",
+      "alt": "Terrace seating beneath an umbrella"
+    },
+    {
+      "n": 73,
+      "name": "pool",
+      "alt": "The pool set in the garden"
+    },
+    {
+      "n": 48,
+      "name": "primary-four-poster",
+      "alt": "Primary bedroom with a four-poster"
+    },
+    {
+      "n": 57,
+      "name": "stone-porch",
+      "alt": "The stone porch and entrance"
+    }
+  ],
+  "floorPlans": [
+    {
+      "n": 1,
+      "name": "floor-plan-1",
+      "alt": "OM Media measured floor plan — ground floor"
+    },
+    {
+      "n": 2,
+      "name": "floor-plan-2",
+      "alt": "OM Media measured floor plan — first floor"
+    },
+    {
+      "n": 3,
+      "name": "floor-plan-3",
+      "alt": "OM Media measured floor plan — second floor"
+    }
+  ]
+}

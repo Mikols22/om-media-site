@@ -1,0 +1,100 @@
+{
+  "slug": "113-watercrest-dr-doylestown",
+  "crmProjectId": "cmp5rzd700001ky04qkx5aifj",
+  "title": "113 Watercrest Dr, Doylestown",
+  "type": "Real Estate",
+  "address": "113 Watercrest Dr, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "date": "2026-05-20",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Sarah Peters",
+    "role": "Listing Agent",
+    "company": "eXp — Sarah Peters Team"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography",
+    "Floor plans"
+  ],
+  "description": "A colonial on a wooded Doylestown lot with its own tennis court and a timber-ceilinged sunroom.",
+  "intro": [
+    "Set among mature trees with a tennis court cut into the lot — which, like a pool, is something a drone explains in one frame and the ground never does.",
+    "The sunroom is the best room: timber ceiling, windows on three sides, and the woodland right outside them.",
+    "Measured plans at the bottom."
+  ],
+  "images": [
+    {
+      "n": 17,
+      "name": "house-under-trees",
+      "alt": "The house seen from the lawn under mature trees"
+    },
+    {
+      "n": 7,
+      "name": "aerial",
+      "alt": "Aerial over the property"
+    },
+    {
+      "n": 71,
+      "name": "aerial-boundary",
+      "alt": "Aerial showing the lot and its boundary"
+    },
+    {
+      "n": 22,
+      "name": "tennis-court",
+      "alt": "The tennis court cut into the wooded lot"
+    },
+    {
+      "n": 51,
+      "name": "sunroom",
+      "alt": "Sunroom with a timber ceiling and windows on three sides"
+    },
+    {
+      "n": 47,
+      "name": "kitchen",
+      "alt": "Oak kitchen with a central island"
+    },
+    {
+      "n": 43,
+      "name": "family-brick-fireplace",
+      "alt": "Family room with a brick fireplace"
+    },
+    {
+      "n": 34,
+      "name": "living-bay",
+      "alt": "Living room with bay windows"
+    },
+    {
+      "n": 58,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom with windows to the trees"
+    },
+    {
+      "n": 28,
+      "name": "deck",
+      "alt": "The deck looking out into the woodland"
+    }
+  ],
+  "floorPlans": [
+    {
+      "n": 1,
+      "name": "floor-plan-1",
+      "alt": "OM Media measured floor plan — ground floor"
+    },
+    {
+      "n": 2,
+      "name": "floor-plan-2",
+      "alt": "OM Media measured floor plan — first floor"
+    },
+    {
+      "n": 3,
+      "name": "floor-plan-3",
+      "alt": "OM Media measured floor plan — second floor"
+    }
+  ]
+}

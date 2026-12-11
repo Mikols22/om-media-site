@@ -1,0 +1,82 @@
+{
+  "slug": "3610b-river-rd-lumberville",
+  "crmProjectId": "cmpr8bths0001l804xibgde4c",
+  "title": "3610B River Rd, Lumberville",
+  "type": "Real Estate",
+  "address": "3610B River Rd, Lumberville, PA",
+  "locality": "Lumberville, PA",
+  "date": "2026-06-16",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent",
+    "company": "Kurfiss Sotheby's International Realty"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A shingled house above the Delaware at Lumberville — a two-storey stone fireplace, a chippendale porch and a pool cut into the terrace.",
+  "intro": [
+    "Above the river at Lumberville, close enough that the footbridge is in the aerials. Photographed empty.",
+    "The room that carries the house is the one with the stone chimney breast running the full two storeys, white boarding on every other surface.",
+    "Outside, a porch with a chippendale rail and a pool set into the stone terrace below it."
+  ],
+  "images": [
+    {
+      "n": 14,
+      "name": "aerial-footbridge",
+      "alt": "Aerial over the Delaware with the Lumberville footbridge"
+    },
+    {
+      "n": 19,
+      "name": "aerial-house",
+      "alt": "The house above the river from the air"
+    },
+    {
+      "n": 67,
+      "name": "house-and-pool",
+      "alt": "The house and pool seen from the garden"
+    },
+    {
+      "n": 38,
+      "name": "stone-fireplace",
+      "alt": "The stone chimney breast running two storeys"
+    },
+    {
+      "n": 26,
+      "name": "white-kitchen",
+      "alt": "White kitchen with a window wall to the trees"
+    },
+    {
+      "n": 51,
+      "name": "chippendale-porch",
+      "alt": "The porch with its chippendale rail above the roof line"
+    },
+    {
+      "n": 63,
+      "name": "pool-terrace",
+      "alt": "The pool cut into the stone terrace"
+    },
+    {
+      "n": 44,
+      "name": "attic-bedroom",
+      "alt": "An attic bedroom under the roof slope"
+    },
+    {
+      "n": 83,
+      "name": "covered-porch",
+      "alt": "The covered porch looking out over the river"
+    },
+    {
+      "n": 2,
+      "name": "river",
+      "alt": "The Delaware from the bank below the house"
+    }
+  ]
+}

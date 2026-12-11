@@ -1,0 +1,81 @@
+{
+  "slug": "182-s-main-st-new-hope",
+  "crmProjectId": "cmnnbtfqr00tq3mnp2g01xbva",
+  "title": "182 S Main St, New Hope",
+  "type": "Real Estate",
+  "address": "182 S Main St, New Hope, PA",
+  "locality": "New Hope, PA",
+  "date": "2026-06-22",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Nick Esser",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A modern house in stone and glass on the Delaware at New Hope — the river through a full-height window wall, and a terrace out over the water.",
+  "intro": [
+    "Stone piers and glass between them, built right down to the river bank. Every principal room faces the water and the glazing runs floor to ceiling, so the job is to expose for the river rather than the room and bring the interior back up.",
+    "The terrace is out over the water with an outdoor fireplace at one end.",
+    "Shot in late June with the far bank in full leaf."
+  ],
+  "images": [
+    {
+      "n": 2,
+      "name": "house-from-river",
+      "alt": "The house seen from the river"
+    },
+    {
+      "n": 11,
+      "name": "aerial",
+      "alt": "Aerial over the house and the Delaware"
+    },
+    {
+      "n": 18,
+      "name": "living-river",
+      "alt": "Living room with a stone wall and the river through the glass"
+    },
+    {
+      "n": 19,
+      "name": "kitchen-stone-island",
+      "alt": "Kitchen with a stone island and stools"
+    },
+    {
+      "n": 22,
+      "name": "dining-glass",
+      "alt": "Dining with yellow chairs against the window wall"
+    },
+    {
+      "n": 17,
+      "name": "bar",
+      "alt": "The bar with backlit shelving"
+    },
+    {
+      "n": 28,
+      "name": "terrace-dining",
+      "alt": "The terrace out over the water, laid for dinner"
+    },
+    {
+      "n": 45,
+      "name": "outdoor-fireplace",
+      "alt": "The terrace with its outdoor fireplace"
+    },
+    {
+      "n": 41,
+      "name": "primary-river",
+      "alt": "Primary bedroom with the river through the glazing"
+    },
+    {
+      "n": 55,
+      "name": "stone-and-glass",
+      "alt": "The stone and glass elevation from the street"
+    }
+  ]
+}

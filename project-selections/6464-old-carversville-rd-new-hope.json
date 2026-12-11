@@ -1,0 +1,99 @@
+{
+  "slug": "6464-old-carversville-rd-new-hope",
+  "crmProjectId": "cms6jzufv0002jp04qpsh3z0p",
+  "title": "6464 Old Carversville Rd, New Hope",
+  "type": "Real Estate",
+  "address": "6464 Old Carversville Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "date": "2026-08-04",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Douglas Krautheim",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography",
+    "Floor plans"
+  ],
+  "description": "A country house in woodland above the Delaware — deep blue panelled rooms, a billiards room and an indoor spa in a stone-walled conservatory.",
+  "intro": [
+    "Shingle and stone, set back in woodland with the river valley beyond. The aerials are flown out over the valley because that is the view the house was sited for.",
+    "Inside it is dark and clubby in the best sense: panelled rooms in deep blue, a stone fireplace, a bar with red stools, a billiards room.",
+    "The spa sits in a stone-walled conservatory with glazing on three sides. Measured plans at the bottom."
+  ],
+  "images": [
+    {
+      "n": 14,
+      "name": "aerial-valley",
+      "alt": "Aerial over the Delaware valley from above the property"
+    },
+    {
+      "n": 74,
+      "name": "house-from-lawn",
+      "alt": "The shingle and stone house across the lawn"
+    },
+    {
+      "n": 25,
+      "name": "blue-panelled-room",
+      "alt": "Panelled living room in deep blue with a stone fireplace"
+    },
+    {
+      "n": 34,
+      "name": "great-room",
+      "alt": "Great room with a stone fireplace and exposed beams"
+    },
+    {
+      "n": 36,
+      "name": "bar-red-stools",
+      "alt": "The bar with red stools below the beams"
+    },
+    {
+      "n": 41,
+      "name": "kitchen",
+      "alt": "Kitchen with a central island and timber cabinetry"
+    },
+    {
+      "n": 47,
+      "name": "billiards",
+      "alt": "The billiards room"
+    },
+    {
+      "n": 49,
+      "name": "indoor-spa",
+      "alt": "The spa in its stone-walled conservatory"
+    },
+    {
+      "n": 55,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom with windows to the trees"
+    },
+    {
+      "n": 78,
+      "name": "stone-terrace",
+      "alt": "The stone terrace with seating"
+    }
+  ],
+  "floorPlans": [
+    {
+      "n": 1,
+      "name": "floor-plan-1",
+      "alt": "OM Media measured floor plan — ground floor"
+    },
+    {
+      "n": 3,
+      "name": "floor-plan-2",
+      "alt": "OM Media measured floor plan — first floor"
+    },
+    {
+      "n": 6,
+      "name": "floor-plan-3",
+      "alt": "OM Media measured floor plan — lower level"
+    }
+  ]
+}

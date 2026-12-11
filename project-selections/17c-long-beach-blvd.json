@@ -1,0 +1,82 @@
+{
+  "slug": "17c-long-beach-blvd",
+  "crmProjectId": "cmpe88f680003js04scnle82m",
+  "title": "17C Long Beach Blvd, Long Beach",
+  "type": "Real Estate",
+  "address": "17C Long Beach Blvd, Long Beach, NJ",
+  "locality": "Long Beach Island, NJ",
+  "date": "2026-06-08",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Revi Haviv",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography",
+    "Twilight photography"
+  ],
+  "description": "An oceanfront house on Long Beach Island, shot at sunrise, at dusk and from the roof deck with the Atlantic along the whole horizon.",
+  "intro": [
+    "Directly on the beach, so the sun comes up out of the water in front of it and goes down over the bay behind. Both are in this set because on an oceanfront house the light is half of what you are selling.",
+    "Four storeys with decks on every one, a pool at ground level and a covered rooftop deck at the top.",
+    "Inside it is white and pale oak with the ocean through every window on the ocean side."
+  ],
+  "images": [
+    {
+      "n": 19,
+      "name": "sunrise",
+      "alt": "Sunrise over the Atlantic behind the house"
+    },
+    {
+      "n": 124,
+      "name": "twilight",
+      "alt": "The house lit at dusk from the beach side"
+    },
+    {
+      "n": 107,
+      "name": "pool-deck",
+      "alt": "The pool deck with the ocean beyond"
+    },
+    {
+      "n": 28,
+      "name": "curved-stair",
+      "alt": "The stair seen from directly above"
+    },
+    {
+      "n": 63,
+      "name": "living-ocean",
+      "alt": "Living room with the ocean filling the windows"
+    },
+    {
+      "n": 68,
+      "name": "kitchen-ocean",
+      "alt": "The kitchen island with the ocean view behind"
+    },
+    {
+      "n": 95,
+      "name": "rooftop-deck",
+      "alt": "The covered rooftop deck under its timber ceiling"
+    },
+    {
+      "n": 112,
+      "name": "deck-dunes",
+      "alt": "A deck looking out over the dunes"
+    },
+    {
+      "n": 128,
+      "name": "fire-pit",
+      "alt": "The fire-pit lounge at dusk"
+    },
+    {
+      "n": 11,
+      "name": "open-ocean",
+      "alt": "The open Atlantic from the top of the house"
+    }
+  ]
+}

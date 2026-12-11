@@ -1,0 +1,80 @@
+{
+  "slug": "135-w-maple-ave-langhorne",
+  "crmProjectId": "cmpo1utrq0003l404lqsxmgju",
+  "title": "135 W Maple Ave, Langhorne",
+  "type": "Real Estate",
+  "address": "135 W Maple Ave, Langhorne, PA",
+  "locality": "Langhorne, PA",
+  "date": "2026-06-15",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Christian Evans",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A renovated twin in Langhorne with two full kitchens, photographed vacant after the work was finished.",
+  "intro": [
+    "Blue clapboard, renovated through and empty, with two complete kitchens — one blue, one white — because it is two units.",
+    "An empty house gives you nothing to hide behind. These are shot square, lit evenly, and left alone.",
+    "The copper sink and the stone-tiled shower are the two places money was clearly spent."
+  ],
+  "images": [
+    {
+      "n": 30,
+      "name": "house-street",
+      "alt": "The blue clapboard house from the street"
+    },
+    {
+      "n": 34,
+      "name": "house-side",
+      "alt": "The house from the side with its porch"
+    },
+    {
+      "n": 5,
+      "name": "blue-kitchen",
+      "alt": "The blue kitchen with granite and stainless"
+    },
+    {
+      "n": 14,
+      "name": "stone-fireplace",
+      "alt": "The living room's stone fireplace"
+    },
+    {
+      "n": 15,
+      "name": "copper-sink",
+      "alt": "A copper sink set into the blue kitchen run"
+    },
+    {
+      "n": 18,
+      "name": "white-kitchen",
+      "alt": "The white kitchen in the second unit"
+    },
+    {
+      "n": 1,
+      "name": "living-empty",
+      "alt": "An empty living room with a ceiling fan"
+    },
+    {
+      "n": 11,
+      "name": "stone-shower",
+      "alt": "The stone-tiled shower"
+    },
+    {
+      "n": 26,
+      "name": "attic-room",
+      "alt": "An attic room under the roof slope"
+    },
+    {
+      "n": 35,
+      "name": "covered-porch",
+      "alt": "The covered porch along the front"
+    }
+  ]
+}

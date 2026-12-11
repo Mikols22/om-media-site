@@ -1,0 +1,81 @@
+{
+  "slug": "14-longmeadow-dr-newtown",
+  "crmProjectId": "cmr3h8gg30001l404fk239cah",
+  "title": "14 Longmeadow Dr, Newtown",
+  "type": "Real Estate",
+  "address": "14 Longmeadow Dr, Newtown, PA",
+  "locality": "Newtown, PA",
+  "date": "2026-07-07",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Kris Shields",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stucco house in Newtown with a pond on the property and a pergola terrace across the back.",
+  "intro": [
+    "Stucco and stone around a motor court, with mature planting and a pond at the bottom of the garden.",
+    "Inside, a white kitchen with a dark hood and twin islands, a great room with a run of tall windows, and a gym under a vaulted ceiling.",
+    "The pergola terrace is where the house ends up in summer, so it gets two frames."
+  ],
+  "images": [
+    {
+      "n": 4,
+      "name": "aerial",
+      "alt": "Aerial over the house and grounds"
+    },
+    {
+      "n": 78,
+      "name": "front-elevation",
+      "alt": "The front elevation across the motor court"
+    },
+    {
+      "n": 12,
+      "name": "pond",
+      "alt": "The pond at the bottom of the garden"
+    },
+    {
+      "n": 46,
+      "name": "kitchen-twin-islands",
+      "alt": "White kitchen with a dark hood and twin islands"
+    },
+    {
+      "n": 41,
+      "name": "great-room",
+      "alt": "Great room with a fireplace and tall windows"
+    },
+    {
+      "n": 34,
+      "name": "gym",
+      "alt": "Gym under a vaulted ceiling"
+    },
+    {
+      "n": 62,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom with a sitting area"
+    },
+    {
+      "n": 22,
+      "name": "bar",
+      "alt": "A bar with a wine fridge and timber cabinetry"
+    },
+    {
+      "n": 84,
+      "name": "pergola-terrace",
+      "alt": "The pergola terrace laid for dinner"
+    },
+    {
+      "n": 76,
+      "name": "garden-walk",
+      "alt": "A walk through the planting"
+    }
+  ]
+}

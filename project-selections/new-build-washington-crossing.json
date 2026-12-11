@@ -1,0 +1,76 @@
+{
+  "slug": "new-build-washington-crossing",
+  "crmProjectId": "cmnnbtgfa00uz3mnp5p83q4yz",
+  "title": "A House Built, Start to Finish",
+  "type": "Commercial",
+  "locality": "Washington Crossing, PA",
+  "date": "2026-07-14",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Construction photography",
+    "Architectural photography",
+    "Aerial photography"
+  ],
+  "description": "A house documented from bare foundation to finished rooms — framing, roof, interiors and pool, photographed across the whole build.",
+  "intro": [
+    "Photographed for the builder over the length of the job rather than once at the end. The drone went up at each stage, so the same roofline appears open to the sky, then sheathed, then shingled.",
+    "A hundred and seventy-six frames were taken across the build. These ten are the sequence: framed shell, roof going on, finished rooms, pool.",
+    "Nobody photographs a build properly because at the time it never feels worth it. It is the single most useful thing a builder can hand a prospective client."
+  ],
+  "images": [
+    {
+      "n": 2,
+      "name": "framed-shell",
+      "alt": "The house framed and open, roof not yet on"
+    },
+    {
+      "n": 26,
+      "name": "aerial-mid-build",
+      "alt": "Aerial over the site with the build underway"
+    },
+    {
+      "n": 30,
+      "name": "aerial-roof",
+      "alt": "Aerial as the roof goes on"
+    },
+    {
+      "n": 50,
+      "name": "finished-house",
+      "alt": "The finished house from the lawn"
+    },
+    {
+      "n": 55,
+      "name": "pool",
+      "alt": "The pool with the completed house behind"
+    },
+    {
+      "n": 57,
+      "name": "living-stone-fireplace",
+      "alt": "The finished living room with its stone fireplace"
+    },
+    {
+      "n": 86,
+      "name": "kitchen",
+      "alt": "Kitchen with a dark island and brass pendants"
+    },
+    {
+      "n": 94,
+      "name": "outdoor-fireplace",
+      "alt": "The stone outdoor fireplace under the timber porch"
+    },
+    {
+      "n": 97,
+      "name": "aerial-pool-finished",
+      "alt": "The finished pool and terrace from the air"
+    },
+    {
+      "n": 148,
+      "name": "elevation-finished",
+      "alt": "The completed elevation from the drive"
+    }
+  ]
+}

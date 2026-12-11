@@ -1,0 +1,75 @@
+{
+  "slug": "radiant-heat-install-bethlehem",
+  "crmProjectId": "cmnnbtgcb00uu3mnpvbta5im4",
+  "title": "Site Work & Radiant Heat — Bethlehem",
+  "type": "Commercial",
+  "locality": "Bethlehem, PA",
+  "date": "2026-07-13",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Construction photography",
+    "Detail photography"
+  ],
+  "description": "Excavation, hardscaping and a radiant floor going in — the parts of a build that are covered over by the time anyone photographs the house.",
+  "intro": [
+    "A documentation shoot on an active site: excavators moving stone, trucks loading, drawings on a table, and a radiant floor heating system being laid and screeded over.",
+    "Underfloor heating photographs well exactly once — after the pipes are clipped down and before the screed goes over them. Miss that morning and it is gone for the life of the building.",
+    "The screed sequence is four frames because that is the part a client never sees and most needs explaining."
+  ],
+  "images": [
+    {
+      "n": 5,
+      "name": "aerial-site",
+      "alt": "Aerial of the house with the site works underway"
+    },
+    {
+      "n": 23,
+      "name": "excavator-loading",
+      "alt": "An excavator loading a dump truck"
+    },
+    {
+      "n": 27,
+      "name": "excavator-working",
+      "alt": "The excavator at work among the trees"
+    },
+    {
+      "n": 41,
+      "name": "radiant-pipes",
+      "alt": "Radiant heating pipes clipped down across the subfloor"
+    },
+    {
+      "n": 44,
+      "name": "pipe-runs",
+      "alt": "The pipe runs leading out through the doorway"
+    },
+    {
+      "n": 50,
+      "name": "screed-spread",
+      "alt": "Screed being spread over the pipework"
+    },
+    {
+      "n": 59,
+      "name": "finishing-screed",
+      "alt": "Finishing the screed by hand"
+    },
+    {
+      "n": 30,
+      "name": "drawings",
+      "alt": "The drawings rolled out on a table"
+    },
+    {
+      "n": 38,
+      "name": "mixing",
+      "alt": "Mixing on site"
+    },
+    {
+      "n": 13,
+      "name": "aerial-finished",
+      "alt": "Aerial of the finished drive and landscaping"
+    }
+  ]
+}

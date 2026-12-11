@@ -1,0 +1,80 @@
+{
+  "slug": "43-favored-ln-levittown",
+  "crmProjectId": "cmpo1tsjj0001ju0466w2lb99",
+  "title": "43 Favored Ln, Levittown",
+  "type": "Real Estate",
+  "address": "43 Favored Ln, Levittown, PA",
+  "locality": "Levittown, PA",
+  "date": "2026-06-15",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Christian Evans",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A new house in Levittown photographed vacant — white kitchen, matte black fittings and a covered patio on the lawn.",
+  "intro": [
+    "Finished and empty. White cabinetry, grey plank floors, matte black throughout, and a covered patio across the back.",
+    "On a house with nothing in it the detail frames carry the specification: the shower fittings, the vanity, the tile.",
+    "Shot through one morning."
+  ],
+  "images": [
+    {
+      "n": 28,
+      "name": "house-street",
+      "alt": "The house from the street"
+    },
+    {
+      "n": 30,
+      "name": "house-lawn",
+      "alt": "The front elevation across the lawn"
+    },
+    {
+      "n": 4,
+      "name": "white-kitchen",
+      "alt": "White kitchen with a central island"
+    },
+    {
+      "n": 5,
+      "name": "kitchen-far-side",
+      "alt": "The kitchen from the far side"
+    },
+    {
+      "n": 1,
+      "name": "entry-stair",
+      "alt": "The entrance hall with the stair"
+    },
+    {
+      "n": 9,
+      "name": "primary-bath",
+      "alt": "Primary bath with a double vanity"
+    },
+    {
+      "n": 10,
+      "name": "walk-in-shower",
+      "alt": "The walk-in shower with matte black fittings"
+    },
+    {
+      "n": 18,
+      "name": "covered-patio",
+      "alt": "The covered patio looking out over the lawn"
+    },
+    {
+      "n": 24,
+      "name": "upper-landing",
+      "alt": "The upper landing"
+    },
+    {
+      "n": 35,
+      "name": "front-door",
+      "alt": "The front door and garage"
+    }
+  ]
+}

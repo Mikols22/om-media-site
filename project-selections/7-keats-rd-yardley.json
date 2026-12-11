@@ -1,0 +1,82 @@
+{
+  "slug": "7-keats-rd-yardley",
+  "crmProjectId": "cmrw4m5170001jt04e6ygxcnv",
+  "title": "7 Keats Rd, Yardley",
+  "type": "Real Estate",
+  "address": "7 Keats Rd, Yardley, PA",
+  "locality": "Yardley, PA",
+  "date": "2026-07-27",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent",
+    "company": "B&B Luxury Properties"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Twilight photography"
+  ],
+  "description": "A Yardley colonial with a free-form pool, photographed into the evening — the moon up, the windows lit and the water glowing.",
+  "intro": [
+    "A big family house with a free-form pool and a spa, teal umbrellas out and the garden mature.",
+    "We stayed for the evening, which is where this set earns its keep: the moon coming up over the treeline, the house lit from inside, and the pool lit blue against the dusk.",
+    "Inside, a black kitchen, a teal breakfast room and a stone fireplace."
+  ],
+  "images": [
+    {
+      "n": 4,
+      "name": "moonrise",
+      "alt": "The moon rising over the horizon"
+    },
+    {
+      "n": 68,
+      "name": "twilight-house",
+      "alt": "The house at twilight with the windows lit"
+    },
+    {
+      "n": 62,
+      "name": "pool-dusk",
+      "alt": "The pool lit blue at dusk"
+    },
+    {
+      "n": 14,
+      "name": "pool-day",
+      "alt": "The free-form pool in daylight"
+    },
+    {
+      "n": 35,
+      "name": "black-kitchen",
+      "alt": "Kitchen in black with a central island"
+    },
+    {
+      "n": 37,
+      "name": "breakfast-teal",
+      "alt": "Teal breakfast room with french doors to the garden"
+    },
+    {
+      "n": 39,
+      "name": "family-stone-fireplace",
+      "alt": "Family room with a stone fireplace"
+    },
+    {
+      "n": 44,
+      "name": "games-room",
+      "alt": "Games room with a pool table"
+    },
+    {
+      "n": 57,
+      "name": "primary-bath",
+      "alt": "Primary bath with a double vanity"
+    },
+    {
+      "n": 65,
+      "name": "spa-dusk",
+      "alt": "The spa at dusk"
+    }
+  ]
+}

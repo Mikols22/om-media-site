@@ -1,0 +1,80 @@
+{
+  "slug": "10-bayard-ln-princeton",
+  "crmProjectId": "cmqzm9esm000vld045i3jicag",
+  "title": "10 Bayard Ln, Princeton",
+  "type": "Real Estate",
+  "address": "10 Bayard Ln, Princeton, NJ",
+  "locality": "Princeton, NJ",
+  "date": "2026-07-01",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Rachel Fitts",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "An apartment inside an Italianate mansion on Bayard Lane — a black marble fireplace, tall windows and a bracketed porch outside.",
+  "intro": [
+    "The building is a nineteenth-century Italianate house with a bracketed cornice and a deep porch, divided into apartments without being ruined.",
+    "Inside, the proportions survive: tall windows, deep reveals, and a black marble fireplace in the main room.",
+    "A short set — twenty-six frames were taken and the building deserves half of them."
+  ],
+  "images": [
+    {
+      "n": 21,
+      "name": "mansion-front",
+      "alt": "The Italianate mansion from the front"
+    },
+    {
+      "n": 25,
+      "name": "mansion-garden",
+      "alt": "The house seen from the garden"
+    },
+    {
+      "n": 11,
+      "name": "living-marble-fireplace",
+      "alt": "Living room with a black marble fireplace"
+    },
+    {
+      "n": 13,
+      "name": "fireplace-detail",
+      "alt": "The marble fireplace with logs stacked beside it"
+    },
+    {
+      "n": 1,
+      "name": "kitchen",
+      "alt": "Kitchen with a breakfast bar and white cabinetry"
+    },
+    {
+      "n": 7,
+      "name": "living-chandelier",
+      "alt": "The open living space beneath a modern chandelier"
+    },
+    {
+      "n": 16,
+      "name": "bedroom-green",
+      "alt": "Bedroom with a green accent wall"
+    },
+    {
+      "n": 19,
+      "name": "ceiling-rose",
+      "alt": "A sputnik fitting hung below the original ceiling rose"
+    },
+    {
+      "n": 24,
+      "name": "porch",
+      "alt": "The deep porch and its balustrade"
+    },
+    {
+      "n": 20,
+      "name": "stair",
+      "alt": "The stair with its runner"
+    }
+  ]
+}
