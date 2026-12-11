@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { blogPosts } from "@/content/blog";
+import { projects } from "@/content/projects";
 import { LANDING_PAGE_HREFS, industryItems } from "@/content/industries";
 import { serviceLines } from "@/content/services";
 import { SITE_URL } from "@/lib/site";
@@ -44,6 +45,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     // Categories with a landing URL (/hospitality, /golf) are already in
     // staticRoutes; their /portfolio/* paths redirect, so leave them out.
+    // Projects: one page per shoot, see src/content/projects.
+    ...projects.map((project) => ({
+      url: `${SITE_URL}/work/${project.slug}`,
+      lastModified,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
     // Each post uses its own publish date as lastModified rather than "now",
     // so crawlers aren't told every post changed on every deploy.
     ...blogPosts.map((post) => ({
