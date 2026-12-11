@@ -31,7 +31,7 @@ export const project: Project = {
   address: "1102 Spruce Ln, Conshohocken, PA",
   locality: "Conshohocken, PA",
 
-  industries: ["real-estate", "interior-design"],
+  industries: ["real-estate"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [

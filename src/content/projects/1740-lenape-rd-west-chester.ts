@@ -31,7 +31,7 @@ export const project: Project = {
   address: "1740 Lenape Rd, West Chester, PA",
   locality: "West Chester, PA",
 
-  industries: ["real-estate", "architecture"],
+  industries: ["real-estate"],
   services: ["Architectural photography", "Interior photography", "Twilight photography", "Aerial photography"],
 
   credits: [

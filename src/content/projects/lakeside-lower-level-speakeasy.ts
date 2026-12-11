@@ -16,7 +16,7 @@ export const project: Project = {
   // Built by hand from the Journal post, before the importer existed.
   shoots: [{ id: "build", source: { system: "manual" } }],
   locality: "Doylestown, PA",
-  industries: ["interior-design", "commercial"],
+  industries: ["commercial"],
   services: ["Interior photography", "Testimonial video"],
   credits: [
     {

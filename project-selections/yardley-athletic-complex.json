@@ -8,8 +8,7 @@
   "shootId": "main",
   "shootLabel": "Shoot",
   "industries": [
-    "commercial",
-    "architecture"
+    "commercial"
   ],
   "services": [
     "Aerial photography",

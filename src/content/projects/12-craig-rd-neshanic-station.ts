@@ -31,7 +31,7 @@ export const project: Project = {
   address: "12 Craig Rd, Neshanic Station, NJ",
   locality: "Neshanic Station, NJ",
 
-  industries: ["real-estate", "architecture"],
+  industries: ["real-estate"],
   services: ["Architectural photography", "Interior photography", "Aerial photography"],
 
   credits: [

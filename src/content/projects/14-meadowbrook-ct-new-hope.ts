@@ -31,7 +31,7 @@ export const project: Project = {
   address: "14 Meadowbrook Ct, New Hope, PA",
   locality: "New Hope, PA",
 
-  industries: ["real-estate", "interior-design"],
+  industries: ["real-estate"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [

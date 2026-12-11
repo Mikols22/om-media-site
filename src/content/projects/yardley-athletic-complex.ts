@@ -30,7 +30,7 @@ export const project: Project = {
 
   locality: "Yardley, PA",
 
-  industries: ["commercial", "architecture"],
+  industries: ["commercial"],
   services: ["Aerial photography", "Facility photography"],
 
 

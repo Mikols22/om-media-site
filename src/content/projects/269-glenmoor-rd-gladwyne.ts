@@ -31,7 +31,7 @@ export const project: Project = {
   address: "269 Glenmoor Rd, Gladwyne, PA",
   locality: "Gladwyne, PA",
 
-  industries: ["real-estate", "architecture"],
+  industries: ["real-estate"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [

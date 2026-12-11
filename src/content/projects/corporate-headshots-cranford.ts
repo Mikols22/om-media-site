@@ -30,7 +30,7 @@ export const project: Project = {
 
   locality: "Cranford, NJ",
 
-  industries: ["headshots", "commercial"],
+  industries: ["headshots"],
   services: ["Corporate headshots", "On-location portraiture"],
 
 

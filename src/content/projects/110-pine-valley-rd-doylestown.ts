@@ -31,7 +31,7 @@ export const project: Project = {
   address: "110 Pine Valley Rd, Doylestown, PA",
   locality: "Doylestown, PA",
 
-  industries: ["real-estate", "lifestyle"],
+  industries: ["real-estate"],
   services: ["Architectural photography", "Twilight photography", "Aerial photography"],
 
   credits: [

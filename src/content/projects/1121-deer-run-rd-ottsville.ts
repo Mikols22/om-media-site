@@ -31,7 +31,7 @@ export const project: Project = {
   address: "1121 Deer Run Rd, Ottsville, PA",
   locality: "Ottsville, PA",
 
-  industries: ["real-estate", "architecture"],
+  industries: ["real-estate"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [

@@ -30,7 +30,7 @@ export const project: Project = {
 
   locality: "Flourtown, PA",
 
-  industries: ["interior-design", "commercial"],
+  industries: ["commercial"],
   services: ["Interior photography", "Detail photography"],
 
   credits: [

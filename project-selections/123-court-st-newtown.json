@@ -12,8 +12,7 @@
     "role": "Listing Agent"
   },
   "industries": [
-    "real-estate",
-    "architecture"
+    "real-estate"
   ],
   "services": [
     "Architectural photography",
@@ -22,7 +21,7 @@
   "description": "A 1774 stone house on Newtown's historic Court Street, photographed inside and out after a renovation that kept the original stonework exposed.",
   "intro": [
     "The George Worstall House, built in 1774, standing in the stone row on Court Street.",
-    "The renovation left the original masonry where it mattered \u2014 an archway with a timber lintel between the living and dining rooms, a pier standing proud in the hall, a chimney breast running the height of the stair. Everything else is bright and modern, which is what makes the stone read as deliberate rather than inherited.",
+    "The renovation left the original masonry where it mattered — an archway with a timber lintel between the living and dining rooms, a pier standing proud in the hall, a chimney breast running the height of the stair. Everything else is bright and modern, which is what makes the stone read as deliberate rather than inherited.",
     "We shot late in the season, so the street has its autumn colour. The timber pavilion and the walled garden behind the house were as much the story as the rooms."
   ],
   "images": [
@@ -54,7 +53,7 @@
     {
       "n": 15,
       "name": "kitchen-wide",
-      "alt": "Wide view of the kitchen \u2014 island and stools, glass-front cabinets and built-in ovens under lantern pendants"
+      "alt": "Wide view of the kitchen — island and stools, glass-front cabinets and built-in ovens under lantern pendants"
     },
     {
       "n": 23,

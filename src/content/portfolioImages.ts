@@ -23,6 +23,7 @@ export const portfolioImages: Record<string, string[]> = {
   }),
   lifestyle: ["/images/lifestyle-place-holder.jpg"],
   commercial: ["/images/silverstein-properties.jpg"],
+  events: [],
   // B2-hosted (Galleries/hospitality/) — see HOSPITALITY_FILES below for the
   // file list and per-image alt text (portfolioImageAlts.hospitality).
   hospitality: [],

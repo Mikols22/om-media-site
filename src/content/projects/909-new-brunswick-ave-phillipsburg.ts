@@ -31,7 +31,7 @@ export const project: Project = {
   address: "909 New Brunswick Ave, Phillipsburg, NJ",
   locality: "Phillipsburg, NJ",
 
-  industries: ["real-estate", "architecture"],
+  industries: ["real-estate"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [

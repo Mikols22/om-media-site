@@ -31,7 +31,7 @@ export const project: Project = {
   address: "2 Burke Cir, Doylestown, PA",
   locality: "Doylestown, PA",
 
-  industries: ["real-estate", "interior-design"],
+  industries: ["real-estate"],
   services: ["Architectural photography", "Interior photography", "Twilight photography"],
 
   credits: [

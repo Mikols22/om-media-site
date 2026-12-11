@@ -7,9 +7,19 @@
   "locality": "Longport, NJ",
   "date": "2026-11-09",
   "shootId": "main",
-  "client": { "name": "Kati Neustadter", "role": "Listing Agent" },
-  "industries": ["real-estate", "architecture"],
-  "services": ["Architectural photography", "Interior photography", "Drone & aerial", "Twilight photography"],
+  "client": {
+    "name": "Kati Neustadter",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Drone & aerial",
+    "Twilight photography"
+  ],
   "description": "A bayfront house at the end of Longport, photographed from the water, the air and the dock — plus the rooms that all face the same view.",
   "intro": [
     "A large shore house on the bay side of Longport, with its own dock running out into the water.",
@@ -17,26 +27,110 @@
     "Twilight does most of the work here. The house reads as a dark silhouette with warm windows against the last colour over the bay, which is exactly how it looks to anyone arriving by boat."
   ],
   "images": [
-    { "n": 42,  "name": "bayfront-dusk", "alt": "The bayfront at dusk, private docks running out from the houses into still water" },
-    { "n": 44,  "name": "sunset-dock", "alt": "Sunset over the bay seen along the dock, pilings and railings in silhouette" },
-    { "n": 50,  "name": "aerial-overhead", "alt": "Overhead aerial of the house, its lit pool and the dock reaching into the bay" },
-    { "n": 107, "name": "house-from-dock", "alt": "The house from the dock at dusk, every window lit above the boardwalk railings" },
-    { "n": 104, "name": "dock-lamps", "alt": "The dock at sunset, lamp posts and benches along its length over the water" },
-    { "n": 109, "name": "pool-deck-dusk", "alt": "The rear elevation at dusk from the pool deck, balconies and brick chimney above the lit water" },
-    { "n": 217, "name": "entry-hall", "alt": "Panelled entry hall in white with a decorative tiled panel above the console" },
-    { "n": 193, "name": "living-room", "alt": "Living room under a coffered ceiling, decorative plates on the wall and windows onto the bay" },
-    { "n": 188, "name": "games-room", "alt": "Games room with a full-size pool table, fireplace and a wall of bay windows" },
-    { "n": 195, "name": "bar", "alt": "Bar with counter stools set against windows looking over the water" },
-    { "n": 198, "name": "kitchen", "alt": "Kitchen in dark timber with a stone-topped island and the bay through the corner windows" },
-    { "n": 168, "name": "piano-room", "alt": "Sitting room with a grand piano beneath a coffered ceiling, fireplace at the far end" },
-    { "n": 172, "name": "dining-kitchen", "alt": "Dining table with coral upholstered chairs beside the blue kitchen island" },
-    { "n": 90,  "name": "porch-hot-tub", "alt": "Covered porch with a hot tub open to the bay, sun low over the water" },
-    { "n": 120, "name": "bedroom", "alt": "Bedroom with a sitting area in the bay window, white throughout" },
-    { "n": 111, "name": "bathroom", "alt": "Bathroom with a freestanding roll-top bath, blue vanity and shuttered window" },
-    { "n": 59,  "name": "beach-aerial", "alt": "Aerial looking straight down on the surf line where it meets the sand" },
-    { "n": 7,   "name": "neighbourhood-aerial", "alt": "Aerial over Longport, houses and their docks lining the bay" },
-    { "n": 21,  "name": "inlet-aerial", "alt": "Aerial across the bay toward the causeway and the inlet beyond" },
-    { "n": 53,  "name": "waterfront-dusk", "alt": "The waterfront at dusk seen from the bay, lit houses above their docks" },
-    { "n": 87,  "name": "deck-sunset", "alt": "From the deck at sunset, the sun low over the bay beyond the white railing" }
+    {
+      "n": 42,
+      "name": "bayfront-dusk",
+      "alt": "The bayfront at dusk, private docks running out from the houses into still water"
+    },
+    {
+      "n": 44,
+      "name": "sunset-dock",
+      "alt": "Sunset over the bay seen along the dock, pilings and railings in silhouette"
+    },
+    {
+      "n": 50,
+      "name": "aerial-overhead",
+      "alt": "Overhead aerial of the house, its lit pool and the dock reaching into the bay"
+    },
+    {
+      "n": 107,
+      "name": "house-from-dock",
+      "alt": "The house from the dock at dusk, every window lit above the boardwalk railings"
+    },
+    {
+      "n": 104,
+      "name": "dock-lamps",
+      "alt": "The dock at sunset, lamp posts and benches along its length over the water"
+    },
+    {
+      "n": 109,
+      "name": "pool-deck-dusk",
+      "alt": "The rear elevation at dusk from the pool deck, balconies and brick chimney above the lit water"
+    },
+    {
+      "n": 217,
+      "name": "entry-hall",
+      "alt": "Panelled entry hall in white with a decorative tiled panel above the console"
+    },
+    {
+      "n": 193,
+      "name": "living-room",
+      "alt": "Living room under a coffered ceiling, decorative plates on the wall and windows onto the bay"
+    },
+    {
+      "n": 188,
+      "name": "games-room",
+      "alt": "Games room with a full-size pool table, fireplace and a wall of bay windows"
+    },
+    {
+      "n": 195,
+      "name": "bar",
+      "alt": "Bar with counter stools set against windows looking over the water"
+    },
+    {
+      "n": 198,
+      "name": "kitchen",
+      "alt": "Kitchen in dark timber with a stone-topped island and the bay through the corner windows"
+    },
+    {
+      "n": 168,
+      "name": "piano-room",
+      "alt": "Sitting room with a grand piano beneath a coffered ceiling, fireplace at the far end"
+    },
+    {
+      "n": 172,
+      "name": "dining-kitchen",
+      "alt": "Dining table with coral upholstered chairs beside the blue kitchen island"
+    },
+    {
+      "n": 90,
+      "name": "porch-hot-tub",
+      "alt": "Covered porch with a hot tub open to the bay, sun low over the water"
+    },
+    {
+      "n": 120,
+      "name": "bedroom",
+      "alt": "Bedroom with a sitting area in the bay window, white throughout"
+    },
+    {
+      "n": 111,
+      "name": "bathroom",
+      "alt": "Bathroom with a freestanding roll-top bath, blue vanity and shuttered window"
+    },
+    {
+      "n": 59,
+      "name": "beach-aerial",
+      "alt": "Aerial looking straight down on the surf line where it meets the sand"
+    },
+    {
+      "n": 7,
+      "name": "neighbourhood-aerial",
+      "alt": "Aerial over Longport, houses and their docks lining the bay"
+    },
+    {
+      "n": 21,
+      "name": "inlet-aerial",
+      "alt": "Aerial across the bay toward the causeway and the inlet beyond"
+    },
+    {
+      "n": 53,
+      "name": "waterfront-dusk",
+      "alt": "The waterfront at dusk seen from the bay, lit houses above their docks"
+    },
+    {
+      "n": 87,
+      "name": "deck-sunset",
+      "alt": "From the deck at sunset, the sun low over the bay beyond the white railing"
+    }
   ]
 }

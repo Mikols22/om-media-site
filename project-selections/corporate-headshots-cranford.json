@@ -8,8 +8,7 @@
   "shootId": "main",
   "shootLabel": "Shoot",
   "industries": [
-    "headshots",
-    "commercial"
+    "headshots"
   ],
   "services": [
     "Corporate headshots",

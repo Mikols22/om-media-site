@@ -51,7 +51,7 @@ export const project: Project = {
   address: "2710 River Rd, New Hope, PA",
   locality: "New Hope, PA",
 
-  industries: ["real-estate", "architecture"],
+  industries: ["real-estate"],
   services: ["Drone & aerial", "Architectural photography", "Interior photography", "Twilight photography"],
 
   credits: [{ name: "Caryn Black", role: "Listing Agent", company: "B&B Luxury Properties" }],

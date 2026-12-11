@@ -31,7 +31,7 @@ export const project: Project = {
   address: "123 Court St, Newtown, PA",
   locality: "Newtown, PA",
 
-  industries: ["real-estate", "architecture"],
+  industries: ["real-estate"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [

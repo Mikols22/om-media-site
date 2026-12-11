@@ -1,0 +1,241 @@
+[
+ {
+  "crmProjectId": "cmnnbwb7s053c3mnpk8bot1zn",
+  "address": "5222 York Rd., Holicong, PA",
+  "verdict": "NOT A LISTING \u2014 retail home-furnishings showroom dressed for Christmas, price tags visible. Build as Commercial, locality only.",
+  "picks": [
+   27,
+   40,
+   39,
+   35,
+   41,
+   33,
+   28,
+   45,
+   46,
+   16
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbw6wv04xn3mnp9ug8gtq8",
+  "address": "1901 Pennsylvania Ave, Fort Washington, PA",
+  "verdict": "listing \u2014 stone manor, excellent",
+  "picks": [
+   1,
+   2,
+   63,
+   3,
+   19,
+   45,
+   41,
+   50,
+   16,
+   52
+  ],
+  "note": "avoided #20/#25 \u2014 a child is in frame"
+ },
+ {
+  "crmProjectId": "cmsp35eta0001i5040nd2b7ef",
+  "address": "8632 Chapel Rd, New Hope, PA",
+  "verdict": "listing",
+  "picks": [
+   29,
+   27,
+   50,
+   45,
+   7,
+   37,
+   42,
+   40,
+   24,
+   34
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbvha2041k3mnp68qkjxtz",
+  "address": "417 College Ave, Haverford, PA",
+  "verdict": "listing \u2014 vacant new build, heavy on brass/fixture detail",
+  "picks": [
+   22,
+   67,
+   29,
+   71,
+   20,
+   18,
+   43,
+   52,
+   62,
+   28
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbv9rh03sb3mnpxwl6ct1h",
+  "address": "2224 Stackhouse Dr, Yardley, PA",
+  "verdict": "NOT A LISTING \u2014 deck/porch build for Gemmi Construction. Commercial, locality only.",
+  "picks": [
+   11,
+   26,
+   12,
+   24,
+   8,
+   10,
+   18,
+   27,
+   19,
+   23
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbv8bw03q93mnprrlsg9mc",
+  "address": "400 River Rd, Pipersville, PA",
+  "verdict": "A-frame, kitchen renovation \u2014 treat as listing unless you say otherwise",
+  "picks": [
+   20,
+   6,
+   8,
+   4,
+   23,
+   5,
+   15,
+   34,
+   17,
+   29
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbv1ty03f33mnpvz3g7cg2",
+  "address": "44 Bancroft Mills Rd, Wilmington, DE",
+  "verdict": "listing \u2014 converted mill loft on the Brandywine",
+  "picks": [
+   1,
+   5,
+   7,
+   14,
+   19,
+   20,
+   8,
+   27,
+   28,
+   31
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbuy8m039f3mnpz2265c41",
+  "address": "4485 4th Ave, Avalon, NJ",
+  "verdict": "listing \u2014 modern shore house, pool, drone",
+  "picks": [
+   7,
+   11,
+   9,
+   10,
+   2,
+   19,
+   5,
+   16,
+   15,
+   23
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbuwp5036o3mnpc9t9t7wn",
+  "address": "126 76th St, Avalon, NJ",
+  "verdict": "listing \u2014 beachfront shingle style, outstanding",
+  "picks": [
+   2,
+   3,
+   42,
+   13,
+   15,
+   23,
+   28,
+   27,
+   38,
+   6
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbv5wv03mp3mnpsbtildxh",
+  "address": "5 Liberty Pl, Medford, NJ",
+  "verdict": "NOT A LISTING \u2014 AV/smart-home integration portfolio (switch plate, downlight, cinema). Commercial, locality only.",
+  "picks": [
+   34,
+   36,
+   25,
+   10,
+   9,
+   24,
+   28,
+   17,
+   21,
+   23
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbup0502sz3mnp3kql7z6u",
+  "address": "5 Bedford Dr, Doylestown, PA",
+  "verdict": "ARCHITECT PORTFOLIO of a modern house \u2014 joinery/fixture macros. Defaulting to Commercial/Architecture, locality only. Overrule if it was a listing.",
+  "picks": [
+   36,
+   2,
+   33,
+   34,
+   8,
+   14,
+   21,
+   26,
+   22,
+   16
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbun8r02q03mnpz6dnv3ly",
+  "address": "261 S 22nd St, Philadelphia, PA",
+  "verdict": "listing \u2014 Rittenhouse townhouse",
+  "picks": [
+   3,
+   5,
+   6,
+   34,
+   20,
+   26,
+   43,
+   39,
+   51,
+   59
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbueyt02dm3mnpgbnk744e",
+  "address": "104 Ridings Ln, Doylestown, PA",
+  "verdict": "NOT A LISTING \u2014 kitchen/bath renovation for a designer. Commercial/Interior Design, locality only.",
+  "picks": [
+   1,
+   6,
+   14,
+   8,
+   11,
+   12,
+   19,
+   25,
+   22,
+   30
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbumqf02p83mnpuot9t6je",
+  "address": "4072 Thisal Ln, Doylestown, PA",
+  "verdict": "NOT A LISTING \u2014 same designer as 104 Ridings Ln. Commercial/Interior Design, locality only.",
+  "picks": [
+   37,
+   47,
+   44,
+   45,
+   1,
+   12,
+   23,
+   42,
+   62,
+   9
+  ]
+ }
+]

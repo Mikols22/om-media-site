@@ -27,6 +27,7 @@ export const PORTFOLIO_CATEGORY_ORDER = [
   "golf-courses",
   "food-and-bev",
   "lifestyle",
+  "events",
   "headshots",
 ];
 
@@ -68,6 +69,14 @@ export const industryItems: GridItem[] = [
     slug: "lifestyle",
     title: "Lifestyle",
     description: "Aspirational content that connects with audiences.",
+    imageSrc: "/images/lifestyle-place-holder.jpg",
+    className: "col-span-1 row-span-1",
+  },
+  {
+    id: "events",
+    slug: "events",
+    title: "Events",
+    description: "Conferences, celebrations and the people in the room.",
     imageSrc: "/images/lifestyle-place-holder.jpg",
     className: "col-span-1 row-span-1",
   },

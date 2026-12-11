@@ -31,7 +31,7 @@ export const project: Project = {
   address: "104 Addis Dr, Southampton, PA",
   locality: "Southampton, PA",
 
-  industries: ["real-estate", "architecture"],
+  industries: ["real-estate"],
   services: ["Architectural photography", "Interior photography", "Aerial photography"],
 
   credits: [

@@ -31,7 +31,7 @@ export const project: Project = {
   address: "117 N State St, Newtown, PA",
   locality: "Newtown, PA",
 
-  industries: ["real-estate", "interior-design"],
+  industries: ["real-estate"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [

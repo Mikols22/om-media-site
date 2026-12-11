@@ -31,7 +31,7 @@ export const project: Project = {
   address: "7 Picnic Grove Rd, Frenchtown, NJ",
   locality: "Frenchtown, NJ",
 
-  industries: ["real-estate", "architecture", "interior-design"],
+  industries: ["real-estate"],
   services: ["Architectural photography", "Interior photography", "Twilight photography", "Aerial photography"],
 
   credits: [

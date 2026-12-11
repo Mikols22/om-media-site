@@ -31,7 +31,7 @@ export const project: Project = {
   address: "562 Brownsville Rd, Sinking Spring, PA",
   locality: "Sinking Spring, PA",
 
-  industries: ["real-estate", "architecture"],
+  industries: ["real-estate"],
   services: ["Architectural photography", "Aerial photography"],
 
   credits: [

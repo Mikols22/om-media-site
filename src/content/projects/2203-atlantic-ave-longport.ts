@@ -31,7 +31,7 @@ export const project: Project = {
   address: "2203 Atlantic Ave, Longport, NJ",
   locality: "Longport, NJ",
 
-  industries: ["real-estate", "architecture"],
+  industries: ["real-estate"],
   services: ["Architectural photography", "Interior photography", "Drone & aerial", "Twilight photography"],
 
   credits: [

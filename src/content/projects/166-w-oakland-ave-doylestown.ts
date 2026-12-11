@@ -31,7 +31,7 @@ export const project: Project = {
   address: "166 W Oakland Ave, Doylestown, PA",
   locality: "Doylestown, PA",
 
-  industries: ["real-estate", "architecture", "interior-design"],
+  industries: ["real-estate"],
   services: ["Architectural photography", "Interior photography", "Detail photography"],
 
   credits: [

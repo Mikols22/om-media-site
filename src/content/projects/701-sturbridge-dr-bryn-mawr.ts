@@ -31,7 +31,7 @@ export const project: Project = {
   address: "701 Sturbridge Dr, Bryn Mawr, PA",
   locality: "Bryn Mawr, PA",
 
-  industries: ["real-estate", "architecture"],
+  industries: ["real-estate"],
   services: ["Architectural photography", "Interior photography", "Floor plans"],
 
   credits: [

@@ -299,6 +299,14 @@ export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> 
     metaDescription:
       "Brand and lifestyle photography for businesses that need real images of real people.",
   },
+  events: {
+    heading: "Event Photography",
+    intro:
+      "Conferences, launches, fundraisers and private celebrations across Bucks County, Philadelphia and the surrounding region. Coverage that follows the day as it happens — the room, the speakers, the people in it — delivered fast enough to be useful while the event is still news.",
+    metaTitle: "Event Photography in Bucks County, PA | OM Media",
+    metaDescription:
+      "Conference, launch and celebration photography across Bucks County, Philadelphia and the surrounding region.",
+  },
   headshots: {
     heading: "Headshot Photography",
     intro:
