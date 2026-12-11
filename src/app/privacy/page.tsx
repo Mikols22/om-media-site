@@ -52,7 +52,7 @@ function BulletList({ items }: { items: string[] }) {
 
 export default function PrivacyPage() {
   return (
-    <main className="min-h-screen bg-black pt-20 lg:pt-[100px]">
+    <main className="min-h-screen bg-black pt-24 lg:pt-[120px]">
       <div className="mx-auto max-w-3xl px-6 py-20 lg:py-28">
         <h1 className="text-4xl font-bold tracking-tighter text-white sm:text-5xl">
           Privacy Policy

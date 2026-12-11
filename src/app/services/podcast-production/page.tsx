@@ -47,7 +47,7 @@ const localBusinessSchema = buildLocalBusinessSchema({
 
 export default function PodcastProductionPage() {
   return (
-    <main className="min-h-screen bg-black pt-20 lg:pt-[100px]">
+    <main className="min-h-screen bg-black pt-24 lg:pt-[120px]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}

@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 
 export default function BookShootPage() {
   return (
-    <main className="min-h-screen bg-black pb-12 pt-24">
+    <main className="min-h-screen bg-black pb-12 pt-24 lg:pt-[120px]">
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <div className="mb-12 text-center">
           <h1 className="mb-4 text-4xl font-bold text-white">Book Your Shoot</h1>

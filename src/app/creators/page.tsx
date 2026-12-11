@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 
 export default function CreatorsPage() {
   return (
-    <main className="min-h-screen bg-black pt-20 lg:pt-[100px]">
+    <main className="min-h-screen bg-black pt-24 lg:pt-[120px]">
       <CreatorForm headingLevel="h1" />
     </main>
   );
