@@ -24,6 +24,10 @@ import { createHash } from "node:crypto";
 const LONG_EDGE = 2048; // matches the CRM's own delivery derivative
 const dryRun = process.argv.includes("--dry-run");
 const all = process.argv.includes("--all");
+// --missing retries only what a previous run failed to upload. The big
+// originals (30MB+) time out occasionally; re-uploading all of them to catch
+// three is wasteful.
+const onlyMissing = process.argv.includes("--missing");
 const slug = process.argv[2] && !process.argv[2].startsWith("--") ? process.argv[2] : null;
 if (!slug && !all) { console.error("Usage: node scripts/sync-project-media.mjs <slug>|--all [--dry-run]"); process.exit(1); }
 
@@ -114,8 +118,14 @@ let totalSkipped = 0;
 
 for (const name of manifestNames) {
   const manifest = JSON.parse(readFileSync(join(".hdphotohub/manifests", name), "utf8"));
+  const resultPath = join(".hdphotohub/manifests", `${manifest.slug}.result.json`);
+  let previous = [];
+  if (onlyMissing) {
+    try { previous = JSON.parse(readFileSync(resultPath, "utf8")); } catch {}
+  }
+  const alreadyUp = new Set(previous.map((r) => r.dest));
   console.log(`=== ${manifest.slug} ===`);
-  const result = [];
+  const result = [...previous];
 
   for (const shoot of manifest.shoots) {
     let pool;
@@ -130,14 +140,16 @@ for (const name of manifestNames) {
     console.log(`  ${shoot.label} (${shoot.date ?? "no date"}) — ${pool.length} available, ${shoot.select.length} selected`);
 
     for (const [index, pick] of shoot.select.entries()) {
-      const item = pool[pick.n - 1];
       const file = `${String(index + 1).padStart(2, "0")}-${pick.name}.jpg`;
       const dest = `${manifest.b2Prefix}/${shoot.id}/${file}`;
+      if (onlyMissing && alreadyUp.has(dest)) continue;
+      const item = pool[pick.n - 1];
       if (!item?.url) { console.log(`    #${pick.n} MISSING in source — skipped`); totalSkipped++; continue; }
       if (dryRun) { console.log(`    #${pick.n} ${item.label} -> ${dest}`); result.push({ shootId: shoot.id, dest, label: item.label }); continue; }
 
       try {
-        const res = await fetch(item.url);
+        // These can be 30-40MB originals; the default timeout gives up on them.
+        const res = await fetch(item.url, { signal: AbortSignal.timeout(180_000) });
         if (!res.ok) { console.log(`    #${pick.n} download HTTP ${res.status} — skipped`); totalSkipped++; continue; }
         const raw = join(tmp, `raw-${file}`);
         writeFileSync(raw, Buffer.from(await res.arrayBuffer()));
@@ -154,7 +166,7 @@ for (const name of manifestNames) {
     }
   }
 
-  writeFileSync(join(".hdphotohub/manifests", `${manifest.slug}.result.json`), JSON.stringify(result, null, 2));
+  writeFileSync(resultPath, JSON.stringify(result, null, 2));
   console.log("");
 }
 

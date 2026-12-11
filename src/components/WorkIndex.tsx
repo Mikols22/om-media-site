@@ -78,6 +78,35 @@ export default function WorkIndex({
             </button>
           );
         })}
+
+        {/* Clearing the filter belongs in the grid, not only in a text link
+            above the results — this is where people are already clicking.
+            The mark is white on transparent, so it is laid over the tile
+            rather than cropped to fill it. */}
+        <button
+          type="button"
+          onClick={() => setActive(null)}
+          aria-pressed={active === null}
+          className={`group relative flex aspect-[4/3] flex-col justify-end overflow-hidden rounded-xl border bg-neutral-950 p-4 text-left transition-colors duration-300 ${
+            active === null ? "border-white" : "border-white/10 hover:border-white/40"
+          }`}
+        >
+          <Image
+            src="/images/om-media-logo.png"
+            alt=""
+            width={200}
+            height={200}
+            className={`absolute left-1/2 top-[42%] w-[46%] -translate-x-1/2 -translate-y-1/2 object-contain transition-opacity duration-500 ${
+              active === null ? "opacity-100" : "opacity-55 group-hover:opacity-85"
+            }`}
+          />
+          <span className="relative text-sm font-semibold leading-tight text-white">
+            All Projects
+          </span>
+          <span className="relative text-xs text-neutral-300">
+            {projects.length} project{projects.length === 1 ? "" : "s"}
+          </span>
+        </button>
       </div>
 
       <div className="mt-14 flex flex-wrap items-baseline justify-between gap-4 px-6 lg:px-12">
