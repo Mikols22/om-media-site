@@ -22,13 +22,16 @@ import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 
 const LONG_EDGE = 2048; // matches the CRM's own delivery derivative
-const slug = process.argv[2];
 const dryRun = process.argv.includes("--dry-run");
-if (!slug) { console.error("Usage: node scripts/sync-project-media.mjs <slug> [--dry-run]"); process.exit(1); }
+const all = process.argv.includes("--all");
+const slug = process.argv[2] && !process.argv[2].startsWith("--") ? process.argv[2] : null;
+if (!slug && !all) { console.error("Usage: node scripts/sync-project-media.mjs <slug>|--all [--dry-run]"); process.exit(1); }
 
 const expand = (p) => p.replace(/^~/, homedir());
 const secret = (f) => readFileSync(join(homedir(), ".om-media", f), "utf8").trim();
-const manifest = JSON.parse(readFileSync(`.hdphotohub/manifests/${slug}.json`, "utf8"));
+const manifestNames = all
+  ? readdirSync(".hdphotohub/manifests").filter((f) => f.endsWith(".json") && !f.endsWith(".result.json")).sort()
+  : [`${slug}.json`];
 const tmp = mkdtempSync(join(tmpdir(), "om-sync-"));
 process.on("exit", () => rmSync(tmp, { recursive: true, force: true }));
 
@@ -106,34 +109,53 @@ async function b2Upload(auth, fileName, bytes) {
 const auth = dryRun ? null : await b2Authorize();
 if (!dryRun) console.log(`B2 authorised (bucket ${auth.bucketId}).\n`);
 
-const result = [];
-for (const shoot of manifest.shoots) {
-  const pool = shoot.source.system === "hdphotohub"
-    ? await hdphotohubImages(shoot.source.siteId)
-    : crmImages(shoot.source.exportPath);
-  console.log(`${shoot.label} (${shoot.date}) — ${pool.length} available, ${shoot.select.length} selected`);
+let totalUploaded = 0;
+let totalSkipped = 0;
 
-  for (const [index, pick] of shoot.select.entries()) {
-    const item = pool[pick.n - 1];
-    if (!item?.url) { console.log(`  #${pick.n} MISSING in source — skipped`); continue; }
-    const file = `${String(index + 1).padStart(2, "0")}-${pick.name}.jpg`;
-    const dest = `${manifest.b2Prefix}/${shoot.id}/${file}`;
+for (const name of manifestNames) {
+  const manifest = JSON.parse(readFileSync(join(".hdphotohub/manifests", name), "utf8"));
+  console.log(`=== ${manifest.slug} ===`);
+  const result = [];
 
-    if (dryRun) { console.log(`  #${pick.n} ${item.label} -> ${dest}`); result.push({ shootId: shoot.id, dest, label: item.label }); continue; }
+  for (const shoot of manifest.shoots) {
+    let pool;
+    try {
+      pool = shoot.source.system === "hdphotohub"
+        ? await hdphotohubImages(shoot.source.siteId)
+        : crmImages(shoot.source.exportPath);
+    } catch (error) {
+      console.log(`  ${shoot.label}: source unavailable — ${error.message}`);
+      continue;
+    }
+    console.log(`  ${shoot.label} (${shoot.date ?? "no date"}) — ${pool.length} available, ${shoot.select.length} selected`);
 
-    const res = await fetch(item.url);
-    if (!res.ok) { console.log(`  #${pick.n} download HTTP ${res.status} — skipped`); continue; }
-    const raw = join(tmp, `raw-${file}`);
-    writeFileSync(raw, Buffer.from(await res.arrayBuffer()));
-    // One consistent size for the galleries, whichever source it came from.
-    execFileSync("sips", ["-Z", String(LONG_EDGE), "-s", "format", "jpeg", "-s", "formatOptions", "82", raw, "--out", join(tmp, file)], { stdio: "ignore" });
-    const bytes = readFileSync(join(tmp, file));
-    await b2Upload(auth, dest, bytes);
-    console.log(`  #${pick.n} ${item.label} -> ${dest}  (${(bytes.length / 1024).toFixed(0)} KB)`);
-    result.push({ shootId: shoot.id, dest, label: item.label });
+    for (const [index, pick] of shoot.select.entries()) {
+      const item = pool[pick.n - 1];
+      const file = `${String(index + 1).padStart(2, "0")}-${pick.name}.jpg`;
+      const dest = `${manifest.b2Prefix}/${shoot.id}/${file}`;
+      if (!item?.url) { console.log(`    #${pick.n} MISSING in source — skipped`); totalSkipped++; continue; }
+      if (dryRun) { console.log(`    #${pick.n} ${item.label} -> ${dest}`); result.push({ shootId: shoot.id, dest, label: item.label }); continue; }
+
+      try {
+        const res = await fetch(item.url);
+        if (!res.ok) { console.log(`    #${pick.n} download HTTP ${res.status} — skipped`); totalSkipped++; continue; }
+        const raw = join(tmp, `raw-${file}`);
+        writeFileSync(raw, Buffer.from(await res.arrayBuffer()));
+        execFileSync("sips", ["-Z", String(LONG_EDGE), "-s", "format", "jpeg", "-s", "formatOptions", "82", raw, "--out", join(tmp, file)], { stdio: "ignore" });
+        const bytes = readFileSync(join(tmp, file));
+        await b2Upload(auth, dest, bytes);
+        console.log(`    #${pick.n} -> ${file}  (${(bytes.length / 1024).toFixed(0)} KB)`);
+        result.push({ shootId: shoot.id, dest, label: item.label });
+        totalUploaded++;
+      } catch (error) {
+        console.log(`    #${pick.n} failed — ${error.message}`);
+        totalSkipped++;
+      }
+    }
   }
-  console.log();
+
+  writeFileSync(join(".hdphotohub/manifests", `${manifest.slug}.result.json`), JSON.stringify(result, null, 2));
+  console.log("");
 }
 
-writeFileSync(`.hdphotohub/manifests/${slug}.result.json`, JSON.stringify(result, null, 2));
-console.log(`${result.length} images ${dryRun ? "would be uploaded" : "uploaded"}. Wrote .hdphotohub/manifests/${slug}.result.json`);
+console.log(`${dryRun ? "would upload" : "uploaded"}: ${dryRun ? "(dry run)" : totalUploaded}${totalSkipped ? `, skipped ${totalSkipped}` : ""}`);

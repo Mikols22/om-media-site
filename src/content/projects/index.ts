@@ -1,15 +1,21 @@
 import { projectDate, type Project } from "@/content/projects/types";
 import { project as lakesideLowerLevelSpeakeasy } from "@/content/projects/lakeside-lower-level-speakeasy";
-import { project as riverRdNewHope } from "@/content/projects/2710-river-rd-new-hope";
+import { project as p2710RiverRdNewHope } from "@/content/projects/2710-river-rd-new-hope";
+import { project as p123CourtStNewtown } from "@/content/projects/123-court-st-newtown";
 
 /**
  * Every project, newest first. Undated projects sort last rather than first —
  * an unknown date should not outrank a known one.
  *
- * Hand-maintained for now. Once the CRM exposes published projects this file
- * is generated from that, keyed on the same slugs.
+ * Partly generated: scripts/generate-project-pages.mjs rewrites this file from
+ * .hdphotohub/selections. Hand-written projects are listed first in that
+ * script so regeneration can't drop them.
  */
-export const projects: Project[] = [riverRdNewHope, lakesideLowerLevelSpeakeasy].sort((a, b) => {
+export const projects: Project[] = [
+  lakesideLowerLevelSpeakeasy,
+  p2710RiverRdNewHope,
+  p123CourtStNewtown,
+].sort((a, b) => {
   const dateA = projectDate(a);
   const dateB = projectDate(b);
   if (dateA && dateB) return dateB.localeCompare(dateA);
