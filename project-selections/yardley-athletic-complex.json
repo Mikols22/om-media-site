@@ -1,0 +1,66 @@
+{
+  "slug": "yardley-athletic-complex",
+  "crmProjectId": "cmtipq6uv0001lh04cvxztpbb",
+  "title": "Athletic Complex Aerials — Yardley",
+  "type": "Commercial",
+  "locality": "Yardley, PA",
+  "date": "2026-09-03",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "industries": [
+    "commercial",
+    "architecture"
+  ],
+  "services": [
+    "Aerial photography",
+    "Facility photography"
+  ],
+  "description": "Aerial and ground photography of a school athletic complex in Yardley — track, turf field, courts and playgrounds, shot in one morning.",
+  "intro": [
+    "A facility shoot rather than a property one. The crest at the centre circle is the frame the client needed, and it only exists from directly overhead.",
+    "Flown and shot in a single morning: the track and turf field from the air, the courts and playgrounds from above and at eye level, and the building itself from the field.",
+    "Facilities like these are usually photographed badly from the sideline. The whole argument for a drone is in the first two frames."
+  ],
+  "images": [
+    {
+      "n": 25,
+      "name": "aerial-track-crest",
+      "alt": "Overhead aerial of the running track and turf field with the crest at the centre circle"
+    },
+    {
+      "n": 2,
+      "name": "aerial-track-oblique",
+      "alt": "The track and field from an angle with the school building along one side"
+    },
+    {
+      "n": 15,
+      "name": "playground",
+      "alt": "Playground equipment on a surfaced play area beside the school building"
+    },
+    {
+      "n": 18,
+      "name": "playground-wide",
+      "alt": "The playground from the far side with the brick school building behind"
+    },
+    {
+      "n": 13,
+      "name": "aerial-campus",
+      "alt": "Aerial over the whole campus, fields and parking laid out below"
+    },
+    {
+      "n": 10,
+      "name": "field-ground-level",
+      "alt": "The turf field and track from ground level with the building beyond"
+    },
+    {
+      "n": 30,
+      "name": "aerial-courts",
+      "alt": "Overhead aerial of the play area and courts beside the running track"
+    },
+    {
+      "n": 33,
+      "name": "aerial-courts-two",
+      "alt": "Second overhead of the courts and playground against the blue surfacing"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "slug": "7-picnic-grove-rd-frenchtown",
+  "crmProjectId": "cmtu33xal0001gm0ab12yr3gd",
+  "title": "7 Picnic Grove Rd, Frenchtown",
+  "address": "7 Picnic Grove Rd, Frenchtown, NJ",
+  "locality": "Frenchtown, NJ",
+  "date": "2026-09-25",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent",
+    "company": "B&B Luxury Properties"
+  },
+  "industries": [
+    "real-estate",
+    "architecture",
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Twilight photography",
+    "Aerial photography"
+  ],
+  "description": "A contemporary house on a Hunterdon County hillside — twilight aerials over the pool, a floating walnut stair, and rooms hung like a gallery.",
+  "intro": [
+    "White volumes, black steel and a rooftop deck, set into a clearing above Frenchtown. The house is built to be seen from the air and from the lawn, which is why half this selection is drone work at last light.",
+    "Inside it is run as a gallery. Large contemporary canvases set the palette in every room, and the furniture is kept low and pale so the art and the trees outside do the talking. The walnut stair floats free of the wall under a halo pendant.",
+    "Two kitchens — the main one in walnut and marble with a glass wine wall, and a second in white behind it. We shot through the day so the window walls read as views rather than blown-out rectangles."
+  ],
+  "images": [
+    {
+      "n": 90,
+      "name": "aerial-pool-sunset",
+      "alt": "Aerial over the property at sunset, pool and terraces lit, treeline running behind the house"
+    },
+    {
+      "n": 88,
+      "name": "twilight-terrace",
+      "alt": "The rear elevation at dusk, fire pit and terrace lit, sun breaking through the trees behind"
+    },
+    {
+      "n": 89,
+      "name": "twilight-drive",
+      "alt": "The house at twilight from the lower drive, landscape lighting through the planting"
+    },
+    {
+      "n": 85,
+      "name": "rear-elevation",
+      "alt": "The white and black rear elevation above a stone path, rooftop deck against the sky"
+    },
+    {
+      "n": 83,
+      "name": "aerial-lawn",
+      "alt": "The house and pool from the air above the lawn, woodland on every side"
+    },
+    {
+      "n": 20,
+      "name": "floating-stair",
+      "alt": "Floating walnut stair rising against a window wall, sculpture on the landing below"
+    },
+    {
+      "n": 21,
+      "name": "living-piano",
+      "alt": "Living room with a grand piano, grey swivel chairs and a portrait on the far wall"
+    },
+    {
+      "n": 23,
+      "name": "dining-stair",
+      "alt": "Dining table on a walnut pedestal beside the open stair, window wall along one side"
+    },
+    {
+      "n": 25,
+      "name": "living-art",
+      "alt": "Living room with a curved white sofa under a large contemporary portrait canvas"
+    },
+    {
+      "n": 26,
+      "name": "great-room-fireplace",
+      "alt": "Great room with a linear fireplace in a walnut surround, seating on a gold-toned rug"
+    },
+    {
+      "n": 28,
+      "name": "living-brick-fireplace",
+      "alt": "Sitting area with a white brick fireplace under a walnut mantel, leather chairs facing"
+    },
+    {
+      "n": 30,
+      "name": "kitchen-wine-wall",
+      "alt": "Kitchen with a walnut island, stone counters and a glazed wine wall beside the refrigeration"
+    },
+    {
+      "n": 31,
+      "name": "kitchen-island",
+      "alt": "The kitchen island from the far end, stools along one side and windows beyond"
+    },
+    {
+      "n": 34,
+      "name": "kitchen-second",
+      "alt": "Second kitchen in white with a walnut-fronted cooktop run and glass-front cabinetry"
+    },
+    {
+      "n": 35,
+      "name": "great-room-wide",
+      "alt": "Wide view of the great room, leather and grey seating around a glass table"
+    },
+    {
+      "n": 37,
+      "name": "sitting-curved-sofa",
+      "alt": "Curved sofa and armchairs below the portrait canvas, planting at the window"
+    },
+    {
+      "n": 43,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom with a low platform bed, chandelier above and woodland at the windows"
+    },
+    {
+      "n": 46,
+      "name": "primary-bath",
+      "alt": "Freestanding tub beside a glazed door onto a balcony, chandelier overhead"
+    },
+    {
+      "n": 49,
+      "name": "stair-from-above",
+      "alt": "Looking down the open walnut stair past a ring chandelier to the floor below"
+    }
+  ]
+}

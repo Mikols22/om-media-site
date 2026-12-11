@@ -24,6 +24,19 @@ const OUT_DIR = "src/content/projects";
 const esc = (s) => String(s).replace(/\\/g, "\\\\").replace(/"/g, '\\"');
 const camel = (slug) => slug.replace(/[^a-z0-9]+(.)/gi, (_, c) => c.toUpperCase()).replace(/^[0-9]+/, (n) => `p${n}`);
 
+/** Floor plans are picked like any other photograph but render on their own,
+ *  so they keep numbering on from the images and sit in a separate field. */
+function floorPlans(sel) {
+  const plans = sel.floorPlans ?? [];
+  if (!plans.length) return "";
+  const offset = sel.images.length;
+  return `
+  floorPlans: [
+${plans.map((im, i) => `    image("${String(offset + i + 1).padStart(2, "0")}-${im.name}.jpg", "${esc(im.alt)}"),`).join("\n")}
+  ],
+`;
+}
+
 function projectFile(sel) {
   const shootId = sel.shootId ?? "main";
   const credits = sel.client?.name
@@ -82,7 +95,7 @@ ${sel.intro.map((p) => `    "${esc(p)}",`).join("\n")}
   images: [
 ${sel.images.map((im, i) => `    image("${String(i + 1).padStart(2, "0")}-${im.name}.jpg", "${esc(im.alt)}"),`).join("\n")}
   ],
-};
+${floorPlans(sel)}};
 `;
 }
 
@@ -100,7 +113,7 @@ function manifest(sel) {
           projectId: sel.crmProjectId,
           exportPath: `~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-${sel.crmProjectId}.json`,
         },
-        select: sel.images.map((im) => ({ n: im.n, name: im.name })),
+        select: [...sel.images, ...(sel.floorPlans ?? [])].map((im) => ({ n: im.n, name: im.name })),
       },
     ],
   };

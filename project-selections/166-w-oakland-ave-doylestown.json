@@ -1,0 +1,138 @@
+{
+  "slug": "166-w-oakland-ave-doylestown",
+  "crmProjectId": "cmuq06jfe000mjm04uwlc432a",
+  "title": "166 W Oakland Ave, Doylestown",
+  "address": "166 W Oakland Ave, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "date": "2026-10-14",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Sarah Peters",
+    "role": "Listing Agent",
+    "company": "eXp — Sarah Peters Team"
+  },
+  "industries": [
+    "real-estate",
+    "architecture",
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "New construction on West Oakland Avenue — olive cabinetry, a walnut island, checkerboard marble and the hardware shot close enough to see the finish.",
+  "intro": [
+    "A new build in Doylestown borough done in the modern-farmhouse idiom, but with the specification followed through properly: olive-green cabinetry to the ceiling, a walnut island under a marble waterfall, black steel on the stair.",
+    "On a house this new the materials are the story, so roughly a third of this selection is detail work — the brass tap, the marble join on the powder-room floor, the edge of the island, the ceiling fixture against the beam. Those frames are what a builder actually uses afterwards.",
+    "Shot through a clear October day with the blinds set to keep the window glass live rather than blown."
+  ],
+  "images": [
+    {
+      "n": 1,
+      "name": "front-elevation",
+      "alt": "White board-and-batten front elevation with a deep porch and a brick walk to the steps"
+    },
+    {
+      "n": 9,
+      "name": "entry-blue-door",
+      "alt": "Entrance hall with an open blue front door, black steel stair rail and oak floors"
+    },
+    {
+      "n": 12,
+      "name": "kitchen-island",
+      "alt": "Kitchen with olive cabinetry, a walnut island and marble counters, stools along one side"
+    },
+    {
+      "n": 13,
+      "name": "kitchen-wide",
+      "alt": "The kitchen from the living end, long island under pendants with the range wall beyond"
+    },
+    {
+      "n": 16,
+      "name": "kitchen-marble",
+      "alt": "Marble waterfall edge on the island with the brass tap and open shelving behind"
+    },
+    {
+      "n": 19,
+      "name": "kitchen-cabinetry",
+      "alt": "Full-height olive cabinetry running the length of the kitchen wall"
+    },
+    {
+      "n": 21,
+      "name": "living-stone-fireplace",
+      "alt": "Living room under a vaulted ceiling, stone fireplace between windows, iron chandelier"
+    },
+    {
+      "n": 23,
+      "name": "living-second",
+      "alt": "The living room from the far side, armchairs facing the stone fireplace"
+    },
+    {
+      "n": 27,
+      "name": "dining-pass",
+      "alt": "Dining area looking through to the kitchen's olive cabinetry and range"
+    },
+    {
+      "n": 29,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom with a curved armchair, bench at the foot of the bed and shutters"
+    },
+    {
+      "n": 31,
+      "name": "powder-checkerboard",
+      "alt": "Powder room with a timber vanity, sconces and a black-and-white checkerboard floor"
+    },
+    {
+      "n": 32,
+      "name": "shower-checker",
+      "alt": "Glazed shower with a tiled half-wall over the checkerboard floor"
+    },
+    {
+      "n": 35,
+      "name": "powder-mirror",
+      "alt": "Oval mirror and stone basin against a dark patterned wallpaper"
+    },
+    {
+      "n": 50,
+      "name": "bedroom-dormer",
+      "alt": "Bedroom under a sloped ceiling with a low upholstered bed beneath a dormer window"
+    },
+    {
+      "n": 51,
+      "name": "bath-dormer",
+      "alt": "Bath with a freestanding tub under the dormer and a timber double vanity"
+    },
+    {
+      "n": 56,
+      "name": "green-tile-tub",
+      "alt": "Mossy-green square tile running the full height above a built-in tub"
+    },
+    {
+      "n": 61,
+      "name": "marble-floor-detail",
+      "alt": "Detail of the marble floor — black diamonds set into white and grey slabs"
+    },
+    {
+      "n": 66,
+      "name": "island-edge-detail",
+      "alt": "Detail of the island's timber edge against the stone counter and a turned leg"
+    },
+    {
+      "n": 72,
+      "name": "styling-detail",
+      "alt": "Close detail of styling on the counter — a brass bowl and a linen runner"
+    },
+    {
+      "n": 73,
+      "name": "ceiling-fixture",
+      "alt": "Black spoke ceiling fixture against a timber beam, seen from below"
+    },
+    {
+      "n": 83,
+      "name": "rear-elevation",
+      "alt": "The rear and garage elevation from the drive, white siding against a blue sky"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "269-glenmoor-rd-gladwyne",
+  "crmProjectId": "cmubmvtjs0001kz04ol8n2xdg",
+  "title": "269 Glenmoor Rd, Gladwyne",
+  "address": "269 Glenmoor Rd, Gladwyne, PA",
+  "locality": "Gladwyne, PA",
+  "date": "2026-09-25",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate",
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A seven-thousand-square-foot Gladwyne house built around an indoor atrium with a mature tree growing under the roof.",
+  "intro": [
+    "The atrium is the house. A full-height court open to the balcony above, planted with a tree tall enough to reach the second floor — built in, not placed, and lit from the roof.",
+    "Five frames rather than fifteen. The rooms around the atrium are formal and of their period: grasscloth in the dining room, a gold-lacquered sitting room with a Japanese screen, a living room in blue velvet.",
+    "A short selection, chosen for the rooms that are particular to this house rather than a full walkthrough."
+  ],
+  "images": [
+    {
+      "n": 1,
+      "name": "atrium",
+      "alt": "Indoor atrium planted with a mature tree, balcony running above and rooms opening off it"
+    },
+    {
+      "n": 4,
+      "name": "dining-grasscloth",
+      "alt": "Dining room with grasscloth walls, a long table and sconces either side of the art"
+    },
+    {
+      "n": 5,
+      "name": "living-blue-velvet",
+      "alt": "Living room with blue velvet seating around a glass table beneath a vaulted ceiling"
+    },
+    {
+      "n": 8,
+      "name": "sitting-screen",
+      "alt": "Sitting room with gold-lacquered panelling and a Japanese screen on the long wall"
+    },
+    {
+      "n": 16,
+      "name": "family-stone-fireplace",
+      "alt": "Family room with a stone fireplace under an arched window and a vaulted ceiling"
+    }
+  ]
+}

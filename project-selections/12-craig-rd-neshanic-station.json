@@ -1,0 +1,137 @@
+{
+  "slug": "12-craig-rd-neshanic-station",
+  "crmProjectId": "cmta6xd6l0001kv04kh39bna3",
+  "title": "12 Craig Rd, Neshanic Station",
+  "address": "12 Craig Rd, Neshanic Station, NJ",
+  "locality": "Neshanic Station, NJ",
+  "date": "2026-08-31",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Jennifer Stowe",
+    "role": "Listing Agent",
+    "company": "Compass"
+  },
+  "industries": [
+    "real-estate",
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A brick-and-timber house on a Somerset County hillside with its own vineyard — shot from the air, through the vines and room by room.",
+  "intro": [
+    "The vineyard is the reason to lead with the drone. From the ground it reads as a sloping field; from a hundred feet up the rows run clean across the hill and the whole property makes sense — house, barn, pond, creek and woodland on every side.",
+    "The house itself is a long brick-and-timber ranch that has been worked on carefully: a butcher-block island in a kitchen with windows on three sides, a white-brick fireplace in the living room, and a plant room off the back that doubles as a conservatory.",
+    "Shot in late August, which is the right month for this property — the vines are in full leaf and the fields are still green."
+  ],
+  "images": [
+    {
+      "n": 3,
+      "name": "aerial-vineyard",
+      "alt": "Aerial over the vineyard rows running down the hillside, woodland beyond"
+    },
+    {
+      "n": 54,
+      "name": "front-elevation",
+      "alt": "Brick and timber front elevation behind a paved path and mature planting"
+    },
+    {
+      "n": 14,
+      "name": "entry-hall",
+      "alt": "Entrance hall with a console under a gilt mirror, dining room through the opening"
+    },
+    {
+      "n": 15,
+      "name": "dining-room",
+      "alt": "Dining room with a long table, painted sideboard and windows to the garden"
+    },
+    {
+      "n": 17,
+      "name": "kitchen-island",
+      "alt": "Kitchen with a painted island, windows on two walls and the hillside beyond"
+    },
+    {
+      "n": 19,
+      "name": "kitchen-butcher-block",
+      "alt": "The kitchen from the breakfast end, butcher-block island under a black pendant"
+    },
+    {
+      "n": 20,
+      "name": "breakfast-bay",
+      "alt": "Breakfast table in a window bay looking out over the fields"
+    },
+    {
+      "n": 21,
+      "name": "kitchen-glass-cabinet",
+      "alt": "The kitchen from the far side, glass-fronted dresser against the wall"
+    },
+    {
+      "n": 23,
+      "name": "rear-entry",
+      "alt": "Rear entrance hall with a glazed door, console table and a mirror above"
+    },
+    {
+      "n": 24,
+      "name": "plant-room",
+      "alt": "Plant room with a round table surrounded by foliage under a bank of windows"
+    },
+    {
+      "n": 25,
+      "name": "living-fireplace",
+      "alt": "Living room with a white brick fireplace, sofas on a patterned rug"
+    },
+    {
+      "n": 27,
+      "name": "bedroom-first",
+      "alt": "Bedroom with a panelled door, desk under the window and oak floors"
+    },
+    {
+      "n": 29,
+      "name": "primary-bath",
+      "alt": "Bath with a freestanding tub beside the window and a double vanity"
+    },
+    {
+      "n": 33,
+      "name": "bath-walnut",
+      "alt": "Second bath with a walnut vanity, framed mirror and a glazed shower"
+    },
+    {
+      "n": 34,
+      "name": "bedroom-yellow",
+      "alt": "Bedroom with a built-in desk between windows and a quilted bed"
+    },
+    {
+      "n": 38,
+      "name": "bedroom-third",
+      "alt": "Bedroom with a dark chest, bedside lamp and shutters at the window"
+    },
+    {
+      "n": 57,
+      "name": "pole-barn",
+      "alt": "Timber pole barn standing at the edge of the mown field"
+    },
+    {
+      "n": 5,
+      "name": "aerial-vines-pond",
+      "alt": "Aerial over the vine rows with the barn roofs and the pond below"
+    },
+    {
+      "n": 7,
+      "name": "aerial-creek",
+      "alt": "Aerial over the property showing the creek winding through the fields"
+    },
+    {
+      "n": 10,
+      "name": "aerial-wide",
+      "alt": "Wide aerial of the whole holding, house and outbuildings among the woodland"
+    },
+    {
+      "n": 12,
+      "name": "outbuilding-flag",
+      "alt": "Small timber outbuilding on the lawn beside a flagpole"
+    }
+  ]
+}

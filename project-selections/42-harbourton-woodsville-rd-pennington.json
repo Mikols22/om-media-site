@@ -1,0 +1,120 @@
+{
+  "slug": "42-harbourton-woodsville-rd-pennington",
+  "crmProjectId": "cmsndoqvd0001if04zwni0iy3",
+  "title": "42 Harbourton Woodsville Rd, Pennington",
+  "address": "42 Harbourton Woodsville Rd, Pennington, NJ",
+  "locality": "Pennington, NJ",
+  "date": "2026-08-14",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent",
+    "company": "Kurfiss Sotheby's International Realty"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A white clapboard country house on a wooded Hopewell Township lot — two fireplaces, a window wall onto the garden and a playroom in the attic.",
+  "intro": [
+    "Dormers, a stone chimney and white clapboard, set well back on a wooded lot. The house has grown over time and the photographs follow that — the older rooms at the front, the big glazed addition across the back.",
+    "That addition is the best thing here: a living room with a window wall onto the garden, so the room changes colour through the day. We shot it mid-morning when the light is still coming through the trees rather than over them.",
+    "A full-house selection rather than a highlight reel — the gym, the nursery and the attic playroom are in it too, because on a family house those are the rooms buyers are counting."
+  ],
+  "images": [
+    {
+      "n": 5,
+      "name": "rear-lawn",
+      "alt": "The rear elevation across the lawn, dormers along the roof and planting to the terrace"
+    },
+    {
+      "n": 9,
+      "name": "front-chimney",
+      "alt": "The front of the house with the stone chimney breast and the drive sweeping past"
+    },
+    {
+      "n": 10,
+      "name": "dining-room",
+      "alt": "Dining room with a wooden table, white chairs and a pendant above"
+    },
+    {
+      "n": 11,
+      "name": "dining-to-sunroom",
+      "alt": "The dining room looking through to the sunroom and its arched windows"
+    },
+    {
+      "n": 13,
+      "name": "family-stone-fireplace",
+      "alt": "Family room with a stone fireplace under a beamed ceiling and blue walls"
+    },
+    {
+      "n": 15,
+      "name": "living-window-wall",
+      "alt": "Living room with a wall of windows onto the garden and seating facing in"
+    },
+    {
+      "n": 16,
+      "name": "living-brick-fireplace",
+      "alt": "The same room from the other end, brick fireplace and armchairs by the window"
+    },
+    {
+      "n": 17,
+      "name": "kitchen-teal-island",
+      "alt": "Cherry kitchen with a teal-tiled island, stools along one side"
+    },
+    {
+      "n": 19,
+      "name": "kitchen-brick",
+      "alt": "The kitchen from the far end with exposed brick beside the range"
+    },
+    {
+      "n": 23,
+      "name": "home-gym",
+      "alt": "Home gym with a treadmill and bike in front of windows on two walls"
+    },
+    {
+      "n": 24,
+      "name": "bath-skylight",
+      "alt": "Bath with a corner tub under a skylight and a timber vanity run"
+    },
+    {
+      "n": 27,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom under a vaulted ceiling with windows on three sides"
+    },
+    {
+      "n": 29,
+      "name": "nursery",
+      "alt": "Nursery with a cot against pale blue walls and a window to the garden"
+    },
+    {
+      "n": 32,
+      "name": "bedroom-office",
+      "alt": "Bedroom in use as an office, desk under a bank of windows"
+    },
+    {
+      "n": 34,
+      "name": "attic-playroom",
+      "alt": "Attic playroom under the sloped ceiling with a train table and floor cushions"
+    },
+    {
+      "n": 36,
+      "name": "drive-garages",
+      "alt": "The drive with the garage doors and the dormered roofline above"
+    },
+    {
+      "n": 42,
+      "name": "house-from-lawn",
+      "alt": "The house seen across the mown lawn from the edge of the trees"
+    },
+    {
+      "n": 43,
+      "name": "fire-pit",
+      "alt": "Fire-pit seating area on the lawn beside ornamental grasses"
+    }
+  ]
+}

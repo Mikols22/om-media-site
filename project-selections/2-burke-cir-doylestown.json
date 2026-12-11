@@ -1,0 +1,137 @@
+{
+  "slug": "2-burke-cir-doylestown",
+  "crmProjectId": "cmu2qh8qh0003gm0a0bofsg8c",
+  "title": "2 Burke Cir, Doylestown",
+  "address": "2 Burke Cir, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "date": "2026-09-25",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Laurie Dau",
+    "role": "Listing Agent",
+    "company": "Laurie Dau Team"
+  },
+  "industries": [
+    "real-estate",
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Twilight photography"
+  ],
+  "description": "A Doylestown colonial shot at dusk and through the house — a two-storey entry, a grey kitchen built for a crowd, and a covered porch with its own fireplace.",
+  "intro": [
+    "The twilight frame leads for a reason: the fire pit lit on the front lawn, the windows warm, and the whole elevation sitting in that ten-minute window when the sky still has colour in it.",
+    "Inside it is a well-kept family colonial — a two-storey entry under a Palladian window, a dining room in soft blue, and a kitchen with an island long enough to seat five and a coffee bar built into the run beside it.",
+    "The back of the house is where the owners clearly live: a vaulted family room with a corner fireplace, a bar on the lower level, and a covered porch with a stone fireplace and a television for the autumn."
+  ],
+  "images": [
+    {
+      "n": 67,
+      "name": "twilight-front",
+      "alt": "The front of the house at dusk, fire pit lit on the lawn and the windows glowing"
+    },
+    {
+      "n": 14,
+      "name": "entry-hall",
+      "alt": "Two-storey entrance hall with a black-railed stair and the front door standing open"
+    },
+    {
+      "n": 15,
+      "name": "entry-palladian",
+      "alt": "The entry from the landing, Palladian window above and wainscot running the hall"
+    },
+    {
+      "n": 16,
+      "name": "office-blue",
+      "alt": "Office with a navy accent wall, metal-framed desk and shelving beside the window"
+    },
+    {
+      "n": 17,
+      "name": "powder-sage",
+      "alt": "Sage-green powder room with a pedestal basin, sconces and framed prints"
+    },
+    {
+      "n": 19,
+      "name": "dining-room",
+      "alt": "Dining room in pale blue with upholstered chairs under a candle chandelier"
+    },
+    {
+      "n": 22,
+      "name": "kitchen-island",
+      "alt": "Grey kitchen with a long island, pendant lights and stools along one side"
+    },
+    {
+      "n": 24,
+      "name": "coffee-bar",
+      "alt": "Coffee bar built into the cabinetry run with open timber shelves above"
+    },
+    {
+      "n": 26,
+      "name": "kitchen-second",
+      "alt": "The kitchen from the far end, counters running to the cooktop wall"
+    },
+    {
+      "n": 27,
+      "name": "kitchen-wide",
+      "alt": "Wide view of the kitchen and island with the family room beyond"
+    },
+    {
+      "n": 28,
+      "name": "family-vaulted",
+      "alt": "Vaulted family room with a corner fireplace and doors to the garden"
+    },
+    {
+      "n": 30,
+      "name": "sitting-room",
+      "alt": "Sitting area with a tufted ottoman and windows onto the lawn, kitchen beyond"
+    },
+    {
+      "n": 34,
+      "name": "lower-bar",
+      "alt": "Lower-level bar with a timber counter, stools and a navy backbar wall"
+    },
+    {
+      "n": 37,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom with a sliding barn door through to the bath"
+    },
+    {
+      "n": 38,
+      "name": "bedroom-second",
+      "alt": "Bedroom with a wall-mounted television, sofa and shelving under the window"
+    },
+    {
+      "n": 42,
+      "name": "bath-sage",
+      "alt": "Bath with sage-green cabinetry, a double vanity and a built-in tub"
+    },
+    {
+      "n": 47,
+      "name": "bedroom-third",
+      "alt": "Bedroom with green curtains and a low upholstered headboard"
+    },
+    {
+      "n": 48,
+      "name": "living-from-above",
+      "alt": "The family room seen from the landing above, sofas around a low table"
+    },
+    {
+      "n": 52,
+      "name": "mudroom-lockers",
+      "alt": "Mudroom with built-in lockers, timber shelves and hooks along the wall"
+    },
+    {
+      "n": 54,
+      "name": "cooktop-detail",
+      "alt": "Detail of the cooktop and patterned tile splashback with a brass tap beyond"
+    },
+    {
+      "n": 65,
+      "name": "covered-porch",
+      "alt": "Covered porch with a stone fireplace, curved sectional and a view to the lawn"
+    }
+  ]
+}

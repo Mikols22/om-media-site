@@ -1,0 +1,97 @@
+{
+  "slug": "110-pine-valley-rd-doylestown",
+  "crmProjectId": "cmu7c6eos0001jt04f7t65984",
+  "title": "110 Pine Valley Rd, Doylestown",
+  "address": "110 Pine Valley Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "date": "2026-09-22",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Clinton Polchan",
+    "role": "Listing Agent",
+    "company": "Class-Harlan Real Estate"
+  },
+  "industries": [
+    "real-estate",
+    "lifestyle"
+  ],
+  "services": [
+    "Architectural photography",
+    "Twilight photography",
+    "Aerial photography"
+  ],
+  "description": "A Doylestown property where the grounds are the listing — a private tennis court, a pool in mature gardens, and twilight frames of both.",
+  "intro": [
+    "Some houses are sold by their rooms. This one is sold by everything around them: a full-size tennis court, a pool ringed with hydrangeas, bluestone terraces, and lawns under oaks old enough to shade half of them.",
+    "So the selection is deliberately weighted outside. Two twilight frames with the house lit, two aerials to show the court and the whole parcel, and the rest at ground level through the gardens.",
+    "The brick paver with the cast medallion set into it is in here for a reason. On a property that has been gardened for decades, those details are the evidence."
+  ],
+  "images": [
+    {
+      "n": 41,
+      "name": "twilight-house",
+      "alt": "The house at dusk with the windows lit and the lawn running out in front"
+    },
+    {
+      "n": 42,
+      "name": "twilight-pool",
+      "alt": "The pool at twilight with hydrangeas along the far side and the house lit behind"
+    },
+    {
+      "n": 28,
+      "name": "front-brick",
+      "alt": "Brick front elevation with green shutters behind a white picket fence"
+    },
+    {
+      "n": 8,
+      "name": "pool-hydrangeas",
+      "alt": "The pool from the terrace with hydrangeas banked along the planting beds"
+    },
+    {
+      "n": 2,
+      "name": "aerial-tennis-court",
+      "alt": "Overhead aerial of the private tennis court set into the lawn and planting"
+    },
+    {
+      "n": 4,
+      "name": "aerial-property",
+      "alt": "Aerial over the whole property showing the house, court and gardens together"
+    },
+    {
+      "n": 11,
+      "name": "pool-summer",
+      "alt": "The pool in full sun with the terrace and loungers along one side"
+    },
+    {
+      "n": 23,
+      "name": "lawn-oak",
+      "alt": "Lawn under a mature oak with the house visible through the planting"
+    },
+    {
+      "n": 24,
+      "name": "lawn-wide",
+      "alt": "Wide lawn running to the treeline under a blue sky"
+    },
+    {
+      "n": 30,
+      "name": "paver-medallion",
+      "alt": "Detail of a cast medallion set into the brick paving"
+    },
+    {
+      "n": 35,
+      "name": "bluestone-terrace",
+      "alt": "Bluestone terrace with a table and umbrella beside the planting beds"
+    },
+    {
+      "n": 37,
+      "name": "pool-through-planting",
+      "alt": "The pool seen through the shrub border from the far side of the garden"
+    },
+    {
+      "n": 39,
+      "name": "pool-from-lawn",
+      "alt": "The pool from the lawn with the house and mature trees behind"
+    }
+  ]
+}

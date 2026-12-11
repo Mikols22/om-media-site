@@ -1,0 +1,76 @@
+{
+  "slug": "corporate-headshots-cranford",
+  "crmProjectId": "cmsow08b3000bl404rq019l1s",
+  "title": "Corporate Headshots — Cranford, NJ",
+  "type": "Commercial",
+  "locality": "Cranford, NJ",
+  "date": "2026-09-15",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "industries": [
+    "headshots",
+    "commercial"
+  ],
+  "services": [
+    "Corporate headshots",
+    "On-location portraiture"
+  ],
+  "description": "A full-team corporate headshot day shot on location in Cranford, New Jersey — one lighting setup, one backdrop, every portrait matching.",
+  "intro": [
+    "A whole office in a single session, photographed on location rather than in a studio. The backdrop and the lighting are set once and not touched again, which is the only way a team page ends up looking like a team page.",
+    "Head-and-shoulders for everyone, three-quarter and full-length for those who needed them. Same height, same distance, same key — so a portrait taken at nine in the morning sits next to one taken at four without anyone noticing.",
+    "Consistency across a full team is the entire job on a corporate headshot day. Individual frames are easy; forty frames that match are not."
+  ],
+  "images": [
+    {
+      "n": 2,
+      "name": "headshot-01",
+      "alt": "Corporate headshot on a grey-blue backdrop, head and shoulders, soft key from the left"
+    },
+    {
+      "n": 5,
+      "name": "headshot-02",
+      "alt": "Corporate headshot in a dark suit and tie against a graduated grey-blue backdrop"
+    },
+    {
+      "n": 11,
+      "name": "headshot-03",
+      "alt": "Corporate headshot in navy, head and shoulders, matching backdrop and lighting"
+    },
+    {
+      "n": 13,
+      "name": "headshot-04",
+      "alt": "Corporate headshot on the grey-blue backdrop, three-quarter turn to camera"
+    },
+    {
+      "n": 15,
+      "name": "headshot-05",
+      "alt": "Corporate headshot in a pinstripe top against the graduated backdrop"
+    },
+    {
+      "n": 18,
+      "name": "headshot-06",
+      "alt": "Corporate headshot in a dark blazer, head and shoulders, even key lighting"
+    },
+    {
+      "n": 21,
+      "name": "headshot-07",
+      "alt": "Corporate headshot in black, three-quarter length against the grey-blue backdrop"
+    },
+    {
+      "n": 25,
+      "name": "headshot-08",
+      "alt": "Corporate headshot in a dark blazer with the same backdrop and key"
+    },
+    {
+      "n": 32,
+      "name": "portrait-full-01",
+      "alt": "Full-length corporate portrait in a dark suit on the grey-blue backdrop"
+    },
+    {
+      "n": 37,
+      "name": "portrait-full-02",
+      "alt": "Full-length corporate portrait, hands clasped, matching the rest of the set"
+    }
+  ]
+}

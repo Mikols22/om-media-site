@@ -1,0 +1,110 @@
+{
+  "slug": "10-berkshire-way-milford",
+  "crmProjectId": "cmubmyodk0001le04sabb6sgg",
+  "title": "10 Berkshire Way, Milford",
+  "address": "10 Berkshire Way, Milford, NJ",
+  "locality": "Milford, NJ",
+  "date": "2026-09-29",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Jennifer Stowe",
+    "role": "Listing Agent",
+    "company": "Compass"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone-fronted colonial on a striped lawn in Hunterdon County, with a timber equipment barn at the back of the property.",
+  "intro": [
+    "Cut lawn, stone front, a curved stair behind the door. This is a well-kept suburban colonial photographed honestly — what the rooms look like on a bright September morning, not what they would look like restyled.",
+    "Two family rooms, both with fireplaces, and a cherry kitchen that opens to a breakfast area with doors to the deck. Upstairs the primary suite has a sitting area and a bath with a corner tub.",
+    "The timber equipment barn at the back is worth the frame — on a property with this much ground it is the detail that separates it from every other colonial in the township."
+  ],
+  "images": [
+    {
+      "n": 10,
+      "name": "front-lawn",
+      "alt": "Stone and siding front elevation across a striped lawn under mature trees"
+    },
+    {
+      "n": 11,
+      "name": "entry-stair",
+      "alt": "Entrance hall with a curved stair, tiled floor and a chest against the wall"
+    },
+    {
+      "n": 13,
+      "name": "sitting-bay",
+      "alt": "Sitting room in a bay window with armchairs and a sofa facing in"
+    },
+    {
+      "n": 15,
+      "name": "family-brick-fireplace",
+      "alt": "Family room with a brick fireplace, television above and windows either side"
+    },
+    {
+      "n": 17,
+      "name": "family-second",
+      "alt": "Second family room with a sectional facing a corner fireplace"
+    },
+    {
+      "n": 18,
+      "name": "breakfast-area",
+      "alt": "Breakfast table beside glazed doors with the kitchen behind"
+    },
+    {
+      "n": 20,
+      "name": "kitchen-island",
+      "alt": "Cherry kitchen with a granite island, pendant lights and stools"
+    },
+    {
+      "n": 22,
+      "name": "kitchen-second",
+      "alt": "The kitchen from the far end, cooktop run and the family room beyond"
+    },
+    {
+      "n": 26,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom with a four-poster, ceiling fan and a sitting area beyond"
+    },
+    {
+      "n": 32,
+      "name": "primary-bath",
+      "alt": "Bath with a double vanity, corner jetted tub and a glazed shower"
+    },
+    {
+      "n": 34,
+      "name": "bath-tub",
+      "alt": "The jetted tub under the window with the tiled shower beside it"
+    },
+    {
+      "n": 37,
+      "name": "bedroom-guest",
+      "alt": "Guest bedroom with an upholstered headboard and a window with a valance"
+    },
+    {
+      "n": 40,
+      "name": "stair-from-above",
+      "alt": "Looking down the curved stair to the tiled hall below"
+    },
+    {
+      "n": 48,
+      "name": "rear-elevation",
+      "alt": "The rear elevation from the lawn, deck and walkout below the main floor"
+    },
+    {
+      "n": 50,
+      "name": "equipment-barn",
+      "alt": "Timber equipment barn with tractors parked under the open bay"
+    },
+    {
+      "n": 52,
+      "name": "covered-porch",
+      "alt": "Covered porch with a ceiling fan looking out over the deck and steps"
+    }
+  ]
+}

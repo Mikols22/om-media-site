@@ -1,0 +1,80 @@
+{
+  "slug": "1006-buckingham-way-yardley",
+  "crmProjectId": "cmtj3zppb0001jv041jhalj8u",
+  "title": "1006 Buckingham Way, Yardley",
+  "address": "1006 Buckingham Way, Yardley, PA",
+  "locality": "Yardley, PA",
+  "date": "2026-09-14",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent",
+    "company": "Kurfiss Sotheby's International Realty"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A mid-century Yardley house photographed empty — a panelled library, a teal sunroom, and the architecture left to carry the frame.",
+  "intro": [
+    "Vacant, unstaged, and shot that way on purpose. White clapboard, a black front door with sidelights, and a long lawn in front.",
+    "With nothing in the rooms the job is to keep them square and keep the light even — no furniture to anchor a wide angle, so every vertical has to be true or the picture falls over. The floors are the best thing in the house and they get the room to show.",
+    "The panelled library with the built-in desk is the frame to look at. It is the one room in the house that was clearly built for somebody in particular."
+  ],
+  "images": [
+    {
+      "n": 26,
+      "name": "front-elevation",
+      "alt": "White clapboard house with a dark roof behind mature trees"
+    },
+    {
+      "n": 1,
+      "name": "front-door",
+      "alt": "Black front door with sidelights standing open onto the step"
+    },
+    {
+      "n": 2,
+      "name": "living-room-empty",
+      "alt": "Empty living room with a fireplace, yellow walls and timber floors"
+    },
+    {
+      "n": 5,
+      "name": "sunroom-teal",
+      "alt": "Teal sunroom with a bank of windows on two walls and a glazed door to the garden"
+    },
+    {
+      "n": 9,
+      "name": "kitchen",
+      "alt": "Cherry kitchen with a breakfast counter and stool, window above the sink"
+    },
+    {
+      "n": 11,
+      "name": "kitchen-passage",
+      "alt": "Kitchen passage with cabinetry along one wall and the laundry beyond"
+    },
+    {
+      "n": 13,
+      "name": "breakfast-counter",
+      "alt": "Breakfast counter with a stool against wainscot panelling, sink beyond"
+    },
+    {
+      "n": 15,
+      "name": "library-panelled",
+      "alt": "Panelled library with a built-in desk and shelving between the windows"
+    },
+    {
+      "n": 16,
+      "name": "second-living-empty",
+      "alt": "Second empty living room with a fireplace and windows on two walls"
+    },
+    {
+      "n": 33,
+      "name": "house-from-lawn",
+      "alt": "The house seen across the lawn from the far side of the garden"
+    }
+  ]
+}

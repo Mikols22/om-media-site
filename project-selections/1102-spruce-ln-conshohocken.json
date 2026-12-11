@@ -1,0 +1,125 @@
+{
+  "slug": "1102-spruce-ln-conshohocken",
+  "crmProjectId": "cmtlzx0360001jw04fav9yk9w",
+  "title": "1102 Spruce Ln, Conshohocken",
+  "address": "1102 Spruce Ln, Conshohocken, PA",
+  "locality": "Conshohocken, PA",
+  "date": "2026-09-10",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate",
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A fully designed colonial in Conshohocken — champagne and bronze throughout, a curved iron stair, and a great room shot from the landing above.",
+  "intro": [
+    "Every room in this house has been worked on. The palette holds from the front door to the top floor — champagne, bone, bronze and glass — and the fixtures are the kind that photograph well: a gold starburst over the dining table, a sunburst in the breakfast bay, a crystal ring above the tub.",
+    "With interiors this considered the job is to show the design decisions rather than just the square footage. Several of these are shot from the landing looking down, which is the only way to read how a two-storey room is actually composed.",
+    "One frame is a straight overhead of the sofa and coffee table — the styling photographed as styling. Interior designers use that frame more than any other."
+  ],
+  "images": [
+    {
+      "n": 7,
+      "name": "front-elevation",
+      "alt": "White colonial front elevation with black shutters behind clipped planting"
+    },
+    {
+      "n": 41,
+      "name": "entry-curved-stair",
+      "alt": "Entrance hall with a curved iron-railed stair against patterned wallpaper"
+    },
+    {
+      "n": 35,
+      "name": "stair-landing",
+      "alt": "The curved stair from the landing, runner on the treads and a sculpture below"
+    },
+    {
+      "n": 33,
+      "name": "breakfast-bay",
+      "alt": "Breakfast room in a bay window under a gold sunburst chandelier"
+    },
+    {
+      "n": 31,
+      "name": "living-bay",
+      "alt": "Living room with a pale sofa in the bay window and built-in shelving beside"
+    },
+    {
+      "n": 30,
+      "name": "dining-starburst",
+      "alt": "Dining room with a round table under a gold starburst fixture, art on both walls"
+    },
+    {
+      "n": 36,
+      "name": "great-room",
+      "alt": "Two-storey great room with a fireplace between tall windows, sofa and armchairs"
+    },
+    {
+      "n": 27,
+      "name": "great-room-above",
+      "alt": "The great room seen from the landing, zebra rug and seating laid out below"
+    },
+    {
+      "n": 28,
+      "name": "styling-overhead",
+      "alt": "Straight overhead of the sofa, throw pillows and a styled coffee table"
+    },
+    {
+      "n": 37,
+      "name": "great-room-wide",
+      "alt": "The great room from the far corner, fireplace and television wall in one view"
+    },
+    {
+      "n": 39,
+      "name": "kitchen-waterfall",
+      "alt": "Kitchen with a waterfall island, upholstered stools and brass pendants"
+    },
+    {
+      "n": 38,
+      "name": "kitchen-breakfast",
+      "alt": "Kitchen and breakfast table in one view under a bronze chandelier"
+    },
+    {
+      "n": 40,
+      "name": "kitchen-galley",
+      "alt": "White kitchen galley with a long stone counter and pendants over the sink"
+    },
+    {
+      "n": 16,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom in champagne tones with a mirrored chest and a starburst fixture"
+    },
+    {
+      "n": 17,
+      "name": "bedroom-vaulted",
+      "alt": "Bedroom under a vaulted ceiling with a mirrored wall and a glass pendant"
+    },
+    {
+      "n": 19,
+      "name": "bath-tub-bay",
+      "alt": "Soaking tub set in a shuttered bay beneath a crystal ring chandelier"
+    },
+    {
+      "n": 20,
+      "name": "bath-vanity",
+      "alt": "Bath with a lit mirror over a white vanity and a glazed shower beside the tub"
+    },
+    {
+      "n": 13,
+      "name": "living-second",
+      "alt": "Sitting room with a white sofa, red cushions and a herringbone rug"
+    },
+    {
+      "n": 25,
+      "name": "bedroom-bay",
+      "alt": "Bedroom with a bay window, dome pendant and a television on the wall"
+    }
+  ]
+}

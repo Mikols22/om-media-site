@@ -1,0 +1,91 @@
+{
+  "slug": "909-new-brunswick-ave-phillipsburg",
+  "crmProjectId": "cmvs49bcr0003jp082ns9651m",
+  "title": "909 New Brunswick Ave, Phillipsburg",
+  "address": "909 New Brunswick Ave, Phillipsburg, NJ",
+  "locality": "Phillipsburg, NJ",
+  "date": "2026-11-02",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Tara DiBianca",
+    "role": "Listing Agent",
+    "company": "Coldwell Banker Hearthside"
+  },
+  "industries": [
+    "real-estate",
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A colonial farmhouse and its stone outbuilding in Warren County — strong period colour inside, photographed in early November.",
+  "intro": [
+    "Two buildings: a white colonial farmhouse with black shutters, and a stone outbuilding of the same age standing across the drive. We shot the stone building into the sun deliberately — it is the older structure and the flare is what the morning actually looked like.",
+    "Inside, the previous owners committed to colour and it suits the house: a red stair hall, a yellow dining room, a blue living room with a brick fireplace. There is a point where neutralising a period interior in post is dishonest, and this house is well past it.",
+    "The knotty-pine back stair and the panelled office with the map wallpaper are the kind of rooms that get cut from a ten-photo set. On a house like this they are the reason someone drives out to see it."
+  ],
+  "images": [
+    {
+      "n": 38,
+      "name": "front-elevation",
+      "alt": "White colonial farmhouse behind a red maple on an open lawn"
+    },
+    {
+      "n": 46,
+      "name": "stone-outbuilding",
+      "alt": "Stone outbuilding across the gravel drive with the sun breaking behind it"
+    },
+    {
+      "n": 35,
+      "name": "red-stair-hall",
+      "alt": "Stair hall with red patterned wallpaper, white balusters and a round rug"
+    },
+    {
+      "n": 7,
+      "name": "dining-room",
+      "alt": "Dining room in yellow with a traditional table and a chandelier above"
+    },
+    {
+      "n": 9,
+      "name": "living-room-blue",
+      "alt": "Blue living room with a brick fireplace, leather sofas and a patterned rug"
+    },
+    {
+      "n": 2,
+      "name": "kitchen",
+      "alt": "Kitchen with timber cabinetry, a breakfast table and a navy accent wall"
+    },
+    {
+      "n": 6,
+      "name": "sunroom",
+      "alt": "Sunroom with a bench, plants and a black glazed door to the garden"
+    },
+    {
+      "n": 11,
+      "name": "fireplace-mantel",
+      "alt": "Brick fireplace with a white mantel against a blue wall"
+    },
+    {
+      "n": 15,
+      "name": "bedroom",
+      "alt": "Bedroom with a four-poster, timber floors and a stair rising beside it"
+    },
+    {
+      "n": 20,
+      "name": "office-wallpaper",
+      "alt": "Panelled office with map-patterned wallpaper, a desk and built-in bookshelves"
+    },
+    {
+      "n": 33,
+      "name": "pine-back-stair",
+      "alt": "Looking down a knotty-pine back stair with patterned paper on the wall"
+    },
+    {
+      "n": 51,
+      "name": "grounds",
+      "alt": "The grounds in early November, bare trees and low sun across the grass"
+    }
+  ]
+}

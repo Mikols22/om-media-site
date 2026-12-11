@@ -1,0 +1,163 @@
+{
+  "slug": "1740-lenape-rd-west-chester",
+  "crmProjectId": "cmv9igzyx001tl306awhiyter",
+  "title": "1740 Lenape Rd, West Chester",
+  "address": "1740 Lenape Rd, West Chester, PA",
+  "locality": "West Chester, PA",
+  "date": "2026-10-21",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Nate Machowski",
+    "role": "Listing Agent",
+    "company": "Compass"
+  },
+  "industries": [
+    "real-estate",
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Twilight photography",
+    "Aerial photography"
+  ],
+  "description": "A stone country estate above West Chester — twilight exteriors, stone-arched rooms, a bank barn and a walled pool, photographed over a full day.",
+  "intro": [
+    "Fieldstone, and a lot of it. The house runs long and low along the ridge, with a round stone tower at one end and the walls carried straight through into the rooms — an arch between the kitchen and the breakfast room, a fireplace wall in the billiards room, a stair rising against bare stone.",
+    "We shot the exteriors at both ends of the day. The twilight frames are the ones that sell a stone house: the windows go warm, the mortar lines stop fighting the light, and the whole elevation reads as one mass instead of a pattern.",
+    "The property is as much of the story as the house — a bank barn with the tractors still in it, a pebble-mosaic courtyard, a wisteria arbour over a brick walk, the pool terrace, and a workshop that looks exactly as a workshop should."
+  ],
+  "images": [
+    {
+      "n": 138,
+      "name": "twilight-front",
+      "alt": "The long stone elevation at twilight, windows lit, the drive sweeping past the front"
+    },
+    {
+      "n": 135,
+      "name": "twilight-tower",
+      "alt": "The house at dusk from the drive, the round stone tower rising at the far end"
+    },
+    {
+      "n": 24,
+      "name": "twilight-ridge",
+      "alt": "The house seen across the paddock at sunset, a post-and-rail fence running the length of the field"
+    },
+    {
+      "n": 26,
+      "name": "twilight-entrance",
+      "alt": "The stone entrance front lit from within at dusk, terraced planting banked below"
+    },
+    {
+      "n": 29,
+      "name": "stair-hall",
+      "alt": "Entrance hall with a white-painted open stair and a console beneath a hunting print"
+    },
+    {
+      "n": 31,
+      "name": "stair-spiral",
+      "alt": "Looking up the curved stair well to a starburst fixture on the landing wall"
+    },
+    {
+      "n": 36,
+      "name": "study-stone-wall",
+      "alt": "Study with a bare stone wall behind a partners desk, a run of windows along the opposite side"
+    },
+    {
+      "n": 38,
+      "name": "dining-room",
+      "alt": "Formal dining room in white, long table under a candle chandelier, French doors on two walls"
+    },
+    {
+      "n": 41,
+      "name": "kitchen-stone",
+      "alt": "Kitchen with pine cabinetry, soapstone counters and the original stone wall left exposed"
+    },
+    {
+      "n": 44,
+      "name": "kitchen-arch",
+      "alt": "Looking through a stone arch from the terracotta-floored hall into the kitchen"
+    },
+    {
+      "n": 48,
+      "name": "breakfast-arch",
+      "alt": "Breakfast table set into a stone arch with a beamed ceiling and a deep window seat"
+    },
+    {
+      "n": 49,
+      "name": "living-room",
+      "alt": "Long living room in white with built-in bookcases, oak floors and seating at the far end"
+    },
+    {
+      "n": 51,
+      "name": "sitting-room",
+      "alt": "Sitting room with a pair of white sofas facing a fireplace, tall windows on three sides"
+    },
+    {
+      "n": 55,
+      "name": "billiards-room",
+      "alt": "Billiards room under heavy beams, stone fireplace and arch, pool table lit from above"
+    },
+    {
+      "n": 59,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom with an upholstered headboard between two windows, pale walls throughout"
+    },
+    {
+      "n": 62,
+      "name": "primary-bath",
+      "alt": "Marble bath with a glazed shower, tub beneath the window and a view through to the bedroom"
+    },
+    {
+      "n": 68,
+      "name": "library-ladder",
+      "alt": "Library with a rolling ladder against floor-to-ceiling bookcases and a window seat"
+    },
+    {
+      "n": 74,
+      "name": "sitting-equestrian",
+      "alt": "Sitting room with a pair of leather armchairs below an equestrian portrait"
+    },
+    {
+      "n": 112,
+      "name": "courtyard-mosaic",
+      "alt": "Stone outbuilding range across a courtyard laid with a circular pebble mosaic"
+    },
+    {
+      "n": 114,
+      "name": "workshop",
+      "alt": "Workshop in the stone undercroft, benches and tools against the stone wall"
+    },
+    {
+      "n": 118,
+      "name": "bank-barn",
+      "alt": "Timber bank barn with tractors under the open bay, autumn trees behind"
+    },
+    {
+      "n": 124,
+      "name": "pool-terrace",
+      "alt": "Pool with loungers along one side, the guest house and trees beyond"
+    },
+    {
+      "n": 121,
+      "name": "wisteria-arbour",
+      "alt": "Brick walk running under a wisteria arbour, hydrangeas banked along a stone wall"
+    },
+    {
+      "n": 128,
+      "name": "guest-house-dining",
+      "alt": "Guest house dining room with a beamed timber ceiling, stone fireplace and brick floor"
+    },
+    {
+      "n": 131,
+      "name": "stone-stair",
+      "alt": "Stone stair rising beside a rough fieldstone wall under a timber beam"
+    },
+    {
+      "n": 133,
+      "name": "guest-loft",
+      "alt": "Guest house loft with a ship's ladder to a timber mezzanine, seating below"
+    }
+  ]
+}

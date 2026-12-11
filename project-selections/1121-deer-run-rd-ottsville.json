@@ -1,0 +1,91 @@
+{
+  "slug": "1121-deer-run-rd-ottsville",
+  "crmProjectId": "cmt2zwzxt0001jl04thxwxke9",
+  "title": "1121 Deer Run Rd, Ottsville",
+  "address": "1121 Deer Run Rd, Ottsville, PA",
+  "locality": "Ottsville, PA",
+  "date": "2026-09-02",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Clinton Polchan",
+    "role": "Listing Agent",
+    "company": "Class-Harlan Real Estate"
+  },
+  "industries": [
+    "real-estate",
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A nineteenth-century Bucks County farmhouse taken back to the studs and finished in white — photographed empty, with a red standing-seam roof and a two-storey porch.",
+  "intro": [
+    "A gut renovation, finished and not yet lived in. Stucco over stone, a new red standing-seam roof, and a two-storey porch across the front.",
+    "Photographing an empty house is a different job. There is no furniture to carry the frame, so the architecture has to: the stair, the window reveals, the way the floorboards run, the line where the new white plaster meets the old stone end wall.",
+    "Three bedrooms in seventeen hundred square feet. The exteriors are from three sides so the stone gable and the porch both read properly."
+  ],
+  "images": [
+    {
+      "n": 24,
+      "name": "front-red-roof",
+      "alt": "Stucco farmhouse with a red standing-seam roof and black shutters on an open lawn"
+    },
+    {
+      "n": 1,
+      "name": "entry",
+      "alt": "Entrance with a glazed door, new oak floors and the stair rising beyond"
+    },
+    {
+      "n": 4,
+      "name": "stair",
+      "alt": "New timber stair with a white rail, kitchen cabinetry visible to the right"
+    },
+    {
+      "n": 6,
+      "name": "kitchen-white",
+      "alt": "White kitchen with stone counters, a brass tap and a window above the sink"
+    },
+    {
+      "n": 8,
+      "name": "kitchen-island",
+      "alt": "Kitchen with a black island under pendant lights and white cabinetry behind"
+    },
+    {
+      "n": 9,
+      "name": "living-room-empty",
+      "alt": "Empty living room with wide oak boards and windows on two walls"
+    },
+    {
+      "n": 12,
+      "name": "room-empty-doors",
+      "alt": "Empty room with panelled doors, white walls and light from the window"
+    },
+    {
+      "n": 13,
+      "name": "bath-marble",
+      "alt": "Bath with a marble-tiled shower surround and a walnut vanity with an arched mirror"
+    },
+    {
+      "n": 15,
+      "name": "room-empty-wide",
+      "alt": "Empty room with a sloped ceiling and windows at both ends"
+    },
+    {
+      "n": 17,
+      "name": "porch-upper",
+      "alt": "The upper level of the two-storey porch looking out over the fields"
+    },
+    {
+      "n": 22,
+      "name": "exterior-porch",
+      "alt": "The front of the house with the two-storey porch and red roof against the sky"
+    },
+    {
+      "n": 27,
+      "name": "exterior-stone-gable",
+      "alt": "The stone end wall and gable with the porch running along the front"
+    }
+  ]
+}

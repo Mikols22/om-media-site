@@ -1,0 +1,90 @@
+{
+  "slug": "flourtown-kitchen-total-pro",
+  "crmProjectId": "cmnnbt94u00it3mnpj2uggj6c",
+  "title": "Flourtown Kitchen & Sunroom — Total Pro Contracting",
+  "type": "Commercial",
+  "locality": "Flourtown, PA",
+  "date": "2026-09-25",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Total Pro Contracting",
+    "role": "General Contractor"
+  },
+  "industries": [
+    "interior-design",
+    "commercial"
+  ],
+  "services": [
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "A kitchen and sunroom renovation in Flourtown, photographed for the contractor — dark cabinetry, brass fittings and a plaster hood.",
+  "intro": [
+    "A renovation portfolio shoot rather than a listing. The client is the contractor, so the brief is different: the work has to be legible, and the finishes have to hold up at close range.",
+    "The kitchen is dark stained cabinetry against white tile, with a plaster hood, brass sconces and a brass bridge tap over a honed stone counter. Half these frames are shot tight — the tap, the hood return, the cabinet door, the ceiling fitting — because those are the ones that go in a bid presentation.",
+    "The sunroom at the end of the house is the other half of the job: white beadboard, new glazing on three sides, and a room that didn't previously exist in any useful form."
+  ],
+  "images": [
+    {
+      "n": 2,
+      "name": "dining-to-garden",
+      "alt": "Dining table under a brass linear chandelier with glazed doors to the garden"
+    },
+    {
+      "n": 5,
+      "name": "dining-wide",
+      "alt": "The dining room from the far side, windows on two walls and the kitchen beyond"
+    },
+    {
+      "n": 8,
+      "name": "kitchen-range",
+      "alt": "Dark stained kitchen cabinetry with a plaster hood over a stainless range"
+    },
+    {
+      "n": 10,
+      "name": "plaster-hood",
+      "alt": "The plaster hood and brass sconce above the cooktop and stone splashback"
+    },
+    {
+      "n": 12,
+      "name": "hood-return",
+      "alt": "The hood return against the stone counter with brass hardware on the drawers"
+    },
+    {
+      "n": 13,
+      "name": "brass-tap",
+      "alt": "Brass bridge tap and pot filler over a honed stone counter"
+    },
+    {
+      "n": 16,
+      "name": "chandelier-detail",
+      "alt": "Brass chandelier with white shades against a curved plaster arch"
+    },
+    {
+      "n": 19,
+      "name": "counter-detail",
+      "alt": "Detail of the dark cabinetry meeting the stone counter beneath the hood"
+    },
+    {
+      "n": 25,
+      "name": "cabinet-doors",
+      "alt": "Painted cabinet doors with slim pulls, photographed square to the face"
+    },
+    {
+      "n": 29,
+      "name": "ceiling-fitting",
+      "alt": "Black and brass ceiling fitting photographed from directly below"
+    },
+    {
+      "n": 32,
+      "name": "sunroom",
+      "alt": "Sunroom in white beadboard with sofas along two walls and glazing all round"
+    },
+    {
+      "n": 35,
+      "name": "sunroom-wide",
+      "alt": "The sunroom from the far end, ceiling fan above and windows on three sides"
+    }
+  ]
+}

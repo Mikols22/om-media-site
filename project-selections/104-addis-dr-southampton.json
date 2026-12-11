@@ -1,0 +1,112 @@
+{
+  "slug": "104-addis-dr-southampton",
+  "crmProjectId": "cmu5s2krb0001jm04p8sas5a6",
+  "title": "104 Addis Dr, Southampton",
+  "address": "104 Addis Dr, Southampton, PA",
+  "locality": "Southampton, PA",
+  "date": "2026-09-18",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Martin Millner",
+    "role": "Listing Agent",
+    "company": "Keller Williams"
+  },
+  "industries": [
+    "real-estate",
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A brick-and-stone colonial in Southampton — a curved two-storey stair, a window wall in the family room and a paver patio built for a crowd.",
+  "intro": [
+    "Brick and stone, a turret bay and a curved stair behind the front door. The overhead drone frame is here because on a lot this shape it is the only way to show how the house sits — the whole footprint, the drive and the garden read in one picture.",
+    "The family room is the room the house is built around: two storeys high, a stone fireplace on one wall and a stack of windows on the other. We shot it twice, once level and once from the stair, because neither frame tells the whole story alone.",
+    "Four and a half thousand square feet, photographed room by room rather than as highlights."
+  ],
+  "images": [
+    {
+      "n": 2,
+      "name": "front-elevation",
+      "alt": "Brick and stone front elevation with a turret bay and planting along the path"
+    },
+    {
+      "n": 9,
+      "name": "aerial-overhead",
+      "alt": "Straight-down aerial of the house and garden showing the full footprint"
+    },
+    {
+      "n": 12,
+      "name": "curved-stair",
+      "alt": "Curved stair rising from the entrance hall with a runner on the treads"
+    },
+    {
+      "n": 15,
+      "name": "dining-room",
+      "alt": "Formal dining room with panelled walls, a traditional table and a chandelier"
+    },
+    {
+      "n": 17,
+      "name": "living-room",
+      "alt": "Living room under a vaulted ceiling with windows to the garden"
+    },
+    {
+      "n": 18,
+      "name": "kitchen-island",
+      "alt": "White kitchen with a granite island, dark base cabinets and stools"
+    },
+    {
+      "n": 20,
+      "name": "kitchen-cooktop",
+      "alt": "The kitchen from the far side, cooktop island and the breakfast room beyond"
+    },
+    {
+      "n": 22,
+      "name": "breakfast-shutters",
+      "alt": "Breakfast room with timber cabinetry, plantation shutters and a bay"
+    },
+    {
+      "n": 24,
+      "name": "family-two-storey",
+      "alt": "Two-storey family room with a stone fireplace and a wall of windows"
+    },
+    {
+      "n": 26,
+      "name": "family-from-stair",
+      "alt": "The family room seen from the stair, balcony rail across the upper level"
+    },
+    {
+      "n": 29,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom with a tray ceiling and a sitting area beyond the bed"
+    },
+    {
+      "n": 33,
+      "name": "primary-bath",
+      "alt": "Bath with a corner tub set below arched windows and a long vanity"
+    },
+    {
+      "n": 37,
+      "name": "bedroom-striped",
+      "alt": "Child's bedroom with striped blue walls, a window seat and a rocking chair"
+    },
+    {
+      "n": 46,
+      "name": "front-wide",
+      "alt": "The front of the house from the lawn with mature planting either side"
+    },
+    {
+      "n": 49,
+      "name": "patio-fire-pit",
+      "alt": "Paver patio with a fire pit and seating, the garden running away behind"
+    },
+    {
+      "n": 56,
+      "name": "side-elevation",
+      "alt": "The side elevation from the lawn, brick and stone under a clear sky"
+    }
+  ]
+}

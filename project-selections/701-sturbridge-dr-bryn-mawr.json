@@ -1,0 +1,133 @@
+{
+  "slug": "701-sturbridge-dr-bryn-mawr",
+  "crmProjectId": "cmtna0i5l0001jo04cxit5sbd",
+  "title": "701 Sturbridge Dr, Bryn Mawr",
+  "address": "701 Sturbridge Dr, Bryn Mawr, PA",
+  "locality": "Bryn Mawr, PA",
+  "date": "2026-09-10",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate",
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Floor plans"
+  ],
+  "description": "A grey-walled Bryn Mawr colonial with arched windows throughout, a billiards room on the lower level, and measured floor plans for all three storeys.",
+  "intro": [
+    "Arched windows set the rhythm of this house — in the dining room, either side of the family-room fireplace, and again on the upper landing. Painting the walls a single mid-grey was a good decision; it lets the white trim draw those arches rather than competing with them.",
+    "The plan runs deep: formal rooms at the front, a two-storey family room and a cherry kitchen across the back, five bedrooms above, and a billiards room on the lower level.",
+    "We measured and drew the floor plans for all three storeys on the same visit. They are at the bottom of this page."
+  ],
+  "images": [
+    {
+      "n": 5,
+      "name": "front-elevation",
+      "alt": "Front elevation behind a specimen tree on a clipped lawn"
+    },
+    {
+      "n": 12,
+      "name": "entry-hall",
+      "alt": "Entrance hall with patterned wallpaper, a curved stair and the front door open to the garden"
+    },
+    {
+      "n": 13,
+      "name": "dining-room",
+      "alt": "Dining room with a coffered ceiling, arched windows and upholstered chairs"
+    },
+    {
+      "n": 15,
+      "name": "living-fireplace",
+      "alt": "Living room with a stone mantel between arched windows and a chaise facing"
+    },
+    {
+      "n": 19,
+      "name": "family-two-storey",
+      "alt": "Two-storey family room with a fireplace flanked by tall arched windows"
+    },
+    {
+      "n": 22,
+      "name": "study",
+      "alt": "Study with a built-in desk under a window and a sofa against the far wall"
+    },
+    {
+      "n": 24,
+      "name": "family-to-kitchen",
+      "alt": "The family room looking through to the kitchen, fireplace on the left"
+    },
+    {
+      "n": 25,
+      "name": "breakfast-room",
+      "alt": "Breakfast table on a rug beside French doors, kitchen visible beyond"
+    },
+    {
+      "n": 27,
+      "name": "kitchen-island",
+      "alt": "Cherry kitchen with a granite island, stools and tall windows above the sink"
+    },
+    {
+      "n": 28,
+      "name": "kitchen-skylight",
+      "alt": "The kitchen from the far end, cooktop island below a skylit vaulted ceiling"
+    },
+    {
+      "n": 32,
+      "name": "upper-landing",
+      "alt": "Upper landing above the curved stair, wallpaper carrying up the wall"
+    },
+    {
+      "n": 37,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom with a tufted headboard against a navy wall and a bay beyond"
+    },
+    {
+      "n": 38,
+      "name": "primary-bath",
+      "alt": "Navy bath with a built-in tub under a shuttered window and a glazed shower"
+    },
+    {
+      "n": 41,
+      "name": "bedroom-child",
+      "alt": "Bedroom with a low bed, shelving and two windows onto the garden"
+    },
+    {
+      "n": 43,
+      "name": "billiards-room",
+      "alt": "Lower-level billiards room with a pool table and framed prints on the wall"
+    },
+    {
+      "n": 52,
+      "name": "pool-through-trees",
+      "alt": "The pool and terrace seen through the trees from the lawn"
+    },
+    {
+      "n": 53,
+      "name": "patio-sectional",
+      "alt": "Stone patio with a navy sectional, the rear elevation rising behind"
+    }
+  ],
+  "floorPlans": [
+    {
+      "n": 1,
+      "name": "floor-plan-lower",
+      "alt": "OM Media measured floor plan — lower level"
+    },
+    {
+      "n": 2,
+      "name": "floor-plan-first",
+      "alt": "OM Media measured floor plan — first floor"
+    },
+    {
+      "n": 3,
+      "name": "floor-plan-second",
+      "alt": "OM Media measured floor plan — second floor"
+    }
+  ]
+}

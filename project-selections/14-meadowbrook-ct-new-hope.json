@@ -1,0 +1,105 @@
+{
+  "slug": "14-meadowbrook-ct-new-hope",
+  "crmProjectId": "cmuzitrt40001lb06as6q5ye1",
+  "title": "14 Meadowbrook Ct, New Hope",
+  "address": "14 Meadowbrook Ct, New Hope, PA",
+  "locality": "New Hope, PA",
+  "date": "2026-10-13",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Louise Williamson",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate",
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A New Hope townhome finished to a single specification top to bottom — a navy-island kitchen, a lower-level bar and gym, and a stone terrace with a fire table.",
+  "intro": [
+    "Nearly four thousand square feet over three floors, and the finish level does not drop on any of them. Plantation shutters throughout, the same trim detail from the entry to the lower level, and a navy island in a white kitchen as the one piece of colour.",
+    "The lower level is doing real work — a second family room, a bar with its own dishwasher, and a gym. On a townhome that is what buyers want to see, so it gets as many frames as the main floor.",
+    "We finished outside on the terrace in mid-October, which is the only week the maple behind it looks like that."
+  ],
+  "images": [
+    {
+      "n": 38,
+      "name": "front-elevation",
+      "alt": "Brick and stone townhome elevation with clipped planting along the path"
+    },
+    {
+      "n": 1,
+      "name": "entry-shutters",
+      "alt": "Entrance hall with glazed doors, plantation shutters and a lantern above"
+    },
+    {
+      "n": 3,
+      "name": "office",
+      "alt": "Office with a desk against the window, shelving and a guitar in the corner"
+    },
+    {
+      "n": 4,
+      "name": "great-room",
+      "alt": "Great room with a fireplace and television, dining table beyond"
+    },
+    {
+      "n": 6,
+      "name": "dining-room",
+      "alt": "Dining table under a linear pendant beside doors to the terrace"
+    },
+    {
+      "n": 7,
+      "name": "kitchen-navy-island",
+      "alt": "White kitchen with a navy island, pendant above and open shelving by the hood"
+    },
+    {
+      "n": 10,
+      "name": "butlers-pantry",
+      "alt": "Butler's pantry with glass-front cabinets, a wine fridge and a stone counter"
+    },
+    {
+      "n": 14,
+      "name": "lower-family",
+      "alt": "Lower-level family room with a white sectional and the stair beyond"
+    },
+    {
+      "n": 15,
+      "name": "lower-bar",
+      "alt": "Lower-level bar with stools, timber shelves and a run of white cabinetry"
+    },
+    {
+      "n": 17,
+      "name": "home-gym",
+      "alt": "Home gym with a bench, bike and mat under recessed lighting"
+    },
+    {
+      "n": 22,
+      "name": "second-office",
+      "alt": "Second office with a wooden desk, pendant light and wainscot panelling"
+    },
+    {
+      "n": 23,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom with an upholstered headboard between two lamps and corner windows"
+    },
+    {
+      "n": 26,
+      "name": "walk-in-closet",
+      "alt": "Fitted walk-in closet with hanging rails on three sides and a central island"
+    },
+    {
+      "n": 27,
+      "name": "primary-bath",
+      "alt": "Marble bath with a freestanding tub, glazed shower and shuttered window"
+    },
+    {
+      "n": 41,
+      "name": "terrace-fire-table",
+      "alt": "Stone terrace with a fire table, built-in grill and an autumn maple behind"
+    }
+  ]
+}
