@@ -64,8 +64,11 @@ ${lines.join("\n")}
 
 function projectFile(sel) {
   const shoots = shootsOf(sel);
-  const credits = sel.client?.name
-    ? `\n  credits: [\n    {\n      name: "${esc(sel.client.name)}",\n      role: "${esc(sel.client.role ?? "Listing Agent")}",${sel.client.company ? `\n      company: "${esc(sel.client.company)}",` : ""}\n    },\n  ],\n`
+  // A co-listed property has two agents. Both get credited on one page
+  // rather than the shoot being split across two half-pages.
+  const people = Array.isArray(sel.client) ? sel.client : sel.client?.name ? [sel.client] : [];
+  const credits = people.length
+    ? `\n  credits: [\n${people.map((c) => `    {\n      name: "${esc(c.name)}",\n      role: "${esc(c.role ?? "Listing Agent")}",${c.company ? `\n      company: "${esc(c.company)}",` : ""}\n    },`).join("\n")}\n  ],\n`
     : "\n";
   const sourced = sel.videos ?? videoMap[sel.crmProjectId] ?? [];
   const videos = sourced.length

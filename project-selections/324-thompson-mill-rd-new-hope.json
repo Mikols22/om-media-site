@@ -1,0 +1,82 @@
+{
+  "slug": "324-thompson-mill-rd-new-hope",
+  "crmProjectId": "cmo7q0wpv0001lb040omh74un",
+  "title": "324 Thompson Mill Rd, New Hope",
+  "type": "Real Estate",
+  "address": "324 Thompson Mill Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "date": "2026-05-04",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent",
+    "company": "Kurfiss Sotheby's International Realty"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone farmhouse on acreage with a timber bank barn beside it, photographed empty in early May.",
+  "intro": [
+    "Stone and clapboard on open ground, with a bank barn across the yard and fields running away behind.",
+    "Photographed vacant. The house gets four frames and the barn gets three, which is the right proportion — the barn is the thing a buyer cannot build.",
+    "Inside the barn the original frame is intact, with a loft and threshing floor still legible."
+  ],
+  "images": [
+    {
+      "n": 3,
+      "name": "farmhouse",
+      "alt": "The stone and clapboard farmhouse from the drive"
+    },
+    {
+      "n": 16,
+      "name": "aerial-field",
+      "alt": "Aerial of the house standing in its field"
+    },
+    {
+      "n": 13,
+      "name": "aerial-fields",
+      "alt": "Aerial over the surrounding fields and treelines"
+    },
+    {
+      "n": 17,
+      "name": "barn-exterior",
+      "alt": "The timber bank barn from outside"
+    },
+    {
+      "n": 36,
+      "name": "barn-frame",
+      "alt": "Inside the barn, the original timber frame"
+    },
+    {
+      "n": 39,
+      "name": "barn-loft",
+      "alt": "The barn loft beneath its trusses"
+    },
+    {
+      "n": 31,
+      "name": "living-green",
+      "alt": "Living room with a stone fireplace and green walls"
+    },
+    {
+      "n": 28,
+      "name": "empty-room-stone",
+      "alt": "An empty room with exposed stone and oak floors"
+    },
+    {
+      "n": 44,
+      "name": "elevation-lane",
+      "alt": "The stone elevation from the lane"
+    },
+    {
+      "n": 20,
+      "name": "fields",
+      "alt": "The fields rolling away behind the property"
+    }
+  ]
+}

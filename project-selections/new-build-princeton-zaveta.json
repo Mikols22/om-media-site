@@ -1,0 +1,80 @@
+{
+  "slug": "new-build-princeton-zaveta",
+  "crmProjectId": "cmnnbtplw019i3mnpxn34npg4",
+  "title": "A New House — Princeton",
+  "type": "Commercial",
+  "locality": "Princeton, NJ",
+  "date": "2026-05-13",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Zaveta Custom Homes",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Aerial photography",
+    "Detail photography"
+  ],
+  "description": "A large new house in Princeton photographed for the builder, before the interiors went in — elevations, stonework and the detail that shows the standard.",
+  "intro": [
+    "Photographed for the builder rather than for a sale, at the point where the shell and the exterior detail are finished and the interiors are not.",
+    "That is a useful moment to shoot. The cast stone, the balustrades, the ironwork and the roofing are all visible and none of it is yet hidden behind furniture or planting.",
+    "Half the frames are close: the cornice return, the slate course, the door ironwork. Those are what a builder shows a client who is choosing between firms."
+  ],
+  "images": [
+    {
+      "n": 3,
+      "name": "aerial",
+      "alt": "Aerial of the new house and its grounds"
+    },
+    {
+      "n": 22,
+      "name": "front-elevation",
+      "alt": "The front elevation across the motor court"
+    },
+    {
+      "n": 15,
+      "name": "aerial-grounds",
+      "alt": "Aerial over the house and the land around it"
+    },
+    {
+      "n": 11,
+      "name": "arched-entrance",
+      "alt": "The arched entrance with its cast stone surround"
+    },
+    {
+      "n": 24,
+      "name": "iron-door",
+      "alt": "The wrought-iron and glass front door"
+    },
+    {
+      "n": 32,
+      "name": "exterior-stair",
+      "alt": "The curved exterior stair and its balustrade"
+    },
+    {
+      "n": 39,
+      "name": "cornice-detail",
+      "alt": "Cornice and balustrade detail against the sky"
+    },
+    {
+      "n": 41,
+      "name": "slate-roof",
+      "alt": "Detail of the slate roof and its courses"
+    },
+    {
+      "n": 26,
+      "name": "garage-wing",
+      "alt": "The garage wing and motor court"
+    },
+    {
+      "n": 21,
+      "name": "builder-sign",
+      "alt": "The builder's sign at the roadside"
+    }
+  ]
+}

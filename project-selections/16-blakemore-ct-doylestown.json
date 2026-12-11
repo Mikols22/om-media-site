@@ -1,0 +1,99 @@
+{
+  "slug": "16-blakemore-ct-doylestown",
+  "crmProjectId": "cmodbqdz60001jv04pey8x0wm",
+  "title": "16 Blakemore Ct, Doylestown",
+  "type": "Real Estate",
+  "address": "16 Blakemore Ct, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "date": "2026-05-02",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Clinton Polchan",
+    "role": "Listing Agent",
+    "company": "Class-Harlan Real Estate"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Floor plans"
+  ],
+  "description": "A brick carriage home in Doylestown with a vaulted living room, a library wall and a deck into the trees.",
+  "intro": [
+    "Brick and clapboard on a quiet court, well kept and simply presented.",
+    "The two rooms worth the drive are the vaulted living room with its arched window and the library with shelving to the ceiling.",
+    "Measured plans at the bottom."
+  ],
+  "images": [
+    {
+      "n": 41,
+      "name": "front-elevation",
+      "alt": "The brick front elevation from the court"
+    },
+    {
+      "n": 40,
+      "name": "from-drive",
+      "alt": "The house from the drive with its planting"
+    },
+    {
+      "n": 7,
+      "name": "living-vaulted",
+      "alt": "Vaulted living room with an arched window above"
+    },
+    {
+      "n": 12,
+      "name": "white-kitchen",
+      "alt": "White kitchen with a central island"
+    },
+    {
+      "n": 10,
+      "name": "library",
+      "alt": "Library with built-in shelving and a desk below the window"
+    },
+    {
+      "n": 16,
+      "name": "dining-room",
+      "alt": "Dining room with a corner cabinet"
+    },
+    {
+      "n": 26,
+      "name": "bedroom",
+      "alt": "Bedroom in pale blue with windows on two walls"
+    },
+    {
+      "n": 31,
+      "name": "bath",
+      "alt": "Bath with a double vanity and a glazed shower"
+    },
+    {
+      "n": 28,
+      "name": "walk-in-closet",
+      "alt": "Fitted walk-in closet with hanging rails and drawers"
+    },
+    {
+      "n": 38,
+      "name": "deck",
+      "alt": "The deck looking out into the trees"
+    }
+  ],
+  "floorPlans": [
+    {
+      "n": 1,
+      "name": "floor-plan-1",
+      "alt": "OM Media measured floor plan — ground floor"
+    },
+    {
+      "n": 2,
+      "name": "floor-plan-2",
+      "alt": "OM Media measured floor plan — first floor"
+    },
+    {
+      "n": 3,
+      "name": "floor-plan-3",
+      "alt": "OM Media measured floor plan — second floor"
+    }
+  ]
+}

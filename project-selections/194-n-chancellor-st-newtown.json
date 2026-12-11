@@ -1,0 +1,81 @@
+{
+  "slug": "194-n-chancellor-st-newtown",
+  "crmProjectId": "cmnxdxpmt0002l50414ob68o4",
+  "title": "194 N Chancellor St, Newtown",
+  "type": "Real Estate",
+  "address": "194 N Chancellor St, Newtown, PA",
+  "locality": "Newtown, PA",
+  "date": "2026-04-17",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Revi Haviv",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A restored Victorian on North Chancellor Street — checkerboard floors, exposed brick in the bedroom, a wine cellar and a carriage house.",
+  "intro": [
+    "Yellow clapboard behind a white picket fence, with a porch that wraps two sides. The restoration kept the period and skipped the gloom: checkerboard marble, unlacquered brass, white kitchen, oak vanities.",
+    "The primary bedroom is the room that makes the house — exposed brick to the ceiling, arched windows on two walls.",
+    "A carriage house at the back, and a proper wine cellar below."
+  ],
+  "images": [
+    {
+      "n": 10,
+      "name": "front-porch",
+      "alt": "The yellow clapboard house with its wraparound porch behind a picket fence"
+    },
+    {
+      "n": 37,
+      "name": "screened-porch",
+      "alt": "The screened porch looking out over the garden"
+    },
+    {
+      "n": 29,
+      "name": "kitchen-checkerboard",
+      "alt": "White kitchen with brass fittings over a checkerboard floor"
+    },
+    {
+      "n": 26,
+      "name": "dining-room",
+      "alt": "Dining room with a long table under a brass chandelier"
+    },
+    {
+      "n": 59,
+      "name": "primary-brick",
+      "alt": "Primary bedroom with exposed brick and arched windows"
+    },
+    {
+      "n": 62,
+      "name": "primary-bath",
+      "alt": "Primary bath with an oak vanity and brass taps"
+    },
+    {
+      "n": 46,
+      "name": "wine-cellar",
+      "alt": "Timber racking in the wine cellar"
+    },
+    {
+      "n": 72,
+      "name": "oak-stair",
+      "alt": "The oak stair rising from the hall"
+    },
+    {
+      "n": 18,
+      "name": "carriage-house",
+      "alt": "The carriage house across the yard"
+    },
+    {
+      "n": 9,
+      "name": "aerial-newtown",
+      "alt": "Aerial over Newtown with the house below"
+    }
+  ]
+}

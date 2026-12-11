@@ -1,0 +1,80 @@
+{
+  "slug": "501-glen-arbor-dr-penn-wynne",
+  "crmProjectId": "cmot2g3mc0003jl04tzxoxq6o",
+  "title": "501 Glen Arbor Dr, Penn Wynne",
+  "type": "Real Estate",
+  "address": "501 Glen Arbor Dr, Penn Wynne, PA",
+  "locality": "Penn Wynne, PA",
+  "date": "2026-05-14",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Jason Katz",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A brick house in Penn Wynne with the azaleas out, staged mid-century and photographed in a morning.",
+  "intro": [
+    "Brick, bay windows and a mature garden, photographed the week the azaleas came out — which on a house this size is the difference between a listing and a good listing.",
+    "Inside it has been staged with some restraint: mid-century seating, a spiral stair, and nothing fighting the light from the garden."
+  ],
+  "images": [
+    {
+      "n": 3,
+      "name": "front-azaleas",
+      "alt": "The brick front with azaleas in flower"
+    },
+    {
+      "n": 5,
+      "name": "aerial",
+      "alt": "Overhead aerial of the house and garden"
+    },
+    {
+      "n": 21,
+      "name": "living-spiral-stair",
+      "alt": "Living room with the spiral stair rising beside it"
+    },
+    {
+      "n": 22,
+      "name": "living-midcentury",
+      "alt": "Living room with mid-century seating on a pale rug"
+    },
+    {
+      "n": 26,
+      "name": "kitchen",
+      "alt": "Kitchen with white cabinetry and stainless appliances"
+    },
+    {
+      "n": 24,
+      "name": "dining",
+      "alt": "Dining area beneath a glass pendant"
+    },
+    {
+      "n": 29,
+      "name": "family-bay",
+      "alt": "Family room with a sectional in the bay window"
+    },
+    {
+      "n": 32,
+      "name": "bedroom",
+      "alt": "Bedroom with a ceiling fan and windows on two walls"
+    },
+    {
+      "n": 35,
+      "name": "bath",
+      "alt": "Bath with a pedestal basin and a patterned curtain"
+    },
+    {
+      "n": 19,
+      "name": "rear-garden",
+      "alt": "The back garden under mature planting"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "250-river-rd-new-hope",
+  "crmProjectId": "cmnomh1tt000bl204558474os",
+  "title": "250 River Rd, New Hope",
+  "type": "Real Estate",
+  "address": "250 River Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "date": "2026-04-12",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Louise Williamson",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A loft at the Waterworks in New Hope — a converted mill standing over the Delaware, with the river through every window.",
+  "intro": [
+    "The Waterworks is a nineteenth-century mill complex built out over the river, and the unit faces straight down it.",
+    "We flew the drone over the water rather than the building, because the thing a buyer is paying for here is not the elevation — it is being on the river.",
+    "Inside it is pale maple and white, with a balcony out over the race."
+  ],
+  "images": [
+    {
+      "n": 4,
+      "name": "mill-over-river",
+      "alt": "The red mill building standing over the Delaware"
+    },
+    {
+      "n": 2,
+      "name": "waterworks-terraces",
+      "alt": "The Waterworks terraces running along the water"
+    },
+    {
+      "n": 27,
+      "name": "river-from-balcony",
+      "alt": "The river seen from the balcony"
+    },
+    {
+      "n": 19,
+      "name": "kitchen",
+      "alt": "Kitchen in pale maple with a breakfast bar"
+    },
+    {
+      "n": 17,
+      "name": "living-river",
+      "alt": "Living and dining with the river through the windows"
+    },
+    {
+      "n": 18,
+      "name": "window-wall",
+      "alt": "The window wall out over the water"
+    },
+    {
+      "n": 45,
+      "name": "living-green-sofa",
+      "alt": "Living room with a green sectional and river light"
+    },
+    {
+      "n": 31,
+      "name": "bath",
+      "alt": "Bath with twin basins below lit mirrors"
+    },
+    {
+      "n": 35,
+      "name": "entrance",
+      "alt": "The Waterworks entrance and its planting"
+    },
+    {
+      "n": 43,
+      "name": "canal",
+      "alt": "The canal running alongside the property"
+    }
+  ]
+}

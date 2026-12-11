@@ -1,0 +1,81 @@
+{
+  "slug": "203-wecks-pond-rd-new-hope",
+  "crmProjectId": "cmnxe73lc000aky04rre0h7kh",
+  "title": "203 Wecks Pond Rd, New Hope",
+  "type": "Real Estate",
+  "address": "203 Wecks Pond Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "date": "2026-04-22",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Denise Edelblut",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A French-provincial estate in New Hope with a fountain court, a tiered cinema and a garage finished like a showroom.",
+  "intro": [
+    "A circular drive around a fountain, a two-storey entrance hall and a curved stair. Formal, and photographed as such — symmetrical where the house is symmetrical.",
+    "Below stairs it loosens up: a billiards room, a wet bar, a tiered home cinema, and a garage with a tiled floor and a sports car parked on it.",
+    "Shot in late April with the beds in flower."
+  ],
+  "images": [
+    {
+      "n": 1,
+      "name": "fountain-court",
+      "alt": "The front elevation across the circular drive and fountain"
+    },
+    {
+      "n": 5,
+      "name": "aerial",
+      "alt": "Aerial of the house and grounds"
+    },
+    {
+      "n": 10,
+      "name": "rear-porch",
+      "alt": "The rear elevation with its covered porch"
+    },
+    {
+      "n": 25,
+      "name": "curved-stair",
+      "alt": "The curved stair in the two-storey entrance hall"
+    },
+    {
+      "n": 38,
+      "name": "great-room",
+      "alt": "Two-storey great room with a stone fireplace"
+    },
+    {
+      "n": 41,
+      "name": "kitchen",
+      "alt": "Kitchen with a central island and cherry cabinetry"
+    },
+    {
+      "n": 22,
+      "name": "cinema",
+      "alt": "The home cinema with tiered seating"
+    },
+    {
+      "n": 19,
+      "name": "billiards",
+      "alt": "The billiards room with its table under pendants"
+    },
+    {
+      "n": 32,
+      "name": "library",
+      "alt": "Cherry library with built-in shelving"
+    },
+    {
+      "n": 59,
+      "name": "show-garage",
+      "alt": "The finished garage with a sports car on its tiled floor"
+    }
+  ]
+}

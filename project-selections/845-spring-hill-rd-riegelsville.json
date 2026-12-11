@@ -1,0 +1,105 @@
+{
+  "slug": "845-spring-hill-rd-riegelsville",
+  "crmProjectId": "cmp4b0h980001ky046nd7znff",
+  "title": "845 Spring Hill Rd, Riegelsville",
+  "type": "Real Estate",
+  "address": "845 Spring Hill Rd, Riegelsville, PA",
+  "locality": "Riegelsville, PA",
+  "date": "2026-05-26",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": [
+    {
+      "name": "Lavinia Smerconish",
+      "role": "Co-Listing Agent"
+    },
+    {
+      "name": "Carl Gambino",
+      "role": "Co-Listing Agent"
+    }
+  ],
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography",
+    "Floor plans"
+  ],
+  "description": "A black timber barn conversion with a pool, set in rolling farmland — heavy timber frame inside, long views in every direction.",
+  "intro": [
+    "Black board-and-batten with a red standing-seam roof, a lap pool along one side, and nothing but farmland for miles. The aerials are here to show that: field patterns running to the ridge in every frame.",
+    "Inside, the original barn frame is left doing its job — trusses overhead, posts through the middle of rooms, white plaster and glass filling the gaps.",
+    "Measured plans at the bottom."
+  ],
+  "images": [
+    {
+      "n": 7,
+      "name": "barn-and-pool",
+      "alt": "The black barn and its pool set in open farmland"
+    },
+    {
+      "n": 9,
+      "name": "aerial-pool",
+      "alt": "Aerial over the barn, pool and fields"
+    },
+    {
+      "n": 20,
+      "name": "barn-elevation",
+      "alt": "The barn elevation seen across the field"
+    },
+    {
+      "n": 23,
+      "name": "aerial-farmland",
+      "alt": "Aerial over the surrounding farmland to the ridge"
+    },
+    {
+      "n": 49,
+      "name": "kitchen-trusses",
+      "alt": "Kitchen set beneath the barn trusses"
+    },
+    {
+      "n": 51,
+      "name": "bar-window-wall",
+      "alt": "A bar with stools against a full-height window wall"
+    },
+    {
+      "n": 55,
+      "name": "living-stone-fireplace",
+      "alt": "Living room with a stone fireplace under the timber frame"
+    },
+    {
+      "n": 74,
+      "name": "loft-seating",
+      "alt": "Loft seating tucked under the beams"
+    },
+    {
+      "n": 80,
+      "name": "pool-terrace",
+      "alt": "The lap pool with its lounge terrace"
+    },
+    {
+      "n": 45,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom under the exposed timber frame"
+    }
+  ],
+  "floorPlans": [
+    {
+      "n": 2,
+      "name": "floor-plan-1",
+      "alt": "OM Media measured floor plan — ground floor"
+    },
+    {
+      "n": 3,
+      "name": "floor-plan-2",
+      "alt": "OM Media measured floor plan — first floor"
+    },
+    {
+      "n": 5,
+      "name": "floor-plan-3",
+      "alt": "OM Media measured floor plan — barn level"
+    }
+  ]
+}

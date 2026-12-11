@@ -888,5 +888,112 @@
    3,
    5
   ]
+ },
+ {
+  "crmProjectId": "cmprck7ys0001kt050yiswioa",
+  "address": "845 Spring Hill Rd, Riegelsville, PA (DUPLICATE record)",
+  "verdict": "byte-identical duplicate of cmp4b0h980001ky046nd7znff \u2014 merged, not built separately",
+  "picks": []
+ },
+ {
+  "crmProjectId": "cmpkbo0ir0001l804spe9yh5g",
+  "address": "5 Pemberton Ln, Doylestown, PA",
+  "verdict": "listing \u2014 stone/stucco, wine display, outdoor fireplace, chicken coop",
+  "picks": [
+   2,
+   56,
+   24,
+   33,
+   31,
+   30,
+   27,
+   64,
+   62,
+   66
+  ]
+ },
+ {
+  "crmProjectId": "cmpe7x756000dl204iwedmskb",
+  "address": "415 Hunter Rd, Oley, PA",
+  "verdict": "listing \u2014 CLASSIC CAR COLLECTION in a timber barn. Floor plans.",
+  "picks": [
+   87,
+   14,
+   69,
+   72,
+   31,
+   28,
+   79,
+   22,
+   59,
+   89
+  ],
+  "floorPlans": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "crmProjectId": "cmprcryi00001l80443kl1r9o",
+  "address": "6230 Saw Mill Rd, New Hope, PA",
+  "verdict": "listing \u2014 white farmhouse, potager garden, greenhouse, climbing-wall room. CO-LISTED DUPLICATE (Gambino/Smerconish) \u2014 one page, both credited. Floor plans.",
+  "picks": [
+   5,
+   14,
+   38,
+   29,
+   35,
+   43,
+   54,
+   75,
+   76,
+   82
+  ],
+  "floorPlans": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "crmProjectId": "cmpqxvlxh0007kz045jawfz29",
+  "address": "6230 Saw Mill Rd, New Hope, PA (DUPLICATE record)",
+  "verdict": "byte-identical duplicate of cmprcryi00001l80443kl1r9o \u2014 merged, not built separately",
+  "picks": []
+ },
+ {
+  "crmProjectId": "cmpqvn80w0001l104e1fvzvds",
+  "address": "3870 York Rd, Furlong, PA",
+  "verdict": "listing \u2014 renovated white Victorian, mostly empty, outdoor pavilion",
+  "picks": [
+   37,
+   43,
+   5,
+   1,
+   29,
+   34,
+   44,
+   42,
+   22,
+   48
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbthva00xh3mnposp3b69o",
+  "address": "7 Homelands Dr, Colts Neck, NJ",
+  "verdict": "listing \u2014 new-build estate, free-form pool, timber barn, retro pink playroom kitchen",
+  "picks": [
+   5,
+   12,
+   24,
+   27,
+   31,
+   85,
+   35,
+   43,
+   92,
+   89
+  ]
  }
 ]

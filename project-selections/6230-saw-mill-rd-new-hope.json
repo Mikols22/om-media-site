@@ -1,0 +1,105 @@
+{
+  "slug": "6230-saw-mill-rd-new-hope",
+  "crmProjectId": "cmprcryi00001l80443kl1r9o",
+  "title": "6230 Saw Mill Rd, New Hope",
+  "type": "Real Estate",
+  "address": "6230 Saw Mill Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "date": "2026-06-02",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": [
+    {
+      "name": "Carl Gambino",
+      "role": "Co-Listing Agent"
+    },
+    {
+      "name": "Lavinia Smerconish",
+      "role": "Co-Listing Agent"
+    }
+  ],
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography",
+    "Floor plans"
+  ],
+  "description": "A white farmhouse in New Hope with a potager garden, a greenhouse and a climbing wall in the playroom — colour used properly inside.",
+  "intro": [
+    "A long white farmhouse with a porch down its length, a pool, and a kitchen garden laid out in raised beds with a greenhouse at the end of it.",
+    "The interior is the reason to look: a navy kitchen, green built-in bookcases, a deep blue bedroom, a children's room with a climbing wall across one end. Most houses this size are photographed beige. This one isn't beige anywhere.",
+    "Measured plans at the bottom of the page."
+  ],
+  "images": [
+    {
+      "n": 5,
+      "name": "farmhouse",
+      "alt": "The long white farmhouse with its porch and lawn"
+    },
+    {
+      "n": 14,
+      "name": "aerial-pool",
+      "alt": "Aerial over the house, pool and gardens"
+    },
+    {
+      "n": 38,
+      "name": "navy-kitchen",
+      "alt": "Kitchen with a navy island and brass pendants"
+    },
+    {
+      "n": 29,
+      "name": "great-room",
+      "alt": "Great room with a stone fireplace and leather seating"
+    },
+    {
+      "n": 35,
+      "name": "green-bookcases",
+      "alt": "Green built-in bookcases either side of a window"
+    },
+    {
+      "n": 43,
+      "name": "blue-bedroom",
+      "alt": "Primary bedroom in deep blue with windows on two walls"
+    },
+    {
+      "n": 54,
+      "name": "climbing-wall",
+      "alt": "A children's room with a climbing wall across one end"
+    },
+    {
+      "n": 75,
+      "name": "potager",
+      "alt": "The kitchen garden laid out in raised beds"
+    },
+    {
+      "n": 76,
+      "name": "greenhouse",
+      "alt": "The greenhouse at the end of the kitchen garden"
+    },
+    {
+      "n": 82,
+      "name": "pool-loungers",
+      "alt": "The pool with loungers along the far side"
+    }
+  ],
+  "floorPlans": [
+    {
+      "n": 1,
+      "name": "floor-plan-1",
+      "alt": "OM Media measured floor plan — ground floor"
+    },
+    {
+      "n": 2,
+      "name": "floor-plan-2",
+      "alt": "OM Media measured floor plan — first floor"
+    },
+    {
+      "n": 3,
+      "name": "floor-plan-3",
+      "alt": "OM Media measured floor plan — second floor"
+    }
+  ]
+}

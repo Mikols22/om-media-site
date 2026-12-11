@@ -1,0 +1,81 @@
+{
+  "slug": "1747-christian-st-philadelphia",
+  "crmProjectId": "cmpcy6ear0003jr04zdtpu79x",
+  "title": "1747 Christian St, Philadelphia",
+  "type": "Real Estate",
+  "address": "1747 Christian St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "date": "2026-05-21",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent",
+    "company": "Kurfiss Sotheby's International Realty"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A Graduate Hospital condo with arched windows and a spiral stair up to a roof deck with the Philadelphia skyline on it.",
+  "intro": [
+    "An arched opening in a brick and stucco facade, and behind it a tall single-storey volume with the windows to match.",
+    "The reason this unit sells is forty feet up: a spiral stair to a roof deck with Center City laid out along the horizon. Shot late in the day so the skyline has some colour in it.",
+    "Inside is straightforward and well kept — timber counters, white walls, a gallery hang up the main wall."
+  ],
+  "images": [
+    {
+      "n": 52,
+      "name": "skyline",
+      "alt": "The Philadelphia skyline from the roof deck"
+    },
+    {
+      "n": 41,
+      "name": "roof-deck",
+      "alt": "The roof deck with seating and the skyline beyond"
+    },
+    {
+      "n": 31,
+      "name": "arched-entrance",
+      "alt": "The arched entrance in the brick facade"
+    },
+    {
+      "n": 19,
+      "name": "spiral-stair",
+      "alt": "The spiral stair rising to the roof"
+    },
+    {
+      "n": 1,
+      "name": "living-gallery-wall",
+      "alt": "Living room with a high ceiling and a gallery wall"
+    },
+    {
+      "n": 3,
+      "name": "kitchen",
+      "alt": "Kitchen with a timber counter open to the living space"
+    },
+    {
+      "n": 20,
+      "name": "bedroom-arched",
+      "alt": "Bedroom in pale green beneath an arched window"
+    },
+    {
+      "n": 21,
+      "name": "bath",
+      "alt": "Bath with an arched mirror between sconces"
+    },
+    {
+      "n": 37,
+      "name": "building-exterior",
+      "alt": "The building exterior with its row of arched windows"
+    },
+    {
+      "n": 46,
+      "name": "rooftops",
+      "alt": "The roof deck looking out across the rooftops"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "slug": "229-union-st-doylestown",
+  "crmProjectId": "cmp2p8atg0003ju04xwbmf2uu",
+  "title": "229 Union St, Doylestown",
+  "type": "Real Estate",
+  "address": "229 Union St, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "date": "2026-05-14",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Clinton Polchan",
+    "role": "Listing Agent",
+    "company": "Class-Harlan Real Estate"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography",
+    "Floor plans"
+  ],
+  "description": "A craftsman bungalow in Doylestown borough — exposed beams, a deep porch and a dressing room fitted wall to wall.",
+  "intro": [
+    "A bungalow behind a white picket fence, a few streets off the centre of Doylestown. The aerial over the borough is here to show how close that is.",
+    "Inside, the craftsman bones are intact: exposed beams, a brick fireplace, timber cabinetry, and a primary bedroom under the roof.",
+    "Measured plans at the bottom of the page."
+  ],
+  "images": [
+    {
+      "n": 13,
+      "name": "craftsman-front",
+      "alt": "The craftsman bungalow behind its white picket fence"
+    },
+    {
+      "n": 5,
+      "name": "aerial-house",
+      "alt": "Aerial over the house and garden"
+    },
+    {
+      "n": 10,
+      "name": "aerial-borough",
+      "alt": "Aerial over Doylestown borough"
+    },
+    {
+      "n": 23,
+      "name": "covered-porch",
+      "alt": "The deep covered porch with seating"
+    },
+    {
+      "n": 27,
+      "name": "living-beams",
+      "alt": "Living room with exposed beams and a fireplace"
+    },
+    {
+      "n": 34,
+      "name": "kitchen",
+      "alt": "Kitchen with timber cabinetry and an island"
+    },
+    {
+      "n": 50,
+      "name": "primary-beams",
+      "alt": "Primary bedroom beneath exposed beams"
+    },
+    {
+      "n": 43,
+      "name": "dressing-room",
+      "alt": "Dressing room fitted wall to wall"
+    },
+    {
+      "n": 46,
+      "name": "bath-dark-vanity",
+      "alt": "Bath with a dark double vanity"
+    },
+    {
+      "n": 17,
+      "name": "rear-garden",
+      "alt": "The rear garden and terrace"
+    }
+  ],
+  "floorPlans": [
+    {
+      "n": 1,
+      "name": "floor-plan-1",
+      "alt": "OM Media measured floor plan — ground floor"
+    },
+    {
+      "n": 2,
+      "name": "floor-plan-2",
+      "alt": "OM Media measured floor plan — first floor"
+    },
+    {
+      "n": 3,
+      "name": "floor-plan-3",
+      "alt": "OM Media measured floor plan — second floor"
+    }
+  ]
+}

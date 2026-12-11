@@ -1,0 +1,81 @@
+{
+  "slug": "6764-paxson-rd-new-hope",
+  "crmProjectId": "cmp2t5dlt0003l504qy6k3bny",
+  "title": "6764 Paxson Rd, New Hope",
+  "type": "Real Estate",
+  "address": "6764 Paxson Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "date": "2026-05-28",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Nick Esser",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "Paxson Hill Farm — thirty acres in New Hope with a hedge maze, a great glasshouse and ponds, photographed from the air and on foot.",
+  "intro": [
+    "Thirty acres of made landscape: a hedge maze, a sequence of ponds, a great glasshouse, woodland walks and a red barn.",
+    "The maze is the frame worth flying for. It reads as nothing much at ground level and as a drawing from above, which is the whole argument for putting a drone up on a garden property.",
+    "The house is here in two frames. The garden is here in eight, because that is the proportion in which this property is actually experienced."
+  ],
+  "images": [
+    {
+      "n": 2,
+      "name": "maze-overhead",
+      "alt": "The hedge maze from directly overhead, its paths reading as a pattern"
+    },
+    {
+      "n": 5,
+      "name": "aerial-estate",
+      "alt": "Aerial over the estate, ponds and woodland"
+    },
+    {
+      "n": 91,
+      "name": "glasshouse-interior",
+      "alt": "Inside the great glasshouse, benches running its length"
+    },
+    {
+      "n": 93,
+      "name": "glasshouse-exterior",
+      "alt": "The glasshouse from outside among the planting"
+    },
+    {
+      "n": 134,
+      "name": "willow-water",
+      "alt": "A weeping willow leaning over the water"
+    },
+    {
+      "n": 20,
+      "name": "red-barn",
+      "alt": "The red barn standing at the edge of the field"
+    },
+    {
+      "n": 116,
+      "name": "garden-allee",
+      "alt": "A mown walk running between deep borders"
+    },
+    {
+      "n": 15,
+      "name": "pond",
+      "alt": "One of the ponds with planting banked around it"
+    },
+    {
+      "n": 31,
+      "name": "stone-fireplace",
+      "alt": "A stone fireplace in the house with timber beams above"
+    },
+    {
+      "n": 68,
+      "name": "kitchen",
+      "alt": "Kitchen with timber cabinetry and a window to the garden"
+    }
+  ]
+}

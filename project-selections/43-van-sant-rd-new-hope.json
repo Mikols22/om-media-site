@@ -1,0 +1,82 @@
+{
+  "slug": "43-van-sant-rd-new-hope",
+  "crmProjectId": "cmo7q2pl60001k104fe42lpcy",
+  "title": "43 Van Sant Rd, New Hope",
+  "type": "Real Estate",
+  "address": "43 Van Sant Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "date": "2026-05-06",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent",
+    "company": "Kurfiss Sotheby's International Realty"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "An equestrian farm in New Hope — stables, an indoor arena and the horses in them, photographed across a working day.",
+  "intro": [
+    "Black board fence, white farmhouse, stable blocks and an indoor riding arena, on open pasture above the Delaware.",
+    "Horses are the hardest subject on a property shoot. They do not hold still, the stables are dark, and the moment you set up a light you have an animal that wants nothing to do with you. These were shot on available light, waiting rather than arranging.",
+    "The farmhouse itself was mid-renovation, so it gets one frame — the stone fireplace — and the working buildings get the rest."
+  ],
+  "images": [
+    {
+      "n": 19,
+      "name": "aerial-farm",
+      "alt": "Aerial over the farm, barns and fenced paddocks"
+    },
+    {
+      "n": 23,
+      "name": "farmhouse",
+      "alt": "The white farmhouse behind black board fencing"
+    },
+    {
+      "n": 24,
+      "name": "stable-block",
+      "alt": "The stable block seen from the paddock"
+    },
+    {
+      "n": 27,
+      "name": "stable-aisle",
+      "alt": "The aisle between stalls inside the stable"
+    },
+    {
+      "n": 54,
+      "name": "indoor-arena",
+      "alt": "The indoor riding arena under its timber roof"
+    },
+    {
+      "n": 29,
+      "name": "horse-in-stall",
+      "alt": "A horse standing in its stall against the timber boarding"
+    },
+    {
+      "n": 49,
+      "name": "horse-at-door",
+      "alt": "A horse looking out over the stall door"
+    },
+    {
+      "n": 46,
+      "name": "outdoor-arena",
+      "alt": "The outdoor sand arena with the fence line beyond"
+    },
+    {
+      "n": 41,
+      "name": "stone-fireplace",
+      "alt": "The stone fireplace in the farmhouse, mid-renovation"
+    },
+    {
+      "n": 59,
+      "name": "horse-grazing",
+      "alt": "A horse grazing in the paddock"
+    }
+  ]
+}

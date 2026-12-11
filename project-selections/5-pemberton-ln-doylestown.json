@@ -1,0 +1,81 @@
+{
+  "slug": "5-pemberton-ln-doylestown",
+  "crmProjectId": "cmpkbo0ir0001l804spe9yh5g",
+  "title": "5 Pemberton Ln, Doylestown",
+  "type": "Real Estate",
+  "address": "5 Pemberton Ln, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "date": "2026-05-29",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Revi Haviv",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone and stucco house in Doylestown with arched windows, a glazed wine display, an outdoor fireplace and a chicken coop.",
+  "intro": [
+    "Stone, stucco and timber garage doors, with arched windows running the length of the great room.",
+    "The things that make it a home rather than a specification are at the edges: a wine display built into the cabinetry, a covered porch with its own fireplace, and a chicken coop at the end of the garden.",
+    "Shot in late May."
+  ],
+  "images": [
+    {
+      "n": 2,
+      "name": "aerial",
+      "alt": "Aerial over the house and lawn"
+    },
+    {
+      "n": 56,
+      "name": "front-elevation",
+      "alt": "The front elevation with timber garage doors"
+    },
+    {
+      "n": 24,
+      "name": "great-room",
+      "alt": "Great room with a stone fireplace between arched windows"
+    },
+    {
+      "n": 33,
+      "name": "white-kitchen",
+      "alt": "White kitchen with an island and pendant lights"
+    },
+    {
+      "n": 31,
+      "name": "wine-display",
+      "alt": "A glazed wine display set into the cabinetry"
+    },
+    {
+      "n": 30,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom with windows on two walls"
+    },
+    {
+      "n": 27,
+      "name": "freestanding-tub",
+      "alt": "Bath with a freestanding tub below the window"
+    },
+    {
+      "n": 64,
+      "name": "outdoor-fireplace",
+      "alt": "Covered porch with an outdoor fireplace and seating"
+    },
+    {
+      "n": 62,
+      "name": "terrace",
+      "alt": "Terrace seating looking out over the garden"
+    },
+    {
+      "n": 66,
+      "name": "chicken-coop",
+      "alt": "A chicken coop at the end of the garden"
+    }
+  ]
+}

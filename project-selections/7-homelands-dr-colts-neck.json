@@ -1,0 +1,81 @@
+{
+  "slug": "7-homelands-dr-colts-neck",
+  "crmProjectId": "cmnnbthva00xh3mnposp3b69o",
+  "title": "7 Homelands Dr, Colts Neck",
+  "type": "Real Estate",
+  "address": "7 Homelands Dr, Colts Neck, NJ",
+  "locality": "Colts Neck, NJ",
+  "date": "2026-06-04",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Norma Bonilla",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A new estate in Colts Neck with a free-form pool, a timber barn, and a retro pink kitchen built for the children.",
+  "intro": [
+    "White board-and-batten on open ground, with a free-form pool cut into stone and a timber barn across the yard. The overhead aerial is the frame that explains how the pieces sit together.",
+    "Inside it is black trusses against white plaster, a dark island in the kitchen, marble run through the bathrooms.",
+    "The best room in the house is the smallest: a child's play kitchen in pink and mint on a chequerboard floor, built properly rather than bought."
+  ],
+  "images": [
+    {
+      "n": 5,
+      "name": "aerial-pool",
+      "alt": "Overhead aerial of the house and its free-form pool"
+    },
+    {
+      "n": 12,
+      "name": "front-elevation",
+      "alt": "The long white elevation from the drive"
+    },
+    {
+      "n": 24,
+      "name": "great-room-trusses",
+      "alt": "Great room with exposed black trusses and a stone fireplace"
+    },
+    {
+      "n": 27,
+      "name": "kitchen-black-island",
+      "alt": "Kitchen with a black island and brass-trimmed stools"
+    },
+    {
+      "n": 31,
+      "name": "living-trusses",
+      "alt": "Living room under dark timber trusses with glazing to the lawn"
+    },
+    {
+      "n": 85,
+      "name": "pool-stone",
+      "alt": "The free-form pool with its stone surround"
+    },
+    {
+      "n": 35,
+      "name": "freestanding-tub",
+      "alt": "A freestanding tub against white brick"
+    },
+    {
+      "n": 43,
+      "name": "four-poster",
+      "alt": "A four-poster bedroom beneath exposed beams"
+    },
+    {
+      "n": 92,
+      "name": "timber-barn",
+      "alt": "Inside the timber barn, frame and mezzanine"
+    },
+    {
+      "n": 89,
+      "name": "retro-kitchen",
+      "alt": "A child's play kitchen in pink and mint on a chequerboard floor"
+    }
+  ]
+}

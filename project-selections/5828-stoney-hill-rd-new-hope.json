@@ -1,0 +1,83 @@
+{
+  "slug": "5828-stoney-hill-rd-new-hope",
+  "crmProjectId": "cmo7q5ror0001l1047988aru7",
+  "title": "5828 Stoney Hill Rd, New Hope",
+  "type": "Real Estate",
+  "address": "5828 Stoney Hill Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "date": "2026-05-15",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent",
+    "company": "Kurfiss Sotheby's International Realty"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Twilight photography",
+    "Aerial photography"
+  ],
+  "description": "A modern barn estate above New Hope — a glasshouse dining hall, a concrete living room three storeys high, a pool and a tennis court.",
+  "intro": [
+    "Black timber and white render, steel-framed glazing from floor to ridge, and a plan that opens out across a long meadow. We shot the exteriors at sunset because that is when the glass stops being a mirror and starts showing you the rooms behind it.",
+    "The glasshouse is the piece nobody else has. A full Victorian-style span, planted out and furnished as a dining hall, and it photographs completely differently by day and lit after dark — so both are here.",
+    "Inside, a double-height living room in board-marked concrete with one red sofa doing all the work. One hundred and twenty-four frames were taken; these are the ten that explain the place."
+  ],
+  "images": [
+    {
+      "n": 39,
+      "name": "sunset-across-pond",
+      "alt": "The house at sunset seen across the pond, the glazing warm against the treeline"
+    },
+    {
+      "n": 48,
+      "name": "twilight-elevation",
+      "alt": "The long elevation lit at dusk, black timber against a violet sky"
+    },
+    {
+      "n": 96,
+      "name": "concrete-living-room",
+      "alt": "Double-height living room in board-marked concrete with steel glazing and a red sofa"
+    },
+    {
+      "n": 25,
+      "name": "glasshouse-dining",
+      "alt": "The glasshouse laid for dinner under its full span of glazing bars"
+    },
+    {
+      "n": 46,
+      "name": "glasshouse-night",
+      "alt": "The glasshouse lit after dark, planting dense around the table"
+    },
+    {
+      "n": 62,
+      "name": "glasshouse-interior",
+      "alt": "Inside the glasshouse, seating among the planting under the ridge"
+    },
+    {
+      "n": 73,
+      "name": "pool",
+      "alt": "The pool set into the lawn with the house beyond"
+    },
+    {
+      "n": 76,
+      "name": "tennis-court",
+      "alt": "The tennis court cut into the meadow against the treeline"
+    },
+    {
+      "n": 107,
+      "name": "kitchen-steel",
+      "alt": "Kitchen with a dark island below steel-framed windows"
+    },
+    {
+      "n": 24,
+      "name": "conservatory-fireplace",
+      "alt": "The conservatory with a fireplace at one end and a long table down its centre"
+    }
+  ]
+}

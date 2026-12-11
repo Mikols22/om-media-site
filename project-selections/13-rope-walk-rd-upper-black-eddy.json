@@ -1,0 +1,99 @@
+{
+  "slug": "13-rope-walk-rd-upper-black-eddy",
+  "crmProjectId": "cmorc5dhv000bl504fn2dg8vx",
+  "title": "13 Rope Walk Rd, Upper Black Eddy",
+  "type": "Real Estate",
+  "address": "13 Rope Walk Rd, Upper Black Eddy, PA",
+  "locality": "Upper Black Eddy, PA",
+  "date": "2026-05-08",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Jay Spaziano",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography",
+    "Floor plans"
+  ],
+  "description": "A modern black barn on open ground in Upper Black Eddy, with a red barn beside it and a pool between the two.",
+  "intro": [
+    "Black cladding, a red standing-seam roof and a pool, set in a field with a nineteenth-century red barn for company. The contrast between the two buildings is the picture.",
+    "Inside it is timber-lined and warm: a vaulted living room with a window wall, a bar under an antler chandelier, a long kitchen island with open shelving.",
+    "Plans for all three levels at the bottom."
+  ],
+  "images": [
+    {
+      "n": 21,
+      "name": "aerial-barn",
+      "alt": "Aerial of the modern barn and the red barn across the field"
+    },
+    {
+      "n": 68,
+      "name": "black-elevation",
+      "alt": "The black elevation from the drive"
+    },
+    {
+      "n": 13,
+      "name": "aerial-fields",
+      "alt": "Aerial over the open fields around the property"
+    },
+    {
+      "n": 54,
+      "name": "living-vaulted",
+      "alt": "Living room with a vaulted timber ceiling and a window wall"
+    },
+    {
+      "n": 31,
+      "name": "living-beams",
+      "alt": "Living room with dark beams and the view out"
+    },
+    {
+      "n": 57,
+      "name": "bar-antler",
+      "alt": "The bar with red stools under an antler chandelier"
+    },
+    {
+      "n": 37,
+      "name": "kitchen-island",
+      "alt": "The long kitchen island with stools and open shelving"
+    },
+    {
+      "n": 70,
+      "name": "covered-outdoor-room",
+      "alt": "Covered outdoor room with a grill and dining table"
+    },
+    {
+      "n": 42,
+      "name": "bath-teak",
+      "alt": "Bath with a walk-in shower and a teak bench"
+    },
+    {
+      "n": 49,
+      "name": "screened-porch",
+      "alt": "Screened porch looking out over the field"
+    }
+  ],
+  "floorPlans": [
+    {
+      "n": 1,
+      "name": "floor-plan-1",
+      "alt": "OM Media measured floor plan — ground floor"
+    },
+    {
+      "n": 2,
+      "name": "floor-plan-2",
+      "alt": "OM Media measured floor plan — first floor"
+    },
+    {
+      "n": 3,
+      "name": "floor-plan-3",
+      "alt": "OM Media measured floor plan — second floor"
+    }
+  ]
+}

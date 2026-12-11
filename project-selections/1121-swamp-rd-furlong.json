@@ -1,0 +1,94 @@
+{
+  "slug": "1121-swamp-rd-furlong",
+  "crmProjectId": "cmnxe94p50012l504ajc5f2pg",
+  "title": "1121 Swamp Rd, Furlong",
+  "type": "Real Estate",
+  "address": "1121 Swamp Rd, Furlong, PA",
+  "locality": "Furlong, PA",
+  "date": "2026-05-06",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Mary Ellen O'Brien",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography",
+    "Floor plans"
+  ],
+  "description": "A single-storey house on Swamp Road with a columned porch running its length and farmland on three sides.",
+  "intro": [
+    "A long low elevation with a red tile roof and a covered porch that runs the full front. The overhead aerial shows why that works: the house sits in the middle of open ground with nothing to crowd it.",
+    "Inside, timber beams and granite, and a plan that keeps everything on one floor.",
+    "Measured plans at the bottom of the page."
+  ],
+  "images": [
+    {
+      "n": 5,
+      "name": "house-porch",
+      "alt": "The house with its columned porch seen from the lawn"
+    },
+    {
+      "n": 8,
+      "name": "aerial-overhead",
+      "alt": "Overhead aerial of the house and its drive"
+    },
+    {
+      "n": 10,
+      "name": "aerial-farmland",
+      "alt": "Aerial over the surrounding farmland at the end of the day"
+    },
+    {
+      "n": 34,
+      "name": "covered-porch",
+      "alt": "The long covered porch with seating along it"
+    },
+    {
+      "n": 41,
+      "name": "kitchen-beams",
+      "alt": "Kitchen with timber beams and granite counters"
+    },
+    {
+      "n": 44,
+      "name": "kitchen-island",
+      "alt": "The kitchen island beneath pendant lights"
+    },
+    {
+      "n": 46,
+      "name": "living-beams",
+      "alt": "Living room with a beamed ceiling and a fireplace"
+    },
+    {
+      "n": 51,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom with windows on two walls"
+    },
+    {
+      "n": 53,
+      "name": "bath",
+      "alt": "Bath with a timber vanity and a soaking tub"
+    },
+    {
+      "n": 19,
+      "name": "drive",
+      "alt": "The drive running up to the house"
+    }
+  ],
+  "floorPlans": [
+    {
+      "n": 1,
+      "name": "floor-plan-1",
+      "alt": "OM Media measured floor plan — main floor"
+    },
+    {
+      "n": 2,
+      "name": "floor-plan-2",
+      "alt": "OM Media measured floor plan — lower level"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "1320-huntsman-ln-gladwyne",
+  "crmProjectId": "cmo3aipf20001jp04awh62q2e",
+  "title": "1320 Huntsman Ln, Gladwyne",
+  "type": "Real Estate",
+  "address": "1320 Huntsman Ln, Gladwyne, PA",
+  "locality": "Gladwyne, PA",
+  "date": "2026-05-11",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A Main Line estate whose gardens are the listing — a parterre shot from directly overhead, a grass tennis court and a stone grotto over the pool.",
+  "intro": [
+    "Some properties are sold on the house. This one is sold on what surrounds it: a formal parterre, pleached allées, a reflecting pool on an axis, a grass tennis court and a stone grotto built over a swimming pool.",
+    "The parterre only makes sense from straight above. From the ground it is hedges; from a hundred feet up it is a pattern, and that frame leads the page for a reason.",
+    "Shot in May, when the beds are at full colour and the pleached limes have leafed out but not closed up."
+  ],
+  "images": [
+    {
+      "n": 1,
+      "name": "parterre-overhead",
+      "alt": "The parterre garden from directly overhead, beds laid out in a formal pattern"
+    },
+    {
+      "n": 5,
+      "name": "aerial-estate",
+      "alt": "Aerial over the gardens, pool and tennis court with the house among them"
+    },
+    {
+      "n": 30,
+      "name": "house-portico",
+      "alt": "The white house front with its portico behind clipped planting"
+    },
+    {
+      "n": 34,
+      "name": "house-across-lawn",
+      "alt": "The house across the lawn beyond a stone fountain"
+    },
+    {
+      "n": 28,
+      "name": "flower-beds",
+      "alt": "Formal flower beds in full colour behind a clipped hedge"
+    },
+    {
+      "n": 46,
+      "name": "reflecting-pool",
+      "alt": "The long reflecting pool running to stone steps and an urn"
+    },
+    {
+      "n": 63,
+      "name": "grotto-pool",
+      "alt": "Stone grotto arches running the length of the covered pool"
+    },
+    {
+      "n": 13,
+      "name": "conservatory-ribs",
+      "alt": "Conservatory ceiling of radiating timber ribs above a round sofa"
+    },
+    {
+      "n": 45,
+      "name": "pleached-allee",
+      "alt": "An allée of pleached trees over a paved walk"
+    },
+    {
+      "n": 47,
+      "name": "tennis-court",
+      "alt": "The grass tennis court enclosed by tall hedging"
+    }
+  ]
+}

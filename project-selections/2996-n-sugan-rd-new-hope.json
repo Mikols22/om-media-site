@@ -1,0 +1,101 @@
+{
+  "slug": "2996-n-sugan-rd-new-hope",
+  "crmProjectId": "cmnrdfrcn0001ju04h9yn4pts",
+  "title": "2996 N Sugan Rd, New Hope",
+  "type": "Real Estate",
+  "address": "2996 N Sugan Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "date": "2026-05-01",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Clinton Polchan",
+    "role": "Listing Agent",
+    "company": "Class-Harlan Real Estate"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography",
+    "Floor plans",
+    "Twilight photography"
+  ],
+  "description": "A stone farmhouse complex on Sugan Road — blue cabinetry against bare stone, a clawfoot tub, and the whole thing glowing at dusk.",
+  "intro": [
+    "Several stone buildings around a yard, joined over two centuries and now reading as one house. The twilight frame is the one to look at: lit from inside, stone stops being grey and goes gold.",
+    "Inside, deep blue cabinetry against bare stone walls, beams left exposed, and arched openings cut through walls three feet thick.",
+    "Measured floor plans for the whole complex are at the bottom of the page."
+  ],
+  "images": [
+    {
+      "n": 143,
+      "name": "twilight",
+      "alt": "The stone complex at dusk, every window lit"
+    },
+    {
+      "n": 75,
+      "name": "house-from-drive",
+      "alt": "The stone house from the drive in daylight"
+    },
+    {
+      "n": 13,
+      "name": "aerial",
+      "alt": "Aerial over the buildings and the land behind them"
+    },
+    {
+      "n": 27,
+      "name": "blue-kitchen",
+      "alt": "Kitchen in deep blue with an island below exposed beams"
+    },
+    {
+      "n": 22,
+      "name": "living-stone-fireplace",
+      "alt": "Living room with a stone fireplace and timber lintel"
+    },
+    {
+      "n": 53,
+      "name": "stone-archway",
+      "alt": "A stone archway cut through to the room beyond"
+    },
+    {
+      "n": 55,
+      "name": "stone-arch-opening",
+      "alt": "A rough stone arch over an opening between rooms"
+    },
+    {
+      "n": 91,
+      "name": "stone-terrace",
+      "alt": "Stone terrace with seating and the house rising behind"
+    },
+    {
+      "n": 67,
+      "name": "clawfoot-tub",
+      "alt": "A clawfoot tub against bare stone with brass fittings"
+    },
+    {
+      "n": 59,
+      "name": "postmaster-door",
+      "alt": "A door with an old Postmaster sign above it"
+    }
+  ],
+  "floorPlans": [
+    {
+      "n": 4,
+      "name": "floor-plan-1",
+      "alt": "OM Media measured floor plan — ground floor"
+    },
+    {
+      "n": 5,
+      "name": "floor-plan-2",
+      "alt": "OM Media measured floor plan — first floor"
+    },
+    {
+      "n": 6,
+      "name": "floor-plan-3",
+      "alt": "OM Media measured floor plan — second floor"
+    }
+  ]
+}

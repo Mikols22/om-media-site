@@ -1,0 +1,81 @@
+{
+  "slug": "465-e-state-st-doylestown",
+  "crmProjectId": "cmo041is20008l204fu687rgb",
+  "title": "465 E State St, Doylestown",
+  "type": "Real Estate",
+  "address": "465 E State St, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "date": "2026-05-02",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent",
+    "company": "B&B Luxury Properties"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A restored stone farmhouse on East State Street — Morris papers, brass bridge taps, a walled kitchen garden and a pool behind the stone.",
+  "intro": [
+    "Stone, lime render and a standing-seam roof, restored rather than modernised. Inside, the original walls are left exposed where they should be and papered where they shouldn't — William Morris in the places that take it, white everywhere else.",
+    "The fittings are the giveaway that this was done properly: a farmhouse sink with a brass bridge tap, a floor-standing tap at the tub, latches rather than handles.",
+    "Outside there is a pool set behind the stone and a walled kitchen garden in full growth. Shot in early May."
+  ],
+  "images": [
+    {
+      "n": 80,
+      "name": "house-from-drive",
+      "alt": "The stone farmhouse seen from the gravel drive"
+    },
+    {
+      "n": 93,
+      "name": "pool",
+      "alt": "The pool set behind the stone with the house beyond"
+    },
+    {
+      "n": 1,
+      "name": "kitchen-beams",
+      "alt": "White kitchen with reclaimed beams and rattan stools at the island"
+    },
+    {
+      "n": 38,
+      "name": "kitchen-shelving",
+      "alt": "The kitchen range wall with open timber shelving above"
+    },
+    {
+      "n": 12,
+      "name": "living-stone",
+      "alt": "Living room with exposed stone and a beamed ceiling"
+    },
+    {
+      "n": 11,
+      "name": "stone-wall-console",
+      "alt": "A console and candles against the bare stone wall"
+    },
+    {
+      "n": 45,
+      "name": "farmhouse-sink",
+      "alt": "Farmhouse sink and brass bridge tap against a patterned Morris paper"
+    },
+    {
+      "n": 56,
+      "name": "freestanding-tub",
+      "alt": "Freestanding tub with a brass floor-standing tap"
+    },
+    {
+      "n": 51,
+      "name": "stone-archway",
+      "alt": "A stone archway through to a green-painted room"
+    },
+    {
+      "n": 86,
+      "name": "kitchen-garden",
+      "alt": "The walled kitchen garden in full growth"
+    }
+  ]
+}

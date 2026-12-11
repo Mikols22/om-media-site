@@ -1,0 +1,100 @@
+{
+  "slug": "1568-old-sackettsford-rd-furlong",
+  "crmProjectId": "cmnomb7m90001l104x3cqwjd4",
+  "title": "1568 Old Sackettsford Rd, Furlong",
+  "type": "Real Estate",
+  "address": "1568 Old Sackettsford Rd, Furlong, PA",
+  "locality": "Furlong, PA",
+  "date": "2026-04-08",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Sarah Peters",
+    "role": "Listing Agent",
+    "company": "eXp — Sarah Peters Team"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography",
+    "Floor plans"
+  ],
+  "description": "A large traditional estate in Furlong with a pool, a billiards room and cherry millwork throughout.",
+  "intro": [
+    "A big house on open ground with a pool set into the lawn behind it. Two hundred and two frames were taken on the day; ten are here.",
+    "The millwork is the through-line — cherry in the library, the kitchen and the billiards room, white elsewhere, with coffered ceilings in the formal rooms.",
+    "Measured plans at the bottom of the page."
+  ],
+  "images": [
+    {
+      "n": 6,
+      "name": "aerial-pool",
+      "alt": "Aerial of the house with the pool set into the lawn"
+    },
+    {
+      "n": 9,
+      "name": "aerial-grounds",
+      "alt": "Aerial over the grounds and the drive"
+    },
+    {
+      "n": 190,
+      "name": "front-elevation",
+      "alt": "The front elevation in spring"
+    },
+    {
+      "n": 19,
+      "name": "kitchen-cherry",
+      "alt": "Kitchen with cherry cabinetry and a central island"
+    },
+    {
+      "n": 26,
+      "name": "living-coffered",
+      "alt": "Living room with a coffered ceiling and a fireplace"
+    },
+    {
+      "n": 33,
+      "name": "panelled-room",
+      "alt": "Panelled room with windows along one wall"
+    },
+    {
+      "n": 113,
+      "name": "billiards",
+      "alt": "Billiards room with a green-topped table under pendants"
+    },
+    {
+      "n": 59,
+      "name": "primary-bath",
+      "alt": "Primary bath with a double vanity and a soaking tub"
+    },
+    {
+      "n": 66,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom with a tray ceiling"
+    },
+    {
+      "n": 182,
+      "name": "pool-spring",
+      "alt": "The pool and terrace in spring"
+    }
+  ],
+  "floorPlans": [
+    {
+      "n": 1,
+      "name": "floor-plan-1",
+      "alt": "OM Media measured floor plan — ground floor"
+    },
+    {
+      "n": 2,
+      "name": "floor-plan-2",
+      "alt": "OM Media measured floor plan — first floor"
+    },
+    {
+      "n": 3,
+      "name": "floor-plan-3",
+      "alt": "OM Media measured floor plan — second floor"
+    }
+  ]
+}

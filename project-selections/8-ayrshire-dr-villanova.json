@@ -1,0 +1,99 @@
+{
+  "slug": "8-ayrshire-dr-villanova",
+  "crmProjectId": "cmp46zilo0007kz044goetd8r",
+  "title": "8 Ayrshire Dr, Villanova",
+  "type": "Real Estate",
+  "address": "8 Ayrshire Dr, Villanova, PA",
+  "locality": "Villanova, PA",
+  "date": "2026-05-19",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography",
+    "Floor plans"
+  ],
+  "description": "A stone house on the Main Line with a curved stair under an arched window, a glazed wine room and a cinema below.",
+  "intro": [
+    "Stone, slate and a forecourt, in the Villanova idiom. The stair is the set piece — curved, iron-railed, lit by a tall arched window on the half-landing.",
+    "The lower level is where the money went: a glazed wine room, a tiered cinema, a gym and a bar. Those rooms are usually an afterthought in a listing; here they get as many frames as the kitchen.",
+    "Measured plans at the bottom."
+  ],
+  "images": [
+    {
+      "n": 7,
+      "name": "stone-front",
+      "alt": "The stone front elevation across the forecourt"
+    },
+    {
+      "n": 11,
+      "name": "aerial",
+      "alt": "Aerial over the house and grounds"
+    },
+    {
+      "n": 25,
+      "name": "curved-stair",
+      "alt": "The curved stair beneath its tall arched window"
+    },
+    {
+      "n": 21,
+      "name": "panelled-library",
+      "alt": "Panelled library in dark timber with built-in shelving"
+    },
+    {
+      "n": 34,
+      "name": "kitchen-twin-islands",
+      "alt": "White kitchen with twin islands under pendants"
+    },
+    {
+      "n": 31,
+      "name": "great-room",
+      "alt": "Great room with a stone fireplace and arched windows"
+    },
+    {
+      "n": 41,
+      "name": "wine-room",
+      "alt": "The glazed wine room with racking to the ceiling"
+    },
+    {
+      "n": 44,
+      "name": "cinema",
+      "alt": "Home cinema with tiered seating facing the screen"
+    },
+    {
+      "n": 54,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom with windows on two walls"
+    },
+    {
+      "n": 79,
+      "name": "covered-terrace",
+      "alt": "Covered terrace with an outdoor kitchen and seating"
+    }
+  ],
+  "floorPlans": [
+    {
+      "n": 1,
+      "name": "floor-plan-1",
+      "alt": "OM Media measured floor plan — ground floor"
+    },
+    {
+      "n": 2,
+      "name": "floor-plan-2",
+      "alt": "OM Media measured floor plan — first floor"
+    },
+    {
+      "n": 3,
+      "name": "floor-plan-3",
+      "alt": "OM Media measured floor plan — second floor"
+    }
+  ]
+}

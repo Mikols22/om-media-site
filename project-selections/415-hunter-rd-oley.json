@@ -1,0 +1,101 @@
+{
+  "slug": "415-hunter-rd-oley",
+  "crmProjectId": "cmpe7x756000dl204iwedmskb",
+  "title": "415 Hunter Rd, Oley",
+  "type": "Real Estate",
+  "address": "415 Hunter Rd, Oley, PA",
+  "locality": "Oley, PA",
+  "date": "2026-06-01",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Kim Whetzel",
+    "role": "Listing Agent",
+    "company": "Team Whetzel"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography",
+    "Floor plans",
+    "Twilight photography"
+  ],
+  "description": "A brick house in the Oley Valley with a pool, and a classic car collection kept in a timber-framed barn.",
+  "intro": [
+    "Brick and stone on open ground, with a pool at the back and a long drive in. Shot at dusk for the exterior and through the day for everything else.",
+    "The barn is the reason this listing is different. Fifteen or so classic cars under a full timber frame, lit from above — the kind of room that is usually photographed badly with a phone and deserved better.",
+    "Measured plans at the bottom of the page."
+  ],
+  "images": [
+    {
+      "n": 87,
+      "name": "twilight-pool",
+      "alt": "The brick house at dusk with the pool lit in front of it"
+    },
+    {
+      "n": 14,
+      "name": "aerial",
+      "alt": "Aerial over the house, pool and grounds"
+    },
+    {
+      "n": 69,
+      "name": "car-collection",
+      "alt": "Classic cars ranged beneath the barn's timber trusses"
+    },
+    {
+      "n": 72,
+      "name": "cars-from-mezzanine",
+      "alt": "The car collection seen from the mezzanine above"
+    },
+    {
+      "n": 31,
+      "name": "white-kitchen",
+      "alt": "White kitchen with a black island and pendants"
+    },
+    {
+      "n": 28,
+      "name": "family-brick-fireplace",
+      "alt": "Family room with a brick fireplace and built-ins"
+    },
+    {
+      "n": 79,
+      "name": "pool-loungers",
+      "alt": "The pool with loungers along one side"
+    },
+    {
+      "n": 22,
+      "name": "bedroom-coffered",
+      "alt": "Bedroom with a coffered ceiling and windows on two walls"
+    },
+    {
+      "n": 59,
+      "name": "workshop",
+      "alt": "The workshop with benches and tools along the wall"
+    },
+    {
+      "n": 89,
+      "name": "arched-door",
+      "alt": "The arched front door in the brick elevation"
+    }
+  ],
+  "floorPlans": [
+    {
+      "n": 1,
+      "name": "floor-plan-1",
+      "alt": "OM Media measured floor plan — ground floor"
+    },
+    {
+      "n": 2,
+      "name": "floor-plan-2",
+      "alt": "OM Media measured floor plan — first floor"
+    },
+    {
+      "n": 3,
+      "name": "floor-plan-3",
+      "alt": "OM Media measured floor plan — second floor"
+    }
+  ]
+}

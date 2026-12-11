@@ -1,0 +1,80 @@
+{
+  "slug": "3870-york-rd-furlong",
+  "crmProjectId": "cmpqvn80w0001l104e1fvzvds",
+  "title": "3870 York Rd, Furlong",
+  "type": "Real Estate",
+  "address": "3870 York Rd, Furlong, PA",
+  "locality": "Furlong, PA",
+  "date": "2026-06-04",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Jay Spaziano",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A renovated Victorian farmhouse on York Road, photographed empty — plus the outdoor kitchen pavilion behind it.",
+  "intro": [
+    "White clapboard, a deep porch with rocking chairs, and a renovation that took it back to bare boards and started again.",
+    "Shot vacant, so the rooms are carried by light and proportion rather than furniture — the long run of french doors, the stone fireplace, the timber frame left open in the attic.",
+    "The pavilion at the back is a full outdoor kitchen under cover, which on a Bucks County property is worth as many frames as a dining room."
+  ],
+  "images": [
+    {
+      "n": 37,
+      "name": "house-from-garden",
+      "alt": "The white Victorian seen across the garden"
+    },
+    {
+      "n": 43,
+      "name": "house-from-drive",
+      "alt": "The house from the drive, porch along its front"
+    },
+    {
+      "n": 5,
+      "name": "living-stone-fireplace",
+      "alt": "Long open room with a stone fireplace and french doors"
+    },
+    {
+      "n": 1,
+      "name": "white-kitchen",
+      "alt": "White kitchen with timber floors and a run of windows"
+    },
+    {
+      "n": 29,
+      "name": "attic-frame",
+      "alt": "The timber frame left exposed in the attic"
+    },
+    {
+      "n": 34,
+      "name": "porch-rockers",
+      "alt": "The covered porch with rocking chairs"
+    },
+    {
+      "n": 44,
+      "name": "outdoor-kitchen",
+      "alt": "The outdoor kitchen pavilion under its own roof"
+    },
+    {
+      "n": 42,
+      "name": "mosaic-paver",
+      "alt": "A mosaic paver roundel set into the terrace"
+    },
+    {
+      "n": 22,
+      "name": "freestanding-tub",
+      "alt": "Bath with a freestanding tub and brass fittings"
+    },
+    {
+      "n": 48,
+      "name": "furlong-sign",
+      "alt": "An old Furlong PA sign hung in the pavilion"
+    }
+  ]
+}

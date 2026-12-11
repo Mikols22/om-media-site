@@ -1,0 +1,81 @@
+{
+  "slug": "6-bridge-one-ln-pipersville",
+  "crmProjectId": "cmnynm0480001jy04nacikvb3",
+  "title": "6 Bridge One Ln, Pipersville",
+  "type": "Real Estate",
+  "address": "6 Bridge One Ln, Pipersville, PA",
+  "locality": "Pipersville, PA",
+  "date": "2026-04-21",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Revi Haviv",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone and timber house above the Delaware with an indoor pool under glass, a sauna, and decks out over the trees.",
+  "intro": [
+    "Built into the slope above the river, so the drone work does the explaining: the house, the water and the woodland all in one frame.",
+    "Inside it is beams and glass — a long living room under exposed timber, art on every wall, and a conservatory with an indoor pool beneath a full glazed roof.",
+    "Shot in late April, when the trees are open enough to see the river through."
+  ],
+  "images": [
+    {
+      "n": 12,
+      "name": "aerial-river",
+      "alt": "Aerial over the Delaware with the property on the bank"
+    },
+    {
+      "n": 5,
+      "name": "house-from-lawn",
+      "alt": "The stone and timber house seen from the lawn"
+    },
+    {
+      "n": 28,
+      "name": "living-beams",
+      "alt": "Living room under exposed beams with a window wall to the trees"
+    },
+    {
+      "n": 30,
+      "name": "living-yellow-chairs",
+      "alt": "Open living space with yellow armchairs below the timber ceiling"
+    },
+    {
+      "n": 22,
+      "name": "gallery-room",
+      "alt": "A gallery room hung with a large mural-scale work"
+    },
+    {
+      "n": 98,
+      "name": "pool-conservatory",
+      "alt": "The indoor pool beneath a full glazed conservatory roof"
+    },
+    {
+      "n": 52,
+      "name": "sun-room",
+      "alt": "Timber-framed sun room with a round table at its centre"
+    },
+    {
+      "n": 45,
+      "name": "deck",
+      "alt": "Deck with seating out over the treetops"
+    },
+    {
+      "n": 107,
+      "name": "outdoor-pool",
+      "alt": "The free-form outdoor pool below the house"
+    },
+    {
+      "n": 34,
+      "name": "sauna",
+      "alt": "The cedar-lined sauna"
+    }
+  ]
+}
