@@ -1,0 +1,75 @@
+{
+  "slug": "apartment-rittenhouse-square",
+  "crmProjectId": "cmnnbw5kw04vs3mnpd589eb1z",
+  "title": "An Apartment on Rittenhouse Square",
+  "type": "Commercial",
+  "locality": "Philadelphia, PA",
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "A modern apartment above Rittenhouse Square — walnut joinery, slatted screens and black steel, photographed for the designer.",
+  "intro": [
+    "Fitted almost entirely in walnut: slatted screens dividing the plan, a bar built into the joinery, a dressing room, and black steel where the wood stops.",
+    "Rooms this dark need the city to do the lighting. These are shot with the blinds up and the interior brought back rather than lit flat.",
+    "The keypad on the walnut is in the set deliberately. On a fit-out at this level the control gear is part of the specification, and it is usually the one thing nobody photographs."
+  ],
+  "date": "2023-06-14",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "images": [
+    {
+      "n": 1,
+      "name": "living-through-screen",
+      "alt": "The living room seen through the walnut slat screen"
+    },
+    {
+      "n": 17,
+      "name": "living-blue-velvet",
+      "alt": "Living room with blue velvet seating and city windows"
+    },
+    {
+      "n": 22,
+      "name": "kitchen-walnut",
+      "alt": "Kitchen with a walnut island and integrated appliances"
+    },
+    {
+      "n": 19,
+      "name": "kitchen-dining",
+      "alt": "Kitchen and dining in one view"
+    },
+    {
+      "n": 2,
+      "name": "bar-joinery",
+      "alt": "A bar built into the walnut joinery"
+    },
+    {
+      "n": 5,
+      "name": "dressing-room",
+      "alt": "The fitted dressing room"
+    },
+    {
+      "n": 6,
+      "name": "bath-backlit",
+      "alt": "Bathroom with a backlit mirror above the vanity"
+    },
+    {
+      "n": 10,
+      "name": "study-guitars",
+      "alt": "A study with guitars hung on the wall"
+    },
+    {
+      "n": 20,
+      "name": "screen-raking-light",
+      "alt": "The slatted screen in raking light"
+    },
+    {
+      "n": 14,
+      "name": "keypad",
+      "alt": "A lighting keypad set into the walnut"
+    }
+  ]
+}

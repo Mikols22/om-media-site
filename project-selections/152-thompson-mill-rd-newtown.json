@@ -1,0 +1,61 @@
+{
+  "slug": "152-thompson-mill-rd-newtown",
+  "crmProjectId": "cmo7quq2e000gk004oj05fbff",
+  "title": "152 Thompson Mill Rd, Newtown",
+  "type": "Real Estate",
+  "address": "152 Thompson Mill Rd, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent",
+    "company": "Kurfiss Sotheby's International Realty"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A new house on open ground at Thompson Mill Road, with the land it sits in flown from several directions.",
+  "intro": [
+    "A large new house, and a lot of land. Twenty-one frames were taken and most of them are the same fields from slightly different altitudes, so this is a short set: two of the house and four of the ground.",
+    "Where a property is mostly acreage, four honest aerials say more than fifteen near-identical ones."
+  ],
+  "date": "2026-05-04",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "images": [
+    {
+      "n": 1,
+      "name": "house-drive",
+      "alt": "The new house from the drive"
+    },
+    {
+      "n": 2,
+      "name": "house-lawn",
+      "alt": "The house seen across the lawn"
+    },
+    {
+      "n": 5,
+      "name": "aerial-fields",
+      "alt": "Aerial over the property and its fields"
+    },
+    {
+      "n": 13,
+      "name": "aerial-valley",
+      "alt": "Aerial across the valley"
+    },
+    {
+      "n": 16,
+      "name": "aerial-road",
+      "alt": "Aerial showing the parcel against the road"
+    },
+    {
+      "n": 17,
+      "name": "meadow",
+      "alt": "The meadow from above"
+    }
+  ]
+}

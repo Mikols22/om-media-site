@@ -1,0 +1,69 @@
+{
+  "slug": "6979-upper-york-rd-new-hope",
+  "crmProjectId": "cmtvnugtm0001gm094j2nrap3",
+  "title": "6979 Upper York Rd, New Hope",
+  "type": "Real Estate",
+  "address": "6979 Upper York Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Jay Spaziano",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography"
+  ],
+  "description": "A stone and stucco house on Upper York Road, photographed outside only — elevations, the entrance and the landscaping.",
+  "intro": [
+    "An exteriors-only brief. No interiors were shot, so this is eight frames of the building and its setting rather than a walk-through.",
+    "Stone, stucco and slate, with boulder landscaping and mature planting that has clearly been maintained for a long time.",
+    "Shot in September with the light coming across rather than down."
+  ],
+  "date": "2026-09-11",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "images": [
+    {
+      "n": 11,
+      "name": "entrance-portico",
+      "alt": "The stone entrance portico"
+    },
+    {
+      "n": 1,
+      "name": "front-from-lawn",
+      "alt": "The front elevation from the lawn"
+    },
+    {
+      "n": 17,
+      "name": "rear-elevation",
+      "alt": "The rear elevation with its tall windows"
+    },
+    {
+      "n": 4,
+      "name": "front-boulders",
+      "alt": "The front with boulder landscaping below it"
+    },
+    {
+      "n": 12,
+      "name": "stone-path",
+      "alt": "The stone path running through the planting"
+    },
+    {
+      "n": 15,
+      "name": "garage-wing",
+      "alt": "The garage wing and drive"
+    },
+    {
+      "n": 10,
+      "name": "drive",
+      "alt": "The drive approaching the house"
+    },
+    {
+      "n": 20,
+      "name": "from-garden",
+      "alt": "The house seen from the garden"
+    }
+  ]
+}

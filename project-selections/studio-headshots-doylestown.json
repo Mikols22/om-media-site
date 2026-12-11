@@ -1,0 +1,128 @@
+{
+  "slug": "studio-headshots-doylestown",
+  "crmProjectId": "cmtj48yzz000gjv04cbrsppqr",
+  "title": "Studio Headshots — Doylestown",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "industries": [
+    "headshots"
+  ],
+  "services": [
+    "Headshots",
+    "Studio portraiture"
+  ],
+  "description": "Studio headshots at the Doylestown studio — two sitters, two outfits each, and four backdrop treatments so one session covers every use.",
+  "intro": [
+    "Shot in the studio rather than on location, which is the right call when somebody needs one portrait to work everywhere: on a white website, in a dark annual report, and cropped square for LinkedIn.",
+    "Each sitter is photographed against four treatments — white, navy, mid grey and charcoal — from one lighting setup. Same face, same light, four different documents.",
+    "Two outfits apiece, because a jacket and an open shirt are not interchangeable and people always need both."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "First sitter",
+      "date": "2026-09-02",
+      "crmProjectId": "cmtj48yzz000gjv04cbrsppqr",
+      "images": [
+        {
+          "n": 2,
+          "name": "navy-suit",
+          "alt": "Headshot in a jacket against a navy backdrop"
+        },
+        {
+          "n": 6,
+          "name": "charcoal-suit",
+          "alt": "The same sitter against charcoal"
+        },
+        {
+          "n": 1,
+          "name": "white-suit",
+          "alt": "Against a clean white backdrop"
+        },
+        {
+          "n": 8,
+          "name": "grey-suit",
+          "alt": "Against mid grey, head and shoulders"
+        },
+        {
+          "n": 7,
+          "name": "suit-three-quarter",
+          "alt": "Three-quarter turn in the jacket"
+        },
+        {
+          "n": 10,
+          "name": "navy-shirt",
+          "alt": "Second outfit, patterned shirt, navy backdrop"
+        },
+        {
+          "n": 14,
+          "name": "charcoal-shirt",
+          "alt": "The patterned shirt against charcoal"
+        },
+        {
+          "n": 9,
+          "name": "white-shirt",
+          "alt": "The patterned shirt on white"
+        },
+        {
+          "n": 12,
+          "name": "navy-shirt-two",
+          "alt": "A second frame on navy, open shirt"
+        },
+        {
+          "n": 16,
+          "name": "charcoal-shirt-two",
+          "alt": "A second frame on charcoal, open shirt"
+        }
+      ]
+    },
+    {
+      "id": "shoot-2",
+      "label": "Second sitter",
+      "date": "2026-08-10",
+      "crmProjectId": "cmshjarpi0002kw04ipng5vp6",
+      "images": [
+        {
+          "n": 1,
+          "name": "grey-seated",
+          "alt": "Headshot in a navy jacket against mid grey"
+        },
+        {
+          "n": 4,
+          "name": "grey-close",
+          "alt": "A closer frame on the same setup"
+        },
+        {
+          "n": 10,
+          "name": "grey-smile",
+          "alt": "Head and shoulders, relaxed smile"
+        },
+        {
+          "n": 7,
+          "name": "grey-no-jacket",
+          "alt": "Jacket off, shirt only, same grey backdrop"
+        },
+        {
+          "n": 2,
+          "name": "dark-grey",
+          "alt": "Against a darker grey treatment"
+        },
+        {
+          "n": 8,
+          "name": "white-three-quarter",
+          "alt": "Three-quarter turn against white"
+        },
+        {
+          "n": 9,
+          "name": "white-turned",
+          "alt": "Turned further, white backdrop"
+        },
+        {
+          "n": 5,
+          "name": "grey-shirt",
+          "alt": "Shirt only, mid grey, head and shoulders"
+        }
+      ]
+    }
+  ]
+}

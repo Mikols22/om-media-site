@@ -1,0 +1,80 @@
+{
+  "slug": "152-woodstream-ct-new-hope",
+  "crmProjectId": "cmppwfmzf0002jk04243wzma7",
+  "title": "152 Woodstream Ct, New Hope",
+  "type": "Real Estate",
+  "address": "152 Woodstream Ct, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Mandee Hammerstein",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A New Hope house hung with art — a double-height living room, a white kitchen and blue-and-white vessel basins in the bathrooms.",
+  "intro": [
+    "The owners collect and hang, so the main room is a two-storey gallery with a balcony running round it.",
+    "The frame shot down into the dining room from the landing is the one that explains how the house is put together; from the ground floor it just reads as a tall room.",
+    "The blue-and-white vessel basins are the small decision that gives the bathrooms their character."
+  ],
+  "date": "2026-05-28",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "images": [
+    {
+      "n": 3,
+      "name": "living-double-height",
+      "alt": "The double-height living room with its gallery hang"
+    },
+    {
+      "n": 5,
+      "name": "living-dining-stair",
+      "alt": "The open living and dining with the stair beyond"
+    },
+    {
+      "n": 6,
+      "name": "white-kitchen",
+      "alt": "White kitchen with a hood and stools at the counter"
+    },
+    {
+      "n": 1,
+      "name": "dining-from-above",
+      "alt": "The dining room seen from the landing above"
+    },
+    {
+      "n": 10,
+      "name": "media-room",
+      "alt": "The media room with leather seating"
+    },
+    {
+      "n": 12,
+      "name": "media-hide-rug",
+      "alt": "The media room with a hide rug"
+    },
+    {
+      "n": 8,
+      "name": "vessel-basin",
+      "alt": "Powder room with a blue-and-white vessel basin"
+    },
+    {
+      "n": 14,
+      "name": "twin-basins",
+      "alt": "Twin pedestal basins below a portrait"
+    },
+    {
+      "n": 7,
+      "name": "living-to-bar",
+      "alt": "The living room looking through to the bar"
+    },
+    {
+      "n": 15,
+      "name": "shower",
+      "alt": "The glazed shower"
+    }
+  ]
+}

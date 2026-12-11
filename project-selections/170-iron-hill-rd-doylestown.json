@@ -1,0 +1,81 @@
+{
+  "slug": "170-iron-hill-rd-doylestown",
+  "crmProjectId": "cmo7ldbhw0001if04zxp8vn58",
+  "title": "170 Iron Hill Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "170 Iron Hill Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Clinton Polchan",
+    "role": "Listing Agent",
+    "company": "Class-Harlan Real Estate"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "An older farmhouse on Iron Hill Road with a creek through the property, photographed empty in early spring.",
+  "intro": [
+    "Not a restored house — a sound older one, empty and honest, with a wood stove in the living room and a knotty pine dining room that has clearly been there sixty years.",
+    "The creek is the thing worth driving out for, and it gets its own frame.",
+    "Photographed vacant in late April, before the trees closed in."
+  ],
+  "date": "2026-04-29",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "images": [
+    {
+      "n": 20,
+      "name": "house-from-lawn",
+      "alt": "The farmhouse seen from the lawn"
+    },
+    {
+      "n": 16,
+      "name": "house-stone-wall",
+      "alt": "The house behind its stone retaining wall"
+    },
+    {
+      "n": 17,
+      "name": "creek",
+      "alt": "The creek running through the property"
+    },
+    {
+      "n": 18,
+      "name": "lawn-trees",
+      "alt": "The open lawn under mature trees"
+    },
+    {
+      "n": 11,
+      "name": "mint-kitchen",
+      "alt": "The mint-green kitchen"
+    },
+    {
+      "n": 13,
+      "name": "kitchen-far-end",
+      "alt": "The kitchen from the far end"
+    },
+    {
+      "n": 10,
+      "name": "living-wood-stove",
+      "alt": "The living room with its wood stove"
+    },
+    {
+      "n": 14,
+      "name": "pine-dining",
+      "alt": "Knotty pine dining room with a stone fireplace"
+    },
+    {
+      "n": 8,
+      "name": "bath",
+      "alt": "Bath with subway tile and a timber vanity"
+    },
+    {
+      "n": 19,
+      "name": "drive",
+      "alt": "The drive running up to the house"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "basement-build-warrington",
+  "crmProjectId": "cmnnbtgwf00vt3mnpy0raj179",
+  "title": "Finished Basement & Music Room — Warrington",
+  "type": "Commercial",
+  "locality": "Warrington, PA",
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Construction photography",
+    "Interior photography"
+  ],
+  "description": "A basement finished as a music room, bar and gym — guitars on a slatted wall, a drum kit set up, and the builder playing one of them.",
+  "intro": [
+    "A contractor's finished-basement job, photographed with the room in use rather than empty. The music room has a slatted timber wall built to hang guitars on, amplifiers stacked and a kit in the middle of the floor.",
+    "A bar in marble and matte black along one side, a gym at the far end, and a dark media wall between them.",
+    "The frame of the builder sitting on the rug playing one of the guitars is the one worth having. Trade portfolios are almost never allowed a human being in them."
+  ],
+  "date": "2026-08-25",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "images": [
+    {
+      "n": 9,
+      "name": "music-room",
+      "alt": "The music room with guitars, drums and amplifiers"
+    },
+    {
+      "n": 11,
+      "name": "slat-wall-guitars",
+      "alt": "Guitars hung on the slatted timber wall"
+    },
+    {
+      "n": 8,
+      "name": "music-room-wide",
+      "alt": "The music room from the far side"
+    },
+    {
+      "n": 13,
+      "name": "media-wall",
+      "alt": "The lounge with its dark media wall"
+    },
+    {
+      "n": 17,
+      "name": "bar-marble",
+      "alt": "The bar with a wine fridge and marble top"
+    },
+    {
+      "n": 18,
+      "name": "bar-sink",
+      "alt": "The bar sink and matte black tap"
+    },
+    {
+      "n": 14,
+      "name": "gym",
+      "alt": "The gym with treadmill and bike"
+    },
+    {
+      "n": 19,
+      "name": "breakfast-bar",
+      "alt": "A breakfast bar with stools under the window"
+    },
+    {
+      "n": 3,
+      "name": "builder-guitar",
+      "alt": "The builder sitting on the rug, playing one of the guitars"
+    },
+    {
+      "n": 24,
+      "name": "panelled-corner",
+      "alt": "A panelled corner detail"
+    }
+  ]
+}

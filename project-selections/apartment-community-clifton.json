@@ -1,0 +1,79 @@
+{
+  "slug": "apartment-community-clifton",
+  "crmProjectId": "cmnnbuw65035k3mnp1uhhu356",
+  "title": "An Apartment Community — Clifton",
+  "type": "Commercial",
+  "locality": "Clifton, NJ",
+  "client": {
+    "name": "Gabby Fattori Communities",
+    "role": "Client"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "Marketing photography for an apartment community in Clifton — the building, the fitness centre and the model apartments.",
+  "intro": [
+    "A leasing shoot rather than a listing. The job is to show what a prospective tenant gets: the building from the street, the amenities they are paying for, and a model apartment they can picture themselves in.",
+    "The fitness centre is the frame that does the most work in this set. It is the amenity people compare between buildings, and it photographs badly unless you shoot it with the window wall behind rather than in front.",
+    "Model apartments are shot bright and neutral, because the tenant is imagining their own things in them."
+  ],
+  "date": "2024-06-20",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "images": [
+    {
+      "n": 15,
+      "name": "building",
+      "alt": "The apartment building from the street"
+    },
+    {
+      "n": 14,
+      "name": "building-street",
+      "alt": "The building and its approach"
+    },
+    {
+      "n": 1,
+      "name": "fitness-centre",
+      "alt": "The fitness centre with its window wall"
+    },
+    {
+      "n": 2,
+      "name": "fitness-far-end",
+      "alt": "The fitness centre from the far end"
+    },
+    {
+      "n": 4,
+      "name": "model-living",
+      "alt": "A model apartment living room"
+    },
+    {
+      "n": 10,
+      "name": "model-living-desk",
+      "alt": "The living room with a desk and seating"
+    },
+    {
+      "n": 5,
+      "name": "model-kitchen",
+      "alt": "The kitchen with granite counters"
+    },
+    {
+      "n": 7,
+      "name": "model-bedroom",
+      "alt": "A model bedroom"
+    },
+    {
+      "n": 11,
+      "name": "model-bath",
+      "alt": "The bathroom with a double vanity"
+    },
+    {
+      "n": 17,
+      "name": "entrance",
+      "alt": "The building entrance under its canopy"
+    }
+  ]
+}

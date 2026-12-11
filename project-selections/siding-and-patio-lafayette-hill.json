@@ -1,0 +1,80 @@
+{
+  "slug": "siding-and-patio-lafayette-hill",
+  "crmProjectId": "cmnnbtvpn01jj3mnpv3cox33i",
+  "title": "Siding & Covered Patio — Total Pro Contracting",
+  "type": "Commercial",
+  "locality": "Lafayette Hill, PA",
+  "client": {
+    "name": "Total Pro Contracting",
+    "role": "General Contractor"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Construction photography",
+    "Exterior photography",
+    "Detail photography"
+  ],
+  "description": "New siding, limewashed stone and a covered patio going on in Lafayette Hill — photographed while the crew were still on the ladders.",
+  "intro": [
+    "Shot mid-job rather than after. One frame has the old and new finishes meeting on the same elevation, which is the single most persuasive picture a siding contractor can own.",
+    "The crew are in several of these on purpose, including one mounting an outdoor television on the finished wall.",
+    "The limewashed stone at the entrance is the other half of the job and gets its own close frame."
+  ],
+  "date": "2026-08-10",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "images": [
+    {
+      "n": 6,
+      "name": "finished-patio",
+      "alt": "The finished covered patio against the new siding"
+    },
+    {
+      "n": 5,
+      "name": "patio-crew",
+      "alt": "The patio with the crew still working on it"
+    },
+    {
+      "n": 3,
+      "name": "mid-job",
+      "alt": "The elevation mid-job, old and new finishes meeting"
+    },
+    {
+      "n": 9,
+      "name": "patio-construction",
+      "alt": "The covered patio under construction"
+    },
+    {
+      "n": 11,
+      "name": "mounting-tv",
+      "alt": "A crew member mounting an outdoor television"
+    },
+    {
+      "n": 17,
+      "name": "garage-elevation",
+      "alt": "Working on the garage elevation"
+    },
+    {
+      "n": 16,
+      "name": "limewashed-entrance",
+      "alt": "The limewashed stone entrance with its new door"
+    },
+    {
+      "n": 10,
+      "name": "stone-detail",
+      "alt": "Close detail of the limewashed stone"
+    },
+    {
+      "n": 13,
+      "name": "siding-sky",
+      "alt": "The new siding running up against the sky"
+    },
+    {
+      "n": 14,
+      "name": "light-fitting",
+      "alt": "An exterior light fitting on the finished siding"
+    }
+  ]
+}

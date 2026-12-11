@@ -1,0 +1,75 @@
+{
+  "slug": "kitchen-newtown-privet",
+  "crmProjectId": "cmnnbv91903rd3mnp67quq8ma",
+  "title": "A Kitchen in Newtown",
+  "type": "Commercial",
+  "locality": "Newtown, PA",
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "One kitchen, photographed properly — oak and navy cabinetry, a plaster hood, unlacquered brass and a professional range.",
+  "intro": [
+    "A single-room shoot. No other part of the house was photographed, which concentrates the job: every frame has to add something about this one room.",
+    "Oak on the island and the tall units, navy on the base runs, a plaster hood over the range, brass throughout.",
+    "The panelled refrigerator standing open is in here because a client who is choosing between a panelled and a stainless fridge wants to see what panelled actually looks like."
+  ],
+  "date": "2024-01-17",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "images": [
+    {
+      "n": 9,
+      "name": "kitchen-wide",
+      "alt": "The kitchen with its long island and pendant lights"
+    },
+    {
+      "n": 10,
+      "name": "kitchen-from-end",
+      "alt": "The kitchen from the far end with the hood beyond"
+    },
+    {
+      "n": 1,
+      "name": "range-plaster-hood",
+      "alt": "The range below a plaster hood between oak cabinets"
+    },
+    {
+      "n": 3,
+      "name": "navy-pantry",
+      "alt": "Navy pantry cabinetry with brass hardware"
+    },
+    {
+      "n": 4,
+      "name": "navy-galley",
+      "alt": "The navy galley run below the window"
+    },
+    {
+      "n": 11,
+      "name": "range-top",
+      "alt": "The range top with pans and a stone surround"
+    },
+    {
+      "n": 15,
+      "name": "panelled-fridge",
+      "alt": "The panelled refrigerator standing open"
+    },
+    {
+      "n": 13,
+      "name": "range-wall",
+      "alt": "The range wall with the hood and tall units"
+    },
+    {
+      "n": 17,
+      "name": "range-detail",
+      "alt": "Range knobs against the oak cabinet front"
+    },
+    {
+      "n": 6,
+      "name": "brass-hardware",
+      "alt": "Brass hardware on the navy drawer fronts"
+    }
+  ]
+}

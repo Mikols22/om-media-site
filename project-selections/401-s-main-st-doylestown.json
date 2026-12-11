@@ -1,0 +1,81 @@
+{
+  "slug": "401-s-main-st-doylestown",
+  "crmProjectId": "cmvjppjtv0001jp077oto20k1",
+  "title": "401 S Main St, Doylestown",
+  "type": "Real Estate",
+  "address": "401 S Main St, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent",
+    "company": "Kurfiss Sotheby's International Realty"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Commercial real estate photography",
+    "Aerial photography"
+  ],
+  "description": "A commercial building on South Main Street, photographed from the air with the site, the parking and the Route 202 frontage marked on the frames.",
+  "intro": [
+    "Commercial property is sold on location and parking, not on finishes, so this is an aerial job with annotation rather than a walk-through.",
+    "Three of the frames carry labels drawn onto them — the borough boundary, the address, and the Route 202 corridor — because a buyer or a tenant broker is reading these as a site plan, not a photograph.",
+    "The rest is the building itself: frontage, entrance, parking, and a straight-down frame showing the whole footprint."
+  ],
+  "date": "2026-10-22",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "images": [
+    {
+      "n": 4,
+      "name": "aerial-site",
+      "alt": "Aerial over the building and its car park"
+    },
+    {
+      "n": 6,
+      "name": "annotated-borough",
+      "alt": "Annotated aerial marking the site within Doylestown Borough"
+    },
+    {
+      "n": 11,
+      "name": "annotated-route-202",
+      "alt": "Annotated aerial marking the Route 202 corridor"
+    },
+    {
+      "n": 14,
+      "name": "aerial-parking",
+      "alt": "The building and parking from the air"
+    },
+    {
+      "n": 15,
+      "name": "aerial-lawn",
+      "alt": "The building from above with its lawn"
+    },
+    {
+      "n": 16,
+      "name": "frontage",
+      "alt": "The frontage and parking at ground level"
+    },
+    {
+      "n": 18,
+      "name": "entrance",
+      "alt": "The entrance elevation"
+    },
+    {
+      "n": 19,
+      "name": "side-elevation",
+      "alt": "The building from the side"
+    },
+    {
+      "n": 20,
+      "name": "overhead",
+      "alt": "Straight-down aerial of the roof and parking"
+    },
+    {
+      "n": 3,
+      "name": "approach",
+      "alt": "Aerial over the approach road"
+    }
+  ]
+}

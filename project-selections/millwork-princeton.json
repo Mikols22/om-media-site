@@ -1,0 +1,75 @@
+{
+  "slug": "millwork-princeton",
+  "crmProjectId": "cmnnbwcex054v3mnpiurpa4b8",
+  "title": "Classical Millwork — Princeton",
+  "type": "Commercial",
+  "locality": "Princeton, NJ",
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "Fluted pilasters, dentil capitals and cornice rosettes in a Princeton townhouse, photographed close for the joiner.",
+  "intro": [
+    "Millwork is judged at arm's length, so it has to be photographed there. Half this set is shot tight enough to read the reeding on a pilaster and the way a cornice turns a corner.",
+    "The rest places the work: a chequerboard hall running through an arched opening, panelled rooms, built-in bookcases.",
+    "Side light is doing all the work here — flat light makes a moulding disappear."
+  ],
+  "date": "2023-05-04",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "images": [
+    {
+      "n": 1,
+      "name": "hall-chequerboard",
+      "alt": "The hall with a chequerboard floor through an arched opening"
+    },
+    {
+      "n": 8,
+      "name": "hall-to-stair",
+      "alt": "Looking along the hall to the stair"
+    },
+    {
+      "n": 2,
+      "name": "pilaster-arch",
+      "alt": "A fluted pilaster carrying the arch"
+    },
+    {
+      "n": 10,
+      "name": "dentil-capital",
+      "alt": "The capital and dentil moulding at close range"
+    },
+    {
+      "n": 13,
+      "name": "cornice-rosette",
+      "alt": "A rosette set into the cornice"
+    },
+    {
+      "n": 5,
+      "name": "living-fireplace",
+      "alt": "Living room with the fireplace and overmantel mirror"
+    },
+    {
+      "n": 4,
+      "name": "bookcases",
+      "alt": "Built-in bookcases either side of the opening"
+    },
+    {
+      "n": 3,
+      "name": "sitting-panelled",
+      "alt": "Panelled sitting room with the sofa below the window"
+    },
+    {
+      "n": 11,
+      "name": "wainscot",
+      "alt": "Wainscot panelling meeting the chequerboard floor"
+    },
+    {
+      "n": 16,
+      "name": "alabaster-fitting",
+      "alt": "An alabaster ceiling fitting from below"
+    }
+  ]
+}

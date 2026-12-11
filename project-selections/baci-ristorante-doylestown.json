@@ -1,0 +1,80 @@
+{
+  "slug": "baci-ristorante-doylestown",
+  "crmProjectId": "cmnnbu8hm023y3mnplmzd3n5x",
+  "title": "Baci Ristorante",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Baci Ristorante",
+    "role": "Client"
+  },
+  "industries": [
+    "hospitality"
+  ],
+  "services": [
+    "Restaurant photography",
+    "Food photography",
+    "Interior photography"
+  ],
+  "description": "Baci Ristorante in Doylestown — the dining rooms, the bar and the plates, shot in one visit for menus and social.",
+  "intro": [
+    "A restaurant has to be photographed twice over in the same afternoon: the rooms while they are empty and clean, and the food while it is hot. The two jobs want opposite light and opposite lenses, and service does not wait.",
+    "The rooms were shot first, warm and low, so the timber and the brick keep their colour rather than going grey under the ceiling lights. Then the plates, one at a time, straight off the pass.",
+    "The patio with the fountain is the frame that gets used most — it is the one that says you can sit outside."
+  ],
+  "date": "2025-04-28",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "images": [
+    {
+      "n": 10,
+      "name": "dining-room",
+      "alt": "The dining room under its timber beams"
+    },
+    {
+      "n": 11,
+      "name": "bar",
+      "alt": "The long bar with its bottles lit from behind"
+    },
+    {
+      "n": 6,
+      "name": "patio-fountain",
+      "alt": "The patio with the stone fountain and tables set out"
+    },
+    {
+      "n": 13,
+      "name": "dining-laid",
+      "alt": "The formal dining room laid up for service"
+    },
+    {
+      "n": 9,
+      "name": "entrance",
+      "alt": "The entrance with the Baci sign and planting"
+    },
+    {
+      "n": 15,
+      "name": "clams-linguine",
+      "alt": "Clams and linguine, straight off the pass"
+    },
+    {
+      "n": 14,
+      "name": "gnocchi",
+      "alt": "Gnocchi in a rich tomato sauce"
+    },
+    {
+      "n": 2,
+      "name": "fish",
+      "alt": "A fish course plated with a lemon sauce"
+    },
+    {
+      "n": 4,
+      "name": "dessert",
+      "alt": "Dessert with berries and chocolate"
+    },
+    {
+      "n": 7,
+      "name": "salad",
+      "alt": "A salad with tomato and fresh mozzarella"
+    }
+  ]
+}

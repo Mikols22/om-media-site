@@ -1,0 +1,79 @@
+{
+  "slug": "43-elm-st-quakertown",
+  "crmProjectId": "cmratt69r0001jd0ap0zk5itj",
+  "title": "43 Elm St, Quakertown",
+  "type": "Real Estate",
+  "address": "43 Elm St, Quakertown, PA",
+  "locality": "Quakertown, PA",
+  "client": {
+    "name": "Brandon Hill",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A brick cape in Quakertown taken back and redone — navy kitchen, a slatted bedroom wall and a bar in the basement.",
+  "intro": [
+    "A small house done well. Navy cabinetry, a slatted timber accent wall in the bedroom, and a basement finished as a proper room rather than a store.",
+    "Photographed staged and empty of clutter, which is what a renovation at this size needs — nothing to distract from the work."
+  ],
+  "date": "2026-07-11",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "images": [
+    {
+      "n": 19,
+      "name": "brick-cape",
+      "alt": "The brick cape from the front"
+    },
+    {
+      "n": 20,
+      "name": "house-garage",
+      "alt": "The house from the side with its garage"
+    },
+    {
+      "n": 4,
+      "name": "navy-kitchen",
+      "alt": "Navy kitchen with a central island"
+    },
+    {
+      "n": 5,
+      "name": "kitchen-far-end",
+      "alt": "The kitchen from the far end"
+    },
+    {
+      "n": 1,
+      "name": "living-fireplace",
+      "alt": "Living room with the fireplace and built-ins"
+    },
+    {
+      "n": 7,
+      "name": "slat-wall-bedroom",
+      "alt": "Bedroom with a slatted timber accent wall"
+    },
+    {
+      "n": 11,
+      "name": "basement-bar",
+      "alt": "Basement bar with a beverage fridge"
+    },
+    {
+      "n": 9,
+      "name": "basement-lounge",
+      "alt": "The finished basement lounge"
+    },
+    {
+      "n": 8,
+      "name": "bath",
+      "alt": "Bath with a timber vanity"
+    },
+    {
+      "n": 16,
+      "name": "rear-garden",
+      "alt": "The back garden with its deck"
+    }
+  ]
+}

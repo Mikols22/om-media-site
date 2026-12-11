@@ -1,0 +1,79 @@
+{
+  "slug": "timber-pavilion-perkasie",
+  "crmProjectId": "cmnnbtl0801233mnpzb122dp3",
+  "title": "Timber Pavilion — Total Pro Contracting",
+  "type": "Commercial",
+  "locality": "Perkasie, PA",
+  "client": {
+    "name": "Total Pro Contracting",
+    "role": "General Contractor"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Exterior photography",
+    "Detail photography"
+  ],
+  "description": "A cedar pavilion over a deck in Perkasie, photographed for the builder — the frame, the roof and the mitred decking.",
+  "intro": [
+    "Photographed for the contractor in November, which is the right month for this: the leaves are down, so the frame reads clearly against the sky instead of disappearing into a hedge.",
+    "The structure is the subject. Four frames are of the trusses alone, shot from below, because the joinery is the part a client is actually buying.",
+    "The mitred decking corner at the end is the detail that separates a good deck from a cheap one."
+  ],
+  "date": "2025-11-13",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "images": [
+    {
+      "n": 2,
+      "name": "pavilion-garden",
+      "alt": "The pavilion over the deck seen from the garden"
+    },
+    {
+      "n": 1,
+      "name": "pavilion-seating",
+      "alt": "The pavilion with seating and the hot tub beneath"
+    },
+    {
+      "n": 3,
+      "name": "pavilion-side",
+      "alt": "The pavilion from the side, standing-seam roof above"
+    },
+    {
+      "n": 7,
+      "name": "pavilion-interior",
+      "alt": "Looking out from under the pavilion across the garden"
+    },
+    {
+      "n": 8,
+      "name": "cedar-trusses",
+      "alt": "The cedar trusses and ceiling fan from below"
+    },
+    {
+      "n": 10,
+      "name": "post-beam",
+      "alt": "The post and beam junction seen from below"
+    },
+    {
+      "n": 11,
+      "name": "truss-sky",
+      "alt": "A truss against the open sky"
+    },
+    {
+      "n": 5,
+      "name": "king-post",
+      "alt": "The king post truss detail"
+    },
+    {
+      "n": 14,
+      "name": "mitred-decking",
+      "alt": "A mitred corner in the decking boards"
+    },
+    {
+      "n": 12,
+      "name": "pavilion-from-house",
+      "alt": "The pavilion seen from the house"
+    }
+  ]
+}

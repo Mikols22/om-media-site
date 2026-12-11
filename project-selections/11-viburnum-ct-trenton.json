@@ -1,0 +1,80 @@
+{
+  "slug": "11-viburnum-ct-trenton",
+  "crmProjectId": "cmux36sjj0001jq04yqdauuzy",
+  "title": "11 Viburnum Ct, Trenton",
+  "type": "Real Estate",
+  "address": "11 Viburnum Ct, Trenton, NJ",
+  "locality": "Trenton, NJ",
+  "client": {
+    "name": "Tara DiBianca",
+    "role": "Listing Agent",
+    "company": "Coldwell Banker Hearthside"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A renovated townhouse backing onto woodland — white kitchen, rattan pendants and a brick fireplace painted black.",
+  "intro": [
+    "Renovated and empty. White cabinetry, oak floors, rattan pendants over the dining end, and a brick fireplace painted out in black, which is the one decision that gives the room its weight.",
+    "Woodland directly behind, which on a townhouse is worth a frame of its own."
+  ],
+  "date": "2026-10-07",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "images": [
+    {
+      "n": 21,
+      "name": "townhouse-front",
+      "alt": "The brick townhouse from the front"
+    },
+    {
+      "n": 20,
+      "name": "townhouse-side",
+      "alt": "The house from the side"
+    },
+    {
+      "n": 16,
+      "name": "white-kitchen",
+      "alt": "White kitchen with stainless appliances"
+    },
+    {
+      "n": 15,
+      "name": "farmhouse-sink",
+      "alt": "The farmhouse sink below rattan pendants"
+    },
+    {
+      "n": 10,
+      "name": "dining-rattan",
+      "alt": "The dining end under its rattan pendant"
+    },
+    {
+      "n": 12,
+      "name": "black-brick-fireplace",
+      "alt": "The brick fireplace painted black"
+    },
+    {
+      "n": 11,
+      "name": "living-french-doors",
+      "alt": "Living room with the fireplace and french doors"
+    },
+    {
+      "n": 13,
+      "name": "sliding-doors",
+      "alt": "The room with sliding doors to the garden"
+    },
+    {
+      "n": 19,
+      "name": "rear-patio",
+      "alt": "The rear patio"
+    },
+    {
+      "n": 18,
+      "name": "woodland",
+      "alt": "The woodland directly behind the property"
+    }
+  ]
+}
