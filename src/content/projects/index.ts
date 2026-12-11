@@ -2,6 +2,8 @@ import { projectDate, type Project } from "@/content/projects/types";
 import { project as lakesideLowerLevelSpeakeasy } from "@/content/projects/lakeside-lower-level-speakeasy";
 import { project as p2710RiverRdNewHope } from "@/content/projects/2710-river-rd-new-hope";
 import { project as p123CourtStNewtown } from "@/content/projects/123-court-st-newtown";
+import { project as p2203AtlanticAveLongport } from "@/content/projects/2203-atlantic-ave-longport";
+import { project as wyndmoorBathroomsRolfSchroeder } from "@/content/projects/wyndmoor-bathrooms-rolf-schroeder";
 
 /**
  * Every project, newest first. Undated projects sort last rather than first —
@@ -15,6 +17,8 @@ export const projects: Project[] = [
   lakesideLowerLevelSpeakeasy,
   p2710RiverRdNewHope,
   p123CourtStNewtown,
+  p2203AtlanticAveLongport,
+  wyndmoorBathroomsRolfSchroeder,
 ].sort((a, b) => {
   const dateA = projectDate(a);
   const dateB = projectDate(b);

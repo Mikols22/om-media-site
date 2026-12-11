@@ -1,0 +1,34 @@
+{
+  "slug": "wyndmoor-bathrooms-rolf-schroeder",
+  "crmProjectId": "cmwfh2sr90003l508ijnj6u3o",
+  "type": "Commercial",
+  "title": "Two Bathrooms, Wyndmoor — Rolf Schroeder GC",
+  "locality": "Wyndmoor, PA",
+  "date": "2026-11-16",
+  "shootId": "main",
+  "client": { "name": "Rolf Schroeder GC", "role": "General Contractor" },
+  "industries": ["interior-design", "commercial"],
+  "services": ["Interior photography", "Detail photography"],
+  "description": "Two bathrooms in a Wyndmoor house, photographed for the contractor — fluted cabinetry, soapstone, patterned cement tile and unlacquered brass.",
+  "intro": [
+    "A contractor's record of two finished bathrooms, shot for Rolf Schroeder GC rather than for a listing.",
+    "The work is in the detail, so that is what we photographed: fluted cabinet fronts in a soft blue, black soapstone with a hand-eased edge, unlacquered brass fittings, and the join where white hex mosaic meets a dark band and then patterned cement tile.",
+    "No wide establishing shots of the house. For a trade client the question is how the finishes meet each other, and a frame that answers it is worth more than one that shows the room."
+  ],
+  "images": [
+    { "n": 1,  "name": "blue-vanity-shower", "alt": "Pale blue double vanity with twin mirrors, the glazed shower and tub beyond" },
+    { "n": 2,  "name": "vanity-straight-on", "alt": "The blue vanity straight on, two framed mirrors and wall sconces above" },
+    { "n": 5,  "name": "hex-floor-inset", "alt": "Grey and white hexagonal mosaic shower floor with a dark patterned inset tile" },
+    { "n": 9,  "name": "bathroom-wide", "alt": "Wide view of the bathroom, blue vanity to one side and the glazed shower under a stained-glass window" },
+    { "n": 14, "name": "soapstone-vanity", "alt": "Fluted blue vanity with a black soapstone top and brass taps, patterned cement floor below" },
+    { "n": 15, "name": "double-vanity-brass", "alt": "Fluted double vanity in blue with black stone, brass fittings and twin mirrors" },
+    { "n": 21, "name": "fluted-fronts", "alt": "Close view of the fluted cabinet fronts and brass drawer pulls above the patterned floor" },
+    { "n": 23, "name": "soapstone-edge", "alt": "The eased corner of the black soapstone top, brass pull below and cement tile beneath" },
+    { "n": 24, "name": "brass-rain-head", "alt": "Unlacquered brass rain head, hand shower and controls against white tile" },
+    { "n": 13, "name": "shower-column", "alt": "Brass shower column and hand shower with corner shelves on white stacked tile" },
+    { "n": 26, "name": "linear-drain", "alt": "Shower floor where hexagonal mosaic meets a linear drain at the white tiled wall" },
+    { "n": 28, "name": "tile-transition", "alt": "The tile transition: white hex, a black stone band, then blue patterned cement tile" },
+    { "n": 17, "name": "cement-tile", "alt": "Blue and white patterned cement tile filling the frame" },
+    { "n": 30, "name": "ribbed-sconce", "alt": "Black gooseneck sconce with a ribbed glass shade above the mirror" }
+  ]
+}

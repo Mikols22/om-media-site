@@ -29,8 +29,16 @@ function projectFile(sel) {
   const credits = sel.client?.name
     ? `\n  credits: [\n    {\n      name: "${esc(sel.client.name)}",\n      role: "${esc(sel.client.role ?? "Listing Agent")}",${sel.client.company ? `\n      company: "${esc(sel.client.company)}",` : ""}\n    },\n  ],\n`
     : "\n";
-  const video = sel.video
-    ? `\n  video: {\n    title: "${esc(sel.video.title)}",\n    streamUid: "${esc(sel.video.streamUid)}",\n    orientation: "landscape",\n  },\n`
+  const sourced = sel.videos ?? videoMap[sel.crmProjectId] ?? [];
+  const videos = sourced.length
+    ? `\n  videos: [\n${sourced
+        .map(
+          (v) =>
+            `    {\n      title: "${esc(v.title)}",\n${
+              v.streamUid ? `      streamUid: "${esc(v.streamUid)}",\n` : ""
+            }${v.youTubeId ? `      youTubeId: "${esc(v.youTubeId)}",\n` : ""}      orientation: "${v.orientation ?? "landscape"}",\n    },`,
+        )
+        .join("\n")}\n  ],\n`
     : "";
 
   return `import { getAssetUrl } from "@/lib/assets";
@@ -53,7 +61,7 @@ export const project: Project = {
   title: "${esc(sel.title)}",
   description:
     "${esc(sel.description)}",
-  type: "Real Estate",
+  type: "${sel.type ?? "Real Estate"}",
 
   shoots: [
     {
@@ -61,12 +69,12 @@ export const project: Project = {
       source: { system: "crm", projectId: "${esc(sel.crmProjectId)}" },
     },
   ],
-${sel.address ? `\n  address: "${esc(sel.address)}",` : ""}
+${(sel.type ?? "Real Estate") === "Real Estate" && sel.address ? `\n  address: "${esc(sel.address)}",` : ""}
   locality: "${esc(sel.locality)}",
 
   industries: [${sel.industries.map((i) => `"${i}"`).join(", ")}],
   services: [${sel.services.map((s) => `"${esc(s)}"`).join(", ")}],
-${credits}${video}
+${credits}${videos}
   intro: [
 ${sel.intro.map((p) => `    "${esc(p)}",`).join("\n")}
   ],
@@ -98,7 +106,16 @@ function manifest(sel) {
   };
 }
 
-const files = readdirSync(SEL_DIR).filter((f) => f.endsWith(".json")).sort();
+// Films found on YouTube, keyed by CRM project id. Recorded when spotted so
+// an id isn't lost between finding it and building that project's gallery.
+let videoMap = {};
+try {
+  videoMap = JSON.parse(readFileSync(join(SEL_DIR, "videos.json"), "utf8"));
+} catch {}
+
+const files = readdirSync(SEL_DIR)
+  .filter((f) => f.endsWith(".json") && f !== "videos.json")
+  .sort();
 if (!files.length) { console.log("No selections yet."); process.exit(0); }
 mkdirSync(MAN_DIR, { recursive: true });
 

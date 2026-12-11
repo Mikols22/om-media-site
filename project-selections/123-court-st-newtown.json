@@ -7,25 +7,94 @@
   "date": "2026-11-12",
   "shootId": "main",
   "shootLabel": "Shoot",
-  "client": { "name": "Kylie Miller", "role": "Listing Agent" },
-  "industries": ["real-estate", "architecture"],
-  "services": ["Architectural photography", "Interior photography"],
+  "client": {
+    "name": "Kylie Miller",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate",
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
   "description": "A 1774 stone house on Newtown's historic Court Street, photographed inside and out after a renovation that kept the original stonework exposed.",
   "intro": [
     "The George Worstall House, built in 1774, standing in the stone row on Court Street.",
-    "The renovation left the original masonry where it mattered — a stone archway between the living and dining rooms, a chimney breast running the height of the stair, a wall of it behind the kitchen range. Everything else is bright and modern, which is what makes the stone read as deliberate rather than inherited.",
-    "We shot it late in the season, so the street has its autumn colour and the garden is going over. The timber pavilion and the walled garden behind the house were as much the story as the rooms."
+    "The renovation left the original masonry where it mattered \u2014 an archway with a timber lintel between the living and dining rooms, a pier standing proud in the hall, a chimney breast running the height of the stair. Everything else is bright and modern, which is what makes the stone read as deliberate rather than inherited.",
+    "We shot late in the season, so the street has its autumn colour. The timber pavilion and the walled garden behind the house were as much the story as the rooms."
   ],
   "images": [
-    { "n": 50, "name": "front-elevation", "alt": "The stone front of the 1774 house on Court Street, white panelled door under a pedimented surround with planters and pumpkins on the step" },
-    { "n": 46, "name": "historic-street", "alt": "The house seen along Court Street, one of a row of stone houses with black shutters and dormers" },
-    { "n": 3, "name": "stone-archway", "alt": "Original stone archway with a timber lintel opening from the hall into the living room, wide-plank oak floors throughout" },
-    { "n": 2, "name": "dining-room", "alt": "Dining room with an exposed stone wall, upholstered chairs around a long table and a chandelier above" },
-    { "n": 9, "name": "kitchen-island", "alt": "White kitchen with a marble-topped island, four carved-back stools and lantern pendants overhead" },
-    { "n": 11, "name": "breakfast-nook", "alt": "Breakfast nook with a built-in banquette against a bay window and an exposed stone chimney breast to one side" },
-    { "n": 23, "name": "primary-bedroom", "alt": "Primary bedroom with a tufted upholstered bed, wall sconces and shuttered windows on two walls" },
-    { "n": 44, "name": "garden-pavilion", "alt": "Timber-framed pavilion over an outdoor dining table with a lit fire trough running down its centre" },
-    { "n": 42, "name": "walled-garden", "alt": "Flagstone path through the walled rear garden, clipped boxwood and autumn planting against the stone of the house" },
-    { "n": 49, "name": "1774-plaque", "alt": "Historic plaque set into the stone wall beside a shuttered window, reading George Worstall House 1774" }
+    {
+      "n": 3,
+      "name": "stone-archway",
+      "alt": "Original stone archway with a timber lintel opening between the hall and the living room, wide-plank oak floors throughout"
+    },
+    {
+      "n": 4,
+      "name": "living-room-fireplace",
+      "alt": "Living room with a full stone fireplace wall, curved sofa and hide rug"
+    },
+    {
+      "n": 6,
+      "name": "stone-pier",
+      "alt": "Exposed stone pier standing between the living room and the hall, oak floors running through"
+    },
+    {
+      "n": 8,
+      "name": "kitchen-island",
+      "alt": "White kitchen with a marble-topped island, carved-back stools and lantern pendants, the dining room beyond"
+    },
+    {
+      "n": 10,
+      "name": "kitchen-stone-wall",
+      "alt": "The kitchen from the far side, run of cabinetry and marble counters with the exposed stone wall at the end"
+    },
+    {
+      "n": 15,
+      "name": "kitchen-wide",
+      "alt": "Wide view of the kitchen \u2014 island and stools, glass-front cabinets and built-in ovens under lantern pendants"
+    },
+    {
+      "n": 23,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom with a tufted upholstered bed, wall sconces and an upholstered bench at its foot"
+    },
+    {
+      "n": 29,
+      "name": "stair-hall",
+      "alt": "Tall white stair hall against exposed stone, a beaded chandelier hanging the full height"
+    },
+    {
+      "n": 36,
+      "name": "pavilion-from-house",
+      "alt": "Looking out through open doors to the timber pavilion, outdoor dining table and armchairs beneath it"
+    },
+    {
+      "n": 40,
+      "name": "pavilion-fire-table",
+      "alt": "The timber-framed pavilion over an outdoor dining table with a lit fire trough along its centre"
+    },
+    {
+      "n": 41,
+      "name": "water-feature",
+      "alt": "Boulder water feature with a flame burner, planting banked against the dark garden fence"
+    },
+    {
+      "n": 45,
+      "name": "pavilion-trusses",
+      "alt": "Looking up into the pavilion's timber trusses with the walled garden beyond"
+    },
+    {
+      "n": 48,
+      "name": "front-elevation",
+      "alt": "The stone front on Court Street, black shutters and window boxes, planters and pumpkins on the step"
+    },
+    {
+      "n": 49,
+      "name": "1774-plaque",
+      "alt": "Historic plaque set into the stone wall beside a shuttered window, reading George Worstall House 1774"
+    }
   ]
 }
