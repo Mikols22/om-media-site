@@ -1,0 +1,290 @@
+[
+ {
+  "address": "10115 sunrise dr stone harbor nj 08247",
+  "records": 3,
+  "images": 330,
+  "videos": 0,
+  "vendors": [
+   "Allison Morgan",
+   "Hargest Cabinetry",
+   "Paul Kiss"
+  ],
+  "ids": [
+   "cmubgjrrq0005gm0arvec7jq6",
+   "cmubgpvtw002dgm0a9b55u176",
+   "cmsrsdqqb0001ld04jiw0fo17"
+  ],
+  "existing_page": null,
+  "covered_records": 0
+ },
+ {
+  "address": "845 spring hill rd riegelsville pa 18077",
+  "records": 2,
+  "images": 194,
+  "videos": 11,
+  "vendors": [
+   "Carl Gambino",
+   "Lavinia Smerconish"
+  ],
+  "ids": [
+   "cmp4b0h980001ky046nd7znff",
+   "cmprck7ys0001kt050yiswioa"
+  ],
+  "existing_page": [
+   "845-spring-hill-rd-riegelsville"
+  ],
+  "covered_records": 1
+ },
+ {
+  "address": "6230 saw mill rd new hope pa 18938",
+  "records": 2,
+  "images": 166,
+  "videos": 13,
+  "vendors": [
+   "Carl Gambino",
+   "Lavinia Smerconish"
+  ],
+  "ids": [
+   "cmprcryi00001l80443kl1r9o",
+   "cmpqxvlxh0007kz045jawfz29"
+  ],
+  "existing_page": [
+   "6230-saw-mill-rd-new-hope"
+  ],
+  "covered_records": 1
+ },
+ {
+  "address": "1329 sycamore mills rd glen mills pa 19342",
+  "records": 3,
+  "images": 150,
+  "videos": 0,
+  "vendors": [
+   "Janiczek Homes",
+   "Jennifer Laurens",
+   "Juliet Koczak"
+  ],
+  "ids": [
+   "cms65mzv20001k104e1btgxsj",
+   "cms65j4480002l4041ohxgn3b",
+   "cms65pxbd0001l804j3qwio44"
+  ],
+  "existing_page": null,
+  "covered_records": 0
+ },
+ {
+  "address": "4219 upper mountain rd new hope pa 18938",
+  "records": 2,
+  "images": 145,
+  "videos": 0,
+  "vendors": [
+   "Kristen George"
+  ],
+  "ids": [
+   "cmwfeshow0001l207jj9ze7d2",
+   "cmnxo21600004l20462kljb4w"
+  ],
+  "existing_page": null,
+  "covered_records": 0
+ },
+ {
+  "address": "116 s 13th ave longport nj 08403",
+  "records": 2,
+  "images": 132,
+  "videos": 0,
+  "vendors": [
+   "Allison Morgan",
+   "Anthony Piraino"
+  ],
+  "ids": [
+   "cmnx8fqtf0001jv04afqrg4ht",
+   "cmp1e9lcx0004l504hkv5f54w"
+  ],
+  "existing_page": null,
+  "covered_records": 0
+ },
+ {
+  "address": "5543 geddes way pipersville pa 18947",
+  "records": 2,
+  "images": 126,
+  "videos": 0,
+  "vendors": [
+   "JR Maxwell Builders",
+   "Shannon Michaelson"
+  ],
+  "ids": [
+   "cmocy7btm0001ld04lwx15w31",
+   "cmocyey0x0001le04mmgw5j0y"
+  ],
+  "existing_page": null,
+  "covered_records": 0
+ },
+ {
+  "address": "87 n broad st doylestown pa 18901",
+  "records": 10,
+  "images": 114,
+  "videos": 0,
+  "vendors": [
+   "Erin Donnelly",
+   "Gloria Dunan",
+   "Gregory C. McCarthy",
+   "Jake Krummins",
+   "James King",
+   "Jim Blake",
+   "Jim Citro",
+   "John Gemmi",
+   "Oscar Mikols",
+   "Terry Lang"
+  ],
+  "ids": [
+   "cmw3l78mn0001jg082lh29ayp",
+   "cmvjs6mlg000xl908u3c5ik4l",
+   "cmuy4iy4w0001js044lo3rp4a",
+   "cmshm5iiy0002jr04xf381rxu",
+   "cmr9d9rr20003i9042600kopw",
+   "cmo9y1xzg0001ju04va6vyszq",
+   "cmw9hv20x0003l908ouhz1fs8",
+   "cmtj48yzz000gjv04cbrsppqr",
+   "cmshjarpi0002kw04ipng5vp6",
+   "cmppwgdkh0002ky04fhxhlb4t"
+  ],
+  "existing_page": [
+   "studio-headshots-doylestown"
+  ],
+  "covered_records": 2
+ },
+ {
+  "address": "5499 dune dr avalon nj 08202",
+  "records": 3,
+  "images": 94,
+  "videos": 7,
+  "vendors": [
+   "Nicholas Giuffre",
+   "Susan Asher"
+  ],
+  "ids": [
+   "cmqpos0v30001jf04356isnhy",
+   "cmqzm9azb0001ld04dg7f005h",
+   "cmox81aym0001jo04yihvp7lr"
+  ],
+  "existing_page": null,
+  "covered_records": 0
+ },
+ {
+  "address": "5222 york rd holicong pa 18928",
+  "records": 2,
+  "images": 88,
+  "videos": 3,
+  "vendors": [
+   "Susan Taylor"
+  ],
+  "ids": [
+   "cmw18psz40001ju071sy2q0v9",
+   "cmnnbwb7s053c3mnpk8bot1zn"
+  ],
+  "existing_page": [
+   "holiday-showroom-susan-taylor"
+  ],
+  "covered_records": 1
+ },
+ {
+  "address": "20 commerce dr suite 150 cranford nj 07016",
+  "records": 2,
+  "images": 80,
+  "videos": 0,
+  "vendors": [
+   "Ryan Csolak"
+  ],
+  "ids": [
+   "cmqpxerm10001l9048xvj8p19",
+   "cmsow08b3000bl404rq019l1s"
+  ],
+  "existing_page": [
+   "corporate-headshots-cranford"
+  ],
+  "covered_records": 1
+ },
+ {
+  "address": "34 webster ave strathmere nj 08248",
+  "records": 3,
+  "images": 80,
+  "videos": 0,
+  "vendors": [
+   "McLaughlin Construction",
+   "Susan Asher"
+  ],
+  "ids": [
+   "cmrc6n2xg0001jv04fa6wklv6",
+   "cmt0b9prh0001jm04577lc6jo",
+   "cmnnbto9x017q3mnpm0kku6xb"
+  ],
+  "existing_page": [
+   "beach-house-strathmere-mclaughlin"
+  ],
+  "covered_records": 1
+ },
+ {
+  "address": "127 s sycamore st newtown pa 18940",
+  "records": 2,
+  "images": 74,
+  "videos": 1,
+  "vendors": [
+   "Gina Trave",
+   "Nancy Gracia"
+  ],
+  "ids": [
+   "cmq6s3vk10003l504pm8b3b2q",
+   "cmnnbtavr00lh3mnp4u6l6gwd"
+  ],
+  "existing_page": null,
+  "covered_records": 0
+ },
+ {
+  "address": "parking lot 2100 hamilton st philadelphia pa 19130",
+  "records": 3,
+  "images": 50,
+  "videos": 0,
+  "vendors": [
+   "Alon Seltzer"
+  ],
+  "ids": [
+   "cmur35kus0001jn04jaikv4fo",
+   "cmud0b71l0001jw04d50zz1p5",
+   "cmucx57zd0011ky04whuop1rj"
+  ],
+  "existing_page": null,
+  "covered_records": 0
+ },
+ {
+  "address": "412 english ivy dr warrington pa 18976",
+  "records": 2,
+  "images": 48,
+  "videos": 10,
+  "vendors": [
+   "Steve Turbyfill"
+  ],
+  "ids": [
+   "cmocxypck0001jl04udnwib8q",
+   "cmnnbtgwf00vt3mnpy0raj179"
+  ],
+  "existing_page": [
+   "basement-build-warrington"
+  ],
+  "covered_records": 1
+ },
+ {
+  "address": "600 fairhill rd hatfield pa 19440",
+  "records": 2,
+  "images": 35,
+  "videos": 2,
+  "vendors": [
+   "Brynne Camburn",
+   "Timothy Bailey"
+  ],
+  "ids": [
+   "cmu1iaqvf0003ib04j1tk8jnl",
+   "cmnnbtpfy01983mnpjvfb18zx"
+  ],
+  "existing_page": null,
+  "covered_records": 0
+ }
+]
