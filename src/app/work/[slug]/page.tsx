@@ -212,6 +212,7 @@ export default async function ProjectPage({
                 </div>
                 <div className="mt-8">
                   <PortfolioGallery
+                    layout="grid"
                     images={shootImages.map((image) => image.src)}
                     alt={shootImages.map((image) => image.alt)}
                   />
@@ -222,6 +223,7 @@ export default async function ProjectPage({
         : project.images.length > 0 && (
             <div className="mt-16">
               <PortfolioGallery
+                layout="grid"
                 images={project.images.map((image) => image.src)}
                 alt={project.images.map((image) => image.alt)}
               />

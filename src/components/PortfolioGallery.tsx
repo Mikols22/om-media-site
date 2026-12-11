@@ -262,15 +262,22 @@ type LightboxState = { set: "strip" | "all"; index: number };
  * toggle that expands a thumbnail grid below. Without it, every image goes in
  * the strip and there's no toggle. The lightbox pages through whichever set
  * it was opened from.
+ *
+ * `layout="grid"` skips the scroll-driven strip entirely and lays every image
+ * out as a thumbnail grid. Category pages are a curated reel and the strip
+ * suits them; a project page is a property someone wants to scan and compare,
+ * where being dragged through one frame at a time gets in the way.
  */
 export default function PortfolioGallery({
   images,
   alt,
   featuredIndices,
+  layout = "strip",
 }: {
   images: string[];
   alt: string | string[];
   featuredIndices?: number[];
+  layout?: "strip" | "grid";
 }) {
   const isTouchDevice = useIsTouchDevice();
   const gridId = useId();
@@ -285,6 +292,32 @@ export default function PortfolioGallery({
   const openStrip = (index: number) => setLightbox({ set: "strip", index });
   const lightboxImages = lightbox?.set === "all" ? images : stripImages;
   const lightboxAlts = lightbox?.set === "all" ? allAlts : stripAlts;
+
+  if (layout === "grid") {
+    return (
+      <>
+        <div className="px-6 lg:px-12">
+          <AllImagesGrid
+            id={gridId}
+            images={images}
+            alt={allAlts}
+            onOpen={(index) => setLightbox({ set: "all", index })}
+          />
+        </div>
+        <AnimatePresence>
+          {lightbox !== null && (
+            <Lightbox
+              images={images}
+              alt={allAlts}
+              index={lightbox.index}
+              onIndexChange={(index) => setLightbox({ ...lightbox, index })}
+              onClose={() => setLightbox(null)}
+            />
+          )}
+        </AnimatePresence>
+      </>
+    );
+  }
 
   return (
     <>
