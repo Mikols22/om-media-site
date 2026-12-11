@@ -3,11 +3,11 @@ import type { Project, ProjectImage } from "@/content/projects/types";
 
 const PREFIX = "Galleries/projects/2-burke-cir-doylestown";
 
-function image(file: string, alt: string): ProjectImage {
+function image(shoot: string, file: string, alt: string): ProjectImage {
   return {
-    src: getAssetUrl(`${PREFIX}/main/${file}`, `/images/projects/2-burke-cir-doylestown/main/${file}`),
+    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/2-burke-cir-doylestown/${shoot}/${file}`),
     alt,
-    shootId: "main",
+    shootId: shoot,
   };
 }
 
@@ -49,26 +49,26 @@ export const project: Project = {
   ],
 
   images: [
-    image("01-twilight-front.jpg", "The front of the house at dusk, fire pit lit on the lawn and the windows glowing"),
-    image("02-entry-hall.jpg", "Two-storey entrance hall with a black-railed stair and the front door standing open"),
-    image("03-entry-palladian.jpg", "The entry from the landing, Palladian window above and wainscot running the hall"),
-    image("04-office-blue.jpg", "Office with a navy accent wall, metal-framed desk and shelving beside the window"),
-    image("05-powder-sage.jpg", "Sage-green powder room with a pedestal basin, sconces and framed prints"),
-    image("06-dining-room.jpg", "Dining room in pale blue with upholstered chairs under a candle chandelier"),
-    image("07-kitchen-island.jpg", "Grey kitchen with a long island, pendant lights and stools along one side"),
-    image("08-coffee-bar.jpg", "Coffee bar built into the cabinetry run with open timber shelves above"),
-    image("09-kitchen-second.jpg", "The kitchen from the far end, counters running to the cooktop wall"),
-    image("10-kitchen-wide.jpg", "Wide view of the kitchen and island with the family room beyond"),
-    image("11-family-vaulted.jpg", "Vaulted family room with a corner fireplace and doors to the garden"),
-    image("12-sitting-room.jpg", "Sitting area with a tufted ottoman and windows onto the lawn, kitchen beyond"),
-    image("13-lower-bar.jpg", "Lower-level bar with a timber counter, stools and a navy backbar wall"),
-    image("14-primary-bedroom.jpg", "Primary bedroom with a sliding barn door through to the bath"),
-    image("15-bedroom-second.jpg", "Bedroom with a wall-mounted television, sofa and shelving under the window"),
-    image("16-bath-sage.jpg", "Bath with sage-green cabinetry, a double vanity and a built-in tub"),
-    image("17-bedroom-third.jpg", "Bedroom with green curtains and a low upholstered headboard"),
-    image("18-living-from-above.jpg", "The family room seen from the landing above, sofas around a low table"),
-    image("19-mudroom-lockers.jpg", "Mudroom with built-in lockers, timber shelves and hooks along the wall"),
-    image("20-cooktop-detail.jpg", "Detail of the cooktop and patterned tile splashback with a brass tap beyond"),
-    image("21-covered-porch.jpg", "Covered porch with a stone fireplace, curved sectional and a view to the lawn"),
+    image("main", "01-twilight-front.jpg", "The front of the house at dusk, fire pit lit on the lawn and the windows glowing"),
+    image("main", "02-entry-hall.jpg", "Two-storey entrance hall with a black-railed stair and the front door standing open"),
+    image("main", "03-entry-palladian.jpg", "The entry from the landing, Palladian window above and wainscot running the hall"),
+    image("main", "04-office-blue.jpg", "Office with a navy accent wall, metal-framed desk and shelving beside the window"),
+    image("main", "05-powder-sage.jpg", "Sage-green powder room with a pedestal basin, sconces and framed prints"),
+    image("main", "06-dining-room.jpg", "Dining room in pale blue with upholstered chairs under a candle chandelier"),
+    image("main", "07-kitchen-island.jpg", "Grey kitchen with a long island, pendant lights and stools along one side"),
+    image("main", "08-coffee-bar.jpg", "Coffee bar built into the cabinetry run with open timber shelves above"),
+    image("main", "09-kitchen-second.jpg", "The kitchen from the far end, counters running to the cooktop wall"),
+    image("main", "10-kitchen-wide.jpg", "Wide view of the kitchen and island with the family room beyond"),
+    image("main", "11-family-vaulted.jpg", "Vaulted family room with a corner fireplace and doors to the garden"),
+    image("main", "12-sitting-room.jpg", "Sitting area with a tufted ottoman and windows onto the lawn, kitchen beyond"),
+    image("main", "13-lower-bar.jpg", "Lower-level bar with a timber counter, stools and a navy backbar wall"),
+    image("main", "14-primary-bedroom.jpg", "Primary bedroom with a sliding barn door through to the bath"),
+    image("main", "15-bedroom-second.jpg", "Bedroom with a wall-mounted television, sofa and shelving under the window"),
+    image("main", "16-bath-sage.jpg", "Bath with sage-green cabinetry, a double vanity and a built-in tub"),
+    image("main", "17-bedroom-third.jpg", "Bedroom with green curtains and a low upholstered headboard"),
+    image("main", "18-living-from-above.jpg", "The family room seen from the landing above, sofas around a low table"),
+    image("main", "19-mudroom-lockers.jpg", "Mudroom with built-in lockers, timber shelves and hooks along the wall"),
+    image("main", "20-cooktop-detail.jpg", "Detail of the cooktop and patterned tile splashback with a brass tap beyond"),
+    image("main", "21-covered-porch.jpg", "Covered porch with a stone fireplace, curved sectional and a view to the lawn"),
   ],
 };

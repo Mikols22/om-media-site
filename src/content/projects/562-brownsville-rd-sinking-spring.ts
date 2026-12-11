@@ -3,11 +3,11 @@ import type { Project, ProjectImage } from "@/content/projects/types";
 
 const PREFIX = "Galleries/projects/562-brownsville-rd-sinking-spring";
 
-function image(file: string, alt: string): ProjectImage {
+function image(shoot: string, file: string, alt: string): ProjectImage {
   return {
-    src: getAssetUrl(`${PREFIX}/main/${file}`, `/images/projects/562-brownsville-rd-sinking-spring/main/${file}`),
+    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/562-brownsville-rd-sinking-spring/${shoot}/${file}`),
     alt,
-    shootId: "main",
+    shootId: shoot,
   };
 }
 
@@ -49,14 +49,14 @@ export const project: Project = {
   ],
 
   images: [
-    image("01-house-from-lawn.jpg", "The manor from the lawn, pale elevations running the length of the ridge"),
-    image("02-aerial-overhead.jpg", "Straight-down aerial showing the full roofline and the circular drive"),
-    image("03-aerial-valley.jpg", "Aerial from above the valley with the house set among fields and treelines"),
-    image("04-aerial-rear.jpg", "Aerial of the rear elevation and lawns running down toward the fields"),
-    image("05-drive-approach.jpg", "The approach from the drive, the house opening up beyond the curve"),
-    image("06-fields.jpg", "Open fields and hedgerows running out to the ridge under a cloud-stacked sky"),
-    image("07-terrace-columns.jpg", "Columned terrace looking out over clipped hedging to the valley beyond"),
-    image("08-terrace-fire-table.jpg", "Stone terrace with a fire table under a specimen tree, hills behind"),
-    image("09-house-through-trees.jpg", "The house seen from the lawn through tall trees"),
+    image("main", "01-house-from-lawn.jpg", "The manor from the lawn, pale elevations running the length of the ridge"),
+    image("main", "02-aerial-overhead.jpg", "Straight-down aerial showing the full roofline and the circular drive"),
+    image("main", "03-aerial-valley.jpg", "Aerial from above the valley with the house set among fields and treelines"),
+    image("main", "04-aerial-rear.jpg", "Aerial of the rear elevation and lawns running down toward the fields"),
+    image("main", "05-drive-approach.jpg", "The approach from the drive, the house opening up beyond the curve"),
+    image("main", "06-fields.jpg", "Open fields and hedgerows running out to the ridge under a cloud-stacked sky"),
+    image("main", "07-terrace-columns.jpg", "Columned terrace looking out over clipped hedging to the valley beyond"),
+    image("main", "08-terrace-fire-table.jpg", "Stone terrace with a fire table under a specimen tree, hills behind"),
+    image("main", "09-house-through-trees.jpg", "The house seen from the lawn through tall trees"),
   ],
 };

@@ -3,11 +3,11 @@ import type { Project, ProjectImage } from "@/content/projects/types";
 
 const PREFIX = "Galleries/projects/1006-buckingham-way-yardley";
 
-function image(file: string, alt: string): ProjectImage {
+function image(shoot: string, file: string, alt: string): ProjectImage {
   return {
-    src: getAssetUrl(`${PREFIX}/main/${file}`, `/images/projects/1006-buckingham-way-yardley/main/${file}`),
+    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/1006-buckingham-way-yardley/${shoot}/${file}`),
     alt,
-    shootId: "main",
+    shootId: shoot,
   };
 }
 
@@ -49,15 +49,15 @@ export const project: Project = {
   ],
 
   images: [
-    image("01-front-elevation.jpg", "White clapboard house with a dark roof behind mature trees"),
-    image("02-front-door.jpg", "Black front door with sidelights standing open onto the step"),
-    image("03-living-room-empty.jpg", "Empty living room with a fireplace, yellow walls and timber floors"),
-    image("04-sunroom-teal.jpg", "Teal sunroom with a bank of windows on two walls and a glazed door to the garden"),
-    image("05-kitchen.jpg", "Cherry kitchen with a breakfast counter and stool, window above the sink"),
-    image("06-kitchen-passage.jpg", "Kitchen passage with cabinetry along one wall and the laundry beyond"),
-    image("07-breakfast-counter.jpg", "Breakfast counter with a stool against wainscot panelling, sink beyond"),
-    image("08-library-panelled.jpg", "Panelled library with a built-in desk and shelving between the windows"),
-    image("09-second-living-empty.jpg", "Second empty living room with a fireplace and windows on two walls"),
-    image("10-house-from-lawn.jpg", "The house seen across the lawn from the far side of the garden"),
+    image("main", "01-front-elevation.jpg", "White clapboard house with a dark roof behind mature trees"),
+    image("main", "02-front-door.jpg", "Black front door with sidelights standing open onto the step"),
+    image("main", "03-living-room-empty.jpg", "Empty living room with a fireplace, yellow walls and timber floors"),
+    image("main", "04-sunroom-teal.jpg", "Teal sunroom with a bank of windows on two walls and a glazed door to the garden"),
+    image("main", "05-kitchen.jpg", "Cherry kitchen with a breakfast counter and stool, window above the sink"),
+    image("main", "06-kitchen-passage.jpg", "Kitchen passage with cabinetry along one wall and the laundry beyond"),
+    image("main", "07-breakfast-counter.jpg", "Breakfast counter with a stool against wainscot panelling, sink beyond"),
+    image("main", "08-library-panelled.jpg", "Panelled library with a built-in desk and shelving between the windows"),
+    image("main", "09-second-living-empty.jpg", "Second empty living room with a fireplace and windows on two walls"),
+    image("main", "10-house-from-lawn.jpg", "The house seen across the lawn from the far side of the garden"),
   ],
 };

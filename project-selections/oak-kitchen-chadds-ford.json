@@ -1,0 +1,74 @@
+{
+  "slug": "oak-kitchen-chadds-ford",
+  "crmProjectId": "cmnnbtf6m00sr3mnpu9omipu2",
+  "title": "White Oak & Soapstone Kitchen — Chadds Ford",
+  "type": "Commercial",
+  "locality": "Chadds Ford, PA",
+  "date": "2026-01-19",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "A white oak kitchen with soapstone counters and a hammered copper sink, photographed for the designer in natural light.",
+  "intro": [
+    "White oak, soapstone and unlacquered brass, in a room with good windows on two sides. Shot almost entirely on daylight — soapstone goes dead under artificial light and the copper needs the warmth.",
+    "Half the selection is close work. Brass tarnishes, copper patinas and oak moves; those are the things a client is buying and they only read at this distance."
+  ],
+  "images": [
+    {
+      "n": 1,
+      "name": "kitchen-lanterns",
+      "alt": "Oak kitchen with a central island under black lanterns"
+    },
+    {
+      "n": 7,
+      "name": "kitchen-stools",
+      "alt": "The island from the dining end with black leather stools"
+    },
+    {
+      "n": 8,
+      "name": "plaster-hood",
+      "alt": "Plaster hood over the range between oak cabinets"
+    },
+    {
+      "n": 5,
+      "name": "range-soapstone",
+      "alt": "The range with a soapstone splashback and brass fittings"
+    },
+    {
+      "n": 12,
+      "name": "copper-sink",
+      "alt": "Hammered copper basin with a brass bridge tap above"
+    },
+    {
+      "n": 15,
+      "name": "pot-filler",
+      "alt": "Brass pot filler folded against the soapstone wall"
+    },
+    {
+      "n": 13,
+      "name": "brass-pull-oak",
+      "alt": "Detail of a brass pull on a white oak drawer"
+    },
+    {
+      "n": 18,
+      "name": "sink-run",
+      "alt": "The sink run with a gooseneck tap and plants on the sill"
+    },
+    {
+      "n": 28,
+      "name": "kitchen-from-dining",
+      "alt": "The kitchen seen from the dining room through the opening"
+    },
+    {
+      "n": 19,
+      "name": "light-on-soapstone",
+      "alt": "Raking light across soapstone and oak"
+    }
+  ]
+}

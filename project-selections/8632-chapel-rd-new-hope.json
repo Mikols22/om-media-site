@@ -1,0 +1,80 @@
+{
+  "slug": "8632-chapel-rd-new-hope",
+  "crmProjectId": "cmsp35eta0001i5040nd2b7ef",
+  "title": "8632 Chapel Rd, New Hope",
+  "address": "8632 Chapel Rd, New Hope, PA",
+  "type": "Real Estate",
+  "locality": "New Hope, PA",
+  "date": "2023-10-05",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Stefan Dahlmark",
+    "role": "Listing Agent",
+    "company": "Addison Wolfe Real Estate"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A New Hope house built around its back garden — a two-storey great room, a walnut kitchen and a pool terrace with its own outdoor kitchen.",
+  "intro": [
+    "The front is a long cedar-shingled elevation with a cupola and a deep porch. The back is where the money went: a pool, a paved terrace and a built-in outdoor kitchen, all facing a lawn that runs to the treeline.",
+    "Inside, the great room goes up two storeys to a stone chimney breast, and the kitchen is walnut and marble with a window wall onto the same garden. Photographed in early October, which is the one week the light comes in low enough to reach the back of those rooms."
+  ],
+  "images": [
+    {
+      "n": 29,
+      "name": "front-elevation",
+      "alt": "The cedar-shingled front elevation with a cupola and a deep covered porch"
+    },
+    {
+      "n": 27,
+      "name": "pool-terrace",
+      "alt": "The pool and paved terrace with the rear elevation rising behind"
+    },
+    {
+      "n": 50,
+      "name": "kitchen-walnut",
+      "alt": "Kitchen with a walnut island, marble counters and a window wall to the garden"
+    },
+    {
+      "n": 45,
+      "name": "great-room",
+      "alt": "Two-storey great room with a stone chimney breast and seating below"
+    },
+    {
+      "n": 7,
+      "name": "stone-fireplace",
+      "alt": "Stone fireplace with a timber mantel and a lit fire, windows either side"
+    },
+    {
+      "n": 37,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom with windows on two walls and a tray ceiling"
+    },
+    {
+      "n": 42,
+      "name": "primary-bath",
+      "alt": "Primary bath with twin vessel basins on a walnut vanity and a glazed shower"
+    },
+    {
+      "n": 40,
+      "name": "walk-in-closet",
+      "alt": "Fitted walnut walk-in closet with hanging rails and open shelving"
+    },
+    {
+      "n": 24,
+      "name": "outdoor-kitchen",
+      "alt": "Built-in outdoor kitchen with a grill and stone counter beside the pool"
+    },
+    {
+      "n": 34,
+      "name": "curved-office",
+      "alt": "Office in a curved bay with built-in cabinetry and windows all round"
+    }
+  ]
+}

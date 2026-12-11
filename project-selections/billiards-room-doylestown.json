@@ -1,0 +1,74 @@
+{
+  "slug": "billiards-room-doylestown",
+  "crmProjectId": "cmnnbtwcf01kn3mnp28l8rt7v",
+  "title": "Billiards Room & Mudroom — Doylestown",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "date": "2026-01-06",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "A walnut-panelled billiards room in teal, and a sage mudroom — photographed for the designer, down to the rack of balls on the slate.",
+  "intro": [
+    "Teal above walnut panelling, a full-size table, a bar set into the wall and a dartboard in the corner. A room built to be dark, photographed dark.",
+    "The mudroom at the other end of the house is the opposite — sage green, white light, brass hooks. Both are shot the same way: wide enough to read the room, then close enough to read the work."
+  ],
+  "images": [
+    {
+      "n": 3,
+      "name": "lounge-panelled",
+      "alt": "Panelled lounge with a navy sectional and a low ottoman"
+    },
+    {
+      "n": 8,
+      "name": "billiards-table",
+      "alt": "Billiards room with a walnut table under pendants against teal walls"
+    },
+    {
+      "n": 17,
+      "name": "bar-wine-storage",
+      "alt": "A bar with wine storage set into the panelled wall"
+    },
+    {
+      "n": 11,
+      "name": "dartboard-nook",
+      "alt": "Dartboard set into the panelling with leather stools below"
+    },
+    {
+      "n": 26,
+      "name": "rack-of-balls",
+      "alt": "The rack of balls and cue on the slate, raking light across them"
+    },
+    {
+      "n": 29,
+      "name": "mudroom-sage",
+      "alt": "Mudroom with sage lockers, a bench and a patterned runner"
+    },
+    {
+      "n": 36,
+      "name": "coat-hooks-bag",
+      "alt": "Coat hooks on beadboard with a bag and coat hanging"
+    },
+    {
+      "n": 43,
+      "name": "brass-hooks",
+      "alt": "Detail of brass double hooks on sage panelling"
+    },
+    {
+      "n": 51,
+      "name": "marble-edge",
+      "alt": "Detail of the marble countertop edge over timber"
+    },
+    {
+      "n": 15,
+      "name": "window-seat",
+      "alt": "A window seat set into the panelled bay"
+    }
+  ]
+}

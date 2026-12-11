@@ -3,11 +3,11 @@ import type { Project, ProjectImage } from "@/content/projects/types";
 
 const PREFIX = "Galleries/projects/701-sturbridge-dr-bryn-mawr";
 
-function image(file: string, alt: string): ProjectImage {
+function image(shoot: string, file: string, alt: string): ProjectImage {
   return {
-    src: getAssetUrl(`${PREFIX}/main/${file}`, `/images/projects/701-sturbridge-dr-bryn-mawr/main/${file}`),
+    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/701-sturbridge-dr-bryn-mawr/${shoot}/${file}`),
     alt,
-    shootId: "main",
+    shootId: shoot,
   };
 }
 
@@ -48,28 +48,28 @@ export const project: Project = {
   ],
 
   images: [
-    image("01-front-elevation.jpg", "Front elevation behind a specimen tree on a clipped lawn"),
-    image("02-entry-hall.jpg", "Entrance hall with patterned wallpaper, a curved stair and the front door open to the garden"),
-    image("03-dining-room.jpg", "Dining room with a coffered ceiling, arched windows and upholstered chairs"),
-    image("04-living-fireplace.jpg", "Living room with a stone mantel between arched windows and a chaise facing"),
-    image("05-family-two-storey.jpg", "Two-storey family room with a fireplace flanked by tall arched windows"),
-    image("06-study.jpg", "Study with a built-in desk under a window and a sofa against the far wall"),
-    image("07-family-to-kitchen.jpg", "The family room looking through to the kitchen, fireplace on the left"),
-    image("08-breakfast-room.jpg", "Breakfast table on a rug beside French doors, kitchen visible beyond"),
-    image("09-kitchen-island.jpg", "Cherry kitchen with a granite island, stools and tall windows above the sink"),
-    image("10-kitchen-skylight.jpg", "The kitchen from the far end, cooktop island below a skylit vaulted ceiling"),
-    image("11-upper-landing.jpg", "Upper landing above the curved stair, wallpaper carrying up the wall"),
-    image("12-primary-bedroom.jpg", "Primary bedroom with a tufted headboard against a navy wall and a bay beyond"),
-    image("13-primary-bath.jpg", "Navy bath with a built-in tub under a shuttered window and a glazed shower"),
-    image("14-bedroom-child.jpg", "Bedroom with a low bed, shelving and two windows onto the garden"),
-    image("15-billiards-room.jpg", "Lower-level billiards room with a pool table and framed prints on the wall"),
-    image("16-pool-through-trees.jpg", "The pool and terrace seen through the trees from the lawn"),
-    image("17-patio-sectional.jpg", "Stone patio with a navy sectional, the rear elevation rising behind"),
+    image("main", "01-front-elevation.jpg", "Front elevation behind a specimen tree on a clipped lawn"),
+    image("main", "02-entry-hall.jpg", "Entrance hall with patterned wallpaper, a curved stair and the front door open to the garden"),
+    image("main", "03-dining-room.jpg", "Dining room with a coffered ceiling, arched windows and upholstered chairs"),
+    image("main", "04-living-fireplace.jpg", "Living room with a stone mantel between arched windows and a chaise facing"),
+    image("main", "05-family-two-storey.jpg", "Two-storey family room with a fireplace flanked by tall arched windows"),
+    image("main", "06-study.jpg", "Study with a built-in desk under a window and a sofa against the far wall"),
+    image("main", "07-family-to-kitchen.jpg", "The family room looking through to the kitchen, fireplace on the left"),
+    image("main", "08-breakfast-room.jpg", "Breakfast table on a rug beside French doors, kitchen visible beyond"),
+    image("main", "09-kitchen-island.jpg", "Cherry kitchen with a granite island, stools and tall windows above the sink"),
+    image("main", "10-kitchen-skylight.jpg", "The kitchen from the far end, cooktop island below a skylit vaulted ceiling"),
+    image("main", "11-upper-landing.jpg", "Upper landing above the curved stair, wallpaper carrying up the wall"),
+    image("main", "12-primary-bedroom.jpg", "Primary bedroom with a tufted headboard against a navy wall and a bay beyond"),
+    image("main", "13-primary-bath.jpg", "Navy bath with a built-in tub under a shuttered window and a glazed shower"),
+    image("main", "14-bedroom-child.jpg", "Bedroom with a low bed, shelving and two windows onto the garden"),
+    image("main", "15-billiards-room.jpg", "Lower-level billiards room with a pool table and framed prints on the wall"),
+    image("main", "16-pool-through-trees.jpg", "The pool and terrace seen through the trees from the lawn"),
+    image("main", "17-patio-sectional.jpg", "Stone patio with a navy sectional, the rear elevation rising behind"),
   ],
 
   floorPlans: [
-    image("18-floor-plan-lower.jpg", "OM Media measured floor plan — lower level"),
-    image("19-floor-plan-first.jpg", "OM Media measured floor plan — first floor"),
-    image("20-floor-plan-second.jpg", "OM Media measured floor plan — second floor"),
+    image("main", "18-floor-plan-lower.jpg", "OM Media measured floor plan — lower level"),
+    image("main", "19-floor-plan-first.jpg", "OM Media measured floor plan — first floor"),
+    image("main", "20-floor-plan-second.jpg", "OM Media measured floor plan — second floor"),
   ],
 };

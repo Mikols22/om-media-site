@@ -3,11 +3,11 @@ import type { Project, ProjectImage } from "@/content/projects/types";
 
 const PREFIX = "Galleries/projects/2203-atlantic-ave-longport";
 
-function image(file: string, alt: string): ProjectImage {
+function image(shoot: string, file: string, alt: string): ProjectImage {
   return {
-    src: getAssetUrl(`${PREFIX}/main/${file}`, `/images/projects/2203-atlantic-ave-longport/main/${file}`),
+    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/2203-atlantic-ave-longport/${shoot}/${file}`),
     alt,
-    shootId: "main",
+    shootId: shoot,
   };
 }
 
@@ -48,26 +48,26 @@ export const project: Project = {
   ],
 
   images: [
-    image("01-bayfront-dusk.jpg", "The bayfront at dusk, private docks running out from the houses into still water"),
-    image("02-sunset-dock.jpg", "Sunset over the bay seen along the dock, pilings and railings in silhouette"),
-    image("03-aerial-overhead.jpg", "Overhead aerial of the house, its lit pool and the dock reaching into the bay"),
-    image("04-house-from-dock.jpg", "The house from the dock at dusk, every window lit above the boardwalk railings"),
-    image("05-dock-lamps.jpg", "The dock at sunset, lamp posts and benches along its length over the water"),
-    image("06-pool-deck-dusk.jpg", "The rear elevation at dusk from the pool deck, balconies and brick chimney above the lit water"),
-    image("07-entry-hall.jpg", "Panelled entry hall in white with a decorative tiled panel above the console"),
-    image("08-living-room.jpg", "Living room under a coffered ceiling, decorative plates on the wall and windows onto the bay"),
-    image("09-games-room.jpg", "Games room with a full-size pool table, fireplace and a wall of bay windows"),
-    image("10-bar.jpg", "Bar with counter stools set against windows looking over the water"),
-    image("11-kitchen.jpg", "Kitchen in dark timber with a stone-topped island and the bay through the corner windows"),
-    image("12-piano-room.jpg", "Sitting room with a grand piano beneath a coffered ceiling, fireplace at the far end"),
-    image("13-dining-kitchen.jpg", "Dining table with coral upholstered chairs beside the blue kitchen island"),
-    image("14-porch-hot-tub.jpg", "Covered porch with a hot tub open to the bay, sun low over the water"),
-    image("15-bedroom.jpg", "Bedroom with a sitting area in the bay window, white throughout"),
-    image("16-bathroom.jpg", "Bathroom with a freestanding roll-top bath, blue vanity and shuttered window"),
-    image("17-beach-aerial.jpg", "Aerial looking straight down on the surf line where it meets the sand"),
-    image("18-neighbourhood-aerial.jpg", "Aerial over Longport, houses and their docks lining the bay"),
-    image("19-inlet-aerial.jpg", "Aerial across the bay toward the causeway and the inlet beyond"),
-    image("20-waterfront-dusk.jpg", "The waterfront at dusk seen from the bay, lit houses above their docks"),
-    image("21-deck-sunset.jpg", "From the deck at sunset, the sun low over the bay beyond the white railing"),
+    image("main", "01-bayfront-dusk.jpg", "The bayfront at dusk, private docks running out from the houses into still water"),
+    image("main", "02-sunset-dock.jpg", "Sunset over the bay seen along the dock, pilings and railings in silhouette"),
+    image("main", "03-aerial-overhead.jpg", "Overhead aerial of the house, its lit pool and the dock reaching into the bay"),
+    image("main", "04-house-from-dock.jpg", "The house from the dock at dusk, every window lit above the boardwalk railings"),
+    image("main", "05-dock-lamps.jpg", "The dock at sunset, lamp posts and benches along its length over the water"),
+    image("main", "06-pool-deck-dusk.jpg", "The rear elevation at dusk from the pool deck, balconies and brick chimney above the lit water"),
+    image("main", "07-entry-hall.jpg", "Panelled entry hall in white with a decorative tiled panel above the console"),
+    image("main", "08-living-room.jpg", "Living room under a coffered ceiling, decorative plates on the wall and windows onto the bay"),
+    image("main", "09-games-room.jpg", "Games room with a full-size pool table, fireplace and a wall of bay windows"),
+    image("main", "10-bar.jpg", "Bar with counter stools set against windows looking over the water"),
+    image("main", "11-kitchen.jpg", "Kitchen in dark timber with a stone-topped island and the bay through the corner windows"),
+    image("main", "12-piano-room.jpg", "Sitting room with a grand piano beneath a coffered ceiling, fireplace at the far end"),
+    image("main", "13-dining-kitchen.jpg", "Dining table with coral upholstered chairs beside the blue kitchen island"),
+    image("main", "14-porch-hot-tub.jpg", "Covered porch with a hot tub open to the bay, sun low over the water"),
+    image("main", "15-bedroom.jpg", "Bedroom with a sitting area in the bay window, white throughout"),
+    image("main", "16-bathroom.jpg", "Bathroom with a freestanding roll-top bath, blue vanity and shuttered window"),
+    image("main", "17-beach-aerial.jpg", "Aerial looking straight down on the surf line where it meets the sand"),
+    image("main", "18-neighbourhood-aerial.jpg", "Aerial over Longport, houses and their docks lining the bay"),
+    image("main", "19-inlet-aerial.jpg", "Aerial across the bay toward the causeway and the inlet beyond"),
+    image("main", "20-waterfront-dusk.jpg", "The waterfront at dusk seen from the bay, lit houses above their docks"),
+    image("main", "21-deck-sunset.jpg", "From the deck at sunset, the sun low over the bay beyond the white railing"),
   ],
 };

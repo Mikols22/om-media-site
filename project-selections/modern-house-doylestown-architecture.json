@@ -1,0 +1,75 @@
+{
+  "slug": "modern-house-doylestown-architecture",
+  "crmProjectId": "cmnnbup0502sz3mnp3kql7z6u",
+  "title": "A Modern House — Doylestown",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "date": "2024-10-09",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "industries": [
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Twilight photography",
+    "Detail photography"
+  ],
+  "description": "A contemporary house in Doylestown photographed for the architecture — twilight under a full moon, an infinity pool, and the joinery shot close.",
+  "intro": [
+    "White volumes, black steel and white oak, set into a clearing with an infinity pool along one side. Architectural work is a different brief from a listing: the subject is the building, not the rooms, so the camera stays square to the facade and the verticals stay true.",
+    "The twilight frame with the moon above the roofline took the evening to get — that alignment happens once and then it is gone. The detail frames are the other half of the argument: where oak meets steel, how a reveal is finished, what a fitting looks like against a bare wall."
+  ],
+  "images": [
+    {
+      "n": 36,
+      "name": "twilight-moon",
+      "alt": "The house at twilight under a rising moon, the pool lit along its length"
+    },
+    {
+      "n": 2,
+      "name": "twilight-front",
+      "alt": "The front elevation at dusk, warm interior light behind the glazing"
+    },
+    {
+      "n": 33,
+      "name": "infinity-pool",
+      "alt": "The infinity pool running out towards the lawn and treeline"
+    },
+    {
+      "n": 34,
+      "name": "house-from-field",
+      "alt": "The house seen from the field in daylight, oak and black steel"
+    },
+    {
+      "n": 8,
+      "name": "kitchen-marble",
+      "alt": "Kitchen with a marble island and white oak cabinetry"
+    },
+    {
+      "n": 14,
+      "name": "living-window-wall",
+      "alt": "Living room with a window wall and a linear fireplace"
+    },
+    {
+      "n": 21,
+      "name": "floating-stair",
+      "alt": "Floating stair with black steel balustrade against white"
+    },
+    {
+      "n": 26,
+      "name": "sculptural-tub",
+      "alt": "A sculptural freestanding tub against a timber-clad wall"
+    },
+    {
+      "n": 22,
+      "name": "joinery-detail",
+      "alt": "Detail of white oak meeting black slatted timber"
+    },
+    {
+      "n": 16,
+      "name": "light-fitting",
+      "alt": "A sculptural light fitting against the glazing"
+    }
+  ]
+}

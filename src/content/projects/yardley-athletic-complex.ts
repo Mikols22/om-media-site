@@ -3,11 +3,11 @@ import type { Project, ProjectImage } from "@/content/projects/types";
 
 const PREFIX = "Galleries/projects/yardley-athletic-complex";
 
-function image(file: string, alt: string): ProjectImage {
+function image(shoot: string, file: string, alt: string): ProjectImage {
   return {
-    src: getAssetUrl(`${PREFIX}/main/${file}`, `/images/projects/yardley-athletic-complex/main/${file}`),
+    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/yardley-athletic-complex/${shoot}/${file}`),
     alt,
-    shootId: "main",
+    shootId: shoot,
   };
 }
 
@@ -41,13 +41,13 @@ export const project: Project = {
   ],
 
   images: [
-    image("01-aerial-track-crest.jpg", "Overhead aerial of the running track and turf field with the crest at the centre circle"),
-    image("02-aerial-track-oblique.jpg", "The track and field from an angle with the school building along one side"),
-    image("03-playground.jpg", "Playground equipment on a surfaced play area beside the school building"),
-    image("04-playground-wide.jpg", "The playground from the far side with the brick school building behind"),
-    image("05-aerial-campus.jpg", "Aerial over the whole campus, fields and parking laid out below"),
-    image("06-field-ground-level.jpg", "The turf field and track from ground level with the building beyond"),
-    image("07-aerial-courts.jpg", "Overhead aerial of the play area and courts beside the running track"),
-    image("08-aerial-courts-two.jpg", "Second overhead of the courts and playground against the blue surfacing"),
+    image("main", "01-aerial-track-crest.jpg", "Overhead aerial of the running track and turf field with the crest at the centre circle"),
+    image("main", "02-aerial-track-oblique.jpg", "The track and field from an angle with the school building along one side"),
+    image("main", "03-playground.jpg", "Playground equipment on a surfaced play area beside the school building"),
+    image("main", "04-playground-wide.jpg", "The playground from the far side with the brick school building behind"),
+    image("main", "05-aerial-campus.jpg", "Aerial over the whole campus, fields and parking laid out below"),
+    image("main", "06-field-ground-level.jpg", "The turf field and track from ground level with the building beyond"),
+    image("main", "07-aerial-courts.jpg", "Overhead aerial of the play area and courts beside the running track"),
+    image("main", "08-aerial-courts-two.jpg", "Second overhead of the courts and playground against the blue surfacing"),
   ],
 };

@@ -1,0 +1,80 @@
+{
+  "slug": "417-college-ave-haverford",
+  "crmProjectId": "cmnnbvha2041k3mnp68qkjxtz",
+  "title": "417 College Ave, Haverford",
+  "address": "417 College Ave, Haverford, PA",
+  "type": "Real Estate",
+  "locality": "Haverford, PA",
+  "date": "2023-10-10",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Joe Rayer",
+    "role": "Client"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Twilight photography",
+    "Detail photography"
+  ],
+  "description": "A new house on College Avenue photographed empty — twilight elevations, and the brass and marble shot close enough to judge.",
+  "intro": [
+    "Vacant and just finished, which changes the job. With no furniture the rooms have to be carried by proportion and light, so the wide frames are kept square and simple and the storytelling moves to the details.",
+    "And there are a lot of details worth the frame here: unlacquered brass throughout, a patterned tile splashback, a navy library, and a brick arch in the lower level. Roughly half this selection is shot close — the tap, the knob, the shower fitting, the tile — because on a house with no contents that is the evidence of how it was built."
+  ],
+  "images": [
+    {
+      "n": 22,
+      "name": "twilight-front",
+      "alt": "The brick and painted front elevation at dusk with every window lit"
+    },
+    {
+      "n": 67,
+      "name": "front-elevation",
+      "alt": "The front of the house in daylight, portico and brick under a clear sky"
+    },
+    {
+      "n": 29,
+      "name": "kitchen-brass",
+      "alt": "White kitchen with marble counters and brass pendants over the island"
+    },
+    {
+      "n": 71,
+      "name": "kitchen-island",
+      "alt": "The kitchen island from the far end with the range wall beyond"
+    },
+    {
+      "n": 20,
+      "name": "navy-library",
+      "alt": "Navy library with built-in shelving either side of a window"
+    },
+    {
+      "n": 18,
+      "name": "freestanding-tub",
+      "alt": "Freestanding tub below a window in a white marble bathroom"
+    },
+    {
+      "n": 43,
+      "name": "shower-brass",
+      "alt": "Brass shower fitting and handset against a white tiled wall"
+    },
+    {
+      "n": 52,
+      "name": "tile-splashback",
+      "alt": "Patterned blue and white tile splashback behind a brass tap"
+    },
+    {
+      "n": 62,
+      "name": "navy-built-in",
+      "alt": "Navy built-in cabinetry with a gold starburst fixture above"
+    },
+    {
+      "n": 28,
+      "name": "fireplace-beams",
+      "alt": "Fireplace below a coffered ceiling with windows on both sides"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "shingle-house-moorestown-cvl",
+  "crmProjectId": "cmnnbto4c017g3mnpijw2ewjr",
+  "title": "A New House — CVL Designs",
+  "type": "Commercial",
+  "locality": "Moorestown, NJ",
+  "date": "2025-10-07",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "CVL Designs",
+    "role": "Interior Designer"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Architectural photography"
+  ],
+  "description": "A new shingle-style house photographed for the designer — a navy library with a rolling ladder, a coffered kitchen, and oak in every bathroom.",
+  "intro": [
+    "A big new house finished to one consistent idea: white millwork, white oak, navy and sage, repeated room to room so the whole house reads as one decision rather than twelve.",
+    "The library is the best room in it — navy to the ceiling, shelves on three walls and a ladder on a rail. The bathrooms are worth the frames too; oak vanities in a house this white are what stop it going cold."
+  ],
+  "images": [
+    {
+      "n": 51,
+      "name": "front-porch",
+      "alt": "The shingled front elevation with a deep covered porch"
+    },
+    {
+      "n": 3,
+      "name": "kitchen-navy-island",
+      "alt": "Kitchen with a navy island below a coffered beamed ceiling"
+    },
+    {
+      "n": 26,
+      "name": "range-mosaic",
+      "alt": "Range wall with a mosaic splashback and white cabinetry"
+    },
+    {
+      "n": 43,
+      "name": "living-teal-built-ins",
+      "alt": "Living room with teal built-ins either side of the fireplace"
+    },
+    {
+      "n": 35,
+      "name": "navy-library",
+      "alt": "Navy library with shelves to the ceiling and a rolling ladder"
+    },
+    {
+      "n": 33,
+      "name": "dining-brass",
+      "alt": "Dark panelled dining room under a brass chandelier"
+    },
+    {
+      "n": 15,
+      "name": "primary-bath-oak",
+      "alt": "Primary bath with twin oak vanities and a marble floor"
+    },
+    {
+      "n": 16,
+      "name": "tub-and-desk",
+      "alt": "A freestanding tub beside a built-in desk under the window"
+    },
+    {
+      "n": 17,
+      "name": "wine-display",
+      "alt": "A glazed wine display set into the cabinetry"
+    },
+    {
+      "n": 29,
+      "name": "arched-dresser",
+      "alt": "An arched glass-fronted dresser in white millwork"
+    }
+  ]
+}

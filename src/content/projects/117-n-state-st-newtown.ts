@@ -3,11 +3,11 @@ import type { Project, ProjectImage } from "@/content/projects/types";
 
 const PREFIX = "Galleries/projects/117-n-state-st-newtown";
 
-function image(file: string, alt: string): ProjectImage {
+function image(shoot: string, file: string, alt: string): ProjectImage {
   return {
-    src: getAssetUrl(`${PREFIX}/main/${file}`, `/images/projects/117-n-state-st-newtown/main/${file}`),
+    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/117-n-state-st-newtown/${shoot}/${file}`),
     alt,
-    shootId: "main",
+    shootId: shoot,
   };
 }
 
@@ -49,29 +49,29 @@ export const project: Project = {
   ],
 
   images: [
-    image("01-front-sycamore.jpg", "The shingled front elevation behind an old sycamore, brick retaining wall along the pavement"),
-    image("02-entry-door.jpg", "Entrance hall looking out through an open red front door with a transom above"),
-    image("03-dining-room.jpg", "Charcoal dining room with a long wooden table and a large abstract canvas on the end wall"),
-    image("04-kitchen-island.jpg", "Grey and white kitchen with a marble-topped island, stools along one side"),
-    image("05-kitchen-range.jpg", "The kitchen from the dining end, brass pendants over the island and a tiled range wall"),
-    image("06-kitchen-dining.jpg", "Kitchen and dining area in one view, oak floors running through"),
-    image("07-family-coffered.jpg", "Family room with a coffered ceiling and a stone fireplace flanked by built-ins"),
-    image("08-family-stone.jpg", "Sectional facing the stone fireplace, art on the wall and windows to the garden"),
-    image("09-living-open.jpg", "Living room opening to the kitchen, amber glass pendant and a wall of glass doors"),
-    image("10-coffered-detail.jpg", "Detail of the coffered ceiling with an amber hand-blown glass pendant"),
-    image("11-stair-hall.jpg", "Stair hall with a chest on the landing, a red chair and a bold canvas on the wall"),
-    image("12-office-walnut.jpg", "Office with a walnut-topped desk against bookcases, garden doors to one side"),
-    image("13-art-studio.jpg", "Art studio with a long work table covered in paint pots, canvases stacked against the wall"),
-    image("14-playroom.jpg", "Lower-level playroom with a lounge chair, patterned ottoman and art on the walls"),
-    image("15-media-room.jpg", "Media room with a leather sectional, exercise bike and canvases along the wall"),
-    image("16-bedroom-blue.jpg", "Bedroom with a navy accent wall, a desk under the window and a painted headboard"),
-    image("17-upper-landing.jpg", "Upper landing looking down the stair, art on the wall above the rail"),
-    image("18-bedroom-beams.jpg", "Bedroom under a stained timber cathedral ceiling, windows on both sides of the bed"),
-    image("19-bedroom-beams-two.jpg", "Second bedroom under the same timber ceiling, dresser against the far wall"),
-    image("20-bath-black-tile.jpg", "Bath with a glazed shower, white vanity and a black tiled floor"),
-    image("21-bonus-room.jpg", "Bonus room over the garage with a desk, sofa and dormer windows"),
-    image("22-stair-from-above.jpg", "Looking straight down the stained timber stair to the hall floor"),
-    image("23-front-porch.jpg", "Covered front porch with rocking chairs and a wooden front door"),
-    image("24-side-patio.jpg", "Side patio with a pergola over seating, clipped hedging along the fence"),
+    image("main", "01-front-sycamore.jpg", "The shingled front elevation behind an old sycamore, brick retaining wall along the pavement"),
+    image("main", "02-entry-door.jpg", "Entrance hall looking out through an open red front door with a transom above"),
+    image("main", "03-dining-room.jpg", "Charcoal dining room with a long wooden table and a large abstract canvas on the end wall"),
+    image("main", "04-kitchen-island.jpg", "Grey and white kitchen with a marble-topped island, stools along one side"),
+    image("main", "05-kitchen-range.jpg", "The kitchen from the dining end, brass pendants over the island and a tiled range wall"),
+    image("main", "06-kitchen-dining.jpg", "Kitchen and dining area in one view, oak floors running through"),
+    image("main", "07-family-coffered.jpg", "Family room with a coffered ceiling and a stone fireplace flanked by built-ins"),
+    image("main", "08-family-stone.jpg", "Sectional facing the stone fireplace, art on the wall and windows to the garden"),
+    image("main", "09-living-open.jpg", "Living room opening to the kitchen, amber glass pendant and a wall of glass doors"),
+    image("main", "10-coffered-detail.jpg", "Detail of the coffered ceiling with an amber hand-blown glass pendant"),
+    image("main", "11-stair-hall.jpg", "Stair hall with a chest on the landing, a red chair and a bold canvas on the wall"),
+    image("main", "12-office-walnut.jpg", "Office with a walnut-topped desk against bookcases, garden doors to one side"),
+    image("main", "13-art-studio.jpg", "Art studio with a long work table covered in paint pots, canvases stacked against the wall"),
+    image("main", "14-playroom.jpg", "Lower-level playroom with a lounge chair, patterned ottoman and art on the walls"),
+    image("main", "15-media-room.jpg", "Media room with a leather sectional, exercise bike and canvases along the wall"),
+    image("main", "16-bedroom-blue.jpg", "Bedroom with a navy accent wall, a desk under the window and a painted headboard"),
+    image("main", "17-upper-landing.jpg", "Upper landing looking down the stair, art on the wall above the rail"),
+    image("main", "18-bedroom-beams.jpg", "Bedroom under a stained timber cathedral ceiling, windows on both sides of the bed"),
+    image("main", "19-bedroom-beams-two.jpg", "Second bedroom under the same timber ceiling, dresser against the far wall"),
+    image("main", "20-bath-black-tile.jpg", "Bath with a glazed shower, white vanity and a black tiled floor"),
+    image("main", "21-bonus-room.jpg", "Bonus room over the garage with a desk, sofa and dormer windows"),
+    image("main", "22-stair-from-above.jpg", "Looking straight down the stained timber stair to the hall floor"),
+    image("main", "23-front-porch.jpg", "Covered front porch with rocking chairs and a wooden front door"),
+    image("main", "24-side-patio.jpg", "Side patio with a pergola over seating, clipped hedging along the fence"),
   ],
 };

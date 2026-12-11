@@ -1,0 +1,74 @@
+{
+  "slug": "home-cinema-av-medford",
+  "crmProjectId": "cmnnbv5wv03mp3mnpsbtildxh",
+  "title": "Home Cinema & AV Integration — Medford",
+  "type": "Commercial",
+  "locality": "Medford, NJ",
+  "date": "2024-08-08",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "A smart-home and cinema installation photographed for the integrator — tiered seating, a bar wall of screens, and the switch plate shot as carefully as the room.",
+  "intro": [
+    "An integrator's portfolio shoot. The work is mostly invisible by design, so the photographs have to find it: the keypad on the wall, the trim on a recessed downlight, the way a television disappears into timber panelling.",
+    "The cinema is the set piece — tiered recliners, acoustic panels and a screen wall — and it is photographed with the lights up and the screen live, because a dark room photographs as a dark room."
+  ],
+  "images": [
+    {
+      "n": 34,
+      "name": "cinema-tiered",
+      "alt": "Home cinema with tiered recliner seating and lit cove detail"
+    },
+    {
+      "n": 36,
+      "name": "cinema-screen",
+      "alt": "The cinema from the back row with the screen live"
+    },
+    {
+      "n": 25,
+      "name": "bar-screens",
+      "alt": "Bar with stools below a wall of mounted screens"
+    },
+    {
+      "n": 10,
+      "name": "living-two-storey",
+      "alt": "Two-storey living room with a cascading chandelier and fireplace"
+    },
+    {
+      "n": 9,
+      "name": "chandelier-stair",
+      "alt": "The cascading chandelier hanging the full height of the stair"
+    },
+    {
+      "n": 24,
+      "name": "media-wall-timber",
+      "alt": "Media wall in timber panelling with a fireplace below the screen"
+    },
+    {
+      "n": 28,
+      "name": "tv-walnut-surround",
+      "alt": "Television set into a walnut surround above the fireplace"
+    },
+    {
+      "n": 17,
+      "name": "primary-bath",
+      "alt": "Primary bath with a freestanding tub between twin showers"
+    },
+    {
+      "n": 21,
+      "name": "dressing-room",
+      "alt": "Fitted dressing room in timber with shelving to the ceiling"
+    },
+    {
+      "n": 23,
+      "name": "downlight-detail",
+      "alt": "Close detail of a square recessed downlight in a dark ceiling"
+    }
+  ]
+}

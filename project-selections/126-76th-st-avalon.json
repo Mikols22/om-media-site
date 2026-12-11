@@ -1,0 +1,80 @@
+{
+  "slug": "126-76th-st-avalon",
+  "crmProjectId": "cmnnbuwp5036o3mnpc9t9t7wn",
+  "title": "126 76th St, Avalon",
+  "address": "126 76th St, Avalon, NJ",
+  "type": "Real Estate",
+  "locality": "Avalon, NJ",
+  "date": "2024-06-10",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Dimitri Armenakis",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Twilight photography",
+    "Aerial photography"
+  ],
+  "description": "A beachfront house on the dunes at Avalon — shot at sunrise and sunset from the air, and from the rooms that all face the water.",
+  "intro": [
+    "The dune is directly outside and the ocean behind it, so every decision in this house is about the view. The aerials are flown at both ends of the day because the water changes colour completely between them.",
+    "Inside it is shingle-style done properly: a vaulted living room, a covered porch with its own fireplace, and a primary bedroom where the first thing you see is the horizon. The lifeguard boat on the empty beach at dawn is in here because it is the one frame that says where this house is."
+  ],
+  "images": [
+    {
+      "n": 2,
+      "name": "twilight-aerial",
+      "alt": "Aerial over the house at twilight with the ocean dark beyond the dune"
+    },
+    {
+      "n": 3,
+      "name": "sunrise-aerial",
+      "alt": "Sunrise aerial, the house catching first light above the dune grass"
+    },
+    {
+      "n": 42,
+      "name": "twilight-exterior",
+      "alt": "The house at dusk from the street, every window lit"
+    },
+    {
+      "n": 13,
+      "name": "pool-terrace",
+      "alt": "The pool and terrace with loungers, the house rising behind"
+    },
+    {
+      "n": 15,
+      "name": "porch-fireplace",
+      "alt": "Covered porch with a fireplace and striped seating facing the dune"
+    },
+    {
+      "n": 23,
+      "name": "living-vaulted",
+      "alt": "Living room under a vaulted white ceiling with the ocean through the windows"
+    },
+    {
+      "n": 28,
+      "name": "dining-ocean",
+      "alt": "Dining table against a window wall looking straight out to the water"
+    },
+    {
+      "n": 27,
+      "name": "kitchen-marble",
+      "alt": "White kitchen with a marble island and pendant lights"
+    },
+    {
+      "n": 38,
+      "name": "primary-ocean-view",
+      "alt": "Primary bedroom with the ocean filling the window beside the bed"
+    },
+    {
+      "n": 6,
+      "name": "lifeguard-boat",
+      "alt": "A lifeguard boat on the empty beach at dawn"
+    }
+  ]
+}

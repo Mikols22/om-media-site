@@ -1,0 +1,78 @@
+{
+  "slug": "kitchen-renovation-warrington",
+  "crmProjectId": "cmnnbtl3801283mnpujnklhe2",
+  "title": "Kitchen Renovation — Total Pro Contracting",
+  "type": "Commercial",
+  "locality": "Warrington, PA",
+  "date": "2025-11-13",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Total Pro Contracting",
+    "role": "General Contractor"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Construction photography",
+    "Interior photography"
+  ],
+  "description": "A kitchen renovation photographed for the contractor, with the crew still in it — granite, white cabinetry and matte black fittings.",
+  "intro": [
+    "A straightforward kitchen, photographed properly. White shaker cabinetry, granite, a subway splashback and matte black taps.",
+    "Several frames have the crew still working in them, which is deliberate. The finished-and-empty frame is what every contractor already has; the one with someone wiping down the counter at the end of the job is the one that reads as real."
+  ],
+  "images": [
+    {
+      "n": 19,
+      "name": "island-finished",
+      "alt": "The finished dark island with granite top on new timber floors"
+    },
+    {
+      "n": 11,
+      "name": "range-wall",
+      "alt": "Range wall with white cabinetry and a subway tile splashback"
+    },
+    {
+      "n": 13,
+      "name": "black-tap-window",
+      "alt": "Matte black tap over granite with the window behind"
+    },
+    {
+      "n": 15,
+      "name": "undermount-sink",
+      "alt": "Undermount sink with a matte black gooseneck tap"
+    },
+    {
+      "n": 20,
+      "name": "cabinetry-fridge",
+      "alt": "White cabinetry running to a panelled refrigerator"
+    },
+    {
+      "n": 5,
+      "name": "kitchen-granite",
+      "alt": "Kitchen with granite counters and tiled splashback"
+    },
+    {
+      "n": 9,
+      "name": "under-cabinet-light",
+      "alt": "The run below the microwave with under-cabinet lighting on"
+    },
+    {
+      "n": 23,
+      "name": "crew-finishing",
+      "alt": "The crew finishing up in the completed kitchen"
+    },
+    {
+      "n": 27,
+      "name": "contractor-at-range",
+      "alt": "A contractor at the range, the kitchen complete around him"
+    },
+    {
+      "n": 7,
+      "name": "panelled-fridge",
+      "alt": "The panelled refrigerator surround in white cabinetry"
+    }
+  ]
+}

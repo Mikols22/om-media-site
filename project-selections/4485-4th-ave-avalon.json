@@ -1,0 +1,80 @@
+{
+  "slug": "4485-4th-ave-avalon",
+  "crmProjectId": "cmnnbuy8m039f3mnpz2265c41",
+  "title": "4485 4th Ave, Avalon",
+  "address": "4485 4th Ave, Avalon, NJ",
+  "type": "Real Estate",
+  "locality": "Avalon, NJ",
+  "date": "2024-05-28",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Dimitri Armenakis",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Twilight photography",
+    "Aerial photography"
+  ],
+  "description": "A modern shore house in Avalon with a pool in the middle of it — twilight elevations and aerials over the whole block.",
+  "intro": [
+    "White brick, standing seam and black glass, built around a courtyard pool. From the street it reads as a wall; from the air you can see the whole plan open up around the water.",
+    "Shot at dusk and from above because both are needed: the twilight frames give the house its colour, and the overhead gives the layout. A shore house this tightly planned cannot be explained from the pavement."
+  ],
+  "images": [
+    {
+      "n": 7,
+      "name": "twilight-front",
+      "alt": "The white brick front elevation at dusk with the garage bays lit"
+    },
+    {
+      "n": 11,
+      "name": "twilight-pool",
+      "alt": "The rear of the house at twilight with the pool lit blue below"
+    },
+    {
+      "n": 9,
+      "name": "aerial-overhead",
+      "alt": "Straight-down aerial showing the house wrapped around the courtyard pool"
+    },
+    {
+      "n": 10,
+      "name": "aerial-dusk",
+      "alt": "Aerial at dusk, the lit pool and terraces against the dark block"
+    },
+    {
+      "n": 2,
+      "name": "pool-dining",
+      "alt": "The pool with a dining table and loungers along the terrace"
+    },
+    {
+      "n": 19,
+      "name": "pool-upper-deck",
+      "alt": "The pool seen from the upper deck looking down into the courtyard"
+    },
+    {
+      "n": 5,
+      "name": "living-vaulted",
+      "alt": "Living room under a vaulted timber ceiling with a marlin mounted above"
+    },
+    {
+      "n": 16,
+      "name": "courtyard",
+      "alt": "Looking across the courtyard into the house through sliding glass"
+    },
+    {
+      "n": 15,
+      "name": "blue-doors",
+      "alt": "Pale blue garage doors in white brick with hydrangeas either side"
+    },
+    {
+      "n": 23,
+      "name": "pool-spa",
+      "alt": "The pool and spa with clipped hedging along the boundary"
+    }
+  ]
+}

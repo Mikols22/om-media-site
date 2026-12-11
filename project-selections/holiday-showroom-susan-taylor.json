@@ -1,0 +1,142 @@
+{
+  "slug": "holiday-showroom-susan-taylor",
+  "crmProjectId": "cmnnbtlxc013r3mnpaunwv6x5",
+  "title": "Holiday Showroom — Two Seasons",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Later season",
+      "date": "2025-11-02",
+      "crmProjectId": "cmnnbtlxc013r3mnpaunwv6x5",
+      "images": [
+        {
+          "n": 4,
+          "name": "showroom-blue-ceiling",
+          "alt": "The long showroom under a deep blue ceiling, flocked trees down its length"
+        },
+        {
+          "n": 9,
+          "name": "stone-room-beams",
+          "alt": "Seating arranged in the stone-walled room beneath timber beams"
+        },
+        {
+          "n": 12,
+          "name": "flocked-tree",
+          "alt": "A fully dressed flocked tree with pale ornaments and ribbon"
+        },
+        {
+          "n": 44,
+          "name": "stone-fireplace-garland",
+          "alt": "Garland and candles along the mantel of the stone fireplace"
+        },
+        {
+          "n": 27,
+          "name": "entry-trees",
+          "alt": "Trees and hanging ornaments in the entrance to the shop"
+        },
+        {
+          "n": 35,
+          "name": "red-trees-shelf",
+          "alt": "Shelving stacked with red bottle-brush trees and ornaments"
+        },
+        {
+          "n": 52,
+          "name": "wreath-stone",
+          "alt": "A dressed wreath hanging on the bare stone wall"
+        },
+        {
+          "n": 67,
+          "name": "beamed-room",
+          "alt": "The beamed room dressed through, wreaths at every window"
+        },
+        {
+          "n": 22,
+          "name": "console-vignette",
+          "alt": "A console vignette with lamps and ornaments against the stone"
+        },
+        {
+          "n": 48,
+          "name": "ornament-detail",
+          "alt": "Close detail of gold ornaments, pinecones and greenery"
+        }
+      ]
+    },
+    {
+      "id": "shoot-2",
+      "label": "Earlier season",
+      "date": "2023-05-09",
+      "crmProjectId": "cmnnbwb7s053c3mnpk8bot1zn",
+      "images": [
+        {
+          "n": 27,
+          "name": "showroom-wide",
+          "alt": "The showroom under timber beams with wreaths along the walls"
+        },
+        {
+          "n": 40,
+          "name": "tree-and-seating",
+          "alt": "A decorated tree behind a seating vignette in the main room"
+        },
+        {
+          "n": 39,
+          "name": "living-vignette",
+          "alt": "Living-room vignette with a dressed tree and lit garland"
+        },
+        {
+          "n": 35,
+          "name": "tree-sofas",
+          "alt": "A large decorated tree standing beside the sofa groupings"
+        },
+        {
+          "n": 41,
+          "name": "retail-shelving",
+          "alt": "Open retail shelving dressed with greenery beside the entrance"
+        },
+        {
+          "n": 33,
+          "name": "stone-wall-sofa",
+          "alt": "A leather sofa against the exposed stone wall under a pendant"
+        },
+        {
+          "n": 28,
+          "name": "beam-vignette",
+          "alt": "A styled vignette set beneath the timber beams"
+        },
+        {
+          "n": 45,
+          "name": "gallery-wall-mantel",
+          "alt": "Gallery wall above a mantel dressed with greenery and candles"
+        },
+        {
+          "n": 46,
+          "name": "stone-mantel",
+          "alt": "Greenery and pinecones along the stone mantel"
+        },
+        {
+          "n": 16,
+          "name": "joy-ornament",
+          "alt": "A beaded ornament spelling Joy hanging against greenery"
+        }
+      ]
+    }
+  ],
+  "client": {
+    "name": "Susan Taylor",
+    "role": "Client"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Retail interiors",
+    "Styling photography",
+    "Detail photography"
+  ],
+  "description": "A home-furnishings showroom dressed for Christmas, photographed two seasons apart — stone walls, flocked trees and the vignettes the shop is actually sold on.",
+  "intro": [
+    "A shop in a converted stone building: exposed walls, timber beams, and every surface dressed. Retail interiors are a different job from houses — the room has to look full and shoppable without reading as clutter, and the vignettes have to survive being cropped square for a feed.",
+    "Photographed in two different Christmas seasons, two years apart. The later set is on this page as well, which is the better argument for the shop than either season alone: same room, completely restyled."
+  ]
+}

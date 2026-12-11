@@ -3,11 +3,11 @@ import type { Project, ProjectImage } from "@/content/projects/types";
 
 const PREFIX = "Galleries/projects/269-glenmoor-rd-gladwyne";
 
-function image(file: string, alt: string): ProjectImage {
+function image(shoot: string, file: string, alt: string): ProjectImage {
   return {
-    src: getAssetUrl(`${PREFIX}/main/${file}`, `/images/projects/269-glenmoor-rd-gladwyne/main/${file}`),
+    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/269-glenmoor-rd-gladwyne/${shoot}/${file}`),
     alt,
-    shootId: "main",
+    shootId: shoot,
   };
 }
 
@@ -48,10 +48,10 @@ export const project: Project = {
   ],
 
   images: [
-    image("01-atrium.jpg", "Indoor atrium planted with a mature tree, balcony running above and rooms opening off it"),
-    image("02-dining-grasscloth.jpg", "Dining room with grasscloth walls, a long table and sconces either side of the art"),
-    image("03-living-blue-velvet.jpg", "Living room with blue velvet seating around a glass table beneath a vaulted ceiling"),
-    image("04-sitting-screen.jpg", "Sitting room with gold-lacquered panelling and a Japanese screen on the long wall"),
-    image("05-family-stone-fireplace.jpg", "Family room with a stone fireplace under an arched window and a vaulted ceiling"),
+    image("main", "01-atrium.jpg", "Indoor atrium planted with a mature tree, balcony running above and rooms opening off it"),
+    image("main", "02-dining-grasscloth.jpg", "Dining room with grasscloth walls, a long table and sconces either side of the art"),
+    image("main", "03-living-blue-velvet.jpg", "Living room with blue velvet seating around a glass table beneath a vaulted ceiling"),
+    image("main", "04-sitting-screen.jpg", "Sitting room with gold-lacquered panelling and a Japanese screen on the long wall"),
+    image("main", "05-family-stone-fireplace.jpg", "Family room with a stone fireplace under an arched window and a vaulted ceiling"),
   ],
 };

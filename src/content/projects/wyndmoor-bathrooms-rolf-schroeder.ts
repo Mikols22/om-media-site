@@ -3,11 +3,11 @@ import type { Project, ProjectImage } from "@/content/projects/types";
 
 const PREFIX = "Galleries/projects/wyndmoor-bathrooms-rolf-schroeder";
 
-function image(file: string, alt: string): ProjectImage {
+function image(shoot: string, file: string, alt: string): ProjectImage {
   return {
-    src: getAssetUrl(`${PREFIX}/main/${file}`, `/images/projects/wyndmoor-bathrooms-rolf-schroeder/main/${file}`),
+    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/wyndmoor-bathrooms-rolf-schroeder/${shoot}/${file}`),
     alt,
-    shootId: "main",
+    shootId: shoot,
   };
 }
 
@@ -47,19 +47,19 @@ export const project: Project = {
   ],
 
   images: [
-    image("01-blue-vanity-shower.jpg", "Pale blue double vanity with twin mirrors, the glazed shower and tub beyond"),
-    image("02-vanity-straight-on.jpg", "The blue vanity straight on, two framed mirrors and wall sconces above"),
-    image("03-hex-floor-inset.jpg", "Grey and white hexagonal mosaic shower floor with a dark patterned inset tile"),
-    image("04-bathroom-wide.jpg", "Wide view of the bathroom, blue vanity to one side and the glazed shower under a stained-glass window"),
-    image("05-soapstone-vanity.jpg", "Fluted blue vanity with a black soapstone top and brass taps, patterned cement floor below"),
-    image("06-double-vanity-brass.jpg", "Fluted double vanity in blue with black stone, brass fittings and twin mirrors"),
-    image("07-fluted-fronts.jpg", "Close view of the fluted cabinet fronts and brass drawer pulls above the patterned floor"),
-    image("08-soapstone-edge.jpg", "The eased corner of the black soapstone top, brass pull below and cement tile beneath"),
-    image("09-brass-rain-head.jpg", "Unlacquered brass rain head, hand shower and controls against white tile"),
-    image("10-shower-column.jpg", "Brass shower column and hand shower with corner shelves on white stacked tile"),
-    image("11-linear-drain.jpg", "Shower floor where hexagonal mosaic meets a linear drain at the white tiled wall"),
-    image("12-tile-transition.jpg", "The tile transition: white hex, a black stone band, then blue patterned cement tile"),
-    image("13-cement-tile.jpg", "Blue and white patterned cement tile filling the frame"),
-    image("14-ribbed-sconce.jpg", "Black gooseneck sconce with a ribbed glass shade above the mirror"),
+    image("main", "01-blue-vanity-shower.jpg", "Pale blue double vanity with twin mirrors, the glazed shower and tub beyond"),
+    image("main", "02-vanity-straight-on.jpg", "The blue vanity straight on, two framed mirrors and wall sconces above"),
+    image("main", "03-hex-floor-inset.jpg", "Grey and white hexagonal mosaic shower floor with a dark patterned inset tile"),
+    image("main", "04-bathroom-wide.jpg", "Wide view of the bathroom, blue vanity to one side and the glazed shower under a stained-glass window"),
+    image("main", "05-soapstone-vanity.jpg", "Fluted blue vanity with a black soapstone top and brass taps, patterned cement floor below"),
+    image("main", "06-double-vanity-brass.jpg", "Fluted double vanity in blue with black stone, brass fittings and twin mirrors"),
+    image("main", "07-fluted-fronts.jpg", "Close view of the fluted cabinet fronts and brass drawer pulls above the patterned floor"),
+    image("main", "08-soapstone-edge.jpg", "The eased corner of the black soapstone top, brass pull below and cement tile beneath"),
+    image("main", "09-brass-rain-head.jpg", "Unlacquered brass rain head, hand shower and controls against white tile"),
+    image("main", "10-shower-column.jpg", "Brass shower column and hand shower with corner shelves on white stacked tile"),
+    image("main", "11-linear-drain.jpg", "Shower floor where hexagonal mosaic meets a linear drain at the white tiled wall"),
+    image("main", "12-tile-transition.jpg", "The tile transition: white hex, a black stone band, then blue patterned cement tile"),
+    image("main", "13-cement-tile.jpg", "Blue and white patterned cement tile filling the frame"),
+    image("main", "14-ribbed-sconce.jpg", "Black gooseneck sconce with a ribbed glass shade above the mirror"),
   ],
 };

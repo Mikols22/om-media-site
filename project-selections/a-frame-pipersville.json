@@ -1,0 +1,78 @@
+{
+  "slug": "a-frame-pipersville",
+  "crmProjectId": "cmnnbv8bw03q93mnprrlsg9mc",
+  "title": "An A-Frame on River Road",
+  "type": "Commercial",
+  "locality": "Pipersville, PA",
+  "date": "2024-01-24",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Cody Jones",
+    "role": "Client"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Architectural photography"
+  ],
+  "description": "A new kitchen inside an A-frame — white cabinetry set under stained timber rafters, with the glazed gable doing the lighting.",
+  "intro": [
+    "An A-frame is a hard room to photograph. Every wall is a diagonal, so there is almost no vertical to square the camera against, and the glazed gable blows out if you expose for the timber.",
+    "The answer here was to shoot into the gable rather than away from it and let the rafters frame the kitchen. The new work is deliberately plain — white, simple, low — so the roof structure stays the thing you look at."
+  ],
+  "images": [
+    {
+      "n": 20,
+      "name": "kitchen-gable-wide",
+      "alt": "The kitchen and living space below the A-frame rafters and glazed gable"
+    },
+    {
+      "n": 6,
+      "name": "living-green-sofa",
+      "alt": "A green velvet sofa in the living space with the window wall behind"
+    },
+    {
+      "n": 8,
+      "name": "seating-gable",
+      "alt": "Seating below the glazed gable with timber rafters overhead"
+    },
+    {
+      "n": 4,
+      "name": "island-stools",
+      "alt": "The white kitchen island with timber stools beneath the rafters"
+    },
+    {
+      "n": 23,
+      "name": "kitchen-range",
+      "alt": "The kitchen run with the range and refrigerator against white"
+    },
+    {
+      "n": 5,
+      "name": "kitchen-wide",
+      "alt": "The kitchen wide, stools along the island and light from the gable"
+    },
+    {
+      "n": 15,
+      "name": "living-timber",
+      "alt": "The living space with the timber structure framing the view out"
+    },
+    {
+      "n": 34,
+      "name": "frame-joinery",
+      "alt": "Detail of the A-frame joinery where the rafters meet"
+    },
+    {
+      "n": 17,
+      "name": "lights-rafters",
+      "alt": "Pendant lights hanging in a row against the stained rafters"
+    },
+    {
+      "n": 29,
+      "name": "second-living",
+      "alt": "A second living room with a fireplace and white walls"
+    }
+  ]
+}

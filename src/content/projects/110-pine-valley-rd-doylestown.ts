@@ -3,11 +3,11 @@ import type { Project, ProjectImage } from "@/content/projects/types";
 
 const PREFIX = "Galleries/projects/110-pine-valley-rd-doylestown";
 
-function image(file: string, alt: string): ProjectImage {
+function image(shoot: string, file: string, alt: string): ProjectImage {
   return {
-    src: getAssetUrl(`${PREFIX}/main/${file}`, `/images/projects/110-pine-valley-rd-doylestown/main/${file}`),
+    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/110-pine-valley-rd-doylestown/${shoot}/${file}`),
     alt,
-    shootId: "main",
+    shootId: shoot,
   };
 }
 
@@ -49,18 +49,18 @@ export const project: Project = {
   ],
 
   images: [
-    image("01-twilight-house.jpg", "The house at dusk with the windows lit and the lawn running out in front"),
-    image("02-twilight-pool.jpg", "The pool at twilight with hydrangeas along the far side and the house lit behind"),
-    image("03-front-brick.jpg", "Brick front elevation with green shutters behind a white picket fence"),
-    image("04-pool-hydrangeas.jpg", "The pool from the terrace with hydrangeas banked along the planting beds"),
-    image("05-aerial-tennis-court.jpg", "Overhead aerial of the private tennis court set into the lawn and planting"),
-    image("06-aerial-property.jpg", "Aerial over the whole property showing the house, court and gardens together"),
-    image("07-pool-summer.jpg", "The pool in full sun with the terrace and loungers along one side"),
-    image("08-lawn-oak.jpg", "Lawn under a mature oak with the house visible through the planting"),
-    image("09-lawn-wide.jpg", "Wide lawn running to the treeline under a blue sky"),
-    image("10-paver-medallion.jpg", "Detail of a cast medallion set into the brick paving"),
-    image("11-bluestone-terrace.jpg", "Bluestone terrace with a table and umbrella beside the planting beds"),
-    image("12-pool-through-planting.jpg", "The pool seen through the shrub border from the far side of the garden"),
-    image("13-pool-from-lawn.jpg", "The pool from the lawn with the house and mature trees behind"),
+    image("main", "01-twilight-house.jpg", "The house at dusk with the windows lit and the lawn running out in front"),
+    image("main", "02-twilight-pool.jpg", "The pool at twilight with hydrangeas along the far side and the house lit behind"),
+    image("main", "03-front-brick.jpg", "Brick front elevation with green shutters behind a white picket fence"),
+    image("main", "04-pool-hydrangeas.jpg", "The pool from the terrace with hydrangeas banked along the planting beds"),
+    image("main", "05-aerial-tennis-court.jpg", "Overhead aerial of the private tennis court set into the lawn and planting"),
+    image("main", "06-aerial-property.jpg", "Aerial over the whole property showing the house, court and gardens together"),
+    image("main", "07-pool-summer.jpg", "The pool in full sun with the terrace and loungers along one side"),
+    image("main", "08-lawn-oak.jpg", "Lawn under a mature oak with the house visible through the planting"),
+    image("main", "09-lawn-wide.jpg", "Wide lawn running to the treeline under a blue sky"),
+    image("main", "10-paver-medallion.jpg", "Detail of a cast medallion set into the brick paving"),
+    image("main", "11-bluestone-terrace.jpg", "Bluestone terrace with a table and umbrella beside the planting beds"),
+    image("main", "12-pool-through-planting.jpg", "The pool seen through the shrub border from the far side of the garden"),
+    image("main", "13-pool-from-lawn.jpg", "The pool from the lawn with the house and mature trees behind"),
   ],
 };

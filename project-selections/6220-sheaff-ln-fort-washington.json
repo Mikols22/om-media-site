@@ -1,0 +1,79 @@
+{
+  "slug": "6220-sheaff-ln-fort-washington",
+  "crmProjectId": "cmnnbtp4e018t3mnphk8tlb89",
+  "title": "6220 Sheaff Ln, Fort Washington",
+  "address": "6220 Sheaff Ln, Fort Washington, PA",
+  "type": "Real Estate",
+  "locality": "Fort Washington, PA",
+  "date": "2025-10-03",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Wendie Steffens",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Aerial photography"
+  ],
+  "description": "An estate on Sheaff Lane with a pool, mature grounds and the Philadelphia skyline visible from the top of the property.",
+  "intro": [
+    "A long stucco elevation set well back behind mature trees, with a pool, a walled terrace and lawns running out to a paddock fence.",
+    "The frame worth flying for is the skyline: from above the property you can see Philadelphia on the horizon, which is not something most houses this far out can claim. The rest is the grounds in early October, when the trees have turned but not dropped."
+  ],
+  "images": [
+    {
+      "n": 19,
+      "name": "house-from-lawn",
+      "alt": "The long stucco elevation seen across the lawn through mature trees"
+    },
+    {
+      "n": 3,
+      "name": "aerial-pool",
+      "alt": "Overhead aerial of the pool set into the terrace and lawn"
+    },
+    {
+      "n": 5,
+      "name": "aerial-grounds",
+      "alt": "Aerial over the house, pool and grounds with woodland all round"
+    },
+    {
+      "n": 8,
+      "name": "skyline",
+      "alt": "The Philadelphia skyline on the horizon beyond the treeline"
+    },
+    {
+      "n": 7,
+      "name": "aerial-woodland",
+      "alt": "Aerial over the drive winding through the woodland to the house"
+    },
+    {
+      "n": 22,
+      "name": "pool-loungers",
+      "alt": "The pool from the lawn with loungers along the far side"
+    },
+    {
+      "n": 11,
+      "name": "entrance-stair",
+      "alt": "Entrance hall with a curved stair and light from the window above"
+    },
+    {
+      "n": 13,
+      "name": "living-beams",
+      "alt": "Open living and dining under a beamed ceiling"
+    },
+    {
+      "n": 14,
+      "name": "kitchen-island",
+      "alt": "Kitchen with a timber island, stools and glass-front cabinetry"
+    },
+    {
+      "n": 17,
+      "name": "adirondack-chairs",
+      "alt": "Adirondack chairs on the lawn beside the paddock fence"
+    }
+  ]
+}

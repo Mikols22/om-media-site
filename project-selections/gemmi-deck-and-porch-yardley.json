@@ -1,0 +1,78 @@
+{
+  "slug": "gemmi-deck-and-porch-yardley",
+  "crmProjectId": "cmnnbv9rh03sb3mnpxwl6ct1h",
+  "title": "Deck & Covered Porch — Gemmi Construction",
+  "type": "Commercial",
+  "locality": "Yardley, PA",
+  "date": "2023-12-12",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Gemmi Construction",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Exterior photography",
+    "Detail photography"
+  ],
+  "description": "A deck, pergola and covered porch build in Yardley, photographed for the builder — cable rail, column detail and the spaces in use.",
+  "intro": [
+    "Photographed for the contractor, not for a listing, so the brief is the workmanship: how the cable rail meets the post, how the decking board is finished at the edge, how the pergola sits against the house.",
+    "The other half of the job is showing the spaces as rooms. A deck photographed empty is a surface; photographed with the furniture out and the planting grown in, it is somewhere you would sit."
+  ],
+  "images": [
+    {
+      "n": 11,
+      "name": "covered-porch",
+      "alt": "Covered porch with seating, a ceiling fan and lanterns either side of the door"
+    },
+    {
+      "n": 26,
+      "name": "deck-sectional",
+      "alt": "Timber deck with a sectional and low table under the trees"
+    },
+    {
+      "n": 12,
+      "name": "porch-seating",
+      "alt": "Porch seating with cushions and clipped topiary in planters"
+    },
+    {
+      "n": 24,
+      "name": "pergola-deck",
+      "alt": "A pergola over the deck with planting banked below"
+    },
+    {
+      "n": 8,
+      "name": "two-storey-porch",
+      "alt": "Two-storey porch with white columns and cable railing"
+    },
+    {
+      "n": 10,
+      "name": "pergola-lawn",
+      "alt": "A freestanding pergola on the lawn beside the clipped hedge"
+    },
+    {
+      "n": 18,
+      "name": "bar-table",
+      "alt": "Bar-height table and stools on the deck with a planted centrepiece"
+    },
+    {
+      "n": 27,
+      "name": "deck-to-house",
+      "alt": "Looking along the deck to the house with seating in the foreground"
+    },
+    {
+      "n": 19,
+      "name": "cable-rail-detail",
+      "alt": "Detail of the stainless cable rail against summer greenery"
+    },
+    {
+      "n": 23,
+      "name": "post-detail",
+      "alt": "Detail of the rail meeting the column against the siding"
+    }
+  ]
+}

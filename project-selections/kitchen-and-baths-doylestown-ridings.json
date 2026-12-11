@@ -1,0 +1,74 @@
+{
+  "slug": "kitchen-and-baths-doylestown-ridings",
+  "crmProjectId": "cmnnbueyt02dm3mnpgbnk744e",
+  "title": "Kitchen & Baths, Doylestown",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "date": "2025-03-11",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "A kitchen and bathroom renovation photographed for the designer — teal cabinetry, bold papers and the hardware shot close.",
+  "intro": [
+    "A designer's portfolio shoot. The rooms are finished and styled, and the brief is to make the specification legible: which green, which brass, which paper, and how they sit together.",
+    "Bathrooms are the hardest rooms to photograph well — small, mirrored, and usually lit from the worst possible angle. These are worth the effort because the papers are doing real work in them."
+  ],
+  "images": [
+    {
+      "n": 1,
+      "name": "kitchen-teal-island",
+      "alt": "Kitchen with a teal island, timber stools and a white range wall"
+    },
+    {
+      "n": 6,
+      "name": "kitchen-green-splash",
+      "alt": "Kitchen with a green tiled splashback and timber cabinetry"
+    },
+    {
+      "n": 14,
+      "name": "range-zellige",
+      "alt": "Range wall in teal zellige tile with a white hood above"
+    },
+    {
+      "n": 8,
+      "name": "powder-navy-vanity",
+      "alt": "Powder room with a navy vanity against a bold patterned wallpaper"
+    },
+    {
+      "n": 11,
+      "name": "powder-wide",
+      "alt": "The wallpapered powder room wide, arched mirror and brass sconce"
+    },
+    {
+      "n": 12,
+      "name": "brass-tap-paper",
+      "alt": "Brass tap and basin against the patterned paper"
+    },
+    {
+      "n": 19,
+      "name": "bath-freestanding",
+      "alt": "Bathroom with a freestanding tub and dark vanity under a window"
+    },
+    {
+      "n": 25,
+      "name": "bath-yellow-paper",
+      "alt": "Bathroom with yellow floral wallpaper and a white vanity"
+    },
+    {
+      "n": 22,
+      "name": "stair-oak-rail",
+      "alt": "Oak stair rail against a deep green wall"
+    },
+    {
+      "n": 30,
+      "name": "brass-pulls",
+      "alt": "Detail of brass pulls on a painted drawer front"
+    }
+  ]
+}

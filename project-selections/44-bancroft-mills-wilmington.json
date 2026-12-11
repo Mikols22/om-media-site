@@ -1,0 +1,79 @@
+{
+  "slug": "44-bancroft-mills-wilmington",
+  "crmProjectId": "cmnnbv1ty03f33mnpvz3g7cg2",
+  "title": "44 Bancroft Mills Rd, Wilmington",
+  "address": "44 Bancroft Mills Rd, Wilmington, DE",
+  "type": "Real Estate",
+  "locality": "Wilmington, DE",
+  "date": "2024-04-08",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Joey Fragomele",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A converted mill on the Brandywine — a white industrial building standing in the water, with a modern loft inside it.",
+  "intro": [
+    "The building is the listing. A nineteenth-century mill, rebuilt in white, sitting directly over the Brandywine with the water running under it. We shot it from the far bank so the river is in the frame rather than implied.",
+    "Inside it has been taken modern without losing the volume: black steel windows, a marble fireplace wall, dark cabinetry against pale oak, and a reclaimed-timber bar. The best rooms are the ones where the river shows up through the glass."
+  ],
+  "images": [
+    {
+      "n": 1,
+      "name": "mill-over-river",
+      "alt": "The white mill building standing over the Brandywine with the water running beneath"
+    },
+    {
+      "n": 5,
+      "name": "mill-from-water",
+      "alt": "The building from the far bank, the river in the foreground"
+    },
+    {
+      "n": 7,
+      "name": "living-steel-windows",
+      "alt": "Living room with black steel windows and a timber dining table"
+    },
+    {
+      "n": 14,
+      "name": "open-plan",
+      "alt": "Open living and kitchen with oak floors and a wall of windows"
+    },
+    {
+      "n": 19,
+      "name": "kitchen-waterfall",
+      "alt": "Kitchen with a waterfall island in dark stone and timber cabinetry"
+    },
+    {
+      "n": 20,
+      "name": "kitchen-stools",
+      "alt": "The kitchen island with stools and the range wall behind"
+    },
+    {
+      "n": 8,
+      "name": "marble-fireplace",
+      "alt": "Marble fireplace wall with a television above and art either side"
+    },
+    {
+      "n": 27,
+      "name": "freestanding-tub",
+      "alt": "Freestanding tub under a chandelier against a textured wall"
+    },
+    {
+      "n": 28,
+      "name": "shower-tile",
+      "alt": "Detail of the mottled blue tile and chrome fittings in the shower"
+    },
+    {
+      "n": 31,
+      "name": "brandywine",
+      "alt": "The Brandywine running through the trees below the property"
+    }
+  ]
+}

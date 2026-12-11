@@ -1,0 +1,78 @@
+{
+  "slug": "beach-house-strathmere-mclaughlin",
+  "crmProjectId": "cmnnbto9x017q3mnpm0kku6xb",
+  "title": "Beach House — McLaughlin Construction",
+  "type": "Commercial",
+  "locality": "Strathmere, NJ",
+  "date": "2025-10-07",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "McLaughlin Construction",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A modern beach house in Strathmere photographed for the builder — cedar and white, teal tile, and a wall built for surfboards.",
+  "intro": [
+    "Built on a narrow shore lot and stacked upward to get the view, which it does: by the top deck you are looking down the beach in both directions.",
+    "The palette is cedar, white and a teal tile that runs through the kitchen and baths. The surfboard wall in the lower level is the frame that gives the house away — it was designed for a family who are in the water."
+  ],
+  "images": [
+    {
+      "n": 1,
+      "name": "street-elevation",
+      "alt": "The modern cedar and white elevation from the street"
+    },
+    {
+      "n": 14,
+      "name": "deck-ocean",
+      "alt": "Deck looking out over the dunes to the ocean"
+    },
+    {
+      "n": 22,
+      "name": "rooftop-deck",
+      "alt": "The rooftop deck looking along the beach"
+    },
+    {
+      "n": 4,
+      "name": "kitchen-teal",
+      "alt": "Kitchen with a teal tile splashback and walnut cabinetry"
+    },
+    {
+      "n": 9,
+      "name": "kitchen-vaulted",
+      "alt": "The kitchen island below a vaulted white ceiling"
+    },
+    {
+      "n": 12,
+      "name": "living-fireplace",
+      "alt": "Living room with a linear fireplace and ocean through the windows"
+    },
+    {
+      "n": 55,
+      "name": "dining-teal-chairs",
+      "alt": "Dining table with teal chairs under a white vaulted ceiling"
+    },
+    {
+      "n": 69,
+      "name": "surfboard-wall",
+      "alt": "A rack wall stacked with surfboards in the lower level"
+    },
+    {
+      "n": 34,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom with ocean light through the windows"
+    },
+    {
+      "n": 31,
+      "name": "bath-reclaimed",
+      "alt": "Bathroom with a reclaimed timber vanity and teal tile"
+    }
+  ]
+}

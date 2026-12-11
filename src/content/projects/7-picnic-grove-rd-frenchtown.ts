@@ -3,11 +3,11 @@ import type { Project, ProjectImage } from "@/content/projects/types";
 
 const PREFIX = "Galleries/projects/7-picnic-grove-rd-frenchtown";
 
-function image(file: string, alt: string): ProjectImage {
+function image(shoot: string, file: string, alt: string): ProjectImage {
   return {
-    src: getAssetUrl(`${PREFIX}/main/${file}`, `/images/projects/7-picnic-grove-rd-frenchtown/main/${file}`),
+    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/7-picnic-grove-rd-frenchtown/${shoot}/${file}`),
     alt,
-    shootId: "main",
+    shootId: shoot,
   };
 }
 
@@ -49,24 +49,24 @@ export const project: Project = {
   ],
 
   images: [
-    image("01-aerial-pool-sunset.jpg", "Aerial over the property at sunset, pool and terraces lit, treeline running behind the house"),
-    image("02-twilight-terrace.jpg", "The rear elevation at dusk, fire pit and terrace lit, sun breaking through the trees behind"),
-    image("03-twilight-drive.jpg", "The house at twilight from the lower drive, landscape lighting through the planting"),
-    image("04-rear-elevation.jpg", "The white and black rear elevation above a stone path, rooftop deck against the sky"),
-    image("05-aerial-lawn.jpg", "The house and pool from the air above the lawn, woodland on every side"),
-    image("06-floating-stair.jpg", "Floating walnut stair rising against a window wall, sculpture on the landing below"),
-    image("07-living-piano.jpg", "Living room with a grand piano, grey swivel chairs and a portrait on the far wall"),
-    image("08-dining-stair.jpg", "Dining table on a walnut pedestal beside the open stair, window wall along one side"),
-    image("09-living-art.jpg", "Living room with a curved white sofa under a large contemporary portrait canvas"),
-    image("10-great-room-fireplace.jpg", "Great room with a linear fireplace in a walnut surround, seating on a gold-toned rug"),
-    image("11-living-brick-fireplace.jpg", "Sitting area with a white brick fireplace under a walnut mantel, leather chairs facing"),
-    image("12-kitchen-wine-wall.jpg", "Kitchen with a walnut island, stone counters and a glazed wine wall beside the refrigeration"),
-    image("13-kitchen-island.jpg", "The kitchen island from the far end, stools along one side and windows beyond"),
-    image("14-kitchen-second.jpg", "Second kitchen in white with a walnut-fronted cooktop run and glass-front cabinetry"),
-    image("15-great-room-wide.jpg", "Wide view of the great room, leather and grey seating around a glass table"),
-    image("16-sitting-curved-sofa.jpg", "Curved sofa and armchairs below the portrait canvas, planting at the window"),
-    image("17-primary-bedroom.jpg", "Primary bedroom with a low platform bed, chandelier above and woodland at the windows"),
-    image("18-primary-bath.jpg", "Freestanding tub beside a glazed door onto a balcony, chandelier overhead"),
-    image("19-stair-from-above.jpg", "Looking down the open walnut stair past a ring chandelier to the floor below"),
+    image("main", "01-aerial-pool-sunset.jpg", "Aerial over the property at sunset, pool and terraces lit, treeline running behind the house"),
+    image("main", "02-twilight-terrace.jpg", "The rear elevation at dusk, fire pit and terrace lit, sun breaking through the trees behind"),
+    image("main", "03-twilight-drive.jpg", "The house at twilight from the lower drive, landscape lighting through the planting"),
+    image("main", "04-rear-elevation.jpg", "The white and black rear elevation above a stone path, rooftop deck against the sky"),
+    image("main", "05-aerial-lawn.jpg", "The house and pool from the air above the lawn, woodland on every side"),
+    image("main", "06-floating-stair.jpg", "Floating walnut stair rising against a window wall, sculpture on the landing below"),
+    image("main", "07-living-piano.jpg", "Living room with a grand piano, grey swivel chairs and a portrait on the far wall"),
+    image("main", "08-dining-stair.jpg", "Dining table on a walnut pedestal beside the open stair, window wall along one side"),
+    image("main", "09-living-art.jpg", "Living room with a curved white sofa under a large contemporary portrait canvas"),
+    image("main", "10-great-room-fireplace.jpg", "Great room with a linear fireplace in a walnut surround, seating on a gold-toned rug"),
+    image("main", "11-living-brick-fireplace.jpg", "Sitting area with a white brick fireplace under a walnut mantel, leather chairs facing"),
+    image("main", "12-kitchen-wine-wall.jpg", "Kitchen with a walnut island, stone counters and a glazed wine wall beside the refrigeration"),
+    image("main", "13-kitchen-island.jpg", "The kitchen island from the far end, stools along one side and windows beyond"),
+    image("main", "14-kitchen-second.jpg", "Second kitchen in white with a walnut-fronted cooktop run and glass-front cabinetry"),
+    image("main", "15-great-room-wide.jpg", "Wide view of the great room, leather and grey seating around a glass table"),
+    image("main", "16-sitting-curved-sofa.jpg", "Curved sofa and armchairs below the portrait canvas, planting at the window"),
+    image("main", "17-primary-bedroom.jpg", "Primary bedroom with a low platform bed, chandelier above and woodland at the windows"),
+    image("main", "18-primary-bath.jpg", "Freestanding tub beside a glazed door onto a balcony, chandelier overhead"),
+    image("main", "19-stair-from-above.jpg", "Looking down the open walnut stair past a ring chandelier to the floor below"),
   ],
 };

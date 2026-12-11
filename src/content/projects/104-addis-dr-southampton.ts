@@ -3,11 +3,11 @@ import type { Project, ProjectImage } from "@/content/projects/types";
 
 const PREFIX = "Galleries/projects/104-addis-dr-southampton";
 
-function image(file: string, alt: string): ProjectImage {
+function image(shoot: string, file: string, alt: string): ProjectImage {
   return {
-    src: getAssetUrl(`${PREFIX}/main/${file}`, `/images/projects/104-addis-dr-southampton/main/${file}`),
+    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/104-addis-dr-southampton/${shoot}/${file}`),
     alt,
-    shootId: "main",
+    shootId: shoot,
   };
 }
 
@@ -49,21 +49,21 @@ export const project: Project = {
   ],
 
   images: [
-    image("01-front-elevation.jpg", "Brick and stone front elevation with a turret bay and planting along the path"),
-    image("02-aerial-overhead.jpg", "Straight-down aerial of the house and garden showing the full footprint"),
-    image("03-curved-stair.jpg", "Curved stair rising from the entrance hall with a runner on the treads"),
-    image("04-dining-room.jpg", "Formal dining room with panelled walls, a traditional table and a chandelier"),
-    image("05-living-room.jpg", "Living room under a vaulted ceiling with windows to the garden"),
-    image("06-kitchen-island.jpg", "White kitchen with a granite island, dark base cabinets and stools"),
-    image("07-kitchen-cooktop.jpg", "The kitchen from the far side, cooktop island and the breakfast room beyond"),
-    image("08-breakfast-shutters.jpg", "Breakfast room with timber cabinetry, plantation shutters and a bay"),
-    image("09-family-two-storey.jpg", "Two-storey family room with a stone fireplace and a wall of windows"),
-    image("10-family-from-stair.jpg", "The family room seen from the stair, balcony rail across the upper level"),
-    image("11-primary-bedroom.jpg", "Primary bedroom with a tray ceiling and a sitting area beyond the bed"),
-    image("12-primary-bath.jpg", "Bath with a corner tub set below arched windows and a long vanity"),
-    image("13-bedroom-striped.jpg", "Child's bedroom with striped blue walls, a window seat and a rocking chair"),
-    image("14-front-wide.jpg", "The front of the house from the lawn with mature planting either side"),
-    image("15-patio-fire-pit.jpg", "Paver patio with a fire pit and seating, the garden running away behind"),
-    image("16-side-elevation.jpg", "The side elevation from the lawn, brick and stone under a clear sky"),
+    image("main", "01-front-elevation.jpg", "Brick and stone front elevation with a turret bay and planting along the path"),
+    image("main", "02-aerial-overhead.jpg", "Straight-down aerial of the house and garden showing the full footprint"),
+    image("main", "03-curved-stair.jpg", "Curved stair rising from the entrance hall with a runner on the treads"),
+    image("main", "04-dining-room.jpg", "Formal dining room with panelled walls, a traditional table and a chandelier"),
+    image("main", "05-living-room.jpg", "Living room under a vaulted ceiling with windows to the garden"),
+    image("main", "06-kitchen-island.jpg", "White kitchen with a granite island, dark base cabinets and stools"),
+    image("main", "07-kitchen-cooktop.jpg", "The kitchen from the far side, cooktop island and the breakfast room beyond"),
+    image("main", "08-breakfast-shutters.jpg", "Breakfast room with timber cabinetry, plantation shutters and a bay"),
+    image("main", "09-family-two-storey.jpg", "Two-storey family room with a stone fireplace and a wall of windows"),
+    image("main", "10-family-from-stair.jpg", "The family room seen from the stair, balcony rail across the upper level"),
+    image("main", "11-primary-bedroom.jpg", "Primary bedroom with a tray ceiling and a sitting area beyond the bed"),
+    image("main", "12-primary-bath.jpg", "Bath with a corner tub set below arched windows and a long vanity"),
+    image("main", "13-bedroom-striped.jpg", "Child's bedroom with striped blue walls, a window seat and a rocking chair"),
+    image("main", "14-front-wide.jpg", "The front of the house from the lawn with mature planting either side"),
+    image("main", "15-patio-fire-pit.jpg", "Paver patio with a fire pit and seating, the garden running away behind"),
+    image("main", "16-side-elevation.jpg", "The side elevation from the lawn, brick and stone under a clear sky"),
   ],
 };

@@ -24,21 +24,46 @@ const OUT_DIR = "src/content/projects";
 const esc = (s) => String(s).replace(/\\/g, "\\\\").replace(/"/g, '\\"');
 const camel = (slug) => slug.replace(/[^a-z0-9]+(.)/gi, (_, c) => c.toUpperCase()).replace(/^[0-9]+/, (n) => `p${n}`);
 
+/** A selection carries either one shoot inline, or several under `shoots`.
+ *  Normalising here keeps every downstream path identical. */
+function shootsOf(sel) {
+  if (sel.shoots?.length) {
+    return sel.shoots.map((sh, i) => ({
+      id: sh.id ?? (i === 0 ? "main" : `shoot-${i + 1}`),
+      label: sh.label ?? "Shoot",
+      date: sh.date ?? null,
+      crmProjectId: sh.crmProjectId ?? sel.crmProjectId,
+      images: sh.images ?? [],
+      floorPlans: sh.floorPlans ?? [],
+    }));
+  }
+  return [{
+    id: sel.shootId ?? "main",
+    label: sel.shootLabel ?? "Shoot",
+    date: sel.date ?? null,
+    crmProjectId: sel.crmProjectId,
+    images: sel.images ?? [],
+    floorPlans: sel.floorPlans ?? [],
+  }];
+}
+
 /** Floor plans are picked like any other photograph but render on their own,
  *  so they keep numbering on from the images and sit in a separate field. */
 function floorPlans(sel) {
-  const plans = sel.floorPlans ?? [];
-  if (!plans.length) return "";
-  const offset = sel.images.length;
+  const shoots = shootsOf(sel);
+  const lines = shoots.flatMap((sh) =>
+    sh.floorPlans.map((im, i) => `    image("${sh.id}", "${String(sh.images.length + i + 1).padStart(2, "0")}-${im.name}.jpg", "${esc(im.alt)}"),`),
+  );
+  if (!lines.length) return "";
   return `
   floorPlans: [
-${plans.map((im, i) => `    image("${String(offset + i + 1).padStart(2, "0")}-${im.name}.jpg", "${esc(im.alt)}"),`).join("\n")}
+${lines.join("\n")}
   ],
 `;
 }
 
 function projectFile(sel) {
-  const shootId = sel.shootId ?? "main";
+  const shoots = shootsOf(sel);
   const credits = sel.client?.name
     ? `\n  credits: [\n    {\n      name: "${esc(sel.client.name)}",\n      role: "${esc(sel.client.role ?? "Listing Agent")}",${sel.client.company ? `\n      company: "${esc(sel.client.company)}",` : ""}\n    },\n  ],\n`
     : "\n";
@@ -59,11 +84,11 @@ import type { Project, ProjectImage } from "@/content/projects/types";
 
 const PREFIX = "Galleries/projects/${sel.slug}";
 
-function image(file: string, alt: string): ProjectImage {
+function image(shoot: string, file: string, alt: string): ProjectImage {
   return {
-    src: getAssetUrl(\`\${PREFIX}/${shootId}/\${file}\`, \`/images/projects/${sel.slug}/${shootId}/\${file}\`),
+    src: getAssetUrl(\`\${PREFIX}/\${shoot}/\${file}\`, \`/images/projects/${sel.slug}/\${shoot}/\${file}\`),
     alt,
-    shootId: "${shootId}",
+    shootId: shoot,
   };
 }
 
@@ -77,10 +102,7 @@ export const project: Project = {
   type: "${sel.type ?? "Real Estate"}",
 
   shoots: [
-    {
-      id: "${shootId}",${sel.date ? `\n      date: "${sel.date}",` : ""}
-      source: { system: "crm", projectId: "${esc(sel.crmProjectId)}" },
-    },
+${shoots.map((sh) => `    {\n      id: "${sh.id}",${sh.label && sh.label !== "Shoot" ? `\n      label: "${esc(sh.label)}",` : ""}${sh.date ? `\n      date: "${sh.date}",` : ""}\n      source: { system: "crm", projectId: "${esc(sh.crmProjectId)}" },\n    },`).join("\n")}
   ],
 ${(sel.type ?? "Real Estate") === "Real Estate" && sel.address ? `\n  address: "${esc(sel.address)}",` : ""}
   locality: "${esc(sel.locality)}",
@@ -93,7 +115,7 @@ ${sel.intro.map((p) => `    "${esc(p)}",`).join("\n")}
   ],
 
   images: [
-${sel.images.map((im, i) => `    image("${String(i + 1).padStart(2, "0")}-${im.name}.jpg", "${esc(im.alt)}"),`).join("\n")}
+${shoots.flatMap((sh) => sh.images.map((im, i) => `    image("${sh.id}", "${String(i + 1).padStart(2, "0")}-${im.name}.jpg", "${esc(im.alt)}"),`)).join("\n")}
   ],
 ${floorPlans(sel)}};
 `;
@@ -103,19 +125,17 @@ function manifest(sel) {
   return {
     slug: sel.slug,
     b2Prefix: `Galleries/projects/${sel.slug}`,
-    shoots: [
-      {
-        id: sel.shootId ?? "main",
-        label: sel.shootLabel ?? "Shoot",
-        date: sel.date ?? null,
-        source: {
-          system: "crm",
-          projectId: sel.crmProjectId,
-          exportPath: `~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-${sel.crmProjectId}.json`,
-        },
-        select: [...sel.images, ...(sel.floorPlans ?? [])].map((im) => ({ n: im.n, name: im.name })),
+    shoots: shootsOf(sel).map((sh) => ({
+      id: sh.id,
+      label: sh.label,
+      date: sh.date,
+      source: {
+        system: "crm",
+        projectId: sh.crmProjectId,
+        exportPath: `~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-${sh.crmProjectId}.json`,
       },
-    ],
+      select: [...sh.images, ...sh.floorPlans].map((im) => ({ n: im.n, name: im.name })),
+    })),
   };
 }
 
@@ -138,7 +158,8 @@ for (const file of files) {
   writeFileSync(join(OUT_DIR, `${sel.slug}.ts`), projectFile(sel));
   writeFileSync(join(MAN_DIR, `${sel.slug}.json`), JSON.stringify(manifest(sel), null, 2));
   slugs.push(sel.slug);
-  console.log(`  ${sel.slug}  (${sel.images.length} images)`);
+  const n = shootsOf(sel).reduce((t, sh) => t + sh.images.length + sh.floorPlans.length, 0);
+  console.log(`  ${sel.slug}  (${n} images)`);
 }
 
 // Rebuild the index. Hand-written projects stay listed explicitly so the

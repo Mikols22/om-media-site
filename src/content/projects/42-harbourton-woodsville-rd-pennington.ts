@@ -3,11 +3,11 @@ import type { Project, ProjectImage } from "@/content/projects/types";
 
 const PREFIX = "Galleries/projects/42-harbourton-woodsville-rd-pennington";
 
-function image(file: string, alt: string): ProjectImage {
+function image(shoot: string, file: string, alt: string): ProjectImage {
   return {
-    src: getAssetUrl(`${PREFIX}/main/${file}`, `/images/projects/42-harbourton-woodsville-rd-pennington/main/${file}`),
+    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/42-harbourton-woodsville-rd-pennington/${shoot}/${file}`),
     alt,
-    shootId: "main",
+    shootId: shoot,
   };
 }
 
@@ -49,23 +49,23 @@ export const project: Project = {
   ],
 
   images: [
-    image("01-rear-lawn.jpg", "The rear elevation across the lawn, dormers along the roof and planting to the terrace"),
-    image("02-front-chimney.jpg", "The front of the house with the stone chimney breast and the drive sweeping past"),
-    image("03-dining-room.jpg", "Dining room with a wooden table, white chairs and a pendant above"),
-    image("04-dining-to-sunroom.jpg", "The dining room looking through to the sunroom and its arched windows"),
-    image("05-family-stone-fireplace.jpg", "Family room with a stone fireplace under a beamed ceiling and blue walls"),
-    image("06-living-window-wall.jpg", "Living room with a wall of windows onto the garden and seating facing in"),
-    image("07-living-brick-fireplace.jpg", "The same room from the other end, brick fireplace and armchairs by the window"),
-    image("08-kitchen-teal-island.jpg", "Cherry kitchen with a teal-tiled island, stools along one side"),
-    image("09-kitchen-brick.jpg", "The kitchen from the far end with exposed brick beside the range"),
-    image("10-home-gym.jpg", "Home gym with a treadmill and bike in front of windows on two walls"),
-    image("11-bath-skylight.jpg", "Bath with a corner tub under a skylight and a timber vanity run"),
-    image("12-primary-bedroom.jpg", "Primary bedroom under a vaulted ceiling with windows on three sides"),
-    image("13-nursery.jpg", "Nursery with a cot against pale blue walls and a window to the garden"),
-    image("14-bedroom-office.jpg", "Bedroom in use as an office, desk under a bank of windows"),
-    image("15-attic-playroom.jpg", "Attic playroom under the sloped ceiling with a train table and floor cushions"),
-    image("16-drive-garages.jpg", "The drive with the garage doors and the dormered roofline above"),
-    image("17-house-from-lawn.jpg", "The house seen across the mown lawn from the edge of the trees"),
-    image("18-fire-pit.jpg", "Fire-pit seating area on the lawn beside ornamental grasses"),
+    image("main", "01-rear-lawn.jpg", "The rear elevation across the lawn, dormers along the roof and planting to the terrace"),
+    image("main", "02-front-chimney.jpg", "The front of the house with the stone chimney breast and the drive sweeping past"),
+    image("main", "03-dining-room.jpg", "Dining room with a wooden table, white chairs and a pendant above"),
+    image("main", "04-dining-to-sunroom.jpg", "The dining room looking through to the sunroom and its arched windows"),
+    image("main", "05-family-stone-fireplace.jpg", "Family room with a stone fireplace under a beamed ceiling and blue walls"),
+    image("main", "06-living-window-wall.jpg", "Living room with a wall of windows onto the garden and seating facing in"),
+    image("main", "07-living-brick-fireplace.jpg", "The same room from the other end, brick fireplace and armchairs by the window"),
+    image("main", "08-kitchen-teal-island.jpg", "Cherry kitchen with a teal-tiled island, stools along one side"),
+    image("main", "09-kitchen-brick.jpg", "The kitchen from the far end with exposed brick beside the range"),
+    image("main", "10-home-gym.jpg", "Home gym with a treadmill and bike in front of windows on two walls"),
+    image("main", "11-bath-skylight.jpg", "Bath with a corner tub under a skylight and a timber vanity run"),
+    image("main", "12-primary-bedroom.jpg", "Primary bedroom under a vaulted ceiling with windows on three sides"),
+    image("main", "13-nursery.jpg", "Nursery with a cot against pale blue walls and a window to the garden"),
+    image("main", "14-bedroom-office.jpg", "Bedroom in use as an office, desk under a bank of windows"),
+    image("main", "15-attic-playroom.jpg", "Attic playroom under the sloped ceiling with a train table and floor cushions"),
+    image("main", "16-drive-garages.jpg", "The drive with the garage doors and the dormered roofline above"),
+    image("main", "17-house-from-lawn.jpg", "The house seen across the mown lawn from the edge of the trees"),
+    image("main", "18-fire-pit.jpg", "Fire-pit seating area on the lawn beside ornamental grasses"),
   ],
 };

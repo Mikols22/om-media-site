@@ -1,0 +1,74 @@
+{
+  "slug": "cabinetry-new-hope-glen-eagles",
+  "crmProjectId": "cmnnbtvyc01jy3mnprh95rbd8",
+  "title": "Custom Cabinetry — New Hope",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "date": "2025-08-13",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "A cabinetmaker's kitchen and mudroom — hidden pantry doors, a plaster hood, and a drawer built for the dog.",
+  "intro": [
+    "Millwork photography is close-up work. The whole value is in things most photographs skip: how a door sits in its frame, where the hinge is hidden, the profile of a moulding where it turns a corner.",
+    "The two best frames here are the pantry door standing open where a moment earlier it was a wall, and the drawer that pulls out as a dog's feeding station. Those are the ones a cabinetmaker shows people."
+  ],
+  "images": [
+    {
+      "n": 3,
+      "name": "kitchen-blue-island",
+      "alt": "Kitchen with a blue-grey island and rattan stools under pendants"
+    },
+    {
+      "n": 14,
+      "name": "breakfast-banquette",
+      "alt": "Breakfast room with a banquette and an oak table in the bay"
+    },
+    {
+      "n": 9,
+      "name": "hidden-pantry",
+      "alt": "A concealed pantry door standing open in the run of cabinetry"
+    },
+    {
+      "n": 16,
+      "name": "glazed-dresser",
+      "alt": "Glass-fronted dresser with arched glazing bars and white interiors"
+    },
+    {
+      "n": 24,
+      "name": "plaster-hood",
+      "alt": "Plaster hood over the range against a marble splashback"
+    },
+    {
+      "n": 18,
+      "name": "pot-filler",
+      "alt": "Brass pot filler and range detail against marble"
+    },
+    {
+      "n": 38,
+      "name": "mudroom-lockers",
+      "alt": "Mudroom with an oak bench and painted lockers above"
+    },
+    {
+      "n": 45,
+      "name": "coat-hooks",
+      "alt": "Coat hooks on beadboard with a leather bag hanging"
+    },
+    {
+      "n": 43,
+      "name": "dog-drawer",
+      "alt": "A pull-out drawer built as a dog feeding station"
+    },
+    {
+      "n": 35,
+      "name": "moulding-corner",
+      "alt": "Detail of a painted moulding turning a corner"
+    }
+  ]
+}

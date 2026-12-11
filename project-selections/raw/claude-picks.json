@@ -237,5 +237,209 @@
    62,
    9
   ]
+ },
+ {
+  "crmProjectId": "cmnnbufzm02f73mnpqlghs3dq",
+  "address": "1301 Gabriel Ln, Warminster, PA",
+  "verdict": "NOT A LISTING \u2014 Total Pro Contracting basement build, documented framing to finished cinema. Commercial.",
+  "picks": [
+   9,
+   13,
+   21,
+   28,
+   34,
+   53,
+   44,
+   71,
+   65,
+   104
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbu0br01qv3mnpn5ow48j2",
+  "address": "350 River Rd, New Hope, PA",
+  "verdict": "NOT A LISTING \u2014 designer's portfolio, styled vignettes + hardware macros (Susan Taylor, same client as the Holicong showroom). Interior Design.",
+  "picks": [
+   2,
+   5,
+   10,
+   16,
+   20,
+   15,
+   23,
+   1,
+   27,
+   14
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbtw9u01ki3mnpawy17n66",
+  "address": "119 Frost Ln, Newtown, PA",
+  "verdict": "NOT A LISTING \u2014 people-led brand shoot (model styling, family portrait, dog). Lifestyle. Client Shannon Michaelson \u2014 what is she? Agent/designer?",
+  "picks": [
+   17,
+   52,
+   10,
+   4,
+   44,
+   50,
+   31,
+   28,
+   8,
+   60
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbtvyc01jy3mnprh95rbd8",
+  "address": "6 Glen Eagles Dr, New Hope, PA",
+  "verdict": "NOT A LISTING \u2014 custom cabinetry/millwork portfolio (hidden pantry doors, dog-feeding drawer, moulding corners). Interior Design. Same client as 119 Frost Ln.",
+  "picks": [
+   3,
+   14,
+   9,
+   16,
+   24,
+   18,
+   38,
+   45,
+   43,
+   35
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbtp4e018t3mnphk8tlb89",
+  "address": "6220 Sheaff Ln, Fort Washington, PA",
+  "verdict": "listing \u2014 estate with pool, Philadelphia skyline visible",
+  "picks": [
+   19,
+   3,
+   5,
+   8,
+   7,
+   22,
+   11,
+   13,
+   14,
+   17
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbto4c017g3mnpijw2ewjr",
+  "address": "661 Lippincott Ave, Moorestown, NJ",
+  "verdict": "NOT A LISTING \u2014 CVL Designs. Interior Design, locality only.",
+  "picks": [
+   51,
+   3,
+   26,
+   43,
+   35,
+   33,
+   15,
+   16,
+   17,
+   29
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbto9x017q3mnpm0kku6xb",
+  "address": "34 Webster Ave, Strathmere, NJ",
+  "verdict": "NOT A LISTING \u2014 McLaughlin Construction. Commercial, locality only.",
+  "picks": [
+   1,
+   14,
+   22,
+   4,
+   9,
+   12,
+   55,
+   69,
+   34,
+   31
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbtlxc013r3mnpaunwv6x5",
+  "address": "5222 Old York Rd, New Hope, PA",
+  "verdict": "SAME SHOWROOM as 5222 York Rd Holicong, two years later. Merge into one Commercial project, two shoots.",
+  "picks": [
+   4,
+   9,
+   12,
+   44,
+   27,
+   35,
+   52,
+   67,
+   22,
+   48
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbtl3801283mnpujnklhe2",
+  "address": "1847 Fox Run Terrace, Warrington, PA",
+  "verdict": "NOT A LISTING \u2014 Total Pro Contracting kitchen, crew in frame. Commercial.",
+  "picks": [
+   19,
+   11,
+   13,
+   15,
+   20,
+   5,
+   9,
+   23,
+   27,
+   7
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbtwcf01kn3mnp28l8rt7v",
+  "address": "215 N West St, Doylestown, PA",
+  "verdict": "NOT A LISTING \u2014 millwork/design portfolio (Shannon Michaelson, 3rd project). Interior Design.",
+  "picks": [
+   3,
+   8,
+   17,
+   11,
+   26,
+   29,
+   36,
+   43,
+   51,
+   15
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbtfic00tb3mnp362ty9ku",
+  "address": "1447 N 25th St, Allentown, PA",
+  "verdict": "NOT A LISTING \u2014 Total Pro Contracting, before/during/after. Commercial.",
+  "picks": [
+   8,
+   5,
+   6,
+   9,
+   14,
+   15,
+   19,
+   22,
+   29,
+   27
+  ]
+ },
+ {
+  "crmProjectId": "cmnnbtf6m00sr3mnpu9omipu2",
+  "address": "1653 Brintons Bridge Rd, Chadds Ford, PA",
+  "verdict": "NOT A LISTING \u2014 white oak + soapstone kitchen, hardware macros. Interior Design.",
+  "picks": [
+   1,
+   7,
+   8,
+   5,
+   12,
+   15,
+   13,
+   18,
+   28,
+   19
+  ]
  }
 ]

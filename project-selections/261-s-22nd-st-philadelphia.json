@@ -1,0 +1,81 @@
+{
+  "slug": "261-s-22nd-st-philadelphia",
+  "crmProjectId": "cmnnbun8r02q03mnpz6dnv3ly",
+  "title": "261 S 22nd St, Philadelphia",
+  "address": "261 S 22nd St, Philadelphia, PA",
+  "type": "Real Estate",
+  "locality": "Philadelphia, PA",
+  "date": "2024-11-14",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Alon Seltzer",
+    "role": "Listing Agent",
+    "company": "Compass"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A Rittenhouse townhouse with a walled courtyard, a library wall on a ladder, and a white stair that runs the full height of the house.",
+  "intro": [
+    "Brick on a tree-lined street a few blocks off the square, with a green garage door and almost nothing else to give away what is behind it.",
+    "What is behind it: a walled courtyard with a glass-tile green wall, cherry millwork through the main floors, a library wall with a rolling ladder, and a sculptural white stair winding up four storeys. There is a lift as well, which is the detail that sells a townhouse of this height.",
+    "Photographed in November, so the courtyard has lost its leaves and the city light comes in low and long."
+  ],
+  "images": [
+    {
+      "n": 3,
+      "name": "townhouse-street",
+      "alt": "The brick townhouse on a tree-lined Rittenhouse street"
+    },
+    {
+      "n": 5,
+      "name": "courtyard",
+      "alt": "The walled courtyard with seating and planting against brick"
+    },
+    {
+      "n": 6,
+      "name": "green-tile-wall",
+      "alt": "A glass-tile green wall running the height of the courtyard"
+    },
+    {
+      "n": 34,
+      "name": "library-ladder",
+      "alt": "A library wall with a rolling ladder on a brass rail"
+    },
+    {
+      "n": 20,
+      "name": "kitchen-walnut",
+      "alt": "Kitchen with a walnut island and city light through the window"
+    },
+    {
+      "n": 26,
+      "name": "kitchen-mosaic",
+      "alt": "The range wall with a mosaic splashback and cherry cabinetry"
+    },
+    {
+      "n": 43,
+      "name": "living-built-ins",
+      "alt": "Living room with a fireplace and built-in cabinetry either side"
+    },
+    {
+      "n": 39,
+      "name": "white-stair",
+      "alt": "The sculptural white stair seen winding up from below"
+    },
+    {
+      "n": 51,
+      "name": "bedroom-city",
+      "alt": "A bedroom with the city through the window beside the bed"
+    },
+    {
+      "n": 59,
+      "name": "skyline-terrace",
+      "alt": "The Philadelphia skyline from the upper terrace"
+    }
+  ]
+}

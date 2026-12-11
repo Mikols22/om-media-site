@@ -1,0 +1,74 @@
+{
+  "slug": "house-doylestown-thisal",
+  "crmProjectId": "cmnnbumqf02p83mnpuot9t6je",
+  "title": "A House in Doylestown",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "date": "2025-05-13",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "A whole-house interior photographed for the designer — a vaulted living room in black steel and white, and the bathrooms shot one at a time.",
+  "intro": [
+    "The main room is the argument: a vaulted ceiling, black steel windows on two sides, a stone fireplace and a lot of art. Photographed to keep the pictures readable rather than flattening them with fill.",
+    "The rest is a careful run through the bathrooms and the kitchen, plus the fittings that set the tone — star pendants in the stair hall, a green zellige shower, picture lights over the art."
+  ],
+  "images": [
+    {
+      "n": 37,
+      "name": "living-vaulted",
+      "alt": "Living room under a vaulted ceiling with black steel windows on two walls"
+    },
+    {
+      "n": 47,
+      "name": "living-stone-fireplace",
+      "alt": "Stone fireplace with a timber mantel and seating facing"
+    },
+    {
+      "n": 44,
+      "name": "kitchen-dark-island",
+      "alt": "Kitchen with a dark island, leather stools and white cabinetry"
+    },
+    {
+      "n": 45,
+      "name": "range-copper",
+      "alt": "Range with a copper pan against a full marble splashback"
+    },
+    {
+      "n": 1,
+      "name": "powder-mural",
+      "alt": "Powder room with a blue-green mural wallpaper and a dark vanity"
+    },
+    {
+      "n": 12,
+      "name": "shower-green-zellige",
+      "alt": "Shower in green zellige tile with brass fittings"
+    },
+    {
+      "n": 23,
+      "name": "primary-bath",
+      "alt": "Primary bath with a freestanding tub and twin oak vanities"
+    },
+    {
+      "n": 42,
+      "name": "kitchen-dining-wide",
+      "alt": "Kitchen and dining in one view with art along the wall"
+    },
+    {
+      "n": 62,
+      "name": "star-pendants",
+      "alt": "Star-shaped pendants hanging in the stair hall"
+    },
+    {
+      "n": 9,
+      "name": "oak-vanity-mirror",
+      "alt": "Oak vanity with a gilt mirror and a brass sconce"
+    }
+  ]
+}

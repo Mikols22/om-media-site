@@ -1,0 +1,79 @@
+{
+  "slug": "basement-cinema-build-warminster",
+  "crmProjectId": "cmnnbufzm02f73mnpqlghs3dq",
+  "title": "Basement Cinema Build — Total Pro Contracting",
+  "type": "Commercial",
+  "locality": "Warminster, PA",
+  "date": "2025-03-17",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Total Pro Contracting",
+    "role": "General Contractor"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Construction photography",
+    "Interior photography"
+  ],
+  "description": "A basement taken from bare framing to a finished cinema, photographed through the build — the crew at work, then the room they made.",
+  "intro": [
+    "Most construction photography is an afterthought: someone remembers at the end and shoots the finished room. This was documented as it went, which is why there is a frame of the joists before anything was closed up and a frame of the same space with tiered recliners in it.",
+    "The crew are in a good part of this on purpose. A contractor's best argument is not the room — anyone can photograph a finished room — it is the people who built it, working.",
+    "The marble floor went in over several days and is photographed as a sequence: cutting, setting, levelling. That is the part clients never see and the part that decides whether the job is any good."
+  ],
+  "images": [
+    {
+      "n": 9,
+      "name": "framing-before",
+      "alt": "The basement framed out and open, services exposed between the joists"
+    },
+    {
+      "n": 13,
+      "name": "crew-cutting",
+      "alt": "A carpenter cutting timber on the saw bench amid the framing"
+    },
+    {
+      "n": 21,
+      "name": "working-overhead",
+      "alt": "Working overhead between the floor joists"
+    },
+    {
+      "n": 28,
+      "name": "crew-framing",
+      "alt": "Two of the crew framing out a wall in the open basement"
+    },
+    {
+      "n": 34,
+      "name": "cinema-finished",
+      "alt": "The finished cinema with tiered recliners and lit cove detail"
+    },
+    {
+      "n": 53,
+      "name": "cinema-wide",
+      "alt": "The cinema from the back of the room, screen wall ahead"
+    },
+    {
+      "n": 44,
+      "name": "concession-bar",
+      "alt": "The concession bar with a glazed fridge and timber counter"
+    },
+    {
+      "n": 71,
+      "name": "marble-bar-top",
+      "alt": "Marble bar top running behind the recliner seating"
+    },
+    {
+      "n": 65,
+      "name": "brass-sconce",
+      "alt": "A brass lantern sconce on the panelled wall"
+    },
+    {
+      "n": 104,
+      "name": "panelled-room",
+      "alt": "The finished panelled room with its marble floor laid"
+    }
+  ]
+}

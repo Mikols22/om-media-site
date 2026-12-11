@@ -3,11 +3,11 @@ import type { Project, ProjectImage } from "@/content/projects/types";
 
 const PREFIX = "Galleries/projects/flourtown-kitchen-total-pro";
 
-function image(file: string, alt: string): ProjectImage {
+function image(shoot: string, file: string, alt: string): ProjectImage {
   return {
-    src: getAssetUrl(`${PREFIX}/main/${file}`, `/images/projects/flourtown-kitchen-total-pro/main/${file}`),
+    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/flourtown-kitchen-total-pro/${shoot}/${file}`),
     alt,
-    shootId: "main",
+    shootId: shoot,
   };
 }
 
@@ -47,17 +47,17 @@ export const project: Project = {
   ],
 
   images: [
-    image("01-dining-to-garden.jpg", "Dining table under a brass linear chandelier with glazed doors to the garden"),
-    image("02-dining-wide.jpg", "The dining room from the far side, windows on two walls and the kitchen beyond"),
-    image("03-kitchen-range.jpg", "Dark stained kitchen cabinetry with a plaster hood over a stainless range"),
-    image("04-plaster-hood.jpg", "The plaster hood and brass sconce above the cooktop and stone splashback"),
-    image("05-hood-return.jpg", "The hood return against the stone counter with brass hardware on the drawers"),
-    image("06-brass-tap.jpg", "Brass bridge tap and pot filler over a honed stone counter"),
-    image("07-chandelier-detail.jpg", "Brass chandelier with white shades against a curved plaster arch"),
-    image("08-counter-detail.jpg", "Detail of the dark cabinetry meeting the stone counter beneath the hood"),
-    image("09-cabinet-doors.jpg", "Painted cabinet doors with slim pulls, photographed square to the face"),
-    image("10-ceiling-fitting.jpg", "Black and brass ceiling fitting photographed from directly below"),
-    image("11-sunroom.jpg", "Sunroom in white beadboard with sofas along two walls and glazing all round"),
-    image("12-sunroom-wide.jpg", "The sunroom from the far end, ceiling fan above and windows on three sides"),
+    image("main", "01-dining-to-garden.jpg", "Dining table under a brass linear chandelier with glazed doors to the garden"),
+    image("main", "02-dining-wide.jpg", "The dining room from the far side, windows on two walls and the kitchen beyond"),
+    image("main", "03-kitchen-range.jpg", "Dark stained kitchen cabinetry with a plaster hood over a stainless range"),
+    image("main", "04-plaster-hood.jpg", "The plaster hood and brass sconce above the cooktop and stone splashback"),
+    image("main", "05-hood-return.jpg", "The hood return against the stone counter with brass hardware on the drawers"),
+    image("main", "06-brass-tap.jpg", "Brass bridge tap and pot filler over a honed stone counter"),
+    image("main", "07-chandelier-detail.jpg", "Brass chandelier with white shades against a curved plaster arch"),
+    image("main", "08-counter-detail.jpg", "Detail of the dark cabinetry meeting the stone counter beneath the hood"),
+    image("main", "09-cabinet-doors.jpg", "Painted cabinet doors with slim pulls, photographed square to the face"),
+    image("main", "10-ceiling-fitting.jpg", "Black and brass ceiling fitting photographed from directly below"),
+    image("main", "11-sunroom.jpg", "Sunroom in white beadboard with sofas along two walls and glazing all round"),
+    image("main", "12-sunroom-wide.jpg", "The sunroom from the far end, ceiling fan above and windows on three sides"),
   ],
 };

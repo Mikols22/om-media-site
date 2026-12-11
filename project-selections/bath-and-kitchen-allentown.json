@@ -1,0 +1,78 @@
+{
+  "slug": "bath-and-kitchen-allentown",
+  "crmProjectId": "cmnnbtfic00tb3mnp362ty9ku",
+  "title": "Bath & Kitchen Renovation — Total Pro Contracting",
+  "type": "Commercial",
+  "locality": "Allentown, PA",
+  "date": "2026-01-14",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Total Pro Contracting",
+    "role": "General Contractor"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Construction photography",
+    "Interior photography"
+  ],
+  "description": "A marble bathroom and kitchen in Allentown, photographed finished and mid-build — including the crew cutting trim outside in the snow.",
+  "intro": [
+    "The finished rooms are a marble bathroom with a freestanding tub and matte black fittings, and a kitchen with a plaster hood over dark cabinetry.",
+    "The other half is the job itself: walls stripped back, trim being fitted, and two of the crew cutting on sawhorses in the car park in February. Contractors work in that weather and almost never have a photograph of it."
+  ],
+  "images": [
+    {
+      "n": 8,
+      "name": "bath-finished",
+      "alt": "The finished bathroom with a freestanding tub against marble"
+    },
+    {
+      "n": 5,
+      "name": "tub-and-shower",
+      "alt": "The tub beside the walk-in shower in full marble"
+    },
+    {
+      "n": 6,
+      "name": "double-vanity",
+      "alt": "Double vanity with black framed mirrors and matte black taps"
+    },
+    {
+      "n": 9,
+      "name": "marble-shower",
+      "alt": "Marble shower with matte black fittings and a recessed niche"
+    },
+    {
+      "n": 14,
+      "name": "kitchen-hood",
+      "alt": "Kitchen with a plaster hood over dark stained cabinetry"
+    },
+    {
+      "n": 15,
+      "name": "kitchen-range-wall",
+      "alt": "The kitchen range wall with cabinetry either side"
+    },
+    {
+      "n": 19,
+      "name": "stripped-room",
+      "alt": "A room stripped back to bare walls mid-renovation"
+    },
+    {
+      "n": 22,
+      "name": "crew-working",
+      "alt": "Two of the crew working in the half-finished rooms"
+    },
+    {
+      "n": 29,
+      "name": "cutting-in-snow",
+      "alt": "Cutting trim on sawhorses outside in the snow"
+    },
+    {
+      "n": 27,
+      "name": "before-room",
+      "alt": "The room before: old carpet, vertical blinds and bare walls"
+    }
+  ]
+}

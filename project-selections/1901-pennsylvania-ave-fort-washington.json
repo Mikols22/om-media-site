@@ -1,0 +1,80 @@
+{
+  "slug": "1901-pennsylvania-ave-fort-washington",
+  "crmProjectId": "cmnnbw6wv04xn3mnp9ug8gtq8",
+  "title": "1901 Pennsylvania Ave, Fort Washington",
+  "address": "1901 Pennsylvania Ave, Fort Washington, PA",
+  "type": "Real Estate",
+  "locality": "Fort Washington, PA",
+  "date": "2023-06-05",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Susan Asher",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Twilight photography"
+  ],
+  "description": "A stone manor in Fort Washington — twilight exteriors, a spiral stair shot from above, and a library with a door hidden in the bookcase.",
+  "intro": [
+    "Fieldstone and white trim under a slate roof, with a portico and a Japanese maple at the door. We shot the exteriors twice, once at dusk and once in full summer, because the stone reads as two different buildings depending on the light.",
+    "The stair is the thing. It winds the full height of the house and the only way to photograph it honestly is from directly above, looking down the well — a frame that takes a while to set up and about a second to understand."
+  ],
+  "images": [
+    {
+      "n": 1,
+      "name": "twilight-front",
+      "alt": "The stone front at dusk with the windows lit and the drive curving past"
+    },
+    {
+      "n": 2,
+      "name": "twilight-rear",
+      "alt": "The rear elevation at twilight, the house glowing against a violet sky"
+    },
+    {
+      "n": 63,
+      "name": "entrance-portico",
+      "alt": "The stone entrance portico with a Japanese maple and clipped box either side"
+    },
+    {
+      "n": 3,
+      "name": "kitchen-beams",
+      "alt": "Kitchen with a reclaimed timber beam, soapstone counters and a white island"
+    },
+    {
+      "n": 19,
+      "name": "great-room-stair",
+      "alt": "Great room with a fireplace and the curved stair rising behind the seating"
+    },
+    {
+      "n": 45,
+      "name": "spiral-stair",
+      "alt": "Looking straight down the spiral stair well to the hall floor far below"
+    },
+    {
+      "n": 41,
+      "name": "library-hidden-door",
+      "alt": "Panelled library with a bookcase standing open as a concealed door"
+    },
+    {
+      "n": 50,
+      "name": "roll-top-bath",
+      "alt": "Silver roll-top bath below a shuttered window in a blue-walled bathroom"
+    },
+    {
+      "n": 16,
+      "name": "primary-bedroom",
+      "alt": "Primary bedroom in soft rose with a four-poster and curtains to the floor"
+    },
+    {
+      "n": 52,
+      "name": "bath-tap-detail",
+      "alt": "Detail of the chrome telephone tap and handshower on the roll-top bath"
+    }
+  ]
+}
