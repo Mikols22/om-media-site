@@ -6,6 +6,19 @@
 // reaches the page's RSC payload even if it is never rendered.
 // Source of truth: "OM Media Social Media Packages & Rate Card (2027)".
 // Keep the figures here in step with that document.
+//
+// ON-SITE HOURS ARE NOT SOLD, AND ARE NOT DATA HERE.
+// Oscar's call: the deliverable count is the commitment; the hours are ours
+// to manage, and exist so scheduling knows the travel buffer around a shoot.
+//
+//   Presence   2 hours      Authority   4 hours
+//   Growth     3 hours      Signature   4 hours x 2 visits
+//
+// That lives in this comment rather than in a field on SocialPackage for the
+// same reason prices do not go in this file at all: a field reaches the
+// page's RSC payload even when nothing renders it, whereas comments are
+// stripped at build. Publishing an hour count also turns it into a promise a
+// client can hold a stopwatch to, which is precisely what it must not be.
 
 export type SocialPackage = {
   name: string;
@@ -22,9 +35,8 @@ export const socialPackages: SocialPackage[] = [
     positioning:
       "For businesses that need to show up consistently and look like the established local name.",
     includes: [
+      "8\u201310 finished posts a month \u2014 twice a week",
       "One content day a month",
-      "15–20 finished posts a month",
-      "Posting 3–4 days a week, including Stories",
       "Comment replies, with leads passed to your team same day",
       "Strategy call with Oscar at kickoff and every 6 months",
       "Monthly account manager check-ins",
@@ -35,33 +47,33 @@ export const socialPackages: SocialPackage[] = [
   {
     name: "Growth",
     positioning:
-      "For businesses ready to turn their content into a steady flow of paid leads.",
+      "For businesses whose feed is already working and who want more of it \u2014 more posts, more reach, and an on-camera presence people recognise.",
     featured: true,
     includes: [
       "Everything in Presence",
-      "Meta ads management — strategy, targeting and ad creative",
-      "Content shot with ads in mind, including scripted on-camera hooks",
-      "Lead forms connected to your CRM",
+      "12\u201314 finished posts a month \u2014 three times a week",
+      "Stories alongside posts",
+      "Scripted on-camera hooks, with coaching",
       "Strategy call with Oscar at kickoff and quarterly",
-      "Biweekly optimization and check-ins",
     ],
     value:
-      "One content day produces organic posts and ad creative from the same footage, so the ads look like your business rather than an agency's.",
+      "The jump most businesses feel. Posting three times a week is the point an audience starts expecting you rather than stumbling on you.",
   },
   {
     name: "Authority",
     positioning:
-      "For businesses that want to be the obvious choice in their market, building toward long-term growth or an eventual sale.",
+      "For businesses ready to turn their content into a steady flow of paid leads, with the proof to back it up.",
     includes: [
       "Everything in Growth",
-      "Two content days a month — 30+ posts",
-      "Posting 5 days a week",
+      "16\u201318 finished posts a month \u2014 four times a week",
+      "Meta ads management \u2014 strategy, targeting and ad creative",
+      "Lead forms connected to your CRM",
       "One client testimonial video a quarter",
       "Strategy call with Oscar at kickoff and every other month",
-      "Priority scheduling for content days",
+      "Biweekly optimization and check-ins",
     ],
     value:
-      "Client testimonials are the most persuasive content a service business can run. Paired with twice the content, they build trust before a prospect ever calls.",
+      "Your content day produces the organic posts and the ad creative from the same footage, so the ads look like your business rather than an agency\u2019s. Paired with client testimonials, they build trust before a prospect ever calls.",
   },
   {
     name: "Signature",
@@ -69,14 +81,15 @@ export const socialPackages: SocialPackage[] = [
       "For multi-location businesses, multiple brands, or companies that want OM Media as their full marketing department.",
     includes: [
       "Everything in Authority",
-      "Three or more content days a month — 45+ posts",
-      "Posting 5–7 days a week",
+      "20\u201324 finished posts a month \u2014 five times a week",
+      "A second content day each month",
       "Multiple ad campaigns by service, location or season",
       "A client testimonial video every other month",
       "Strategy call with Oscar at kickoff and monthly",
+      "Priority scheduling for content days",
     ],
     value:
-      "A full creative and marketing team — strategy, production, editing, posting and advertising — for less than one senior in-house marketing hire.",
+      "The second content day is about coverage, not volume: every location or brand gets a shoot of its own instead of splitting one. A full creative and marketing team for less than one senior in-house hire.",
   },
 ];
 
@@ -129,6 +142,11 @@ export const socialAddOns: { item: string; covers: string }[] = [
     item: "Onboarding and brand strategy",
     covers:
       "Account audit and profile cleanup, content pillars, brand voice, first content calendar, and connecting your accounts.",
+  },
+  {
+    item: "Meta ads management",
+    covers:
+      "Ads are part of Authority and Signature. On Presence or Growth they can be added on \u2014 strategy, targeting, ad creative and lead forms, run month to month.",
   },
   {
     item: "Meta ads setup",
