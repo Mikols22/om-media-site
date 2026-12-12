@@ -76,6 +76,14 @@ export type CreatorApplicationPayload = {
   portfolioLink: string;
   availability: string | null;
   serviceAreas: string[];
+  /**
+   * Which opening this is for, when it came from /careers/<slug>. Absent on
+   * creator applications, which is how the CRM tells the two apart — without
+   * it every application lands in one undifferentiated pile.
+   */
+  role?: string;
+  /** Free text from a role application: experience, spend managed, results. */
+  experience?: string;
 };
 
 // Sent to the CRM's POST /api/promo/claim — see docs/crm-promo-claim-spec.md.

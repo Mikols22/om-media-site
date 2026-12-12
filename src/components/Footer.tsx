@@ -19,6 +19,7 @@ const exploreLinks = [
 const getStartedLinks = [
   { href: "/book", label: "Book a Shoot" },
   { href: "/creators", label: "Become a Creator" },
+  { href: "/careers/meta-ads-specialist", label: "We're hiring: Meta Ads" },
 ];
 
 const socialLinks = [
