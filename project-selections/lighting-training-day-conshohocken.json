@@ -1,0 +1,91 @@
+{
+  "slug": "lighting-training-day-conshohocken",
+  "crmProjectId": "cmrnn0hwx0001ju0439c8agqd",
+  "title": "A Lighting & Shading Training Day",
+  "type": "Commercial",
+  "locality": "Conshohocken, PA",
+  "date": "2026-07-23",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "James Hathaway",
+    "role": "Client"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Brand photography",
+    "Product photography",
+    "Event photography"
+  ],
+  "description": "A product training day in Conshohocken — keypads, track heads and finishes photographed on the spec drawings, and the room they were taught in.",
+  "intro": [
+    "Two jobs in one day. The room has to be covered like an event, and the products have to be photographed like products, and the second is the half that gets dropped when a photographer is booked for the first.",
+    "The detail frames are the ones that keep earning. A keypad or a track head laid on the spec drawings is a photograph a manufacturer's rep can use in a deck, a spec sheet, a post and an email for years, and it is worth more than another wide of people at tables.",
+    "Finishes are shot against black and against the drawings both ways round. A brushed metal reads completely differently on white paper than on a dark ground, and a specifier choosing between them needs to see which is which.",
+    "The room frames are there to place it: a real audience, real notes, badges on. Training photographed as though nobody attended is the usual mistake."
+  ],
+  "images": [
+    {
+      "n": 147,
+      "name": "fixtures-on-black",
+      "alt": "Fixtures laid out on black"
+    },
+    {
+      "n": 39,
+      "name": "keypad-on-black",
+      "alt": "A keypad, close"
+    },
+    {
+      "n": 43,
+      "name": "arched-samples",
+      "alt": "Three finishes, side by side"
+    },
+    {
+      "n": 37,
+      "name": "drawings-and-fixture",
+      "alt": "A fixture on the spec drawings"
+    },
+    {
+      "n": 156,
+      "name": "fixture-array",
+      "alt": "The range, laid out"
+    },
+    {
+      "n": 9,
+      "name": "sample-tray",
+      "alt": "A sample tray of finishes"
+    },
+    {
+      "n": 11,
+      "name": "sample-boards",
+      "alt": "Sample boards"
+    },
+    {
+      "n": 61,
+      "name": "branded-tote",
+      "alt": "The day's tote and notebooks"
+    },
+    {
+      "n": 1,
+      "name": "the-presenter",
+      "alt": "The presenter at the screen"
+    },
+    {
+      "n": 96,
+      "name": "the-room",
+      "alt": "The training room"
+    },
+    {
+      "n": 107,
+      "name": "attendees",
+      "alt": "Attendees at the long table"
+    },
+    {
+      "n": 86,
+      "name": "in-the-hand",
+      "alt": "A dial, in the hand"
+    }
+  ]
+}

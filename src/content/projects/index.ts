@@ -80,6 +80,7 @@ import { project as p845SpringHillRdRiegelsville } from "@/content/projects/845-
 import { project as p8632ChapelRdNewHope } from "@/content/projects/8632-chapel-rd-new-hope";
 import { project as p909NewBrunswickAvePhillipsburg } from "@/content/projects/909-new-brunswick-ave-phillipsburg";
 import { project as aFramePipersville } from "@/content/projects/a-frame-pipersville";
+import { project as aHouseFromTeardownToTrimNewHope } from "@/content/projects/a-house-from-teardown-to-trim-new-hope";
 import { project as apartmentCommunityClifton } from "@/content/projects/apartment-community-clifton";
 import { project as apartmentRittenhouseSquare } from "@/content/projects/apartment-rittenhouse-square";
 import { project as baciRistoranteDoylestown } from "@/content/projects/baci-ristorante-doylestown";
@@ -103,6 +104,7 @@ import { project as houseDoylestownThisal } from "@/content/projects/house-doyle
 import { project as kitchenAndBathsDoylestownRidings } from "@/content/projects/kitchen-and-baths-doylestown-ridings";
 import { project as kitchenNewtownPrivet } from "@/content/projects/kitchen-newtown-privet";
 import { project as kitchenRenovationWarrington } from "@/content/projects/kitchen-renovation-warrington";
+import { project as lightingTrainingDayConshohocken } from "@/content/projects/lighting-training-day-conshohocken";
 import { project as millLoftWilmington } from "@/content/projects/mill-loft-wilmington";
 import { project as millworkPrinceton } from "@/content/projects/millwork-princeton";
 import { project as modernAgrarianHouseAmbler } from "@/content/projects/modern-agrarian-house-ambler";
@@ -216,6 +218,7 @@ export const projects: Project[] = [
   p8632ChapelRdNewHope,
   p909NewBrunswickAvePhillipsburg,
   aFramePipersville,
+  aHouseFromTeardownToTrimNewHope,
   apartmentCommunityClifton,
   apartmentRittenhouseSquare,
   baciRistoranteDoylestown,
@@ -239,6 +242,7 @@ export const projects: Project[] = [
   kitchenAndBathsDoylestownRidings,
   kitchenNewtownPrivet,
   kitchenRenovationWarrington,
+  lightingTrainingDayConshohocken,
   millLoftWilmington,
   millworkPrinceton,
   modernAgrarianHouseAmbler,

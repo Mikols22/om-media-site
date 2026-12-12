@@ -1,0 +1,102 @@
+{
+  "slug": "a-house-from-teardown-to-trim-new-hope",
+  "crmProjectId": "cmnnbum7o02on3mnpukfwgslv",
+  "title": "A House from Teardown to Trim",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "date": "2026-09-22",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "John Gemmi",
+    "role": "General Contractor",
+    "company": "Gemmi Construction Inc"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Construction photography",
+    "Aerial photography",
+    "Detail photography"
+  ],
+  "description": "A full build record in New Hope for Gemmi Construction — the old house coming down, the footings, the pour, the envelope, the stone, and the trim.",
+  "intro": [
+    "Most builders have photographs of finished houses and nothing of how they got there, which is the wrong way round: the finished house looks like every other finished house, and the sequence is the part only that builder can show.",
+    "This covers one address from the excavator taking the old structure down to a screw going into trim. Demolition, footings, the pump boom, the pour, spray foam, stone, carpentry.",
+    "The tool frames are deliberate. A chop saw throwing sparks and a drill driving into timber are what the work actually looks like, and a trade client can use those far more often than another elevation.",
+    "The last frame is the stone elevation finished. It means something here because you have watched the hole it came out of."
+  ],
+  "images": [
+    {
+      "n": 4,
+      "name": "demolition",
+      "alt": "The excavator taking the old house"
+    },
+    {
+      "n": 7,
+      "name": "cleared-site",
+      "alt": "The site, cleared"
+    },
+    {
+      "n": 13,
+      "name": "footings",
+      "alt": "Footings"
+    },
+    {
+      "n": 19,
+      "name": "pump-boom",
+      "alt": "The pump boom over the site"
+    },
+    {
+      "n": 21,
+      "name": "the-pour",
+      "alt": "The pour"
+    },
+    {
+      "n": 34,
+      "name": "spray-foam",
+      "alt": "Spray foam going on"
+    },
+    {
+      "n": 43,
+      "name": "hand-on-foam",
+      "alt": "A hand on the cured foam"
+    },
+    {
+      "n": 66,
+      "name": "mason-on-scaffold",
+      "alt": "The mason on the scaffold"
+    },
+    {
+      "n": 61,
+      "name": "level-on-stone",
+      "alt": "Setting a level on the stone"
+    },
+    {
+      "n": 75,
+      "name": "chop-saw",
+      "alt": "The chop saw"
+    },
+    {
+      "n": 87,
+      "name": "driving-a-screw",
+      "alt": "Driving a screw"
+    },
+    {
+      "n": 83,
+      "name": "the-screw-tray",
+      "alt": "The screw tray"
+    },
+    {
+      "n": 95,
+      "name": "reading-the-plans",
+      "alt": "Reading the plans"
+    },
+    {
+      "n": 57,
+      "name": "finished-elevation",
+      "alt": "The finished stone elevation"
+    }
+  ]
+}
