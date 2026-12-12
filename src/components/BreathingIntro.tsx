@@ -90,7 +90,13 @@ export default function BreathingIntro() {
   const breathTiming = {
     duration: INHALE + HOLD + EXHALE,
     times: [0, INHALE / (INHALE + HOLD + EXHALE), (INHALE + HOLD) / (INHALE + HOLD + EXHALE), 1],
-    ease: [easeBreath, "linear", easeBreath] as never,
+    // One easing for the whole cycle, not one per segment. A per-segment list
+    // that mixes a bezier with "linear" makes framer-motion emit non-monotonic
+    // WAAPI offsets, and the browser throws on it — which, because this
+    // component is mounted in the root layout, took down every page on the
+    // site. The hold does not need its own easing: the scale and opacity
+    // values simply repeat across it, so nothing moves there regardless.
+    ease: easeBreath,
   };
 
   return (
