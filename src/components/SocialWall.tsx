@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { useRef } from "react";
+import { useCallback, useRef, useState } from "react";
 import {
   motion,
   useScroll,
@@ -10,6 +10,7 @@ import {
   useTransform,
   type MotionValue,
 } from "framer-motion";
+import ReelLightbox from "@/components/ReelLightbox";
 import { reelPoster, wallReels, type Reel } from "@/content/reels";
 import { useIsTouchDevice } from "@/lib/useIsTouchDevice";
 import { usePrefersReducedMotion } from "@/lib/usePrefersReducedMotion";
@@ -56,13 +57,21 @@ import { usePrefersReducedMotion } from "@/lib/usePrefersReducedMotion";
  * BuildSequence for the same finding), and it keeps the drift continuous
  * between discrete wheel deltas.
  *
- * THE WALL IS DECORATIVE, AND SAYS SO
+ * CLICKING A CARD PLAYS IT
  *
- * Thirty-two cards all pointing at one page is thirty-two identical links and
- * a screen reader reading the same captions four times. An earlier draft also
- * had focusable links inside an aria-hidden container, which is an
- * accessibility fault outright. The wall is imagery; the copy beneath it
- * carries the words, the client names and the single link that matters.
+ * These are video thumbnails, and a dead click on a video thumbnail is worse
+ * than no affordance at all. The two obvious ways to honour the click are
+ * both bad: linking all sixteen to the social page is sixteen identical links
+ * and a visitor hunting for the reel they just clicked, and playing in place
+ * means watching a video slide sideways. So it opens over the page instead
+ * (ReelLightbox) and the wall keeps its single link in the copy beneath.
+ *
+ * Each reel appears twice per row — the loop needs the second set to be
+ * seamless. Only the first set is in the tab order; the clones are marked
+ * aria-hidden with tabIndex -1, so a mouse can click any card but a keyboard
+ * walks the sixteen reels once rather than thirty-two times. A clone is a
+ * div, not a button: focusable elements inside aria-hidden is an
+ * accessibility fault, and it is the one this section shipped with first.
  *
  * TOUCH AND REDUCED MOTION
  *
@@ -88,20 +97,34 @@ const CLIENTS =
   "Running feeds for Lauren Grosso Designs, Bare Root Designs, Color & Crown, Gemmi Construction, Addison Wolfe and Lakeside Custom Homes.";
 
 const TILE =
-  "relative block aspect-[9/16] w-[46vw] shrink-0 overflow-hidden rounded-sm bg-neutral-950 sm:w-[30vw] lg:w-[15vw] lg:min-w-[190px]";
+  "group relative block aspect-[9/16] w-[46vw] shrink-0 cursor-pointer overflow-hidden rounded-sm bg-neutral-950 text-left sm:w-[30vw] lg:w-[15vw] lg:min-w-[190px]";
 
-function ReelTile({ reel, priority = false }: { reel: Reel; priority?: boolean }) {
-  return (
-    <div className={TILE}>
+function ReelTile({
+  reel,
+  onOpen,
+  priority = false,
+  clone = false,
+}: {
+  reel: Reel;
+  onOpen: (reel: Reel) => void;
+  priority?: boolean;
+  /** A duplicate drawn only to make the loop seamless. */
+  clone?: boolean;
+}) {
+  const inner = (
+    <>
       <Image
         src={reelPoster(reel)}
         alt=""
         fill
         priority={priority}
         sizes="(max-width: 640px) 46vw, (max-width: 1024px) 30vw, 15vw"
-        className="object-cover"
+        className="object-cover transition-transform duration-700 group-hover:scale-[1.04]"
       />
       <span className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
+      <span className="absolute left-1/2 top-1/2 flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-white/60 bg-black/25 backdrop-blur-sm transition-transform duration-300 group-hover:scale-110">
+        <span className="ml-[3px] block h-0 w-0 border-y-[7px] border-l-[11px] border-y-transparent border-l-white" />
+      </span>
       <span className="absolute inset-x-0 bottom-0 p-3">
         <span className="block text-[13px] font-medium leading-snug text-white">
           {reel.caption}
@@ -112,23 +135,40 @@ function ReelTile({ reel, priority = false }: { reel: Reel; priority?: boolean }
           </span>
         )}
       </span>
-    </div>
+    </>
+  );
+
+  if (clone) {
+    return (
+      <div aria-hidden tabIndex={-1} onClick={() => onOpen(reel)} className={TILE}>
+        {inner}
+      </div>
+    );
+  }
+
+  return (
+    <button type="button" onClick={() => onOpen(reel)} className={TILE}>
+      <span className="sr-only">{`Play reel: ${reel.title}`}</span>
+      {inner}
+    </button>
   );
 }
 
 function DriftRow({
   reels,
   x,
+  onOpen,
   priority = false,
 }: {
   reels: Reel[];
   x: MotionValue<string>;
+  onOpen: (reel: Reel) => void;
   priority?: boolean;
 }) {
   const cards = Array.from({ length: COPIES }, () => reels).flat();
 
   return (
-    <div className="overflow-hidden" aria-hidden>
+    <div className="overflow-hidden">
       <motion.div
         style={{ x, willChange: "transform" }}
         className="flex w-max gap-3 lg:gap-4"
@@ -137,7 +177,9 @@ function DriftRow({
           <ReelTile
             key={`${reel.id}-${i}`}
             reel={reel}
+            onOpen={onOpen}
             priority={priority && i < 3}
+            clone={i >= reels.length}
           />
         ))}
       </motion.div>
@@ -181,11 +223,16 @@ function Shell({ children }: { children: React.ReactNode }) {
   );
 }
 
-function StaticWall({ swipeable }: { swipeable: boolean }) {
+function StaticWall({
+  swipeable,
+  onOpen,
+}: {
+  swipeable: boolean;
+  onOpen: (reel: Reel) => void;
+}) {
   return (
     <Shell>
       <div
-        aria-hidden
         className={
           swipeable
             ? "flex snap-x snap-mandatory gap-3 overflow-x-auto px-6 pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
@@ -194,7 +241,7 @@ function StaticWall({ swipeable }: { swipeable: boolean }) {
       >
         {wallReels.map((reel, i) => (
           <div key={reel.id} className={swipeable ? "snap-center" : undefined}>
-            <ReelTile reel={reel} priority={i < 2} />
+            <ReelTile reel={reel} onOpen={onOpen} priority={i < 2} />
           </div>
         ))}
       </div>
@@ -206,7 +253,7 @@ function StaticWall({ swipeable }: { swipeable: boolean }) {
   );
 }
 
-function DriftingWall() {
+function DriftingWall({ onOpen }: { onOpen: (reel: Reel) => void }) {
   const containerRef = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
     target: containerRef,
@@ -227,8 +274,8 @@ function DriftingWall() {
   return (
     <Shell>
       <div ref={containerRef} className="flex flex-col gap-3 lg:gap-4">
-        <DriftRow reels={topRow} x={leftward} priority />
-        <DriftRow reels={bottomRow} x={rightward} />
+        <DriftRow reels={topRow} x={leftward} onOpen={onOpen} priority />
+        <DriftRow reels={bottomRow} x={rightward} onOpen={onOpen} />
       </div>
 
       <div className="mt-16 lg:mt-20">
@@ -241,8 +288,26 @@ function DriftingWall() {
 export default function SocialWall() {
   const isTouchDevice = useIsTouchDevice();
   const prefersReducedMotion = usePrefersReducedMotion();
+  // Which reel is playing. This is the only React state in the section, and
+  // it changes on a click rather than on a scroll frame, so the drift is
+  // untouched by it.
+  const [playing, setPlaying] = useState<Reel | null>(null);
 
-  if (prefersReducedMotion) return <StaticWall swipeable={false} />;
-  if (isTouchDevice) return <StaticWall swipeable />;
-  return <DriftingWall />;
+  const onOpen = useCallback((reel: Reel) => setPlaying(reel), []);
+  const onClose = useCallback(() => setPlaying(null), []);
+
+  const wall = prefersReducedMotion ? (
+    <StaticWall swipeable={false} onOpen={onOpen} />
+  ) : isTouchDevice ? (
+    <StaticWall swipeable onOpen={onOpen} />
+  ) : (
+    <DriftingWall onOpen={onOpen} />
+  );
+
+  return (
+    <>
+      {wall}
+      <ReelLightbox reel={playing} onClose={onClose} />
+    </>
+  );
 }
