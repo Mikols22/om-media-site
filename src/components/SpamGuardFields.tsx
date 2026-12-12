@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import { HONEYPOT_FIELD, RENDERED_AT_FIELD } from "@/lib/spamGuardFields";
 
 /**
@@ -31,14 +31,26 @@ export function SpamGuardFields({ honeypotRef }: { honeypotRef: React.RefObject<
 /** Pairs with SpamGuardFields: gives the ref and the payload fields to send. */
 export function useSpamGuard() {
   const honeypotRef = useRef<HTMLInputElement | null>(null);
-  // Captured once at mount — this is the "when was the form rendered" clock.
-  const renderedAt = useRef(Date.now());
+  // Captured once, on the first render — this is the "when was the form
+  // rendered" clock that the server's minimum-age check reads.
+  //
+  // A lazy useState initializer rather than useRef(Date.now()). The ref
+  // version re-evaluated Date.now() on every render and threw the result
+  // away each time, which react-hooks/purity flags as calling an impure
+  // function during render. The value it kept was right, so this was never
+  // a live bug — but next build does not run ESLint, so it sat here unseen.
+  //
+  // An effect would be wrong here, not just different: guardFields() can run
+  // before an effect has fired, and a zero timestamp reads to the server as
+  // a form rendered in 1970 — past the 24-hour ceiling, so a real
+  // submission would be discarded as spam.
+  const [renderedAt] = useState(() => Date.now());
 
   return {
     honeypotRef,
     guardFields: () => ({
       [HONEYPOT_FIELD]: honeypotRef.current?.value ?? "",
-      [RENDERED_AT_FIELD]: renderedAt.current,
+      [RENDERED_AT_FIELD]: renderedAt,
     }),
   };
 }
