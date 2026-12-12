@@ -159,15 +159,56 @@ export default function ZavetaCaseStudy() {
                 ))}
               </div>
             ) : (
-              <Todo needs="Two to four measured figures, each with the window it covers: followers then vs now with both dates, reach or views against the same period before, and — the one that actually sells this — leads or enquiries that came from social. Instagram Insights screenshots are fine." />
+              <Todo needs="Two to four measured figures, each with the window it covers." />
+            )}
+
+            {zaveta.audience && (
+              <p className="mt-12 max-w-2xl leading-relaxed text-white/60">
+                {zaveta.audience}
+              </p>
             )}
           </Section>
+
+          {zaveta.topPosts && (
+            <Section title="The posts that carried it">
+              <table className="w-full text-left">
+                <thead>
+                  <tr className="border-b border-white/10">
+                    <th className="pb-3 text-[11px] font-normal uppercase tracking-[0.18em] text-white/35">
+                      Post
+                    </th>
+                    <th className="pb-3 text-right text-[11px] font-normal uppercase tracking-[0.18em] text-white/35">
+                      Views
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {zaveta.topPosts.map((post) => (
+                    <tr key={post.title} className="border-b border-white/5">
+                      <td className="py-4 pr-4 align-top text-white/75">
+                        {post.title}
+                        <span className="mt-1 block text-sm text-white/35">
+                          {post.date}
+                        </span>
+                      </td>
+                      <td className="py-4 text-right align-top font-display text-xl text-white">
+                        {post.views}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+              <p className="mt-6 text-sm text-white/40">
+                Video of real builds, every time.
+              </p>
+            </Section>
+          )}
 
           <Section title="The work">
             {zaveta.posts ? (
               <p className="text-white/70">{zaveta.posts.join(", ")}</p>
             ) : (
-              <Todo needs="Three to six example posts or reels — YouTube Short IDs, Instagram permalinks, or the files. None of the 45 Shorts on the OM Media channel are Zaveta's, so these have to come from you." />
+              <Todo needs="Links to three to six of these posts — Instagram permalinks, YouTube Short IDs, or the files. The table above names them and proves they performed, but a reader cannot watch a row in a table." />
             )}
           </Section>
 
