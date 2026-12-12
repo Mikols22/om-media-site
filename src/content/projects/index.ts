@@ -94,6 +94,7 @@ import { project as cabinetryNewHopeGlenEagles } from "@/content/projects/cabine
 import { project as communityBrandShootDoylestown } from "@/content/projects/community-brand-shoot-doylestown";
 import { project as corporateHeadshotsCranford } from "@/content/projects/corporate-headshots-cranford";
 import { project as darkKitchenNewHopeRiverRd } from "@/content/projects/dark-kitchen-new-hope-river-rd";
+import { project as fairmountCountryClub } from "@/content/projects/fairmount-country-club";
 import { project as flourtownKitchenTotalPro } from "@/content/projects/flourtown-kitchen-total-pro";
 import { project as gemmiDeckAndPorchYardley } from "@/content/projects/gemmi-deck-and-porch-yardley";
 import { project as holidayShowroomSusanTaylor } from "@/content/projects/holiday-showroom-susan-taylor";
@@ -221,6 +222,7 @@ export const projects: Project[] = [
   communityBrandShootDoylestown,
   corporateHeadshotsCranford,
   darkKitchenNewHopeRiverRd,
+  fairmountCountryClub,
   flourtownKitchenTotalPro,
   gemmiDeckAndPorchYardley,
   holidayShowroomSusanTaylor,

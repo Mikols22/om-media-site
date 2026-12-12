@@ -1,0 +1,101 @@
+{
+  "slug": "fairmount-country-club",
+  "crmProjectId": "cmnxnr7fy0001jo04gfv07vsh",
+  "title": "Fairmount Country Club",
+  "type": "Commercial",
+  "locality": "Chatham Township, NJ",
+  "date": "2026-04-20",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Fairmount Country Club",
+    "role": "Client"
+  },
+  "industries": [
+    "golf-courses"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Hospitality photography"
+  ],
+  "description": "Fairmount Country Club in Chatham Township — the clubhouse at sunset and dusk, the renovated dining rooms and bar, and the terrace above the course.",
+  "intro": [
+    "A club is three businesses sharing a building: the course, the dining rooms and the events calendar. Each one sells to a different person, so each one needed its own frames rather than a single walk-through.",
+    "The exteriors are shot at the two ends of the day. A clubhouse in flat midday light is a large beige building; at sunset and again at dusk, with the interior lights carrying, it is the thing members are proud of.",
+    "Inside, the renovation is blue and oak throughout, and the details are where it reads: brass taps at the bar, the glazed wine display, the crest on the timber wall, the blue carpet running the length of the corridor.",
+    "The terrace is the frame that books weddings. It is photographed in the afternoon with the course open behind it and the tables already laid."
+  ],
+  "images": [
+    {
+      "n": 6,
+      "name": "clubhouse-sunset",
+      "alt": "The clubhouse at sunset above the course"
+    },
+    {
+      "n": 14,
+      "name": "clubhouse-dusk",
+      "alt": "The clubhouse lit at dusk, seen across the green"
+    },
+    {
+      "n": 1,
+      "name": "green-bunkers",
+      "alt": "A green and its bunkers"
+    },
+    {
+      "n": 7,
+      "name": "green-sunset",
+      "alt": "The same green at sunset"
+    },
+    {
+      "n": 30,
+      "name": "blue-dining",
+      "alt": "The blue dining room under its timber ceiling"
+    },
+    {
+      "n": 26,
+      "name": "dining-window-wall",
+      "alt": "The dining room along the window wall"
+    },
+    {
+      "n": 46,
+      "name": "brass-taps",
+      "alt": "Brass beer taps at the bar"
+    },
+    {
+      "n": 51,
+      "name": "back-bar",
+      "alt": "The back bar and its bottles"
+    },
+    {
+      "n": 60,
+      "name": "wine-display",
+      "alt": "The glazed wine display"
+    },
+    {
+      "n": 33,
+      "name": "corridor",
+      "alt": "The corridor on its blue carpet"
+    },
+    {
+      "n": 21,
+      "name": "lounge-fireplace",
+      "alt": "The lounge with the fireplace"
+    },
+    {
+      "n": 83,
+      "name": "terrace-course",
+      "alt": "The terrace overlooking the course"
+    },
+    {
+      "n": 85,
+      "name": "terrace-tables",
+      "alt": "The covered terrace set with tables"
+    },
+    {
+      "n": 50,
+      "name": "club-crest",
+      "alt": "The club crest on the timber wall"
+    }
+  ]
+}
