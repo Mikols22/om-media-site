@@ -102,6 +102,11 @@ export default function ZavetaCaseStudy() {
             <p className="mt-4 text-sm lowercase tracking-[0.12em] text-white/50">
               {zaveta.theirLine}
             </p>
+            {zaveta.since && (
+              <p className="mt-6 text-[11px] uppercase tracking-[0.28em] text-white/40">
+                Social media management since {zaveta.since}
+              </p>
+            )}
           </div>
         </div>
       )}
@@ -127,22 +132,28 @@ export default function ZavetaCaseStudy() {
                 ))}
               </div>
             ) : (
-              <Todo needs="What their social looked like when they came to us — follower count at the start, how often they were posting, and who was doing it. A date for that starting point." />
+              <Todo needs="What their social looked like at the start of 2024, when OM Media took over — follower count and how often they were posting. Needed because every figure on this page is measured against that period, and without it the growth has no floor." />
             )}
           </Section>
 
-          <Section title="What we do each month">
-            {zaveta.deliverables ? (
-              <ul className="space-y-4">
-                {zaveta.deliverables.map((item) => (
-                  <li key={item} className="flex gap-4 text-white/70">
-                    <span aria-hidden className="mt-3 h-px w-5 shrink-0 bg-white/30" />
-                    <span className="leading-relaxed">{item}</span>
-                  </li>
-                ))}
-              </ul>
-            ) : (
-              <Todo needs="The actual deliverables on Zaveta's package — content days a month, posts a month, posting cadence, whether ads are running, and who on the team is on the account." />
+          <Section title="What we published">
+            <div className="flex flex-wrap gap-x-16 gap-y-8">
+              {zaveta.published.items.map((item) => (
+                <div key={item.kind}>
+                  <p className="font-display text-4xl leading-none tracking-[-0.02em] text-white">
+                    {item.count}
+                  </p>
+                  <p className="mt-3 text-white/70">{item.kind}</p>
+                </div>
+              ))}
+            </div>
+            <p className="mt-8 max-w-2xl text-sm leading-relaxed text-white/40">
+              {zaveta.published.note}
+            </p>
+            {!zaveta.deliverables && (
+              <div className="mt-8">
+                <Todo needs="Confirm the monthly deliverables actually running — content days, posts a month, cadence, who is on the account. The counts above are what the platform recorded as published, which is a different claim from what the package promises." />
+              </div>
             )}
           </Section>
 

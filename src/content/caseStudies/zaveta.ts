@@ -37,7 +37,7 @@ export const zaveta = {
   intro: [
     "Zaveta Custom Homes has been building for more than forty years, out of a shop in Doylestown — the same town we work from.",
     "Kitchens, gathering spaces, baths, outdoor living, and a millwork operation that takes on historic reproductions and furniture commissions. Their own line for it is “Committed to the craft.”",
-    "OM Media runs their social media.",
+    "OM Media has run their social media since 2024.",
   ],
 
   /** Their positioning line, quoted from their site. */
@@ -57,26 +57,39 @@ export const zaveta = {
    */
   before: null as string[] | null,
 
+  /** When OM Media took the account on. Oscar, directly. */
+  since: "2024",
+
   /**
-   * Outstanding, deliberately. The deck does carry a list — 8 to 16 posts and
-   * 1 to 3 reels a month, a monthly job-site video day, collab posts, inquiry
-   * tracking, a quarterly report — but it sits on the 2027 INVESTMENT slide.
-   * That is a proposal, not a record of what ran in 2026. Publishing a
-   * proposed scope as delivered work is the fiction this page exists to
-   * avoid. Confirm what has actually been running and it goes straight in.
+   * What was actually published, from the Facebook export's own counts —
+   * not the deck's list of deliverables.
+   *
+   * The deck does carry one (8 to 16 posts and 1 to 3 reels a month, a
+   * monthly job-site video day, collab posts, a quarterly report), but it
+   * sits on the 2027 INVESTMENT slide, which makes it a proposal. Printing
+   * a proposed scope as delivered work is the fiction this page exists to
+   * avoid.
+   *
+   * These numbers have the opposite problem to a proposal: they are what
+   * the platform counted. 203 pieces on Facebook across the window, against
+   * a prior period 286.8% smaller.
+   *
+   * Facebook only — the export was per-platform, and Instagram's equivalent
+   * breakdown has not been pulled. Said so on the page rather than implying
+   * it covers both.
    */
+  published: {
+    note: "Published to Facebook, Nov 2023 – Dec 2026. Up 286.8% on the period before.",
+    items: [
+      { kind: "Photos", count: "148" },
+      { kind: "Reels", count: "44" },
+      { kind: "Stories", count: "11" },
+    ],
+  },
+
+  /** The 2027 proposal's deliverables are NOT this. See `published` above. */
   deliverables: null as string[] | null,
 
-  /** Start date of the engagement, e.g. "March 2026". */
-  since: null as string | null,
-
-  /**
-   * Oscar's own measured figures, from the "2026 at a glance" slide.
-   *
-   * Four, not twelve. The zero is the one doing the work: a reader sees
-   * 410,000 views and immediately wonders what it cost in ad spend, and the
-   * next figure answers them before they ask.
-   */
   /**
    * Meta Business Suite exports, Nov 14 2023 – Dec 11 2026. OM Media took
    * the account on in 2024, so the window opens on a pre-takeover baseline —
@@ -208,9 +221,14 @@ export const zaveta = {
 /** What is still missing, for the banner and for Oscar. */
 export function missingFromZaveta(): string[] {
   const gaps: string[] = [];
-  if (!zaveta.before) gaps.push("The situation before OM Media started");
-  if (!zaveta.deliverables) gaps.push("The monthly deliverables on their package");
-  if (!zaveta.since) gaps.push("When the engagement started");
+  if (!zaveta.before)
+    gaps.push(
+      "The situation before 2024 — follower count and posting frequency at the point OM Media took over",
+    );
+  if (!zaveta.deliverables)
+    gaps.push(
+      "Confirm the monthly deliverables actually running — the page shows what was published, not what the package promises",
+    );
   if (!zaveta.figures) gaps.push("Results — measured figures with their date ranges");
   gaps.push(
     "Reconcile — the 2027 deck claims 410K views for 2026, but the export shows 301.4K for 2023–2026. The deck slide needs correcting before it is shown again.",
