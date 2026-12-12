@@ -108,6 +108,7 @@ import { project as millLoftWilmington } from "@/content/projects/mill-loft-wilm
 import { project as millworkPrinceton } from "@/content/projects/millwork-princeton";
 import { project as modernAgrarianHouseAmbler } from "@/content/projects/modern-agrarian-house-ambler";
 import { project as modernHouseDoylestownArchitecture } from "@/content/projects/modern-house-doylestown-architecture";
+import { project as mrBucksCounty } from "@/content/projects/mr-bucks-county";
 import { project as newBuildPrincetonZaveta } from "@/content/projects/new-build-princeton-zaveta";
 import { project as newBuildWashingtonCrossing } from "@/content/projects/new-build-washington-crossing";
 import { project as noneSuchFarmsBuckingham } from "@/content/projects/none-such-farms-buckingham";
@@ -240,6 +241,7 @@ export const projects: Project[] = [
   millworkPrinceton,
   modernAgrarianHouseAmbler,
   modernHouseDoylestownArchitecture,
+  mrBucksCounty,
   newBuildPrincetonZaveta,
   newBuildWashingtonCrossing,
   noneSuchFarmsBuckingham,

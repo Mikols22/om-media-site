@@ -1,0 +1,74 @@
+{
+  "slug": "mr-bucks-county",
+  "crmProjectId": "cmv8740wa0008jt06bscw5anh",
+  "title": "The Mr. Bucks County Competition",
+  "type": "Commercial",
+  "locality": "Bucks County, PA",
+  "date": "2026-10-15",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Rolf Schroeder GC",
+    "role": "Client"
+  },
+  "industries": [
+    "events"
+  ],
+  "services": [
+    "Event photography",
+    "Portrait photography"
+  ],
+  "description": "The Mr. Bucks County Competition — step-and-repeat portraits and the moment the sash goes on.",
+  "intro": [
+    "Event work on a sponsor backdrop is a portrait studio that has to run at the speed of a receiving line. One light, one mark, and a few seconds a person before the next one steps up.",
+    "The frames that matter are not the posed ones. They are the sash going on and the embrace a second later, which is the only part of the night nobody can repeat for the camera.",
+    "Everything else is coverage: portraits that the winner, the sponsors and the organisers can all use afterwards, which is what an event shoot is actually for."
+  ],
+  "images": [
+    {
+      "n": 3,
+      "name": "winner-portrait",
+      "alt": "The winner, crowned and sashed, on the backdrop"
+    },
+    {
+      "n": 5,
+      "name": "the-sashing",
+      "alt": "The sash going on"
+    },
+    {
+      "n": 1,
+      "name": "the-embrace",
+      "alt": "The embrace straight after"
+    },
+    {
+      "n": 2,
+      "name": "winner-full-length",
+      "alt": "The winner, full length"
+    },
+    {
+      "n": 4,
+      "name": "winner-backdrop",
+      "alt": "On the step-and-repeat"
+    },
+    {
+      "n": 16,
+      "name": "congratulations",
+      "alt": "Congratulations"
+    },
+    {
+      "n": 11,
+      "name": "with-a-supporter",
+      "alt": "With a supporter"
+    },
+    {
+      "n": 12,
+      "name": "group-backdrop",
+      "alt": "A group on the backdrop"
+    },
+    {
+      "n": 17,
+      "name": "later-in-the-evening",
+      "alt": "Later in the evening"
+    }
+  ]
+}

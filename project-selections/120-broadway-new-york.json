@@ -13,18 +13,21 @@
     "company": "Silverstein Properties"
   },
   "industries": [
-    "commercial"
+    "commercial",
+    "lifestyle"
   ],
   "services": [
     "Architectural photography",
-    "Interior photography"
+    "Interior photography",
+    "Lifestyle photography"
   ],
-  "description": "A tenant floor and roof terrace at 120 Broadway, photographed for Silverstein Properties — oak and glass inside, and lower Manhattan from the parapet.",
+  "description": "A tenant floor and roof terrace at 120 Broadway, photographed for Silverstein Properties — oak and glass inside, lower Manhattan from the parapet, and the terrace in use at golden hour.",
   "intro": [
     "Commercial space is leased on two things: what the floor can do, and what the windows look at. So the set splits in half and both halves are shot properly.",
     "Inside is oak, glass and black steel — conference rooms, an open floor planted down the middle, a pantry, a reception. Shot square-on and evenly lit, because a tenant broker is reading these for plan and finish, not for mood.",
     "The terrace is the other argument. It runs along the parapet with the Woolworth Building on one side and the harbour on the other, and it is photographed from late afternoon into dark — the hour it is actually used.",
-    "The night frames of One World Trade and the Oculus are there to place the building. A floor plan tells a tenant the square footage; these tell them the address."
+    "The night frames of One World Trade and the Oculus are there to place the building. A floor plan tells a tenant the square footage; these tell them the address.",
+    "The last frames are the terrace with people on it. An empty terrace proves the view exists; an occupied one proves it gets used, and that is the harder thing to sell."
   ],
   "images": [
     {
@@ -96,6 +99,31 @@
       "n": 92,
       "name": "terrace-sunset",
       "alt": "The terrace at sunset"
+    },
+    {
+      "n": 69,
+      "name": "terrace-golden-hour",
+      "alt": "The terrace at golden hour, in use"
+    },
+    {
+      "n": 73,
+      "name": "terrace-benches",
+      "alt": "On the benches along the parapet"
+    },
+    {
+      "n": 80,
+      "name": "conversation-skyline",
+      "alt": "Conversation against the skyline"
+    },
+    {
+      "n": 90,
+      "name": "under-the-trees",
+      "alt": "Under the trees on the terrace"
+    },
+    {
+      "n": 94,
+      "name": "sunset-silhouettes",
+      "alt": "Silhouettes as the sun goes down"
     }
   ]
 }

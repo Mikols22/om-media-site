@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "120-broadway-new-york",
   title: "120 Broadway",
   description:
-    "A tenant floor and roof terrace at 120 Broadway, photographed for Silverstein Properties — oak and glass inside, and lower Manhattan from the parapet.",
+    "A tenant floor and roof terrace at 120 Broadway, photographed for Silverstein Properties — oak and glass inside, lower Manhattan from the parapet, and the terrace in use at golden hour.",
   type: "Commercial",
 
   shoots: [
@@ -30,8 +30,8 @@ export const project: Project = {
 
   locality: "New York, NY",
 
-  industries: ["commercial"],
-  services: ["Architectural photography", "Interior photography"],
+  industries: ["commercial", "lifestyle"],
+  services: ["Architectural photography", "Interior photography", "Lifestyle photography"],
 
   credits: [
     {
@@ -46,6 +46,7 @@ export const project: Project = {
     "Inside is oak, glass and black steel — conference rooms, an open floor planted down the middle, a pantry, a reception. Shot square-on and evenly lit, because a tenant broker is reading these for plan and finish, not for mood.",
     "The terrace is the other argument. It runs along the parapet with the Woolworth Building on one side and the harbour on the other, and it is photographed from late afternoon into dark — the hour it is actually used.",
     "The night frames of One World Trade and the Oculus are there to place the building. A floor plan tells a tenant the square footage; these tell them the address.",
+    "The last frames are the terrace with people on it. An empty terrace proves the view exists; an occupied one proves it gets used, and that is the harder thing to sell.",
   ],
 
   images: [
@@ -63,5 +64,10 @@ export const project: Project = {
     image("main", "12-one-wtc-night.jpg", "One World Trade at night"),
     image("main", "13-oculus-night.jpg", "The Oculus after dark"),
     image("main", "14-terrace-sunset.jpg", "The terrace at sunset"),
+    image("main", "15-terrace-golden-hour.jpg", "The terrace at golden hour, in use"),
+    image("main", "16-terrace-benches.jpg", "On the benches along the parapet"),
+    image("main", "17-conversation-skyline.jpg", "Conversation against the skyline"),
+    image("main", "18-under-the-trees.jpg", "Under the trees on the terrace"),
+    image("main", "19-sunset-silhouettes.jpg", "Silhouettes as the sun goes down"),
   ],
 };
