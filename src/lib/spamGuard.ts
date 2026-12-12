@@ -19,8 +19,8 @@
 // it failed is free tuning information, and the submission is discarded either
 // way.
 
-export const HONEYPOT_FIELD = "companyWebsite";
-export const RENDERED_AT_FIELD = "renderedAt";
+import { HONEYPOT_FIELD, RENDERED_AT_FIELD } from "./spamGuardFields";
+export { HONEYPOT_FIELD, RENDERED_AT_FIELD };
 
 /** Below this, the submission was not typed by a person. */
 const MIN_ELAPSED_MS = 3_000;

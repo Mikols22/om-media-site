@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef } from "react";
-import { HONEYPOT_FIELD, RENDERED_AT_FIELD } from "@/lib/spamGuard";
+import { HONEYPOT_FIELD, RENDERED_AT_FIELD } from "@/lib/spamGuardFields";
 
 /**
  * Hidden fields the server-side spam guard reads. Render inside every public

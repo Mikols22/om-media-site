@@ -1,4 +1,4 @@
-import { checkSubmission, HONEYPOT_FIELD, RENDERED_AT_FIELD, withoutGuardFields } from "./spamGuard.ts";
+import { checkSubmission, HONEYPOT_FIELD, RENDERED_AT_FIELD, withoutGuardFields } from "../../src/lib/spamGuard";
 const req = (ip: string) => new Request("https://x/", { headers: { "x-forwarded-for": ip } });
 const ok = (n: string, c: boolean) => console.log(`  ${c ? "PASS" : "FAIL"}  ${n}`);
 let pass = true; const t = (n: string, c: boolean) => { if (!c) pass = false; ok(n, c); };
