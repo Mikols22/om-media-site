@@ -255,25 +255,62 @@ export default function ZavetaCaseStudy() {
           </Section>
         </div>
 
-        {/* The photography is real and already on the site: Zaveta's Princeton
-            build, shot by OM Media. It carries the page while the numbers are
-            still outstanding. */}
         <section className="mt-16 border-t border-white/10 pt-10">
-          <h2 className={LABEL}>A Zaveta build, photographed</h2>
-          <div className="mt-8 grid gap-4 sm:grid-cols-2">
-            {princeton.images.slice(1, 5).map((image) => (
-              <div key={image.src} className="relative aspect-[4/3] overflow-hidden">
-                <Image
-                  src={image.src}
-                  alt={image.alt}
-                  fill
-                  sizes="(max-width: 640px) 100vw, 45vw"
-                  className="object-cover"
+          <h2 className={LABEL}>The work</h2>
+
+          {/* Mixed spans on purpose: six frames of one house at one size
+              reads as a contact sheet, not a portfolio. */}
+          <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
+            {zaveta.gallery.map((slot) => {
+              const image = princeton.images[slot.index];
+              if (!image) return null;
+              const wide = slot.span === "wide";
+              return (
+                <div
+                  key={image.src}
+                  className={`relative overflow-hidden ${
+                    wide ? "aspect-[16/9] sm:col-span-2" : "aspect-[4/5]"
+                  }`}
+                >
+                  <Image
+                    src={image.src}
+                    alt={image.alt}
+                    fill
+                    sizes={
+                      wide
+                        ? "(max-width: 640px) 100vw, 672px"
+                        : "(max-width: 640px) 100vw, 330px"
+                    }
+                    className="object-cover"
+                  />
+                </div>
+              );
+            })}
+          </div>
+          <p className="mt-5 text-sm text-white/40">
+            {princeton.title} — one of Zaveta&rsquo;s builds, photographed by
+            OM Media.
+          </p>
+
+          <div className="mt-10">
+            {zaveta.video ? (
+              <div className="relative aspect-[9/16] max-w-sm overflow-hidden bg-neutral-950">
+                <iframe
+                  src={`https://www.youtube-nocookie.com/embed/${zaveta.video.youTubeId}?rel=0&playsinline=1`}
+                  title={zaveta.video.title}
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                  className="absolute inset-0 h-full w-full"
                 />
               </div>
-            ))}
+            ) : (
+              <Todo needs="A reel for the page. 3 Stonebridge Crossing is the obvious one — 59.8K views on Instagram, Zaveta's best post by a distance — but there is no file or permalink for it here. A YouTube Short ID is the easiest to wire." />
+            )}
           </div>
-          <p className="mt-5 text-sm text-white/40">{princeton.title}</p>
+
+          <div className="mt-10">
+            <Todo needs="More Zaveta shoots. Only the Princeton build is on the site, so this gallery is one house. The exports show others worth showing — Stonebridge Crossing, the pool project, the autumn aerial. Photographs from a different client would misrepresent whose work this is, so they are not an option here." />
+          </div>
         </section>
 
         <section className="mt-20 border-t border-white/10 pt-14">

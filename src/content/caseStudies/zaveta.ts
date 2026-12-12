@@ -163,6 +163,35 @@ export const zaveta = {
    *  OM Media channel are Zaveta's, so these have to come from Oscar. */
   posts: null as string[] | null,
 
+  /**
+   * The gallery. Built as a list so more shoots drop in as data rather than
+   * as layout work — but every entry has to be a ZAVETA build.
+   *
+   * Only one Zaveta shoot is on the site (Princeton), so that is all this
+   * holds. Mixing in another client's houses would read, to anyone looking
+   * at a Zaveta case study, as Zaveta's work. That is the same fabrication
+   * as a made-up number, just harder to catch.
+   *
+   * `span` drives the layout: "wide" takes the full width, "tall" a portrait
+   * half. Varying them is what stops six photographs of one house reading as
+   * a contact sheet.
+   */
+  gallery: [
+    { index: 1, span: "wide", project: "Princeton" },
+    { index: 3, span: "tall", project: "Princeton" },
+    { index: 5, span: "tall", project: "Princeton" },
+    { index: 2, span: "wide", project: "Princeton" },
+    { index: 7, span: "tall", project: "Princeton" },
+    { index: 9, span: "tall", project: "Princeton" },
+  ] as { index: number; span: "wide" | "tall"; project: string }[],
+
+  /**
+   * A reel for the page. Zaveta's best-performing post by a distance —
+   * 3 Stonebridge Crossing, 59.8K views on Instagram — and we have no file
+   * or permalink for it, so this stays null and the page says so.
+   */
+  video: null as { youTubeId: string; title: string } | null,
+
   /** Travis's actual words, or nothing at all. */
   quote: null as CaseStudyQuote | null,
 };
