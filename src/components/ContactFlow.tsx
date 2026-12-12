@@ -3,6 +3,7 @@
 import { AnimatePresence, motion } from "framer-motion";
 import Image from "next/image";
 import { useState } from "react";
+import { SpamGuardFields, useSpamGuard } from "@/components/SpamGuardFields";
 import {
   BUDGET_OPTIONS,
   LOCATION_OPTIONS,
@@ -232,6 +233,7 @@ export default function ContactFlow() {
   const [contactName, setContactName] = useState("");
   const [contactEmail, setContactEmail] = useState("");
   const [contactPhone, setContactPhone] = useState("");
+  const { honeypotRef, guardFields } = useSpamGuard();
 
   const goNext = () => setCurrentStep((step) => Math.min(step + 1, TOTAL_STEPS - 1));
   const goBack = () => setCurrentStep((step) => Math.max(step - 1, 0));
@@ -263,6 +265,7 @@ export default function ContactFlow() {
       ...(referralSource && { referralSource }),
       ...(referralSource === "referral" &&
         referralName.trim() && { referralName: referralName.trim() }),
+      ...guardFields(),
     };
 
     try {
@@ -346,6 +349,7 @@ export default function ContactFlow() {
       </div>
 
       <form onSubmit={handleSubmit}>
+        <SpamGuardFields honeypotRef={honeypotRef} />
         <AnimatePresence mode="wait">
           {currentStep === 0 && (
             <StepShell

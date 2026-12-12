@@ -3,6 +3,7 @@
 import { AnimatePresence, motion } from "framer-motion";
 import Image from "next/image";
 import { useRef, useState } from "react";
+import { SpamGuardFields, useSpamGuard } from "@/components/SpamGuardFields";
 import type { CreatorApplicationPayload } from "@/types/submissions";
 import { serviceAreaOptions } from "@/content/serviceAreas";
 import { markFormSubmitted } from "@/lib/visitorFlags";
@@ -108,6 +109,7 @@ export default function CreatorForm({
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const { honeypotRef, guardFields } = useSpamGuard();
 
   const updateField = (field: keyof FormData, value: string) => {
     setFormData((current) => ({ ...current, [field]: value }));
@@ -131,6 +133,7 @@ export default function CreatorForm({
         ...formData,
         availability,
         serviceAreas,
+        ...guardFields(),
       };
 
       const response = await fetch("/api/submit-application", {
@@ -202,6 +205,7 @@ export default function CreatorForm({
                 onSubmit={handleSubmit}
                 className="mt-12 space-y-10"
               >
+                <SpamGuardFields honeypotRef={honeypotRef} />
                 <div className="grid gap-10 sm:grid-cols-2">
                   <div>
                     <label

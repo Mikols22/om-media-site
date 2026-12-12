@@ -2,6 +2,7 @@
 
 import { AnimatePresence, motion } from "framer-motion";
 import { useMemo, useState } from "react";
+import { SpamGuardFields, useSpamGuard } from "@/components/SpamGuardFields";
 import { REAL_ESTATE_TIMELINE_OPTIONS } from "@/content/bookingOptions";
 import { EMAIL_REGEX } from "@/lib/validation";
 import type {
@@ -313,6 +314,7 @@ export default function BookingFlow() {
   const [projectType, setProjectType] = useState<string | null>(null);
   const [projectDescription, setProjectDescription] = useState("");
   const [timeline, setTimeline] = useState("");
+  const { honeypotRef, guardFields } = useSpamGuard();
 
   const isServiceSelected = (id: string) =>
     selectedServices.some((service) => service.id === id);
@@ -413,6 +415,7 @@ export default function BookingFlow() {
       preferredShootDate,
       accessInstructions,
       timeline: realEstateTimeline ?? "",
+      ...guardFields(),
     };
 
     void submitBooking(payload);
@@ -430,6 +433,7 @@ export default function BookingFlow() {
       projectType,
       description: projectDescription,
       timeline,
+      ...guardFields(),
     };
 
     void submitBooking(payload);
@@ -699,6 +703,7 @@ export default function BookingFlow() {
               </p>
 
               <form onSubmit={handleInquirySubmit} className="mt-8 space-y-6">
+        <SpamGuardFields honeypotRef={honeypotRef} />
                 <div>
                   <label
                     htmlFor="inquiry-name"
@@ -873,6 +878,7 @@ export default function BookingFlow() {
               </p>
 
               <form onSubmit={handleRealEstateSubmit} className="mt-8 space-y-6">
+        <SpamGuardFields honeypotRef={honeypotRef} />
                 <div>
                   <label
                     htmlFor="property-address"

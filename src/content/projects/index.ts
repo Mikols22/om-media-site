@@ -111,6 +111,7 @@ import { project as newBuildWashingtonCrossing } from "@/content/projects/new-bu
 import { project as oakKitchenChaddsFord } from "@/content/projects/oak-kitchen-chadds-ford";
 import { project as radiantHeatInstallBethlehem } from "@/content/projects/radiant-heat-install-bethlehem";
 import { project as shingleHouseMoorestownCvl } from "@/content/projects/shingle-house-moorestown-cvl";
+import { project as shoreHouseStoneHarbor } from "@/content/projects/shore-house-stone-harbor";
 import { project as sidingAndPatioLafayetteHill } from "@/content/projects/siding-and-patio-lafayette-hill";
 import { project as stoneManorFortWashington } from "@/content/projects/stone-manor-fort-washington";
 import { project as studioHeadshotsDoylestown } from "@/content/projects/studio-headshots-doylestown";
@@ -239,6 +240,7 @@ export const projects: Project[] = [
   oakKitchenChaddsFord,
   radiantHeatInstallBethlehem,
   shingleHouseMoorestownCvl,
+  shoreHouseStoneHarbor,
   sidingAndPatioLafayetteHill,
   stoneManorFortWashington,
   studioHeadshotsDoylestown,
