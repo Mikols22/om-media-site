@@ -1,165 +1,125 @@
 "use client";
 
-import { useRef } from "react";
-import Image from "next/image";
+import { useEffect, useRef } from "react";
 import {
   motion,
+  useMotionValueEvent,
   useScroll,
   useSpring,
   useTransform,
   type MotionValue,
 } from "framer-motion";
 import { getAssetUrl } from "@/lib/assets";
+import { useIsTouchDevice } from "@/lib/useIsTouchDevice";
+import { usePrefersReducedMotion } from "@/lib/usePrefersReducedMotion";
 
 /**
- * The home page's pinned sequence: one lot, photographed from one position,
- * becoming a house.
+ * The home page's pinned sequence: one lot becoming a house, scrubbed by
+ * scroll.
  *
- * It replaces a 96-frame canvas scrub that shipped about 33MB of JPEGs. This
- * carries eight stages at roughly 3.8MB, because the camera never moves —
- * every stage is the same aerial, so fading one stage in over the next does
- * the work ninety-six frames were doing, without decoding per scroll event.
+ * WHAT THIS USED TO BE, AND WHY IT CHANGED
  *
- * HOW THE OPACITY IS DRIVEN, AND WHY IT HAS CHANGED TWICE
+ * Seven stills that ramped in and held, with a timelapse clip only at the
+ * end. Oscar's note on seeing it live: the workers moving in that last clip
+ * are the thing worth watching, and the stills in front of it are a
+ * slideshow standing between the visitor and the good part. He was right —
+ * the motion was the payoff and it was sitting at the back.
  *
- * 1. First version: useTransform with keyframe ARRAYS bound to motion.div
- *    style. It threw "Offsets must be monotonically non-decreasing" on
- *    hydration and took the home page down, because stage zero's transform had
- *    an input range starting below zero and an output range of [1, 1] — two
- *    identical keyframes — which framer turned into a WAAPI animation the
- *    browser rejected.
+ * It is now the timelapse the whole way, and the scroll is the playhead.
  *
- * 2. Second version: React state, set from useMotionValueEvent. It could not
- *    crash, and it was slow in exactly the way you would expect — a re-render
- *    of eight next/image components on every scroll frame. Oscar's family
- *    called it laggy, and they were right.
+ * THE FOOTAGE
  *
- * 3. This version: back to motion values, but with FUNCTION transforms rather
- *    than keyframe arrays. A function transform computes one number; it never
- *    builds a keyframe list, so the offsets bug cannot recur. Stage zero gets
- *    no transform at all — it is the base layer, rendered outside the map —
- *    which is the other half of what broke the first version. Framer writes
- *    opacity straight to the DOM, so React renders once and never again
- *    while scrolling.
+ * Three 5-second 4K clips in sticky-scroll/ that together cover the whole
+ * build, stitched end to end:
  *
- * The spring is not decoration. Scroll-linked MotionValues fed into a `style`
- * prop don't update the DOM in this app (same finding as HeroHeadlineReveal:
- * live as children, frozen as a style — some framer-motion/React 19/Turbopack
- * interaction). Routing through useSpring is the proven workaround, and it is
- * also what turns a wheel's discrete steps into continuous travel. Two birds.
+ *   shot 1-land-clearing.mp4   overgrown hillside, cut and benched, excavated
+ *   framing.mp4                foundation poured, deck, framing going up
+ *   Final.mp4                  framing, cladding, the finished house
  *
- * Every stage is mounted for the life of the section. Conditional mounting is
- * what forced React state in version 2, and it also meant each stage decoded
- * at the moment it was first revealed — a hitch per transition. Mounted
- * together inside the sticky container, all eight begin loading as the section
- * approaches and are decoded before any of them is seen.
+ * Clips two and three share one locked-off camera and overlap at framing, so
+ * they join invisibly. Clip one is a wider drone position — there is a cut
+ * between it and clip two, which is honest: it is eighteen months of build,
+ * not one continuous take.
  *
- * Stages ramp in and hold; they never cross-fade. Two layers at half opacity
- * composite darker than either image, so a true cross-fade makes the sequence
- * pulse at every transition. Holding each layer opaque and painting the next
- * over it means only the top layer is ever in motion.
+ * WHY A VIDEO AND NOT A FRAME SEQUENCE
+ *
+ * A canvas frame sequence is the usual way to scrub, and it is what this
+ * component originally shipped (96 frames, 33MB) before it was replaced for
+ * weight. Measured again on this footage: 182 webp frames at 1600px came to
+ * 30MB, and all-intra h264 to 30MB at crf 24 or 18MB at crf 28. Drone
+ * timelapse over dense foliage is expensive to keyframe — every leaf moves.
+ *
+ * What makes it affordable is that a scrubbed timelapse does not need 24fps:
+ * each frame is already a large jump in time, so the eye reads 12fps as
+ * continuous. At 12fps, 1600px, crf 30 and a 4-frame GOP the whole build is
+ * 7.8MB in one request, a seek never decodes more than four frames, and the
+ * 182 frames spread over ~440vh of scroll work out at roughly one frame per
+ * 22px — dense enough that no scroll step skips one.
+ *
+ * SEEKING WITHOUT RE-RENDERING
+ *
+ * currentTime is set from a scroll MotionValue, coalesced to one seek per
+ * animation frame, and skipped when the move is under a frame's worth. React
+ * renders once and never again while scrolling — the same discipline the
+ * previous version needed after driving opacity from React state cost a
+ * re-render of eight images per scroll frame.
+ *
+ * The spring is required, not cosmetic: scroll-linked MotionValues fed into a
+ * style prop don't update the DOM in this app (see HeroHeadlineReveal), and it
+ * is also what turns discrete wheel deltas into continuous travel.
+ *
+ * TOUCH AND REDUCED MOTION
+ *
+ * Scrubbing video decode-per-frame on a phone is the definition of jank, and
+ * reduced motion should not be handed a scroll-jacked film at all. Touch gets
+ * the timelapse looping on its own; reduced motion gets it with controls, to
+ * play or not as they choose. Both keep the footage — it is the story.
  */
-type Stage = {
-  file: string;
-  kind: "image" | "video";
-  label: string;
-  caption: string;
-};
 
-const STAGES: Stage[] = [
-  { file: "01-lot.webp", kind: "image", label: "The lot", caption: "Before anything" },
-  { file: "02-clearing.webp", kind: "image", label: "Clearing", caption: "Making room" },
-  { file: "03-excavation.webp", kind: "image", label: "Excavation", caption: "Down to grade" },
-  { file: "04-foundation.webp", kind: "image", label: "Foundation", caption: "The first permanent thing" },
-  { file: "05-deck.webp", kind: "image", label: "Deck", caption: "A floor to stand on" },
-  { file: "06-framing.webp", kind: "image", label: "Framing", caption: "Rooms you can walk through" },
-  { file: "07-enclosure.webp", kind: "image", label: "Enclosure", caption: "Closed to the weather" },
-  { file: "08-finished.mp4", kind: "video", label: "Finished", caption: "Eighteen months, one position" },
+const SRC = getAssetUrl(
+  "home/build-sequence/build-timelapse.mp4",
+  "/videos/build-timelapse.mp4",
+);
+// Frame one of the timelapse, already in the bucket from the stills version.
+const POSTER = getAssetUrl(
+  "home/build-sequence/01-lot.webp",
+  "/images/build-sequence/01-lot.webp",
+);
+
+/**
+ * Where each caption sits in the film, as a fraction of its length. Read off
+ * a contact sheet of the encoded file rather than guessed: 0.78 is the frame
+ * where white cladding is going on over bare framing, which is the single
+ * best image in the whole sequence.
+ */
+type Beat = { at: number; label: string; caption: string };
+
+const BEATS: Beat[] = [
+  { at: 0.0, label: "The lot", caption: "Before anything" },
+  { at: 0.16, label: "Clearing", caption: "Making room" },
+  { at: 0.3, label: "Excavation", caption: "Down to grade" },
+  { at: 0.4, label: "Foundation", caption: "The first permanent thing" },
+  { at: 0.52, label: "Framing", caption: "Rooms you can walk through" },
+  { at: 0.66, label: "Topped out", caption: "Every floor in place" },
+  { at: 0.78, label: "Enclosure", caption: "Closed to the weather" },
+  { at: 0.92, label: "Finished", caption: "Eighteen months, one position" },
 ];
 
-const LAST = STAGES.length - 1;
+// Scroll height. The film is 15s at 12fps; this gives roughly one frame per
+// 22px of scroll, so no wheel step skips a frame.
+const SECTION_VH = 440;
 
-const REMOTE_PREFIX = "home/build-sequence";
-const src = (stage: Stage) =>
-  getAssetUrl(`${REMOTE_PREFIX}/${stage.file}`, `/images/build-sequence/${stage.file}`);
+// Don't seek for a move smaller than one frame of a 12fps film.
+const FRAME = 1 / 12;
 
-// Scroll height per stage. Enough that a stage holds long enough to read, not
-// so much that the section becomes a chore to get past.
-const VH_PER_STAGE = 55;
-
-// How much of a stage's travel the label cross-fade spans.
-const LABEL_WINDOW = 0.7;
+// How far either side of its mark a caption is still readable.
+const LABEL_WINDOW = 0.09;
 
 const clamp01 = (n: number) => (n < 0 ? 0 : n > 1 ? 1 : n);
 
-/**
- * A stage painted over the ones beneath it. Only used for stages 1..n: stage
- * zero is the base layer and deliberately has no transform (see the note on
- * version 1 above).
- */
-function StageLayer({
-  stage,
-  index,
-  position,
-}: {
-  stage: Stage;
-  index: number;
-  position: MotionValue<number>;
-}) {
-  const opacity = useTransform(position, (p) => clamp01(p - (index - 1)));
-
-  return (
-    <motion.div
-      className="absolute inset-0"
-      style={{ opacity, willChange: "opacity" }}
-    >
-      <StageMedia stage={stage} index={index} />
-    </motion.div>
-  );
-}
-
-function StageMedia({ stage, index }: { stage: Stage; index: number }) {
-  if (stage.kind === "video") {
-    return (
-      <video
-        className="h-full w-full object-cover"
-        src={src(stage)}
-        autoPlay
-        muted
-        loop
-        playsInline
-        preload="auto"
-      />
-    );
-  }
-  return (
-    <Image
-      src={src(stage)}
-      alt={`${stage.label} — ${stage.caption}`}
-      fill
-      // The first two carry the section's opening frame. The rest are lazy,
-      // but they all sit in the sticky container together, so they begin
-      // loading as one when the section comes into view rather than one at a
-      // time as each is revealed.
-      priority={index <= 1}
-      sizes="100vw"
-      className="object-cover"
-    />
-  );
-}
-
-/** Labels do cross-fade: text on transparency has no darkening problem. */
-function StageLabel({
-  stage,
-  index,
-  position,
-}: {
-  stage: Stage;
-  index: number;
-  position: MotionValue<number>;
-}) {
-  const opacity = useTransform(position, (p) =>
-    clamp01(1 - Math.abs(p - index) / LABEL_WINDOW),
+function BeatLabel({ beat, progress }: { beat: Beat; progress: MotionValue<number> }) {
+  const opacity = useTransform(progress, (p) =>
+    clamp01(1 - Math.abs(p - beat.at) / LABEL_WINDOW),
   );
 
   return (
@@ -168,25 +128,15 @@ function StageLabel({
       style={{ opacity, willChange: "opacity" }}
     >
       <p className="font-display text-3xl uppercase tracking-[0.04em] text-white sm:text-5xl">
-        {stage.label}
+        {beat.label}
       </p>
-      <p className="mt-2 text-sm text-white/60 sm:text-base">{stage.caption}</p>
+      <p className="mt-2 text-sm text-white/60 sm:text-base">{beat.caption}</p>
     </motion.div>
   );
 }
 
-/** One tick of the build meter, filling on the same ramp as its stage. */
-function ProgressTick({
-  index,
-  position,
-}: {
-  index: number;
-  position: MotionValue<number>;
-}) {
-  const scaleY = useTransform(position, (p) =>
-    index === 0 ? 3 : 1 + 2 * clamp01(p - (index - 1)),
-  );
-
+function Tick({ beat, progress }: { beat: Beat; progress: MotionValue<number> }) {
+  const scaleY = useTransform(progress, (p) => (p >= beat.at ? 3 : 1));
   return (
     <motion.span
       className="h-px flex-1 origin-bottom bg-white/15"
@@ -195,70 +145,120 @@ function ProgressTick({
   );
 }
 
-export default function BuildSequence() {
+function ScrubbedBuild() {
   const containerRef = useRef<HTMLDivElement>(null);
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const queued = useRef<number | null>(null);
+  const frame = useRef(0);
+
   const { scrollYProgress } = useScroll({
     target: containerRef,
     offset: ["start start", "end end"],
   });
-
-  // Stiff enough that it tracks the wheel rather than trailing it, soft
-  // enough to turn discrete scroll deltas into continuous travel.
-  const smoothed = useSpring(scrollYProgress, {
+  const progress = useSpring(scrollYProgress, {
     stiffness: 420,
     damping: 46,
     mass: 0.28,
   });
 
-  // Where we are in the build, in stages: 0 at the lot, LAST at the house.
-  const position = useTransform(smoothed, (p) => clamp01(p) * LAST);
+  // One seek per animation frame at most, and none at all for a move smaller
+  // than a frame of footage. Seeks are the expensive thing here; everything
+  // else in this component is free.
+  useMotionValueEvent(progress, "change", (p) => {
+    queued.current = clamp01(p);
+    if (frame.current) return;
+    frame.current = requestAnimationFrame(() => {
+      frame.current = 0;
+      const video = videoRef.current;
+      const target = queued.current;
+      if (!video || target == null) return;
+      const duration = video.duration;
+      if (!duration || Number.isNaN(duration)) return;
+      const t = target * duration;
+      if (Math.abs(t - video.currentTime) > FRAME) video.currentTime = t;
+    });
+  });
 
-  const base = STAGES[0]!;
+  useEffect(() => () => {
+    if (frame.current) cancelAnimationFrame(frame.current);
+  }, []);
 
   return (
     <section
       ref={containerRef}
       className="relative bg-black"
-      style={{ height: `${STAGES.length * VH_PER_STAGE}vh` }}
-      aria-label="One lot, photographed from one position, becoming a house"
+      style={{ height: `${SECTION_VH}vh` }}
+      aria-label="One lot becoming a house: an eighteen-month build in timelapse"
     >
       <div className="sticky top-0 h-screen w-full overflow-hidden">
-        {/* The base layer: always fully opaque, never animated. */}
-        <div className="absolute inset-0">
-          <StageMedia stage={base} index={0} />
-        </div>
-
-        {STAGES.slice(1).map((stage, i) => (
-          <StageLayer
-            key={stage.file}
-            stage={stage}
-            index={i + 1}
-            position={position}
-          />
-        ))}
+        <video
+          ref={videoRef}
+          className="absolute inset-0 h-full w-full object-cover"
+          src={SRC}
+          poster={POSTER}
+          muted
+          playsInline
+          preload="auto"
+          // Not autoPlay: scroll is the playhead.
+        />
 
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/30" />
 
         <div className="pointer-events-none absolute inset-x-0 bottom-0 px-6 pb-16 lg:px-12 lg:pb-20">
           <div className="relative h-[4.5rem] sm:h-24">
-            {STAGES.map((stage, i) => (
-              <StageLabel
-                key={`label-${stage.file}`}
-                stage={stage}
-                index={i}
-                position={position}
-              />
+            {BEATS.map((beat) => (
+              <BeatLabel key={beat.label} beat={beat} progress={progress} />
             ))}
           </div>
 
-          {/* Where you are in the build. */}
           <div className="mt-6 flex items-end gap-2">
-            {STAGES.map((stage, i) => (
-              <ProgressTick key={`tick-${stage.file}`} index={i} position={position} />
+            {BEATS.map((beat) => (
+              <Tick key={`tick-${beat.label}`} beat={beat} progress={progress} />
             ))}
           </div>
         </div>
       </div>
     </section>
   );
+}
+
+/** Touch plays it; reduced motion is offered it. Neither is scrubbed. */
+function PlainBuild({ controls }: { controls: boolean }) {
+  return (
+    <section
+      className="relative bg-black"
+      aria-label="One lot becoming a house: an eighteen-month build in timelapse"
+    >
+      <div className="relative aspect-video w-full overflow-hidden">
+        <video
+          className="absolute inset-0 h-full w-full object-cover"
+          src={SRC}
+          poster={POSTER}
+          muted
+          playsInline
+          controls={controls}
+          autoPlay={!controls}
+          loop={!controls}
+          preload="metadata"
+        />
+      </div>
+      <div className="px-6 py-10 lg:px-12">
+        <p className="font-display text-3xl uppercase tracking-[0.04em] text-white sm:text-5xl">
+          Lot to finished
+        </p>
+        <p className="mt-2 text-sm text-white/60 sm:text-base">
+          Eighteen months, one position
+        </p>
+      </div>
+    </section>
+  );
+}
+
+export default function BuildSequence() {
+  const isTouchDevice = useIsTouchDevice();
+  const prefersReducedMotion = usePrefersReducedMotion();
+
+  if (prefersReducedMotion) return <PlainBuild controls />;
+  if (isTouchDevice) return <PlainBuild controls={false} />;
+  return <ScrubbedBuild />;
 }

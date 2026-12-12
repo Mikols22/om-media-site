@@ -61,3 +61,6 @@ _build-verify.tgz
 # Sticky-scroll source masters — 180MB of 5.5K stills and 4K clips.
 # The optimised web set is uploaded to B2 by scripts/upload-site-assets.mjs.
 sticky-scroll/
+
+# scratch space for contact sheets while picking frames
+.scratch/
