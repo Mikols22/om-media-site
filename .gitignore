@@ -64,3 +64,6 @@ sticky-scroll/
 
 # scratch space for contact sheets while picking frames
 .scratch/
+
+# B2 key listing, written by scripts/list-site-assets.mjs
+.b2-listing.txt
