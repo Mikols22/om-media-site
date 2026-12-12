@@ -22,8 +22,8 @@ import { usePrefersReducedMotion } from "@/lib/usePrefersReducedMotion";
  * now carried on the hero itself.
  */
 
-const HEADLINE = "We don't just market. We dominate.";
-const SUBLINE = "Award-winning video production and digital strategy.";
+const HEADLINE = "Every space has one perfect frame.";
+const SUBLINE = "Photography and film for property, hospitality and design.";
 const WORDS = HEADLINE.split(" ");
 
 const ease = [0.22, 1, 0.36, 1] as const;
@@ -117,7 +117,7 @@ function HeroVideo({ scale }: { scale?: MotionValue<number> }) {
 
 function Headline({ children }: { children: React.ReactNode }) {
   return (
-    <h1 className="max-w-5xl text-5xl font-bold leading-[1.05] tracking-tighter text-white sm:text-6xl md:text-7xl lg:text-8xl">
+    <h1 className="max-w-5xl font-serif text-5xl font-normal leading-[1.02] tracking-[-0.02em] text-white sm:text-6xl md:text-7xl lg:text-8xl">
       {children}
     </h1>
   );
@@ -166,7 +166,7 @@ function PinnedHero() {
         <motion.div
           style={{ opacity: scrimOpacity }}
           aria-hidden
-          className="absolute inset-0 bg-gradient-to-b from-black/75 via-black/60 to-black/80"
+          className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/60 to-black/80"
         />
 
         <div className="relative flex h-full flex-col items-center justify-center px-6 text-center">
@@ -239,7 +239,7 @@ function StaticHero({ stillOnly = false }: { stillOnly?: boolean }) {
 
       <div
         aria-hidden
-        className="absolute inset-0 bg-gradient-to-b from-black/75 via-black/60 to-black/80"
+        className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/60 to-black/80"
       />
 
       <div className="relative flex h-full flex-col items-center justify-center px-6 text-center">

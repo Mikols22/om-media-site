@@ -18,7 +18,7 @@ const layers = [
   {
     image: "/images/process-3.jpg",
     eyebrow: "03 — Delivery",
-    headline: "Built to dominate your market.",
+    headline: "Built to be remembered.",
   },
 ];
 

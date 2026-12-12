@@ -63,11 +63,11 @@ export default function ServicesIndustries() {
               Podcast
             </p>
             <h3 className="mt-4 text-3xl font-bold tracking-tight text-white lg:text-4xl">
-              Dominate the Conversation
+              Conversations about the work
             </h3>
             <p className="mt-4 text-base leading-relaxed text-neutral-400 lg:text-lg">
               Weekly insights on video production, digital strategy, and building
-              brands that command attention.
+              brands people remember.
             </p>
           </div>
 

@@ -3,7 +3,6 @@
 import CanvasScroll from "@/components/CanvasScroll";
 import AboutStory from "@/components/AboutStory";
 import ContactTeaser from "@/components/ContactTeaser";
-import CreatorForm from "@/components/CreatorForm";
 import HeroHeadlineReveal from "@/components/HeroHeadlineReveal";
 import PersonalBranding from "@/components/PersonalBranding";
 import ServicesIndustries from "@/components/ServicesIndustries";
@@ -27,7 +26,6 @@ export default function HomeContent() {
 
       <ContactTeaser />
 
-      <CreatorForm />
 
       {/* Promo popup is off for launch. It is broken at both ends in
           production: PROMO_TOKEN_SECRET is unset, so promo.ts secret()

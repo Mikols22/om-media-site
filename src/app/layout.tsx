@@ -1,6 +1,6 @@
 import { Analytics } from "@vercel/analytics/next";
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Instrument_Serif, Manrope } from "next/font/google";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import SmoothScroll from "@/components/SmoothScroll";
@@ -9,13 +9,21 @@ import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 import { OG_IMAGE } from "@/lib/ogImage";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+// Display face for headlines. High-contrast editorial serif — the thing that
+// stops the site reading as a default Next.js scaffold, which Geist does on
+// sight. Only 400 weight exists, which suits the hero: luxury headlines are
+// set light and large, not bold and tight.
+const displaySerif = Instrument_Serif({
+  variable: "--font-display",
   subsets: ["latin"],
+  weight: "400",
+  style: ["normal", "italic"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+// Body face. Quiet modern grotesque with slightly open counters; carries small
+// text and UI without competing with the serif.
+const bodySans = Manrope({
+  variable: "--font-body",
   subsets: ["latin"],
 });
 
@@ -47,7 +55,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${displaySerif.variable} ${bodySans.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-black">
         {/* Brand-level entity. Per-page LocalBusiness schema describes the
