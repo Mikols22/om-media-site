@@ -1,7 +1,6 @@
 import { Analytics } from "@vercel/analytics/next";
 import type { Metadata } from "next";
 import { Archivo, Archivo_Black } from "next/font/google";
-import BreathingIntro from "@/components/BreathingIntro";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import SmoothScroll from "@/components/SmoothScroll";
@@ -71,7 +70,11 @@ export default function RootLayout({
           {children}
           <Footer />
         </SmoothScroll>
-        <BreathingIntro />
+        {/* Temporarily unmounted. This threw on hydration and, being in the
+            root layout, took every page on the site down with it. It goes back
+            in once the animation is fixed and verified in a browser — a
+            decorative overlay is never worth an outage. */}
+        {/* <BreathingIntro /> */}
         <Analytics />
       </body>
     </html>
