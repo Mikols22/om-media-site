@@ -1,24 +1,24 @@
 import { getAssetUrl } from "@/lib/assets";
 import type { Project, ProjectImage } from "@/content/projects/types";
 
-const PREFIX = "Galleries/projects/43-favored-ln-levittown";
+const PREFIX = "Galleries/projects/new-house-levittown";
 
 function image(shoot: string, file: string, alt: string): ProjectImage {
   return {
-    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/43-favored-ln-levittown/${shoot}/${file}`),
+    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/new-house-levittown/${shoot}/${file}`),
     alt,
     shootId: shoot,
   };
 }
 
-/** Generated from project-selections/43-favored-ln-levittown.json — edit that, then re-run
+/** Generated from project-selections/new-house-levittown.json — edit that, then re-run
  *  scripts/generate-project-pages.mjs. Source: CRM project cmpo1tsjj0001ju0466w2lb99. */
 export const project: Project = {
-  slug: "43-favored-ln-levittown",
-  title: "43 Favored Ln, Levittown",
+  slug: "new-house-levittown",
+  title: "A New House — Levittown",
   description:
-    "A new house in Levittown photographed vacant — white kitchen, matte black fittings and a covered patio on the lawn.",
-  type: "Real Estate",
+    "A new house in Levittown photographed for the developer — white kitchen, matte black fittings and a covered patio on the lawn.",
+  type: "Commercial",
 
   shoots: [
     {
@@ -28,23 +28,23 @@ export const project: Project = {
     },
   ],
 
-  address: "43 Favored Ln, Levittown, PA",
   locality: "Levittown, PA",
 
-  industries: ["real-estate"],
+  industries: ["commercial"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [
     {
       name: "Christian Evans",
-      role: "Listing Agent",
+      role: "Developer",
+      company: "CRE Development Inc.",
     },
   ],
 
   intro: [
-    "Finished and empty. White cabinetry, grey plank floors, matte black throughout, and a covered patio across the back.",
-    "On a house with nothing in it the detail frames carry the specification: the shower fittings, the vanity, the tile.",
-    "Shot through one morning.",
+    "A completed new build, recorded for the developer. Vacant, even light, straight lines — the brief is to show what was delivered.",
+    "White cabinetry against matte black fittings, which is the detail a buyer notices and a developer repeats across a run of houses.",
+    "The covered patio gets its own frame because it is the part of a new build that photographs least well from inside and sells hardest from outside.",
   ],
 
   images: [

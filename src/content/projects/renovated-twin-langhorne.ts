@@ -1,24 +1,24 @@
 import { getAssetUrl } from "@/lib/assets";
 import type { Project, ProjectImage } from "@/content/projects/types";
 
-const PREFIX = "Galleries/projects/135-w-maple-ave-langhorne";
+const PREFIX = "Galleries/projects/renovated-twin-langhorne";
 
 function image(shoot: string, file: string, alt: string): ProjectImage {
   return {
-    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/135-w-maple-ave-langhorne/${shoot}/${file}`),
+    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/renovated-twin-langhorne/${shoot}/${file}`),
     alt,
     shootId: shoot,
   };
 }
 
-/** Generated from project-selections/135-w-maple-ave-langhorne.json — edit that, then re-run
+/** Generated from project-selections/renovated-twin-langhorne.json — edit that, then re-run
  *  scripts/generate-project-pages.mjs. Source: CRM project cmpo1utrq0003l404lqsxmgju. */
 export const project: Project = {
-  slug: "135-w-maple-ave-langhorne",
-  title: "135 W Maple Ave, Langhorne",
+  slug: "renovated-twin-langhorne",
+  title: "A Renovated Twin — Langhorne",
   description:
-    "A renovated twin in Langhorne with two full kitchens, photographed vacant after the work was finished.",
-  type: "Real Estate",
+    "A twin in Langhorne taken back and rebuilt with two full kitchens, photographed for the developer once the work was done.",
+  type: "Commercial",
 
   shoots: [
     {
@@ -28,23 +28,23 @@ export const project: Project = {
     },
   ],
 
-  address: "135 W Maple Ave, Langhorne, PA",
   locality: "Langhorne, PA",
 
-  industries: ["real-estate"],
+  industries: ["commercial"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [
     {
       name: "Christian Evans",
-      role: "Listing Agent",
+      role: "Developer",
+      company: "CRE Development Inc.",
     },
   ],
 
   intro: [
-    "Blue clapboard, renovated through and empty, with two complete kitchens — one blue, one white — because it is two units.",
-    "An empty house gives you nothing to hide behind. These are shot square, lit evenly, and left alone.",
-    "The copper sink and the stone-tiled shower are the two places money was clearly spent.",
+    "Developer's work, photographed after completion rather than for a sale: the point is the standard of the finish, not the square footage.",
+    "Two full kitchens, which is the whole commercial logic of the building and the reason both get photographed properly rather than one being treated as secondary.",
+    "Shot vacant and square-on. Nothing is staged, because a developer's record is more useful to the next client when it shows the rooms as built.",
   ],
 
   images: [

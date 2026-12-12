@@ -1,39 +1,351 @@
 {
-  "_note": "Who each client is, from Oscar. The client's trade decides the category, not what the photographs look like. Real Estate means a listing and therefore a published street address; everything else gets locality only.",
-  "Melissa Nascimento":        {"company":"Larken Associates","role":"Developer / Builder","category":"commercial"},
-  "Jillian Dorell":            {"company":"Larken Associates","role":"Developer / Builder","category":"commercial"},
-  "John Gemmi":                {"company":"Gemmi Construction","role":"General Contractor","category":"commercial"},
-  "Travis Hutchison":          {"company":"Zaveta Custom Homes","role":"Builder","category":"commercial","social":true},
-  "Richard Gacek":             {"company":"Gacek Design","role":"Interior Designer","category":"interior-design"},
-  "Kristen George":            {"company":"Look Away Golf Club","role":"Client","category":"golf-courses"},
-  "James Hathaway":            {"company":null,"role":"Client","category":"commercial"},
-  "Paul Kiss":                 {"company":"OSK Architecture","role":"Architect","category":"architecture"},
-  "Steve Metzler":             {"company":"Lakeside Custom Homes and Renovations","role":"Builder","category":"commercial"},
-  "Stacy Seigal":              {"company":null,"role":"Client","category":"events"},
-  "Brittany Higgins":          {"company":"Salem Point Designs","role":"Interior Designer","category":"interior-design"},
-  "Rhonda Yerkes":             {"company":"None Such Farms","role":"Client","category":"hospitality"},
-  "Brynne Camburn":            {"company":"LUCE Architects & LUCE Interiors","role":"Architect","category":"architecture"},
-  "Allison Morgan":            {"company":"Outside Interiors","role":"Interior Designer","category":"interior-design"},
-  "Steve Turbyfill":           {"company":"Freedom General Contracting","role":"General Contractor","category":"commercial","social":true},
-  "Luke Kleiger":              {"company":"Total Pro Contracting","role":"General Contractor","category":"commercial","social":true},
-  "Dave Mastrangelo":          {"company":"The Tile Studio","role":"Client","category":"commercial"},
-  "Tracey Hill":               {"company":"Innovate Bethlehem","role":"Listing Agent","category":"real-estate"},
-  "Courtney Squicciarini":     {"company":"Silverstein Properties","role":"Client","category":"commercial"},
-  "Nancy Gracia":              {"company":"Bare Root Designs","role":"Interior Designer","category":"interior-design"},
-  "Hargest Cabinetry":         {"company":"Hargest Cabinetry","role":"Cabinetmaker","category":"commercial"},
-  "Joshua Hyman":              {"company":null,"role":"Interior Designer","category":"interior-design"},
-  "Nicholas Giuffre":          {"company":"Compass","role":"Listing Agent","category":"real-estate"},
-  "Rocky Ferrier":             {"company":null,"role":"Family portraits — personal work, not for the site","category":null},
-  "Morgan Long":               {"company":"Long Custom Builders","role":"Builder","category":"commercial"},
-  "Tim Fair":                  {"company":"Fairhaven Custom Homes","role":"Builder","category":"commercial"},
-  "Susan Asher":               {"company":"Asher + Slaunwhite Architects","role":"Architect","category":"architecture"},
-  "Susan Taylor":              {"company":"Be Susan Design","role":"Interior Designer","category":"interior-design"},
-  "McLaughlin Construction":   {"company":"McLaughlin Construction","role":"Builder","category":"commercial"},
-  "Shannon Michaelson":        {"company":null,"role":"Interior Designer","category":"interior-design"},
-  "Janiczek Homes":            {"company":"Janiczek Homes","role":"Builder","category":"commercial"},
-  "JR Maxwell Builders":       {"company":"JR Maxwell Builders","role":"Builder","category":"commercial"},
-  "Great Estates Custom Builder": {"company":"Great Estates Custom Builder","role":"Builder","category":"commercial"},
-  "Rolf Schroeder GC":         {"company":"Rolf Schroeder GC","role":"General Contractor","category":"commercial"},
-  "North Point Exteriors":     {"company":"North Point Exteriors","role":"Contractor","category":"commercial"},
-  "Fairmount Country Club":    {"company":"Fairmount Country Club","role":"Client","category":"golf-courses"}
+  "_note": "Who each client is. The client's trade decides the category, not what the photographs look like. Company names come from the CRM's own company field, which is more reliable than recollection: it is what showed Joshua Hyman to be a jeweller rather than an interior designer.",
+  "Melissa Nascimento": {
+    "company": "Larken Associates",
+    "role": "Developer / Builder",
+    "category": "commercial"
+  },
+  "Jillian Dorell": {
+    "company": "Larken Associates",
+    "role": "Developer / Builder",
+    "category": "commercial"
+  },
+  "John Gemmi": {
+    "company": "Gemmi Construction Inc",
+    "role": "General Contractor",
+    "category": "commercial"
+  },
+  "Travis Hutchison": {
+    "company": "Zaveta Custom Homes",
+    "role": "Builder",
+    "category": "commercial",
+    "social": true
+  },
+  "Richard Gacek": {
+    "company": "Gacek Interior Design",
+    "role": "Interior Designer",
+    "category": "interior-design"
+  },
+  "Kristen George": {
+    "company": "Look Away Golf Club",
+    "role": "Client",
+    "category": "golf-courses"
+  },
+  "James Hathaway": {
+    "company": null,
+    "role": "Client",
+    "category": "commercial"
+  },
+  "Paul Kiss": {
+    "company": "OSK Architecture",
+    "role": "Architect",
+    "category": "architecture"
+  },
+  "Steve Metzler": {
+    "company": "Lakeside Custom Homes and Renovations",
+    "role": "Builder",
+    "category": "commercial"
+  },
+  "Stacy Seigal": {
+    "company": null,
+    "role": "Client",
+    "category": "events"
+  },
+  "Brittany Higgins": {
+    "company": "Salem Point Design",
+    "role": "Interior Designer",
+    "category": "interior-design"
+  },
+  "Rhonda Yerkes": {
+    "company": "None Such Farms",
+    "role": "Client",
+    "category": "hospitality"
+  },
+  "Brynne Camburn": {
+    "company": "Luce Architects",
+    "role": "Architect",
+    "category": "architecture"
+  },
+  "Allison Morgan": {
+    "company": "Outside Interiors",
+    "role": "Interior Designer",
+    "category": "interior-design"
+  },
+  "Steve Turbyfill": {
+    "company": "Freedom General Contractors",
+    "role": "General Contractor",
+    "category": "commercial",
+    "social": true
+  },
+  "Luke Kleiger": {
+    "company": "Total Pro Contracting",
+    "role": "General Contractor",
+    "category": "commercial",
+    "social": true
+  },
+  "Dave Mastrangelo": {
+    "company": "The Tile Studio",
+    "role": "Client",
+    "category": "commercial"
+  },
+  "Tracey Hill": {
+    "company": "Innovate Bethlehem",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Courtney Squicciarini": {
+    "company": "Silverstein Properties",
+    "role": "Client",
+    "category": "commercial"
+  },
+  "Nancy Gracia": {
+    "company": "Bare Root Designs",
+    "role": "Interior Designer",
+    "category": "interior-design"
+  },
+  "Hargest Cabinetry": {
+    "company": "Hargest Cabinetry",
+    "role": "Cabinetmaker",
+    "category": "commercial"
+  },
+  "Joshua Hyman": {
+    "company": "Radnor Jewelers",
+    "role": "Client",
+    "category": "commercial"
+  },
+  "Nicholas Giuffre": {
+    "company": "Compass",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Rocky Ferrier": {
+    "company": null,
+    "role": "Family portraits — personal work, not for the site",
+    "category": null
+  },
+  "Morgan Long": {
+    "company": "Long Custom Building and Remodeling",
+    "role": "Builder",
+    "category": "commercial"
+  },
+  "Tim Fair": {
+    "company": "Fairhaven Custom Homes",
+    "role": "Builder",
+    "category": "commercial"
+  },
+  "Susan Asher": {
+    "company": "Asher + Slaunwhite Architects",
+    "role": "Architect",
+    "category": "architecture"
+  },
+  "Susan Taylor": {
+    "company": "Be Susan Design",
+    "role": "Interior Designer",
+    "category": "interior-design"
+  },
+  "McLaughlin Construction": {
+    "company": "McLaughlin Construction",
+    "role": "Builder",
+    "category": "commercial"
+  },
+  "Shannon Michaelson": {
+    "company": null,
+    "role": "Interior Designer",
+    "category": "interior-design"
+  },
+  "Janiczek Homes": {
+    "company": "Janiczek Homes",
+    "role": "Builder",
+    "category": "commercial"
+  },
+  "JR Maxwell Builders": {
+    "company": "JR Maxwell Builders",
+    "role": "Builder",
+    "category": "commercial"
+  },
+  "Great Estates Custom Builder": {
+    "company": "Great Estates Custom Builder",
+    "role": "Builder",
+    "category": "commercial"
+  },
+  "Rolf Schroeder GC": {
+    "company": "Rolf Schroeder",
+    "role": "General Contractor",
+    "category": "commercial"
+  },
+  "North Point Exteriors": {
+    "company": "North Point Exteriors",
+    "role": "Contractor",
+    "category": "commercial"
+  },
+  "Fairmount Country Club": {
+    "company": "Fairmount Country Club",
+    "role": "Client",
+    "category": "golf-courses"
+  },
+  "Ali Jankowski": {
+    "company": "Kurfiss",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Alon Seltzer": {
+    "company": "Compass",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Anthony Piraino": {
+    "company": "Piraino Builders",
+    "role": "Builder",
+    "category": "commercial"
+  },
+  "Brandon Hill": {
+    "company": "Innovate",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Carl Gambino": {
+    "company": "Compass",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Cary Simons": {
+    "company": "Kurfiss Sotheby's",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Caryn Black": {
+    "company": "B&B Luxury Properties",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Chris Gill": {
+    "company": "Compass",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Christian Evans": {
+    "company": "CRE Development Inc.",
+    "role": "Client",
+    "category": "commercial"
+  },
+  "Clinton Polchan": {
+    "company": "Class Harlan Real Estate",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Dan McCloskey": {
+    "company": "ReMax",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Danielle DeLuca": {
+    "company": "EXP Realty Sarah Peters Team",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Denise Edelblut": {
+    "company": "Addison Wolfe Real Estate",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Disston Vanderslice": {
+    "company": "The Vanderslice Group-Compass",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Douglas Krautheim": {
+    "company": "Coldwell Banker",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Jake Krummins": {
+    "company": "Andrake General Contractors",
+    "role": "General Contractor",
+    "category": "commercial"
+  },
+  "Jason Katz": {
+    "company": "Jason Katz Team",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Jay Spaziano": {
+    "company": "Jay Spaziano Real Estate",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Jennifer Stowe": {
+    "company": "Compass",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Kim Whetzel": {
+    "company": "Team Whetzel",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Kris Shields": {
+    "company": "Long and Foster",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Kylie Miller": {
+    "company": "Serhant Commercial",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Laurie Dau": {
+    "company": "Laurie Dau Team",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Lisa Povlow": {
+    "company": "Kurfiss Sotheby's International Realty",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Mandee Hammerstein": {
+    "company": "Innovate RE",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Martin Milllner": {
+    "company": "Kw",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Mitchell Diodato": {
+    "company": "Compass",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Nate Machowski": {
+    "company": "Compass",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Nick Esser": {
+    "company": "Addison Wolfe Real Estate",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Rachel Fitts": {
+    "company": "Fox and Roach",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Revi Haviv": {
+    "company": "Compass",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Sarah Peters": {
+    "company": "eXp Sarah Peters Team",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  },
+  "Stefan Dahlmark": {
+    "company": "Addison Wolfe",
+    "role": "Listing Agent",
+    "category": "real-estate"
+  }
 }

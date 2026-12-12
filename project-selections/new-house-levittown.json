@@ -1,29 +1,29 @@
 {
-  "slug": "43-favored-ln-levittown",
+  "slug": "new-house-levittown",
   "crmProjectId": "cmpo1tsjj0001ju0466w2lb99",
-  "title": "43 Favored Ln, Levittown",
-  "type": "Real Estate",
-  "address": "43 Favored Ln, Levittown, PA",
+  "title": "A New House — Levittown",
+  "type": "Commercial",
   "locality": "Levittown, PA",
   "date": "2026-06-15",
   "shootId": "main",
   "shootLabel": "Shoot",
   "client": {
     "name": "Christian Evans",
-    "role": "Listing Agent"
+    "role": "Developer",
+    "company": "CRE Development Inc."
   },
   "industries": [
-    "real-estate"
+    "commercial"
   ],
   "services": [
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A new house in Levittown photographed vacant — white kitchen, matte black fittings and a covered patio on the lawn.",
+  "description": "A new house in Levittown photographed for the developer — white kitchen, matte black fittings and a covered patio on the lawn.",
   "intro": [
-    "Finished and empty. White cabinetry, grey plank floors, matte black throughout, and a covered patio across the back.",
-    "On a house with nothing in it the detail frames carry the specification: the shower fittings, the vanity, the tile.",
-    "Shot through one morning."
+    "A completed new build, recorded for the developer. Vacant, even light, straight lines — the brief is to show what was delivered.",
+    "White cabinetry against matte black fittings, which is the detail a buyer notices and a developer repeats across a run of houses.",
+    "The covered patio gets its own frame because it is the part of a new build that photographs least well from inside and sells hardest from outside."
   ],
   "images": [
     {

@@ -1,29 +1,29 @@
 {
-  "slug": "135-w-maple-ave-langhorne",
+  "slug": "renovated-twin-langhorne",
   "crmProjectId": "cmpo1utrq0003l404lqsxmgju",
-  "title": "135 W Maple Ave, Langhorne",
-  "type": "Real Estate",
-  "address": "135 W Maple Ave, Langhorne, PA",
+  "title": "A Renovated Twin — Langhorne",
+  "type": "Commercial",
   "locality": "Langhorne, PA",
   "date": "2026-06-15",
   "shootId": "main",
   "shootLabel": "Shoot",
   "client": {
     "name": "Christian Evans",
-    "role": "Listing Agent"
+    "role": "Developer",
+    "company": "CRE Development Inc."
   },
   "industries": [
-    "real-estate"
+    "commercial"
   ],
   "services": [
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A renovated twin in Langhorne with two full kitchens, photographed vacant after the work was finished.",
+  "description": "A twin in Langhorne taken back and rebuilt with two full kitchens, photographed for the developer once the work was done.",
   "intro": [
-    "Blue clapboard, renovated through and empty, with two complete kitchens — one blue, one white — because it is two units.",
-    "An empty house gives you nothing to hide behind. These are shot square, lit evenly, and left alone.",
-    "The copper sink and the stone-tiled shower are the two places money was clearly spent."
+    "Developer's work, photographed after completion rather than for a sale: the point is the standard of the finish, not the square footage.",
+    "Two full kitchens, which is the whole commercial logic of the building and the reason both get photographed properly rather than one being treated as secondary.",
+    "Shot vacant and square-on. Nothing is staged, because a developer's record is more useful to the next client when it shows the rooms as built."
   ],
   "images": [
     {

@@ -19,7 +19,6 @@ import { project as p1230MtPleasantRdVillanova } from "@/content/projects/1230-m
 import { project as p12676thStAvalon } from "@/content/projects/126-76th-st-avalon";
 import { project as p13RopeWalkRdUpperBlackEddy } from "@/content/projects/13-rope-walk-rd-upper-black-eddy";
 import { project as p1320HuntsmanLnGladwyne } from "@/content/projects/1320-huntsman-ln-gladwyne";
-import { project as p135WMapleAveLanghorne } from "@/content/projects/135-w-maple-ave-langhorne";
 import { project as p14LongmeadowDrNewtown } from "@/content/projects/14-longmeadow-dr-newtown";
 import { project as p14MeadowbrookCtNewHope } from "@/content/projects/14-meadowbrook-ct-new-hope";
 import { project as p152ThompsonMillRdNewtown } from "@/content/projects/152-thompson-mill-rd-newtown";
@@ -55,7 +54,6 @@ import { project as p415HunterRdOley } from "@/content/projects/415-hunter-rd-ol
 import { project as p417CollegeAveHaverford } from "@/content/projects/417-college-ave-haverford";
 import { project as p42HarbourtonWoodsvilleRdPennington } from "@/content/projects/42-harbourton-woodsville-rd-pennington";
 import { project as p43ElmStQuakertown } from "@/content/projects/43-elm-st-quakertown";
-import { project as p43FavoredLnLevittown } from "@/content/projects/43-favored-ln-levittown";
 import { project as p43VanSantRdNewHope } from "@/content/projects/43-van-sant-rd-new-hope";
 import { project as p435BellaCircleDoylestown } from "@/content/projects/435-bella-circle-doylestown";
 import { project as p44854thAveAvalon } from "@/content/projects/4485-4th-ave-avalon";
@@ -112,9 +110,12 @@ import { project as modernHouseDoylestownArchitecture } from "@/content/projects
 import { project as mrBucksCounty } from "@/content/projects/mr-bucks-county";
 import { project as newBuildPrincetonZaveta } from "@/content/projects/new-build-princeton-zaveta";
 import { project as newBuildWashingtonCrossing } from "@/content/projects/new-build-washington-crossing";
+import { project as newHouseLevittown } from "@/content/projects/new-house-levittown";
 import { project as noneSuchFarmsBuckingham } from "@/content/projects/none-such-farms-buckingham";
 import { project as oakKitchenChaddsFord } from "@/content/projects/oak-kitchen-chadds-ford";
 import { project as radiantHeatInstallBethlehem } from "@/content/projects/radiant-heat-install-bethlehem";
+import { project as radnorJewelers } from "@/content/projects/radnor-jewelers";
+import { project as renovatedTwinLanghorne } from "@/content/projects/renovated-twin-langhorne";
 import { project as shingleHouseMoorestownCvl } from "@/content/projects/shingle-house-moorestown-cvl";
 import { project as shoreHouseStoneHarbor } from "@/content/projects/shore-house-stone-harbor";
 import { project as sidingAndPatioLafayetteHill } from "@/content/projects/siding-and-patio-lafayette-hill";
@@ -154,7 +155,6 @@ export const projects: Project[] = [
   p12676thStAvalon,
   p13RopeWalkRdUpperBlackEddy,
   p1320HuntsmanLnGladwyne,
-  p135WMapleAveLanghorne,
   p14LongmeadowDrNewtown,
   p14MeadowbrookCtNewHope,
   p152ThompsonMillRdNewtown,
@@ -190,7 +190,6 @@ export const projects: Project[] = [
   p417CollegeAveHaverford,
   p42HarbourtonWoodsvilleRdPennington,
   p43ElmStQuakertown,
-  p43FavoredLnLevittown,
   p43VanSantRdNewHope,
   p435BellaCircleDoylestown,
   p44854thAveAvalon,
@@ -247,9 +246,12 @@ export const projects: Project[] = [
   mrBucksCounty,
   newBuildPrincetonZaveta,
   newBuildWashingtonCrossing,
+  newHouseLevittown,
   noneSuchFarmsBuckingham,
   oakKitchenChaddsFord,
   radiantHeatInstallBethlehem,
+  radnorJewelers,
+  renovatedTwinLanghorne,
   shingleHouseMoorestownCvl,
   shoreHouseStoneHarbor,
   sidingAndPatioLafayetteHill,

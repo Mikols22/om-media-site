@@ -1,0 +1,102 @@
+{
+  "slug": "radnor-jewelers",
+  "crmProjectId": "cmo04fllb0001if04z16a5g8v",
+  "title": "Radnor Jewelers",
+  "type": "Commercial",
+  "locality": "St Davids, PA",
+  "date": "2026-05-11",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Joshua Hyman",
+    "role": "Client",
+    "company": "Radnor Jewelers"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Brand photography",
+    "Headshots",
+    "Detail photography"
+  ],
+  "description": "A brand shoot for Radnor Jewelers in St Davids — the watchmaker's bench, the testing equipment, the consultation rooms, and studio portraits of the team.",
+  "intro": [
+    "A jeweller sells on trust, and trust is photographed by showing the work rather than the window. So most of this is the bench: a loupe down over an open movement, tweezers, a case back off, hands doing something exact.",
+    "The timing machine is the frame that surprises people. It lights the watch from below in green while it measures the rate, and it is the clearest possible picture of the difference between a shop that sells watches and one that services them.",
+    "The consultation rooms are shot warm and low, the way they are actually lit, because a cold evenly-lit room reads as a counter and the whole point is that it is not one.",
+    "Studio portraits of the staff on a single setup, so the website, the press and LinkedIn all draw from one consistent set."
+  ],
+  "images": [
+    {
+      "n": 25,
+      "name": "watchmaker-bench",
+      "alt": "A watchmaker at the bench"
+    },
+    {
+      "n": 30,
+      "name": "loupe-and-movement",
+      "alt": "Loupe down, movement open"
+    },
+    {
+      "n": 36,
+      "name": "hands-and-case",
+      "alt": "Hands, case and tweezers"
+    },
+    {
+      "n": 39,
+      "name": "timing-machine",
+      "alt": "The timing machine, lit green"
+    },
+    {
+      "n": 42,
+      "name": "machine-closed",
+      "alt": "The machine between runs"
+    },
+    {
+      "n": 45,
+      "name": "under-the-microscope",
+      "alt": "Under the microscope"
+    },
+    {
+      "n": 51,
+      "name": "workshop",
+      "alt": "The workshop"
+    },
+    {
+      "n": 56,
+      "name": "consultation",
+      "alt": "A consultation at the table"
+    },
+    {
+      "n": 60,
+      "name": "consultation-room",
+      "alt": "The consultation room"
+    },
+    {
+      "n": 67,
+      "name": "inspecting-a-piece",
+      "alt": "Inspecting a piece"
+    },
+    {
+      "n": 73,
+      "name": "at-the-desk",
+      "alt": "At the desk"
+    },
+    {
+      "n": 79,
+      "name": "the-team",
+      "alt": "The team"
+    },
+    {
+      "n": 5,
+      "name": "portrait-one",
+      "alt": "Studio portrait"
+    },
+    {
+      "n": 12,
+      "name": "portrait-two",
+      "alt": "Studio portrait"
+    }
+  ]
+}
