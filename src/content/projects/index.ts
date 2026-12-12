@@ -32,7 +32,6 @@ import { project as p1740LenapeRdWestChester } from "@/content/projects/1740-len
 import { project as p1747ChristianStPhiladelphia } from "@/content/projects/1747-christian-st-philadelphia";
 import { project as p17cLongBeachBlvd } from "@/content/projects/17c-long-beach-blvd";
 import { project as p182SMainStNewHope } from "@/content/projects/182-s-main-st-new-hope";
-import { project as p1901PennsylvaniaAveFortWashington } from "@/content/projects/1901-pennsylvania-ave-fort-washington";
 import { project as p1908RampartLnLansdale } from "@/content/projects/1908-rampart-ln-lansdale";
 import { project as p194NChancellorStNewtown } from "@/content/projects/194-n-chancellor-st-newtown";
 import { project as p2BurkeCirDoylestown } from "@/content/projects/2-burke-cir-doylestown";
@@ -112,6 +111,7 @@ import { project as oakKitchenChaddsFord } from "@/content/projects/oak-kitchen-
 import { project as radiantHeatInstallBethlehem } from "@/content/projects/radiant-heat-install-bethlehem";
 import { project as shingleHouseMoorestownCvl } from "@/content/projects/shingle-house-moorestown-cvl";
 import { project as sidingAndPatioLafayetteHill } from "@/content/projects/siding-and-patio-lafayette-hill";
+import { project as stoneManorFortWashington } from "@/content/projects/stone-manor-fort-washington";
 import { project as studioHeadshotsDoylestown } from "@/content/projects/studio-headshots-doylestown";
 import { project as timberPavilionPerkasie } from "@/content/projects/timber-pavilion-perkasie";
 import { project as wyndmoorBathroomsRolfSchroeder } from "@/content/projects/wyndmoor-bathrooms-rolf-schroeder";
@@ -159,7 +159,6 @@ export const projects: Project[] = [
   p1747ChristianStPhiladelphia,
   p17cLongBeachBlvd,
   p182SMainStNewHope,
-  p1901PennsylvaniaAveFortWashington,
   p1908RampartLnLansdale,
   p194NChancellorStNewtown,
   p2BurkeCirDoylestown,
@@ -239,6 +238,7 @@ export const projects: Project[] = [
   radiantHeatInstallBethlehem,
   shingleHouseMoorestownCvl,
   sidingAndPatioLafayetteHill,
+  stoneManorFortWashington,
   studioHeadshotsDoylestown,
   timberPavilionPerkasie,
   wyndmoorBathroomsRolfSchroeder,

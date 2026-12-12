@@ -30,7 +30,7 @@ export const project: Project = {
 
   locality: "Doylestown, PA",
 
-  industries: ["architecture"],
+  industries: ["commercial"],
   services: ["Architectural photography", "Twilight photography", "Detail photography"],
 
 

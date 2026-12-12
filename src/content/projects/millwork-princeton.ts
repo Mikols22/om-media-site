@@ -30,9 +30,16 @@ export const project: Project = {
 
   locality: "Princeton, NJ",
 
-  industries: ["commercial"],
+  industries: ["interior-design"],
   services: ["Interior photography", "Detail photography"],
 
+  credits: [
+    {
+      name: "Nancy Gracia",
+      role: "Interior Designer",
+      company: "Bare Root Designs",
+    },
+  ],
 
   intro: [
     "Millwork is judged at arm's length, so it has to be photographed there. Half this set is shot tight enough to read the reeding on a pilaster and the way a cornice turns a corner.",

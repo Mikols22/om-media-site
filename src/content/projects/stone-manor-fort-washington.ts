@@ -1,24 +1,24 @@
 import { getAssetUrl } from "@/lib/assets";
 import type { Project, ProjectImage } from "@/content/projects/types";
 
-const PREFIX = "Galleries/projects/1901-pennsylvania-ave-fort-washington";
+const PREFIX = "Galleries/projects/stone-manor-fort-washington";
 
 function image(shoot: string, file: string, alt: string): ProjectImage {
   return {
-    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/1901-pennsylvania-ave-fort-washington/${shoot}/${file}`),
+    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/stone-manor-fort-washington/${shoot}/${file}`),
     alt,
     shootId: shoot,
   };
 }
 
-/** Generated from project-selections/1901-pennsylvania-ave-fort-washington.json — edit that, then re-run
+/** Generated from project-selections/stone-manor-fort-washington.json — edit that, then re-run
  *  scripts/generate-project-pages.mjs. Source: CRM project cmnnbw6wv04xn3mnp9ug8gtq8. */
 export const project: Project = {
-  slug: "1901-pennsylvania-ave-fort-washington",
-  title: "1901 Pennsylvania Ave, Fort Washington",
+  slug: "stone-manor-fort-washington",
+  title: "A Stone Manor — Fort Washington",
   description:
-    "A stone manor in Fort Washington — twilight exteriors, a spiral stair shot from above, and a library with a door hidden in the bookcase.",
-  type: "Real Estate",
+    "A stone manor in Fort Washington photographed for the architects — twilight exteriors, a spiral stair from above, and a library with a door hidden in the bookcase.",
+  type: "Commercial",
 
   shoots: [
     {
@@ -28,22 +28,23 @@ export const project: Project = {
     },
   ],
 
-  address: "1901 Pennsylvania Ave, Fort Washington, PA",
   locality: "Fort Washington, PA",
 
-  industries: ["real-estate"],
-  services: ["Architectural photography", "Interior photography", "Twilight photography"],
+  industries: ["architecture"],
+  services: ["Architectural photography", "Interior photography"],
 
   credits: [
     {
       name: "Susan Asher",
-      role: "Listing Agent",
+      role: "Architect",
+      company: "Asher + Slaunwhite Architects",
     },
   ],
 
   intro: [
-    "Fieldstone and white trim under a slate roof, with a portico and a Japanese maple at the door. We shot the exteriors twice, once at dusk and once in full summer, because the stone reads as two different buildings depending on the light.",
-    "The stair is the thing. It winds the full height of the house and the only way to photograph it honestly is from directly above, looking down the well — a frame that takes a while to set up and about a second to understand.",
+    "Photographed for Asher + Slaunwhite rather than for a sale, so the brief was the building: how the stone meets the ground, how the plan turns, how the light falls through the day.",
+    "The spiral stair is shot straight down, which is the only angle that shows it as the geometric object it is.",
+    "Twilight on the exteriors because stone at dusk holds its colour and the windows carry warmth, where midday flattens both.",
   ],
 
   images: [

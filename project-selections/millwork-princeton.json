@@ -5,7 +5,7 @@
   "type": "Commercial",
   "locality": "Princeton, NJ",
   "industries": [
-    "commercial"
+    "interior-design"
   ],
   "services": [
     "Interior photography",
@@ -71,5 +71,10 @@
       "name": "alabaster-fitting",
       "alt": "An alabaster ceiling fitting from below"
     }
-  ]
+  ],
+  "client": {
+    "name": "Nancy Gracia",
+    "role": "Interior Designer",
+    "company": "Bare Root Designs"
+  }
 }
