@@ -22,8 +22,9 @@ import { usePrefersReducedMotion } from "@/lib/usePrefersReducedMotion";
  * now carried on the hero itself.
  */
 
-const HEADLINE = "Breathe. We've got this.";
-const SUBLINE = "Photography, film and social for property, hospitality and design.";
+const HEADLINE = "Make your vision impossible to ignore";
+const SUBLINE =
+  "Strategic visuals. Creative storytelling. Content that moves your brand forward.";
 const WORDS = HEADLINE.split(" ");
 
 const ease = [0.22, 1, 0.36, 1] as const;
@@ -128,7 +129,12 @@ function HeroVideo({ scale }: { scale?: MotionValue<number> }) {
 
 function Headline({ children }: { children: React.ReactNode }) {
   return (
-    <h1 className="max-w-5xl font-display text-4xl leading-[1.02] tracking-[-0.02em] text-white sm:text-5xl md:text-6xl lg:max-w-none lg:whitespace-nowrap lg:text-[min(6.6vw,6.75rem)]">
+    // Two lines by design. The previous headline was 24 characters and fitted
+    // on one line at 6.6vw; this one is 37, and forcing it onto one line drops
+    // the type to roughly 58px at 1440 — a longer, quieter headline, which is
+    // the opposite of the brief. Capping the measure at 20ch breaks it after
+    // "vision" and buys back the size: about 108px a line.
+    <h1 className="max-w-[20ch] font-display text-4xl leading-[0.98] tracking-[-0.02em] text-white sm:text-5xl md:text-6xl lg:text-[min(7.4vw,7rem)]">
       {children}
     </h1>
   );

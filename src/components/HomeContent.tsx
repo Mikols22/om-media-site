@@ -1,5 +1,6 @@
 "use client";
 
+import BreathingIntro from "@/components/BreathingIntro";
 import BuildSequence from "@/components/BuildSequence";
 import AboutStory from "@/components/AboutStory";
 import ContactTeaser from "@/components/ContactTeaser";
@@ -11,6 +12,11 @@ import StickyPortfolio from "@/components/StickyPortfolio";
 export default function HomeContent() {
   return (
     <>
+      {/* The landing screen: once per session, dismissed by any input.
+          Mounted here rather than in the root layout so a fault in it can
+          only ever affect the home page. */}
+      <BreathingIntro />
+
       <HeroHeadlineReveal />
 
       {/* Cinematic Apple Scroll Component */}

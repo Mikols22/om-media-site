@@ -28,8 +28,12 @@ import { useEffect, useState } from "react";
  *   once per session   sessionStorage, so it is a greeting rather than a toll
  *                      gate on every navigation
  *   never traps        any click, key, scroll or touch dismisses it instantly
- *   never required     reduced-motion skips it entirely, and if the storage
- *                      read throws, it still shows at most once and leaves
+ *   never required     reduced motion gets the wordmark still, held briefly
+ *                      and then gone — it was skipping the greeting entirely,
+ *                      which on phones (where Reduce Motion is commonly on)
+ *                      meant a share of visitors saw no brand moment at all.
+ *                      If the storage read throws it still shows at most once
+ *                      and leaves
  *
  * It overlays rather than blocks: the page renders behind it the whole time,
  * so nothing about the real load is delayed by this.
@@ -41,6 +45,8 @@ const HOLD = 0.2;
 const EXHALE = 1.45;
 const WORDMARK_AT = INHALE + HOLD + EXHALE - 0.35;
 const LEAVE_AT = WORDMARK_AT + 0.95;
+// Reduced motion: long enough to read, short enough not to be a toll gate.
+const STILL_AT = 1.15;
 
 const easeOut = [0.16, 1, 0.3, 1] as const;
 // Slow at both ends — the curve the breath itself runs on.
@@ -51,7 +57,6 @@ export default function BreathingIntro() {
   const [show, setShow] = useState(false);
 
   useEffect(() => {
-    if (reduced) return;
     let seen = false;
     try {
       seen = sessionStorage.getItem(SEEN_KEY) === "1";
@@ -60,13 +65,21 @@ export default function BreathingIntro() {
       // Private mode and locked-down browsers throw here. Showing it once and
       // moving on is the right failure: the page is never held up either way.
     }
+    // Whether to greet this visitor is held in sessionStorage, which exists
+    // only on the client, so it cannot be a lazy initial state without a
+    // hydration mismatch. Reading an external system on mount is the case the
+    // rule's own text allows; it fires because the read is synchronous rather
+    // than inside a subscription callback. Deferring it by a frame would let
+    // the page paint before the overlay arrived — a visible flash, which is
+    // worse than the cascading render this warns about.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     if (!seen) setShow(true);
-  }, [reduced]);
+  }, []);
 
   useEffect(() => {
     if (!show) return;
     const done = () => setShow(false);
-    const timer = window.setTimeout(done, LEAVE_AT * 1000);
+    const timer = window.setTimeout(done, (reduced ? STILL_AT : LEAVE_AT) * 1000);
     const opts = { passive: true } as const;
     window.addEventListener("pointerdown", done, opts);
     window.addEventListener("keydown", done);
@@ -79,7 +92,7 @@ export default function BreathingIntro() {
       window.removeEventListener("wheel", done);
       window.removeEventListener("touchstart", done);
     };
-  }, [show]);
+  }, [show, reduced]);
 
   // The three legs of one breath, as keyframes with per-leg easing.
   const breath = {
@@ -112,16 +125,24 @@ export default function BreathingIntro() {
           <motion.div
             className="pointer-events-none absolute h-[60vmin] w-[60vmin] rounded-full"
             style={{ background: "radial-gradient(circle, rgba(255,247,232,0.13) 0%, transparent 68%)" }}
-            initial={{ scale: 0.7, opacity: 0 }}
-            animate={{ scale: [0.7, 1.25, 1.25, 0.95], opacity: [0, 0.9, 0.9, 0.3] }}
-            transition={breathTiming}
+            initial={reduced ? { scale: 1.1, opacity: 0.55 } : { scale: 0.7, opacity: 0 }}
+            animate={
+              reduced
+                ? { scale: 1.1, opacity: 0.55 }
+                : { scale: [0.7, 1.25, 1.25, 0.95], opacity: [0, 0.9, 0.9, 0.3] }
+            }
+            transition={reduced ? { duration: 0 } : breathTiming}
           />
 
           <motion.span
             className="relative font-display text-[22vmin] leading-none text-white sm:text-[16vmin]"
-            initial={{ scale: 0.94, opacity: 0.28, letterSpacing: "0.42em" }}
-            animate={breath}
-            transition={breathTiming}
+            initial={
+              reduced
+                ? { scale: 1, opacity: 1, letterSpacing: "0.5em" }
+                : { scale: 0.94, opacity: 0.28, letterSpacing: "0.42em" }
+            }
+            animate={reduced ? { scale: 1, opacity: 1, letterSpacing: "0.5em" } : breath}
+            transition={reduced ? { duration: 0 } : breathTiming}
           >
             {/* the tracking pushes the pair right; pull it back so OM sits centred */}
             <span className="inline-block translate-x-[0.25em]">OM</span>
@@ -130,9 +151,13 @@ export default function BreathingIntro() {
           <motion.span
             className="relative mt-[3vmin] text-[2.6vmin] uppercase text-white/55 sm:text-[1.5vmin]"
             style={{ letterSpacing: "0.62em" }}
-            initial={{ opacity: 0, y: 6 }}
+            initial={reduced ? { opacity: 1, y: 0 } : { opacity: 0, y: 6 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: WORDMARK_AT, ease: easeOut }}
+            transition={
+              reduced
+                ? { duration: 0 }
+                : { duration: 0.8, delay: WORDMARK_AT, ease: easeOut }
+            }
           >
             <span className="inline-block translate-x-[0.31em]">Media</span>
           </motion.span>

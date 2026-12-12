@@ -70,11 +70,13 @@ export default function RootLayout({
           {children}
           <Footer />
         </SmoothScroll>
-        {/* Temporarily unmounted. This threw on hydration and, being in the
-            root layout, took every page on the site down with it. It goes back
-            in once the animation is fixed and verified in a browser — a
-            decorative overlay is never worth an outage. */}
-        {/* <BreathingIntro /> */}
+        {/* BreathingIntro is deliberately NOT here. It lived in this layout
+            and, when it was suspected of throwing on hydration, every one of
+            the site's 130 pages went down with it. It now mounts on the home
+            page alone (HomeContent), which is both what the brief asked for —
+            a landing screen — and the structural guard: a fault in a
+            decorative overlay can no longer reach a project page. Anything
+            mounted in this file runs on every route; weigh it accordingly. */}
         <Analytics />
       </body>
     </html>
