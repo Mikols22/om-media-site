@@ -41,6 +41,14 @@ export const project: Project = {
     },
   ],
 
+  videos: [
+    {
+      title: "The Farm House at None Such — a Bucks County farm stay",
+      youTubeId: "xEdM1CQkTo0",
+      orientation: "landscape",
+    },
+  ],
+
   intro: [
     "A farmhouse is photographed the way a guest arrives at it: the door, then the rooms they will sleep in, then the view they will have breakfast in front of.",
     "The porches do the most work. Anyone deciding where to stay is really deciding where they will sit at six in the evening, so those frames are shot late with the table already laid.",

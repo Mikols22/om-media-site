@@ -49,6 +49,10 @@ export const farmStaySightUnseen: BlogPost = {
     { type: "p", text: "A serious range in a rental says something no caption can: that the house expects you to cook properly in it. For a group of fourteen that is most of the holiday — one long dinner someone actually made. Photograph the kitchen as a passing detail and you have thrown away the argument." },
     { type: "image", src: img("04-kitchen-range.jpg"), alt: "The kitchen and its professional range at The Farm House at None Such" },
 
+    { type: "h2", text: "The Film" },
+    { type: "p", text: "Stills answer the questions. The film does the thing stills cannot, which is show you how the house feels to move through — the walk onto the porch, the light crossing the rooms, the fields past the rail." },
+    { type: "video", youTubeId: "xEdM1CQkTo0", title: "The Farm House at None Such — a Bucks County farm stay" },
+
     { type: "h2", text: "If You Rent a Property Online" },
     { type: "p", text: "Whether it is a farmhouse, a shore house or a cabin, the same things decide it:" },
     { type: "ul", items: [
