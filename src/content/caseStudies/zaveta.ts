@@ -164,26 +164,35 @@ export const zaveta = {
   posts: null as string[] | null,
 
   /**
-   * The gallery. Built as a list so more shoots drop in as data rather than
-   * as layout work — but every entry has to be a ZAVETA build.
+   * The gallery, across both Zaveta builds on the site.
    *
-   * Only one Zaveta shoot is on the site (Princeton), so that is all this
-   * holds. Mixing in another client's houses would read, to anyone looking
-   * at a Zaveta case study, as Zaveta's work. That is the same fabrication
-   * as a made-up number, just harder to catch.
+   * Washington Crossing leads because it is the better story: your own
+   * picks file records it as "full build documented foundation->finish,
+   * 176 frames", and the ten selected run framed-and-open, roof going on,
+   * finished, interiors. A case study for a builder should show a house
+   * being built, not only a house standing.
    *
-   * `span` drives the layout: "wide" takes the full width, "tall" a portrait
-   * half. Varying them is what stops six photographs of one house reading as
-   * a contact sheet.
+   * Princeton closes it with finished detail on a second house, so the page
+   * is not one address.
+   *
+   * `span` drives the layout — "wide" full width, "tall" a portrait half.
+   * Varying them is what stops a set of frames reading as a contact sheet.
+   *
+   * Both entries here are Zaveta builds, confirmed from the CRM
+   * attribution. Nothing from another client goes in this list: on a Zaveta
+   * case study, every house on the page reads as a Zaveta house.
    */
   gallery: [
-    { index: 1, span: "wide", project: "Princeton" },
-    { index: 3, span: "tall", project: "Princeton" },
-    { index: 5, span: "tall", project: "Princeton" },
-    { index: 2, span: "wide", project: "Princeton" },
-    { index: 7, span: "tall", project: "Princeton" },
-    { index: 9, span: "tall", project: "Princeton" },
-  ] as { index: number; span: "wide" | "tall"; project: string }[],
+    { source: "washingtonCrossing", index: 1, span: "wide" },
+    { source: "washingtonCrossing", index: 0, span: "tall" },
+    { source: "washingtonCrossing", index: 2, span: "tall" },
+    { source: "washingtonCrossing", index: 3, span: "wide" },
+    { source: "washingtonCrossing", index: 5, span: "tall" },
+    { source: "washingtonCrossing", index: 6, span: "tall" },
+    { source: "princeton", index: 1, span: "wide" },
+    { source: "princeton", index: 3, span: "tall" },
+    { source: "princeton", index: 5, span: "tall" },
+  ] as { source: "princeton" | "washingtonCrossing"; index: number; span: "wide" | "tall" }[],
 
   /**
    * A reel for the page. Zaveta's best-performing post by a distance —

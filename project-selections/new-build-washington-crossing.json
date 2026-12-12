@@ -72,5 +72,9 @@
       "name": "elevation-finished",
       "alt": "The completed elevation from the drive"
     }
-  ]
+  ],
+  "client": {
+    "name": "Zaveta Custom Homes",
+    "role": "Builder"
+  }
 }

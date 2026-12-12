@@ -33,6 +33,12 @@ export const project: Project = {
   industries: ["commercial"],
   services: ["Construction photography", "Architectural photography", "Aerial photography"],
 
+  credits: [
+    {
+      name: "Zaveta Custom Homes",
+      role: "Builder",
+    },
+  ],
 
   intro: [
     "Photographed for the builder over the length of the job rather than once at the end. The drone went up at each stage, so the same roofline appears open to the sky, then sheathed, then shingled.",

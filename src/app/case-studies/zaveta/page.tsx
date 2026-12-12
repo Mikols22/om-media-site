@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { project as princeton } from "@/content/projects/new-build-princeton-zaveta";
+import { project as washingtonCrossing } from "@/content/projects/new-build-washington-crossing";
 import { missingFromZaveta, zaveta } from "@/content/caseStudies/zaveta";
 
 /**
@@ -262,7 +263,9 @@ export default function ZavetaCaseStudy() {
               reads as a contact sheet, not a portfolio. */}
           <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
             {zaveta.gallery.map((slot) => {
-              const image = princeton.images[slot.index];
+              const source =
+                slot.source === "princeton" ? princeton : washingtonCrossing;
+              const image = source.images[slot.index];
               if (!image) return null;
               const wide = slot.span === "wide";
               return (
@@ -288,8 +291,8 @@ export default function ZavetaCaseStudy() {
             })}
           </div>
           <p className="mt-5 text-sm text-white/40">
-            {princeton.title} — one of Zaveta&rsquo;s builds, photographed by
-            OM Media.
+            {washingtonCrossing.title} and {princeton.title} — two Zaveta
+            builds, photographed by OM Media.
           </p>
 
           <div className="mt-10">
@@ -309,7 +312,7 @@ export default function ZavetaCaseStudy() {
           </div>
 
           <div className="mt-10">
-            <Todo needs="More Zaveta shoots. Only the Princeton build is on the site, so this gallery is one house. The exports show others worth showing — Stonebridge Crossing, the pool project, the autumn aerial. Photographs from a different client would misrepresent whose work this is, so they are not an option here." />
+            <Todo needs="More Zaveta shoots. Two are on the site now, and the Washington Crossing build has 176 frames in the CRM against the 10 selected — worth a wider pick for this page. The analytics also show builds not shot here at all: 3 Stonebridge Crossing, the pool project, the autumn aerial." />
           </div>
         </section>
 
