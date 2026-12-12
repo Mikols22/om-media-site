@@ -5,12 +5,14 @@ import { realEstatePhotographyGuide } from "./posts/complete-guide-to-real-estat
 import { socialMediaMarketingGuide } from "./posts/social-media-marketing-for-realtors-builders-designers-and-restaurants";
 import { turbyfillRemodel } from "./posts/stephen-turbyfill-great-remodel-vs-expensive-mistake";
 import { customMillwork } from "./posts/why-custom-millwork-is-a-top-luxury-home-investment";
+import { farmStaySightUnseen } from "./posts/photographing-a-farm-stay-guests-book-sight-unseen";
 import { hotelPhotographyBookings } from "./posts/why-hotels-need-professional-photography-to-increase-bookings";
 import { interiorDesignerPhotography } from "./posts/why-interior-designers-need-professional-photography";
 import { bucksCountyListingsSellFaster } from "./posts/why-professional-real-estate-photography-sells-homes-faster-in-bucks-county";
 
 // Newest first. Add new posts to this array; ordering is derived from `date`.
 export const blogPosts: BlogPost[] = [
+  farmStaySightUnseen,
   speakeasyLowerLevel,
   benMaurerReputation,
   turbyfillRemodel,
