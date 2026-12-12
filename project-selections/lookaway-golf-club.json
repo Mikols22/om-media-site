@@ -1,0 +1,105 @@
+{
+  "slug": "lookaway-golf-club",
+  "crmProjectId": null,
+  "title": "Lookaway Golf Club",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "date": "2022-06-07",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "source": {
+    "system": "hdphotohub",
+    "siteId": 588274
+  },
+  "client": {
+    "name": "Lookaway Golf Club",
+    "role": "Client"
+  },
+  "industries": [
+    "golf-courses"
+  ],
+  "services": [
+    "Hospitality photography",
+    "Architectural photography",
+    "Lifestyle photography"
+  ],
+  "description": "A club shoot at Lookaway Golf Club in New Hope — the course at sunrise, the stone clubhouse, the pro shop, and members on the range.",
+  "intro": [
+    "The first frame is the whole reason to be there at that hour: sprinklers running across the fairway with the sun still low, which is a picture of a course that cannot be taken at any other time of day.",
+    "After that the shoot splits the way a club does. The course for golfers, the clubhouse and terrace for everyone they bring, the pro shop because it is a business of its own, and the range because that is where most members actually spend their time.",
+    "Instruction gets real coverage rather than a token frame. A lesson in progress is the clearest evidence a club can show that it will take a beginner seriously, and it is what a prospective member is quietly worried about.",
+    "Shot in June, with the course at its fullest."
+  ],
+  "images": [
+    {
+      "n": 1,
+      "name": "sunrise-sprinklers",
+      "alt": "Sunrise over the course, sprinklers running"
+    },
+    {
+      "n": 35,
+      "name": "fairway-from-clubhouse",
+      "alt": "The fairway from the clubhouse"
+    },
+    {
+      "n": 90,
+      "name": "across-the-water",
+      "alt": "A hole across the water"
+    },
+    {
+      "n": 77,
+      "name": "green-and-flag",
+      "alt": "A green and its flag"
+    },
+    {
+      "n": 4,
+      "name": "stone-clubhouse",
+      "alt": "The stone clubhouse"
+    },
+    {
+      "n": 6,
+      "name": "the-pergola",
+      "alt": "The pergola walk"
+    },
+    {
+      "n": 37,
+      "name": "terrace-umbrellas",
+      "alt": "The terrace under its umbrellas"
+    },
+    {
+      "n": 16,
+      "name": "pro-shop",
+      "alt": "The pro shop"
+    },
+    {
+      "n": 23,
+      "name": "shoes-on-display",
+      "alt": "Shoes on display"
+    },
+    {
+      "n": 33,
+      "name": "the-staff-board",
+      "alt": "The club's staff board"
+    },
+    {
+      "n": 45,
+      "name": "teeing-off",
+      "alt": "Teeing off"
+    },
+    {
+      "n": 88,
+      "name": "shot-across-water",
+      "alt": "A shot across the water"
+    },
+    {
+      "n": 57,
+      "name": "a-lesson",
+      "alt": "A lesson on the range"
+    },
+    {
+      "n": 108,
+      "name": "basket-of-balls",
+      "alt": "A basket of balls"
+    }
+  ]
+}

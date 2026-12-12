@@ -95,6 +95,7 @@ import { project as capeHouseWestHarwich } from "@/content/projects/cape-house-w
 import { project as communityBrandShootDoylestown } from "@/content/projects/community-brand-shoot-doylestown";
 import { project as corporateHeadshotsCranford } from "@/content/projects/corporate-headshots-cranford";
 import { project as darkKitchenNewHopeRiverRd } from "@/content/projects/dark-kitchen-new-hope-river-rd";
+import { project as doylestownCountryClub } from "@/content/projects/doylestown-country-club";
 import { project as fairmountCountryClub } from "@/content/projects/fairmount-country-club";
 import { project as flourtownKitchenTotalPro } from "@/content/projects/flourtown-kitchen-total-pro";
 import { project as gemmiDeckAndPorchYardley } from "@/content/projects/gemmi-deck-and-porch-yardley";
@@ -105,6 +106,7 @@ import { project as kitchenAndBathsDoylestownRidings } from "@/content/projects/
 import { project as kitchenNewtownPrivet } from "@/content/projects/kitchen-newtown-privet";
 import { project as kitchenRenovationWarrington } from "@/content/projects/kitchen-renovation-warrington";
 import { project as lightingTrainingDayConshohocken } from "@/content/projects/lighting-training-day-conshohocken";
+import { project as lookawayGolfClub } from "@/content/projects/lookaway-golf-club";
 import { project as millLoftWilmington } from "@/content/projects/mill-loft-wilmington";
 import { project as millworkPrinceton } from "@/content/projects/millwork-princeton";
 import { project as modernAgrarianHouseAmbler } from "@/content/projects/modern-agrarian-house-ambler";
@@ -234,6 +236,7 @@ export const projects: Project[] = [
   communityBrandShootDoylestown,
   corporateHeadshotsCranford,
   darkKitchenNewHopeRiverRd,
+  doylestownCountryClub,
   fairmountCountryClub,
   flourtownKitchenTotalPro,
   gemmiDeckAndPorchYardley,
@@ -244,6 +247,7 @@ export const projects: Project[] = [
   kitchenNewtownPrivet,
   kitchenRenovationWarrington,
   lightingTrainingDayConshohocken,
+  lookawayGolfClub,
   millLoftWilmington,
   millworkPrinceton,
   modernAgrarianHouseAmbler,

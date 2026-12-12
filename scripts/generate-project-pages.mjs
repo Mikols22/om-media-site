@@ -26,6 +26,39 @@ const camel = (slug) => slug.replace(/[^a-z0-9]+(.)/gi, (_, c) => c.toUpperCase(
 
 /** A selection carries either one shoot inline, or several under `shoots`.
  *  Normalising here keeps every downstream path identical. */
+// A shoot comes from the CRM or, for the pre-CRM back catalogue, from
+// HDPhotoHub. Before this existed the generator assumed the CRM and wrote
+// projectId: "null" for anything else, which produced a page that looked
+// right and a manifest the sync could never resolve.
+function sourceOf(sh) {
+  if (sh.source?.system === "hdphotohub") {
+    return { system: "hdphotohub", siteId: sh.source.siteId };
+  }
+  return { system: "crm", projectId: sh.crmProjectId };
+}
+
+// Written in the file's own style rather than via JSON.stringify, so adding
+// HDPhotoHub support does not reformat the source line of all 127 CRM pages
+// and bury the real change in a 128-file diff.
+function sourceLiteral(sh) {
+  const source = sourceOf(sh);
+  return source.system === "hdphotohub"
+    ? `{ system: "hdphotohub", siteId: ${source.siteId} }`
+    : `{ system: "crm", projectId: "${esc(source.projectId)}" }`;
+}
+
+// The manifest additionally tells the sync where to read the originals from.
+// A CRM shoot has an export on disk; an HDPhotoHub shoot is fetched from the
+// API by site id, so an exportPath there would be a path to nothing.
+function manifestSourceOf(sh) {
+  const source = sourceOf(sh);
+  if (source.system === "hdphotohub") return source;
+  return {
+    ...source,
+    exportPath: `~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-${sh.crmProjectId}.json`,
+  };
+}
+
 function shootsOf(sel) {
   if (sel.shoots?.length) {
     return sel.shoots.map((sh, i) => ({
@@ -33,6 +66,7 @@ function shootsOf(sel) {
       label: sh.label ?? "Shoot",
       date: sh.date ?? null,
       crmProjectId: sh.crmProjectId ?? sel.crmProjectId,
+      source: sh.source ?? sel.source ?? null,
       images: sh.images ?? [],
       floorPlans: sh.floorPlans ?? [],
     }));
@@ -42,6 +76,7 @@ function shootsOf(sel) {
     label: sel.shootLabel ?? "Shoot",
     date: sel.date ?? null,
     crmProjectId: sel.crmProjectId,
+    source: sel.source ?? null,
     images: sel.images ?? [],
     floorPlans: sel.floorPlans ?? [],
   }];
@@ -105,7 +140,7 @@ export const project: Project = {
   type: "${sel.type ?? "Real Estate"}",
 
   shoots: [
-${shoots.map((sh) => `    {\n      id: "${sh.id}",${sh.label && sh.label !== "Shoot" ? `\n      label: "${esc(sh.label)}",` : ""}${sh.date ? `\n      date: "${sh.date}",` : ""}\n      source: { system: "crm", projectId: "${esc(sh.crmProjectId)}" },\n    },`).join("\n")}
+${shoots.map((sh) => `    {\n      id: "${sh.id}",${sh.label && sh.label !== "Shoot" ? `\n      label: "${esc(sh.label)}",` : ""}${sh.date ? `\n      date: "${sh.date}",` : ""}\n      source: ${sourceLiteral(sh)},\n    },`).join("\n")}
   ],
 ${(sel.type ?? "Real Estate") === "Real Estate" && sel.address ? `\n  address: "${esc(sel.address)}",` : ""}
   locality: "${esc(sel.locality)}",
@@ -132,11 +167,7 @@ function manifest(sel) {
       id: sh.id,
       label: sh.label,
       date: sh.date,
-      source: {
-        system: "crm",
-        projectId: sh.crmProjectId,
-        exportPath: `~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-${sh.crmProjectId}.json`,
-      },
+      source: manifestSourceOf(sh),
       select: [...sh.images, ...sh.floorPlans].map((im) => ({ n: im.n, name: im.name })),
     })),
   };

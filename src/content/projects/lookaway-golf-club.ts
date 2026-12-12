@@ -1,0 +1,66 @@
+import { getAssetUrl } from "@/lib/assets";
+import type { Project, ProjectImage } from "@/content/projects/types";
+
+const PREFIX = "Galleries/projects/lookaway-golf-club";
+
+function image(shoot: string, file: string, alt: string): ProjectImage {
+  return {
+    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/lookaway-golf-club/${shoot}/${file}`),
+    alt,
+    shootId: shoot,
+  };
+}
+
+/** Generated from project-selections/lookaway-golf-club.json — edit that, then re-run
+ *  scripts/generate-project-pages.mjs. Source: CRM project null. */
+export const project: Project = {
+  slug: "lookaway-golf-club",
+  title: "Lookaway Golf Club",
+  description:
+    "A club shoot at Lookaway Golf Club in New Hope — the course at sunrise, the stone clubhouse, the pro shop, and members on the range.",
+  type: "Commercial",
+
+  shoots: [
+    {
+      id: "main",
+      date: "2022-06-07",
+      source: { system: "hdphotohub", siteId: 588274 },
+    },
+  ],
+
+  locality: "New Hope, PA",
+
+  industries: ["golf-courses"],
+  services: ["Hospitality photography", "Architectural photography", "Lifestyle photography"],
+
+  credits: [
+    {
+      name: "Lookaway Golf Club",
+      role: "Client",
+    },
+  ],
+
+  intro: [
+    "The first frame is the whole reason to be there at that hour: sprinklers running across the fairway with the sun still low, which is a picture of a course that cannot be taken at any other time of day.",
+    "After that the shoot splits the way a club does. The course for golfers, the clubhouse and terrace for everyone they bring, the pro shop because it is a business of its own, and the range because that is where most members actually spend their time.",
+    "Instruction gets real coverage rather than a token frame. A lesson in progress is the clearest evidence a club can show that it will take a beginner seriously, and it is what a prospective member is quietly worried about.",
+    "Shot in June, with the course at its fullest.",
+  ],
+
+  images: [
+    image("main", "01-sunrise-sprinklers.jpg", "Sunrise over the course, sprinklers running"),
+    image("main", "02-fairway-from-clubhouse.jpg", "The fairway from the clubhouse"),
+    image("main", "03-across-the-water.jpg", "A hole across the water"),
+    image("main", "04-green-and-flag.jpg", "A green and its flag"),
+    image("main", "05-stone-clubhouse.jpg", "The stone clubhouse"),
+    image("main", "06-the-pergola.jpg", "The pergola walk"),
+    image("main", "07-terrace-umbrellas.jpg", "The terrace under its umbrellas"),
+    image("main", "08-pro-shop.jpg", "The pro shop"),
+    image("main", "09-shoes-on-display.jpg", "Shoes on display"),
+    image("main", "10-the-staff-board.jpg", "The club's staff board"),
+    image("main", "11-teeing-off.jpg", "Teeing off"),
+    image("main", "12-shot-across-water.jpg", "A shot across the water"),
+    image("main", "13-a-lesson.jpg", "A lesson on the range"),
+    image("main", "14-basket-of-balls.jpg", "A basket of balls"),
+  ],
+};
