@@ -36,9 +36,27 @@ export function ogCard(title: string, tag?: string) {
   ];
 }
 
-/** A real photograph from the page. Always the better option when one exists. */
+/**
+ * A real photograph from the page. Always the better option when one exists.
+ *
+ * Served through Next's image optimizer rather than as the original file.
+ * Measured on the live site before this was added: /portfolio/commercial was
+ * handing out a 10MB, 5400px JPEG as its social image. Facebook rejects
+ * anything over 8MB outright, so that page had a share image that silently
+ * did not exist, and the 1.2MB ones were over WhatsApp's limit too. At w=1200
+ * the same frames come back a couple of hundred KB.
+ *
+ * The optimizer answers with the original format unless the request says it
+ * takes webp, and scrapers send Accept: *\/*, so Facebook gets JPEG.
+ *
+ * No width or height is declared. The optimizer preserves aspect ratio, so a
+ * 3:2 frame comes back 1200x800, not 1200x630 — claiming 630 would be a lie
+ * that platforms use for layout. Cards keep their dimensions because those we
+ * control exactly.
+ */
 export function ogPhoto(url: string, alt: string) {
-  return [{ url, ...OG_SIZE, alt }];
+  const optimized = `/_next/image?url=${encodeURIComponent(url)}&w=1200&q=72`;
+  return [{ url: optimized, alt }];
 }
 
 /**
