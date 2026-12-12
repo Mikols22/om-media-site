@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import ProjectVideoEmbed from "@/components/ProjectVideoEmbed";
 import PortfolioGallery from "@/components/PortfolioGallery";
+import RelatedProjects from "@/components/RelatedProjects";
 import ServiceCTA from "@/components/ServiceCTA";
 import { categoryHref, industryItems } from "@/content/industries";
 import { getProject, projects } from "@/content/projects";
@@ -278,6 +279,8 @@ export default async function ProjectPage({
           </div>
         </section>
       )}
+
+      <RelatedProjects project={project} />
 
       <ServiceCTA
         title="Have a project like this?"
