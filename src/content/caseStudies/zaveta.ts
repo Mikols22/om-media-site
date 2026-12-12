@@ -77,21 +77,39 @@ export const zaveta = {
    * 410,000 views and immediately wonders what it cost in ad spend, and the
    * next figure answers them before they ask.
    */
+  /**
+   * Meta Business Suite exports, Nov 14 2023 – Dec 11 2026. OM Media took
+   * the account on in 2024, so the window opens on a pre-takeover baseline —
+   * which is what every "+100%" in those exports is measuring against.
+   *
+   * These replace the deck's "2026 at a glance" figures, which did not
+   * survive the check: the deck claimed 410K views for 2026 alone, and the
+   * export shows 301.4K for the whole three years. A single year cannot
+   * exceed its own three-year total, so the two are measuring different
+   * things and only one of them is on a screen Oscar can show a client.
+   *
+   * What DID reconcile: 1,225 Facebook followers plus 2,490 on Instagram is
+   * 3,715, which is the deck's "3,700 in total" exactly.
+   *
+   * Follower growth is given as both components, not just the sum. 511 and
+   * 637 are each measured; 1,148 is addition, and the reader can see the
+   * working rather than take it on trust.
+   */
   figures: [
     {
-      value: "410K",
-      label: "Views across Facebook and Instagram",
-      period: "2026 — Facebook up 157%, Instagram up 115%",
+      value: "301.4K",
+      label: "Views across Instagram and Facebook",
+      period: "Nov 2023 – Dec 2026 — Instagram 298,283, Facebook 3,140",
     },
     {
-      value: "7.9K",
+      value: "7.6K",
       label: "Likes, comments, shares and saves",
-      period: "2026 — Instagram up 232%",
+      period: "Reaching 22,100 accounts",
     },
     {
-      value: "795",
-      label: "New followers, to a total of 3,700",
-      period: "2026",
+      value: "1,148",
+      label: "New followers, to a total of 3,715",
+      period: "637 on Instagram, 511 on Facebook",
     },
     {
       value: "$0",
@@ -100,18 +118,46 @@ export const zaveta = {
     },
   ] as CaseStudyFigure[] | null,
 
-  /** The five best-performing posts of 2026, as recorded in the deck. */
+  /**
+   * The five best-performing posts across both accounts, from the Top
+   * content exports. These supersede the deck's list, which was Facebook
+   * only and so missed the biggest post of the lot by a factor of three:
+   * 3 Stonebridge Crossing did 59.8K on Instagram.
+   *
+   * The behind-the-scenes build post ran on both and did 13.3K and 13.1K —
+   * near-identical on two different audiences, which is the kind of thing
+   * worth noticing in a shoot plan.
+   */
   topPosts: [
-    { title: "“From the ground up” reel", date: "16 Feb", views: "21.4K" },
-    { title: "Pool project", date: "28 Aug", views: "11.6K" },
-    { title: "Build-progress reel", date: "17 Sep", views: "9.1K" },
-    { title: "Behind-the-scenes carousel", date: "11 Feb", views: "7.1K" },
-    { title: "Meet the team: Ed", date: "20 Jul", views: "6.5K" },
-  ] as { title: string; date: string; views: string }[] | null,
+    { title: "Welcome to 3 Stonebridge Crossing", where: "Instagram", date: "16 Mar", views: "59.8K" },
+    { title: "“From the ground up”", where: "Facebook", date: "16 Feb", views: "21.5K" },
+    { title: "Behind the scenes on a Zaveta build", where: "Instagram", date: "1 Dec", views: "13.3K" },
+    { title: "The pool project", where: "Facebook", date: "28 Aug", views: "11.6K" },
+    { title: "Progress on site", where: "Facebook", date: "17 Sep", views: "9.2K" },
+  ] as { title: string; where: string; date: string; views: string }[] | null,
 
-  /** Who the audience turned out to be. Straight from the deck. */
-  audience:
-    "Most of the audience is 35 to 54, in Doylestown, Buckingham, Newtown, Solebury, Warrington and Philadelphia.",
+  /**
+   * The followers, from the Demographics tab on both accounts.
+   *
+   * NOT from the "Potential audience" tab, which is the trap in this data.
+   * That tab reports New York 29.6%, Los Angeles 13.5%, Houston 11.7% —
+   * Meta's estimate of a reachable audience, not Zaveta's. Read off the
+   * wrong tab, this page would have told a Bucks County builder that
+   * Zaveta's following is in Manhattan, which is both false and the opposite
+   * of the argument it is making.
+   */
+  audience: {
+    summary:
+      "The audience is local, and in the age range that builds. Both accounts concentrate on 35 to 54, and 91% to 96% of followers are in the United States.",
+    cities: [
+      { name: "Doylestown, PA", facebook: "7.6%", instagram: "3.9%" },
+      { name: "Buckingham, PA", facebook: "4.7%", instagram: "3.7%" },
+      { name: "Philadelphia, PA", facebook: "4.2%", instagram: "6.2%" },
+      { name: "Newtown, PA", facebook: "2.3%", instagram: "1.8%" },
+      { name: "Warrington, PA", facebook: "2.2%", instagram: "1.6%" },
+      { name: "Solebury, PA", facebook: "1.7%", instagram: "2.0%" },
+    ],
+  },
 
   /** YouTube Short IDs or post permalinks. None of the 45 Shorts on the
    *  OM Media channel are Zaveta's, so these have to come from Oscar. */
@@ -129,7 +175,7 @@ export function missingFromZaveta(): string[] {
   if (!zaveta.since) gaps.push("When the engagement started");
   if (!zaveta.figures) gaps.push("Results — measured figures with their date ranges");
   gaps.push(
-    "Confirm — what the 2026 percentages compare against, and when OM Media took the account on",
+    "Reconcile — the 2027 deck claims 410K views for 2026, but the export shows 301.4K for 2023–2026. The deck slide needs correcting before it is shown again.",
   );
   if (!zaveta.posts) gaps.push("Example posts or reels");
   if (!zaveta.quote) gaps.push("A quote from Travis Zaveta");

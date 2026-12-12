@@ -162,12 +162,39 @@ export default function ZavetaCaseStudy() {
               <Todo needs="Two to four measured figures, each with the window it covers." />
             )}
 
-            {zaveta.audience && (
-              <p className="mt-12 max-w-2xl leading-relaxed text-white/60">
-                {zaveta.audience}
-              </p>
-            )}
           </Section>
+
+          {zaveta.audience && (
+            <Section title="Who is actually watching">
+              <p className="max-w-2xl leading-relaxed text-white/70">
+                {zaveta.audience.summary}
+              </p>
+              <table className="mt-8 w-full text-left">
+                <thead>
+                  <tr className="border-b border-white/10">
+                    <th className="pb-3 text-[11px] font-normal uppercase tracking-[0.18em] text-white/35">
+                      Followers by town
+                    </th>
+                    <th className="pb-3 text-right text-[11px] font-normal uppercase tracking-[0.18em] text-white/35">
+                      Facebook
+                    </th>
+                    <th className="pb-3 text-right text-[11px] font-normal uppercase tracking-[0.18em] text-white/35">
+                      Instagram
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {zaveta.audience.cities.map((city) => (
+                    <tr key={city.name} className="border-b border-white/5">
+                      <td className="py-3 text-white/75">{city.name}</td>
+                      <td className="py-3 text-right text-white/55">{city.facebook}</td>
+                      <td className="py-3 text-right text-white/55">{city.instagram}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </Section>
+          )}
 
           {zaveta.topPosts && (
             <Section title="The posts that carried it">
@@ -188,7 +215,7 @@ export default function ZavetaCaseStudy() {
                       <td className="py-4 pr-4 align-top text-white/75">
                         {post.title}
                         <span className="mt-1 block text-sm text-white/35">
-                          {post.date}
+                          {post.where} · {post.date}
                         </span>
                       </td>
                       <td className="py-4 text-right align-top font-display text-xl text-white">
@@ -199,7 +226,7 @@ export default function ZavetaCaseStudy() {
                 </tbody>
               </table>
               <p className="mt-6 text-sm text-white/40">
-                Video of real builds, every time.
+                Real builds, in progress. Every time.
               </p>
             </Section>
           )}
