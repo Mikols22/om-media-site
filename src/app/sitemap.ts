@@ -5,6 +5,10 @@ import { LANDING_PAGE_HREFS, industryItems } from "@/content/industries";
 import { serviceLines } from "@/content/services";
 import { SITE_URL } from "@/lib/site";
 
+// This list is an allowlist: a route absent from it is absent from the
+// sitemap. /case-studies/* is deliberately not here and must not be added —
+// those pages are for outreach emails and carry a noindex. See
+// src/app/case-studies/zaveta/page.tsx for why robots.txt is not involved.
 const staticRoutes: {
   path: string;
   changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"];

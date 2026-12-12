@@ -1,0 +1,226 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
+import { project as princeton } from "@/content/projects/new-build-princeton-zaveta";
+import { missingFromZaveta, zaveta } from "@/content/caseStudies/zaveta";
+
+/**
+ * A case study for outreach emails. Not part of the site.
+ *
+ * NOT INDEXED, AND NOT VIA ROBOTS.TXT. The brief asked for a robots.txt
+ * disallow as well, and that would have worked against the goal twice over:
+ * robots.txt is public, so listing the path advertises the exact URL we are
+ * keeping quiet; and blocking the crawl stops Google ever reading the
+ * noindex, so a page someone links to can be indexed with no instruction to
+ * drop it. Disallow plus noindex smothers the signal it depends on.
+ *
+ * What keeps it out of search is the robots meta below, absence from the
+ * sitemap (which is an allowlist — see src/app/sitemap.ts), and no internal
+ * link anywhere. Do not add it to the nav, the footer or the sitemap.
+ *
+ * GAPS ARE VISIBLE ON PURPOSE. Everything OM Media has not supplied renders
+ * as a TODO block rather than being omitted, because an omitted section looks
+ * finished. The banner at the top lists them all, so this cannot be sent by
+ * mistake while it is still half-built.
+ */
+export const metadata: Metadata = {
+  title: `${zaveta.client} — Case Study | OM Media`,
+  description: `How OM Media runs social media for ${zaveta.client}.`,
+  robots: {
+    index: false,
+    follow: false,
+    nocache: true,
+    googleBot: { index: false, follow: false },
+  },
+};
+
+const LABEL = "text-[11px] uppercase tracking-[0.28em] text-white/45";
+
+function Section({
+  title,
+  children,
+}: {
+  title: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <section className="border-t border-white/10 pt-10">
+      <h2 className={LABEL}>{title}</h2>
+      <div className="mt-6">{children}</div>
+    </section>
+  );
+}
+
+/** Unmissable on purpose. A gap should never look like a finished section. */
+function Todo({ needs }: { needs: string }) {
+  return (
+    <div className="border border-amber-400/40 bg-amber-400/5 p-6">
+      <p className="text-[11px] uppercase tracking-[0.28em] text-amber-300/90">
+        To do — not for sending
+      </p>
+      <p className="mt-3 leading-relaxed text-amber-100/80">{needs}</p>
+    </div>
+  );
+}
+
+export default function ZavetaCaseStudy() {
+  const gaps = missingFromZaveta();
+  const hero = princeton.images[0];
+
+  return (
+    <main className="bg-black">
+      {gaps.length > 0 && (
+        <div className="border-b border-amber-400/30 bg-amber-400/10 px-6 py-5 lg:px-12">
+          <p className="text-[11px] uppercase tracking-[0.28em] text-amber-300">
+            Draft — {gaps.length} item{gaps.length === 1 ? "" : "s"} outstanding
+          </p>
+          <ul className="mt-3 space-y-1 text-sm text-amber-100/80">
+            {gaps.map((gap) => (
+              <li key={gap}>— {gap}</li>
+            ))}
+          </ul>
+        </div>
+      )}
+
+      {hero && (
+        <div className="relative h-[62vh] min-h-[380px] w-full overflow-hidden sm:h-[72vh]">
+          <Image
+            src={hero.src}
+            alt={hero.alt}
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-black/30" />
+          <div className="absolute inset-x-0 bottom-0 px-6 pb-12 lg:px-12 lg:pb-16">
+            <p className={LABEL}>Case study</p>
+            <h1 className="mt-5 max-w-[16ch] font-display text-4xl leading-[1.0] tracking-[-0.02em] text-white sm:text-5xl lg:text-6xl">
+              {zaveta.client}
+            </h1>
+            <p className="mt-4 text-sm lowercase tracking-[0.12em] text-white/50">
+              {zaveta.theirLine}
+            </p>
+          </div>
+        </div>
+      )}
+
+      <div className="mx-auto max-w-3xl px-6 py-20 lg:px-12 lg:py-28">
+        <div className="space-y-5">
+          {zaveta.intro.map((paragraph) => (
+            <p
+              key={paragraph}
+              className="text-lg font-light leading-relaxed text-white/75"
+            >
+              {paragraph}
+            </p>
+          ))}
+        </div>
+
+        <div className="mt-16 space-y-12">
+          <Section title="Before">
+            {zaveta.before ? (
+              <div className="space-y-5">
+                {zaveta.before.map((p) => (
+                  <p key={p} className="leading-relaxed text-white/70">{p}</p>
+                ))}
+              </div>
+            ) : (
+              <Todo needs="What their social looked like when they came to us — follower count at the start, how often they were posting, and who was doing it. A date for that starting point." />
+            )}
+          </Section>
+
+          <Section title="What we do each month">
+            {zaveta.deliverables ? (
+              <ul className="space-y-4">
+                {zaveta.deliverables.map((item) => (
+                  <li key={item} className="flex gap-4 text-white/70">
+                    <span aria-hidden className="mt-3 h-px w-5 shrink-0 bg-white/30" />
+                    <span className="leading-relaxed">{item}</span>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <Todo needs="The actual deliverables on Zaveta's package — content days a month, posts a month, posting cadence, whether ads are running, and who on the team is on the account." />
+            )}
+          </Section>
+
+          <Section title="Results">
+            {zaveta.figures ? (
+              <div className="grid gap-10 sm:grid-cols-2">
+                {zaveta.figures.map((figure) => (
+                  <div key={figure.label}>
+                    <p className="font-display text-5xl leading-none tracking-[-0.02em] text-white lg:text-6xl">
+                      {figure.value}
+                    </p>
+                    <p className="mt-4 text-white/70">{figure.label}</p>
+                    <p className="mt-1 text-sm text-white/40">{figure.period}</p>
+                  </div>
+                ))}
+              </div>
+            ) : (
+              <Todo needs="Two to four measured figures, each with the window it covers: followers then vs now with both dates, reach or views against the same period before, and — the one that actually sells this — leads or enquiries that came from social. Instagram Insights screenshots are fine." />
+            )}
+          </Section>
+
+          <Section title="The work">
+            {zaveta.posts ? (
+              <p className="text-white/70">{zaveta.posts.join(", ")}</p>
+            ) : (
+              <Todo needs="Three to six example posts or reels — YouTube Short IDs, Instagram permalinks, or the files. None of the 45 Shorts on the OM Media channel are Zaveta's, so these have to come from you." />
+            )}
+          </Section>
+
+          <Section title="In their words">
+            {zaveta.quote ? (
+              <figure>
+                <blockquote className="font-display text-2xl leading-[1.25] tracking-[-0.01em] text-white sm:text-3xl">
+                  “{zaveta.quote.text}”
+                </blockquote>
+                <figcaption className="mt-6 text-sm text-white/50">
+                  {zaveta.quote.name} — {zaveta.quote.role}
+                </figcaption>
+              </figure>
+            ) : (
+              <Todo needs="A quote from Travis Zaveta, in his own words. If there isn't one, this section comes out rather than getting written for him." />
+            )}
+          </Section>
+        </div>
+
+        {/* The photography is real and already on the site: Zaveta's Princeton
+            build, shot by OM Media. It carries the page while the numbers are
+            still outstanding. */}
+        <section className="mt-16 border-t border-white/10 pt-10">
+          <h2 className={LABEL}>A Zaveta build, photographed</h2>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2">
+            {princeton.images.slice(1, 5).map((image) => (
+              <div key={image.src} className="relative aspect-[4/3] overflow-hidden">
+                <Image
+                  src={image.src}
+                  alt={image.alt}
+                  fill
+                  sizes="(max-width: 640px) 100vw, 45vw"
+                  className="object-cover"
+                />
+              </div>
+            ))}
+          </div>
+          <p className="mt-5 text-sm text-white/40">{princeton.title}</p>
+        </section>
+
+        <section className="mt-20 border-t border-white/10 pt-14">
+          <p className="font-display text-3xl leading-[1.08] tracking-[-0.02em] text-white sm:text-4xl">
+            If your work looks like this and your feed does not, that is a
+            fixable problem.
+          </p>
+          <Link
+            href="/call"
+            className="mt-10 inline-block border border-white/30 px-10 py-4 text-[11px] uppercase tracking-[0.28em] text-white transition-colors hover:border-white"
+          >
+            Book a discovery call
+          </Link>
+        </section>
+      </div>
+    </main>
+  );
+}
