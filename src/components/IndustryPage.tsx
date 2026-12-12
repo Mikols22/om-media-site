@@ -143,7 +143,7 @@ export default function IndustryPage({ slug }: { slug: string }) {
   // search terms live.
   const kickerText = content?.kicker;
   const kicker = kickerText ? (
-    <p className="mt-12 font-serif text-3xl text-neutral-500 sm:text-4xl" aria-label={kickerText}>
+    <p className="mt-12 font-display text-2xl uppercase tracking-[0.06em] text-neutral-500 sm:text-3xl" aria-label={kickerText}>
       <span aria-hidden="true">
         {kickerText.replace(/home$/i, "h")}
         <span className="text-white">OM</span>e

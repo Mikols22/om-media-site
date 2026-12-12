@@ -17,7 +17,7 @@ export default function RelatedProjects({ project }: { project: Project }) {
 
   return (
     <section className="border-t border-neutral-900 px-6 py-16 lg:px-12 lg:py-20">
-      <h2 className="font-serif text-2xl font-normal text-white lg:text-3xl">More work</h2>
+      <h2 className="font-display text-xl uppercase tracking-[0.08em] text-white lg:text-2xl">More work</h2>
       <ul className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
         {related.map((item) => {
           const cover = item.images[0];

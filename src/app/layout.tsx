@@ -1,6 +1,6 @@
 import { Analytics } from "@vercel/analytics/next";
 import type { Metadata } from "next";
-import { Instrument_Serif, Manrope } from "next/font/google";
+import { Archivo, Archivo_Black } from "next/font/google";
 import BreathingIntro from "@/components/BreathingIntro";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
@@ -10,20 +10,19 @@ import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 import { OG_IMAGE } from "@/lib/ogImage";
 
-// Display face for headlines. High-contrast editorial serif — the thing that
-// stops the site reading as a default Next.js scaffold, which Geist does on
-// sight. Only 400 weight exists, which suits the hero: luxury headlines are
-// set light and large, not bold and tight.
-const displaySerif = Instrument_Serif({
-  variable: "--font-display",
+// OM Media's brand face. One weight exists, and it is a heavy grotesque, so
+// everything set in it has to be given air: see the tracking on the hero.
+// Crammed up with negative letter-spacing this becomes the startup look it is
+// meant to replace.
+const displayBlack = Archivo_Black({
+  variable: "--font-archivo-black",
   subsets: ["latin"],
   weight: "400",
-  style: ["normal", "italic"],
 });
 
-// Body face. Quiet modern grotesque with slightly open counters; carries small
-// text and UI without competing with the serif.
-const bodySans = Manrope({
+// Same superfamily as the display face, which is why it sits under it without
+// arguing. Variable, so body copy can run light where the headlines are black.
+const bodySans = Archivo({
   variable: "--font-body",
   subsets: ["latin"],
 });
@@ -56,7 +55,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${displaySerif.variable} ${bodySans.variable} h-full antialiased`}
+      className={`${displayBlack.variable} ${bodySans.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-black">
         {/* Brand-level entity. Per-page LocalBusiness schema describes the

@@ -128,7 +128,7 @@ function HeroVideo({ scale }: { scale?: MotionValue<number> }) {
 
 function Headline({ children }: { children: React.ReactNode }) {
   return (
-    <h1 className="max-w-5xl font-serif text-5xl font-normal leading-[1.02] tracking-[-0.02em] text-white sm:text-6xl md:text-7xl lg:text-8xl">
+    <h1 className="max-w-5xl font-display text-5xl leading-[1.02] tracking-[-0.02em] text-white sm:text-6xl md:text-7xl lg:text-8xl">
       {children}
     </h1>
   );

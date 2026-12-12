@@ -112,7 +112,7 @@ export default function BreathingIntro() {
           />
 
           <motion.span
-            className="relative font-serif text-[22vmin] leading-none text-white sm:text-[16vmin]"
+            className="relative font-display text-[22vmin] leading-none text-white sm:text-[16vmin]"
             initial={{ scale: 0.94, opacity: 0.28, letterSpacing: "0.42em" }}
             animate={breath}
             transition={breathTiming}
