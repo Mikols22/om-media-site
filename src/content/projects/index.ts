@@ -124,6 +124,7 @@ import { project as sidingAndPatioLafayetteHill } from "@/content/projects/sidin
 import { project as soapstoneKitchenNewHope } from "@/content/projects/soapstone-kitchen-new-hope";
 import { project as stoneManorFortWashington } from "@/content/projects/stone-manor-fort-washington";
 import { project as studioHeadshotsDoylestown } from "@/content/projects/studio-headshots-doylestown";
+import { project as theTileStudioDoylestown } from "@/content/projects/the-tile-studio-doylestown";
 import { project as timberPavilionPerkasie } from "@/content/projects/timber-pavilion-perkasie";
 import { project as wyndmoorBathroomsRolfSchroeder } from "@/content/projects/wyndmoor-bathrooms-rolf-schroeder";
 import { project as yardleyAthleticComplex } from "@/content/projects/yardley-athletic-complex";
@@ -262,6 +263,7 @@ export const projects: Project[] = [
   soapstoneKitchenNewHope,
   stoneManorFortWashington,
   studioHeadshotsDoylestown,
+  theTileStudioDoylestown,
   timberPavilionPerkasie,
   wyndmoorBathroomsRolfSchroeder,
   yardleyAthleticComplex,

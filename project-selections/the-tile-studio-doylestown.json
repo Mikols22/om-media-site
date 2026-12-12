@@ -1,0 +1,102 @@
+{
+  "slug": "the-tile-studio-doylestown",
+  "crmProjectId": "cmo04ij0z0004ky04l5ba9h3k",
+  "title": "The Tile Studio",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "date": "2026-06-12",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Dave Mastrangelo",
+    "role": "Client",
+    "company": "The Tile Studio"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Brand photography",
+    "Interior photography",
+    "Headshots"
+  ],
+  "description": "A brand shoot for The Tile Studio in Doylestown — the showroom, the samples, the staff, and selections actually being made.",
+  "intro": [
+    "A showroom is a hard thing to photograph well, because what it sells is choice and choice looks like clutter. Shot badly it is a wall of small rectangles.",
+    "So the set works at three distances. The room, so you understand the scale of what is stocked. Runs and racks, so the range reads as range rather than noise. Then single drawers and boxes, where one colour can actually be judged.",
+    "The people frames are selections being made, not staff standing still. Someone pulling a sample off a wall and holding it against another is what the business does, and it is far more useful than a posed group.",
+    "Headshots came out of the same day, against the showroom rather than a backdrop — which means the whole team's portraits place them where they work."
+  ],
+  "images": [
+    {
+      "n": 110,
+      "name": "the-branded-wall",
+      "alt": "The showroom's name on the wall"
+    },
+    {
+      "n": 128,
+      "name": "showroom-wide",
+      "alt": "The showroom, wide"
+    },
+    {
+      "n": 147,
+      "name": "a-drawer-of-colours",
+      "alt": "A drawer of colours"
+    },
+    {
+      "n": 152,
+      "name": "patterned-tiles",
+      "alt": "Patterned tile on the wall"
+    },
+    {
+      "n": 141,
+      "name": "sample-box",
+      "alt": "A sample box, open"
+    },
+    {
+      "n": 123,
+      "name": "a-display-run",
+      "alt": "A display run"
+    },
+    {
+      "n": 85,
+      "name": "with-samples",
+      "alt": "A designer with samples"
+    },
+    {
+      "n": 73,
+      "name": "at-the-table",
+      "alt": "At the selection table"
+    },
+    {
+      "n": 97,
+      "name": "a-consultation",
+      "alt": "A consultation in progress"
+    },
+    {
+      "n": 43,
+      "name": "reaching-for-a-sample",
+      "alt": "Reaching for a sample"
+    },
+    {
+      "n": 1,
+      "name": "staff-portrait-one",
+      "alt": "Staff portrait, shot in the showroom"
+    },
+    {
+      "n": 25,
+      "name": "staff-portrait-two",
+      "alt": "Staff portrait, shot in the showroom"
+    },
+    {
+      "n": 131,
+      "name": "showroom-and-stools",
+      "alt": "The showroom from the far end"
+    },
+    {
+      "n": 150,
+      "name": "a-rack-of-samples",
+      "alt": "A rack of samples"
+    }
+  ]
+}
