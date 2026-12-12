@@ -1,6 +1,6 @@
 "use client";
 
-import CanvasScroll from "@/components/CanvasScroll";
+import BuildSequence from "@/components/BuildSequence";
 import AboutStory from "@/components/AboutStory";
 import ContactTeaser from "@/components/ContactTeaser";
 import HeroHeadlineReveal from "@/components/HeroHeadlineReveal";
@@ -14,7 +14,7 @@ export default function HomeContent() {
       <HeroHeadlineReveal />
 
       {/* Cinematic Apple Scroll Component */}
-      <CanvasScroll />
+      <BuildSequence />
 
       <StickyPortfolio />
 

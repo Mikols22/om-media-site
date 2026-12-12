@@ -57,3 +57,7 @@ _build-verify.tgz
 # HDPhotoHub API responses pulled for the gallery pipeline. These carry
 # client names, emails and phone numbers and must never be committed.
 .hdphotohub/
+
+# Sticky-scroll source masters — 180MB of 5.5K stills and 4K clips.
+# The optimised web set is uploaded to B2 by scripts/upload-site-assets.mjs.
+sticky-scroll/
