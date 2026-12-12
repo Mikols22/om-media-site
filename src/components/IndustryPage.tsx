@@ -136,6 +136,21 @@ export default function IndustryPage({ slug }: { slug: string }) {
   const relatedProjects = projectsInIndustry(slug);
   const label = page?.heading ?? eyebrow ?? formatSlug(slug);
 
+  // "Welcome hOMe": the OM is picked out by colour rather than a mid-word
+  // capital, which screen readers spell out letter by letter and which sets
+  // badly in a serif. aria-label carries the plain words for anything reading
+  // it aloud. Sits above the h1, never in place of it — the h1 is where the
+  // search terms live.
+  const kickerText = content?.kicker;
+  const kicker = kickerText ? (
+    <p className="mt-12 font-serif text-3xl text-neutral-500 sm:text-4xl" aria-label={kickerText}>
+      <span aria-hidden="true">
+        {kickerText.replace(/home$/i, "h")}
+        <span className="text-white">OM</span>e
+      </span>
+    </p>
+  ) : null;
+
   // Every category page sat on Organization alone — no trail back to /work and
   // nothing describing the gallery itself. Both are cheap and both are things
   // search engines and AI crawlers read to work out what a page *is*.
@@ -213,21 +228,23 @@ export default function IndustryPage({ slug }: { slug: string }) {
           ← Back to Home
         </Link>
 
+        {kicker}
+
         {page ? (
           <>
             {eyebrow && (
-              <p className="mt-12 text-sm uppercase tracking-[0.2em] text-neutral-500">
+              <p className={`${kicker ? "mt-4" : "mt-12"} text-sm uppercase tracking-[0.2em] text-neutral-500`}>
                 {eyebrow}
               </p>
             )}
             <h1
-              className={`${eyebrow ? "mt-4" : "mt-12"} max-w-5xl text-5xl font-bold tracking-tighter text-white sm:text-6xl lg:text-7xl`}
+              className={`${kicker || eyebrow ? "mt-4" : "mt-12"} max-w-5xl text-5xl font-bold tracking-tighter text-white sm:text-6xl lg:text-7xl`}
             >
               {page.heading}
             </h1>
           </>
         ) : (
-          <h1 className="mt-12 text-5xl font-bold uppercase tracking-tighter text-white sm:text-6xl md:text-7xl lg:text-8xl">
+          <h1 className={`${kicker ? "mt-4" : "mt-12"} text-5xl font-bold uppercase tracking-tighter text-white sm:text-6xl md:text-7xl lg:text-8xl`}>
             {content?.heading ?? formatSlug(slug)}
           </h1>
         )}

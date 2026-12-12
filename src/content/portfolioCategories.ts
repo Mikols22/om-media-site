@@ -46,6 +46,12 @@ export type IndustryPageContent = {
 };
 
 export type PortfolioCategoryContent = {
+  /**
+   * Optional brand line shown above the <h1>. Separate from `heading` on
+   * purpose: the h1 carries the search terms and must keep doing so, so a
+   * brand line sits beside it rather than replacing it.
+   */
+  kicker?: string;
   // <h1> for a plain gallery page (one with no `page` block). Without it the
   // heading falls back to the bare category name — "FOOD AND BEV" — which
   // spends the page's strongest on-page signal on a label nobody searches
@@ -69,6 +75,7 @@ export type PortfolioCategoryContent = {
 
 export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> = {
   "real-estate": {
+    kicker: "Welcome home",
     heading: "Real Estate Photography",
     intro:
       "Listing photography for agents, builders, and developers across Pennsylvania, New Jersey, and Delaware. Interiors, exteriors, twilight, and aerial coverage — the full set a listing needs, delivered fast enough to hit your launch date.",

@@ -1,6 +1,7 @@
 import { Analytics } from "@vercel/analytics/next";
 import type { Metadata } from "next";
 import { Instrument_Serif, Manrope } from "next/font/google";
+import BreathingIntro from "@/components/BreathingIntro";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import SmoothScroll from "@/components/SmoothScroll";
@@ -71,6 +72,7 @@ export default function RootLayout({
           {children}
           <Footer />
         </SmoothScroll>
+        <BreathingIntro />
         <Analytics />
       </body>
     </html>

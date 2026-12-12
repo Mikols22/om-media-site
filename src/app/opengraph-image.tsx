@@ -35,7 +35,7 @@ export default async function Image() {
             color: "#a3a3a3",
           }}
         >
-          Every space has one perfect frame.
+          Breathe. We&apos;ve got this.
         </div>
       </div>
     ),

@@ -22,8 +22,8 @@ import { usePrefersReducedMotion } from "@/lib/usePrefersReducedMotion";
  * now carried on the hero itself.
  */
 
-const HEADLINE = "Every space has one perfect frame.";
-const SUBLINE = "Photography and film for property, hospitality and design.";
+const HEADLINE = "Breathe. We've got this.";
+const SUBLINE = "Photography, film and social for property, hospitality and design.";
 const WORDS = HEADLINE.split(" ");
 
 const ease = [0.22, 1, 0.36, 1] as const;
@@ -33,9 +33,20 @@ const ease = [0.22, 1, 0.36, 1] as const;
 // enough that the full line is readable well inside the first second.
 const INTRO_DELAY = 0.15;
 const INTRO_STAGGER = 0.08;
+// A word that closes a sentence is held a little longer before the next one
+// arrives. "Breathe." then a pause then "We've got this." is the whole point
+// of the line, and uniform stagger throws that pause away.
+const SENTENCE_BEAT = 0.26;
+function introDelayFor(index: number): number {
+  let t = INTRO_DELAY;
+  for (let i = 0; i < index; i += 1) {
+    t += INTRO_STAGGER + (/[.!?]$/.test(WORDS[i] ?? "") ? SENTENCE_BEAT : 0);
+  }
+  return t;
+}
 const INTRO_DURATION = 0.7;
 const SUBLINE_INTRO_DELAY =
-  INTRO_DELAY + WORDS.length * INTRO_STAGGER + 0.1;
+  introDelayFor(WORDS.length - 1) + INTRO_DURATION * 0.6;
 
 // --- Exit (scroll-scrubbed) --------------------------------------------------
 // Nothing moves for the first slice of the pin, so a nudge of the wheel doesn't
@@ -82,7 +93,7 @@ function Word({
       animate={{ opacity: 1, filter: "blur(0px)" }}
       transition={{
         duration: INTRO_DURATION,
-        delay: INTRO_DELAY + index * INTRO_STAGGER,
+        delay: introDelayFor(index),
         ease,
       }}
     >
