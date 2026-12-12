@@ -1,0 +1,113 @@
+{
+  "slug": "shore-house-stone-harbor",
+  "crmProjectId": "cmubgjrrq0005gm0arvec7jq6",
+  "title": "A Shore House — Stone Harbor",
+  "type": "Commercial",
+  "locality": "Stone Harbor, NJ",
+  "date": "2026-09-17",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": [
+    {
+      "name": "Paul Kiss",
+      "role": "Architect",
+      "company": "OSK Architecture"
+    },
+    {
+      "name": "Allison Morgan",
+      "role": "Interior Designer",
+      "company": "Outside Interiors"
+    },
+    {
+      "name": "Hargest Cabinetry",
+      "role": "Cabinetmaker"
+    }
+  ],
+  "industries": [
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "A bayfront house in Stone Harbor photographed for the architect, the designer and the cabinetmaker — walnut joinery, a plaster-hooded range, and the water at sunset.",
+  "intro": [
+    "One shoot, three clients, three different things to prove. The architect needs the building against the sky and the water. The designer needs the rooms as compositions. The cabinetmaker needs the joinery at arm's length, where the grain and the hardware read.",
+    "So the set is shot at three distances on purpose rather than as one walk-through, and every frame here belongs to one of the three.",
+    "The house carries walnut right through — panelled doors, an arched bar, glazed cabinets — against white plaster and a navy dining room. The plaster hood over the range is the piece everything else is arranged around.",
+    "The exteriors wait for the sun to drop behind the bay, which is the half hour when a shingled house stops being grey and the lit windows start doing the work."
+  ],
+  "images": [
+    {
+      "n": 5,
+      "name": "house-sunset",
+      "alt": "The house at sunset with its windows lit"
+    },
+    {
+      "n": 74,
+      "name": "house-from-water",
+      "alt": "The house seen from the water at dusk"
+    },
+    {
+      "n": 67,
+      "name": "pool-bay",
+      "alt": "The pool at sunset above the bay"
+    },
+    {
+      "n": 21,
+      "name": "plaster-hood",
+      "alt": "The arched plaster hood above the range"
+    },
+    {
+      "n": 19,
+      "name": "walnut-kitchen",
+      "alt": "The walnut kitchen"
+    },
+    {
+      "n": 57,
+      "name": "navy-dining",
+      "alt": "The navy dining room with its gold chairs"
+    },
+    {
+      "n": 51,
+      "name": "arched-cabinet",
+      "alt": "An arched glazed cabinet of china"
+    },
+    {
+      "n": 44,
+      "name": "walnut-panel",
+      "alt": "Walnut panelling, close"
+    },
+    {
+      "n": 59,
+      "name": "powder-room",
+      "alt": "The powder room in blue and white"
+    },
+    {
+      "n": 92,
+      "name": "bunk-room",
+      "alt": "The bunk room in blue stripes"
+    },
+    {
+      "n": 77,
+      "name": "primary-bedroom",
+      "alt": "The principal bedroom"
+    },
+    {
+      "n": 100,
+      "name": "moroccan-tile",
+      "alt": "The bar behind its Moroccan tile"
+    },
+    {
+      "n": 73,
+      "name": "roof-deck",
+      "alt": "The roof deck and the flag above the bay"
+    },
+    {
+      "n": 31,
+      "name": "brass-sconce",
+      "alt": "A brass sconce against walnut"
+    }
+  ]
+}

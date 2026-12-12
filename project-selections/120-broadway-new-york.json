@@ -1,0 +1,101 @@
+{
+  "slug": "120-broadway-new-york",
+  "crmProjectId": "cmtb6b31i0001la04byrnmyrg",
+  "title": "120 Broadway",
+  "type": "Commercial",
+  "locality": "New York, NY",
+  "date": "2022-11-28",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Courtney Squicciarini",
+    "role": "Client",
+    "company": "Silverstein Properties"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A tenant floor and roof terrace at 120 Broadway, photographed for Silverstein Properties — oak and glass inside, and lower Manhattan from the parapet.",
+  "intro": [
+    "Commercial space is leased on two things: what the floor can do, and what the windows look at. So the set splits in half and both halves are shot properly.",
+    "Inside is oak, glass and black steel — conference rooms, an open floor planted down the middle, a pantry, a reception. Shot square-on and evenly lit, because a tenant broker is reading these for plan and finish, not for mood.",
+    "The terrace is the other argument. It runs along the parapet with the Woolworth Building on one side and the harbour on the other, and it is photographed from late afternoon into dark — the hour it is actually used.",
+    "The night frames of One World Trade and the Oculus are there to place the building. A floor plan tells a tenant the square footage; these tell them the address."
+  ],
+  "images": [
+    {
+      "n": 31,
+      "name": "terrace-tower",
+      "alt": "The roof terrace, tower beyond"
+    },
+    {
+      "n": 42,
+      "name": "terrace-woolworth",
+      "alt": "The terrace looking to the Woolworth Building"
+    },
+    {
+      "n": 66,
+      "name": "harbour-sunset",
+      "alt": "The harbour at sunset from the terrace"
+    },
+    {
+      "n": 68,
+      "name": "harbour-wide",
+      "alt": "The harbour, wide, late light"
+    },
+    {
+      "n": 6,
+      "name": "conference-table",
+      "alt": "The long oak conference table"
+    },
+    {
+      "n": 8,
+      "name": "open-floor",
+      "alt": "The open floor and its planting"
+    },
+    {
+      "n": 4,
+      "name": "glass-corridor",
+      "alt": "The glazed corridor"
+    },
+    {
+      "n": 21,
+      "name": "timber-counter",
+      "alt": "High stools at the timber counter"
+    },
+    {
+      "n": 24,
+      "name": "reception",
+      "alt": "The timber reception"
+    },
+    {
+      "n": 29,
+      "name": "pantry",
+      "alt": "The pantry"
+    },
+    {
+      "n": 62,
+      "name": "woolworth-close",
+      "alt": "The Woolworth Building, close"
+    },
+    {
+      "n": 97,
+      "name": "one-wtc-night",
+      "alt": "One World Trade at night"
+    },
+    {
+      "n": 98,
+      "name": "oculus-night",
+      "alt": "The Oculus after dark"
+    },
+    {
+      "n": 92,
+      "name": "terrace-sunset",
+      "alt": "The terrace at sunset"
+    }
+  ]
+}

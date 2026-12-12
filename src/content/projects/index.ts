@@ -13,6 +13,7 @@ import { project as p1121SwampRdFurlong } from "@/content/projects/1121-swamp-rd
 import { project as p113WatercrestDrDoylestown } from "@/content/projects/113-watercrest-dr-doylestown";
 import { project as p117NStateStNewtown } from "@/content/projects/117-n-state-st-newtown";
 import { project as p12CraigRdNeshanicStation } from "@/content/projects/12-craig-rd-neshanic-station";
+import { project as p120BroadwayNewYork } from "@/content/projects/120-broadway-new-york";
 import { project as p123CourtStNewtown } from "@/content/projects/123-court-st-newtown";
 import { project as p1230MtPleasantRdVillanova } from "@/content/projects/1230-mt-pleasant-rd-villanova";
 import { project as p12676thStAvalon } from "@/content/projects/126-76th-st-avalon";
@@ -105,9 +106,11 @@ import { project as kitchenNewtownPrivet } from "@/content/projects/kitchen-newt
 import { project as kitchenRenovationWarrington } from "@/content/projects/kitchen-renovation-warrington";
 import { project as millLoftWilmington } from "@/content/projects/mill-loft-wilmington";
 import { project as millworkPrinceton } from "@/content/projects/millwork-princeton";
+import { project as modernAgrarianHouseAmbler } from "@/content/projects/modern-agrarian-house-ambler";
 import { project as modernHouseDoylestownArchitecture } from "@/content/projects/modern-house-doylestown-architecture";
 import { project as newBuildPrincetonZaveta } from "@/content/projects/new-build-princeton-zaveta";
 import { project as newBuildWashingtonCrossing } from "@/content/projects/new-build-washington-crossing";
+import { project as noneSuchFarmsBuckingham } from "@/content/projects/none-such-farms-buckingham";
 import { project as oakKitchenChaddsFord } from "@/content/projects/oak-kitchen-chadds-ford";
 import { project as radiantHeatInstallBethlehem } from "@/content/projects/radiant-heat-install-bethlehem";
 import { project as shingleHouseMoorestownCvl } from "@/content/projects/shingle-house-moorestown-cvl";
@@ -142,6 +145,7 @@ export const projects: Project[] = [
   p113WatercrestDrDoylestown,
   p117NStateStNewtown,
   p12CraigRdNeshanicStation,
+  p120BroadwayNewYork,
   p123CourtStNewtown,
   p1230MtPleasantRdVillanova,
   p12676thStAvalon,
@@ -234,9 +238,11 @@ export const projects: Project[] = [
   kitchenRenovationWarrington,
   millLoftWilmington,
   millworkPrinceton,
+  modernAgrarianHouseAmbler,
   modernHouseDoylestownArchitecture,
   newBuildPrincetonZaveta,
   newBuildWashingtonCrossing,
+  noneSuchFarmsBuckingham,
   oakKitchenChaddsFord,
   radiantHeatInstallBethlehem,
   shingleHouseMoorestownCvl,

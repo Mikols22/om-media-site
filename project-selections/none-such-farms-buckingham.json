@@ -1,0 +1,91 @@
+{
+  "slug": "none-such-farms-buckingham",
+  "crmProjectId": "cmwmbptn60003l508cs0ez0bk",
+  "title": "None Such Farms",
+  "type": "Commercial",
+  "locality": "Buckingham, PA",
+  "date": "2026-12-01",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Rhonda Yerkes",
+    "role": "Client",
+    "company": "None Such Farms"
+  },
+  "industries": [
+    "hospitality"
+  ],
+  "services": [
+    "Hospitality photography",
+    "Interior photography"
+  ],
+  "description": "The farmhouse at None Such Farms in Buckingham — guest rooms, the kitchen, and the porches that look out over the fields.",
+  "intro": [
+    "A farmhouse is photographed the way a guest arrives at it: the door, then the rooms they will sleep in, then the view they will have breakfast in front of.",
+    "The porches do the most work. Anyone deciding where to stay is really deciding where they will sit at six in the evening, so those frames are shot late with the table already laid.",
+    "Guest rooms are kept quiet and square-on. A room photographed at an angle looks staged; photographed straight, it looks like somewhere you could put your bag down.",
+    "The kitchen is in here for a different reason — a professional range in a farmhouse tells you the place cooks properly, and that sells a stay as much as the bedrooms do."
+  ],
+  "images": [
+    {
+      "n": 58,
+      "name": "porch-dinner",
+      "alt": "The porch set for dinner above the fields"
+    },
+    {
+      "n": 57,
+      "name": "porch-view",
+      "alt": "The view from the porch across the farm"
+    },
+    {
+      "n": 59,
+      "name": "front-door",
+      "alt": "The front door under its wreath"
+    },
+    {
+      "n": 10,
+      "name": "kitchen-range",
+      "alt": "The kitchen and its professional range"
+    },
+    {
+      "n": 12,
+      "name": "range-hood",
+      "alt": "The range and hood, close"
+    },
+    {
+      "n": 9,
+      "name": "dining-chandelier",
+      "alt": "The dining room under its chandelier"
+    },
+    {
+      "n": 5,
+      "name": "sitting-room",
+      "alt": "The sitting room"
+    },
+    {
+      "n": 22,
+      "name": "blue-room-toile",
+      "alt": "A guest room in blue toile"
+    },
+    {
+      "n": 14,
+      "name": "green-twin-room",
+      "alt": "The green twin room"
+    },
+    {
+      "n": 19,
+      "name": "room-with-fields",
+      "alt": "A guest room with the fields beyond"
+    },
+    {
+      "n": 24,
+      "name": "blue-bath",
+      "alt": "The blue guest bath"
+    },
+    {
+      "n": 44,
+      "name": "window-seat",
+      "alt": "The window seat"
+    }
+  ]
+}

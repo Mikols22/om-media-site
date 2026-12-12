@@ -1,0 +1,92 @@
+{
+  "slug": "modern-agrarian-house-ambler",
+  "crmProjectId": "cmqzna7jl0001gi0ah6rlkjlt",
+  "title": "A Modern Agrarian House — Ambler",
+  "type": "Commercial",
+  "locality": "Ambler, PA",
+  "date": "2026-07-23",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Susan Asher",
+    "role": "Architect",
+    "company": "Asher + Slaunwhite Architects"
+  },
+  "industries": [
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Aerial photography",
+    "Detail photography"
+  ],
+  "description": "A contemporary farm group in Ambler, photographed for Asher + Slaunwhite — white gables, board-formed concrete, cedar soffits and a cantilevered bay.",
+  "intro": [
+    "An architect's set, not an estate agent's: almost all of it is outside, because what this building is about is how its volumes sit against each other and against the land.",
+    "The vocabulary is agricultural pulled straight — plain gables, no eaves to speak of, board-formed concrete walls holding the garden, cedar soffits where you look up into them. Those get frames of their own.",
+    "The cantilevered bay is the one gesture the house allows itself, so it is shot three ways: close, from below, and as part of the elevation.",
+    "One aerial is in here doing a specific job. From the ground the group reads as separate buildings; from above you can see it is one plan."
+  ],
+  "images": [
+    {
+      "n": 1,
+      "name": "house-across-lawn",
+      "alt": "The house across the lawn"
+    },
+    {
+      "n": 20,
+      "name": "cantilevered-bay",
+      "alt": "The cantilevered bay, close"
+    },
+    {
+      "n": 57,
+      "name": "bay-from-below",
+      "alt": "The bay seen from below"
+    },
+    {
+      "n": 61,
+      "name": "cedar-soffit",
+      "alt": "The cedar soffit underside"
+    },
+    {
+      "n": 28,
+      "name": "concrete-wall",
+      "alt": "A board-formed concrete garden wall"
+    },
+    {
+      "n": 31,
+      "name": "entry-timber-door",
+      "alt": "The entry and its timber door"
+    },
+    {
+      "n": 25,
+      "name": "drive-poplars",
+      "alt": "The drive between the poplars"
+    },
+    {
+      "n": 11,
+      "name": "aerial-plan",
+      "alt": "Aerial, showing the plan"
+    },
+    {
+      "n": 5,
+      "name": "courtyard",
+      "alt": "The courtyard between the volumes"
+    },
+    {
+      "n": 17,
+      "name": "paddock-fence",
+      "alt": "The paddock fence"
+    },
+    {
+      "n": 68,
+      "name": "through-glass",
+      "alt": "The interior seen through the glass"
+    },
+    {
+      "n": 67,
+      "name": "long-elevation",
+      "alt": "The long low elevation"
+    }
+  ]
+}
