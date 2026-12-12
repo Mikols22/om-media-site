@@ -14,7 +14,7 @@ export const farmStaySightUnseen: BlogPost = {
   slug: "photographing-a-farm-stay-guests-book-sight-unseen",
   title: "Photographing a Farm Stay Guests Book Sight Unseen",
   description:
-    "A whole-house booking is a bigger decision than a hotel room, and the photography has to answer more questions. What we shot at The Farm House at None Such, and why.",
+    "A whole-house booking is a bigger decision than a hotel room, and the photos have to answer more questions. What we shot at The Farm House at None Such.",
   date: "2026-12-12",
   author: "Oscar Mikols",
   category: "Hospitality",
