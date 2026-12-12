@@ -1,0 +1,103 @@
+{
+  "slug": "soapstone-kitchen-new-hope",
+  "crmProjectId": "cmo7zm9r60001l804z4n61zbm",
+  "title": "A Soapstone Kitchen — New Hope",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "date": "2026-05-22",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Brittany Higgins",
+    "role": "Interior Designer",
+    "company": "Salem Point Designs"
+  },
+  "industries": [
+    "interior-design",
+    "lifestyle"
+  ],
+  "services": [
+    "Interior photography",
+    "Detail photography",
+    "Brand photography"
+  ],
+  "description": "A kitchen in oak, soapstone and unlacquered brass in New Hope, photographed for Salem Point Designs — the room, the details, and the designers working in it.",
+  "intro": [
+    "Three shoots in one day, which is what a designer's brand shoot actually is. The room has to be photographed clean, the details have to be photographed close, and the designers have to be photographed in it without the whole thing turning into a stock photograph.",
+    "Soapstone is the reason for the close frames. It reads as flat grey in a wide shot and only shows its figure at arm's length, against brass, so the pot filler and the tap get frames of their own.",
+    "The powder room is the opposite argument — dark floral paper, a brass sconce, a green glass pendant. A small room is where a designer can commit to something, and it photographs better than any amount of white.",
+    "The frames with the designers in them come last on the page deliberately. The work earns the attention first; then you meet the people who did it."
+  ],
+  "images": [
+    {
+      "n": 4,
+      "name": "island-stools",
+      "alt": "The island and its stools"
+    },
+    {
+      "n": 11,
+      "name": "range-hood",
+      "alt": "The range under its hood"
+    },
+    {
+      "n": 1,
+      "name": "kitchen-wide",
+      "alt": "The kitchen, wide"
+    },
+    {
+      "n": 57,
+      "name": "farmhouse-sink",
+      "alt": "The farmhouse sink set into oak"
+    },
+    {
+      "n": 53,
+      "name": "pot-filler",
+      "alt": "The brass pot filler on soapstone"
+    },
+    {
+      "n": 58,
+      "name": "brass-tap",
+      "alt": "The brass tap"
+    },
+    {
+      "n": 19,
+      "name": "butlers-pantry",
+      "alt": "The butler's pantry"
+    },
+    {
+      "n": 23,
+      "name": "powder-room",
+      "alt": "The powder room in floral paper"
+    },
+    {
+      "n": 65,
+      "name": "brass-sconce",
+      "alt": "A brass sconce against the wallpaper"
+    },
+    {
+      "n": 67,
+      "name": "green-pendant",
+      "alt": "The green glass pendant"
+    },
+    {
+      "n": 62,
+      "name": "drawer-pull",
+      "alt": "A drawer pull"
+    },
+    {
+      "n": 15,
+      "name": "white-against-green",
+      "alt": "White cabinetry against green"
+    },
+    {
+      "n": 45,
+      "name": "designers-at-work",
+      "alt": "The designers in the finished kitchen"
+    },
+    {
+      "n": 41,
+      "name": "designers-island",
+      "alt": "At the island"
+    }
+  ]
+}

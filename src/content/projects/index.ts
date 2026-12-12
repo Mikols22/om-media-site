@@ -92,6 +92,7 @@ import { project as beachHouseStrathmereMclaughlin } from "@/content/projects/be
 import { project as billiardsRoomDoylestown } from "@/content/projects/billiards-room-doylestown";
 import { project as brandShootNewtownFrostLn } from "@/content/projects/brand-shoot-newtown-frost-ln";
 import { project as cabinetryNewHopeGlenEagles } from "@/content/projects/cabinetry-new-hope-glen-eagles";
+import { project as capeHouseWestHarwich } from "@/content/projects/cape-house-west-harwich";
 import { project as communityBrandShootDoylestown } from "@/content/projects/community-brand-shoot-doylestown";
 import { project as corporateHeadshotsCranford } from "@/content/projects/corporate-headshots-cranford";
 import { project as darkKitchenNewHopeRiverRd } from "@/content/projects/dark-kitchen-new-hope-river-rd";
@@ -117,6 +118,7 @@ import { project as radiantHeatInstallBethlehem } from "@/content/projects/radia
 import { project as shingleHouseMoorestownCvl } from "@/content/projects/shingle-house-moorestown-cvl";
 import { project as shoreHouseStoneHarbor } from "@/content/projects/shore-house-stone-harbor";
 import { project as sidingAndPatioLafayetteHill } from "@/content/projects/siding-and-patio-lafayette-hill";
+import { project as soapstoneKitchenNewHope } from "@/content/projects/soapstone-kitchen-new-hope";
 import { project as stoneManorFortWashington } from "@/content/projects/stone-manor-fort-washington";
 import { project as studioHeadshotsDoylestown } from "@/content/projects/studio-headshots-doylestown";
 import { project as timberPavilionPerkasie } from "@/content/projects/timber-pavilion-perkasie";
@@ -225,6 +227,7 @@ export const projects: Project[] = [
   billiardsRoomDoylestown,
   brandShootNewtownFrostLn,
   cabinetryNewHopeGlenEagles,
+  capeHouseWestHarwich,
   communityBrandShootDoylestown,
   corporateHeadshotsCranford,
   darkKitchenNewHopeRiverRd,
@@ -250,6 +253,7 @@ export const projects: Project[] = [
   shingleHouseMoorestownCvl,
   shoreHouseStoneHarbor,
   sidingAndPatioLafayetteHill,
+  soapstoneKitchenNewHope,
   stoneManorFortWashington,
   studioHeadshotsDoylestown,
   timberPavilionPerkasie,

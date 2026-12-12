@@ -1,0 +1,82 @@
+{
+  "slug": "cape-house-west-harwich",
+  "crmProjectId": "cmt8j500r0001k204c4avphpo",
+  "title": "A Cape House on the Water — West Harwich",
+  "type": "Commercial",
+  "locality": "West Harwich, MA",
+  "date": "2026-08-18",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "client": {
+    "name": "Richard Gacek",
+    "role": "Interior Designer",
+    "company": "Gacek Design"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Aerial photography",
+    "Existing-conditions documentation"
+  ],
+  "description": "A shingled house on a tidal inlet in West Harwich, recorded for Gacek Design before the work began — aerials over the harbour, the elevations, and the rooms as they stood.",
+  "intro": [
+    "A record rather than a reveal. The designer needed the house as found — before anything was taken out — which is a different brief from the one that produces a portfolio set, and a more useful one at the start of a project.",
+    "That means shooting rooms honestly: the panelling, the old tile, the sunroom glazing, the way light actually reaches the back of the plan. Nothing is styled, because styling would defeat the purpose.",
+    "The exteriors and aerials carry the page. A shingled gambrel on a tidal inlet with the boats in the channel is the reason this house is worth renovating at all, and it photographs the same before and after.",
+    "Shot in August at high water, which is the only state of tide that makes the inlet read as water rather than mud."
+  ],
+  "images": [
+    {
+      "n": 6,
+      "name": "harbour-aerial",
+      "alt": "The harbour and its boats from the air"
+    },
+    {
+      "n": 2,
+      "name": "house-above-water",
+      "alt": "The house above the water"
+    },
+    {
+      "n": 29,
+      "name": "shingled-elevation",
+      "alt": "The shingled elevation and its red shutters"
+    },
+    {
+      "n": 17,
+      "name": "gambrel-gable",
+      "alt": "The gambrel gable, close"
+    },
+    {
+      "n": 5,
+      "name": "the-inlet",
+      "alt": "The inlet at high water"
+    },
+    {
+      "n": 37,
+      "name": "panelled-room",
+      "alt": "The panelled room and its brick fireplace"
+    },
+    {
+      "n": 53,
+      "name": "sunroom-water-side",
+      "alt": "The sunroom along the water side"
+    },
+    {
+      "n": 51,
+      "name": "sunroom-windows",
+      "alt": "The sunroom windows"
+    },
+    {
+      "n": 70,
+      "name": "pine-room",
+      "alt": "The pine room with its red door"
+    },
+    {
+      "n": 81,
+      "name": "house-from-drive",
+      "alt": "The house from the drive"
+    }
+  ]
+}
