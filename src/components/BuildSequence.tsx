@@ -2,8 +2,7 @@
 
 import { useRef, useState } from "react";
 import Image from "next/image";
-import { motion, useScroll, useTransform, useMotionValueEvent } from "framer-motion";
-import type { MotionValue } from "framer-motion";
+import { useScroll, useMotionValueEvent } from "framer-motion";
 import { getAssetUrl } from "@/lib/assets";
 
 /**
@@ -27,11 +26,21 @@ import { getAssetUrl } from "@/lib/assets";
  * the time it is seen — mounting it when it becomes visible means watching it
  * load.
  *
- * Opacity is driven by motion values, not React state. Calling setState on
- * every scroll event re-renders the whole section sixty times a second and is
- * the usual reason a scroll-pinned component stutters; useTransform writes to
- * style directly and never touches the render path. The one piece of state
- * here is the stage index, which changes eight times in the whole section.
+ * Opacity is plain inline style on plain divs, computed in render from a
+ * rounded scroll progress.
+ *
+ * The first version of this bound useTransform outputs to motion.div style,
+ * which is the better-performing shape and is what framer-motion is for. It
+ * also threw "Offsets must be monotonically non-decreasing" on hydration and
+ * took the home page down, because stage zero's transform had an input range
+ * starting below zero and an output range of [1, 1] — two identical
+ * keyframes — which framer turned into an animation the browser rejected.
+ *
+ * Rounding progress to three decimals bounds the re-renders: the section
+ * re-renders when the number changes, not on every scroll event, and eight
+ * stacked divs are cheap to re-render. If this needs to get smoother later,
+ * the way back to motion values is to give stage zero no transform at all
+ * rather than a constant one.
  */
 type Stage = {
   file: string;
@@ -67,13 +76,28 @@ export default function BuildSequence() {
 
   const last = STAGES.length - 1;
 
-  // Stage index only — eight changes across the section, so the re-renders
-  // are free. Everything continuous is a motion value.
-  const [index, setIndex] = useState(0);
+  // Rounded, so this re-renders on meaningful movement rather than on every
+  // scroll event.
+  const [progress, setProgress] = useState(0);
   useMotionValueEvent(scrollYProgress, "change", (p) => {
-    const next = Math.min(Math.floor(Math.min(Math.max(p, 0), 1) * last), last);
-    setIndex((prev) => (prev === next ? prev : next));
+    const next = Math.round(Math.min(Math.max(p, 0), 1) * 1000) / 1000;
+    setProgress((prev) => (prev === next ? prev : next));
   });
+
+  const position = progress * last;
+  const index = Math.min(Math.floor(position), last);
+
+  // Each stage fades in over the one before and then holds. Two layers at
+  // half opacity composite darker than either image, so a true cross-fade
+  // would make the sequence pulse at every transition; holding each layer
+  // opaque and painting the next over it means only the top layer changes.
+  const stageOpacity = (i: number) => {
+    if (i === 0) return 1;
+    return Math.min(Math.max(position - (i - 1), 0), 1);
+  };
+
+  // Labels do cross-fade: text on transparency has no darkening problem.
+  const labelOpacity = (i: number) => Math.min(Math.max(1 - Math.abs(position - i) / 0.7, 0), 1);
 
   return (
     <section
@@ -93,7 +117,7 @@ export default function BuildSequence() {
           const near = i <= index + 1 || (stage.kind === "video" && index >= last - 3);
           if (!near) return null;
           return (
-            <StageLayer key={stage.file} progress={scrollYProgress} i={i} last={last}>
+            <div key={stage.file} className="absolute inset-0" style={{ opacity: stageOpacity(i) }}>
               {stage.kind === "video" ? (
                 <video
                   className="h-full w-full object-cover"
@@ -116,7 +140,7 @@ export default function BuildSequence() {
                   className="object-cover"
                 />
               )}
-            </StageLayer>
+            </div>
           );
         })}
 
@@ -128,12 +152,12 @@ export default function BuildSequence() {
             {STAGES.map((stage, i) => {
               if (Math.abs(i - index) > 1) return null;
               return (
-                <LabelLayer key={`label-${stage.file}`} progress={scrollYProgress} i={i} last={last}>
+                <div key={`label-${stage.file}`} className="absolute inset-0" style={{ opacity: labelOpacity(i) }}>
                   <p className="font-display text-3xl uppercase tracking-[0.04em] text-white sm:text-5xl">
                     {stage.label}
                   </p>
                   <p className="mt-2 text-sm text-white/60 sm:text-base">{stage.caption}</p>
-                </LabelLayer>
+                </div>
               );
             })}
           </div>
@@ -151,57 +175,5 @@ export default function BuildSequence() {
         </div>
       </div>
     </section>
-  );
-}
-
-/**
- * One layer of the stack. It fades in over the stage before it and then stays
- * opaque, rather than fading back out as the next arrives.
- *
- * That detail matters more than it sounds. Two layers crossing at 50% opacity
- * each do not composite to either image — over black they make something
- * darker than both, so a true cross-fade dips in brightness at every
- * transition and the whole sequence pulses. Holding each layer at full
- * opacity and painting the next one over it means the only thing changing is
- * the top layer, and the picture never darkens.
- */
-function StageLayer({
-  progress, i, last, children,
-}: {
-  progress: MotionValue<number>;
-  i: number;
-  last: number;
-  children: React.ReactNode;
-}) {
-  // Stage 0 is the floor of the stack and is always opaque.
-  const opacity = useTransform(progress, [(i - 1) / last, i / last], i === 0 ? [1, 1] : [0, 1], {
-    clamp: true,
-  });
-  return (
-    <motion.div className="absolute inset-0" style={{ opacity }}>
-      {children}
-    </motion.div>
-  );
-}
-
-/** Labels do cross-fade: they are text on transparency, so nothing darkens. */
-function LabelLayer({
-  progress, i, last, children,
-}: {
-  progress: MotionValue<number>;
-  i: number;
-  last: number;
-  children: React.ReactNode;
-}) {
-  const opacity = useTransform(
-    progress,
-    [(i - 0.7) / last, i / last, (i + 0.7) / last],
-    [0, 1, 0],
-    { clamp: true },
-  );
-  return (
-    <motion.div className="absolute inset-0" style={{ opacity }}>
-      {children}
-    </motion.div>
   );
 }
