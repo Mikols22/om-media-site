@@ -18,7 +18,7 @@ import { buildFaqSchema, type FaqItem } from "@/lib/faqSchema";
 import { buildBreadcrumbSchema } from "@/lib/breadcrumbSchema";
 import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
 import { buildVideoListSchema } from "@/lib/videoSchema";
-import { OG_IMAGE } from "@/lib/ogImage";
+import { ogCard } from "@/lib/ogImage";
 
 const PATH = "/services/social-media-management";
 const title =
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     title,
     description,
     type: "website",
-    images: [OG_IMAGE],
+    images: ogCard("Social media management", "We shoot it, cut it and run the feed."),
   },
 };
 

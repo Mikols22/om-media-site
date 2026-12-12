@@ -3,14 +3,29 @@ import { notFound } from "next/navigation";
 import RoleApplicationForm from "@/components/RoleApplicationForm";
 import { roleBySlug } from "@/content/openRoles";
 import { LOCAL_BUSINESS_INFO } from "@/content/localSeo";
+import { ogPhoto } from "@/lib/ogImage";
 
 const SLUG = "meta-ads-specialist";
 const role = roleBySlug(SLUG);
 
+const ogTitle = `${role?.title ?? "Open role"} — ${role?.employmentType ?? ""}`;
+
 export const metadata: Metadata = {
-  title: `${role?.title ?? "Open role"} — ${role?.employmentType ?? ""} | OM Media`,
+  title: `${ogTitle} | OM Media`,
   description: role?.summary,
   alternates: { canonical: `/careers/${SLUG}` },
+  openGraph: {
+    title: ogTitle,
+    description: role?.summary,
+    type: "website",
+    // Oscar's own artwork for this posting. A hand-made card for a specific
+    // share beats anything generated, and this one is going out on social
+    // where the image is most of why someone stops.
+    images: ogPhoto(
+      "/images/og/meta-ads-specialist.jpg",
+      "OM Media is hiring a freelance Meta ads specialist",
+    ),
+  },
 };
 
 function Section({

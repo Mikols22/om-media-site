@@ -15,7 +15,7 @@ import { projectsInIndustry } from "@/content/projects";
 import { displayLocation } from "@/content/projects/types";
 import { SITE_URL } from "@/lib/site";
 import { buildVideoSchema } from "@/lib/videoSchema";
-import { OG_IMAGE } from "@/lib/ogImage";
+import { ogCard, ogPhoto } from "@/lib/ogImage";
 
 // Shared template for every industry/portfolio category — /portfolio/[slug]
 // for most, /hospitality and /golf for the two with landing URLs. All content
@@ -51,6 +51,17 @@ export function industryMetadata(slug: string): Metadata {
     content?.metaDescription ??
     "Browse OM Media's portfolio of video production and photography.";
 
+  // Every category page — /golf, /hospitality and all of /portfolio/* —
+  // comes through here, so they all shared one generic card. They each have
+  // a gallery; the first frame of it is both the most specific thing we can
+  // show and the best advertisement for the category.
+  //
+  // Placeholders are skipped deliberately. Two categories are standing on a
+  // file with "place-holder" in its name, and a card is a better share than
+  // a picture we are embarrassed by.
+  const first = portfolioImages[slug]?.[0];
+  const usable = first && !/place-?holder/i.test(first) ? first : null;
+
   return {
     title,
     description,
@@ -59,7 +70,9 @@ export function industryMetadata(slug: string): Metadata {
       title,
       description,
       type: "website",
-      images: [OG_IMAGE],
+      images: usable
+        ? ogPhoto(usable, `${formatSlug(slug)} photography by OM Media`)
+        : ogCard(formatSlug(slug), "Photography and video by OM Media"),
     },
   };
 }

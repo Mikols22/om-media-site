@@ -10,7 +10,7 @@ import ServiceHero from "@/components/ServiceHero";
 import { serviceGalleries } from "@/content/serviceGalleries";
 import { buildBreadcrumbSchema } from "@/lib/breadcrumbSchema";
 import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
-import { OG_IMAGE } from "@/lib/ogImage";
+import { ogCard } from "@/lib/ogImage";
 
 const PATH = "/services/content-creation";
 const title = "Content Creation Services | Bucks County & Philadelphia | OM Media";
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     title,
     description,
     type: "website",
-    images: [OG_IMAGE],
+    images: ogCard("Content creation", "Reels, posts, Stories and carousels, shot to be posted."),
   },
 };
 

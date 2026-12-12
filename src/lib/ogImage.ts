@@ -1,19 +1,52 @@
 /**
- * The generated social card (src/app/opengraph-image.tsx), as an explicit
- * `openGraph.images` value.
+ * Social share images.
  *
  * Next merges `metadata` shallowly: a page that declares its own `openGraph`
  * object REPLACES the parent's rather than merging into it, so the image the
  * file convention would otherwise contribute is dropped. Every page that sets
- * `openGraph` therefore has to name the image itself — without this, 25 of the
- * site's 35 pages shared with no preview image at all.
+ * `openGraph` therefore has to name its image explicitly — without that, 25 of
+ * the site's pages once shared with no preview image at all.
  *
- * Resolved against `metadataBase` in the root layout, so the relative path is
- * fine in every environment.
+ * TWO KINDS OF CARD, AND WHICH TO REACH FOR
+ *
+ * ogPhoto() — a real photograph from the page itself. Always prefer it. This
+ * is a photography company: a frame from the actual shoot is both the most
+ * specific thing we can show and the best advertisement for the work. Project
+ * pages and blog posts already do this with their own hero.
+ *
+ * ogCard() — a generated card carrying the page's own title. For pages that
+ * genuinely have no photograph (contact, FAQ, terms). Specific beats generic:
+ * a share of /faq should not look identical to a share of /book.
+ *
+ * OG_IMAGE — the site-wide fallback, and only that. If you are adding a page
+ * and reaching for this, reach for one of the two above instead.
+ */
+export const OG_SIZE = { width: 1200, height: 630 } as const;
+
+/** A generated card carrying this page's own title. */
+export function ogCard(title: string, tag?: string) {
+  const params = new URLSearchParams({ title });
+  if (tag) params.set("tag", tag);
+  return [
+    {
+      url: `/api/og?${params.toString()}`,
+      ...OG_SIZE,
+      alt: tag ? `${title} — ${tag}` : title,
+    },
+  ];
+}
+
+/** A real photograph from the page. Always the better option when one exists. */
+export function ogPhoto(url: string, alt: string) {
+  return [{ url, ...OG_SIZE, alt }];
+}
+
+/**
+ * The site-wide fallback card (src/app/opengraph-image.tsx). Used by the home
+ * page, which is the one page the generic card is actually right for.
  */
 export const OG_IMAGE = {
   url: "/opengraph-image",
-  width: 1200,
-  height: 630,
+  ...OG_SIZE,
   alt: "OM Media — Real Estate, Hospitality & Brand Photography and Video",
 } as const;

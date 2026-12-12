@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { LOCAL_BUSINESS_INFO } from "@/content/localSeo";
-import { OG_IMAGE } from "@/lib/ogImage";
+import { ogCard } from "@/lib/ogImage";
 
 const title = "Terms & Conditions | OM Media";
 const description =
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     title,
     description,
     type: "website",
-    images: [OG_IMAGE],
+    images: ogCard("Terms of service", "The terms that cover OM Media’s work."),
   },
 };
 

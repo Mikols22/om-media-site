@@ -1,6 +1,7 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "OM Media — Video Production & Digital Strategy";
+export const alt =
+  "OM Media — Real Estate, Hospitality & Brand Photography and Video";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -31,11 +32,11 @@ export default async function Image() {
         <div
           style={{
             marginTop: 24,
-            fontSize: 32,
+            fontSize: 30,
             color: "#a3a3a3",
           }}
         >
-          Breathe. We&apos;ve got this.
+          Make your vision impossible to ignore
         </div>
       </div>
     ),

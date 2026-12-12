@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import ContactFlow from "@/components/ContactFlow";
-import { OG_IMAGE } from "@/lib/ogImage";
+import { ogCard } from "@/lib/ogImage";
 import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
 import { buildBreadcrumbSchema } from "@/lib/breadcrumbSchema";
 
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     title,
     description,
     type: "website",
-    images: [OG_IMAGE],
+    images: ogCard("Contact OM Media", "Photography, film and social for property, hospitality and design."),
   },
 };
 

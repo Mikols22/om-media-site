@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import CreatorForm from "@/components/CreatorForm";
-import { OG_IMAGE } from "@/lib/ogImage";
+import { ogCard } from "@/lib/ogImage";
 
 const title = "Become a Creator | OM Media";
 const description =
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     title,
     description,
     type: "website",
-    images: [OG_IMAGE],
+    images: ogCard("Become a creator", "Shoot with OM Media across Bucks County and Philadelphia."),
   },
 };
 

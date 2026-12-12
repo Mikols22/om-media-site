@@ -9,7 +9,7 @@ import {
 import { portfolioImages } from "@/content/portfolioImages";
 import { projects } from "@/content/projects";
 import { displayLocation } from "@/content/projects/types";
-import { OG_IMAGE } from "@/lib/ogImage";
+import { ogPhoto } from "@/lib/ogImage";
 
 const title = "Our Work | OM Media";
 const description =
@@ -19,7 +19,10 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: "/work" },
-  openGraph: { title, description, type: "website", images: [OG_IMAGE] },
+  openGraph: { title, description, type: "website", images: ogPhoto(
+    portfolioImages["real-estate"][0]!,
+    "Real estate photography by OM Media",
+  ) },
 };
 
 const categories = PORTFOLIO_CATEGORY_ORDER.map((slug) => {
