@@ -53,9 +53,11 @@ const seen = new Set();
 let page = 0;
 
 for (;;) {
-  // `search=` empty returns everything; nextPage is an offset, not a page
-  // number, which is why it advances by the quantity asked for.
-  const path = `/sites/search?search=&quantity=${PER_PAGE}&start=${page}&expand=mediacount`;
+  // The offset parameter is `offset` — established with
+  // hdphotohub-probe-paging.mjs, which found that start, page, from, skip,
+  // startIndex and nextPage are all silently ignored and return page one.
+  // Guessing it cost a run, so it is written down here.
+  const path = `/sites/search?search=&quantity=${PER_PAGE}&offset=${page}&expand=mediacount`;
   let body;
   try {
     body = await call(path, jwt);
@@ -72,8 +74,9 @@ for (;;) {
     added += 1;
   }
   process.stdout.write(`\r  fetched ${sites.length} sites…`);
-  // Stop when a page returns nothing new: a server that ignores `start` would
-  // otherwise hand back page one for ever.
+  // Stop when a page returns nothing new: a server that ignores the offset
+  // would otherwise hand back page one for ever. This is what caught the
+  // wrong parameter name on the first run rather than looping.
   if (!batch.length || added === 0) break;
   if (typeof body.nextPage === "number" && body.nextPage > page) page = body.nextPage;
   else page += PER_PAGE;
