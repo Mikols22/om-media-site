@@ -7,6 +7,7 @@ import ContactTeaser from "@/components/ContactTeaser";
 import HeroHeadlineReveal from "@/components/HeroHeadlineReveal";
 import PersonalBranding from "@/components/PersonalBranding";
 import ServicesIndustries from "@/components/ServicesIndustries";
+import SocialWall from "@/components/SocialWall";
 import StickyPortfolio from "@/components/StickyPortfolio";
 
 export default function HomeContent() {
@@ -25,6 +26,8 @@ export default function HomeContent() {
       <StickyPortfolio />
 
       <ServicesIndustries />
+
+      <SocialWall />
 
       <PersonalBranding />
 

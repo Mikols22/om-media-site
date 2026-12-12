@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import type { Reel } from "@/content/reels";
+import { reelPoster, type Reel } from "@/content/reels";
 
 /**
  * One vertical reel. Presentational: play state is owned by the parent, so a
@@ -45,10 +45,7 @@ export default function ReelCard({
           className="group absolute inset-0 h-full w-full"
         >
           <Image
-            src={
-              reel.poster ??
-              `https://i.ytimg.com/vi/${reel.id}/maxresdefault.jpg`
-            }
+            src={reelPoster(reel)}
             alt={reel.title}
             fill
             priority={priority}
