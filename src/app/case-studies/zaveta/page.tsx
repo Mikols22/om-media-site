@@ -9,20 +9,41 @@ import { missingFromZaveta, zaveta } from "@/content/caseStudies/zaveta";
  * A case study for outreach emails. Not part of the site.
  *
  * NOT INDEXED, AND NOT VIA ROBOTS.TXT. The brief asked for a robots.txt
- * disallow as well, and that would have worked against the goal twice over:
- * robots.txt is public, so listing the path advertises the exact URL we are
- * keeping quiet; and blocking the crawl stops Google ever reading the
- * noindex, so a page someone links to can be indexed with no instruction to
- * drop it. Disallow plus noindex smothers the signal it depends on.
+ * disallow too, and that works against the goal twice over: robots.txt is
+ * public, so listing the path advertises the URL we are keeping quiet; and
+ * blocking the crawl stops Google ever reading the noindex, so a page
+ * someone links to can be indexed with no instruction to drop it.
  *
  * What keeps it out of search is the robots meta below, absence from the
- * sitemap (which is an allowlist — see src/app/sitemap.ts), and no internal
- * link anywhere. Do not add it to the nav, the footer or the sitemap.
+ * sitemap (an allowlist — see src/app/sitemap.ts), and no internal link.
  *
- * GAPS ARE VISIBLE ON PURPOSE. Everything OM Media has not supplied renders
- * as a TODO block rather than being omitted, because an omitted section looks
- * finished. The banner at the top lists them all, so this cannot be sent by
- * mistake while it is still half-built.
+ * THE LAYOUT, AND WHY IT CHANGED
+ *
+ * The first version was one narrow column on black: prose, a warning block,
+ * a 2x2 of numbers, two tables, then the photographs at the bottom. Oscar
+ * called it plain and boring, and he was right. It also leaned on four
+ * habits that show up on any generated page regardless of subject — a
+ * tracked-out uppercase label above every heading, middle-dot meta strings,
+ * hairline rules around dense columns, and everything at one width.
+ *
+ * The page is now built the way the house was. Washington Crossing is the
+ * only shoot on the site that carries a whole build, so its frames break
+ * the page into movements: the site before anything, the frame going up,
+ * the finished house. Prose stays narrow and readable; photography and the
+ * numbers go full width. The rhythm does the work the rules were doing.
+ *
+ * Boldness is spent in one place: 301.4K, set as large as the viewport
+ * allows. Everything around it is quiet on purpose.
+ *
+ * The towns are set at sizes proportional to their share of the following
+ * rather than drawn as a chart. For a builder deciding whether this would
+ * work in his own market, "the audience is in Doylestown" is the argument,
+ * and type that is literally bigger for Doylestown makes it before anyone
+ * reads a number.
+ *
+ * GAPS STAY VISIBLE. Anything not supplied renders as a marked block rather
+ * than being omitted, because an omitted section looks finished, and a page
+ * that looks finished is one that gets sent.
  */
 export const metadata: Metadata = {
   title: `${zaveta.client} — Case Study | OM Media`,
@@ -35,56 +56,76 @@ export const metadata: Metadata = {
   },
 };
 
-const LABEL = "text-[11px] uppercase tracking-[0.28em] text-white/45";
-
-function Section({
-  title,
-  children,
+/** A full-width frame that breaks one movement from the next. */
+function Plate({
+  image,
+  priority = false,
 }: {
-  title: string;
-  children: React.ReactNode;
+  image: { src: string; alt: string };
+  priority?: boolean;
 }) {
   return (
-    <section className="border-t border-white/10 pt-10">
-      <h2 className={LABEL}>{title}</h2>
-      <div className="mt-6">{children}</div>
-    </section>
+    <figure className="relative my-20 h-[55vh] min-h-[320px] w-full overflow-hidden sm:my-28 sm:h-[70vh]">
+      <Image
+        src={image.src}
+        alt={image.alt}
+        fill
+        priority={priority}
+        sizes="100vw"
+        className="object-cover"
+      />
+    </figure>
   );
 }
 
-/** Unmissable on purpose. A gap should never look like a finished section. */
+/** Narrow measure for anything meant to be read. */
+function Column({ children }: { children: React.ReactNode }) {
+  return (
+    <div className="mx-auto max-w-[34rem] px-6 sm:px-8">{children}</div>
+  );
+}
+
+function Heading({ children }: { children: React.ReactNode }) {
+  return (
+    <h2 className="font-display text-2xl leading-[1.1] tracking-[-0.02em] text-white sm:text-3xl">
+      {children}
+    </h2>
+  );
+}
+
+/** Unmissable, but no longer competing with the content for the top of the page. */
 function Todo({ needs }: { needs: string }) {
   return (
-    <div className="border border-amber-400/40 bg-amber-400/5 p-6">
-      <p className="text-[11px] uppercase tracking-[0.28em] text-amber-300/90">
-        To do — not for sending
-      </p>
-      <p className="mt-3 leading-relaxed text-amber-100/80">{needs}</p>
-    </div>
+    <p className="border-l-2 border-amber-400/60 pl-5 text-[15px] leading-relaxed text-amber-200/70">
+      <span className="text-amber-300">Still needed. </span>
+      {needs}
+    </p>
   );
 }
 
 export default function ZavetaCaseStudy() {
   const gaps = missingFromZaveta();
   const hero = princeton.images[0];
+  const wc = washingtonCrossing.images;
+
+  const [lead, ...rest] = zaveta.figures ?? [];
+  const townMax = Math.max(
+    ...zaveta.audience.cities.map((c) =>
+      Math.max(parseFloat(c.facebook), parseFloat(c.instagram)),
+    ),
+  );
 
   return (
-    <main className="bg-black">
+    <main className="bg-black pb-32">
       {gaps.length > 0 && (
-        <div className="border-b border-amber-400/30 bg-amber-400/10 px-6 py-5 lg:px-12">
-          <p className="text-[11px] uppercase tracking-[0.28em] text-amber-300">
-            Draft — {gaps.length} item{gaps.length === 1 ? "" : "s"} outstanding
-          </p>
-          <ul className="mt-3 space-y-1 text-sm text-amber-100/80">
-            {gaps.map((gap) => (
-              <li key={gap}>— {gap}</li>
-            ))}
-          </ul>
+        <div className="bg-amber-400 px-6 py-3 text-center text-[13px] font-medium text-black lg:px-12">
+          Draft — {gaps.length} item{gaps.length === 1 ? "" : "s"} outstanding.
+          Not ready to send.
         </div>
       )}
 
       {hero && (
-        <div className="relative h-[62vh] min-h-[380px] w-full overflow-hidden sm:h-[72vh]">
+        <header className="relative flex h-[82vh] min-h-[460px] w-full items-end overflow-hidden">
           <Image
             src={hero.src}
             alt={hero.alt}
@@ -93,253 +134,240 @@ export default function ZavetaCaseStudy() {
             sizes="100vw"
             className="object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-black/30" />
-          <div className="absolute inset-x-0 bottom-0 px-6 pb-12 lg:px-12 lg:pb-16">
-            <p className={LABEL}>Case study</p>
-            <h1 className="mt-5 max-w-[16ch] font-display text-4xl leading-[1.0] tracking-[-0.02em] text-white sm:text-5xl lg:text-6xl">
+          <div className="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent" />
+          <div className="relative w-full px-6 pb-14 sm:px-8 lg:px-16 lg:pb-20">
+            <h1 className="max-w-[12ch] font-display text-[clamp(2.6rem,9vw,7rem)] leading-[0.92] tracking-[-0.03em] text-white">
               {zaveta.client}
             </h1>
-            <p className="mt-4 text-sm lowercase tracking-[0.12em] text-white/50">
+            <p className="mt-6 max-w-[34rem] text-lg text-white/60">
               {zaveta.theirLine}
             </p>
-            {zaveta.since && (
-              <p className="mt-6 text-[11px] uppercase tracking-[0.28em] text-white/40">
-                Social media management since {zaveta.since}
-              </p>
-            )}
           </div>
-        </div>
+        </header>
       )}
 
-      <div className="mx-auto max-w-3xl px-6 py-20 lg:px-12 lg:py-28">
-        <div className="space-y-5">
+      <Column>
+        <div className="space-y-6 pt-20 sm:pt-28">
           {zaveta.intro.map((paragraph) => (
-            <p
-              key={paragraph}
-              className="text-lg font-light leading-relaxed text-white/75"
-            >
+            <p key={paragraph} className="text-[19px] leading-[1.65] text-white/80">
               {paragraph}
             </p>
           ))}
         </div>
+      </Column>
 
-        <div className="mt-16 space-y-12">
-          <Section title="Before">
-            {zaveta.before ? (
-              <div className="space-y-5">
-                {zaveta.before.map((p) => (
-                  <p key={p} className="leading-relaxed text-white/70">{p}</p>
-                ))}
-              </div>
-            ) : (
-              <Todo needs="What their social looked like at the start of 2024, when OM Media took over — follower count and how often they were posting. Needed because every figure on this page is measured against that period, and without it the growth has no floor." />
-            )}
-          </Section>
+      {wc[1] && <Plate image={wc[1]} />}
 
-          <Section title="What we published">
-            <div className="flex flex-wrap gap-x-16 gap-y-8">
-              {zaveta.published.items.map((item) => (
-                <div key={item.kind}>
-                  <p className="font-display text-4xl leading-none tracking-[-0.02em] text-white">
-                    {item.count}
-                  </p>
-                  <p className="mt-3 text-white/70">{item.kind}</p>
-                </div>
+      <Column>
+        <Heading>Before we started</Heading>
+        <div className="mt-6">
+          {zaveta.before ? (
+            <div className="space-y-5">
+              {zaveta.before.map((p) => (
+                <p key={p} className="text-[17px] leading-[1.7] text-white/70">{p}</p>
               ))}
             </div>
-            <p className="mt-8 max-w-2xl text-sm leading-relaxed text-white/40">
-              {zaveta.published.note}
-            </p>
-            {!zaveta.deliverables && (
-              <div className="mt-8">
-                <Todo needs="Confirm the monthly deliverables actually running — content days, posts a month, cadence, who is on the account. The counts above are what the platform recorded as published, which is a different claim from what the package promises." />
-              </div>
-            )}
-          </Section>
-
-          <Section title="Results">
-            {zaveta.figures ? (
-              <div className="grid gap-10 sm:grid-cols-2">
-                {zaveta.figures.map((figure) => (
-                  <div key={figure.label}>
-                    <p className="font-display text-5xl leading-none tracking-[-0.02em] text-white lg:text-6xl">
-                      {figure.value}
-                    </p>
-                    <p className="mt-4 text-white/70">{figure.label}</p>
-                    <p className="mt-1 text-sm text-white/40">{figure.period}</p>
-                  </div>
-                ))}
-              </div>
-            ) : (
-              <Todo needs="Two to four measured figures, each with the window it covers." />
-            )}
-
-          </Section>
-
-          {zaveta.audience && (
-            <Section title="Who is actually watching">
-              <p className="max-w-2xl leading-relaxed text-white/70">
-                {zaveta.audience.summary}
-              </p>
-              <table className="mt-8 w-full text-left">
-                <thead>
-                  <tr className="border-b border-white/10">
-                    <th className="pb-3 text-[11px] font-normal uppercase tracking-[0.18em] text-white/35">
-                      Followers by town
-                    </th>
-                    <th className="pb-3 text-right text-[11px] font-normal uppercase tracking-[0.18em] text-white/35">
-                      Facebook
-                    </th>
-                    <th className="pb-3 text-right text-[11px] font-normal uppercase tracking-[0.18em] text-white/35">
-                      Instagram
-                    </th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {zaveta.audience.cities.map((city) => (
-                    <tr key={city.name} className="border-b border-white/5">
-                      <td className="py-3 text-white/75">{city.name}</td>
-                      <td className="py-3 text-right text-white/55">{city.facebook}</td>
-                      <td className="py-3 text-right text-white/55">{city.instagram}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </Section>
+          ) : (
+            <Todo needs="Zaveta's follower count and posting frequency at the start of 2024, when we took over. Every number further down is measured against that, and without it the growth has no floor." />
           )}
-
-          {zaveta.topPosts && (
-            <Section title="The posts that carried it">
-              <table className="w-full text-left">
-                <thead>
-                  <tr className="border-b border-white/10">
-                    <th className="pb-3 text-[11px] font-normal uppercase tracking-[0.18em] text-white/35">
-                      Post
-                    </th>
-                    <th className="pb-3 text-right text-[11px] font-normal uppercase tracking-[0.18em] text-white/35">
-                      Views
-                    </th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {zaveta.topPosts.map((post) => (
-                    <tr key={post.title} className="border-b border-white/5">
-                      <td className="py-4 pr-4 align-top text-white/75">
-                        {post.title}
-                        <span className="mt-1 block text-sm text-white/35">
-                          {post.where} · {post.date}
-                        </span>
-                      </td>
-                      <td className="py-4 text-right align-top font-display text-xl text-white">
-                        {post.views}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-              <p className="mt-6 text-sm text-white/40">
-                Real builds, in progress. Every time.
-              </p>
-            </Section>
-          )}
-
-          <Section title="The work">
-            {zaveta.posts ? (
-              <p className="text-white/70">{zaveta.posts.join(", ")}</p>
-            ) : (
-              <Todo needs="Links to three to six of these posts — Instagram permalinks, YouTube Short IDs, or the files. The table above names them and proves they performed, but a reader cannot watch a row in a table." />
-            )}
-          </Section>
-
-          <Section title="In their words">
-            {zaveta.quote ? (
-              <figure>
-                <blockquote className="font-display text-2xl leading-[1.25] tracking-[-0.01em] text-white sm:text-3xl">
-                  “{zaveta.quote.text}”
-                </blockquote>
-                <figcaption className="mt-6 text-sm text-white/50">
-                  {zaveta.quote.name} — {zaveta.quote.role}
-                </figcaption>
-              </figure>
-            ) : (
-              <Todo needs="A quote from Travis Zaveta, in his own words. If there isn't one, this section comes out rather than getting written for him." />
-            )}
-          </Section>
         </div>
 
-        <section className="mt-16 border-t border-white/10 pt-10">
-          <h2 className={LABEL}>The work</h2>
-
-          {/* Mixed spans on purpose: six frames of one house at one size
-              reads as a contact sheet, not a portfolio. */}
-          <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
-            {zaveta.gallery.map((slot) => {
-              const source =
-                slot.source === "princeton" ? princeton : washingtonCrossing;
-              const image = source.images[slot.index];
-              if (!image) return null;
-              const wide = slot.span === "wide";
-              return (
-                <div
-                  key={image.src}
-                  className={`relative overflow-hidden ${
-                    wide ? "aspect-[16/9] sm:col-span-2" : "aspect-[4/5]"
-                  }`}
-                >
-                  <Image
-                    src={image.src}
-                    alt={image.alt}
-                    fill
-                    sizes={
-                      wide
-                        ? "(max-width: 640px) 100vw, 672px"
-                        : "(max-width: 640px) 100vw, 330px"
-                    }
-                    className="object-cover"
-                  />
-                </div>
-              );
-            })}
+        <div className="mt-20">
+          <Heading>What we made</Heading>
+          <div className="mt-8 flex flex-wrap gap-x-14 gap-y-8">
+            {zaveta.published.items.map((item) => (
+              <div key={item.kind}>
+                <p className="font-display text-[2.75rem] leading-none tracking-[-0.03em] text-white">
+                  {item.count}
+                </p>
+                <p className="mt-2 text-white/60">{item.kind.toLowerCase()}</p>
+              </div>
+            ))}
           </div>
-          <p className="mt-5 text-sm text-white/40">
+          <p className="mt-8 text-[15px] leading-relaxed text-white/45">
+            {zaveta.published.note}
+          </p>
+          {!zaveta.deliverables && (
+            <div className="mt-8">
+              <Todo needs="Confirm what the monthly package actually runs. The counts above are what the platform recorded as published, which is a different claim from what we promise." />
+            </div>
+          )}
+        </div>
+      </Column>
+
+      {wc[0] && <Plate image={wc[0]} />}
+
+      {lead && (
+        <section className="px-6 sm:px-8 lg:px-16">
+          <p className="font-display text-[clamp(4.5rem,21vw,17rem)] leading-[0.82] tracking-[-0.045em] text-white">
+            {lead.value}
+          </p>
+          <p className="mt-6 max-w-[30rem] text-xl text-white/75">{lead.label}</p>
+          <p className="mt-2 max-w-[30rem] text-[15px] text-white/40">{lead.period}</p>
+
+          <div className="mt-20 grid gap-12 sm:grid-cols-3">
+            {rest.map((figure) => (
+              <div key={figure.label}>
+                <p className="font-display text-[2.75rem] leading-none tracking-[-0.03em] text-white">
+                  {figure.value}
+                </p>
+                <p className="mt-3 text-white/70">{figure.label}</p>
+                <p className="mt-1 text-[15px] text-white/40">{figure.period}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <section className="mt-28 px-6 sm:px-8 lg:px-16">
+        <Column>
+          <Heading>And they are all down the road</Heading>
+          <p className="mt-6 text-[17px] leading-[1.7] text-white/70">
+            {zaveta.audience.summary}
+          </p>
+        </Column>
+
+        {/* Set at the share each town holds. The size is the argument. */}
+        <div className="mx-auto mt-14 max-w-5xl">
+          {zaveta.audience.cities.map((city) => {
+            const share = Math.max(
+              parseFloat(city.facebook),
+              parseFloat(city.instagram),
+            );
+            const rem = 1.5 + (share / townMax) * 2.6;
+            return (
+              <div
+                key={city.name}
+                className="flex flex-wrap items-baseline justify-between gap-x-6 border-b border-white/[0.07] py-4"
+              >
+                <span
+                  className="font-display leading-[1.05] tracking-[-0.02em] text-white"
+                  style={{ fontSize: `clamp(1.35rem, ${rem * 0.55}rem + 1.2vw, ${rem}rem)` }}
+                >
+                  {city.name.replace(", PA", "")}
+                </span>
+                <span className="text-[15px] tabular-nums text-white/45">
+                  {city.facebook} Facebook, {city.instagram} Instagram
+                </span>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+
+      {zaveta.topPosts && (
+        <section className="mt-28 px-6 sm:px-8 lg:px-16">
+          <Column>
+            <Heading>What they watched</Heading>
+          </Column>
+          <div className="mx-auto mt-12 max-w-5xl">
+            {zaveta.topPosts.map((post) => (
+              <div
+                key={post.title}
+                className="flex flex-wrap items-baseline gap-x-8 gap-y-1 border-b border-white/[0.07] py-6"
+              >
+                <span className="w-[5.5ch] shrink-0 font-display text-3xl leading-none tracking-[-0.02em] text-white sm:text-4xl">
+                  {post.views}
+                </span>
+                <span className="text-[17px] text-white/75">{post.title}</span>
+                <span className="ml-auto text-[15px] text-white/35">
+                  {post.where}, {post.date}
+                </span>
+              </div>
+            ))}
+          </div>
+          <Column>
+            <p className="mt-10 text-[17px] leading-[1.7] text-white/55">
+              Every one of them is a real build, in progress. None of it was
+              advertised.
+            </p>
+            {!zaveta.posts && (
+              <div className="mt-8">
+                <Todo needs="Links to three or four of these — Instagram permalinks or YouTube Short IDs. The numbers prove they worked, but nobody can watch a row." />
+              </div>
+            )}
+          </Column>
+        </section>
+      )}
+
+      {wc[3] && <Plate image={wc[3]} />}
+
+      <section className="px-6 sm:px-8 lg:px-16">
+        <Column>
+          <Heading>The work itself</Heading>
+          <p className="mt-6 text-[17px] leading-[1.7] text-white/70">
             {washingtonCrossing.title} and {princeton.title} — two Zaveta
             builds, photographed by OM Media.
           </p>
+        </Column>
 
-          <div className="mt-10">
-            {zaveta.video ? (
-              <div className="relative aspect-[9/16] max-w-sm overflow-hidden bg-neutral-950">
-                <iframe
-                  src={`https://www.youtube-nocookie.com/embed/${zaveta.video.youTubeId}?rel=0&playsinline=1`}
-                  title={zaveta.video.title}
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                  allowFullScreen
-                  className="absolute inset-0 h-full w-full"
+        <div className="mx-auto mt-12 grid max-w-5xl grid-cols-1 gap-3 sm:grid-cols-2">
+          {zaveta.gallery.map((slot) => {
+            const source =
+              slot.source === "princeton" ? princeton : washingtonCrossing;
+            const image = source.images[slot.index];
+            if (!image) return null;
+            const wide = slot.span === "wide";
+            return (
+              <div
+                key={image.src}
+                className={`relative overflow-hidden ${
+                  wide ? "aspect-[16/9] sm:col-span-2" : "aspect-[4/5]"
+                }`}
+              >
+                <Image
+                  src={image.src}
+                  alt={image.alt}
+                  fill
+                  sizes={wide ? "(max-width: 640px) 100vw, 1024px" : "(max-width: 640px) 100vw, 512px"}
+                  className="object-cover"
                 />
               </div>
-            ) : (
-              <Todo needs="A reel for the page. 3 Stonebridge Crossing is the obvious one — 59.8K views on Instagram, Zaveta's best post by a distance — but there is no file or permalink for it here. A YouTube Short ID is the easiest to wire." />
+            );
+          })}
+        </div>
+
+        <Column>
+          <div className="mt-10 space-y-8">
+            {!zaveta.video && (
+              <Todo needs="A reel. 3 Stonebridge Crossing did 59.8K on Instagram — Zaveta's best post by a distance — but there is no file or permalink for it here." />
             )}
+            <Todo needs="More Zaveta shoots. Two are on the site; the CRM holds 176 frames of the Washington Crossing build against the 10 selected." />
           </div>
+        </Column>
+      </section>
 
-          <div className="mt-10">
-            <Todo needs="More Zaveta shoots. Two are on the site now, and the Washington Crossing build has 176 frames in the CRM against the 10 selected — worth a wider pick for this page. The analytics also show builds not shot here at all: 3 Stonebridge Crossing, the pool project, the autumn aerial." />
-          </div>
-        </section>
+      <section className="mt-28">
+        <Column>
+          {zaveta.quote ? (
+            <figure>
+              <blockquote className="font-display text-[clamp(1.75rem,5vw,2.75rem)] leading-[1.15] tracking-[-0.02em] text-white">
+                {zaveta.quote.text}
+              </blockquote>
+              <figcaption className="mt-8 text-white/50">
+                {zaveta.quote.name}, {zaveta.quote.role}
+              </figcaption>
+            </figure>
+          ) : (
+            <Todo needs="A quote from Travis, in his own words. Without one this section comes out rather than getting written for him." />
+          )}
+        </Column>
+      </section>
 
-        <section className="mt-20 border-t border-white/10 pt-14">
-          <p className="font-display text-3xl leading-[1.08] tracking-[-0.02em] text-white sm:text-4xl">
-            If your work looks like this and your feed does not, that is a
+      <section className="mt-32">
+        <Column>
+          <p className="font-display text-[clamp(1.9rem,5.5vw,3.25rem)] leading-[1.08] tracking-[-0.025em] text-white">
+            If your work looks like this and your feed doesn&rsquo;t, that is a
             fixable problem.
           </p>
           <Link
             href="/call"
-            className="mt-10 inline-block border border-white/30 px-10 py-4 text-[11px] uppercase tracking-[0.28em] text-white transition-colors hover:border-white"
+            className="mt-12 inline-block border border-white/30 px-10 py-4 text-[11px] uppercase tracking-[0.16em] text-white transition-colors hover:border-white"
           >
             Book a discovery call
           </Link>
-        </section>
-      </div>
+        </Column>
+      </section>
     </main>
   );
 }
