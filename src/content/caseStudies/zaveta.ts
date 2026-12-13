@@ -79,15 +79,21 @@ export const zaveta = {
    * avoid.
    *
    * These numbers have the opposite problem to a proposal: they are what
-   * the platform counted. 203 pieces on Facebook across the window, against
-   * a prior period 286.8% smaller.
+   * the platform counted.
+   *
+   * The "+286.8%" that came with them is gone, for the reason set out on
+   * `figures` below: Meta serves no data before 1 Dec 2023, so a comparison
+   * against the period before is a comparison against a hole.
+   *
+   * Still the wrong window and Facebook only. Worth a re-pull for
+   * 1 Sep 2024 onward, the same as the headline figures.
    *
    * Facebook only — the export was per-platform, and Instagram's equivalent
    * breakdown has not been pulled. Said so on the page rather than implying
    * it covers both.
    */
   published: {
-    note: "Published to Facebook, Nov 2023 – Dec 2026. Up 286.8% on the period before.",
+    note: "Published to Facebook, Nov 2023 – Dec 2026.",
     items: [
       { kind: "Photos", count: "148" },
       { kind: "Reels", count: "44" },
@@ -101,6 +107,23 @@ export const zaveta = {
   /**
    * Both platforms, scoped to the engagement: September 2024 to now. Oscar
    * re-pulled each one against the takeover date.
+   *
+   * NO PERCENTAGES ON THIS PAGE, AND HERE IS WHY.
+   *
+   * Oscar found that Meta serves nothing before 1 December 2023, though
+   * Zaveta were posting well before then. So every "up 100%" in these
+   * exports is measured against a period with no data in it — not against
+   * a period with no activity in it. Those are different claims, and only
+   * the second one is worth anything.
+   *
+   * This page had already published the stronger reading twice: "up from
+   * none" beside the messaging figure, and "up 286.8%" beside the
+   * published counts. Both are gone. The absolute numbers stand on their
+   * own and need no baseline to be true.
+   *
+   * It also settles where the September 2024 follower count has to come
+   * from. Not Meta. A saved report, an old screenshot, a monthly summary —
+   * something recorded at the time.
    *
    * THE OLD FACEBOOK NUMBER WAS WRONG BY A FACTOR OF A HUNDRED.
    *
@@ -140,7 +163,7 @@ export const zaveta = {
     {
       value: "101",
       label: "People who opened a conversation",
-      period: "Instagram direct messages, up from none",
+      period: "Instagram direct messages",
     },
     {
       value: "11.5K",
