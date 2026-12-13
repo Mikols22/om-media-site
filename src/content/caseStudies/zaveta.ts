@@ -48,19 +48,22 @@ export const zaveta = {
   // ---------------------------------------------------------------------
 
   /**
-   * The 2024 baseline, from Oscar. Worth more than it looks: it is what
-   * turned the follower figure from a headline into a thing we had to take
-   * off the page (see the note on `figures`).
+   * Back to outstanding. Oscar gave a 2024 baseline — about 2,500 on
+   * Instagram and 1,200 on Facebook — then said he thinks it is wrong and
+   * wants to check it.
    *
-   * It is stated as "about", because that is how it was given. Rounding it
-   * to 2,500 and 1,200 and then publishing a precise delta against today's
-   * 2,490 and 1,225 would be false precision in the other direction.
+   * So it comes off the page. It was not a detail: against today's 2,490
+   * and 1,225 it made the following look flat across three years, and this
+   * section argued from exactly that. Publishing a claim about a client's
+   * own performance that the client is unsure of is worse than leaving a
+   * gap, and the rule on this page is that a gap ships as a gap.
+   *
+   * Note what did not come back when this did. The old "1,148 new
+   * followers" figure stays off whatever the baseline turns out to be:
+   * 1,148 counts follow EVENTS, not net growth, so printing it beside a
+   * current total was misleading on its own terms.
    */
-  before: [
-    "Zaveta came to us in 2024 with about 2,500 followers on Instagram and 1,200 on Facebook.",
-    "Three years on it is 2,490 and 1,225. The following barely moved.",
-    "That is the trade, not an omission. A follower count is a number you can buy. Three hundred thousand views, from an audience that lives in Doylestown and Buckingham, is not.",
-  ] as string[] | null,
+  before: null as string[] | null,
 
   /** When OM Media took the account on. Oscar, directly. */
   since: "2024",
