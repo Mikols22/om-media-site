@@ -137,7 +137,7 @@ export default function ZavetaCaseStudy() {
       {wc[1] && <Plate image={wc[1]} />}
 
       <Column>
-        <Heading>Before we started</Heading>
+        <Heading>Where it started</Heading>
         <div className="mt-6">
           {zaveta.before ? (
             <div className="space-y-5">

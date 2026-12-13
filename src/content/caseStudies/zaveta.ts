@@ -63,7 +63,28 @@ export const zaveta = {
    * 1,148 counts follow EVENTS, not net growth, so printing it beside a
    * current total was misleading on its own terms.
    */
-  before: null as string[] | null,
+  /**
+   * NO FOLLOWER COUNT HERE, AND NOT BY OVERSIGHT.
+   *
+   * Oscar's best memory is roughly 750 on Facebook and 1,200 on Instagram
+   * at takeover, and he says plainly it was never documented. An earlier
+   * recollection put it at 2,500 Instagram and 1,200 Facebook, and that one
+   * was retracted. Meta cannot settle it either: Business Suite keeps a
+   * rolling ~24 months and September 2024 has fallen out of the window.
+   *
+   * So the claim does not go on the page in any form. A remembered number
+   * that has already moved once is the exact thing the brief rules out.
+   *
+   * What stands here instead is documented on both ends: the scope OM Media
+   * wrote in May 2024, and the scope running today. It is dated to when the
+   * outline was written rather than to the September takeover, because
+   * whether the signed scope matched the outline is not something this file
+   * can evidence.
+   */
+  before: [
+    "The engagement started small. The outline we wrote in May 2024 ran to four posts a month on each platform, and one reel.",
+    "It now runs five to seven posts a week, with a location visit or two every month.",
+  ] as string[] | null,
 
   /** When OM Media took the account on. Oscar, after checking. */
   since: "September 2024",
@@ -394,13 +415,12 @@ export const zaveta = {
    * "every day" to "everyday". The wording, the order and the claims are
    * hers. If Lori would rather it ran exactly as sent, revert both.
    *
-   * `role` is her company, not a job title, because no title was supplied
-   * and inventing one is the thing this page exists not to do.
+   * Title confirmed by Oscar on 13 Dec 2026: Marketing Manager.
    */
   quote: {
     text: "OM Media has really taken our social presence to the next level. We don't think of Zaveta Custom Homes as your everyday builder. Sometimes years of work goes into these projects and OM Media captures it the way we want our audience to see them. They are the backbone of our brand's identity.",
     name: "Lori Ary",
-    role: "Zaveta Custom Homes",
+    role: "Marketing Manager, Zaveta Custom Homes",
   } as CaseStudyQuote | null,
 };
 
