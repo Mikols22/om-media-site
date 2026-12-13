@@ -109,11 +109,9 @@ export default function ZavetaCaseStudy() {
   const wc = washingtonCrossing.images;
 
   const [lead, ...rest] = zaveta.figures ?? [];
-  const townMax = Math.max(
-    ...zaveta.audience.cities.map((c) =>
-      Math.max(parseFloat(c.facebook), parseFloat(c.instagram)),
-    ),
-  );
+  const share = (name: string) =>
+    zaveta.audience.weighted[name.replace(", PA", "")] ?? 0;
+  const townMax = Math.max(...zaveta.audience.cities.map((c) => share(c.name)));
 
   return (
     <main className="bg-black pb-32">
@@ -221,7 +219,7 @@ export default function ZavetaCaseStudy() {
 
       <section className="mt-28 px-6 sm:px-8 lg:px-16">
         <Column>
-          <Heading>And they are all down the road</Heading>
+          <Heading>They are all within an hour</Heading>
           <p className="mt-6 text-[17px] leading-[1.7] text-white/70">
             {zaveta.audience.summary}
           </p>
@@ -229,12 +227,12 @@ export default function ZavetaCaseStudy() {
 
         {/* Set at the share each town holds. The size is the argument. */}
         <div className="mx-auto mt-14 max-w-5xl">
-          {zaveta.audience.cities.map((city) => {
-            const share = Math.max(
-              parseFloat(city.facebook),
-              parseFloat(city.instagram),
-            );
-            const rem = 1.5 + (share / townMax) * 2.6;
+          {[...zaveta.audience.cities]
+            .sort((a, b) => share(b.name) - share(a.name))
+            .map((city) => {
+            // Size is the argument, so the spread has to be wide enough to
+            // read as one. A 1.5x range looked like a styling accident.
+            const rem = 1.3 + (share(city.name) / townMax) * 4.2;
             return (
               <div
                 key={city.name}
@@ -246,13 +244,19 @@ export default function ZavetaCaseStudy() {
                 >
                   {city.name.replace(", PA", "")}
                 </span>
-                <span className="text-[15px] tabular-nums text-white/45">
+                <span className="text-[14px] tabular-nums text-white/35">
                   {city.facebook} Facebook, {city.instagram} Instagram
                 </span>
               </div>
             );
           })}
         </div>
+
+        <Column>
+          <p className="mt-10 text-[17px] leading-[1.7] text-white/55">
+            {zaveta.audience.buckLine}
+          </p>
+        </Column>
       </section>
 
       {zaveta.topPosts && (

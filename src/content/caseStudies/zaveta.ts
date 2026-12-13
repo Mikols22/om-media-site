@@ -162,6 +162,32 @@ export const zaveta = {
   audience: {
     summary:
       "The audience is local, and in the age range that builds. Both accounts concentrate on 35 to 54, and 91% to 96% of followers are in the United States.",
+    /**
+     * Each town's share of the whole following, not of one platform.
+     *
+     * The platforms report separately and their distributions differ, so
+     * sizing by whichever number was higher made Philadelphia look nearly
+     * as large as Doylestown for the wrong reason. This weights each
+     * town's two figures by the followers behind them — 1,225 on Facebook,
+     * 2,490 on Instagram — which is the only version that describes the
+     * actual audience.
+     *
+     * It costs the easy headline: Philadelphia really is the largest
+     * single town, at 5.5% against Doylestown's 5.1%. The honest reading
+     * is better anyway. The five Bucks County towns together are 14.8%,
+     * close to three times Philadelphia, and that is the thing a builder
+     * in Doylestown needs to know.
+     */
+    weighted: {
+      Doylestown: 5.12,
+      Buckingham: 4.03,
+      Philadelphia: 5.54,
+      Newtown: 1.96,
+      Warrington: 1.8,
+      Solebury: 1.9,
+    } as Record<string, number>,
+    buckLine:
+      "Philadelphia is the single biggest town on the list. The five Bucks County towns beneath it come to 14.8% between them — close to three times Philadelphia on its own.",
     cities: [
       { name: "Doylestown, PA", facebook: "7.6%", instagram: "3.9%" },
       { name: "Buckingham, PA", facebook: "4.7%", instagram: "3.7%" },
