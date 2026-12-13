@@ -99,65 +99,53 @@ export const zaveta = {
   deliverables: null as string[] | null,
 
   /**
-   * Meta Business Suite exports, Nov 14 2023 – Dec 11 2026.
+   * Both platforms, scoped to the engagement: September 2024 to now. Oscar
+   * re-pulled each one against the takeover date.
    *
-   * THE WINDOW IS WRONG FOR THIS PAGE AND HAS TO BE RE-PULLED.
+   * THE OLD FACEBOOK NUMBER WAS WRONG BY A FACTOR OF A HUNDRED.
    *
-   * OM Media took the account on in September 2024, so roughly ten months
-   * of this window — Nov 2023 to Aug 2024 — is someone else's work, or no
-   * work at all. The figures are real, but a page about what OM Media did
-   * cannot quietly scope them to a period that starts before OM Media.
+   * The first export put Facebook at 3,140 views, and that went on the page
+   * inside a 301.4K combined figure. It came from a panel that was visibly
+   * broken at the time — the main Views tile read "--" and the breakdown
+   * said "Data unavailable" — and I used the sub-figure beside it anyway.
+   * Facebook pulled on its own, on the right window, is 304,200.
    *
-   * The charts suggest most activity falls after the takeover, and that is
-   * exactly the kind of inference not to publish: reading a trend off the
-   * shape of a line and calling it attribution is how a number nobody can
-   * defend ends up in front of a client.
+   * So the page was understating the work by more than half. A figure read
+   * off a panel that is telling you it has no data is not a figure.
    *
-   * Fix is a re-pull, not a recalculation. Same exports, date range set to
-   * 1 Sep 2024 – 11 Dec 2026. Then every figure here is unambiguously ours
-   * and the page can stop hedging.
+   * Views are summed across platforms because both are now on the same
+   * window and the same metric. Facebook's is Meta's own rounded 304.2K, so
+   * the total is given as 602.5K rather than a false-precise 602,536.
    *
-   * These replace the deck's "2026 at a glance" figures, which did not
-   * survive the check: the deck claimed 410K views for 2026 alone, and the
-   * export shows 301.4K for the whole three years. A single year cannot
-   * exceed its own three-year total, so the two are measuring different
-   * things and only one of them is on a screen Oscar can show a client.
+   * MESSAGING CONTACTS IS THE ONE THAT MATTERS, AND IT IS INSTAGRAM ONLY.
    *
-   * What DID reconcile: 1,225 Facebook followers plus 2,490 on Instagram is
-   * 3,715, which is the deck's "3,700 in total" exactly.
+   * 101 people opened a conversation on Instagram. Facebook is 0 — not
+   * missing, measured, and the page says Instagram rather than implying
+   * both. Everything else here is attention; this is intent, and it is the
+   * closest thing to a lead the data holds. The 2027 deck's gap slide says
+   * there is no path from a post to an inquiry. A hundred and one people
+   * found one anyway, which is worth Oscar knowing before that slide is
+   * shown again.
    *
-   * FOLLOWER GROWTH IS NOT A FIGURE HERE, DELIBERATELY.
-   *
-   * An earlier version led with "1,148 new followers, to a total of 3,715".
-   * Oscar then gave the 2024 baseline — about 2,500 on Instagram and 1,200
-   * on Facebook — and the claim fell apart. Today it is 2,490 and 1,225, so
-   * the net change across three years is +15.
-   *
-   * 1,148 is the platform's count of follow EVENTS, not net growth; roughly
-   * 1,133 people unfollowed across the same window. Printing it as "new
-   * followers" beside a current total invites a reader to subtract and get a
-   * starting point that never existed. On a page sent cold to builders who
-   * will check, that is the worst kind of number to be wrong about.
-   *
-   * Reach replaces it. It is the honest measure of the same work and the
-   * stronger one: 22,100 accounts reached against a following of 3,715 means
-   * the content travelled well beyond the list, which is the whole argument.
+   * Follow events are left out of the headline on purpose. 637 and 449 are
+   * follows, not net growth, and that distinction already cost this page
+   * one wrong claim.
    */
   figures: [
     {
-      value: "301.4K",
+      value: "602.5K",
       label: "Views across Instagram and Facebook",
-      period: "Nov 2023 – Dec 2026 — Instagram 298,283, Facebook 3,140. Window starts before the engagement.",
+      period: "September 2024 to now — Facebook 304.2K, Instagram 298,336",
     },
     {
-      value: "7.6K",
+      value: "101",
+      label: "People who opened a conversation",
+      period: "Instagram direct messages, up from none",
+    },
+    {
+      value: "11.5K",
       label: "Likes, comments, shares and saves",
-      period: "Instagram up 232% on the period before",
-    },
-    {
-      value: "22.1K",
-      label: "Accounts reached",
-      period: "Against a following of 3,715",
+      period: "Instagram 7.6K, Facebook 3.9K",
     },
     {
       value: "$0",
@@ -292,10 +280,7 @@ export function missingFromZaveta(): string[] {
     );
   if (!zaveta.figures) gaps.push("Results — measured figures with their date ranges");
   gaps.push(
-    "Re-pull the exports for 1 Sep 2024 – 11 Dec 2026. The current window starts ten months before OM Media took the account on.",
-  );
-  gaps.push(
-    "Reconcile — the 2027 deck claims 410K views for 2026, but the export shows 301.4K for 2023–2026. The deck slide needs correcting before it is shown again.",
+    "Recheck the deck's 410K. Against 602.5K across 27 months it is now plausible rather than impossible — the old comparison was against a broken Facebook figure.",
   );
   if (!zaveta.posts) gaps.push("Example posts or reels");
   if (!zaveta.quote) gaps.push("A quote from Travis Zaveta");

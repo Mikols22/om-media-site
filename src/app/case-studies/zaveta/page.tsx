@@ -183,9 +183,7 @@ export default function ZavetaCaseStudy() {
           />
           <p className="mt-6 max-w-[30rem] text-xl text-white/75">{lead.label}</p>
           <p className="mt-2 max-w-[34rem] text-[15px] text-white/40">{lead.period}</p>
-          <div className="mt-10 max-w-[34rem]">
-            <Todo needs="Re-pull every figure in this section with the date range set to 1 Sep 2024 – 11 Dec 2026. The exports currently run from Nov 2023, which is ten months before OM Media took the account on, so they are not all our work." />
-          </div>
+
 
           <div className="mt-20 grid gap-12 sm:grid-cols-3">
             {rest.map((figure) => (
