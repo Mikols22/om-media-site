@@ -48,14 +48,19 @@ export const zaveta = {
   // ---------------------------------------------------------------------
 
   /**
-   * Still outstanding. The 2027 deck records where 2026 LANDED, not where it
-   * started, and the growth figures need a starting point to mean anything.
-   * Subtracting 795 new followers from 3,700 would produce a number, but it
-   * would be arithmetic on two figures measured at different moments,
-   * presented as a measurement. That is the kind of number this page is not
-   * allowed to contain.
+   * The 2024 baseline, from Oscar. Worth more than it looks: it is what
+   * turned the follower figure from a headline into a thing we had to take
+   * off the page (see the note on `figures`).
+   *
+   * It is stated as "about", because that is how it was given. Rounding it
+   * to 2,500 and 1,200 and then publishing a precise delta against today's
+   * 2,490 and 1,225 would be false precision in the other direction.
    */
-  before: null as string[] | null,
+  before: [
+    "Zaveta came to us in 2024 with about 2,500 followers on Instagram and 1,200 on Facebook.",
+    "Three years on it is 2,490 and 1,225. The following barely moved.",
+    "That is the trade, not an omission. A follower count is a number you can buy. Three hundred thousand views, from an audience that lives in Doylestown and Buckingham, is not.",
+  ] as string[] | null,
 
   /** When OM Media took the account on. Oscar, directly. */
   since: "2024",
@@ -104,9 +109,22 @@ export const zaveta = {
    * What DID reconcile: 1,225 Facebook followers plus 2,490 on Instagram is
    * 3,715, which is the deck's "3,700 in total" exactly.
    *
-   * Follower growth is given as both components, not just the sum. 511 and
-   * 637 are each measured; 1,148 is addition, and the reader can see the
-   * working rather than take it on trust.
+   * FOLLOWER GROWTH IS NOT A FIGURE HERE, DELIBERATELY.
+   *
+   * An earlier version led with "1,148 new followers, to a total of 3,715".
+   * Oscar then gave the 2024 baseline — about 2,500 on Instagram and 1,200
+   * on Facebook — and the claim fell apart. Today it is 2,490 and 1,225, so
+   * the net change across three years is +15.
+   *
+   * 1,148 is the platform's count of follow EVENTS, not net growth; roughly
+   * 1,133 people unfollowed across the same window. Printing it as "new
+   * followers" beside a current total invites a reader to subtract and get a
+   * starting point that never existed. On a page sent cold to builders who
+   * will check, that is the worst kind of number to be wrong about.
+   *
+   * Reach replaces it. It is the honest measure of the same work and the
+   * stronger one: 22,100 accounts reached against a following of 3,715 means
+   * the content travelled well beyond the list, which is the whole argument.
    */
   figures: [
     {
@@ -117,12 +135,12 @@ export const zaveta = {
     {
       value: "7.6K",
       label: "Likes, comments, shares and saves",
-      period: "Reaching 22,100 accounts",
+      period: "Instagram up 232% on the period before",
     },
     {
-      value: "1,148",
-      label: "New followers, to a total of 3,715",
-      period: "637 on Instagram, 511 on Facebook",
+      value: "22.1K",
+      label: "Accounts reached",
+      period: "Against a following of 3,715",
     },
     {
       value: "$0",
