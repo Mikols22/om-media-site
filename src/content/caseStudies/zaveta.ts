@@ -101,8 +101,22 @@ export const zaveta = {
     ],
   },
 
-  /** The 2027 proposal's deliverables are NOT this. See `published` above. */
-  deliverables: null as string[] | null,
+  /**
+   * The scope actually running, confirmed by Oscar on 13 Dec 2026.
+   *
+   * The 2027 proposal's deliverables are NOT this, and neither is the
+   * May 2024 outline. See `published` above for what was measured.
+   *
+   * No pricing here or anywhere on the page. Rates are given in
+   * conversation, and the May 2024 outline that carries them is an internal
+   * document.
+   */
+  deliverables: [
+    "5–7 posts a week — stills, reels, behind-the-scenes and aerial",
+    "1–2 location visits a month",
+    "Quarterly strategy meetings",
+    "A planned content calendar, prepared for review",
+  ] as string[] | null,
 
   /**
    * Both platforms, scoped to the engagement: September 2024 to now. Oscar
@@ -304,8 +318,22 @@ export const zaveta = {
    */
   video: null as { youTubeId: string; title: string } | null,
 
-  /** Travis's actual words, or nothing at all. */
-  quote: null as CaseStudyQuote | null,
+  /**
+   * Lori Ary's words, supplied by Oscar on 13 Dec 2026. Not Travis — he is
+   * camera-shy and was never going to be the voice here.
+   *
+   * Two typos corrected and nothing else: "Sometime's" to "Sometimes" and
+   * "every day" to "everyday". The wording, the order and the claims are
+   * hers. If Lori would rather it ran exactly as sent, revert both.
+   *
+   * `role` is her company, not a job title, because no title was supplied
+   * and inventing one is the thing this page exists not to do.
+   */
+  quote: {
+    text: "OM Media has really taken our social presence to the next level. We don't think of Zaveta Custom Homes as your everyday builder. Sometimes years of work goes into these projects and OM Media captures it the way we want our audience to see them. They are the backbone of our brand's identity.",
+    name: "Lori Ary",
+    role: "Zaveta Custom Homes",
+  } as CaseStudyQuote | null,
 };
 
 /** What is still missing, for the banner and for Oscar. */
@@ -320,10 +348,7 @@ export function missingFromZaveta(): string[] {
       "Confirm the monthly deliverables actually running — the page shows what was published, not what the package promises",
     );
   if (!zaveta.figures) gaps.push("Results — measured figures with their date ranges");
-  gaps.push(
-    "Recheck the deck's 410K. Against 566.8K of views in the 16 months Meta still counts, it is plausible — but confirm which metric and window the deck used, because Meta swapped Reach for Views in July 2025 and the two are not comparable.",
-  );
   if (!zaveta.posts) gaps.push("Example posts or reels");
-  if (!zaveta.quote) gaps.push("A quote from Travis Zaveta");
+  if (!zaveta.quote) gaps.push("A quote from the client, in their own words");
   return gaps;
 }

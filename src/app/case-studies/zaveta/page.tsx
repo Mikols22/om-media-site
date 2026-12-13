@@ -171,6 +171,22 @@ export default function ZavetaCaseStudy() {
             </div>
           )}
         </div>
+
+        {zaveta.deliverables && (
+          <div className="mt-20">
+            <Heading>What runs every month</Heading>
+            <ul className="mt-8 max-w-[34rem]">
+              {zaveta.deliverables.map((item) => (
+                <li
+                  key={item}
+                  className="border-t border-white/12 py-5 text-[17px] leading-relaxed text-white/70 first:border-t-0 first:pt-0"
+                >
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </Column>
 
       {wc[0] && <Plate image={wc[0]} />}
