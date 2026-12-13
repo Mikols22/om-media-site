@@ -11,14 +11,14 @@ import { animate, useInView, useReducedMotion } from "framer-motion";
  * enough sections to make that obvious. One number moves; everything around
  * it holds still, which is what makes it land.
  *
- * It also earns the motion. 301.4K is an accumulation over three years, so
+ * It also earns the motion. The views figure is an accumulation, so
  * counting it up is the thing the number describes rather than decoration
  * applied to it.
  *
  * Runs once. A figure that re-animates every time it scrolls back into view
  * turns a statement into a fidget.
  *
- * Formatting is preserved exactly: "301.4K" keeps one decimal and its
+ * Formatting is preserved exactly: "566.8K" keeps one decimal and its
  * suffix, "1,148" keeps its separator. The final frame is the string as
  * written, never a re-derived version of it, so what settles on screen is
  * always the measured value.

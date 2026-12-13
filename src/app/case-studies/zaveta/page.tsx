@@ -34,7 +34,7 @@ import Plate from "@/components/caseStudy/Plate";
  * the finished house. Prose stays narrow and readable; photography and the
  * numbers go full width. The rhythm does the work the rules were doing.
  *
- * Boldness is spent in one place: 301.4K, set as large as the viewport
+ * Boldness is spent in one place: the views figure, set as large as the viewport
  * allows. Everything around it is quiet on purpose.
  *
  * The towns are set at sizes proportional to their share of the following

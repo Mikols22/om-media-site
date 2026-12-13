@@ -136,9 +136,27 @@ export const zaveta = {
    * So the page was understating the work by more than half. A figure read
    * off a panel that is telling you it has no data is not a figure.
    *
-   * Views are summed across platforms because both are now on the same
-   * window and the same metric. Facebook's is Meta's own rounded 304.2K, so
-   * the total is given as 602.5K rather than a false-precise 602,536.
+   * THE VIEWS WINDOW IS AUGUST 2025, NOT SEPTEMBER 2024. DO NOT "FIX" IT.
+   *
+   * Checked against a live panel on 13 Dec 2026. Two separate limits bite:
+   *
+   * 1. Views only exists for content published after 31 July 2025. Meta's
+   *    own banner in Insights: "New viewers metric for content published
+   *    after July 31, 2025 ... The reach metric will no longer be shown on
+   *    Meta Business Suite." Any range starting before that returns "--"
+   *    on Facebook. That is what the broken tile was telling us.
+   * 2. Business Suite retains a ROLLING ~24 months. On 13 Dec 2026 the wall
+   *    sits at 1 Dec 2024; Sept 1 - Dec 31 2024 returns zero on every
+   *    content metric. A year earlier that same wall read 1 Dec 2023, which
+   *    is the "Meta won't show me anything before Dec 2023" we chased.
+   *
+   * So 602.5K was never reproducible: it paired a Facebook 304.2K that does
+   * not come back on any range with an Instagram figure off by 30. The
+   * honest pair, both pulled at Aug 1 2025 - Dec 12 2026, is Facebook 265.3K
+   * and Instagram 301.5K. Summed, 566.8K.
+   *
+   * Interactions and messaging contacts are NOT subject to (1), so those
+   * keep the September 2024 label and both reproduce exactly.
    *
    * MESSAGING CONTACTS IS THE ONE THAT MATTERS, AND IT IS INSTAGRAM ONLY.
    *
@@ -156,9 +174,9 @@ export const zaveta = {
    */
   figures: [
     {
-      value: "602.5K",
+      value: "566.8K",
       label: "Views across Instagram and Facebook",
-      period: "September 2024 to now — Facebook 304.2K, Instagram 298,336",
+      period: "August 2025 to now — Instagram 301.5K, Facebook 265.3K",
     },
     {
       value: "101",
@@ -295,7 +313,7 @@ export function missingFromZaveta(): string[] {
   const gaps: string[] = [];
   if (!zaveta.before)
     gaps.push(
-      "The situation in September 2024, when OM Media took over — follower count and posting frequency",
+      "The situation in September 2024, when OM Media took over — follower count and posting frequency. NOT retrievable from Meta: Business Suite keeps a rolling ~24 months, so Sept-Nov 2024 now returns zero. Only Travis, an old screenshot or a third-party tracker can supply it.",
     );
   if (!zaveta.deliverables)
     gaps.push(
@@ -303,7 +321,7 @@ export function missingFromZaveta(): string[] {
     );
   if (!zaveta.figures) gaps.push("Results — measured figures with their date ranges");
   gaps.push(
-    "Recheck the deck's 410K. Against 602.5K across 27 months it is now plausible rather than impossible — the old comparison was against a broken Facebook figure.",
+    "Recheck the deck's 410K. Against 566.8K of views in the 16 months Meta still counts, it is plausible — but confirm which metric and window the deck used, because Meta swapped Reach for Views in July 2025 and the two are not comparable.",
   );
   if (!zaveta.posts) gaps.push("Example posts or reels");
   if (!zaveta.quote) gaps.push("A quote from Travis Zaveta");
