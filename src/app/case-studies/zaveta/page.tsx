@@ -265,13 +265,24 @@ export default function ZavetaCaseStudy() {
           <div className="mx-auto mt-12 max-w-5xl">
             {zaveta.topPosts.map((post) => (
               <div
-                key={post.title}
+                key={`${post.title}-${post.where}`}
                 className="flex flex-wrap items-baseline gap-x-8 gap-y-1 border-b border-white/[0.07] py-6"
               >
-                <span className="w-[5.5ch] shrink-0 font-display text-3xl leading-none tracking-[-0.02em] text-white sm:text-4xl">
+                <span className="w-[7ch] shrink-0 font-display text-3xl leading-none tracking-[-0.02em] text-white sm:text-4xl">
                   {post.views}
                 </span>
-                <span className="text-[17px] text-white/75">{post.title}</span>
+                {post.url ? (
+                  <a
+                    href={post.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-[17px] text-white/75 underline decoration-white/25 underline-offset-[5px] transition-colors hover:text-white hover:decoration-white/60"
+                  >
+                    {post.title}
+                  </a>
+                ) : (
+                  <span className="text-[17px] text-white/75">{post.title}</span>
+                )}
                 <span className="ml-auto text-[15px] text-white/35">
                   {post.where}, {post.date}
                 </span>
@@ -283,7 +294,7 @@ export default function ZavetaCaseStudy() {
               Every one of them is a real build, in progress. None of it was
               advertised.
             </p>
-            {!zaveta.posts && (
+            {!zaveta.topPosts.some((post) => post.url) && (
               <div className="mt-8">
                 <Todo needs="Links to three or four of these — Instagram permalinks or YouTube Short IDs. The numbers prove they worked, but nobody can watch a row." />
               </div>
@@ -332,7 +343,7 @@ export default function ZavetaCaseStudy() {
         <Column>
           <div className="mt-10 space-y-8">
             {!zaveta.video && (
-              <Todo needs="A reel. 3 Stonebridge Crossing did 59.8K on Instagram — Zaveta's best post by a distance — but there is no file or permalink for it here." />
+              <Todo needs="A reel. “From the ground up” is the strongest candidate at 21,480 across both platforms, but there is no file for it here." />
             )}
             <Todo needs="More Zaveta shoots. Two are on the site; the CRM holds 176 frames of the Washington Crossing build against the 10 selected." />
           </div>

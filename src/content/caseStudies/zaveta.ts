@@ -210,22 +210,88 @@ export const zaveta = {
   ] as CaseStudyFigure[] | null,
 
   /**
-   * The five best-performing posts across both accounts, from the Top
-   * content exports. These supersede the deck's list, which was Facebook
-   * only and so missed the biggest post of the lot by a factor of three:
-   * 3 Stonebridge Crossing did 59.8K on Instagram.
+   * The five best-performing posts that are actually Zaveta's and actually
+   * OM Media's work. These supersede the deck's list, which was Facebook
+   * only.
    *
    * The behind-the-scenes build post ran on both and did 13.3K and 13.1K —
    * near-identical on two different audiences, which is the kind of thing
    * worth noticing in a shoot plan.
    */
+  /**
+   * Verified row by row against the Content tab on 13 Dec 2026, which is
+   * the only view that carries the real caption, the owning account and the
+   * view count together.
+   *
+   * THE 59,754 REEL IS DELIBERATELY NOT HERE. DO NOT PUT IT BACK.
+   *
+   * "Welcome to 3 Stonebridge Crossing" was the biggest number in the
+   * account by a factor of three, and it is not OM Media's work and not
+   * Zaveta's post. It belongs to blueprintzzz, a realtor reselling a
+   * Zaveta-built house years after it was finished, and it travelled
+   * because Ryan Serhant collaborated on it. Zaveta is tagged, so the
+   * views land in this portfolio legitimately — but the credit is a
+   * television broker's audience, not the work this page is selling.
+   * Opening a case study with it would be the clearest possible version
+   * of the thing Oscar's brief forbids.
+   *
+   * Same reason excludes "This place is absolutely off the chees…" (8,514,
+   * ollemcateer). This view aggregates collaborator accounts; check the
+   * owning account on every row before trusting it.
+   *
+   * Titles are now the captions' own opening words rather than the
+   * descriptions that stood here before ("The pool project" was never what
+   * the post said). Counts are exact for the same reason the rest of the
+   * page is exact.
+   *
+   * "From the ground up" is crossposted, so it is one post on two
+   * platforms, and the Instagram permalink is the Instagram face of it.
+   * The two behind-the-scenes rows are the same photo set published to
+   * each platform separately, which is why both appear.
+   */
   topPosts: [
-    { title: "Welcome to 3 Stonebridge Crossing", where: "Instagram", date: "16 Mar", views: "59.8K" },
-    { title: "“From the ground up”", where: "Facebook", date: "16 Feb", views: "21.5K" },
-    { title: "Behind the scenes on a Zaveta build", where: "Instagram", date: "1 Dec", views: "13.3K" },
-    { title: "The pool project", where: "Facebook", date: "28 Aug", views: "11.6K" },
-    { title: "Progress on site", where: "Facebook", date: "17 Sep", views: "9.2K" },
-  ] as { title: string; where: string; date: string; views: string }[] | null,
+    {
+      title: "“From the ground up”",
+      where: "Instagram and Facebook",
+      date: "16 Feb 2026",
+      views: "21,480",
+      url: "https://www.instagram.com/p/DU1c9lvEczt/",
+    },
+    {
+      title: "“A behind the scenes look at a Zaveta build”",
+      where: "Instagram",
+      date: "1 Dec 2025",
+      views: "13,283",
+      url: null,
+    },
+    {
+      title: "“A behind the scenes look at a Zaveta build”",
+      where: "Facebook",
+      date: "1 Dec 2025",
+      views: "13,122",
+      url: "https://www.facebook.com/zavetacustomhomes/posts/pfbid0Kb8pGMAsqcrzq6kbLYWfAbNZeX7wd455yV3eCXxDKvvHVxzMvkTYYDMA1eznhXxwl",
+    },
+    {
+      title: "“Our team loved working on this project”",
+      where: "Facebook",
+      date: "28 Aug 2026",
+      views: "11,612",
+      url: "https://www.facebook.com/zavetacustomhomes/posts/pfbid02XKQRin9y4c67iFnYvJnvzKCiuQhCBTGufqEYzyExHHZursR4AsMzva6D7Hmb61g8l",
+    },
+    {
+      title: "“Our team is making exciting progress”",
+      where: "Facebook",
+      date: "17 Sep 2026",
+      views: "9,159",
+      url: null,
+    },
+  ] as {
+    title: string;
+    where: string;
+    date: string;
+    views: string;
+    url: string | null;
+  }[] | null,
 
   /**
    * The followers, from the Demographics tab on both accounts.
@@ -312,9 +378,11 @@ export const zaveta = {
   ] as { source: "princeton" | "washingtonCrossing"; index: number; span: "wide" | "tall" }[],
 
   /**
-   * A reel for the page. Zaveta's best-performing post by a distance —
-   * 3 Stonebridge Crossing, 59.8K views on Instagram — and we have no file
-   * or permalink for it, so this stays null and the page says so.
+   * A reel for the page. The best candidate is "From the ground up", the
+   * top post that is genuinely Zaveta's and genuinely ours at 21,480 — but
+   * there is no file for it here, so this stays null and the page says so.
+   *
+   * Not the 59,754 Stonebridge reel. See `topPosts` for why.
    */
   video: null as { youTubeId: string; title: string } | null,
 
@@ -348,7 +416,8 @@ export function missingFromZaveta(): string[] {
       "Confirm the monthly deliverables actually running — the page shows what was published, not what the package promises",
     );
   if (!zaveta.figures) gaps.push("Results — measured figures with their date ranges");
-  if (!zaveta.posts) gaps.push("Example posts or reels");
+  if (!zaveta.topPosts?.some((post) => post.url))
+    gaps.push("Links to the top posts, so they can be watched rather than read");
   if (!zaveta.quote) gaps.push("A quote from the client, in their own words");
   return gaps;
 }
