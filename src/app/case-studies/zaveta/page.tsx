@@ -340,14 +340,6 @@ export default function ZavetaCaseStudy() {
           })}
         </div>
 
-        <Column>
-          <div className="mt-10 space-y-8">
-            {!zaveta.video && (
-              <Todo needs="A reel. “From the ground up” is the strongest candidate at 21,480 across both platforms, but there is no file for it here." />
-            )}
-            <Todo needs="More Zaveta shoots. Two are on the site; the CRM holds 176 frames of the Washington Crossing build against the 10 selected." />
-          </div>
-        </Column>
       </section>
 
       <section className="mt-28">

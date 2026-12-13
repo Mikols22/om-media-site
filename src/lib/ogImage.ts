@@ -53,9 +53,23 @@ export function ogCard(title: string, tag?: string) {
  * 3:2 frame comes back 1200x800, not 1200x630 — claiming 630 would be a lie
  * that platforms use for layout. Cards keep their dimensions because those we
  * control exactly.
+ *
+ * QUALITY MUST BE 75. DO NOT TUNE IT.
+ *
+ * Next 16 changed `images.qualities` to default to `[75]` and nothing else.
+ * A `quality` PROP outside the list is quietly coerced to the nearest
+ * allowed value, but a direct /_next/image request — which is all an
+ * og:image is — is rejected outright with 400
+ * INVALID_IMAGE_OPTIMIZE_REQUEST. This shipped as q=72 and every photo card
+ * on the site was a dead link: Facebook drew the frame and left it blank.
+ *
+ * If a different quality is ever genuinely wanted, add it to
+ * `images.qualities` in next.config.ts first. Changing the number here
+ * alone silently breaks every share card again, and nothing in the build,
+ * the typecheck or the lint will say a word.
  */
 export function ogPhoto(url: string, alt: string) {
-  const optimized = `/_next/image?url=${encodeURIComponent(url)}&w=1200&q=72`;
+  const optimized = `/_next/image?url=${encodeURIComponent(url)}&w=1200&q=75`;
   return [{ url: optimized, alt }];
 }
 
