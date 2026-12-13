@@ -4,6 +4,8 @@ import Link from "next/link";
 import { project as princeton } from "@/content/projects/new-build-princeton-zaveta";
 import { project as washingtonCrossing } from "@/content/projects/new-build-washington-crossing";
 import { missingFromZaveta, zaveta } from "@/content/caseStudies/zaveta";
+import CountUp from "@/components/caseStudy/CountUp";
+import Plate from "@/components/caseStudy/Plate";
 
 /**
  * A case study for outreach emails. Not part of the site.
@@ -55,28 +57,6 @@ export const metadata: Metadata = {
     googleBot: { index: false, follow: false },
   },
 };
-
-/** A full-width frame that breaks one movement from the next. */
-function Plate({
-  image,
-  priority = false,
-}: {
-  image: { src: string; alt: string };
-  priority?: boolean;
-}) {
-  return (
-    <figure className="relative my-20 h-[55vh] min-h-[320px] w-full overflow-hidden sm:my-28 sm:h-[70vh]">
-      <Image
-        src={image.src}
-        alt={image.alt}
-        fill
-        priority={priority}
-        sizes="100vw"
-        className="object-cover"
-      />
-    </figure>
-  );
-}
 
 /** Narrow measure for anything meant to be read. */
 function Column({ children }: { children: React.ReactNode }) {
@@ -197,9 +177,10 @@ export default function ZavetaCaseStudy() {
 
       {lead && (
         <section className="px-6 sm:px-8 lg:px-16">
-          <p className="font-display text-[clamp(4.5rem,21vw,17rem)] leading-[0.82] tracking-[-0.045em] text-white">
-            {lead.value}
-          </p>
+          <CountUp
+            value={lead.value}
+            className="font-display text-[clamp(4.5rem,21vw,17rem)] leading-[0.82] tracking-[-0.045em] text-white"
+          />
           <p className="mt-6 max-w-[30rem] text-xl text-white/75">{lead.label}</p>
           <p className="mt-2 max-w-[30rem] text-[15px] text-white/40">{lead.period}</p>
 
