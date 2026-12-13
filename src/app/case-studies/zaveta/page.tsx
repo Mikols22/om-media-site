@@ -146,7 +146,7 @@ export default function ZavetaCaseStudy() {
               ))}
             </div>
           ) : (
-            <Todo needs="Zaveta's follower count and posting frequency at the start of 2024, when we took over. Every number further down is measured against that, and without it the growth has no floor." />
+            <Todo needs="Zaveta's follower count and posting frequency in September 2024, when we took the account on. Worth sourcing from a record rather than memory — Meta does not keep a historical follower total, so it cannot be derived from the exports." />
           )}
         </div>
 
@@ -182,7 +182,10 @@ export default function ZavetaCaseStudy() {
             className="font-display text-[clamp(4.5rem,21vw,17rem)] leading-[0.82] tracking-[-0.045em] text-white"
           />
           <p className="mt-6 max-w-[30rem] text-xl text-white/75">{lead.label}</p>
-          <p className="mt-2 max-w-[30rem] text-[15px] text-white/40">{lead.period}</p>
+          <p className="mt-2 max-w-[34rem] text-[15px] text-white/40">{lead.period}</p>
+          <div className="mt-10 max-w-[34rem]">
+            <Todo needs="Re-pull every figure in this section with the date range set to 1 Sep 2024 – 11 Dec 2026. The exports currently run from Nov 2023, which is ten months before OM Media took the account on, so they are not all our work." />
+          </div>
 
           <div className="mt-20 grid gap-12 sm:grid-cols-3">
             {rest.map((figure) => (

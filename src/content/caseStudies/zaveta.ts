@@ -65,8 +65,8 @@ export const zaveta = {
    */
   before: null as string[] | null,
 
-  /** When OM Media took the account on. Oscar, directly. */
-  since: "2024",
+  /** When OM Media took the account on. Oscar, after checking. */
+  since: "September 2024",
 
   /**
    * What was actually published, from the Facebook export's own counts —
@@ -99,9 +99,23 @@ export const zaveta = {
   deliverables: null as string[] | null,
 
   /**
-   * Meta Business Suite exports, Nov 14 2023 – Dec 11 2026. OM Media took
-   * the account on in 2024, so the window opens on a pre-takeover baseline —
-   * which is what every "+100%" in those exports is measuring against.
+   * Meta Business Suite exports, Nov 14 2023 – Dec 11 2026.
+   *
+   * THE WINDOW IS WRONG FOR THIS PAGE AND HAS TO BE RE-PULLED.
+   *
+   * OM Media took the account on in September 2024, so roughly ten months
+   * of this window — Nov 2023 to Aug 2024 — is someone else's work, or no
+   * work at all. The figures are real, but a page about what OM Media did
+   * cannot quietly scope them to a period that starts before OM Media.
+   *
+   * The charts suggest most activity falls after the takeover, and that is
+   * exactly the kind of inference not to publish: reading a trend off the
+   * shape of a line and calling it attribution is how a number nobody can
+   * defend ends up in front of a client.
+   *
+   * Fix is a re-pull, not a recalculation. Same exports, date range set to
+   * 1 Sep 2024 – 11 Dec 2026. Then every figure here is unambiguously ours
+   * and the page can stop hedging.
    *
    * These replace the deck's "2026 at a glance" figures, which did not
    * survive the check: the deck claimed 410K views for 2026 alone, and the
@@ -133,7 +147,7 @@ export const zaveta = {
     {
       value: "301.4K",
       label: "Views across Instagram and Facebook",
-      period: "Nov 2023 – Dec 2026 — Instagram 298,283, Facebook 3,140",
+      period: "Nov 2023 – Dec 2026 — Instagram 298,283, Facebook 3,140. Window starts before the engagement.",
     },
     {
       value: "7.6K",
@@ -270,13 +284,16 @@ export function missingFromZaveta(): string[] {
   const gaps: string[] = [];
   if (!zaveta.before)
     gaps.push(
-      "The situation before 2024 — follower count and posting frequency at the point OM Media took over",
+      "The situation in September 2024, when OM Media took over — follower count and posting frequency",
     );
   if (!zaveta.deliverables)
     gaps.push(
       "Confirm the monthly deliverables actually running — the page shows what was published, not what the package promises",
     );
   if (!zaveta.figures) gaps.push("Results — measured figures with their date ranges");
+  gaps.push(
+    "Re-pull the exports for 1 Sep 2024 – 11 Dec 2026. The current window starts ten months before OM Media took the account on.",
+  );
   gaps.push(
     "Reconcile — the 2027 deck claims 410K views for 2026, but the export shows 301.4K for 2023–2026. The deck slide needs correcting before it is shown again.",
   );
