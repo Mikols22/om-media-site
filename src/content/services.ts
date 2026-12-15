@@ -9,6 +9,18 @@ export type ServiceLine = {
 
 export const serviceLines: ServiceLine[] = [
   {
+    // The largest service line by volume — 78 of the projects in
+    // content/projects are type "Real Estate" — and until Dec 2026 it had no
+    // page at all, while five smaller lines did. Added first in the list
+    // deliberately: it is the work, and it is what the local search traffic
+    // is looking for.
+    slug: "real-estate-photography",
+    name: "Real Estate Photography",
+    tagline: "Listing photography that makes the property impossible to scroll past.",
+    summary:
+      "Real estate photography and video for agents, brokerages and builders across Bucks County, Doylestown and the Philadelphia region.",
+  },
+  {
     slug: "social-media-management",
     name: "Social Media Management",
     tagline: "Consistent, on-brand content that keeps your audience engaged.",
