@@ -23,6 +23,9 @@ const architecture = (n: number) => {
   );
 };
 
+const realEstate = (n: number) =>
+  `/images/portfolio/real-estate/real-estate-${String(n).padStart(2, "0")}.jpg`;
+
 const headshot = (n: number) =>
   `/images/portfolio/headshots/larken-${String(n).padStart(2, "0")}.jpg`;
 
@@ -62,5 +65,15 @@ export const serviceGalleries: Record<string, ServiceGalleryImage[]> = {
       src: `${socialPost}/05-ommedia-17.jpg`,
       alt: "Food and beverage content produced for a restaurant's social channels",
     },
+  ],
+
+  // Listing work. These come from the local real-estate portfolio rather than
+  // B2, so the band renders even when NEXT_PUBLIC_ASSET_URL is unset — which
+  // matters more here than elsewhere, because this is the page local search
+  // sends people to.
+  "real-estate-photography": [
+    { src: realEstate(3), alt: "Interior listing photography of a living space in Bucks County, PA" },
+    { src: realEstate(9), alt: "Exterior property photography of a home in Doylestown, PA" },
+    { src: realEstate(14), alt: "Interior listing photography of a kitchen in Bucks County, PA" },
   ],
 };

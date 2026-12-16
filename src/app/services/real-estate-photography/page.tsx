@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
+import BlogVideo from "@/components/BlogVideo";
 import ServiceCTA from "@/components/ServiceCTA";
+import ServiceGallery from "@/components/ServiceGallery";
 import ServiceHero from "@/components/ServiceHero";
+import { serviceGalleries } from "@/content/serviceGalleries";
 import { buildBreadcrumbSchema } from "@/lib/breadcrumbSchema";
 import { buildFaqSchema } from "@/lib/faqSchema";
 import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
@@ -153,6 +156,8 @@ export default function RealEstatePhotographyPage() {
         </div>
       </div>
 
+      <ServiceGallery images={serviceGalleries["real-estate-photography"]} />
+
       <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
         <div className="mx-auto max-w-6xl">
           <h2 className="text-3xl font-bold tracking-tight text-white lg:text-4xl">
@@ -170,6 +175,26 @@ export default function RealEstatePhotographyPage() {
             From a single listing to an entire development, and from a
             townhouse to a tenant floor at 120 Broadway in lower Manhattan.
           </p>
+        </div>
+      </div>
+
+      <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
+        <div className="mx-auto max-w-6xl">
+          <h2 className="text-3xl font-bold tracking-tight text-white lg:text-4xl">
+            A property film
+          </h2>
+          <p className="mt-4 max-w-2xl text-neutral-400">
+            A 30-acre estate in New Hope, listed at $4.995M with Nick Esser of
+            Addison Wolfe.
+          </p>
+          <div className="mt-8">
+            {/* Facade: the YouTube player only mounts on click, so the page
+                does not pay for an iframe on load. */}
+            <BlogVideo
+              youTubeId="80_srl-pDjU"
+              title="$4.995M New Hope Estate on 30 Acres | Paxson Hill Farm | Nick Esser - Addison Wolfe"
+            />
+          </div>
         </div>
       </div>
 
@@ -205,8 +230,13 @@ export default function RealEstatePhotographyPage() {
               home builders, architects and interior designers across the
               region.
             </p>
+            {/* 8,000+ is the business's own count across its full history,
+                confirmed by Oscar on 16 Dec 2026. It is NOT the 78 projects
+                published in content/projects — that is only what has been
+                uploaded to this site, and reading a portfolio folder as a
+                career total understated the work by two orders of magnitude. */}
             <p>
-              Seventy-eight properties photographed to date, and counting.
+              More than eight thousand properties photographed since 2017.
             </p>
           </div>
         </div>
