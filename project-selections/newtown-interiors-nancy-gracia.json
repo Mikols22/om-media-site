@@ -1,0 +1,36 @@
+{
+  "slug": "newtown-interiors-nancy-gracia",
+  "crmProjectId": null,
+  "title": "A House in Newtown",
+  "type": "Commercial",
+  "locality": "Newtown, PA",
+  "date": "2026-03-10",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "source": { "system": "hdphotohub", "siteId": 2871722 },
+  "client": { "name": "Nancy Gracia", "role": "Client" },
+  "industries": ["interior-design", "architecture"],
+  "services": [
+    "Interior photography",
+    "Detail photography",
+    "Architectural photography"
+  ],
+  "description": "An interiors shoot in Newtown — teal cabinetry and brass, chinoiserie paper, antiques under timber trusses, and a great deal of marble.",
+  "intro": [
+    "This is a decorated house rather than a staged one, and it is full of decisions that only read up close: unlacquered brass against deep teal, a marble edge returned rather than mitred, a pink chinoiserie paper carried right into the breakfast room. A listing photographer would shoot the room and lose all of it.",
+    "So the set runs long on detail and short on wides. Where there is a wide, it earns its place — the main room with its exposed trusses and stone chimney needs the full span, and the stone wall against the herringbone floor needs distance to make sense.",
+    "Colour discipline matters more here than anywhere. The teals, the pinks and the warm oak all sit within a few degrees of each other, and a careless white balance turns the teal grey or the pink orange. Each frame is balanced to the cabinetry and left there."
+  ],
+  "images": [
+    { "n": 10, "name": "great-room", "alt": "The main room under its timber trusses" },
+    { "n": 2, "name": "kitchen", "alt": "The kitchen in teal and oak" },
+    { "n": 27, "name": "cabinetry-detail", "alt": "Brass pulls against teal cabinetry" },
+    { "n": 5, "name": "breakfast-room", "alt": "The breakfast room and its chinoiserie paper" },
+    { "n": 14, "name": "bedroom", "alt": "A bedroom with antique case pieces" },
+    { "n": 17, "name": "bath", "alt": "The bath, with a freestanding tub" },
+    { "n": 30, "name": "fireplace", "alt": "The fireplace and its brass fans" },
+    { "n": 47, "name": "armoire", "alt": "A painted armoire beneath the beams" },
+    { "n": 48, "name": "stone-wall", "alt": "The stone wall and herringbone floor" },
+    { "n": 36, "name": "exterior", "alt": "The house from the drive" }
+  ]
+}

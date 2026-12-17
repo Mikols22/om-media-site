@@ -1,0 +1,37 @@
+{
+  "slug": "745-newtown-rd-villanova",
+  "crmProjectId": null,
+  "title": "745 Newtown Rd, Villanova",
+  "type": "Real Estate",
+  "address": "745 Newtown Rd, Villanova, PA",
+  "locality": "Villanova, PA",
+  "date": "2026-02-24",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "source": { "system": "hdphotohub", "siteId": 2836658 },
+  "client": { "name": "Lavinia Smerconish", "role": "Listing Agent" },
+  "industries": ["real-estate", "architecture"],
+  "services": [
+    "Architectural photography",
+    "Aerial photography",
+    "Exterior photography"
+  ],
+  "description": "A stone estate on the Main Line — circular drive, barrel-vaulted loggia, formal pool and walled gardens, with Philadelphia on the horizon.",
+  "intro": [
+    "An estate like this is photographed the way it was designed: in sequence. You arrive at the circular drive, you pass under the loggia, you come out at the pool, and the walled gardens are last. The set follows that order rather than ranking the pictures by prettiness, because the sequence is the argument for the property.",
+    "The loggia is the best room in it and it is not a room. Brick laid in a barrel vault, arches open on both sides, and the light falls off fast from the openings to the centre — so it is exposed for the vault itself and allowed to blow slightly at the arch, which is how your eye sees it standing there.",
+    "The aerial that matters is the one looking east, where the city sits on the skyline past the treetops. It places the property in a way no ground frame can: this far out, and still that close."
+  ],
+  "images": [
+    { "n": 4, "name": "front-elevation", "alt": "The house and circular drive" },
+    { "n": 10, "name": "aerial-skyline", "alt": "Philadelphia on the horizon beyond the trees" },
+    { "n": 9, "name": "aerial-estate", "alt": "The estate and its grounds from above" },
+    { "n": 30, "name": "loggia-vault", "alt": "Through the barrel-vaulted loggia" },
+    { "n": 24, "name": "loggia-arches", "alt": "The loggia arches" },
+    { "n": 26, "name": "pool-arcade", "alt": "The pool beneath the arcade" },
+    { "n": 27, "name": "formal-pool", "alt": "The formal pool" },
+    { "n": 21, "name": "garden-facade", "alt": "The garden front under its ivy" },
+    { "n": 16, "name": "kitchen-garden", "alt": "The raised beds of the kitchen garden" },
+    { "n": 19, "name": "drive", "alt": "The drive in from the road" }
+  ]
+}

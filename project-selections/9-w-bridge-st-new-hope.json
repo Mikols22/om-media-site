@@ -1,0 +1,37 @@
+{
+  "slug": "9-w-bridge-st-new-hope",
+  "crmProjectId": null,
+  "title": "9 W Bridge St, New Hope",
+  "type": "Real Estate",
+  "address": "9 W Bridge St, New Hope, PA",
+  "locality": "New Hope, PA",
+  "date": "2026-02-18",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "source": { "system": "hdphotohub", "siteId": 2823124 },
+  "client": { "name": "Revi Haviv", "role": "Listing Agent" },
+  "industries": ["real-estate", "commercial"],
+  "services": [
+    "Interior photography",
+    "Architectural photography",
+    "Exterior photography"
+  ],
+  "description": "The pink corner building on Bridge Street — a shop at street level, finished apartments above, photographed empty.",
+  "intro": [
+    "Mixed use is two listings in one building and they want opposite treatments. The shop downstairs has exposed brick, raw pine shelving and a green wall, and it photographs warm and full. The apartments above are empty, grey-floored and white, and nothing in them is warm at all.",
+    "Rather than average the two, the set keeps them apart: the retail frames hold their colour and their clutter, the residential frames are kept cool, square and plain. A buyer reads them as two things because they are two things.",
+    "Empty apartments are the harder half. With no furniture the only structure in the frame is the spiral stair, so most of the upstairs pictures are composed around it."
+  ],
+  "images": [
+    { "n": 4, "name": "corner-building", "alt": "The pink corner building from Bridge Street" },
+    { "n": 22, "name": "facade", "alt": "The facade in late winter" },
+    { "n": 11, "name": "shop", "alt": "The shop at street level" },
+    { "n": 13, "name": "shop-brick", "alt": "Brick and pine shelving in the shop" },
+    { "n": 16, "name": "shop-green", "alt": "The green wall at the back of the shop" },
+    { "n": 31, "name": "spiral-stair", "alt": "The spiral stair and the kitchen beyond" },
+    { "n": 34, "name": "kitchen", "alt": "An apartment kitchen" },
+    { "n": 37, "name": "shiplap-room", "alt": "A room with a shiplap wall" },
+    { "n": 39, "name": "bath", "alt": "The bath and vanity" },
+    { "n": 43, "name": "upper-floor", "alt": "The top floor and its railing" }
+  ]
+}

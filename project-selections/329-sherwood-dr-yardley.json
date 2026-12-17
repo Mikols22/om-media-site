@@ -1,0 +1,37 @@
+{
+  "slug": "329-sherwood-dr-yardley",
+  "crmProjectId": null,
+  "title": "329 Sherwood Dr, Yardley",
+  "type": "Real Estate",
+  "address": "329 Sherwood Dr, Yardley, PA",
+  "locality": "Yardley, PA",
+  "date": "2026-02-18",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "source": { "system": "hdphotohub", "siteId": 2822203 },
+  "client": { "name": "Charlie Rushing", "role": "Listing Agent" },
+  "industries": ["real-estate"],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Exterior photography"
+  ],
+  "description": "A colonial in Yardley — cherry kitchen, a beamed family room with a white brick chimney, and a deep back garden.",
+  "intro": [
+    "Half of this house was furnished and half was not, which is the most common situation on a listing shoot and the one most likely to produce an inconsistent set. The fix is to stop trying to hide it: the furnished rooms are shot as rooms, the empty ones are shot as volume and floor, and neither pretends to be the other.",
+    "The family room carries the house. Dark beams, a white-painted brick chimney and skylights overhead give it more character than the elevation suggests, and it is photographed from low enough that the ceiling does the talking.",
+    "February exteriors in a suburb are a question of what the grass is doing. These were taken on a clear, flat day, and the back of the house — patio, fire pit, the long run of lawn to the treeline — gets as much attention as the front, because it is the better half of the property."
+  ],
+  "images": [
+    { "n": 1, "name": "front-elevation", "alt": "The house from the street" },
+    { "n": 5, "name": "front-door", "alt": "The front entry" },
+    { "n": 20, "name": "kitchen", "alt": "The kitchen in cherry" },
+    { "n": 25, "name": "family-room", "alt": "The family room and brick chimney" },
+    { "n": 11, "name": "dining", "alt": "The dining room" },
+    { "n": 34, "name": "primary-bedroom", "alt": "The primary bedroom under its beams" },
+    { "n": 38, "name": "primary-bath", "alt": "The primary bath" },
+    { "n": 43, "name": "patio", "alt": "The patio and its seating" },
+    { "n": 42, "name": "fire-pit", "alt": "The fire pit" },
+    { "n": 48, "name": "rear-elevation", "alt": "The back of the house and the lawn" }
+  ]
+}

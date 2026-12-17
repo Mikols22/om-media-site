@@ -1,0 +1,37 @@
+{
+  "slug": "3836-smoke-rd-doylestown",
+  "crmProjectId": null,
+  "title": "3836 Smoke Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "3836 Smoke Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "date": "2026-04-06",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "source": { "system": "hdphotohub", "siteId": 2953127 },
+  "client": { "name": "Orly Reitkop", "role": "Listing Agent" },
+  "industries": ["real-estate", "architecture"],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Exterior photography"
+  ],
+  "description": "A long, low mid-century house in the woods off Smoke Road — exposed rafters, teal walls, a stone chimney and a glass-roofed sunroom.",
+  "intro": [
+    "Oxblood siding against bare April woods is a hard combination to photograph and a wonderful one to look at. The house is nearly the colour of the leaf litter around it, so the exteriors are framed to use the vertical trunks as structure and let the long horizontal of the building cut across them.",
+    "Inside, the ceilings open to exposed rafters and the owners have painted into it rather than around it — deep teal on the end walls, wood everywhere else. Shot neutral, that teal turns grey immediately. Every interior frame here is balanced to hold it.",
+    "The sunroom under its glass roof is the one space that cannot be shot at midday without blowing out, so it was taken later, when the light came in sideways through the trees."
+  ],
+  "images": [
+    { "n": 44, "name": "elevation", "alt": "The long elevation through the trees" },
+    { "n": 4, "name": "living-room", "alt": "The living room under exposed rafters" },
+    { "n": 2, "name": "living-windows", "alt": "The living room and its window wall" },
+    { "n": 6, "name": "dining", "alt": "The dining end and the stone chimney" },
+    { "n": 9, "name": "kitchen", "alt": "The kitchen" },
+    { "n": 20, "name": "bedroom", "alt": "A bedroom facing the woods" },
+    { "n": 22, "name": "bath", "alt": "The bath and its vanity" },
+    { "n": 25, "name": "sunroom", "alt": "The sunroom under its glass roof" },
+    { "n": 31, "name": "deck", "alt": "The deck" },
+    { "n": 27, "name": "patio", "alt": "The stone patio beside the house" }
+  ]
+}
