@@ -110,7 +110,6 @@ import { project as darkKitchenNewHopeRiverRd } from "@/content/projects/dark-ki
 import { project as doylestownCountryClub } from "@/content/projects/doylestown-country-club";
 import { project as fairmountCountryClub } from "@/content/projects/fairmount-country-club";
 import { project as flourtownKitchenTotalPro } from "@/content/projects/flourtown-kitchen-total-pro";
-import { project as gemLabStDavids } from "@/content/projects/gem-lab-st-davids";
 import { project as gemmiDeckAndPorchYardley } from "@/content/projects/gemmi-deck-and-porch-yardley";
 import { project as holidayShowroomSusanTaylor } from "@/content/projects/holiday-showroom-susan-taylor";
 import { project as homeCinemaAvMedford } from "@/content/projects/home-cinema-av-medford";
@@ -270,7 +269,6 @@ export const projects: Project[] = [
   doylestownCountryClub,
   fairmountCountryClub,
   flourtownKitchenTotalPro,
-  gemLabStDavids,
   gemmiDeckAndPorchYardley,
   holidayShowroomSusanTaylor,
   homeCinemaAvMedford,

@@ -8,7 +8,7 @@
   "shootId": "main",
   "shootLabel": "Shoot",
   "source": { "system": "hdphotohub", "siteId": 2918064 },
-  "client": { "name": "Freedom General Contracting", "role": "General Contractor" },
+  "client": { "name": "Freedom General Contractors", "role": "General Contractor" },
   "industries": ["architecture", "commercial"],
   "services": [
     "Architectural photography",

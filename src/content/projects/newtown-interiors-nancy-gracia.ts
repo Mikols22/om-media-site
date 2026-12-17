@@ -36,7 +36,8 @@ export const project: Project = {
   credits: [
     {
       name: "Nancy Gracia",
-      role: "Client",
+      role: "Interior Designer",
+      company: "Bare Root Designs",
     },
   ],
 

@@ -8,7 +8,7 @@
   "shootId": "main",
   "shootLabel": "Shoot",
   "source": { "system": "hdphotohub", "siteId": 2871722 },
-  "client": { "name": "Nancy Gracia", "role": "Client" },
+  "client": { "name": "Nancy Gracia", "role": "Interior Designer", "company": "Bare Root Designs" },
   "industries": ["interior-design", "architecture"],
   "services": [
     "Interior photography",
