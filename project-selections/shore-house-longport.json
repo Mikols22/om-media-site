@@ -1,0 +1,37 @@
+{
+  "slug": "shore-house-longport",
+  "crmProjectId": null,
+  "title": "A Shore House in Longport",
+  "type": "Commercial",
+  "locality": "Longport, NJ",
+  "date": "2026-03-24",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "source": { "system": "hdphotohub", "siteId": 2908280 },
+  "client": { "name": "Outside Interiors", "role": "Interior Designer" },
+  "industries": ["interior-design", "real-estate"],
+  "services": [
+    "Interior photography",
+    "Detail photography",
+    "Architectural photography",
+    "Aerial photography"
+  ],
+  "description": "An interiors shoot a block from the beach in Longport — navy and brass, palm paper, a capiz chandelier, and lobsters on the powder room wall.",
+  "intro": [
+    "This is a designer's shoot, not an agent's, and the two want opposite things. An agent wants the room. A designer wants the decision — the brass inlay on a navy drawer, the way the blue tile runs up behind the shower fittings, the lobster paper nobody will notice from the doorway.",
+    "So the room frames are there to orient you and the rest of the set is close. Those details are what gets specified again on the next job, and they are the frames that end up on a design firm's own site rather than in a listing.",
+    "The house is a block from the water, which the aerial says in one frame and the interiors say in their palette — everything in it is some version of blue."
+  ],
+  "images": [
+    { "n": 4, "name": "exterior", "alt": "The house from the street" },
+    { "n": 51, "name": "living-room", "alt": "The living room, in sand and off-white" },
+    { "n": 57, "name": "kitchen", "alt": "The kitchen and its island seating" },
+    { "n": 53, "name": "bar", "alt": "The navy bar and its glazed cabinets" },
+    { "n": 12, "name": "cabinetry-detail", "alt": "Brass inlay on navy cabinetry" },
+    { "n": 13, "name": "shower-tile", "alt": "Blue tile and brass fittings in the shower" },
+    { "n": 16, "name": "chandelier", "alt": "The capiz chandelier under the vaulted ceiling" },
+    { "n": 19, "name": "palm-paper", "alt": "A sculptural light against the palm wallpaper" },
+    { "n": 62, "name": "window-seat", "alt": "The window seat under the arched window" },
+    { "n": 44, "name": "aerial-beach", "alt": "Longport and the beach from the air" }
+  ]
+}

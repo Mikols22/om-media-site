@@ -1,0 +1,36 @@
+{
+  "slug": "none-such-farm-market-doylestown",
+  "crmProjectId": null,
+  "title": "None Such Farm Market",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "date": "2026-02-26",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "source": { "system": "hdphotohub", "siteId": 2841071 },
+  "client": { "name": "None Such Farms", "role": "Client" },
+  "industries": ["commercial"],
+  "services": [
+    "Brand photography",
+    "Detail photography",
+    "Interior photography"
+  ],
+  "description": "The retail market on York Road — the produce wall, the butcher case, the bakery boxes and the merch. A second shoot for None Such Farms, after the farmhouse in Buckingham.",
+  "intro": [
+    "A food market is a colour problem before it is anything else. The floors are terracotta, the overhead light is fluorescent and every case throws its own cast — warm over the bakery, cold over the meat, green off the produce misters. Shot flat it all goes muddy and the vegetables stop looking fresh, which is the only thing the pictures have to do.",
+    "So the wides are balanced to the floor and the detail frames are balanced to the food, and the two sets are never asked to match. Tomatoes read red, beef reads red, and they are not the same red.",
+    "The rest is inventory: carrots in a bunch, pies in their boxes, honey on a wooden counter, a hoodie with the farm's mark on it. Those are the frames a market actually uses, week after week, long after the wides have been seen."
+  ],
+  "images": [
+    { "n": 2, "name": "produce-wall", "alt": "The produce wall running the length of the market" },
+    { "n": 8, "name": "aisle", "alt": "Down the aisle past the refrigerated cases" },
+    { "n": 14, "name": "deli-case", "alt": "The deli case" },
+    { "n": 28, "name": "butcher-case", "alt": "Cuts laid out in the butcher case" },
+    { "n": 37, "name": "bakery-boxes", "alt": "Pies boxed on the bakery shelf" },
+    { "n": 17, "name": "tomatoes", "alt": "Heirloom tomatoes in the tray" },
+    { "n": 22, "name": "carrots", "alt": "Carrots bunched beside the greens" },
+    { "n": 42, "name": "merch", "alt": "The farm's mark on a hoodie" },
+    { "n": 47, "name": "honey", "alt": "A jar of honey on the counter" },
+    { "n": 57, "name": "eggs", "alt": "Eggs in the cooler" }
+  ]
+}

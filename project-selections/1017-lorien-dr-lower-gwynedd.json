@@ -1,0 +1,36 @@
+{
+  "slug": "1017-lorien-dr-lower-gwynedd",
+  "crmProjectId": null,
+  "title": "1017 Lorien Dr, Lower Gwynedd",
+  "type": "Real Estate",
+  "address": "1017 Lorien Dr, Lower Gwynedd Township, PA",
+  "locality": "Lower Gwynedd, PA",
+  "date": "2026-05-21",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "source": { "system": "hdphotohub", "siteId": 3092019 },
+  "client": { "name": "Wendie Steffens", "role": "Listing Agent" },
+  "industries": ["real-estate"],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A colonial on a long lawn in Lower Gwynedd — the panelled library, the formal rooms, and a pool hedged on three sides.",
+  "intro": [
+    "The house sits well back from the road behind a lawn that runs the full width of the property. That distance is the selling point and the problem at once: a façade this wide goes flat if you shoot it straight on, so the elevation is taken from an angle that lets the depth read.",
+    "Inside, the rooms are formal and hold their light — a library panelled and built in on every wall, a dining room in blue, a kitchen that runs through to the breakfast room. The pool is hedged on three sides, which hides it completely from the ground. That one is only honest from the air."
+  ],
+  "images": [
+    { "n": 2, "name": "front-elevation", "alt": "The colonial front elevation across the lawn" },
+    { "n": 12, "name": "aerial-pool", "alt": "The pool and grounds from above" },
+    { "n": 18, "name": "entry", "alt": "The stone entry under the portico, planted for spring" },
+    { "n": 20, "name": "living-room", "alt": "The living room, with the piano and the garden windows" },
+    { "n": 21, "name": "dining-room", "alt": "The formal dining room in blue" },
+    { "n": 23, "name": "kitchen", "alt": "The kitchen island and range" },
+    { "n": 27, "name": "library", "alt": "The library, panelled and built in on every wall" },
+    { "n": 29, "name": "family-room", "alt": "The family room fireplace and its built-ins" },
+    { "n": 30, "name": "primary-bedroom", "alt": "The primary bedroom" },
+    { "n": 53, "name": "pool", "alt": "The pool, hedged on three sides" }
+  ]
+}

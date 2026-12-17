@@ -1,0 +1,37 @@
+{
+  "slug": "1112-general-saint-claire-rd-washington-crossing",
+  "crmProjectId": null,
+  "title": "1112 General Saint Claire Rd, Washington Crossing",
+  "type": "Real Estate",
+  "address": "1112 General Saint Claire Rd, Washington Crossing, PA",
+  "locality": "Washington Crossing, PA",
+  "date": "2026-02-16",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "source": { "system": "hdphotohub", "siteId": 2817574 },
+  "client": { "name": "Mary Mazza", "role": "Listing Agent" },
+  "industries": ["real-estate", "architecture"],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A long, low mid-century house in Washington Crossing, shot in February — rust siding, clerestory glass, and bookshelves on every wall.",
+  "intro": [
+    "The house is one storey and very long, set among trees with a deck running most of its length. Winter is the right time to photograph it: with the leaves off, the horizontal line of the roof reads all the way across, which is the whole idea of the building and is invisible in July.",
+    "Inside it is wood, slate and glass, and books — floor-to-ceiling on nearly every wall, which eats light and makes a room feel smaller than it is. Those frames are taken wide and from low, with the window wall left bright rather than pulled down, so the glass still does what the architect built it to do.",
+    "The aerial is of the canal rather than the house. Washington Crossing in snow is most of what the address means."
+  ],
+  "images": [
+    { "n": 7, "name": "front-elevation", "alt": "The long low elevation in snow" },
+    { "n": 3, "name": "side-elevation", "alt": "The horizontal roofline through the trees" },
+    { "n": 17, "name": "living-room", "alt": "The living room and its window wall" },
+    { "n": 15, "name": "library", "alt": "Bookshelves to the ceiling beside the fireplace" },
+    { "n": 20, "name": "kitchen", "alt": "The kitchen, in wood with a centre island" },
+    { "n": 22, "name": "dining", "alt": "The dining table, walled in books" },
+    { "n": 31, "name": "fireplace-room", "alt": "The fireplace and the corner windows" },
+    { "n": 42, "name": "bedroom", "alt": "A bedroom with its own fireplace" },
+    { "n": 32, "name": "deck", "alt": "The deck and the stacked firewood" },
+    { "n": 4, "name": "aerial-canal", "alt": "The canal at Washington Crossing under snow" }
+  ]
+}
