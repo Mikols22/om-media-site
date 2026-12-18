@@ -75,11 +75,17 @@ async function loadHero(src: string): Promise<Buffer | null> {
     }
   }
 
-  // Retried, because these are baked at build time. 7-keats-rd-yardley shipped
-  // a title card on the first deploy of this route while its hero sat on B2
-  // perfectly intact — one blip during the build and that project is left
-  // without its photograph until something else triggers a rebuild. Three
-  // tries costs nothing on the happy path.
+  // Retried, because these are baked at build time: a single failed fetch
+  // does not just drop one card, it freezes that project's title card into
+  // the static output until something else forces a rebuild. 131 remote
+  // fetches per build is enough for one to go wrong eventually. Three tries
+  // costs nothing on the happy path.
+  //
+  // (Do not read a small output file as a failed fetch. 7-keats-rd-yardley
+  // renders a correct 16KB card because the photograph is a moonrise — a
+  // near-empty night sky compresses to almost nothing, while a detailed
+  // interior runs 270KB. Byte size says nothing about whether the photo
+  // arrived.)
   for (let attempt = 0; attempt < 3; attempt += 1) {
     try {
       const response = await fetch(src);
