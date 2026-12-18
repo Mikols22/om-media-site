@@ -65,18 +65,31 @@ export function generateStaticParams() {
  * to answer it, so an HTTP round trip would fail for every project at once.
  */
 async function loadHero(src: string): Promise<Buffer | null> {
-  try {
-    if (src.startsWith("http")) {
-      const response = await fetch(src);
-      if (!response.ok) return null;
-      return Buffer.from(await response.arrayBuffer());
+  if (!src.startsWith("http")) {
+    try {
+      const { readFile } = await import("node:fs/promises");
+      const { join } = await import("node:path");
+      return await readFile(join(process.cwd(), "public", src));
+    } catch {
+      return null;
     }
-    const { readFile } = await import("node:fs/promises");
-    const { join } = await import("node:path");
-    return await readFile(join(process.cwd(), "public", src));
-  } catch {
-    return null;
   }
+
+  // Retried, because these are baked at build time. 7-keats-rd-yardley shipped
+  // a title card on the first deploy of this route while its hero sat on B2
+  // perfectly intact — one blip during the build and that project is left
+  // without its photograph until something else triggers a rebuild. Three
+  // tries costs nothing on the happy path.
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    try {
+      const response = await fetch(src);
+      if (response.ok) return Buffer.from(await response.arrayBuffer());
+    } catch {
+      // fall through to the retry
+    }
+    await new Promise((resolve) => setTimeout(resolve, 300 * (attempt + 1)));
+  }
+  return null;
 }
 
 const asJpeg = (input: Buffer) =>
