@@ -15,7 +15,6 @@ import {
   projectDate,
 } from "@/content/projects/types";
 import { buildBreadcrumbSchema } from "@/lib/breadcrumbSchema";
-import { OG_IMAGE } from "@/lib/ogImage";
 import { SITE_URL } from "@/lib/site";
 import { buildVideoSchema } from "@/lib/videoSchema";
 
@@ -43,9 +42,16 @@ export async function generateMetadata({
       title: project.title,
       description: project.description,
       type: "article",
-      images: project.images[0]
-        ? [{ url: project.images[0].src, alt: project.images[0].alt }]
-        : [OG_IMAGE],
+      // A page-level `openGraph` REPLACES the root layout's rather than
+      // merging into it, so siteName/locale/url have to be restated here or
+      // they vanish from the page. Measured on the live site: project pages
+      // were shipping with no og:site_name, no og:locale and no og:url.
+      siteName: "OM Media",
+      locale: "en_US",
+      url: `/work/${project.slug}`,
+      // No `images` key on purpose — opengraph-image.tsx in this segment
+      // supplies it, and adds the width/height/type that platforms need.
+      // See the comment at the top of that file before changing this.
     },
   };
 }
