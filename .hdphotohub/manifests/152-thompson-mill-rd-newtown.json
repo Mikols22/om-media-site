@@ -1,0 +1,42 @@
+{
+  "slug": "152-thompson-mill-rd-newtown",
+  "b2Prefix": "Galleries/projects/152-thompson-mill-rd-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-04",
+      "source": {
+        "system": "crm",
+        "projectId": "cmo7quq2e000gk004oj05fbff",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmo7quq2e000gk004oj05fbff.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "house-drive"
+        },
+        {
+          "n": 2,
+          "name": "house-lawn"
+        },
+        {
+          "n": 5,
+          "name": "aerial-fields"
+        },
+        {
+          "n": 13,
+          "name": "aerial-valley"
+        },
+        {
+          "n": 16,
+          "name": "aerial-road"
+        },
+        {
+          "n": 17,
+          "name": "meadow"
+        }
+      ]
+    }
+  ]
+}

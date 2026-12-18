@@ -1,0 +1,58 @@
+{
+  "slug": "apartment-community-clifton",
+  "b2Prefix": "Galleries/projects/apartment-community-clifton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-06-20",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbuw65035k3mnp1uhhu356",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbuw65035k3mnp1uhhu356.json"
+      },
+      "select": [
+        {
+          "n": 15,
+          "name": "building"
+        },
+        {
+          "n": 14,
+          "name": "building-street"
+        },
+        {
+          "n": 1,
+          "name": "fitness-centre"
+        },
+        {
+          "n": 2,
+          "name": "fitness-far-end"
+        },
+        {
+          "n": 4,
+          "name": "model-living"
+        },
+        {
+          "n": 10,
+          "name": "model-living-desk"
+        },
+        {
+          "n": 5,
+          "name": "model-kitchen"
+        },
+        {
+          "n": 7,
+          "name": "model-bedroom"
+        },
+        {
+          "n": 11,
+          "name": "model-bath"
+        },
+        {
+          "n": 17,
+          "name": "entrance"
+        }
+      ]
+    }
+  ]
+}

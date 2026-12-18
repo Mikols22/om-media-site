@@ -1,0 +1,57 @@
+{
+  "slug": "764-mt-moro-rd-villanova",
+  "b2Prefix": "Galleries/projects/764-mt-moro-rd-villanova",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-03-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2936625
+      },
+      "select": [
+        {
+          "n": 3,
+          "name": "front-elevation"
+        },
+        {
+          "n": 57,
+          "name": "aerial"
+        },
+        {
+          "n": 6,
+          "name": "entry-hall"
+        },
+        {
+          "n": 7,
+          "name": "panelled-room"
+        },
+        {
+          "n": 11,
+          "name": "skyline-window"
+        },
+        {
+          "n": 14,
+          "name": "sunroom"
+        },
+        {
+          "n": 25,
+          "name": "kitchen"
+        },
+        {
+          "n": 19,
+          "name": "dining-room"
+        },
+        {
+          "n": 32,
+          "name": "terrace"
+        },
+        {
+          "n": 59,
+          "name": "skyline"
+        }
+      ]
+    }
+  ]
+}

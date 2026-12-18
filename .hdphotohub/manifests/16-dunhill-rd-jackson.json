@@ -1,0 +1,58 @@
+{
+  "slug": "16-dunhill-rd-jackson",
+  "b2Prefix": "Galleries/projects/16-dunhill-rd-jackson",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-07-10",
+      "source": {
+        "system": "crm",
+        "projectId": "cmqzmbfjs0001l404kqodbzgo",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmqzmbfjs0001l404kqodbzgo.json"
+      },
+      "select": [
+        {
+          "n": 31,
+          "name": "house-in-clearing"
+        },
+        {
+          "n": 43,
+          "name": "house-from-drive"
+        },
+        {
+          "n": 2,
+          "name": "great-room-trusses"
+        },
+        {
+          "n": 9,
+          "name": "kitchen"
+        },
+        {
+          "n": 5,
+          "name": "dining-trusses"
+        },
+        {
+          "n": 18,
+          "name": "loft-bedroom"
+        },
+        {
+          "n": 29,
+          "name": "wraparound-porch"
+        },
+        {
+          "n": 33,
+          "name": "gazebo"
+        },
+        {
+          "n": 36,
+          "name": "stone-path"
+        },
+        {
+          "n": 26,
+          "name": "roof-structure"
+        }
+      ]
+    }
+  ]
+}

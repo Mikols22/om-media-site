@@ -1,0 +1,78 @@
+{
+  "slug": "14-meadowbrook-ct-new-hope",
+  "b2Prefix": "Galleries/projects/14-meadowbrook-ct-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-10-13",
+      "source": {
+        "system": "crm",
+        "projectId": "cmuzitrt40001lb06as6q5ye1",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmuzitrt40001lb06as6q5ye1.json"
+      },
+      "select": [
+        {
+          "n": 38,
+          "name": "front-elevation"
+        },
+        {
+          "n": 1,
+          "name": "entry-shutters"
+        },
+        {
+          "n": 3,
+          "name": "office"
+        },
+        {
+          "n": 4,
+          "name": "great-room"
+        },
+        {
+          "n": 6,
+          "name": "dining-room"
+        },
+        {
+          "n": 7,
+          "name": "kitchen-navy-island"
+        },
+        {
+          "n": 10,
+          "name": "butlers-pantry"
+        },
+        {
+          "n": 14,
+          "name": "lower-family"
+        },
+        {
+          "n": 15,
+          "name": "lower-bar"
+        },
+        {
+          "n": 17,
+          "name": "home-gym"
+        },
+        {
+          "n": 22,
+          "name": "second-office"
+        },
+        {
+          "n": 23,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 26,
+          "name": "walk-in-closet"
+        },
+        {
+          "n": 27,
+          "name": "primary-bath"
+        },
+        {
+          "n": 41,
+          "name": "terrace-fire-table"
+        }
+      ]
+    }
+  ]
+}

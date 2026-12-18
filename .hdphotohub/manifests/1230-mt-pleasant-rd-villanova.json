@@ -1,0 +1,70 @@
+{
+  "slug": "1230-mt-pleasant-rd-villanova",
+  "b2Prefix": "Galleries/projects/1230-mt-pleasant-rd-villanova",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-08-12",
+      "source": {
+        "system": "crm",
+        "projectId": "cms67dpv40001l404x5727gbm",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cms67dpv40001l404x5727gbm.json"
+      },
+      "select": [
+        {
+          "n": 6,
+          "name": "aerial"
+        },
+        {
+          "n": 11,
+          "name": "tudor-front"
+        },
+        {
+          "n": 19,
+          "name": "pool-cabana"
+        },
+        {
+          "n": 23,
+          "name": "great-room"
+        },
+        {
+          "n": 27,
+          "name": "dining-arched"
+        },
+        {
+          "n": 29,
+          "name": "kitchen"
+        },
+        {
+          "n": 36,
+          "name": "primary-vaulted"
+        },
+        {
+          "n": 49,
+          "name": "primary-bath"
+        },
+        {
+          "n": 51,
+          "name": "sauna"
+        },
+        {
+          "n": 63,
+          "name": "turret-gardens"
+        },
+        {
+          "n": 1,
+          "name": "floor-plan-1"
+        },
+        {
+          "n": 2,
+          "name": "floor-plan-2"
+        },
+        {
+          "n": 3,
+          "name": "floor-plan-3"
+        }
+      ]
+    }
+  ]
+}

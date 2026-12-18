@@ -1,0 +1,70 @@
+{
+  "slug": "2125-county-line-rd-villanova",
+  "b2Prefix": "Galleries/projects/2125-county-line-rd-villanova",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-07-30",
+      "source": {
+        "system": "crm",
+        "projectId": "cms4sncyb0001l20495bg1k2y",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cms4sncyb0001l20495bg1k2y.json"
+      },
+      "select": [
+        {
+          "n": 59,
+          "name": "house-across-lawn"
+        },
+        {
+          "n": 13,
+          "name": "aerial-pool"
+        },
+        {
+          "n": 30,
+          "name": "black-kitchen"
+        },
+        {
+          "n": 21,
+          "name": "dining-fireplace"
+        },
+        {
+          "n": 25,
+          "name": "living-beams"
+        },
+        {
+          "n": 63,
+          "name": "stone-loggia"
+        },
+        {
+          "n": 70,
+          "name": "terrace"
+        },
+        {
+          "n": 73,
+          "name": "pool"
+        },
+        {
+          "n": 48,
+          "name": "primary-four-poster"
+        },
+        {
+          "n": 57,
+          "name": "stone-porch"
+        },
+        {
+          "n": 1,
+          "name": "floor-plan-1"
+        },
+        {
+          "n": 2,
+          "name": "floor-plan-2"
+        },
+        {
+          "n": 3,
+          "name": "floor-plan-3"
+        }
+      ]
+    }
+  ]
+}

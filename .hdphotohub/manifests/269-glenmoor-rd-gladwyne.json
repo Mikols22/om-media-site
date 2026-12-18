@@ -1,0 +1,38 @@
+{
+  "slug": "269-glenmoor-rd-gladwyne",
+  "b2Prefix": "Galleries/projects/269-glenmoor-rd-gladwyne",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-09-25",
+      "source": {
+        "system": "crm",
+        "projectId": "cmubmvtjs0001kz04ol8n2xdg",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmubmvtjs0001kz04ol8n2xdg.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "atrium"
+        },
+        {
+          "n": 4,
+          "name": "dining-grasscloth"
+        },
+        {
+          "n": 5,
+          "name": "living-blue-velvet"
+        },
+        {
+          "n": 8,
+          "name": "sitting-screen"
+        },
+        {
+          "n": 16,
+          "name": "family-stone-fireplace"
+        }
+      ]
+    }
+  ]
+}

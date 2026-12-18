@@ -1,0 +1,70 @@
+{
+  "slug": "2996-n-sugan-rd-new-hope",
+  "b2Prefix": "Galleries/projects/2996-n-sugan-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-01",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnrdfrcn0001ju04h9yn4pts",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnrdfrcn0001ju04h9yn4pts.json"
+      },
+      "select": [
+        {
+          "n": 143,
+          "name": "twilight"
+        },
+        {
+          "n": 75,
+          "name": "house-from-drive"
+        },
+        {
+          "n": 13,
+          "name": "aerial"
+        },
+        {
+          "n": 27,
+          "name": "blue-kitchen"
+        },
+        {
+          "n": 22,
+          "name": "living-stone-fireplace"
+        },
+        {
+          "n": 53,
+          "name": "stone-archway"
+        },
+        {
+          "n": 55,
+          "name": "stone-arch-opening"
+        },
+        {
+          "n": 91,
+          "name": "stone-terrace"
+        },
+        {
+          "n": 67,
+          "name": "clawfoot-tub"
+        },
+        {
+          "n": 59,
+          "name": "postmaster-door"
+        },
+        {
+          "n": 4,
+          "name": "floor-plan-1"
+        },
+        {
+          "n": 5,
+          "name": "floor-plan-2"
+        },
+        {
+          "n": 6,
+          "name": "floor-plan-3"
+        }
+      ]
+    }
+  ]
+}

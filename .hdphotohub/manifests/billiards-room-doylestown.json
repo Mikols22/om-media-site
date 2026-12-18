@@ -1,0 +1,58 @@
+{
+  "slug": "billiards-room-doylestown",
+  "b2Prefix": "Galleries/projects/billiards-room-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-01-06",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbtwcf01kn3mnp28l8rt7v",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbtwcf01kn3mnp28l8rt7v.json"
+      },
+      "select": [
+        {
+          "n": 3,
+          "name": "lounge-panelled"
+        },
+        {
+          "n": 8,
+          "name": "billiards-table"
+        },
+        {
+          "n": 17,
+          "name": "bar-wine-storage"
+        },
+        {
+          "n": 11,
+          "name": "dartboard-nook"
+        },
+        {
+          "n": 26,
+          "name": "rack-of-balls"
+        },
+        {
+          "n": 29,
+          "name": "mudroom-sage"
+        },
+        {
+          "n": 36,
+          "name": "coat-hooks-bag"
+        },
+        {
+          "n": 43,
+          "name": "brass-hooks"
+        },
+        {
+          "n": 51,
+          "name": "marble-edge"
+        },
+        {
+          "n": 15,
+          "name": "window-seat"
+        }
+      ]
+    }
+  ]
+}

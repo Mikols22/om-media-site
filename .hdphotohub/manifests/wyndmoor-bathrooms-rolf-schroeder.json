@@ -1,0 +1,74 @@
+{
+  "slug": "wyndmoor-bathrooms-rolf-schroeder",
+  "b2Prefix": "Galleries/projects/wyndmoor-bathrooms-rolf-schroeder",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-11-16",
+      "source": {
+        "system": "crm",
+        "projectId": "cmwfh2sr90003l508ijnj6u3o",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmwfh2sr90003l508ijnj6u3o.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "blue-vanity-shower"
+        },
+        {
+          "n": 2,
+          "name": "vanity-straight-on"
+        },
+        {
+          "n": 5,
+          "name": "hex-floor-inset"
+        },
+        {
+          "n": 9,
+          "name": "bathroom-wide"
+        },
+        {
+          "n": 14,
+          "name": "soapstone-vanity"
+        },
+        {
+          "n": 15,
+          "name": "double-vanity-brass"
+        },
+        {
+          "n": 21,
+          "name": "fluted-fronts"
+        },
+        {
+          "n": 23,
+          "name": "soapstone-edge"
+        },
+        {
+          "n": 24,
+          "name": "brass-rain-head"
+        },
+        {
+          "n": 13,
+          "name": "shower-column"
+        },
+        {
+          "n": 26,
+          "name": "linear-drain"
+        },
+        {
+          "n": 28,
+          "name": "tile-transition"
+        },
+        {
+          "n": 17,
+          "name": "cement-tile"
+        },
+        {
+          "n": 30,
+          "name": "ribbed-sconce"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "120-broadway-new-york",
+  "b2Prefix": "Galleries/projects/120-broadway-new-york",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-11-28",
+      "source": {
+        "system": "crm",
+        "projectId": "cmtb6b31i0001la04byrnmyrg",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmtb6b31i0001la04byrnmyrg.json"
+      },
+      "select": [
+        {
+          "n": 31,
+          "name": "terrace-tower"
+        },
+        {
+          "n": 42,
+          "name": "terrace-woolworth"
+        },
+        {
+          "n": 66,
+          "name": "harbour-sunset"
+        },
+        {
+          "n": 68,
+          "name": "harbour-wide"
+        },
+        {
+          "n": 6,
+          "name": "conference-table"
+        },
+        {
+          "n": 8,
+          "name": "open-floor"
+        },
+        {
+          "n": 4,
+          "name": "glass-corridor"
+        },
+        {
+          "n": 21,
+          "name": "timber-counter"
+        },
+        {
+          "n": 24,
+          "name": "reception"
+        },
+        {
+          "n": 29,
+          "name": "pantry"
+        },
+        {
+          "n": 62,
+          "name": "woolworth-close"
+        },
+        {
+          "n": 97,
+          "name": "one-wtc-night"
+        },
+        {
+          "n": 98,
+          "name": "oculus-night"
+        },
+        {
+          "n": 92,
+          "name": "terrace-sunset"
+        },
+        {
+          "n": 69,
+          "name": "terrace-golden-hour"
+        },
+        {
+          "n": 73,
+          "name": "terrace-benches"
+        },
+        {
+          "n": 80,
+          "name": "conversation-skyline"
+        },
+        {
+          "n": 90,
+          "name": "under-the-trees"
+        },
+        {
+          "n": 94,
+          "name": "sunset-silhouettes"
+        }
+      ]
+    }
+  ]
+}

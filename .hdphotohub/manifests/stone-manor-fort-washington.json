@@ -1,0 +1,58 @@
+{
+  "slug": "stone-manor-fort-washington",
+  "b2Prefix": "Galleries/projects/stone-manor-fort-washington",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-06-05",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbw6wv04xn3mnp9ug8gtq8",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbw6wv04xn3mnp9ug8gtq8.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "twilight-front"
+        },
+        {
+          "n": 2,
+          "name": "twilight-rear"
+        },
+        {
+          "n": 63,
+          "name": "entrance-portico"
+        },
+        {
+          "n": 3,
+          "name": "kitchen-beams"
+        },
+        {
+          "n": 19,
+          "name": "great-room-stair"
+        },
+        {
+          "n": 45,
+          "name": "spiral-stair"
+        },
+        {
+          "n": 41,
+          "name": "library-hidden-door"
+        },
+        {
+          "n": 50,
+          "name": "roll-top-bath"
+        },
+        {
+          "n": 16,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 52,
+          "name": "bath-tap-detail"
+        }
+      ]
+    }
+  ]
+}

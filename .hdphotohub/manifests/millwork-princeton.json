@@ -1,0 +1,58 @@
+{
+  "slug": "millwork-princeton",
+  "b2Prefix": "Galleries/projects/millwork-princeton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-05-04",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbwcex054v3mnpiurpa4b8",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbwcex054v3mnpiurpa4b8.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "hall-chequerboard"
+        },
+        {
+          "n": 8,
+          "name": "hall-to-stair"
+        },
+        {
+          "n": 2,
+          "name": "pilaster-arch"
+        },
+        {
+          "n": 10,
+          "name": "dentil-capital"
+        },
+        {
+          "n": 13,
+          "name": "cornice-rosette"
+        },
+        {
+          "n": 5,
+          "name": "living-fireplace"
+        },
+        {
+          "n": 4,
+          "name": "bookcases"
+        },
+        {
+          "n": 3,
+          "name": "sitting-panelled"
+        },
+        {
+          "n": 11,
+          "name": "wainscot"
+        },
+        {
+          "n": 16,
+          "name": "alabaster-fitting"
+        }
+      ]
+    }
+  ]
+}

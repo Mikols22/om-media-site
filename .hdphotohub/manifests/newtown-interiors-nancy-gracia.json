@@ -1,0 +1,57 @@
+{
+  "slug": "newtown-interiors-nancy-gracia",
+  "b2Prefix": "Galleries/projects/newtown-interiors-nancy-gracia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-03-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2871722
+      },
+      "select": [
+        {
+          "n": 10,
+          "name": "great-room"
+        },
+        {
+          "n": 2,
+          "name": "kitchen"
+        },
+        {
+          "n": 27,
+          "name": "cabinetry-detail"
+        },
+        {
+          "n": 5,
+          "name": "breakfast-room"
+        },
+        {
+          "n": 14,
+          "name": "bedroom"
+        },
+        {
+          "n": 17,
+          "name": "bath"
+        },
+        {
+          "n": 30,
+          "name": "fireplace"
+        },
+        {
+          "n": 47,
+          "name": "armoire"
+        },
+        {
+          "n": 48,
+          "name": "stone-wall"
+        },
+        {
+          "n": 36,
+          "name": "exterior"
+        }
+      ]
+    }
+  ]
+}

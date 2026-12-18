@@ -1,0 +1,66 @@
+{
+  "slug": "modern-agrarian-house-ambler",
+  "b2Prefix": "Galleries/projects/modern-agrarian-house-ambler",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-07-23",
+      "source": {
+        "system": "crm",
+        "projectId": "cmqzna7jl0001gi0ah6rlkjlt",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmqzna7jl0001gi0ah6rlkjlt.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "house-across-lawn"
+        },
+        {
+          "n": 20,
+          "name": "cantilevered-bay"
+        },
+        {
+          "n": 57,
+          "name": "bay-from-below"
+        },
+        {
+          "n": 61,
+          "name": "cedar-soffit"
+        },
+        {
+          "n": 28,
+          "name": "concrete-wall"
+        },
+        {
+          "n": 31,
+          "name": "entry-timber-door"
+        },
+        {
+          "n": 25,
+          "name": "drive-poplars"
+        },
+        {
+          "n": 11,
+          "name": "aerial-plan"
+        },
+        {
+          "n": 5,
+          "name": "courtyard"
+        },
+        {
+          "n": 17,
+          "name": "paddock-fence"
+        },
+        {
+          "n": 68,
+          "name": "through-glass"
+        },
+        {
+          "n": 67,
+          "name": "long-elevation"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "fairmount-country-club",
+  "b2Prefix": "Galleries/projects/fairmount-country-club",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-04-20",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnxnr7fy0001jo04gfv07vsh",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnxnr7fy0001jo04gfv07vsh.json"
+      },
+      "select": [
+        {
+          "n": 6,
+          "name": "clubhouse-sunset"
+        },
+        {
+          "n": 14,
+          "name": "clubhouse-dusk"
+        },
+        {
+          "n": 1,
+          "name": "green-bunkers"
+        },
+        {
+          "n": 7,
+          "name": "green-sunset"
+        },
+        {
+          "n": 30,
+          "name": "blue-dining"
+        },
+        {
+          "n": 26,
+          "name": "dining-window-wall"
+        },
+        {
+          "n": 46,
+          "name": "brass-taps"
+        },
+        {
+          "n": 51,
+          "name": "back-bar"
+        },
+        {
+          "n": 60,
+          "name": "wine-display"
+        },
+        {
+          "n": 33,
+          "name": "corridor"
+        },
+        {
+          "n": 21,
+          "name": "lounge-fireplace"
+        },
+        {
+          "n": 83,
+          "name": "terrace-course"
+        },
+        {
+          "n": 85,
+          "name": "terrace-tables"
+        },
+        {
+          "n": 50,
+          "name": "club-crest"
+        }
+      ]
+    }
+  ]
+}

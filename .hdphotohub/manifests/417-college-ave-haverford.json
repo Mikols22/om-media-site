@@ -1,0 +1,58 @@
+{
+  "slug": "417-college-ave-haverford",
+  "b2Prefix": "Galleries/projects/417-college-ave-haverford",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-10",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbvha2041k3mnp68qkjxtz",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbvha2041k3mnp68qkjxtz.json"
+      },
+      "select": [
+        {
+          "n": 22,
+          "name": "twilight-front"
+        },
+        {
+          "n": 67,
+          "name": "front-elevation"
+        },
+        {
+          "n": 29,
+          "name": "kitchen-brass"
+        },
+        {
+          "n": 71,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 20,
+          "name": "navy-library"
+        },
+        {
+          "n": 18,
+          "name": "freestanding-tub"
+        },
+        {
+          "n": 43,
+          "name": "shower-brass"
+        },
+        {
+          "n": 52,
+          "name": "tile-splashback"
+        },
+        {
+          "n": 62,
+          "name": "navy-built-in"
+        },
+        {
+          "n": 28,
+          "name": "fireplace-beams"
+        }
+      ]
+    }
+  ]
+}

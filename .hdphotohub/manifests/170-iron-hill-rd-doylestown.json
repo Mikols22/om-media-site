@@ -1,0 +1,58 @@
+{
+  "slug": "170-iron-hill-rd-doylestown",
+  "b2Prefix": "Galleries/projects/170-iron-hill-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-04-29",
+      "source": {
+        "system": "crm",
+        "projectId": "cmo7ldbhw0001if04zxp8vn58",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmo7ldbhw0001if04zxp8vn58.json"
+      },
+      "select": [
+        {
+          "n": 20,
+          "name": "house-from-lawn"
+        },
+        {
+          "n": 16,
+          "name": "house-stone-wall"
+        },
+        {
+          "n": 17,
+          "name": "creek"
+        },
+        {
+          "n": 18,
+          "name": "lawn-trees"
+        },
+        {
+          "n": 11,
+          "name": "mint-kitchen"
+        },
+        {
+          "n": 13,
+          "name": "kitchen-far-end"
+        },
+        {
+          "n": 10,
+          "name": "living-wood-stove"
+        },
+        {
+          "n": 14,
+          "name": "pine-dining"
+        },
+        {
+          "n": 8,
+          "name": "bath"
+        },
+        {
+          "n": 19,
+          "name": "drive"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "1121-swamp-rd-furlong",
+  "b2Prefix": "Galleries/projects/1121-swamp-rd-furlong",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-06",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnxe94p50012l504ajc5f2pg",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnxe94p50012l504ajc5f2pg.json"
+      },
+      "select": [
+        {
+          "n": 5,
+          "name": "house-porch"
+        },
+        {
+          "n": 8,
+          "name": "aerial-overhead"
+        },
+        {
+          "n": 10,
+          "name": "aerial-farmland"
+        },
+        {
+          "n": 34,
+          "name": "covered-porch"
+        },
+        {
+          "n": 41,
+          "name": "kitchen-beams"
+        },
+        {
+          "n": 44,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 46,
+          "name": "living-beams"
+        },
+        {
+          "n": 51,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 53,
+          "name": "bath"
+        },
+        {
+          "n": 19,
+          "name": "drive"
+        },
+        {
+          "n": 1,
+          "name": "floor-plan-1"
+        },
+        {
+          "n": 2,
+          "name": "floor-plan-2"
+        }
+      ]
+    }
+  ]
+}

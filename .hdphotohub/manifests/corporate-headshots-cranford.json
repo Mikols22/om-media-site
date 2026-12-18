@@ -1,0 +1,58 @@
+{
+  "slug": "corporate-headshots-cranford",
+  "b2Prefix": "Galleries/projects/corporate-headshots-cranford",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-09-15",
+      "source": {
+        "system": "crm",
+        "projectId": "cmsow08b3000bl404rq019l1s",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmsow08b3000bl404rq019l1s.json"
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "headshot-01"
+        },
+        {
+          "n": 5,
+          "name": "headshot-02"
+        },
+        {
+          "n": 11,
+          "name": "headshot-03"
+        },
+        {
+          "n": 13,
+          "name": "headshot-04"
+        },
+        {
+          "n": 15,
+          "name": "headshot-05"
+        },
+        {
+          "n": 18,
+          "name": "headshot-06"
+        },
+        {
+          "n": 21,
+          "name": "headshot-07"
+        },
+        {
+          "n": 25,
+          "name": "headshot-08"
+        },
+        {
+          "n": 32,
+          "name": "portrait-full-01"
+        },
+        {
+          "n": 37,
+          "name": "portrait-full-02"
+        }
+      ]
+    }
+  ]
+}

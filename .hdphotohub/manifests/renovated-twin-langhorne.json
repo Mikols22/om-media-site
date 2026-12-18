@@ -1,0 +1,58 @@
+{
+  "slug": "renovated-twin-langhorne",
+  "b2Prefix": "Galleries/projects/renovated-twin-langhorne",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-06-15",
+      "source": {
+        "system": "crm",
+        "projectId": "cmpo1utrq0003l404lqsxmgju",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmpo1utrq0003l404lqsxmgju.json"
+      },
+      "select": [
+        {
+          "n": 30,
+          "name": "house-street"
+        },
+        {
+          "n": 34,
+          "name": "house-side"
+        },
+        {
+          "n": 5,
+          "name": "blue-kitchen"
+        },
+        {
+          "n": 14,
+          "name": "stone-fireplace"
+        },
+        {
+          "n": 15,
+          "name": "copper-sink"
+        },
+        {
+          "n": 18,
+          "name": "white-kitchen"
+        },
+        {
+          "n": 1,
+          "name": "living-empty"
+        },
+        {
+          "n": 11,
+          "name": "stone-shower"
+        },
+        {
+          "n": 26,
+          "name": "attic-room"
+        },
+        {
+          "n": 35,
+          "name": "covered-porch"
+        }
+      ]
+    }
+  ]
+}

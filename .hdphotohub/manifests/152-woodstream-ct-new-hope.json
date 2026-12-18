@@ -1,0 +1,58 @@
+{
+  "slug": "152-woodstream-ct-new-hope",
+  "b2Prefix": "Galleries/projects/152-woodstream-ct-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-28",
+      "source": {
+        "system": "crm",
+        "projectId": "cmppwfmzf0002jk04243wzma7",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmppwfmzf0002jk04243wzma7.json"
+      },
+      "select": [
+        {
+          "n": 3,
+          "name": "living-double-height"
+        },
+        {
+          "n": 5,
+          "name": "living-dining-stair"
+        },
+        {
+          "n": 6,
+          "name": "white-kitchen"
+        },
+        {
+          "n": 1,
+          "name": "dining-from-above"
+        },
+        {
+          "n": 10,
+          "name": "media-room"
+        },
+        {
+          "n": 12,
+          "name": "media-hide-rug"
+        },
+        {
+          "n": 8,
+          "name": "vessel-basin"
+        },
+        {
+          "n": 14,
+          "name": "twin-basins"
+        },
+        {
+          "n": 7,
+          "name": "living-to-bar"
+        },
+        {
+          "n": 15,
+          "name": "shower"
+        }
+      ]
+    }
+  ]
+}

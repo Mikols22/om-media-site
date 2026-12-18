@@ -1,0 +1,58 @@
+{
+  "slug": "1320-huntsman-ln-gladwyne",
+  "b2Prefix": "Galleries/projects/1320-huntsman-ln-gladwyne",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-11",
+      "source": {
+        "system": "crm",
+        "projectId": "cmo3aipf20001jp04awh62q2e",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmo3aipf20001jp04awh62q2e.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "parterre-overhead"
+        },
+        {
+          "n": 5,
+          "name": "aerial-estate"
+        },
+        {
+          "n": 30,
+          "name": "house-portico"
+        },
+        {
+          "n": 34,
+          "name": "house-across-lawn"
+        },
+        {
+          "n": 28,
+          "name": "flower-beds"
+        },
+        {
+          "n": 46,
+          "name": "reflecting-pool"
+        },
+        {
+          "n": 63,
+          "name": "grotto-pool"
+        },
+        {
+          "n": 13,
+          "name": "conservatory-ribs"
+        },
+        {
+          "n": 45,
+          "name": "pleached-allee"
+        },
+        {
+          "n": 47,
+          "name": "tennis-court"
+        }
+      ]
+    }
+  ]
+}

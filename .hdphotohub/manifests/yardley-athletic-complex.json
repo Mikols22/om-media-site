@@ -1,0 +1,50 @@
+{
+  "slug": "yardley-athletic-complex",
+  "b2Prefix": "Galleries/projects/yardley-athletic-complex",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-09-03",
+      "source": {
+        "system": "crm",
+        "projectId": "cmtipq6uv0001lh04cvxztpbb",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmtipq6uv0001lh04cvxztpbb.json"
+      },
+      "select": [
+        {
+          "n": 25,
+          "name": "aerial-track-crest"
+        },
+        {
+          "n": 2,
+          "name": "aerial-track-oblique"
+        },
+        {
+          "n": 15,
+          "name": "playground"
+        },
+        {
+          "n": 18,
+          "name": "playground-wide"
+        },
+        {
+          "n": 13,
+          "name": "aerial-campus"
+        },
+        {
+          "n": 10,
+          "name": "field-ground-level"
+        },
+        {
+          "n": 30,
+          "name": "aerial-courts"
+        },
+        {
+          "n": 33,
+          "name": "aerial-courts-two"
+        }
+      ]
+    }
+  ]
+}

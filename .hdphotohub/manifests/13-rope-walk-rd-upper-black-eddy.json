@@ -1,0 +1,70 @@
+{
+  "slug": "13-rope-walk-rd-upper-black-eddy",
+  "b2Prefix": "Galleries/projects/13-rope-walk-rd-upper-black-eddy",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-08",
+      "source": {
+        "system": "crm",
+        "projectId": "cmorc5dhv000bl504fn2dg8vx",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmorc5dhv000bl504fn2dg8vx.json"
+      },
+      "select": [
+        {
+          "n": 21,
+          "name": "aerial-barn"
+        },
+        {
+          "n": 68,
+          "name": "black-elevation"
+        },
+        {
+          "n": 13,
+          "name": "aerial-fields"
+        },
+        {
+          "n": 54,
+          "name": "living-vaulted"
+        },
+        {
+          "n": 31,
+          "name": "living-beams"
+        },
+        {
+          "n": 57,
+          "name": "bar-antler"
+        },
+        {
+          "n": 37,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 70,
+          "name": "covered-outdoor-room"
+        },
+        {
+          "n": 42,
+          "name": "bath-teak"
+        },
+        {
+          "n": 49,
+          "name": "screened-porch"
+        },
+        {
+          "n": 1,
+          "name": "floor-plan-1"
+        },
+        {
+          "n": 2,
+          "name": "floor-plan-2"
+        },
+        {
+          "n": 3,
+          "name": "floor-plan-3"
+        }
+      ]
+    }
+  ]
+}

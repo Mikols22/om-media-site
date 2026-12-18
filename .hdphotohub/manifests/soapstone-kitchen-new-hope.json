@@ -1,0 +1,74 @@
+{
+  "slug": "soapstone-kitchen-new-hope",
+  "b2Prefix": "Galleries/projects/soapstone-kitchen-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-22",
+      "source": {
+        "system": "crm",
+        "projectId": "cmo7zm9r60001l804z4n61zbm",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmo7zm9r60001l804z4n61zbm.json"
+      },
+      "select": [
+        {
+          "n": 4,
+          "name": "island-stools"
+        },
+        {
+          "n": 11,
+          "name": "range-hood"
+        },
+        {
+          "n": 1,
+          "name": "kitchen-wide"
+        },
+        {
+          "n": 57,
+          "name": "farmhouse-sink"
+        },
+        {
+          "n": 53,
+          "name": "pot-filler"
+        },
+        {
+          "n": 58,
+          "name": "brass-tap"
+        },
+        {
+          "n": 19,
+          "name": "butlers-pantry"
+        },
+        {
+          "n": 23,
+          "name": "powder-room"
+        },
+        {
+          "n": 65,
+          "name": "brass-sconce"
+        },
+        {
+          "n": 67,
+          "name": "green-pendant"
+        },
+        {
+          "n": 62,
+          "name": "drawer-pull"
+        },
+        {
+          "n": 15,
+          "name": "white-against-green"
+        },
+        {
+          "n": 45,
+          "name": "designers-at-work"
+        },
+        {
+          "n": 41,
+          "name": "designers-island"
+        }
+      ]
+    }
+  ]
+}

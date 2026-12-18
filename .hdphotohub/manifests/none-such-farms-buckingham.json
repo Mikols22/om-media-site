@@ -1,0 +1,66 @@
+{
+  "slug": "none-such-farms-buckingham",
+  "b2Prefix": "Galleries/projects/none-such-farms-buckingham",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-12-01",
+      "source": {
+        "system": "crm",
+        "projectId": "cmwmbptn60003l508cs0ez0bk",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmwmbptn60003l508cs0ez0bk.json"
+      },
+      "select": [
+        {
+          "n": 58,
+          "name": "porch-dinner"
+        },
+        {
+          "n": 57,
+          "name": "porch-view"
+        },
+        {
+          "n": 59,
+          "name": "front-door"
+        },
+        {
+          "n": 10,
+          "name": "kitchen-range"
+        },
+        {
+          "n": 12,
+          "name": "range-hood"
+        },
+        {
+          "n": 9,
+          "name": "dining-chandelier"
+        },
+        {
+          "n": 5,
+          "name": "sitting-room"
+        },
+        {
+          "n": 22,
+          "name": "blue-room-toile"
+        },
+        {
+          "n": 14,
+          "name": "green-twin-room"
+        },
+        {
+          "n": 19,
+          "name": "room-with-fields"
+        },
+        {
+          "n": 24,
+          "name": "blue-bath"
+        },
+        {
+          "n": 44,
+          "name": "window-seat"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "2650-e-huntingdon-st-philadelphia",
+  "b2Prefix": "Galleries/projects/2650-e-huntingdon-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-02-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2818444
+      },
+      "select": [
+        {
+          "n": 3,
+          "name": "aerial-row"
+        },
+        {
+          "n": 30,
+          "name": "skyline"
+        },
+        {
+          "n": 1,
+          "name": "exterior"
+        },
+        {
+          "n": 9,
+          "name": "living-room"
+        },
+        {
+          "n": 11,
+          "name": "dining"
+        },
+        {
+          "n": 14,
+          "name": "kitchen"
+        },
+        {
+          "n": 22,
+          "name": "primary-bath"
+        },
+        {
+          "n": 24,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 27,
+          "name": "roof-deck"
+        },
+        {
+          "n": 29,
+          "name": "roof-view"
+        }
+      ]
+    }
+  ]
+}

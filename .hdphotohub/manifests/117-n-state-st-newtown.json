@@ -1,0 +1,114 @@
+{
+  "slug": "117-n-state-st-newtown",
+  "b2Prefix": "Galleries/projects/117-n-state-st-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-09-01",
+      "source": {
+        "system": "crm",
+        "projectId": "cmta43rur0001jw04n1mys932",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmta43rur0001jw04n1mys932.json"
+      },
+      "select": [
+        {
+          "n": 40,
+          "name": "front-sycamore"
+        },
+        {
+          "n": 1,
+          "name": "entry-door"
+        },
+        {
+          "n": 2,
+          "name": "dining-room"
+        },
+        {
+          "n": 4,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 7,
+          "name": "kitchen-range"
+        },
+        {
+          "n": 9,
+          "name": "kitchen-dining"
+        },
+        {
+          "n": 10,
+          "name": "family-coffered"
+        },
+        {
+          "n": 11,
+          "name": "family-stone"
+        },
+        {
+          "n": 12,
+          "name": "living-open"
+        },
+        {
+          "n": 15,
+          "name": "coffered-detail"
+        },
+        {
+          "n": 17,
+          "name": "stair-hall"
+        },
+        {
+          "n": 19,
+          "name": "office-walnut"
+        },
+        {
+          "n": 20,
+          "name": "art-studio"
+        },
+        {
+          "n": 22,
+          "name": "playroom"
+        },
+        {
+          "n": 25,
+          "name": "media-room"
+        },
+        {
+          "n": 26,
+          "name": "bedroom-blue"
+        },
+        {
+          "n": 29,
+          "name": "upper-landing"
+        },
+        {
+          "n": 30,
+          "name": "bedroom-beams"
+        },
+        {
+          "n": 31,
+          "name": "bedroom-beams-two"
+        },
+        {
+          "n": 32,
+          "name": "bath-black-tile"
+        },
+        {
+          "n": 34,
+          "name": "bonus-room"
+        },
+        {
+          "n": 38,
+          "name": "stair-from-above"
+        },
+        {
+          "n": 42,
+          "name": "front-porch"
+        },
+        {
+          "n": 43,
+          "name": "side-patio"
+        }
+      ]
+    }
+  ]
+}

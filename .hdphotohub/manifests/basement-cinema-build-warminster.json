@@ -1,0 +1,58 @@
+{
+  "slug": "basement-cinema-build-warminster",
+  "b2Prefix": "Galleries/projects/basement-cinema-build-warminster",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-03-17",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbufzm02f73mnpqlghs3dq",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbufzm02f73mnpqlghs3dq.json"
+      },
+      "select": [
+        {
+          "n": 9,
+          "name": "framing-before"
+        },
+        {
+          "n": 13,
+          "name": "crew-cutting"
+        },
+        {
+          "n": 21,
+          "name": "working-overhead"
+        },
+        {
+          "n": 28,
+          "name": "crew-framing"
+        },
+        {
+          "n": 34,
+          "name": "cinema-finished"
+        },
+        {
+          "n": 53,
+          "name": "cinema-wide"
+        },
+        {
+          "n": 44,
+          "name": "concession-bar"
+        },
+        {
+          "n": 71,
+          "name": "marble-bar-top"
+        },
+        {
+          "n": 65,
+          "name": "brass-sconce"
+        },
+        {
+          "n": 104,
+          "name": "panelled-room"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "cedar-and-mahogany-new-hope",
+  "b2Prefix": "Galleries/projects/cedar-and-mahogany-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-03-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2918064
+      },
+      "select": [
+        {
+          "n": 38,
+          "name": "house"
+        },
+        {
+          "n": 3,
+          "name": "entry-porch"
+        },
+        {
+          "n": 20,
+          "name": "front-door"
+        },
+        {
+          "n": 8,
+          "name": "garage-doors"
+        },
+        {
+          "n": 15,
+          "name": "soffit"
+        },
+        {
+          "n": 22,
+          "name": "bracket"
+        },
+        {
+          "n": 36,
+          "name": "fascia"
+        },
+        {
+          "n": 29,
+          "name": "rail-hardware"
+        },
+        {
+          "n": 18,
+          "name": "deck"
+        },
+        {
+          "n": 26,
+          "name": "entry"
+        }
+      ]
+    }
+  ]
+}

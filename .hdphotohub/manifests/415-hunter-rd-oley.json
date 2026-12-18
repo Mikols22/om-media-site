@@ -1,0 +1,70 @@
+{
+  "slug": "415-hunter-rd-oley",
+  "b2Prefix": "Galleries/projects/415-hunter-rd-oley",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-06-01",
+      "source": {
+        "system": "crm",
+        "projectId": "cmpe7x756000dl204iwedmskb",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmpe7x756000dl204iwedmskb.json"
+      },
+      "select": [
+        {
+          "n": 87,
+          "name": "twilight-pool"
+        },
+        {
+          "n": 14,
+          "name": "aerial"
+        },
+        {
+          "n": 69,
+          "name": "car-collection"
+        },
+        {
+          "n": 72,
+          "name": "cars-from-mezzanine"
+        },
+        {
+          "n": 31,
+          "name": "white-kitchen"
+        },
+        {
+          "n": 28,
+          "name": "family-brick-fireplace"
+        },
+        {
+          "n": 79,
+          "name": "pool-loungers"
+        },
+        {
+          "n": 22,
+          "name": "bedroom-coffered"
+        },
+        {
+          "n": 59,
+          "name": "workshop"
+        },
+        {
+          "n": 89,
+          "name": "arched-door"
+        },
+        {
+          "n": 1,
+          "name": "floor-plan-1"
+        },
+        {
+          "n": 2,
+          "name": "floor-plan-2"
+        },
+        {
+          "n": 3,
+          "name": "floor-plan-3"
+        }
+      ]
+    }
+  ]
+}

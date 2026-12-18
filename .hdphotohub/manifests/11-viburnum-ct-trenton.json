@@ -1,0 +1,58 @@
+{
+  "slug": "11-viburnum-ct-trenton",
+  "b2Prefix": "Galleries/projects/11-viburnum-ct-trenton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-10-07",
+      "source": {
+        "system": "crm",
+        "projectId": "cmux36sjj0001jq04yqdauuzy",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmux36sjj0001jq04yqdauuzy.json"
+      },
+      "select": [
+        {
+          "n": 21,
+          "name": "townhouse-front"
+        },
+        {
+          "n": 20,
+          "name": "townhouse-side"
+        },
+        {
+          "n": 16,
+          "name": "white-kitchen"
+        },
+        {
+          "n": 15,
+          "name": "farmhouse-sink"
+        },
+        {
+          "n": 10,
+          "name": "dining-rattan"
+        },
+        {
+          "n": 12,
+          "name": "black-brick-fireplace"
+        },
+        {
+          "n": 11,
+          "name": "living-french-doors"
+        },
+        {
+          "n": 13,
+          "name": "sliding-doors"
+        },
+        {
+          "n": 19,
+          "name": "rear-patio"
+        },
+        {
+          "n": 18,
+          "name": "woodland"
+        }
+      ]
+    }
+  ]
+}

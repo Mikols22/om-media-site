@@ -56,7 +56,17 @@ _build-verify.tgz
 
 # HDPhotoHub API responses pulled for the gallery pipeline. These carry
 # client names, emails and phone numbers and must never be committed.
-.hdphotohub/
+.hdphotohub/*
+
+# ...except the manifests, which are the curation itself: which shoot, and
+# which image numbers were chosen for it. sync-project-media.mjs cannot run
+# without them, and they lived only on one machine — a fresh checkout got the
+# whole pipeline and none of its instructions. Checked across all 149 before
+# tracking them: no names, no emails, no phone numbers, no addresses beyond
+# the slug that is already public on the site. The raw site-*.json responses
+# above stay ignored.
+!.hdphotohub/manifests/
+.hdphotohub/manifests/*.result.json
 
 # Sticky-scroll source masters — 180MB of 5.5K stills and 4K clips.
 # The optimised web set is uploaded to B2 by scripts/upload-site-assets.mjs.

@@ -1,0 +1,74 @@
+{
+  "slug": "radnor-jewelers",
+  "b2Prefix": "Galleries/projects/radnor-jewelers",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-11",
+      "source": {
+        "system": "crm",
+        "projectId": "cmo04fllb0001if04z16a5g8v",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmo04fllb0001if04z16a5g8v.json"
+      },
+      "select": [
+        {
+          "n": 25,
+          "name": "watchmaker-bench"
+        },
+        {
+          "n": 30,
+          "name": "loupe-and-movement"
+        },
+        {
+          "n": 36,
+          "name": "hands-and-case"
+        },
+        {
+          "n": 39,
+          "name": "timing-machine"
+        },
+        {
+          "n": 42,
+          "name": "machine-closed"
+        },
+        {
+          "n": 45,
+          "name": "under-the-microscope"
+        },
+        {
+          "n": 51,
+          "name": "workshop"
+        },
+        {
+          "n": 56,
+          "name": "consultation"
+        },
+        {
+          "n": 60,
+          "name": "consultation-room"
+        },
+        {
+          "n": 67,
+          "name": "inspecting-a-piece"
+        },
+        {
+          "n": 73,
+          "name": "at-the-desk"
+        },
+        {
+          "n": 79,
+          "name": "the-team"
+        },
+        {
+          "n": 5,
+          "name": "portrait-one"
+        },
+        {
+          "n": 12,
+          "name": "portrait-two"
+        }
+      ]
+    }
+  ]
+}

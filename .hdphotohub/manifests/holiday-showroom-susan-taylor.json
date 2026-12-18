@@ -1,0 +1,110 @@
+{
+  "slug": "holiday-showroom-susan-taylor",
+  "b2Prefix": "Galleries/projects/holiday-showroom-susan-taylor",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Later season",
+      "date": "2025-11-02",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbtlxc013r3mnpaunwv6x5",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbtlxc013r3mnpaunwv6x5.json"
+      },
+      "select": [
+        {
+          "n": 4,
+          "name": "showroom-blue-ceiling"
+        },
+        {
+          "n": 9,
+          "name": "stone-room-beams"
+        },
+        {
+          "n": 12,
+          "name": "flocked-tree"
+        },
+        {
+          "n": 44,
+          "name": "stone-fireplace-garland"
+        },
+        {
+          "n": 27,
+          "name": "entry-trees"
+        },
+        {
+          "n": 35,
+          "name": "red-trees-shelf"
+        },
+        {
+          "n": 52,
+          "name": "wreath-stone"
+        },
+        {
+          "n": 67,
+          "name": "beamed-room"
+        },
+        {
+          "n": 22,
+          "name": "console-vignette"
+        },
+        {
+          "n": 48,
+          "name": "ornament-detail"
+        }
+      ]
+    },
+    {
+      "id": "shoot-2",
+      "label": "Earlier season",
+      "date": "2023-05-09",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbwb7s053c3mnpk8bot1zn",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbwb7s053c3mnpk8bot1zn.json"
+      },
+      "select": [
+        {
+          "n": 27,
+          "name": "showroom-wide"
+        },
+        {
+          "n": 40,
+          "name": "tree-and-seating"
+        },
+        {
+          "n": 39,
+          "name": "living-vignette"
+        },
+        {
+          "n": 35,
+          "name": "tree-sofas"
+        },
+        {
+          "n": 41,
+          "name": "retail-shelving"
+        },
+        {
+          "n": 33,
+          "name": "stone-wall-sofa"
+        },
+        {
+          "n": 28,
+          "name": "beam-vignette"
+        },
+        {
+          "n": 45,
+          "name": "gallery-wall-mantel"
+        },
+        {
+          "n": 46,
+          "name": "stone-mantel"
+        },
+        {
+          "n": 16,
+          "name": "joy-ornament"
+        }
+      ]
+    }
+  ]
+}

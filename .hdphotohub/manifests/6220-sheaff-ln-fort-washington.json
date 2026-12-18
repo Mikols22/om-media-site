@@ -1,0 +1,58 @@
+{
+  "slug": "6220-sheaff-ln-fort-washington",
+  "b2Prefix": "Galleries/projects/6220-sheaff-ln-fort-washington",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-03",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbtp4e018t3mnphk8tlb89",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbtp4e018t3mnphk8tlb89.json"
+      },
+      "select": [
+        {
+          "n": 19,
+          "name": "house-from-lawn"
+        },
+        {
+          "n": 3,
+          "name": "aerial-pool"
+        },
+        {
+          "n": 5,
+          "name": "aerial-grounds"
+        },
+        {
+          "n": 8,
+          "name": "skyline"
+        },
+        {
+          "n": 7,
+          "name": "aerial-woodland"
+        },
+        {
+          "n": 22,
+          "name": "pool-loungers"
+        },
+        {
+          "n": 11,
+          "name": "entrance-stair"
+        },
+        {
+          "n": 13,
+          "name": "living-beams"
+        },
+        {
+          "n": 14,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 17,
+          "name": "adirondack-chairs"
+        }
+      ]
+    }
+  ]
+}

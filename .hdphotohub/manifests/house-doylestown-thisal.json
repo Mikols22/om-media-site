@@ -1,0 +1,58 @@
+{
+  "slug": "house-doylestown-thisal",
+  "b2Prefix": "Galleries/projects/house-doylestown-thisal",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-13",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbumqf02p83mnpuot9t6je",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbumqf02p83mnpuot9t6je.json"
+      },
+      "select": [
+        {
+          "n": 37,
+          "name": "living-vaulted"
+        },
+        {
+          "n": 47,
+          "name": "living-stone-fireplace"
+        },
+        {
+          "n": 44,
+          "name": "kitchen-dark-island"
+        },
+        {
+          "n": 45,
+          "name": "range-copper"
+        },
+        {
+          "n": 1,
+          "name": "powder-mural"
+        },
+        {
+          "n": 12,
+          "name": "shower-green-zellige"
+        },
+        {
+          "n": 23,
+          "name": "primary-bath"
+        },
+        {
+          "n": 42,
+          "name": "kitchen-dining-wide"
+        },
+        {
+          "n": 62,
+          "name": "star-pendants"
+        },
+        {
+          "n": 9,
+          "name": "oak-vanity-mirror"
+        }
+      ]
+    }
+  ]
+}

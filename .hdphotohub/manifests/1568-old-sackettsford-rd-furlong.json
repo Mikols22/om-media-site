@@ -1,0 +1,70 @@
+{
+  "slug": "1568-old-sackettsford-rd-furlong",
+  "b2Prefix": "Galleries/projects/1568-old-sackettsford-rd-furlong",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-04-08",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnomb7m90001l104x3cqwjd4",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnomb7m90001l104x3cqwjd4.json"
+      },
+      "select": [
+        {
+          "n": 6,
+          "name": "aerial-pool"
+        },
+        {
+          "n": 9,
+          "name": "aerial-grounds"
+        },
+        {
+          "n": 190,
+          "name": "front-elevation"
+        },
+        {
+          "n": 19,
+          "name": "kitchen-cherry"
+        },
+        {
+          "n": 26,
+          "name": "living-coffered"
+        },
+        {
+          "n": 33,
+          "name": "panelled-room"
+        },
+        {
+          "n": 113,
+          "name": "billiards"
+        },
+        {
+          "n": 59,
+          "name": "primary-bath"
+        },
+        {
+          "n": 66,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 182,
+          "name": "pool-spring"
+        },
+        {
+          "n": 1,
+          "name": "floor-plan-1"
+        },
+        {
+          "n": 2,
+          "name": "floor-plan-2"
+        },
+        {
+          "n": 3,
+          "name": "floor-plan-3"
+        }
+      ]
+    }
+  ]
+}

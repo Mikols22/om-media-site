@@ -1,0 +1,58 @@
+{
+  "slug": "43-van-sant-rd-new-hope",
+  "b2Prefix": "Galleries/projects/43-van-sant-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-06",
+      "source": {
+        "system": "crm",
+        "projectId": "cmo7q2pl60001k104fe42lpcy",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmo7q2pl60001k104fe42lpcy.json"
+      },
+      "select": [
+        {
+          "n": 19,
+          "name": "aerial-farm"
+        },
+        {
+          "n": 23,
+          "name": "farmhouse"
+        },
+        {
+          "n": 24,
+          "name": "stable-block"
+        },
+        {
+          "n": 27,
+          "name": "stable-aisle"
+        },
+        {
+          "n": 54,
+          "name": "indoor-arena"
+        },
+        {
+          "n": 29,
+          "name": "horse-in-stall"
+        },
+        {
+          "n": 49,
+          "name": "horse-at-door"
+        },
+        {
+          "n": 46,
+          "name": "outdoor-arena"
+        },
+        {
+          "n": 41,
+          "name": "stone-fireplace"
+        },
+        {
+          "n": 59,
+          "name": "horse-grazing"
+        }
+      ]
+    }
+  ]
+}

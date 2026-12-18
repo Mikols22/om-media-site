@@ -1,0 +1,102 @@
+{
+  "slug": "studio-headshots-doylestown",
+  "b2Prefix": "Galleries/projects/studio-headshots-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "First sitter",
+      "date": "2026-09-02",
+      "source": {
+        "system": "crm",
+        "projectId": "cmtj48yzz000gjv04cbrsppqr",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmtj48yzz000gjv04cbrsppqr.json"
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "navy-suit"
+        },
+        {
+          "n": 6,
+          "name": "charcoal-suit"
+        },
+        {
+          "n": 1,
+          "name": "white-suit"
+        },
+        {
+          "n": 8,
+          "name": "grey-suit"
+        },
+        {
+          "n": 7,
+          "name": "suit-three-quarter"
+        },
+        {
+          "n": 10,
+          "name": "navy-shirt"
+        },
+        {
+          "n": 14,
+          "name": "charcoal-shirt"
+        },
+        {
+          "n": 9,
+          "name": "white-shirt"
+        },
+        {
+          "n": 12,
+          "name": "navy-shirt-two"
+        },
+        {
+          "n": 16,
+          "name": "charcoal-shirt-two"
+        }
+      ]
+    },
+    {
+      "id": "shoot-2",
+      "label": "Second sitter",
+      "date": "2026-08-10",
+      "source": {
+        "system": "crm",
+        "projectId": "cmshjarpi0002kw04ipng5vp6",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmshjarpi0002kw04ipng5vp6.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "grey-seated"
+        },
+        {
+          "n": 4,
+          "name": "grey-close"
+        },
+        {
+          "n": 10,
+          "name": "grey-smile"
+        },
+        {
+          "n": 7,
+          "name": "grey-no-jacket"
+        },
+        {
+          "n": 2,
+          "name": "dark-grey"
+        },
+        {
+          "n": 8,
+          "name": "white-three-quarter"
+        },
+        {
+          "n": 9,
+          "name": "white-turned"
+        },
+        {
+          "n": 5,
+          "name": "grey-shirt"
+        }
+      ]
+    }
+  ]
+}

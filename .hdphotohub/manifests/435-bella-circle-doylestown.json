@@ -1,0 +1,58 @@
+{
+  "slug": "435-bella-circle-doylestown",
+  "b2Prefix": "Galleries/projects/435-bella-circle-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-07-20",
+      "source": {
+        "system": "crm",
+        "projectId": "cmrdkztl30001jo04vdiqf11k",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmrdkztl30001jo04vdiqf11k.json"
+      },
+      "select": [
+        {
+          "n": 9,
+          "name": "house-from-lawn"
+        },
+        {
+          "n": 5,
+          "name": "aerial-overhead"
+        },
+        {
+          "n": 2,
+          "name": "aerial-drive"
+        },
+        {
+          "n": 33,
+          "name": "white-kitchen"
+        },
+        {
+          "n": 30,
+          "name": "living-built-ins"
+        },
+        {
+          "n": 26,
+          "name": "family-sectional"
+        },
+        {
+          "n": 43,
+          "name": "primary-blue"
+        },
+        {
+          "n": 47,
+          "name": "primary-bath"
+        },
+        {
+          "n": 37,
+          "name": "powder-green"
+        },
+        {
+          "n": 19,
+          "name": "deck-umbrella"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "7-homelands-dr-colts-neck",
+  "b2Prefix": "Galleries/projects/7-homelands-dr-colts-neck",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-06-04",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbthva00xh3mnposp3b69o",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbthva00xh3mnposp3b69o.json"
+      },
+      "select": [
+        {
+          "n": 5,
+          "name": "aerial-pool"
+        },
+        {
+          "n": 12,
+          "name": "front-elevation"
+        },
+        {
+          "n": 24,
+          "name": "great-room-trusses"
+        },
+        {
+          "n": 27,
+          "name": "kitchen-black-island"
+        },
+        {
+          "n": 31,
+          "name": "living-trusses"
+        },
+        {
+          "n": 85,
+          "name": "pool-stone"
+        },
+        {
+          "n": 35,
+          "name": "freestanding-tub"
+        },
+        {
+          "n": 43,
+          "name": "four-poster"
+        },
+        {
+          "n": 92,
+          "name": "timber-barn"
+        },
+        {
+          "n": 89,
+          "name": "retro-kitchen"
+        }
+      ]
+    }
+  ]
+}

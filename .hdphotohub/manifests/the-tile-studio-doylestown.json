@@ -1,0 +1,74 @@
+{
+  "slug": "the-tile-studio-doylestown",
+  "b2Prefix": "Galleries/projects/the-tile-studio-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-06-12",
+      "source": {
+        "system": "crm",
+        "projectId": "cmo04ij0z0004ky04l5ba9h3k",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmo04ij0z0004ky04l5ba9h3k.json"
+      },
+      "select": [
+        {
+          "n": 110,
+          "name": "the-branded-wall"
+        },
+        {
+          "n": 128,
+          "name": "showroom-wide"
+        },
+        {
+          "n": 147,
+          "name": "a-drawer-of-colours"
+        },
+        {
+          "n": 152,
+          "name": "patterned-tiles"
+        },
+        {
+          "n": 141,
+          "name": "sample-box"
+        },
+        {
+          "n": 123,
+          "name": "a-display-run"
+        },
+        {
+          "n": 85,
+          "name": "with-samples"
+        },
+        {
+          "n": 73,
+          "name": "at-the-table"
+        },
+        {
+          "n": 97,
+          "name": "a-consultation"
+        },
+        {
+          "n": 43,
+          "name": "reaching-for-a-sample"
+        },
+        {
+          "n": 1,
+          "name": "staff-portrait-one"
+        },
+        {
+          "n": 25,
+          "name": "staff-portrait-two"
+        },
+        {
+          "n": 131,
+          "name": "showroom-and-stools"
+        },
+        {
+          "n": 150,
+          "name": "a-rack-of-samples"
+        }
+      ]
+    }
+  ]
+}

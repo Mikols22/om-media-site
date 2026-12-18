@@ -1,0 +1,58 @@
+{
+  "slug": "5-pemberton-ln-doylestown",
+  "b2Prefix": "Galleries/projects/5-pemberton-ln-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-29",
+      "source": {
+        "system": "crm",
+        "projectId": "cmpkbo0ir0001l804spe9yh5g",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmpkbo0ir0001l804spe9yh5g.json"
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "aerial"
+        },
+        {
+          "n": 56,
+          "name": "front-elevation"
+        },
+        {
+          "n": 24,
+          "name": "great-room"
+        },
+        {
+          "n": 33,
+          "name": "white-kitchen"
+        },
+        {
+          "n": 31,
+          "name": "wine-display"
+        },
+        {
+          "n": 30,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 27,
+          "name": "freestanding-tub"
+        },
+        {
+          "n": 64,
+          "name": "outdoor-fireplace"
+        },
+        {
+          "n": 62,
+          "name": "terrace"
+        },
+        {
+          "n": 66,
+          "name": "chicken-coop"
+        }
+      ]
+    }
+  ]
+}

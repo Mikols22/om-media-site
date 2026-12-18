@@ -1,0 +1,58 @@
+{
+  "slug": "kitchen-newtown-privet",
+  "b2Prefix": "Galleries/projects/kitchen-newtown-privet",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-01-17",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbv91903rd3mnp67quq8ma",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbv91903rd3mnp67quq8ma.json"
+      },
+      "select": [
+        {
+          "n": 9,
+          "name": "kitchen-wide"
+        },
+        {
+          "n": 10,
+          "name": "kitchen-from-end"
+        },
+        {
+          "n": 1,
+          "name": "range-plaster-hood"
+        },
+        {
+          "n": 3,
+          "name": "navy-pantry"
+        },
+        {
+          "n": 4,
+          "name": "navy-galley"
+        },
+        {
+          "n": 11,
+          "name": "range-top"
+        },
+        {
+          "n": 15,
+          "name": "panelled-fridge"
+        },
+        {
+          "n": 13,
+          "name": "range-wall"
+        },
+        {
+          "n": 17,
+          "name": "range-detail"
+        },
+        {
+          "n": 6,
+          "name": "brass-hardware"
+        }
+      ]
+    }
+  ]
+}

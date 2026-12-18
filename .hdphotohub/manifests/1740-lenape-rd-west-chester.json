@@ -1,0 +1,122 @@
+{
+  "slug": "1740-lenape-rd-west-chester",
+  "b2Prefix": "Galleries/projects/1740-lenape-rd-west-chester",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-10-21",
+      "source": {
+        "system": "crm",
+        "projectId": "cmv9igzyx001tl306awhiyter",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmv9igzyx001tl306awhiyter.json"
+      },
+      "select": [
+        {
+          "n": 138,
+          "name": "twilight-front"
+        },
+        {
+          "n": 135,
+          "name": "twilight-tower"
+        },
+        {
+          "n": 24,
+          "name": "twilight-ridge"
+        },
+        {
+          "n": 26,
+          "name": "twilight-entrance"
+        },
+        {
+          "n": 29,
+          "name": "stair-hall"
+        },
+        {
+          "n": 31,
+          "name": "stair-spiral"
+        },
+        {
+          "n": 36,
+          "name": "study-stone-wall"
+        },
+        {
+          "n": 38,
+          "name": "dining-room"
+        },
+        {
+          "n": 41,
+          "name": "kitchen-stone"
+        },
+        {
+          "n": 44,
+          "name": "kitchen-arch"
+        },
+        {
+          "n": 48,
+          "name": "breakfast-arch"
+        },
+        {
+          "n": 49,
+          "name": "living-room"
+        },
+        {
+          "n": 51,
+          "name": "sitting-room"
+        },
+        {
+          "n": 55,
+          "name": "billiards-room"
+        },
+        {
+          "n": 59,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 62,
+          "name": "primary-bath"
+        },
+        {
+          "n": 68,
+          "name": "library-ladder"
+        },
+        {
+          "n": 74,
+          "name": "sitting-equestrian"
+        },
+        {
+          "n": 112,
+          "name": "courtyard-mosaic"
+        },
+        {
+          "n": 114,
+          "name": "workshop"
+        },
+        {
+          "n": 118,
+          "name": "bank-barn"
+        },
+        {
+          "n": 124,
+          "name": "pool-terrace"
+        },
+        {
+          "n": 121,
+          "name": "wisteria-arbour"
+        },
+        {
+          "n": 128,
+          "name": "guest-house-dining"
+        },
+        {
+          "n": 131,
+          "name": "stone-stair"
+        },
+        {
+          "n": 133,
+          "name": "guest-loft"
+        }
+      ]
+    }
+  ]
+}

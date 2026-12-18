@@ -1,0 +1,66 @@
+{
+  "slug": "lighting-training-day-conshohocken",
+  "b2Prefix": "Galleries/projects/lighting-training-day-conshohocken",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-07-23",
+      "source": {
+        "system": "crm",
+        "projectId": "cmrnn0hwx0001ju0439c8agqd",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmrnn0hwx0001ju0439c8agqd.json"
+      },
+      "select": [
+        {
+          "n": 147,
+          "name": "fixtures-on-black"
+        },
+        {
+          "n": 39,
+          "name": "keypad-on-black"
+        },
+        {
+          "n": 43,
+          "name": "arched-samples"
+        },
+        {
+          "n": 37,
+          "name": "drawings-and-fixture"
+        },
+        {
+          "n": 156,
+          "name": "fixture-array"
+        },
+        {
+          "n": 9,
+          "name": "sample-tray"
+        },
+        {
+          "n": 11,
+          "name": "sample-boards"
+        },
+        {
+          "n": 61,
+          "name": "branded-tote"
+        },
+        {
+          "n": 1,
+          "name": "the-presenter"
+        },
+        {
+          "n": 96,
+          "name": "the-room"
+        },
+        {
+          "n": 107,
+          "name": "attendees"
+        },
+        {
+          "n": 86,
+          "name": "in-the-hand"
+        }
+      ]
+    }
+  ]
+}

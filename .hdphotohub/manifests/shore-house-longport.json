@@ -1,0 +1,57 @@
+{
+  "slug": "shore-house-longport",
+  "b2Prefix": "Galleries/projects/shore-house-longport",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-03-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2908280
+      },
+      "select": [
+        {
+          "n": 4,
+          "name": "exterior"
+        },
+        {
+          "n": 51,
+          "name": "living-room"
+        },
+        {
+          "n": 57,
+          "name": "kitchen"
+        },
+        {
+          "n": 53,
+          "name": "bar"
+        },
+        {
+          "n": 12,
+          "name": "cabinetry-detail"
+        },
+        {
+          "n": 13,
+          "name": "shower-tile"
+        },
+        {
+          "n": 16,
+          "name": "chandelier"
+        },
+        {
+          "n": 19,
+          "name": "palm-paper"
+        },
+        {
+          "n": 62,
+          "name": "window-seat"
+        },
+        {
+          "n": 44,
+          "name": "aerial-beach"
+        }
+      ]
+    }
+  ]
+}

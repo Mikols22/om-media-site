@@ -1,0 +1,102 @@
+{
+  "slug": "2-burke-cir-doylestown",
+  "b2Prefix": "Galleries/projects/2-burke-cir-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-09-25",
+      "source": {
+        "system": "crm",
+        "projectId": "cmu2qh8qh0003gm0a0bofsg8c",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmu2qh8qh0003gm0a0bofsg8c.json"
+      },
+      "select": [
+        {
+          "n": 67,
+          "name": "twilight-front"
+        },
+        {
+          "n": 14,
+          "name": "entry-hall"
+        },
+        {
+          "n": 15,
+          "name": "entry-palladian"
+        },
+        {
+          "n": 16,
+          "name": "office-blue"
+        },
+        {
+          "n": 17,
+          "name": "powder-sage"
+        },
+        {
+          "n": 19,
+          "name": "dining-room"
+        },
+        {
+          "n": 22,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 24,
+          "name": "coffee-bar"
+        },
+        {
+          "n": 26,
+          "name": "kitchen-second"
+        },
+        {
+          "n": 27,
+          "name": "kitchen-wide"
+        },
+        {
+          "n": 28,
+          "name": "family-vaulted"
+        },
+        {
+          "n": 30,
+          "name": "sitting-room"
+        },
+        {
+          "n": 34,
+          "name": "lower-bar"
+        },
+        {
+          "n": 37,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 38,
+          "name": "bedroom-second"
+        },
+        {
+          "n": 42,
+          "name": "bath-sage"
+        },
+        {
+          "n": 47,
+          "name": "bedroom-third"
+        },
+        {
+          "n": 48,
+          "name": "living-from-above"
+        },
+        {
+          "n": 52,
+          "name": "mudroom-lockers"
+        },
+        {
+          "n": 54,
+          "name": "cooktop-detail"
+        },
+        {
+          "n": 65,
+          "name": "covered-porch"
+        }
+      ]
+    }
+  ]
+}

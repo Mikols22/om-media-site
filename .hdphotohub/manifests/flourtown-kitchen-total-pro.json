@@ -1,0 +1,66 @@
+{
+  "slug": "flourtown-kitchen-total-pro",
+  "b2Prefix": "Galleries/projects/flourtown-kitchen-total-pro",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-09-25",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbt94u00it3mnpj2uggj6c",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbt94u00it3mnpj2uggj6c.json"
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "dining-to-garden"
+        },
+        {
+          "n": 5,
+          "name": "dining-wide"
+        },
+        {
+          "n": 8,
+          "name": "kitchen-range"
+        },
+        {
+          "n": 10,
+          "name": "plaster-hood"
+        },
+        {
+          "n": 12,
+          "name": "hood-return"
+        },
+        {
+          "n": 13,
+          "name": "brass-tap"
+        },
+        {
+          "n": 16,
+          "name": "chandelier-detail"
+        },
+        {
+          "n": 19,
+          "name": "counter-detail"
+        },
+        {
+          "n": 25,
+          "name": "cabinet-doors"
+        },
+        {
+          "n": 29,
+          "name": "ceiling-fitting"
+        },
+        {
+          "n": 32,
+          "name": "sunroom"
+        },
+        {
+          "n": 35,
+          "name": "sunroom-wide"
+        }
+      ]
+    }
+  ]
+}

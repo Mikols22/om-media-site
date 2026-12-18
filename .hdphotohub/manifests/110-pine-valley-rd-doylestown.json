@@ -1,0 +1,70 @@
+{
+  "slug": "110-pine-valley-rd-doylestown",
+  "b2Prefix": "Galleries/projects/110-pine-valley-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-09-22",
+      "source": {
+        "system": "crm",
+        "projectId": "cmu7c6eos0001jt04f7t65984",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmu7c6eos0001jt04f7t65984.json"
+      },
+      "select": [
+        {
+          "n": 41,
+          "name": "twilight-house"
+        },
+        {
+          "n": 42,
+          "name": "twilight-pool"
+        },
+        {
+          "n": 28,
+          "name": "front-brick"
+        },
+        {
+          "n": 8,
+          "name": "pool-hydrangeas"
+        },
+        {
+          "n": 2,
+          "name": "aerial-tennis-court"
+        },
+        {
+          "n": 4,
+          "name": "aerial-property"
+        },
+        {
+          "n": 11,
+          "name": "pool-summer"
+        },
+        {
+          "n": 23,
+          "name": "lawn-oak"
+        },
+        {
+          "n": 24,
+          "name": "lawn-wide"
+        },
+        {
+          "n": 30,
+          "name": "paver-medallion"
+        },
+        {
+          "n": 35,
+          "name": "bluestone-terrace"
+        },
+        {
+          "n": 37,
+          "name": "pool-through-planting"
+        },
+        {
+          "n": 39,
+          "name": "pool-from-lawn"
+        }
+      ]
+    }
+  ]
+}

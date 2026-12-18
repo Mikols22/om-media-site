@@ -1,0 +1,74 @@
+{
+  "slug": "123-court-st-newtown",
+  "b2Prefix": "Galleries/projects/123-court-st-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-11-12",
+      "source": {
+        "system": "crm",
+        "projectId": "cmw9xvm3u0001lb08n7yms1o2",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmw9xvm3u0001lb08n7yms1o2.json"
+      },
+      "select": [
+        {
+          "n": 3,
+          "name": "stone-archway"
+        },
+        {
+          "n": 4,
+          "name": "living-room-fireplace"
+        },
+        {
+          "n": 6,
+          "name": "stone-pier"
+        },
+        {
+          "n": 8,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 10,
+          "name": "kitchen-stone-wall"
+        },
+        {
+          "n": 15,
+          "name": "kitchen-wide"
+        },
+        {
+          "n": 23,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 29,
+          "name": "stair-hall"
+        },
+        {
+          "n": 36,
+          "name": "pavilion-from-house"
+        },
+        {
+          "n": 40,
+          "name": "pavilion-fire-table"
+        },
+        {
+          "n": 41,
+          "name": "water-feature"
+        },
+        {
+          "n": 45,
+          "name": "pavilion-trusses"
+        },
+        {
+          "n": 48,
+          "name": "front-elevation"
+        },
+        {
+          "n": 49,
+          "name": "1774-plaque"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "doylestown-country-club",
+  "b2Prefix": "Galleries/projects/doylestown-country-club",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2562433
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "aerial-clubhouse"
+        },
+        {
+          "n": 2,
+          "name": "course-autumn"
+        },
+        {
+          "n": 3,
+          "name": "clubhouse-entrance"
+        },
+        {
+          "n": 7,
+          "name": "the-bar"
+        },
+        {
+          "n": 27,
+          "name": "dining-to-the-course"
+        },
+        {
+          "n": 43,
+          "name": "vaulted-lounge"
+        },
+        {
+          "n": 5,
+          "name": "lounge-fireplace"
+        },
+        {
+          "n": 47,
+          "name": "covered-terrace"
+        },
+        {
+          "n": 85,
+          "name": "chairs-on-the-lawn"
+        },
+        {
+          "n": 54,
+          "name": "pro-shop"
+        },
+        {
+          "n": 66,
+          "name": "the-simulator"
+        },
+        {
+          "n": 70,
+          "name": "a-round-indoors"
+        },
+        {
+          "n": 10,
+          "name": "at-the-bar"
+        },
+        {
+          "n": 36,
+          "name": "dinner"
+        }
+      ]
+    }
+  ]
+}

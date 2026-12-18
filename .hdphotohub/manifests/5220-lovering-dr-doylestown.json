@@ -1,0 +1,70 @@
+{
+  "slug": "5220-lovering-dr-doylestown",
+  "b2Prefix": "Galleries/projects/5220-lovering-dr-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-10-26",
+      "source": {
+        "system": "crm",
+        "projectId": "cmvjrwnd7000dl908jxje17av",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmvjrwnd7000dl908jxje17av.json"
+      },
+      "select": [
+        {
+          "n": 35,
+          "name": "front-elevation"
+        },
+        {
+          "n": 1,
+          "name": "entry-stair"
+        },
+        {
+          "n": 3,
+          "name": "living-room"
+        },
+        {
+          "n": 5,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 7,
+          "name": "kitchen-range"
+        },
+        {
+          "n": 9,
+          "name": "breakfast-deck-doors"
+        },
+        {
+          "n": 10,
+          "name": "family-stone-fireplace"
+        },
+        {
+          "n": 24,
+          "name": "split-stair"
+        },
+        {
+          "n": 15,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 16,
+          "name": "primary-bath"
+        },
+        {
+          "n": 32,
+          "name": "lower-kitchen"
+        },
+        {
+          "n": 34,
+          "name": "lower-living"
+        },
+        {
+          "n": 38,
+          "name": "deck"
+        }
+      ]
+    }
+  ]
+}

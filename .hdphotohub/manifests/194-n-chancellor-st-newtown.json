@@ -1,0 +1,58 @@
+{
+  "slug": "194-n-chancellor-st-newtown",
+  "b2Prefix": "Galleries/projects/194-n-chancellor-st-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-04-17",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnxdxpmt0002l50414ob68o4",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnxdxpmt0002l50414ob68o4.json"
+      },
+      "select": [
+        {
+          "n": 10,
+          "name": "front-porch"
+        },
+        {
+          "n": 37,
+          "name": "screened-porch"
+        },
+        {
+          "n": 29,
+          "name": "kitchen-checkerboard"
+        },
+        {
+          "n": 26,
+          "name": "dining-room"
+        },
+        {
+          "n": 59,
+          "name": "primary-brick"
+        },
+        {
+          "n": 62,
+          "name": "primary-bath"
+        },
+        {
+          "n": 46,
+          "name": "wine-cellar"
+        },
+        {
+          "n": 72,
+          "name": "oak-stair"
+        },
+        {
+          "n": 18,
+          "name": "carriage-house"
+        },
+        {
+          "n": 9,
+          "name": "aerial-newtown"
+        }
+      ]
+    }
+  ]
+}

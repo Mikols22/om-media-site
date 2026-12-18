@@ -1,0 +1,90 @@
+{
+  "slug": "42-harbourton-woodsville-rd-pennington",
+  "b2Prefix": "Galleries/projects/42-harbourton-woodsville-rd-pennington",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-08-14",
+      "source": {
+        "system": "crm",
+        "projectId": "cmsndoqvd0001if04zwni0iy3",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmsndoqvd0001if04zwni0iy3.json"
+      },
+      "select": [
+        {
+          "n": 5,
+          "name": "rear-lawn"
+        },
+        {
+          "n": 9,
+          "name": "front-chimney"
+        },
+        {
+          "n": 10,
+          "name": "dining-room"
+        },
+        {
+          "n": 11,
+          "name": "dining-to-sunroom"
+        },
+        {
+          "n": 13,
+          "name": "family-stone-fireplace"
+        },
+        {
+          "n": 15,
+          "name": "living-window-wall"
+        },
+        {
+          "n": 16,
+          "name": "living-brick-fireplace"
+        },
+        {
+          "n": 17,
+          "name": "kitchen-teal-island"
+        },
+        {
+          "n": 19,
+          "name": "kitchen-brick"
+        },
+        {
+          "n": 23,
+          "name": "home-gym"
+        },
+        {
+          "n": 24,
+          "name": "bath-skylight"
+        },
+        {
+          "n": 27,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 29,
+          "name": "nursery"
+        },
+        {
+          "n": 32,
+          "name": "bedroom-office"
+        },
+        {
+          "n": 34,
+          "name": "attic-playroom"
+        },
+        {
+          "n": 36,
+          "name": "drive-garages"
+        },
+        {
+          "n": 42,
+          "name": "house-from-lawn"
+        },
+        {
+          "n": 43,
+          "name": "fire-pit"
+        }
+      ]
+    }
+  ]
+}

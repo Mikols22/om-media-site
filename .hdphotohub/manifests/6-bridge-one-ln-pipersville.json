@@ -1,0 +1,58 @@
+{
+  "slug": "6-bridge-one-ln-pipersville",
+  "b2Prefix": "Galleries/projects/6-bridge-one-ln-pipersville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-04-21",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnynm0480001jy04nacikvb3",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnynm0480001jy04nacikvb3.json"
+      },
+      "select": [
+        {
+          "n": 12,
+          "name": "aerial-river"
+        },
+        {
+          "n": 5,
+          "name": "house-from-lawn"
+        },
+        {
+          "n": 28,
+          "name": "living-beams"
+        },
+        {
+          "n": 30,
+          "name": "living-yellow-chairs"
+        },
+        {
+          "n": 22,
+          "name": "gallery-room"
+        },
+        {
+          "n": 98,
+          "name": "pool-conservatory"
+        },
+        {
+          "n": 52,
+          "name": "sun-room"
+        },
+        {
+          "n": 45,
+          "name": "deck"
+        },
+        {
+          "n": 107,
+          "name": "outdoor-pool"
+        },
+        {
+          "n": 34,
+          "name": "sauna"
+        }
+      ]
+    }
+  ]
+}

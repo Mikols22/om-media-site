@@ -1,0 +1,58 @@
+{
+  "slug": "new-build-washington-crossing",
+  "b2Prefix": "Galleries/projects/new-build-washington-crossing",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-07-14",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbtgfa00uz3mnp5p83q4yz",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbtgfa00uz3mnp5p83q4yz.json"
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "framed-shell"
+        },
+        {
+          "n": 26,
+          "name": "aerial-mid-build"
+        },
+        {
+          "n": 30,
+          "name": "aerial-roof"
+        },
+        {
+          "n": 50,
+          "name": "finished-house"
+        },
+        {
+          "n": 55,
+          "name": "pool"
+        },
+        {
+          "n": 57,
+          "name": "living-stone-fireplace"
+        },
+        {
+          "n": 86,
+          "name": "kitchen"
+        },
+        {
+          "n": 94,
+          "name": "outdoor-fireplace"
+        },
+        {
+          "n": 97,
+          "name": "aerial-pool-finished"
+        },
+        {
+          "n": 148,
+          "name": "elevation-finished"
+        }
+      ]
+    }
+  ]
+}

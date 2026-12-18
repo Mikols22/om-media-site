@@ -1,0 +1,58 @@
+{
+  "slug": "oak-kitchen-chadds-ford",
+  "b2Prefix": "Galleries/projects/oak-kitchen-chadds-ford",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-01-19",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbtf6m00sr3mnpu9omipu2",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbtf6m00sr3mnpu9omipu2.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "kitchen-lanterns"
+        },
+        {
+          "n": 7,
+          "name": "kitchen-stools"
+        },
+        {
+          "n": 8,
+          "name": "plaster-hood"
+        },
+        {
+          "n": 5,
+          "name": "range-soapstone"
+        },
+        {
+          "n": 12,
+          "name": "copper-sink"
+        },
+        {
+          "n": 15,
+          "name": "pot-filler"
+        },
+        {
+          "n": 13,
+          "name": "brass-pull-oak"
+        },
+        {
+          "n": 18,
+          "name": "sink-run"
+        },
+        {
+          "n": 28,
+          "name": "kitchen-from-dining"
+        },
+        {
+          "n": 19,
+          "name": "light-on-soapstone"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "7-keats-rd-yardley",
+  "b2Prefix": "Galleries/projects/7-keats-rd-yardley",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-07-27",
+      "source": {
+        "system": "crm",
+        "projectId": "cmrw4m5170001jt04e6ygxcnv",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmrw4m5170001jt04e6ygxcnv.json"
+      },
+      "select": [
+        {
+          "n": 4,
+          "name": "moonrise"
+        },
+        {
+          "n": 68,
+          "name": "twilight-house"
+        },
+        {
+          "n": 62,
+          "name": "pool-dusk"
+        },
+        {
+          "n": 14,
+          "name": "pool-day"
+        },
+        {
+          "n": 35,
+          "name": "black-kitchen"
+        },
+        {
+          "n": 37,
+          "name": "breakfast-teal"
+        },
+        {
+          "n": 39,
+          "name": "family-stone-fireplace"
+        },
+        {
+          "n": 44,
+          "name": "games-room"
+        },
+        {
+          "n": 57,
+          "name": "primary-bath"
+        },
+        {
+          "n": 65,
+          "name": "spa-dusk"
+        }
+      ]
+    }
+  ]
+}

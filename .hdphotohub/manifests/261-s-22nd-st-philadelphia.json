@@ -1,0 +1,58 @@
+{
+  "slug": "261-s-22nd-st-philadelphia",
+  "b2Prefix": "Galleries/projects/261-s-22nd-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-11-14",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbun8r02q03mnpz6dnv3ly",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbun8r02q03mnpz6dnv3ly.json"
+      },
+      "select": [
+        {
+          "n": 3,
+          "name": "townhouse-street"
+        },
+        {
+          "n": 5,
+          "name": "courtyard"
+        },
+        {
+          "n": 6,
+          "name": "green-tile-wall"
+        },
+        {
+          "n": 34,
+          "name": "library-ladder"
+        },
+        {
+          "n": 20,
+          "name": "kitchen-walnut"
+        },
+        {
+          "n": 26,
+          "name": "kitchen-mosaic"
+        },
+        {
+          "n": 43,
+          "name": "living-built-ins"
+        },
+        {
+          "n": 39,
+          "name": "white-stair"
+        },
+        {
+          "n": 51,
+          "name": "bedroom-city"
+        },
+        {
+          "n": 59,
+          "name": "skyline-terrace"
+        }
+      ]
+    }
+  ]
+}

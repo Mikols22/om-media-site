@@ -1,0 +1,57 @@
+{
+  "slug": "329-sherwood-dr-yardley",
+  "b2Prefix": "Galleries/projects/329-sherwood-dr-yardley",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-02-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2822203
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front-elevation"
+        },
+        {
+          "n": 5,
+          "name": "front-door"
+        },
+        {
+          "n": 20,
+          "name": "kitchen"
+        },
+        {
+          "n": 25,
+          "name": "family-room"
+        },
+        {
+          "n": 11,
+          "name": "dining"
+        },
+        {
+          "n": 34,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 38,
+          "name": "primary-bath"
+        },
+        {
+          "n": 43,
+          "name": "patio"
+        },
+        {
+          "n": 42,
+          "name": "fire-pit"
+        },
+        {
+          "n": 48,
+          "name": "rear-elevation"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "182-s-main-st-new-hope",
+  "b2Prefix": "Galleries/projects/182-s-main-st-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-06-22",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbtfqr00tq3mnp2g01xbva",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbtfqr00tq3mnp2g01xbva.json"
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "house-from-river"
+        },
+        {
+          "n": 11,
+          "name": "aerial"
+        },
+        {
+          "n": 18,
+          "name": "living-river"
+        },
+        {
+          "n": 19,
+          "name": "kitchen-stone-island"
+        },
+        {
+          "n": 22,
+          "name": "dining-glass"
+        },
+        {
+          "n": 17,
+          "name": "bar"
+        },
+        {
+          "n": 28,
+          "name": "terrace-dining"
+        },
+        {
+          "n": 45,
+          "name": "outdoor-fireplace"
+        },
+        {
+          "n": 41,
+          "name": "primary-river"
+        },
+        {
+          "n": 55,
+          "name": "stone-and-glass"
+        }
+      ]
+    }
+  ]
+}

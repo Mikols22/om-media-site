@@ -1,0 +1,82 @@
+{
+  "slug": "10-berkshire-way-milford",
+  "b2Prefix": "Galleries/projects/10-berkshire-way-milford",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-09-29",
+      "source": {
+        "system": "crm",
+        "projectId": "cmubmyodk0001le04sabb6sgg",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmubmyodk0001le04sabb6sgg.json"
+      },
+      "select": [
+        {
+          "n": 10,
+          "name": "front-lawn"
+        },
+        {
+          "n": 11,
+          "name": "entry-stair"
+        },
+        {
+          "n": 13,
+          "name": "sitting-bay"
+        },
+        {
+          "n": 15,
+          "name": "family-brick-fireplace"
+        },
+        {
+          "n": 17,
+          "name": "family-second"
+        },
+        {
+          "n": 18,
+          "name": "breakfast-area"
+        },
+        {
+          "n": 20,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 22,
+          "name": "kitchen-second"
+        },
+        {
+          "n": 26,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 32,
+          "name": "primary-bath"
+        },
+        {
+          "n": 34,
+          "name": "bath-tub"
+        },
+        {
+          "n": 37,
+          "name": "bedroom-guest"
+        },
+        {
+          "n": 40,
+          "name": "stair-from-above"
+        },
+        {
+          "n": 48,
+          "name": "rear-elevation"
+        },
+        {
+          "n": 50,
+          "name": "equipment-barn"
+        },
+        {
+          "n": 52,
+          "name": "covered-porch"
+        }
+      ]
+    }
+  ]
+}

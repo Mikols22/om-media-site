@@ -1,0 +1,58 @@
+{
+  "slug": "3870-york-rd-furlong",
+  "b2Prefix": "Galleries/projects/3870-york-rd-furlong",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-06-04",
+      "source": {
+        "system": "crm",
+        "projectId": "cmpqvn80w0001l104e1fvzvds",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmpqvn80w0001l104e1fvzvds.json"
+      },
+      "select": [
+        {
+          "n": 37,
+          "name": "house-from-garden"
+        },
+        {
+          "n": 43,
+          "name": "house-from-drive"
+        },
+        {
+          "n": 5,
+          "name": "living-stone-fireplace"
+        },
+        {
+          "n": 1,
+          "name": "white-kitchen"
+        },
+        {
+          "n": 29,
+          "name": "attic-frame"
+        },
+        {
+          "n": 34,
+          "name": "porch-rockers"
+        },
+        {
+          "n": 44,
+          "name": "outdoor-kitchen"
+        },
+        {
+          "n": 42,
+          "name": "mosaic-paver"
+        },
+        {
+          "n": 22,
+          "name": "freestanding-tub"
+        },
+        {
+          "n": 48,
+          "name": "furlong-sign"
+        }
+      ]
+    }
+  ]
+}

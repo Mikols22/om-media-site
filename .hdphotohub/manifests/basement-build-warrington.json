@@ -1,0 +1,58 @@
+{
+  "slug": "basement-build-warrington",
+  "b2Prefix": "Galleries/projects/basement-build-warrington",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-08-25",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbtgwf00vt3mnpy0raj179",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbtgwf00vt3mnpy0raj179.json"
+      },
+      "select": [
+        {
+          "n": 9,
+          "name": "music-room"
+        },
+        {
+          "n": 11,
+          "name": "slat-wall-guitars"
+        },
+        {
+          "n": 8,
+          "name": "music-room-wide"
+        },
+        {
+          "n": 13,
+          "name": "media-wall"
+        },
+        {
+          "n": 17,
+          "name": "bar-marble"
+        },
+        {
+          "n": 18,
+          "name": "bar-sink"
+        },
+        {
+          "n": 14,
+          "name": "gym"
+        },
+        {
+          "n": 19,
+          "name": "breakfast-bar"
+        },
+        {
+          "n": 3,
+          "name": "builder-guitar"
+        },
+        {
+          "n": 24,
+          "name": "panelled-corner"
+        }
+      ]
+    }
+  ]
+}

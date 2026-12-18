@@ -1,0 +1,82 @@
+{
+  "slug": "104-addis-dr-southampton",
+  "b2Prefix": "Galleries/projects/104-addis-dr-southampton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-09-18",
+      "source": {
+        "system": "crm",
+        "projectId": "cmu5s2krb0001jm04p8sas5a6",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmu5s2krb0001jm04p8sas5a6.json"
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "front-elevation"
+        },
+        {
+          "n": 9,
+          "name": "aerial-overhead"
+        },
+        {
+          "n": 12,
+          "name": "curved-stair"
+        },
+        {
+          "n": 15,
+          "name": "dining-room"
+        },
+        {
+          "n": 17,
+          "name": "living-room"
+        },
+        {
+          "n": 18,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 20,
+          "name": "kitchen-cooktop"
+        },
+        {
+          "n": 22,
+          "name": "breakfast-shutters"
+        },
+        {
+          "n": 24,
+          "name": "family-two-storey"
+        },
+        {
+          "n": 26,
+          "name": "family-from-stair"
+        },
+        {
+          "n": 29,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 33,
+          "name": "primary-bath"
+        },
+        {
+          "n": 37,
+          "name": "bedroom-striped"
+        },
+        {
+          "n": 46,
+          "name": "front-wide"
+        },
+        {
+          "n": 49,
+          "name": "patio-fire-pit"
+        },
+        {
+          "n": 56,
+          "name": "side-elevation"
+        }
+      ]
+    }
+  ]
+}

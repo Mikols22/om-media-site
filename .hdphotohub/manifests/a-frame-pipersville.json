@@ -1,0 +1,58 @@
+{
+  "slug": "a-frame-pipersville",
+  "b2Prefix": "Galleries/projects/a-frame-pipersville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-01-24",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbv8bw03q93mnprrlsg9mc",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbv8bw03q93mnprrlsg9mc.json"
+      },
+      "select": [
+        {
+          "n": 20,
+          "name": "kitchen-gable-wide"
+        },
+        {
+          "n": 6,
+          "name": "living-green-sofa"
+        },
+        {
+          "n": 8,
+          "name": "seating-gable"
+        },
+        {
+          "n": 4,
+          "name": "island-stools"
+        },
+        {
+          "n": 23,
+          "name": "kitchen-range"
+        },
+        {
+          "n": 5,
+          "name": "kitchen-wide"
+        },
+        {
+          "n": 15,
+          "name": "living-timber"
+        },
+        {
+          "n": 34,
+          "name": "frame-joinery"
+        },
+        {
+          "n": 17,
+          "name": "lights-rafters"
+        },
+        {
+          "n": 29,
+          "name": "second-living"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "6230-saw-mill-rd-new-hope",
+  "b2Prefix": "Galleries/projects/6230-saw-mill-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-06-02",
+      "source": {
+        "system": "crm",
+        "projectId": "cmprcryi00001l80443kl1r9o",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmprcryi00001l80443kl1r9o.json"
+      },
+      "select": [
+        {
+          "n": 5,
+          "name": "farmhouse"
+        },
+        {
+          "n": 14,
+          "name": "aerial-pool"
+        },
+        {
+          "n": 38,
+          "name": "navy-kitchen"
+        },
+        {
+          "n": 29,
+          "name": "great-room"
+        },
+        {
+          "n": 35,
+          "name": "green-bookcases"
+        },
+        {
+          "n": 43,
+          "name": "blue-bedroom"
+        },
+        {
+          "n": 54,
+          "name": "climbing-wall"
+        },
+        {
+          "n": 75,
+          "name": "potager"
+        },
+        {
+          "n": 76,
+          "name": "greenhouse"
+        },
+        {
+          "n": 82,
+          "name": "pool-loungers"
+        },
+        {
+          "n": 1,
+          "name": "floor-plan-1"
+        },
+        {
+          "n": 2,
+          "name": "floor-plan-2"
+        },
+        {
+          "n": 3,
+          "name": "floor-plan-3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "bath-and-kitchen-allentown",
+  "b2Prefix": "Galleries/projects/bath-and-kitchen-allentown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-01-14",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbtfic00tb3mnp362ty9ku",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbtfic00tb3mnp362ty9ku.json"
+      },
+      "select": [
+        {
+          "n": 8,
+          "name": "bath-finished"
+        },
+        {
+          "n": 5,
+          "name": "tub-and-shower"
+        },
+        {
+          "n": 6,
+          "name": "double-vanity"
+        },
+        {
+          "n": 9,
+          "name": "marble-shower"
+        },
+        {
+          "n": 14,
+          "name": "kitchen-hood"
+        },
+        {
+          "n": 15,
+          "name": "kitchen-range-wall"
+        },
+        {
+          "n": 19,
+          "name": "stripped-room"
+        },
+        {
+          "n": 22,
+          "name": "crew-working"
+        },
+        {
+          "n": 29,
+          "name": "cutting-in-snow"
+        },
+        {
+          "n": 27,
+          "name": "before-room"
+        }
+      ]
+    }
+  ]
+}

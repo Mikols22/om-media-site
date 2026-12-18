@@ -1,0 +1,58 @@
+{
+  "slug": "modern-house-doylestown-architecture",
+  "b2Prefix": "Galleries/projects/modern-house-doylestown-architecture",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-10-09",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbup0502sz3mnp3kql7z6u",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbup0502sz3mnp3kql7z6u.json"
+      },
+      "select": [
+        {
+          "n": 36,
+          "name": "twilight-moon"
+        },
+        {
+          "n": 2,
+          "name": "twilight-front"
+        },
+        {
+          "n": 33,
+          "name": "infinity-pool"
+        },
+        {
+          "n": 34,
+          "name": "house-from-field"
+        },
+        {
+          "n": 8,
+          "name": "kitchen-marble"
+        },
+        {
+          "n": 14,
+          "name": "living-window-wall"
+        },
+        {
+          "n": 21,
+          "name": "floating-stair"
+        },
+        {
+          "n": 26,
+          "name": "sculptural-tub"
+        },
+        {
+          "n": 22,
+          "name": "joinery-detail"
+        },
+        {
+          "n": 16,
+          "name": "light-fitting"
+        }
+      ]
+    }
+  ]
+}

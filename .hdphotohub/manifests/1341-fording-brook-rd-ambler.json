@@ -1,0 +1,57 @@
+{
+  "slug": "1341-fording-brook-rd-ambler",
+  "b2Prefix": "Galleries/projects/1341-fording-brook-rd-ambler",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-03-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2860764
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front-elevation"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 22,
+          "name": "family-room"
+        },
+        {
+          "n": 7,
+          "name": "living-room"
+        },
+        {
+          "n": 19,
+          "name": "dining"
+        },
+        {
+          "n": 9,
+          "name": "billiards"
+        },
+        {
+          "n": 27,
+          "name": "theatre"
+        },
+        {
+          "n": 28,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 46,
+          "name": "covered-patio"
+        },
+        {
+          "n": 56,
+          "name": "pool"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "1121-deer-run-rd-ottsville",
+  "b2Prefix": "Galleries/projects/1121-deer-run-rd-ottsville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-09-02",
+      "source": {
+        "system": "crm",
+        "projectId": "cmt2zwzxt0001jl04thxwxke9",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmt2zwzxt0001jl04thxwxke9.json"
+      },
+      "select": [
+        {
+          "n": 24,
+          "name": "front-red-roof"
+        },
+        {
+          "n": 1,
+          "name": "entry"
+        },
+        {
+          "n": 4,
+          "name": "stair"
+        },
+        {
+          "n": 6,
+          "name": "kitchen-white"
+        },
+        {
+          "n": 8,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 9,
+          "name": "living-room-empty"
+        },
+        {
+          "n": 12,
+          "name": "room-empty-doors"
+        },
+        {
+          "n": 13,
+          "name": "bath-marble"
+        },
+        {
+          "n": 15,
+          "name": "room-empty-wide"
+        },
+        {
+          "n": 17,
+          "name": "porch-upper"
+        },
+        {
+          "n": 22,
+          "name": "exterior-porch"
+        },
+        {
+          "n": 27,
+          "name": "exterior-stone-gable"
+        }
+      ]
+    }
+  ]
+}

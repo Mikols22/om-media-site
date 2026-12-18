@@ -1,0 +1,66 @@
+{
+  "slug": "909-new-brunswick-ave-phillipsburg",
+  "b2Prefix": "Galleries/projects/909-new-brunswick-ave-phillipsburg",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-11-02",
+      "source": {
+        "system": "crm",
+        "projectId": "cmvs49bcr0003jp082ns9651m",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmvs49bcr0003jp082ns9651m.json"
+      },
+      "select": [
+        {
+          "n": 38,
+          "name": "front-elevation"
+        },
+        {
+          "n": 46,
+          "name": "stone-outbuilding"
+        },
+        {
+          "n": 35,
+          "name": "red-stair-hall"
+        },
+        {
+          "n": 7,
+          "name": "dining-room"
+        },
+        {
+          "n": 9,
+          "name": "living-room-blue"
+        },
+        {
+          "n": 2,
+          "name": "kitchen"
+        },
+        {
+          "n": 6,
+          "name": "sunroom"
+        },
+        {
+          "n": 11,
+          "name": "fireplace-mantel"
+        },
+        {
+          "n": 15,
+          "name": "bedroom"
+        },
+        {
+          "n": 20,
+          "name": "office-wallpaper"
+        },
+        {
+          "n": 33,
+          "name": "pine-back-stair"
+        },
+        {
+          "n": 51,
+          "name": "grounds"
+        }
+      ]
+    }
+  ]
+}

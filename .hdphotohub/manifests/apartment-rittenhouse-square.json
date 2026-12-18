@@ -1,0 +1,58 @@
+{
+  "slug": "apartment-rittenhouse-square",
+  "b2Prefix": "Galleries/projects/apartment-rittenhouse-square",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-06-14",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbw5kw04vs3mnpd589eb1z",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbw5kw04vs3mnpd589eb1z.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "living-through-screen"
+        },
+        {
+          "n": 17,
+          "name": "living-blue-velvet"
+        },
+        {
+          "n": 22,
+          "name": "kitchen-walnut"
+        },
+        {
+          "n": 19,
+          "name": "kitchen-dining"
+        },
+        {
+          "n": 2,
+          "name": "bar-joinery"
+        },
+        {
+          "n": 5,
+          "name": "dressing-room"
+        },
+        {
+          "n": 6,
+          "name": "bath-backlit"
+        },
+        {
+          "n": 10,
+          "name": "study-guitars"
+        },
+        {
+          "n": 20,
+          "name": "screen-raking-light"
+        },
+        {
+          "n": 14,
+          "name": "keypad"
+        }
+      ]
+    }
+  ]
+}

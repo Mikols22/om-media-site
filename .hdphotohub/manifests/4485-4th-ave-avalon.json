@@ -1,0 +1,58 @@
+{
+  "slug": "4485-4th-ave-avalon",
+  "b2Prefix": "Galleries/projects/4485-4th-ave-avalon",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-05-28",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbuy8m039f3mnpz2265c41",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbuy8m039f3mnpz2265c41.json"
+      },
+      "select": [
+        {
+          "n": 7,
+          "name": "twilight-front"
+        },
+        {
+          "n": 11,
+          "name": "twilight-pool"
+        },
+        {
+          "n": 9,
+          "name": "aerial-overhead"
+        },
+        {
+          "n": 10,
+          "name": "aerial-dusk"
+        },
+        {
+          "n": 2,
+          "name": "pool-dining"
+        },
+        {
+          "n": 19,
+          "name": "pool-upper-deck"
+        },
+        {
+          "n": 5,
+          "name": "living-vaulted"
+        },
+        {
+          "n": 16,
+          "name": "courtyard"
+        },
+        {
+          "n": 15,
+          "name": "blue-doors"
+        },
+        {
+          "n": 23,
+          "name": "pool-spa"
+        }
+      ]
+    }
+  ]
+}

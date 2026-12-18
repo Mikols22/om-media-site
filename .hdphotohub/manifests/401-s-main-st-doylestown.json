@@ -1,0 +1,58 @@
+{
+  "slug": "401-s-main-st-doylestown",
+  "b2Prefix": "Galleries/projects/401-s-main-st-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-10-22",
+      "source": {
+        "system": "crm",
+        "projectId": "cmvjppjtv0001jp077oto20k1",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmvjppjtv0001jp077oto20k1.json"
+      },
+      "select": [
+        {
+          "n": 4,
+          "name": "aerial-site"
+        },
+        {
+          "n": 6,
+          "name": "annotated-borough"
+        },
+        {
+          "n": 11,
+          "name": "annotated-route-202"
+        },
+        {
+          "n": 14,
+          "name": "aerial-parking"
+        },
+        {
+          "n": 15,
+          "name": "aerial-lawn"
+        },
+        {
+          "n": 16,
+          "name": "frontage"
+        },
+        {
+          "n": 18,
+          "name": "entrance"
+        },
+        {
+          "n": 19,
+          "name": "side-elevation"
+        },
+        {
+          "n": 20,
+          "name": "overhead"
+        },
+        {
+          "n": 3,
+          "name": "approach"
+        }
+      ]
+    }
+  ]
+}

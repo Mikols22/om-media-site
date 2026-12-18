@@ -1,0 +1,57 @@
+{
+  "slug": "11-briardale-ct-plainsboro",
+  "b2Prefix": "Galleries/projects/11-briardale-ct-plainsboro",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-03-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2868858
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front-elevation"
+        },
+        {
+          "n": 6,
+          "name": "aerial"
+        },
+        {
+          "n": 17,
+          "name": "kitchen"
+        },
+        {
+          "n": 19,
+          "name": "family-room"
+        },
+        {
+          "n": 28,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 32,
+          "name": "primary-bath"
+        },
+        {
+          "n": 41,
+          "name": "theatre"
+        },
+        {
+          "n": 39,
+          "name": "bar"
+        },
+        {
+          "n": 47,
+          "name": "patio"
+        },
+        {
+          "n": 44,
+          "name": "rear-elevation"
+        }
+      ]
+    }
+  ]
+}

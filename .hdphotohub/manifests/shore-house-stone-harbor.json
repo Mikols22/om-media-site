@@ -1,0 +1,74 @@
+{
+  "slug": "shore-house-stone-harbor",
+  "b2Prefix": "Galleries/projects/shore-house-stone-harbor",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-09-17",
+      "source": {
+        "system": "crm",
+        "projectId": "cmubgjrrq0005gm0arvec7jq6",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmubgjrrq0005gm0arvec7jq6.json"
+      },
+      "select": [
+        {
+          "n": 5,
+          "name": "house-sunset"
+        },
+        {
+          "n": 74,
+          "name": "house-from-water"
+        },
+        {
+          "n": 67,
+          "name": "pool-bay"
+        },
+        {
+          "n": 21,
+          "name": "plaster-hood"
+        },
+        {
+          "n": 19,
+          "name": "walnut-kitchen"
+        },
+        {
+          "n": 57,
+          "name": "navy-dining"
+        },
+        {
+          "n": 51,
+          "name": "arched-cabinet"
+        },
+        {
+          "n": 44,
+          "name": "walnut-panel"
+        },
+        {
+          "n": 59,
+          "name": "powder-room"
+        },
+        {
+          "n": 92,
+          "name": "bunk-room"
+        },
+        {
+          "n": 77,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 100,
+          "name": "moroccan-tile"
+        },
+        {
+          "n": 73,
+          "name": "roof-deck"
+        },
+        {
+          "n": 31,
+          "name": "brass-sconce"
+        }
+      ]
+    }
+  ]
+}

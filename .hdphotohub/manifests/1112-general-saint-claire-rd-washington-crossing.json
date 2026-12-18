@@ -1,0 +1,57 @@
+{
+  "slug": "1112-general-saint-claire-rd-washington-crossing",
+  "b2Prefix": "Galleries/projects/1112-general-saint-claire-rd-washington-crossing",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-02-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2817574
+      },
+      "select": [
+        {
+          "n": 7,
+          "name": "front-elevation"
+        },
+        {
+          "n": 3,
+          "name": "side-elevation"
+        },
+        {
+          "n": 17,
+          "name": "living-room"
+        },
+        {
+          "n": 15,
+          "name": "library"
+        },
+        {
+          "n": 20,
+          "name": "kitchen"
+        },
+        {
+          "n": 22,
+          "name": "dining"
+        },
+        {
+          "n": 31,
+          "name": "fireplace-room"
+        },
+        {
+          "n": 42,
+          "name": "bedroom"
+        },
+        {
+          "n": 32,
+          "name": "deck"
+        },
+        {
+          "n": 4,
+          "name": "aerial-canal"
+        }
+      ]
+    }
+  ]
+}

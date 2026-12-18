@@ -1,0 +1,58 @@
+{
+  "slug": "14-longmeadow-dr-newtown",
+  "b2Prefix": "Galleries/projects/14-longmeadow-dr-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-07-07",
+      "source": {
+        "system": "crm",
+        "projectId": "cmr3h8gg30001l404fk239cah",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmr3h8gg30001l404fk239cah.json"
+      },
+      "select": [
+        {
+          "n": 4,
+          "name": "aerial"
+        },
+        {
+          "n": 78,
+          "name": "front-elevation"
+        },
+        {
+          "n": 12,
+          "name": "pond"
+        },
+        {
+          "n": 46,
+          "name": "kitchen-twin-islands"
+        },
+        {
+          "n": 41,
+          "name": "great-room"
+        },
+        {
+          "n": 34,
+          "name": "gym"
+        },
+        {
+          "n": 62,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 22,
+          "name": "bar"
+        },
+        {
+          "n": 84,
+          "name": "pergola-terrace"
+        },
+        {
+          "n": 76,
+          "name": "garden-walk"
+        }
+      ]
+    }
+  ]
+}

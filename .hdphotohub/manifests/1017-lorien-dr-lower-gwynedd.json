@@ -1,0 +1,57 @@
+{
+  "slug": "1017-lorien-dr-lower-gwynedd",
+  "b2Prefix": "Galleries/projects/1017-lorien-dr-lower-gwynedd",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 3092019
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "front-elevation"
+        },
+        {
+          "n": 12,
+          "name": "aerial-pool"
+        },
+        {
+          "n": 18,
+          "name": "entry"
+        },
+        {
+          "n": 20,
+          "name": "living-room"
+        },
+        {
+          "n": 21,
+          "name": "dining-room"
+        },
+        {
+          "n": 23,
+          "name": "kitchen"
+        },
+        {
+          "n": 27,
+          "name": "library"
+        },
+        {
+          "n": 29,
+          "name": "family-room"
+        },
+        {
+          "n": 30,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 53,
+          "name": "pool"
+        }
+      ]
+    }
+  ]
+}

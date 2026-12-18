@@ -1,0 +1,70 @@
+{
+  "slug": "113-watercrest-dr-doylestown",
+  "b2Prefix": "Galleries/projects/113-watercrest-dr-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-20",
+      "source": {
+        "system": "crm",
+        "projectId": "cmp5rzd700001ky04qkx5aifj",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmp5rzd700001ky04qkx5aifj.json"
+      },
+      "select": [
+        {
+          "n": 17,
+          "name": "house-under-trees"
+        },
+        {
+          "n": 7,
+          "name": "aerial"
+        },
+        {
+          "n": 71,
+          "name": "aerial-boundary"
+        },
+        {
+          "n": 22,
+          "name": "tennis-court"
+        },
+        {
+          "n": 51,
+          "name": "sunroom"
+        },
+        {
+          "n": 47,
+          "name": "kitchen"
+        },
+        {
+          "n": 43,
+          "name": "family-brick-fireplace"
+        },
+        {
+          "n": 34,
+          "name": "living-bay"
+        },
+        {
+          "n": 58,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 28,
+          "name": "deck"
+        },
+        {
+          "n": 1,
+          "name": "floor-plan-1"
+        },
+        {
+          "n": 2,
+          "name": "floor-plan-2"
+        },
+        {
+          "n": 3,
+          "name": "floor-plan-3"
+        }
+      ]
+    }
+  ]
+}

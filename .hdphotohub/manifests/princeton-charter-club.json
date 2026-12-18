@@ -1,0 +1,57 @@
+{
+  "slug": "princeton-charter-club",
+  "b2Prefix": "Galleries/projects/princeton-charter-club",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-04-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2973481
+      },
+      "select": [
+        {
+          "n": 4,
+          "name": "facade"
+        },
+        {
+          "n": 19,
+          "name": "terrace"
+        },
+        {
+          "n": 38,
+          "name": "aerial"
+        },
+        {
+          "n": 2,
+          "name": "stair-hall"
+        },
+        {
+          "n": 23,
+          "name": "balcony"
+        },
+        {
+          "n": 11,
+          "name": "glass-dining"
+        },
+        {
+          "n": 3,
+          "name": "dining-room"
+        },
+        {
+          "n": 15,
+          "name": "billiards"
+        },
+        {
+          "n": 29,
+          "name": "covered-porch"
+        },
+        {
+          "n": 43,
+          "name": "dedication"
+        }
+      ]
+    }
+  ]
+}

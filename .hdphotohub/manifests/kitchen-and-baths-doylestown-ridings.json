@@ -1,0 +1,58 @@
+{
+  "slug": "kitchen-and-baths-doylestown-ridings",
+  "b2Prefix": "Galleries/projects/kitchen-and-baths-doylestown-ridings",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-03-11",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbueyt02dm3mnpgbnk744e",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbueyt02dm3mnpgbnk744e.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "kitchen-teal-island"
+        },
+        {
+          "n": 6,
+          "name": "kitchen-green-splash"
+        },
+        {
+          "n": 14,
+          "name": "range-zellige"
+        },
+        {
+          "n": 8,
+          "name": "powder-navy-vanity"
+        },
+        {
+          "n": 11,
+          "name": "powder-wide"
+        },
+        {
+          "n": 12,
+          "name": "brass-tap-paper"
+        },
+        {
+          "n": 19,
+          "name": "bath-freestanding"
+        },
+        {
+          "n": 25,
+          "name": "bath-yellow-paper"
+        },
+        {
+          "n": 22,
+          "name": "stair-oak-rail"
+        },
+        {
+          "n": 30,
+          "name": "brass-pulls"
+        }
+      ]
+    }
+  ]
+}

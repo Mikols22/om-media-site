@@ -1,0 +1,58 @@
+{
+  "slug": "43-elm-st-quakertown",
+  "b2Prefix": "Galleries/projects/43-elm-st-quakertown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-07-11",
+      "source": {
+        "system": "crm",
+        "projectId": "cmratt69r0001jd0ap0zk5itj",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmratt69r0001jd0ap0zk5itj.json"
+      },
+      "select": [
+        {
+          "n": 19,
+          "name": "brick-cape"
+        },
+        {
+          "n": 20,
+          "name": "house-garage"
+        },
+        {
+          "n": 4,
+          "name": "navy-kitchen"
+        },
+        {
+          "n": 5,
+          "name": "kitchen-far-end"
+        },
+        {
+          "n": 1,
+          "name": "living-fireplace"
+        },
+        {
+          "n": 7,
+          "name": "slat-wall-bedroom"
+        },
+        {
+          "n": 11,
+          "name": "basement-bar"
+        },
+        {
+          "n": 9,
+          "name": "basement-lounge"
+        },
+        {
+          "n": 8,
+          "name": "bath"
+        },
+        {
+          "n": 16,
+          "name": "rear-garden"
+        }
+      ]
+    }
+  ]
+}

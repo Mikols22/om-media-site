@@ -1,0 +1,58 @@
+{
+  "slug": "203-wecks-pond-rd-new-hope",
+  "b2Prefix": "Galleries/projects/203-wecks-pond-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-04-22",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnxe73lc000aky04rre0h7kh",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnxe73lc000aky04rre0h7kh.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "fountain-court"
+        },
+        {
+          "n": 5,
+          "name": "aerial"
+        },
+        {
+          "n": 10,
+          "name": "rear-porch"
+        },
+        {
+          "n": 25,
+          "name": "curved-stair"
+        },
+        {
+          "n": 38,
+          "name": "great-room"
+        },
+        {
+          "n": 41,
+          "name": "kitchen"
+        },
+        {
+          "n": 22,
+          "name": "cinema"
+        },
+        {
+          "n": 19,
+          "name": "billiards"
+        },
+        {
+          "n": 32,
+          "name": "library"
+        },
+        {
+          "n": 59,
+          "name": "show-garage"
+        }
+      ]
+    }
+  ]
+}

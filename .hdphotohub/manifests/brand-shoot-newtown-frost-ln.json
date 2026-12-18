@@ -1,0 +1,58 @@
+{
+  "slug": "brand-shoot-newtown-frost-ln",
+  "b2Prefix": "Galleries/projects/brand-shoot-newtown-frost-ln",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-08-09",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbtw9u01ki3mnpawy17n66",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbtw9u01ki3mnpawy17n66.json"
+      },
+      "select": [
+        {
+          "n": 17,
+          "name": "styling-bedside"
+        },
+        {
+          "n": 52,
+          "name": "family-mudroom"
+        },
+        {
+          "n": 10,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 4,
+          "name": "bedroom-bench"
+        },
+        {
+          "n": 44,
+          "name": "mudroom-lockers"
+        },
+        {
+          "n": 50,
+          "name": "stone-vanity"
+        },
+        {
+          "n": 31,
+          "name": "child-bedroom"
+        },
+        {
+          "n": 28,
+          "name": "dog-window"
+        },
+        {
+          "n": 8,
+          "name": "arched-shelving"
+        },
+        {
+          "n": 60,
+          "name": "curtain-detail"
+        }
+      ]
+    }
+  ]
+}

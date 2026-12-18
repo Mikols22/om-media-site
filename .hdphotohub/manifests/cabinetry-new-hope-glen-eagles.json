@@ -1,0 +1,58 @@
+{
+  "slug": "cabinetry-new-hope-glen-eagles",
+  "b2Prefix": "Galleries/projects/cabinetry-new-hope-glen-eagles",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-08-13",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbtvyc01jy3mnprh95rbd8",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbtvyc01jy3mnprh95rbd8.json"
+      },
+      "select": [
+        {
+          "n": 3,
+          "name": "kitchen-blue-island"
+        },
+        {
+          "n": 14,
+          "name": "breakfast-banquette"
+        },
+        {
+          "n": 9,
+          "name": "hidden-pantry"
+        },
+        {
+          "n": 16,
+          "name": "glazed-dresser"
+        },
+        {
+          "n": 24,
+          "name": "plaster-hood"
+        },
+        {
+          "n": 18,
+          "name": "pot-filler"
+        },
+        {
+          "n": 38,
+          "name": "mudroom-lockers"
+        },
+        {
+          "n": 45,
+          "name": "coat-hooks"
+        },
+        {
+          "n": 43,
+          "name": "dog-drawer"
+        },
+        {
+          "n": 35,
+          "name": "moulding-corner"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "1102-spruce-ln-conshohocken",
+  "b2Prefix": "Galleries/projects/1102-spruce-ln-conshohocken",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-09-10",
+      "source": {
+        "system": "crm",
+        "projectId": "cmtlzx0360001jw04fav9yk9w",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmtlzx0360001jw04fav9yk9w.json"
+      },
+      "select": [
+        {
+          "n": 7,
+          "name": "front-elevation"
+        },
+        {
+          "n": 41,
+          "name": "entry-curved-stair"
+        },
+        {
+          "n": 35,
+          "name": "stair-landing"
+        },
+        {
+          "n": 33,
+          "name": "breakfast-bay"
+        },
+        {
+          "n": 31,
+          "name": "living-bay"
+        },
+        {
+          "n": 30,
+          "name": "dining-starburst"
+        },
+        {
+          "n": 36,
+          "name": "great-room"
+        },
+        {
+          "n": 27,
+          "name": "great-room-above"
+        },
+        {
+          "n": 28,
+          "name": "styling-overhead"
+        },
+        {
+          "n": 37,
+          "name": "great-room-wide"
+        },
+        {
+          "n": 39,
+          "name": "kitchen-waterfall"
+        },
+        {
+          "n": 38,
+          "name": "kitchen-breakfast"
+        },
+        {
+          "n": 40,
+          "name": "kitchen-galley"
+        },
+        {
+          "n": 16,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 17,
+          "name": "bedroom-vaulted"
+        },
+        {
+          "n": 19,
+          "name": "bath-tub-bay"
+        },
+        {
+          "n": 20,
+          "name": "bath-vanity"
+        },
+        {
+          "n": 13,
+          "name": "living-second"
+        },
+        {
+          "n": 25,
+          "name": "bedroom-bay"
+        }
+      ]
+    }
+  ]
+}

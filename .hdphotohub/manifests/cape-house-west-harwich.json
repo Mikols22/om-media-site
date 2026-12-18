@@ -1,0 +1,58 @@
+{
+  "slug": "cape-house-west-harwich",
+  "b2Prefix": "Galleries/projects/cape-house-west-harwich",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-08-18",
+      "source": {
+        "system": "crm",
+        "projectId": "cmt8j500r0001k204c4avphpo",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmt8j500r0001k204c4avphpo.json"
+      },
+      "select": [
+        {
+          "n": 6,
+          "name": "harbour-aerial"
+        },
+        {
+          "n": 2,
+          "name": "house-above-water"
+        },
+        {
+          "n": 29,
+          "name": "shingled-elevation"
+        },
+        {
+          "n": 17,
+          "name": "gambrel-gable"
+        },
+        {
+          "n": 5,
+          "name": "the-inlet"
+        },
+        {
+          "n": 37,
+          "name": "panelled-room"
+        },
+        {
+          "n": 53,
+          "name": "sunroom-water-side"
+        },
+        {
+          "n": 51,
+          "name": "sunroom-windows"
+        },
+        {
+          "n": 70,
+          "name": "pine-room"
+        },
+        {
+          "n": 81,
+          "name": "house-from-drive"
+        }
+      ]
+    }
+  ]
+}

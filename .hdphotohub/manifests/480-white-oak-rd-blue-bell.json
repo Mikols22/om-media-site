@@ -1,0 +1,66 @@
+{
+  "slug": "480-white-oak-rd-blue-bell",
+  "b2Prefix": "Galleries/projects/480-white-oak-rd-blue-bell",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-09-03",
+      "source": {
+        "system": "crm",
+        "projectId": "cmtddco9g0001kw04qir2cpq9",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmtddco9g0001kw04qir2cpq9.json"
+      },
+      "select": [
+        {
+          "n": 21,
+          "name": "aerial-pool"
+        },
+        {
+          "n": 26,
+          "name": "aerial-township"
+        },
+        {
+          "n": 6,
+          "name": "aerial-rear"
+        },
+        {
+          "n": 52,
+          "name": "living-stair"
+        },
+        {
+          "n": 44,
+          "name": "kitchen-granite"
+        },
+        {
+          "n": 47,
+          "name": "family-fireplace"
+        },
+        {
+          "n": 48,
+          "name": "family-second"
+        },
+        {
+          "n": 50,
+          "name": "bedroom-blue"
+        },
+        {
+          "n": 42,
+          "name": "den-panelled"
+        },
+        {
+          "n": 43,
+          "name": "kitchen-galley"
+        },
+        {
+          "n": 23,
+          "name": "pool-paddock"
+        },
+        {
+          "n": 24,
+          "name": "pool-wide"
+        }
+      ]
+    }
+  ]
+}

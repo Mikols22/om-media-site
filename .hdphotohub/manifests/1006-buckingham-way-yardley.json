@@ -1,0 +1,58 @@
+{
+  "slug": "1006-buckingham-way-yardley",
+  "b2Prefix": "Galleries/projects/1006-buckingham-way-yardley",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-09-14",
+      "source": {
+        "system": "crm",
+        "projectId": "cmtj3zppb0001jv041jhalj8u",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmtj3zppb0001jv041jhalj8u.json"
+      },
+      "select": [
+        {
+          "n": 26,
+          "name": "front-elevation"
+        },
+        {
+          "n": 1,
+          "name": "front-door"
+        },
+        {
+          "n": 2,
+          "name": "living-room-empty"
+        },
+        {
+          "n": 5,
+          "name": "sunroom-teal"
+        },
+        {
+          "n": 9,
+          "name": "kitchen"
+        },
+        {
+          "n": 11,
+          "name": "kitchen-passage"
+        },
+        {
+          "n": 13,
+          "name": "breakfast-counter"
+        },
+        {
+          "n": 15,
+          "name": "library-panelled"
+        },
+        {
+          "n": 16,
+          "name": "second-living-empty"
+        },
+        {
+          "n": 33,
+          "name": "house-from-lawn"
+        }
+      ]
+    }
+  ]
+}

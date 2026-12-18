@@ -1,0 +1,58 @@
+{
+  "slug": "shingle-house-moorestown-cvl",
+  "b2Prefix": "Galleries/projects/shingle-house-moorestown-cvl",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-07",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbto4c017g3mnpijw2ewjr",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbto4c017g3mnpijw2ewjr.json"
+      },
+      "select": [
+        {
+          "n": 51,
+          "name": "front-porch"
+        },
+        {
+          "n": 3,
+          "name": "kitchen-navy-island"
+        },
+        {
+          "n": 26,
+          "name": "range-mosaic"
+        },
+        {
+          "n": 43,
+          "name": "living-teal-built-ins"
+        },
+        {
+          "n": 35,
+          "name": "navy-library"
+        },
+        {
+          "n": 33,
+          "name": "dining-brass"
+        },
+        {
+          "n": 15,
+          "name": "primary-bath-oak"
+        },
+        {
+          "n": 16,
+          "name": "tub-and-desk"
+        },
+        {
+          "n": 17,
+          "name": "wine-display"
+        },
+        {
+          "n": 29,
+          "name": "arched-dresser"
+        }
+      ]
+    }
+  ]
+}

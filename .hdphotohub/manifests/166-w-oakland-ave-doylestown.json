@@ -1,0 +1,102 @@
+{
+  "slug": "166-w-oakland-ave-doylestown",
+  "b2Prefix": "Galleries/projects/166-w-oakland-ave-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-10-14",
+      "source": {
+        "system": "crm",
+        "projectId": "cmuq06jfe000mjm04uwlc432a",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmuq06jfe000mjm04uwlc432a.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front-elevation"
+        },
+        {
+          "n": 9,
+          "name": "entry-blue-door"
+        },
+        {
+          "n": 12,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 13,
+          "name": "kitchen-wide"
+        },
+        {
+          "n": 16,
+          "name": "kitchen-marble"
+        },
+        {
+          "n": 19,
+          "name": "kitchen-cabinetry"
+        },
+        {
+          "n": 21,
+          "name": "living-stone-fireplace"
+        },
+        {
+          "n": 23,
+          "name": "living-second"
+        },
+        {
+          "n": 27,
+          "name": "dining-pass"
+        },
+        {
+          "n": 29,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 31,
+          "name": "powder-checkerboard"
+        },
+        {
+          "n": 32,
+          "name": "shower-checker"
+        },
+        {
+          "n": 35,
+          "name": "powder-mirror"
+        },
+        {
+          "n": 50,
+          "name": "bedroom-dormer"
+        },
+        {
+          "n": 51,
+          "name": "bath-dormer"
+        },
+        {
+          "n": 56,
+          "name": "green-tile-tub"
+        },
+        {
+          "n": 61,
+          "name": "marble-floor-detail"
+        },
+        {
+          "n": 66,
+          "name": "island-edge-detail"
+        },
+        {
+          "n": 72,
+          "name": "styling-detail"
+        },
+        {
+          "n": 73,
+          "name": "ceiling-fixture"
+        },
+        {
+          "n": 83,
+          "name": "rear-elevation"
+        }
+      ]
+    }
+  ]
+}

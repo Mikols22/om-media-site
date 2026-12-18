@@ -1,0 +1,57 @@
+{
+  "slug": "745-newtown-rd-villanova",
+  "b2Prefix": "Galleries/projects/745-newtown-rd-villanova",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-02-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2836658
+      },
+      "select": [
+        {
+          "n": 4,
+          "name": "front-elevation"
+        },
+        {
+          "n": 10,
+          "name": "aerial-skyline"
+        },
+        {
+          "n": 9,
+          "name": "aerial-estate"
+        },
+        {
+          "n": 30,
+          "name": "loggia-vault"
+        },
+        {
+          "n": 24,
+          "name": "loggia-arches"
+        },
+        {
+          "n": 26,
+          "name": "pool-arcade"
+        },
+        {
+          "n": 27,
+          "name": "formal-pool"
+        },
+        {
+          "n": 21,
+          "name": "garden-facade"
+        },
+        {
+          "n": 16,
+          "name": "kitchen-garden"
+        },
+        {
+          "n": 19,
+          "name": "drive"
+        }
+      ]
+    }
+  ]
+}

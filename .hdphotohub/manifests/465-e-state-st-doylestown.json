@@ -1,0 +1,58 @@
+{
+  "slug": "465-e-state-st-doylestown",
+  "b2Prefix": "Galleries/projects/465-e-state-st-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-02",
+      "source": {
+        "system": "crm",
+        "projectId": "cmo041is20008l204fu687rgb",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmo041is20008l204fu687rgb.json"
+      },
+      "select": [
+        {
+          "n": 80,
+          "name": "house-from-drive"
+        },
+        {
+          "n": 93,
+          "name": "pool"
+        },
+        {
+          "n": 1,
+          "name": "kitchen-beams"
+        },
+        {
+          "n": 38,
+          "name": "kitchen-shelving"
+        },
+        {
+          "n": 12,
+          "name": "living-stone"
+        },
+        {
+          "n": 11,
+          "name": "stone-wall-console"
+        },
+        {
+          "n": 45,
+          "name": "farmhouse-sink"
+        },
+        {
+          "n": 56,
+          "name": "freestanding-tub"
+        },
+        {
+          "n": 51,
+          "name": "stone-archway"
+        },
+        {
+          "n": 86,
+          "name": "kitchen-garden"
+        }
+      ]
+    }
+  ]
+}

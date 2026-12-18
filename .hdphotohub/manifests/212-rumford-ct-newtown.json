@@ -1,0 +1,58 @@
+{
+  "slug": "212-rumford-ct-newtown",
+  "b2Prefix": "Galleries/projects/212-rumford-ct-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-06-22",
+      "source": {
+        "system": "crm",
+        "projectId": "cmqjs472b0005ji048g94j1oj",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmqjs472b0005ji048g94j1oj.json"
+      },
+      "select": [
+        {
+          "n": 26,
+          "name": "townhouse-street"
+        },
+        {
+          "n": 4,
+          "name": "kitchen-dark-island"
+        },
+        {
+          "n": 8,
+          "name": "living-arched"
+        },
+        {
+          "n": 9,
+          "name": "fireplace-wall"
+        },
+        {
+          "n": 18,
+          "name": "farmhouse-sink"
+        },
+        {
+          "n": 14,
+          "name": "brick-patio"
+        },
+        {
+          "n": 17,
+          "name": "patio-to-house"
+        },
+        {
+          "n": 23,
+          "name": "window-seat"
+        },
+        {
+          "n": 20,
+          "name": "landing"
+        },
+        {
+          "n": 16,
+          "name": "garden"
+        }
+      ]
+    }
+  ]
+}

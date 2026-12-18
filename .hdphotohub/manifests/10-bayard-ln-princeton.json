@@ -1,0 +1,58 @@
+{
+  "slug": "10-bayard-ln-princeton",
+  "b2Prefix": "Galleries/projects/10-bayard-ln-princeton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-07-01",
+      "source": {
+        "system": "crm",
+        "projectId": "cmqzm9esm000vld045i3jicag",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmqzm9esm000vld045i3jicag.json"
+      },
+      "select": [
+        {
+          "n": 21,
+          "name": "mansion-front"
+        },
+        {
+          "n": 25,
+          "name": "mansion-garden"
+        },
+        {
+          "n": 11,
+          "name": "living-marble-fireplace"
+        },
+        {
+          "n": 13,
+          "name": "fireplace-detail"
+        },
+        {
+          "n": 1,
+          "name": "kitchen"
+        },
+        {
+          "n": 7,
+          "name": "living-chandelier"
+        },
+        {
+          "n": 16,
+          "name": "bedroom-green"
+        },
+        {
+          "n": 19,
+          "name": "ceiling-rose"
+        },
+        {
+          "n": 24,
+          "name": "porch"
+        },
+        {
+          "n": 20,
+          "name": "stair"
+        }
+      ]
+    }
+  ]
+}

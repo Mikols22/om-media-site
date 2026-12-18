@@ -1,0 +1,58 @@
+{
+  "slug": "501-glen-arbor-dr-penn-wynne",
+  "b2Prefix": "Galleries/projects/501-glen-arbor-dr-penn-wynne",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-14",
+      "source": {
+        "system": "crm",
+        "projectId": "cmot2g3mc0003jl04tzxoxq6o",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmot2g3mc0003jl04tzxoxq6o.json"
+      },
+      "select": [
+        {
+          "n": 3,
+          "name": "front-azaleas"
+        },
+        {
+          "n": 5,
+          "name": "aerial"
+        },
+        {
+          "n": 21,
+          "name": "living-spiral-stair"
+        },
+        {
+          "n": 22,
+          "name": "living-midcentury"
+        },
+        {
+          "n": 26,
+          "name": "kitchen"
+        },
+        {
+          "n": 24,
+          "name": "dining"
+        },
+        {
+          "n": 29,
+          "name": "family-bay"
+        },
+        {
+          "n": 32,
+          "name": "bedroom"
+        },
+        {
+          "n": 35,
+          "name": "bath"
+        },
+        {
+          "n": 19,
+          "name": "rear-garden"
+        }
+      ]
+    }
+  ]
+}

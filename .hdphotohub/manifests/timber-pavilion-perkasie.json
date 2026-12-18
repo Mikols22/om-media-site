@@ -1,0 +1,58 @@
+{
+  "slug": "timber-pavilion-perkasie",
+  "b2Prefix": "Galleries/projects/timber-pavilion-perkasie",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-11-13",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbtl0801233mnpzb122dp3",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbtl0801233mnpzb122dp3.json"
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "pavilion-garden"
+        },
+        {
+          "n": 1,
+          "name": "pavilion-seating"
+        },
+        {
+          "n": 3,
+          "name": "pavilion-side"
+        },
+        {
+          "n": 7,
+          "name": "pavilion-interior"
+        },
+        {
+          "n": 8,
+          "name": "cedar-trusses"
+        },
+        {
+          "n": 10,
+          "name": "post-beam"
+        },
+        {
+          "n": 11,
+          "name": "truss-sky"
+        },
+        {
+          "n": 5,
+          "name": "king-post"
+        },
+        {
+          "n": 14,
+          "name": "mitred-decking"
+        },
+        {
+          "n": 12,
+          "name": "pavilion-from-house"
+        }
+      ]
+    }
+  ]
+}

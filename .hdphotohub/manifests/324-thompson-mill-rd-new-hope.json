@@ -1,0 +1,58 @@
+{
+  "slug": "324-thompson-mill-rd-new-hope",
+  "b2Prefix": "Galleries/projects/324-thompson-mill-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-04",
+      "source": {
+        "system": "crm",
+        "projectId": "cmo7q0wpv0001lb040omh74un",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmo7q0wpv0001lb040omh74un.json"
+      },
+      "select": [
+        {
+          "n": 3,
+          "name": "farmhouse"
+        },
+        {
+          "n": 16,
+          "name": "aerial-field"
+        },
+        {
+          "n": 13,
+          "name": "aerial-fields"
+        },
+        {
+          "n": 17,
+          "name": "barn-exterior"
+        },
+        {
+          "n": 36,
+          "name": "barn-frame"
+        },
+        {
+          "n": 39,
+          "name": "barn-loft"
+        },
+        {
+          "n": 31,
+          "name": "living-green"
+        },
+        {
+          "n": 28,
+          "name": "empty-room-stone"
+        },
+        {
+          "n": 44,
+          "name": "elevation-lane"
+        },
+        {
+          "n": 20,
+          "name": "fields"
+        }
+      ]
+    }
+  ]
+}

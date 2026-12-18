@@ -1,0 +1,57 @@
+{
+  "slug": "3836-smoke-rd-doylestown",
+  "b2Prefix": "Galleries/projects/3836-smoke-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-04-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2953127
+      },
+      "select": [
+        {
+          "n": 44,
+          "name": "elevation"
+        },
+        {
+          "n": 4,
+          "name": "living-room"
+        },
+        {
+          "n": 2,
+          "name": "living-windows"
+        },
+        {
+          "n": 6,
+          "name": "dining"
+        },
+        {
+          "n": 9,
+          "name": "kitchen"
+        },
+        {
+          "n": 20,
+          "name": "bedroom"
+        },
+        {
+          "n": 22,
+          "name": "bath"
+        },
+        {
+          "n": 25,
+          "name": "sunroom"
+        },
+        {
+          "n": 31,
+          "name": "deck"
+        },
+        {
+          "n": 27,
+          "name": "patio"
+        }
+      ]
+    }
+  ]
+}

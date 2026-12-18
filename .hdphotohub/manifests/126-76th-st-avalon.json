@@ -1,0 +1,58 @@
+{
+  "slug": "126-76th-st-avalon",
+  "b2Prefix": "Galleries/projects/126-76th-st-avalon",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-06-10",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbuwp5036o3mnpc9t9t7wn",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbuwp5036o3mnpc9t9t7wn.json"
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "twilight-aerial"
+        },
+        {
+          "n": 3,
+          "name": "sunrise-aerial"
+        },
+        {
+          "n": 42,
+          "name": "twilight-exterior"
+        },
+        {
+          "n": 13,
+          "name": "pool-terrace"
+        },
+        {
+          "n": 15,
+          "name": "porch-fireplace"
+        },
+        {
+          "n": 23,
+          "name": "living-vaulted"
+        },
+        {
+          "n": 28,
+          "name": "dining-ocean"
+        },
+        {
+          "n": 27,
+          "name": "kitchen-marble"
+        },
+        {
+          "n": 38,
+          "name": "primary-ocean-view"
+        },
+        {
+          "n": 6,
+          "name": "lifeguard-boat"
+        }
+      ]
+    }
+  ]
+}

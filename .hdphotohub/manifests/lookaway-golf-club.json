@@ -1,0 +1,73 @@
+{
+  "slug": "lookaway-golf-club",
+  "b2Prefix": "Galleries/projects/lookaway-golf-club",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-06-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 588274
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "sunrise-sprinklers"
+        },
+        {
+          "n": 35,
+          "name": "fairway-from-clubhouse"
+        },
+        {
+          "n": 90,
+          "name": "across-the-water"
+        },
+        {
+          "n": 77,
+          "name": "green-and-flag"
+        },
+        {
+          "n": 4,
+          "name": "stone-clubhouse"
+        },
+        {
+          "n": 6,
+          "name": "the-pergola"
+        },
+        {
+          "n": 37,
+          "name": "terrace-umbrellas"
+        },
+        {
+          "n": 16,
+          "name": "pro-shop"
+        },
+        {
+          "n": 23,
+          "name": "shoes-on-display"
+        },
+        {
+          "n": 33,
+          "name": "the-staff-board"
+        },
+        {
+          "n": 45,
+          "name": "teeing-off"
+        },
+        {
+          "n": 88,
+          "name": "shot-across-water"
+        },
+        {
+          "n": 57,
+          "name": "a-lesson"
+        },
+        {
+          "n": 108,
+          "name": "basket-of-balls"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "845-spring-hill-rd-riegelsville",
+  "b2Prefix": "Galleries/projects/845-spring-hill-rd-riegelsville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-26",
+      "source": {
+        "system": "crm",
+        "projectId": "cmp4b0h980001ky046nd7znff",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmp4b0h980001ky046nd7znff.json"
+      },
+      "select": [
+        {
+          "n": 7,
+          "name": "barn-and-pool"
+        },
+        {
+          "n": 9,
+          "name": "aerial-pool"
+        },
+        {
+          "n": 20,
+          "name": "barn-elevation"
+        },
+        {
+          "n": 23,
+          "name": "aerial-farmland"
+        },
+        {
+          "n": 49,
+          "name": "kitchen-trusses"
+        },
+        {
+          "n": 51,
+          "name": "bar-window-wall"
+        },
+        {
+          "n": 55,
+          "name": "living-stone-fireplace"
+        },
+        {
+          "n": 74,
+          "name": "loft-seating"
+        },
+        {
+          "n": 80,
+          "name": "pool-terrace"
+        },
+        {
+          "n": 45,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 2,
+          "name": "floor-plan-1"
+        },
+        {
+          "n": 3,
+          "name": "floor-plan-2"
+        },
+        {
+          "n": 5,
+          "name": "floor-plan-3"
+        }
+      ]
+    }
+  ]
+}

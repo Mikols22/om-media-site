@@ -1,0 +1,74 @@
+{
+  "slug": "a-house-from-teardown-to-trim-new-hope",
+  "b2Prefix": "Galleries/projects/a-house-from-teardown-to-trim-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-09-22",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbum7o02on3mnpukfwgslv",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbum7o02on3mnpukfwgslv.json"
+      },
+      "select": [
+        {
+          "n": 4,
+          "name": "demolition"
+        },
+        {
+          "n": 7,
+          "name": "cleared-site"
+        },
+        {
+          "n": 13,
+          "name": "footings"
+        },
+        {
+          "n": 19,
+          "name": "pump-boom"
+        },
+        {
+          "n": 21,
+          "name": "the-pour"
+        },
+        {
+          "n": 34,
+          "name": "spray-foam"
+        },
+        {
+          "n": 43,
+          "name": "hand-on-foam"
+        },
+        {
+          "n": 66,
+          "name": "mason-on-scaffold"
+        },
+        {
+          "n": 61,
+          "name": "level-on-stone"
+        },
+        {
+          "n": 75,
+          "name": "chop-saw"
+        },
+        {
+          "n": 87,
+          "name": "driving-a-screw"
+        },
+        {
+          "n": 83,
+          "name": "the-screw-tray"
+        },
+        {
+          "n": 95,
+          "name": "reading-the-plans"
+        },
+        {
+          "n": 57,
+          "name": "finished-elevation"
+        }
+      ]
+    }
+  ]
+}

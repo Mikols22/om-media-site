@@ -1,0 +1,58 @@
+{
+  "slug": "community-brand-shoot-doylestown",
+  "b2Prefix": "Galleries/projects/community-brand-shoot-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-08-07",
+      "source": {
+        "system": "crm",
+        "projectId": "cmsdvdh330001l204uf6mlj5d",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmsdvdh330001l204uf6mlj5d.json"
+      },
+      "select": [
+        {
+          "n": 4,
+          "name": "community-sign"
+        },
+        {
+          "n": 7,
+          "name": "aerial-community"
+        },
+        {
+          "n": 12,
+          "name": "portrait-1"
+        },
+        {
+          "n": 20,
+          "name": "portrait-2"
+        },
+        {
+          "n": 35,
+          "name": "model-kitchen"
+        },
+        {
+          "n": 38,
+          "name": "model-living"
+        },
+        {
+          "n": 47,
+          "name": "golf-simulator"
+        },
+        {
+          "n": 65,
+          "name": "bar"
+        },
+        {
+          "n": 41,
+          "name": "games-room"
+        },
+        {
+          "n": 77,
+          "name": "covered-terrace"
+        }
+      ]
+    }
+  ]
+}

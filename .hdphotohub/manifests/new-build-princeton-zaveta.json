@@ -1,0 +1,58 @@
+{
+  "slug": "new-build-princeton-zaveta",
+  "b2Prefix": "Galleries/projects/new-build-princeton-zaveta",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-13",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbtplw019i3mnpxn34npg4",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbtplw019i3mnpxn34npg4.json"
+      },
+      "select": [
+        {
+          "n": 3,
+          "name": "aerial"
+        },
+        {
+          "n": 22,
+          "name": "front-elevation"
+        },
+        {
+          "n": 15,
+          "name": "aerial-grounds"
+        },
+        {
+          "n": 11,
+          "name": "arched-entrance"
+        },
+        {
+          "n": 24,
+          "name": "iron-door"
+        },
+        {
+          "n": 32,
+          "name": "exterior-stair"
+        },
+        {
+          "n": 39,
+          "name": "cornice-detail"
+        },
+        {
+          "n": 41,
+          "name": "slate-roof"
+        },
+        {
+          "n": 26,
+          "name": "garage-wing"
+        },
+        {
+          "n": 21,
+          "name": "builder-sign"
+        }
+      ]
+    }
+  ]
+}

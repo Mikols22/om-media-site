@@ -1,0 +1,94 @@
+{
+  "slug": "7-picnic-grove-rd-frenchtown",
+  "b2Prefix": "Galleries/projects/7-picnic-grove-rd-frenchtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-09-25",
+      "source": {
+        "system": "crm",
+        "projectId": "cmtu33xal0001gm0ab12yr3gd",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmtu33xal0001gm0ab12yr3gd.json"
+      },
+      "select": [
+        {
+          "n": 90,
+          "name": "aerial-pool-sunset"
+        },
+        {
+          "n": 88,
+          "name": "twilight-terrace"
+        },
+        {
+          "n": 89,
+          "name": "twilight-drive"
+        },
+        {
+          "n": 85,
+          "name": "rear-elevation"
+        },
+        {
+          "n": 83,
+          "name": "aerial-lawn"
+        },
+        {
+          "n": 20,
+          "name": "floating-stair"
+        },
+        {
+          "n": 21,
+          "name": "living-piano"
+        },
+        {
+          "n": 23,
+          "name": "dining-stair"
+        },
+        {
+          "n": 25,
+          "name": "living-art"
+        },
+        {
+          "n": 26,
+          "name": "great-room-fireplace"
+        },
+        {
+          "n": 28,
+          "name": "living-brick-fireplace"
+        },
+        {
+          "n": 30,
+          "name": "kitchen-wine-wall"
+        },
+        {
+          "n": 31,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 34,
+          "name": "kitchen-second"
+        },
+        {
+          "n": 35,
+          "name": "great-room-wide"
+        },
+        {
+          "n": 37,
+          "name": "sitting-curved-sofa"
+        },
+        {
+          "n": 43,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 46,
+          "name": "primary-bath"
+        },
+        {
+          "n": 49,
+          "name": "stair-from-above"
+        }
+      ]
+    }
+  ]
+}

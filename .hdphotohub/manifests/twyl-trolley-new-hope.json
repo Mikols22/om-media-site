@@ -1,0 +1,57 @@
+{
+  "slug": "twyl-trolley-new-hope",
+  "b2Prefix": "Galleries/projects/twyl-trolley-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-04-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2956294
+      },
+      "select": [
+        {
+          "n": 5,
+          "name": "trolley-side"
+        },
+        {
+          "n": 24,
+          "name": "trolley-front"
+        },
+        {
+          "n": 22,
+          "name": "lettering-flank"
+        },
+        {
+          "n": 16,
+          "name": "logo-detail"
+        },
+        {
+          "n": 40,
+          "name": "interior-aisle"
+        },
+        {
+          "n": 34,
+          "name": "owner-doorway"
+        },
+        {
+          "n": 39,
+          "name": "owner-seated"
+        },
+        {
+          "n": 53,
+          "name": "owner-standing"
+        },
+        {
+          "n": 29,
+          "name": "trolley-at-house"
+        },
+        {
+          "n": 68,
+          "name": "owner-step"
+        }
+      ]
+    }
+  ]
+}

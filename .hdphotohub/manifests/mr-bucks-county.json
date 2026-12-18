@@ -1,0 +1,54 @@
+{
+  "slug": "mr-bucks-county",
+  "b2Prefix": "Galleries/projects/mr-bucks-county",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-10-15",
+      "source": {
+        "system": "crm",
+        "projectId": "cmv8740wa0008jt06bscw5anh",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmv8740wa0008jt06bscw5anh.json"
+      },
+      "select": [
+        {
+          "n": 3,
+          "name": "winner-portrait"
+        },
+        {
+          "n": 5,
+          "name": "the-sashing"
+        },
+        {
+          "n": 1,
+          "name": "the-embrace"
+        },
+        {
+          "n": 2,
+          "name": "winner-full-length"
+        },
+        {
+          "n": 4,
+          "name": "winner-backdrop"
+        },
+        {
+          "n": 16,
+          "name": "congratulations"
+        },
+        {
+          "n": 11,
+          "name": "with-a-supporter"
+        },
+        {
+          "n": 12,
+          "name": "group-backdrop"
+        },
+        {
+          "n": 17,
+          "name": "later-in-the-evening"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "3741-river-rd-lumberville",
+  "b2Prefix": "Galleries/projects/3741-river-rd-lumberville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-02-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2818458
+      },
+      "select": [
+        {
+          "n": 30,
+          "name": "front-door"
+        },
+        {
+          "n": 8,
+          "name": "kitchen"
+        },
+        {
+          "n": 5,
+          "name": "living-room"
+        },
+        {
+          "n": 12,
+          "name": "open-plan"
+        },
+        {
+          "n": 15,
+          "name": "bedroom"
+        },
+        {
+          "n": 20,
+          "name": "vanity"
+        },
+        {
+          "n": 25,
+          "name": "porch"
+        },
+        {
+          "n": 17,
+          "name": "deck-view"
+        },
+        {
+          "n": 32,
+          "name": "river"
+        },
+        {
+          "n": 36,
+          "name": "general-store"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "16-blakemore-ct-doylestown",
+  "b2Prefix": "Galleries/projects/16-blakemore-ct-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-02",
+      "source": {
+        "system": "crm",
+        "projectId": "cmodbqdz60001jv04pey8x0wm",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmodbqdz60001jv04pey8x0wm.json"
+      },
+      "select": [
+        {
+          "n": 41,
+          "name": "front-elevation"
+        },
+        {
+          "n": 40,
+          "name": "from-drive"
+        },
+        {
+          "n": 7,
+          "name": "living-vaulted"
+        },
+        {
+          "n": 12,
+          "name": "white-kitchen"
+        },
+        {
+          "n": 10,
+          "name": "library"
+        },
+        {
+          "n": 16,
+          "name": "dining-room"
+        },
+        {
+          "n": 26,
+          "name": "bedroom"
+        },
+        {
+          "n": 31,
+          "name": "bath"
+        },
+        {
+          "n": 28,
+          "name": "walk-in-closet"
+        },
+        {
+          "n": 38,
+          "name": "deck"
+        },
+        {
+          "n": 1,
+          "name": "floor-plan-1"
+        },
+        {
+          "n": 2,
+          "name": "floor-plan-2"
+        },
+        {
+          "n": 3,
+          "name": "floor-plan-3"
+        }
+      ]
+    }
+  ]
+}

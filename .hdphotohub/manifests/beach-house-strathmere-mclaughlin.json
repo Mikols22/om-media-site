@@ -1,0 +1,58 @@
+{
+  "slug": "beach-house-strathmere-mclaughlin",
+  "b2Prefix": "Galleries/projects/beach-house-strathmere-mclaughlin",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-07",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbto9x017q3mnpm0kku6xb",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbto9x017q3mnpm0kku6xb.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "street-elevation"
+        },
+        {
+          "n": 14,
+          "name": "deck-ocean"
+        },
+        {
+          "n": 22,
+          "name": "rooftop-deck"
+        },
+        {
+          "n": 4,
+          "name": "kitchen-teal"
+        },
+        {
+          "n": 9,
+          "name": "kitchen-vaulted"
+        },
+        {
+          "n": 12,
+          "name": "living-fireplace"
+        },
+        {
+          "n": 55,
+          "name": "dining-teal-chairs"
+        },
+        {
+          "n": 69,
+          "name": "surfboard-wall"
+        },
+        {
+          "n": 34,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 31,
+          "name": "bath-reclaimed"
+        }
+      ]
+    }
+  ]
+}

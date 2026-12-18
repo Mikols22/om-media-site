@@ -1,0 +1,70 @@
+{
+  "slug": "51-clemens-rd-doylestown",
+  "b2Prefix": "Galleries/projects/51-clemens-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-08-12",
+      "source": {
+        "system": "crm",
+        "projectId": "cmqtld4440001le04kl5o7464",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmqtld4440001le04kl5o7464.json"
+      },
+      "select": [
+        {
+          "n": 5,
+          "name": "house-from-lawn"
+        },
+        {
+          "n": 8,
+          "name": "aerial-overhead"
+        },
+        {
+          "n": 12,
+          "name": "aerial-golf"
+        },
+        {
+          "n": 20,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 17,
+          "name": "living-stone-fireplace"
+        },
+        {
+          "n": 22,
+          "name": "kitchen-dining"
+        },
+        {
+          "n": 29,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 25,
+          "name": "bath-navy"
+        },
+        {
+          "n": 51,
+          "name": "terrace"
+        },
+        {
+          "n": 49,
+          "name": "lawn"
+        },
+        {
+          "n": 1,
+          "name": "floor-plan-1"
+        },
+        {
+          "n": 2,
+          "name": "floor-plan-2"
+        },
+        {
+          "n": 3,
+          "name": "floor-plan-3"
+        }
+      ]
+    }
+  ]
+}

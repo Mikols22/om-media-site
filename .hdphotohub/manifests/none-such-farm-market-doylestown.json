@@ -1,0 +1,57 @@
+{
+  "slug": "none-such-farm-market-doylestown",
+  "b2Prefix": "Galleries/projects/none-such-farm-market-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-02-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2841071
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "produce-wall"
+        },
+        {
+          "n": 8,
+          "name": "aisle"
+        },
+        {
+          "n": 14,
+          "name": "deli-case"
+        },
+        {
+          "n": 28,
+          "name": "butcher-case"
+        },
+        {
+          "n": 37,
+          "name": "bakery-boxes"
+        },
+        {
+          "n": 17,
+          "name": "tomatoes"
+        },
+        {
+          "n": 22,
+          "name": "carrots"
+        },
+        {
+          "n": 42,
+          "name": "merch"
+        },
+        {
+          "n": 47,
+          "name": "honey"
+        },
+        {
+          "n": 57,
+          "name": "eggs"
+        }
+      ]
+    }
+  ]
+}

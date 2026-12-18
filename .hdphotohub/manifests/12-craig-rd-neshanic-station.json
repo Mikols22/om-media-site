@@ -1,0 +1,102 @@
+{
+  "slug": "12-craig-rd-neshanic-station",
+  "b2Prefix": "Galleries/projects/12-craig-rd-neshanic-station",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-08-31",
+      "source": {
+        "system": "crm",
+        "projectId": "cmta6xd6l0001kv04kh39bna3",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmta6xd6l0001kv04kh39bna3.json"
+      },
+      "select": [
+        {
+          "n": 3,
+          "name": "aerial-vineyard"
+        },
+        {
+          "n": 54,
+          "name": "front-elevation"
+        },
+        {
+          "n": 14,
+          "name": "entry-hall"
+        },
+        {
+          "n": 15,
+          "name": "dining-room"
+        },
+        {
+          "n": 17,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 19,
+          "name": "kitchen-butcher-block"
+        },
+        {
+          "n": 20,
+          "name": "breakfast-bay"
+        },
+        {
+          "n": 21,
+          "name": "kitchen-glass-cabinet"
+        },
+        {
+          "n": 23,
+          "name": "rear-entry"
+        },
+        {
+          "n": 24,
+          "name": "plant-room"
+        },
+        {
+          "n": 25,
+          "name": "living-fireplace"
+        },
+        {
+          "n": 27,
+          "name": "bedroom-first"
+        },
+        {
+          "n": 29,
+          "name": "primary-bath"
+        },
+        {
+          "n": 33,
+          "name": "bath-walnut"
+        },
+        {
+          "n": 34,
+          "name": "bedroom-yellow"
+        },
+        {
+          "n": 38,
+          "name": "bedroom-third"
+        },
+        {
+          "n": 57,
+          "name": "pole-barn"
+        },
+        {
+          "n": 5,
+          "name": "aerial-vines-pond"
+        },
+        {
+          "n": 7,
+          "name": "aerial-creek"
+        },
+        {
+          "n": 10,
+          "name": "aerial-wide"
+        },
+        {
+          "n": 12,
+          "name": "outbuilding-flag"
+        }
+      ]
+    }
+  ]
+}

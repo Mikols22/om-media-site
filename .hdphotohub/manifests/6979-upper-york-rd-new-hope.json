@@ -1,0 +1,50 @@
+{
+  "slug": "6979-upper-york-rd-new-hope",
+  "b2Prefix": "Galleries/projects/6979-upper-york-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-09-11",
+      "source": {
+        "system": "crm",
+        "projectId": "cmtvnugtm0001gm094j2nrap3",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmtvnugtm0001gm094j2nrap3.json"
+      },
+      "select": [
+        {
+          "n": 11,
+          "name": "entrance-portico"
+        },
+        {
+          "n": 1,
+          "name": "front-from-lawn"
+        },
+        {
+          "n": 17,
+          "name": "rear-elevation"
+        },
+        {
+          "n": 4,
+          "name": "front-boulders"
+        },
+        {
+          "n": 12,
+          "name": "stone-path"
+        },
+        {
+          "n": 15,
+          "name": "garage-wing"
+        },
+        {
+          "n": 10,
+          "name": "drive"
+        },
+        {
+          "n": 20,
+          "name": "from-garden"
+        }
+      ]
+    }
+  ]
+}

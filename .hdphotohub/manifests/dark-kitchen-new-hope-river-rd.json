@@ -1,0 +1,58 @@
+{
+  "slug": "dark-kitchen-new-hope-river-rd",
+  "b2Prefix": "Galleries/projects/dark-kitchen-new-hope-river-rd",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-27",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbu0br01qv3mnpn5ow48j2",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbu0br01qv3mnpn5ow48j2.json"
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "kitchen-marble-island"
+        },
+        {
+          "n": 5,
+          "name": "kitchen-pendants"
+        },
+        {
+          "n": 10,
+          "name": "cabinetry-run"
+        },
+        {
+          "n": 16,
+          "name": "living-leather"
+        },
+        {
+          "n": 20,
+          "name": "library-fireplace"
+        },
+        {
+          "n": 15,
+          "name": "whisky-vignette"
+        },
+        {
+          "n": 23,
+          "name": "bronze-shelf"
+        },
+        {
+          "n": 1,
+          "name": "sculpture-stair"
+        },
+        {
+          "n": 27,
+          "name": "powder-coral"
+        },
+        {
+          "n": 14,
+          "name": "brass-toggle"
+        }
+      ]
+    }
+  ]
+}

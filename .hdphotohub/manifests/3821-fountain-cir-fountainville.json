@@ -1,0 +1,70 @@
+{
+  "slug": "3821-fountain-cir-fountainville",
+  "b2Prefix": "Galleries/projects/3821-fountain-cir-fountainville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-07-25",
+      "source": {
+        "system": "crm",
+        "projectId": "cmrseem430001ju049afhwax3",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmrseem430001ju049afhwax3.json"
+      },
+      "select": [
+        {
+          "n": 9,
+          "name": "aerial-pool"
+        },
+        {
+          "n": 4,
+          "name": "house-from-lawn"
+        },
+        {
+          "n": 13,
+          "name": "aerial-property"
+        },
+        {
+          "n": 21,
+          "name": "lake"
+        },
+        {
+          "n": 35,
+          "name": "pool-pergola"
+        },
+        {
+          "n": 43,
+          "name": "outdoor-kitchen"
+        },
+        {
+          "n": 45,
+          "name": "outdoor-fireplace"
+        },
+        {
+          "n": 65,
+          "name": "white-kitchen"
+        },
+        {
+          "n": 61,
+          "name": "family-stone-fireplace"
+        },
+        {
+          "n": 23,
+          "name": "aerial-lavender"
+        },
+        {
+          "n": 1,
+          "name": "floor-plan-1"
+        },
+        {
+          "n": 2,
+          "name": "floor-plan-2"
+        },
+        {
+          "n": 3,
+          "name": "floor-plan-3"
+        }
+      ]
+    }
+  ]
+}

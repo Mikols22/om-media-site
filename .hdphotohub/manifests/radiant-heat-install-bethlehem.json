@@ -1,0 +1,58 @@
+{
+  "slug": "radiant-heat-install-bethlehem",
+  "b2Prefix": "Galleries/projects/radiant-heat-install-bethlehem",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-07-13",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbtgcb00uu3mnpvbta5im4",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbtgcb00uu3mnpvbta5im4.json"
+      },
+      "select": [
+        {
+          "n": 5,
+          "name": "aerial-site"
+        },
+        {
+          "n": 23,
+          "name": "excavator-loading"
+        },
+        {
+          "n": 27,
+          "name": "excavator-working"
+        },
+        {
+          "n": 41,
+          "name": "radiant-pipes"
+        },
+        {
+          "n": 44,
+          "name": "pipe-runs"
+        },
+        {
+          "n": 50,
+          "name": "screed-spread"
+        },
+        {
+          "n": 59,
+          "name": "finishing-screed"
+        },
+        {
+          "n": 30,
+          "name": "drawings"
+        },
+        {
+          "n": 38,
+          "name": "mixing"
+        },
+        {
+          "n": 13,
+          "name": "aerial-finished"
+        }
+      ]
+    }
+  ]
+}

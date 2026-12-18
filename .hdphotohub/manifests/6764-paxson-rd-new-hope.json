@@ -1,0 +1,58 @@
+{
+  "slug": "6764-paxson-rd-new-hope",
+  "b2Prefix": "Galleries/projects/6764-paxson-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-28",
+      "source": {
+        "system": "crm",
+        "projectId": "cmp2t5dlt0003l504qy6k3bny",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmp2t5dlt0003l504qy6k3bny.json"
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "maze-overhead"
+        },
+        {
+          "n": 5,
+          "name": "aerial-estate"
+        },
+        {
+          "n": 91,
+          "name": "glasshouse-interior"
+        },
+        {
+          "n": 93,
+          "name": "glasshouse-exterior"
+        },
+        {
+          "n": 134,
+          "name": "willow-water"
+        },
+        {
+          "n": 20,
+          "name": "red-barn"
+        },
+        {
+          "n": 116,
+          "name": "garden-allee"
+        },
+        {
+          "n": 15,
+          "name": "pond"
+        },
+        {
+          "n": 31,
+          "name": "stone-fireplace"
+        },
+        {
+          "n": 68,
+          "name": "kitchen"
+        }
+      ]
+    }
+  ]
+}

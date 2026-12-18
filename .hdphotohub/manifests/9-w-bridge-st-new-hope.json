@@ -1,0 +1,57 @@
+{
+  "slug": "9-w-bridge-st-new-hope",
+  "b2Prefix": "Galleries/projects/9-w-bridge-st-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-02-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2823124
+      },
+      "select": [
+        {
+          "n": 4,
+          "name": "corner-building"
+        },
+        {
+          "n": 22,
+          "name": "facade"
+        },
+        {
+          "n": 11,
+          "name": "shop"
+        },
+        {
+          "n": 13,
+          "name": "shop-brick"
+        },
+        {
+          "n": 16,
+          "name": "shop-green"
+        },
+        {
+          "n": 31,
+          "name": "spiral-stair"
+        },
+        {
+          "n": 34,
+          "name": "kitchen"
+        },
+        {
+          "n": 37,
+          "name": "shiplap-room"
+        },
+        {
+          "n": 39,
+          "name": "bath"
+        },
+        {
+          "n": 43,
+          "name": "upper-floor"
+        }
+      ]
+    }
+  ]
+}

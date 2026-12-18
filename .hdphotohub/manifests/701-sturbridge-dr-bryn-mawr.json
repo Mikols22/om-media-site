@@ -1,0 +1,98 @@
+{
+  "slug": "701-sturbridge-dr-bryn-mawr",
+  "b2Prefix": "Galleries/projects/701-sturbridge-dr-bryn-mawr",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-09-10",
+      "source": {
+        "system": "crm",
+        "projectId": "cmtna0i5l0001jo04cxit5sbd",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmtna0i5l0001jo04cxit5sbd.json"
+      },
+      "select": [
+        {
+          "n": 5,
+          "name": "front-elevation"
+        },
+        {
+          "n": 12,
+          "name": "entry-hall"
+        },
+        {
+          "n": 13,
+          "name": "dining-room"
+        },
+        {
+          "n": 15,
+          "name": "living-fireplace"
+        },
+        {
+          "n": 19,
+          "name": "family-two-storey"
+        },
+        {
+          "n": 22,
+          "name": "study"
+        },
+        {
+          "n": 24,
+          "name": "family-to-kitchen"
+        },
+        {
+          "n": 25,
+          "name": "breakfast-room"
+        },
+        {
+          "n": 27,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 28,
+          "name": "kitchen-skylight"
+        },
+        {
+          "n": 32,
+          "name": "upper-landing"
+        },
+        {
+          "n": 37,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 38,
+          "name": "primary-bath"
+        },
+        {
+          "n": 41,
+          "name": "bedroom-child"
+        },
+        {
+          "n": 43,
+          "name": "billiards-room"
+        },
+        {
+          "n": 52,
+          "name": "pool-through-trees"
+        },
+        {
+          "n": 53,
+          "name": "patio-sectional"
+        },
+        {
+          "n": 1,
+          "name": "floor-plan-lower"
+        },
+        {
+          "n": 2,
+          "name": "floor-plan-first"
+        },
+        {
+          "n": 3,
+          "name": "floor-plan-second"
+        }
+      ]
+    }
+  ]
+}

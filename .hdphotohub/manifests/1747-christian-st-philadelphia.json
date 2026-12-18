@@ -1,0 +1,58 @@
+{
+  "slug": "1747-christian-st-philadelphia",
+  "b2Prefix": "Galleries/projects/1747-christian-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-21",
+      "source": {
+        "system": "crm",
+        "projectId": "cmpcy6ear0003jr04zdtpu79x",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmpcy6ear0003jr04zdtpu79x.json"
+      },
+      "select": [
+        {
+          "n": 52,
+          "name": "skyline"
+        },
+        {
+          "n": 41,
+          "name": "roof-deck"
+        },
+        {
+          "n": 31,
+          "name": "arched-entrance"
+        },
+        {
+          "n": 19,
+          "name": "spiral-stair"
+        },
+        {
+          "n": 1,
+          "name": "living-gallery-wall"
+        },
+        {
+          "n": 3,
+          "name": "kitchen"
+        },
+        {
+          "n": 20,
+          "name": "bedroom-arched"
+        },
+        {
+          "n": 21,
+          "name": "bath"
+        },
+        {
+          "n": 37,
+          "name": "building-exterior"
+        },
+        {
+          "n": 46,
+          "name": "rooftops"
+        }
+      ]
+    }
+  ]
+}

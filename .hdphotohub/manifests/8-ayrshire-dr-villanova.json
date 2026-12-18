@@ -1,0 +1,70 @@
+{
+  "slug": "8-ayrshire-dr-villanova",
+  "b2Prefix": "Galleries/projects/8-ayrshire-dr-villanova",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-19",
+      "source": {
+        "system": "crm",
+        "projectId": "cmp46zilo0007kz044goetd8r",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmp46zilo0007kz044goetd8r.json"
+      },
+      "select": [
+        {
+          "n": 7,
+          "name": "stone-front"
+        },
+        {
+          "n": 11,
+          "name": "aerial"
+        },
+        {
+          "n": 25,
+          "name": "curved-stair"
+        },
+        {
+          "n": 21,
+          "name": "panelled-library"
+        },
+        {
+          "n": 34,
+          "name": "kitchen-twin-islands"
+        },
+        {
+          "n": 31,
+          "name": "great-room"
+        },
+        {
+          "n": 41,
+          "name": "wine-room"
+        },
+        {
+          "n": 44,
+          "name": "cinema"
+        },
+        {
+          "n": 54,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 79,
+          "name": "covered-terrace"
+        },
+        {
+          "n": 1,
+          "name": "floor-plan-1"
+        },
+        {
+          "n": 2,
+          "name": "floor-plan-2"
+        },
+        {
+          "n": 3,
+          "name": "floor-plan-3"
+        }
+      ]
+    }
+  ]
+}

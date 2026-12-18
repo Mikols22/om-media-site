@@ -1,0 +1,58 @@
+{
+  "slug": "5828-stoney-hill-rd-new-hope",
+  "b2Prefix": "Galleries/projects/5828-stoney-hill-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-15",
+      "source": {
+        "system": "crm",
+        "projectId": "cmo7q5ror0001l1047988aru7",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmo7q5ror0001l1047988aru7.json"
+      },
+      "select": [
+        {
+          "n": 39,
+          "name": "sunset-across-pond"
+        },
+        {
+          "n": 48,
+          "name": "twilight-elevation"
+        },
+        {
+          "n": 96,
+          "name": "concrete-living-room"
+        },
+        {
+          "n": 25,
+          "name": "glasshouse-dining"
+        },
+        {
+          "n": 46,
+          "name": "glasshouse-night"
+        },
+        {
+          "n": 62,
+          "name": "glasshouse-interior"
+        },
+        {
+          "n": 73,
+          "name": "pool"
+        },
+        {
+          "n": 76,
+          "name": "tennis-court"
+        },
+        {
+          "n": 107,
+          "name": "kitchen-steel"
+        },
+        {
+          "n": 24,
+          "name": "conservatory-fireplace"
+        }
+      ]
+    }
+  ]
+}

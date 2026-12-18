@@ -1,0 +1,102 @@
+{
+  "slug": "2203-atlantic-ave-longport",
+  "b2Prefix": "Galleries/projects/2203-atlantic-ave-longport",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-11-09",
+      "source": {
+        "system": "crm",
+        "projectId": "cmvqpstg70001js07qmkumm7t",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmvqpstg70001js07qmkumm7t.json"
+      },
+      "select": [
+        {
+          "n": 42,
+          "name": "bayfront-dusk"
+        },
+        {
+          "n": 44,
+          "name": "sunset-dock"
+        },
+        {
+          "n": 50,
+          "name": "aerial-overhead"
+        },
+        {
+          "n": 107,
+          "name": "house-from-dock"
+        },
+        {
+          "n": 104,
+          "name": "dock-lamps"
+        },
+        {
+          "n": 109,
+          "name": "pool-deck-dusk"
+        },
+        {
+          "n": 217,
+          "name": "entry-hall"
+        },
+        {
+          "n": 193,
+          "name": "living-room"
+        },
+        {
+          "n": 188,
+          "name": "games-room"
+        },
+        {
+          "n": 195,
+          "name": "bar"
+        },
+        {
+          "n": 198,
+          "name": "kitchen"
+        },
+        {
+          "n": 168,
+          "name": "piano-room"
+        },
+        {
+          "n": 172,
+          "name": "dining-kitchen"
+        },
+        {
+          "n": 90,
+          "name": "porch-hot-tub"
+        },
+        {
+          "n": 120,
+          "name": "bedroom"
+        },
+        {
+          "n": 111,
+          "name": "bathroom"
+        },
+        {
+          "n": 59,
+          "name": "beach-aerial"
+        },
+        {
+          "n": 7,
+          "name": "neighbourhood-aerial"
+        },
+        {
+          "n": 21,
+          "name": "inlet-aerial"
+        },
+        {
+          "n": 53,
+          "name": "waterfront-dusk"
+        },
+        {
+          "n": 87,
+          "name": "deck-sunset"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "6464-old-carversville-rd-new-hope",
+  "b2Prefix": "Galleries/projects/6464-old-carversville-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-08-04",
+      "source": {
+        "system": "crm",
+        "projectId": "cms6jzufv0002jp04qpsh3z0p",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cms6jzufv0002jp04qpsh3z0p.json"
+      },
+      "select": [
+        {
+          "n": 14,
+          "name": "aerial-valley"
+        },
+        {
+          "n": 74,
+          "name": "house-from-lawn"
+        },
+        {
+          "n": 25,
+          "name": "blue-panelled-room"
+        },
+        {
+          "n": 34,
+          "name": "great-room"
+        },
+        {
+          "n": 36,
+          "name": "bar-red-stools"
+        },
+        {
+          "n": 41,
+          "name": "kitchen"
+        },
+        {
+          "n": 47,
+          "name": "billiards"
+        },
+        {
+          "n": 49,
+          "name": "indoor-spa"
+        },
+        {
+          "n": 55,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 78,
+          "name": "stone-terrace"
+        },
+        {
+          "n": 1,
+          "name": "floor-plan-1"
+        },
+        {
+          "n": 3,
+          "name": "floor-plan-2"
+        },
+        {
+          "n": 6,
+          "name": "floor-plan-3"
+        }
+      ]
+    }
+  ]
+}

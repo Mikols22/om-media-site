@@ -1,0 +1,58 @@
+{
+  "slug": "1908-rampart-ln-lansdale",
+  "b2Prefix": "Galleries/projects/1908-rampart-ln-lansdale",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-08-13",
+      "source": {
+        "system": "crm",
+        "projectId": "cmsgsd7gh0001jv040d7sia31",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmsgsd7gh0001jv040d7sia31.json"
+      },
+      "select": [
+        {
+          "n": 5,
+          "name": "house-from-garden"
+        },
+        {
+          "n": 3,
+          "name": "front-elevation"
+        },
+        {
+          "n": 7,
+          "name": "barn"
+        },
+        {
+          "n": 18,
+          "name": "white-kitchen"
+        },
+        {
+          "n": 22,
+          "name": "family-brick-fireplace"
+        },
+        {
+          "n": 24,
+          "name": "sunroom-brick"
+        },
+        {
+          "n": 37,
+          "name": "sunroom-windows"
+        },
+        {
+          "n": 33,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 41,
+          "name": "gym"
+        },
+        {
+          "n": 9,
+          "name": "terrace"
+        }
+      ]
+    }
+  ]
+}

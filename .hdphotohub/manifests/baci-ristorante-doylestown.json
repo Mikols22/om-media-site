@@ -1,0 +1,58 @@
+{
+  "slug": "baci-ristorante-doylestown",
+  "b2Prefix": "Galleries/projects/baci-ristorante-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-04-28",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbu8hm023y3mnplmzd3n5x",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbu8hm023y3mnplmzd3n5x.json"
+      },
+      "select": [
+        {
+          "n": 10,
+          "name": "dining-room"
+        },
+        {
+          "n": 11,
+          "name": "bar"
+        },
+        {
+          "n": 6,
+          "name": "patio-fountain"
+        },
+        {
+          "n": 13,
+          "name": "dining-laid"
+        },
+        {
+          "n": 9,
+          "name": "entrance"
+        },
+        {
+          "n": 15,
+          "name": "clams-linguine"
+        },
+        {
+          "n": 14,
+          "name": "gnocchi"
+        },
+        {
+          "n": 2,
+          "name": "fish"
+        },
+        {
+          "n": 4,
+          "name": "dessert"
+        },
+        {
+          "n": 7,
+          "name": "salad"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "kitchen-renovation-warrington",
+  "b2Prefix": "Galleries/projects/kitchen-renovation-warrington",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-11-13",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbtl3801283mnpujnklhe2",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbtl3801283mnpujnklhe2.json"
+      },
+      "select": [
+        {
+          "n": 19,
+          "name": "island-finished"
+        },
+        {
+          "n": 11,
+          "name": "range-wall"
+        },
+        {
+          "n": 13,
+          "name": "black-tap-window"
+        },
+        {
+          "n": 15,
+          "name": "undermount-sink"
+        },
+        {
+          "n": 20,
+          "name": "cabinetry-fridge"
+        },
+        {
+          "n": 5,
+          "name": "kitchen-granite"
+        },
+        {
+          "n": 9,
+          "name": "under-cabinet-light"
+        },
+        {
+          "n": 23,
+          "name": "crew-finishing"
+        },
+        {
+          "n": 27,
+          "name": "contractor-at-range"
+        },
+        {
+          "n": 7,
+          "name": "panelled-fridge"
+        }
+      ]
+    }
+  ]
+}

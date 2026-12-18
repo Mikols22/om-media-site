@@ -1,0 +1,70 @@
+{
+  "slug": "229-union-st-doylestown",
+  "b2Prefix": "Galleries/projects/229-union-st-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-14",
+      "source": {
+        "system": "crm",
+        "projectId": "cmp2p8atg0003ju04xwbmf2uu",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmp2p8atg0003ju04xwbmf2uu.json"
+      },
+      "select": [
+        {
+          "n": 13,
+          "name": "craftsman-front"
+        },
+        {
+          "n": 5,
+          "name": "aerial-house"
+        },
+        {
+          "n": 10,
+          "name": "aerial-borough"
+        },
+        {
+          "n": 23,
+          "name": "covered-porch"
+        },
+        {
+          "n": 27,
+          "name": "living-beams"
+        },
+        {
+          "n": 34,
+          "name": "kitchen"
+        },
+        {
+          "n": 50,
+          "name": "primary-beams"
+        },
+        {
+          "n": 43,
+          "name": "dressing-room"
+        },
+        {
+          "n": 46,
+          "name": "bath-dark-vanity"
+        },
+        {
+          "n": 17,
+          "name": "rear-garden"
+        },
+        {
+          "n": 1,
+          "name": "floor-plan-1"
+        },
+        {
+          "n": 2,
+          "name": "floor-plan-2"
+        },
+        {
+          "n": 3,
+          "name": "floor-plan-3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "home-cinema-av-medford",
+  "b2Prefix": "Galleries/projects/home-cinema-av-medford",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-08-08",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbv5wv03mp3mnpsbtildxh",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbv5wv03mp3mnpsbtildxh.json"
+      },
+      "select": [
+        {
+          "n": 34,
+          "name": "cinema-tiered"
+        },
+        {
+          "n": 36,
+          "name": "cinema-screen"
+        },
+        {
+          "n": 25,
+          "name": "bar-screens"
+        },
+        {
+          "n": 10,
+          "name": "living-two-storey"
+        },
+        {
+          "n": 9,
+          "name": "chandelier-stair"
+        },
+        {
+          "n": 24,
+          "name": "media-wall-timber"
+        },
+        {
+          "n": 28,
+          "name": "tv-walnut-surround"
+        },
+        {
+          "n": 17,
+          "name": "primary-bath"
+        },
+        {
+          "n": 21,
+          "name": "dressing-room"
+        },
+        {
+          "n": 23,
+          "name": "downlight-detail"
+        }
+      ]
+    }
+  ]
+}

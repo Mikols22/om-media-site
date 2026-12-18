@@ -1,0 +1,58 @@
+{
+  "slug": "gemmi-deck-and-porch-yardley",
+  "b2Prefix": "Galleries/projects/gemmi-deck-and-porch-yardley",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-12-12",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbv9rh03sb3mnpxwl6ct1h",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbv9rh03sb3mnpxwl6ct1h.json"
+      },
+      "select": [
+        {
+          "n": 11,
+          "name": "covered-porch"
+        },
+        {
+          "n": 26,
+          "name": "deck-sectional"
+        },
+        {
+          "n": 12,
+          "name": "porch-seating"
+        },
+        {
+          "n": 24,
+          "name": "pergola-deck"
+        },
+        {
+          "n": 8,
+          "name": "two-storey-porch"
+        },
+        {
+          "n": 10,
+          "name": "pergola-lawn"
+        },
+        {
+          "n": 18,
+          "name": "bar-table"
+        },
+        {
+          "n": 27,
+          "name": "deck-to-house"
+        },
+        {
+          "n": 19,
+          "name": "cable-rail-detail"
+        },
+        {
+          "n": 23,
+          "name": "post-detail"
+        }
+      ]
+    }
+  ]
+}

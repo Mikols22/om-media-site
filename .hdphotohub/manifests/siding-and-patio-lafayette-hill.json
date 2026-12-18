@@ -1,0 +1,58 @@
+{
+  "slug": "siding-and-patio-lafayette-hill",
+  "b2Prefix": "Galleries/projects/siding-and-patio-lafayette-hill",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-08-10",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbtvpn01jj3mnpv3cox33i",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbtvpn01jj3mnpv3cox33i.json"
+      },
+      "select": [
+        {
+          "n": 6,
+          "name": "finished-patio"
+        },
+        {
+          "n": 5,
+          "name": "patio-crew"
+        },
+        {
+          "n": 3,
+          "name": "mid-job"
+        },
+        {
+          "n": 9,
+          "name": "patio-construction"
+        },
+        {
+          "n": 11,
+          "name": "mounting-tv"
+        },
+        {
+          "n": 17,
+          "name": "garage-elevation"
+        },
+        {
+          "n": 16,
+          "name": "limewashed-entrance"
+        },
+        {
+          "n": 10,
+          "name": "stone-detail"
+        },
+        {
+          "n": 13,
+          "name": "siding-sky"
+        },
+        {
+          "n": 14,
+          "name": "light-fitting"
+        }
+      ]
+    }
+  ]
+}

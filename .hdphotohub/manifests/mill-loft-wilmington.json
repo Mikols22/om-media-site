@@ -1,0 +1,58 @@
+{
+  "slug": "mill-loft-wilmington",
+  "b2Prefix": "Galleries/projects/mill-loft-wilmington",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-04-08",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbv1ty03f33mnpvz3g7cg2",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbv1ty03f33mnpvz3g7cg2.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "mill-over-river"
+        },
+        {
+          "n": 5,
+          "name": "mill-from-water"
+        },
+        {
+          "n": 7,
+          "name": "living-steel-windows"
+        },
+        {
+          "n": 14,
+          "name": "open-plan"
+        },
+        {
+          "n": 19,
+          "name": "kitchen-waterfall"
+        },
+        {
+          "n": 20,
+          "name": "kitchen-stools"
+        },
+        {
+          "n": 8,
+          "name": "marble-fireplace"
+        },
+        {
+          "n": 27,
+          "name": "freestanding-tub"
+        },
+        {
+          "n": 28,
+          "name": "shower-tile"
+        },
+        {
+          "n": 31,
+          "name": "brandywine"
+        }
+      ]
+    }
+  ]
+}

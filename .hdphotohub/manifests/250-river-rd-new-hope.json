@@ -1,0 +1,58 @@
+{
+  "slug": "250-river-rd-new-hope",
+  "b2Prefix": "Galleries/projects/250-river-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-04-12",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnomh1tt000bl204558474os",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnomh1tt000bl204558474os.json"
+      },
+      "select": [
+        {
+          "n": 4,
+          "name": "mill-over-river"
+        },
+        {
+          "n": 2,
+          "name": "waterworks-terraces"
+        },
+        {
+          "n": 27,
+          "name": "river-from-balcony"
+        },
+        {
+          "n": 19,
+          "name": "kitchen"
+        },
+        {
+          "n": 17,
+          "name": "living-river"
+        },
+        {
+          "n": 18,
+          "name": "window-wall"
+        },
+        {
+          "n": 45,
+          "name": "living-green-sofa"
+        },
+        {
+          "n": 31,
+          "name": "bath"
+        },
+        {
+          "n": 35,
+          "name": "entrance"
+        },
+        {
+          "n": 43,
+          "name": "canal"
+        }
+      ]
+    }
+  ]
+}

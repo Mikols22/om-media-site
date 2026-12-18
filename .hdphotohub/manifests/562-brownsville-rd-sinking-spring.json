@@ -1,0 +1,54 @@
+{
+  "slug": "562-brownsville-rd-sinking-spring",
+  "b2Prefix": "Galleries/projects/562-brownsville-rd-sinking-spring",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-09-21",
+      "source": {
+        "system": "crm",
+        "projectId": "cmtlk8jxi0009l904ms3zu0fz",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmtlk8jxi0009l904ms3zu0fz.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "house-from-lawn"
+        },
+        {
+          "n": 4,
+          "name": "aerial-overhead"
+        },
+        {
+          "n": 5,
+          "name": "aerial-valley"
+        },
+        {
+          "n": 9,
+          "name": "aerial-rear"
+        },
+        {
+          "n": 16,
+          "name": "drive-approach"
+        },
+        {
+          "n": 32,
+          "name": "fields"
+        },
+        {
+          "n": 33,
+          "name": "terrace-columns"
+        },
+        {
+          "n": 35,
+          "name": "terrace-fire-table"
+        },
+        {
+          "n": 47,
+          "name": "house-through-trees"
+        }
+      ]
+    }
+  ]
+}

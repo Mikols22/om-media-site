@@ -1,0 +1,58 @@
+{
+  "slug": "8632-chapel-rd-new-hope",
+  "b2Prefix": "Galleries/projects/8632-chapel-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-05",
+      "source": {
+        "system": "crm",
+        "projectId": "cmsp35eta0001i5040nd2b7ef",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmsp35eta0001i5040nd2b7ef.json"
+      },
+      "select": [
+        {
+          "n": 29,
+          "name": "front-elevation"
+        },
+        {
+          "n": 27,
+          "name": "pool-terrace"
+        },
+        {
+          "n": 50,
+          "name": "kitchen-walnut"
+        },
+        {
+          "n": 45,
+          "name": "great-room"
+        },
+        {
+          "n": 7,
+          "name": "stone-fireplace"
+        },
+        {
+          "n": 37,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 42,
+          "name": "primary-bath"
+        },
+        {
+          "n": 40,
+          "name": "walk-in-closet"
+        },
+        {
+          "n": 24,
+          "name": "outdoor-kitchen"
+        },
+        {
+          "n": 34,
+          "name": "curved-office"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "17c-long-beach-blvd",
+  "b2Prefix": "Galleries/projects/17c-long-beach-blvd",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-06-08",
+      "source": {
+        "system": "crm",
+        "projectId": "cmpe88f680003js04scnle82m",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmpe88f680003js04scnle82m.json"
+      },
+      "select": [
+        {
+          "n": 19,
+          "name": "sunrise"
+        },
+        {
+          "n": 124,
+          "name": "twilight"
+        },
+        {
+          "n": 107,
+          "name": "pool-deck"
+        },
+        {
+          "n": 28,
+          "name": "curved-stair"
+        },
+        {
+          "n": 63,
+          "name": "living-ocean"
+        },
+        {
+          "n": 68,
+          "name": "kitchen-ocean"
+        },
+        {
+          "n": 95,
+          "name": "rooftop-deck"
+        },
+        {
+          "n": 112,
+          "name": "deck-dunes"
+        },
+        {
+          "n": 128,
+          "name": "fire-pit"
+        },
+        {
+          "n": 11,
+          "name": "open-ocean"
+        }
+      ]
+    }
+  ]
+}

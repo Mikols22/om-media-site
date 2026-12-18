@@ -1,0 +1,57 @@
+{
+  "slug": "gem-lab-st-davids",
+  "b2Prefix": "Galleries/projects/gem-lab-st-davids",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-04-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2971311
+      },
+      "select": [
+        {
+          "n": 19,
+          "name": "appraiser-loupe"
+        },
+        {
+          "n": 28,
+          "name": "gemologist"
+        },
+        {
+          "n": 22,
+          "name": "at-the-scope"
+        },
+        {
+          "n": 13,
+          "name": "team"
+        },
+        {
+          "n": 39,
+          "name": "screening-unit"
+        },
+        {
+          "n": 8,
+          "name": "instrument"
+        },
+        {
+          "n": 33,
+          "name": "microscope"
+        },
+        {
+          "n": 47,
+          "name": "watch-in-hand"
+        },
+        {
+          "n": 54,
+          "name": "watchmaker"
+        },
+        {
+          "n": 4,
+          "name": "consultation"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "new-house-levittown",
+  "b2Prefix": "Galleries/projects/new-house-levittown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-06-15",
+      "source": {
+        "system": "crm",
+        "projectId": "cmpo1tsjj0001ju0466w2lb99",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmpo1tsjj0001ju0466w2lb99.json"
+      },
+      "select": [
+        {
+          "n": 28,
+          "name": "house-street"
+        },
+        {
+          "n": 30,
+          "name": "house-lawn"
+        },
+        {
+          "n": 4,
+          "name": "white-kitchen"
+        },
+        {
+          "n": 5,
+          "name": "kitchen-far-side"
+        },
+        {
+          "n": 1,
+          "name": "entry-stair"
+        },
+        {
+          "n": 9,
+          "name": "primary-bath"
+        },
+        {
+          "n": 10,
+          "name": "walk-in-shower"
+        },
+        {
+          "n": 18,
+          "name": "covered-patio"
+        },
+        {
+          "n": 24,
+          "name": "upper-landing"
+        },
+        {
+          "n": 35,
+          "name": "front-door"
+        }
+      ]
+    }
+  ]
+}

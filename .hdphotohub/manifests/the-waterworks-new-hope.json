@@ -1,0 +1,57 @@
+{
+  "slug": "the-waterworks-new-hope",
+  "b2Prefix": "Galleries/projects/the-waterworks-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-03-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2931966
+      },
+      "select": [
+        {
+          "n": 4,
+          "name": "mill-from-river"
+        },
+        {
+          "n": 9,
+          "name": "complex-dam"
+        },
+        {
+          "n": 10,
+          "name": "aerial-valley"
+        },
+        {
+          "n": 18,
+          "name": "window-wall"
+        },
+        {
+          "n": 27,
+          "name": "balcony"
+        },
+        {
+          "n": 14,
+          "name": "kitchen"
+        },
+        {
+          "n": 15,
+          "name": "dining"
+        },
+        {
+          "n": 22,
+          "name": "bath"
+        },
+        {
+          "n": 35,
+          "name": "entrance-sign"
+        },
+        {
+          "n": 39,
+          "name": "courtyard"
+        }
+      ]
+    }
+  ]
+}
