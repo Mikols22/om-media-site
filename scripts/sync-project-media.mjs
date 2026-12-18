@@ -20,6 +20,7 @@ import { homedir, tmpdir } from "node:os";
 import { join } from "node:path";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
+import sharp from "sharp";
 
 const LONG_EDGE = 2048; // matches the CRM's own delivery derivative
 const dryRun = process.argv.includes("--dry-run");
@@ -149,11 +150,37 @@ for (const name of manifestNames) {
 
       try {
         // These can be 30-40MB originals; the default timeout gives up on them.
-        const res = await fetch(item.url, { signal: AbortSignal.timeout(180_000) });
+        // Retried because large transfers get cut off intermittently ("fetch
+        // failed" with no status) — observed mid-run here, where the identical
+        // URL downloaded fine seconds later. Across a few hundred files that
+        // is not an edge case, and an unattended backlog run must not lose a
+        // photograph to one dropped connection.
+        let res = null;
+        let lastError = null;
+        for (let attempt = 0; attempt < 4 && !res; attempt += 1) {
+          try {
+            res = await fetch(item.url, { signal: AbortSignal.timeout(180_000) });
+          } catch (error) {
+            lastError = error;
+            await new Promise((r) => setTimeout(r, 1000 * (attempt + 1)));
+          }
+        }
+        if (!res) throw lastError ?? new Error("download failed");
         if (!res.ok) { console.log(`    #${pick.n} download HTTP ${res.status} — skipped`); totalSkipped++; continue; }
         const raw = join(tmp, `raw-${file}`);
         writeFileSync(raw, Buffer.from(await res.arrayBuffer()));
-        execFileSync("sips", ["-Z", String(LONG_EDGE), "-s", "format", "jpeg", "-s", "formatOptions", "82", raw, "--out", join(tmp, file)], { stdio: "ignore" });
+        // Was `sips -Z`, which exists only on macOS, so this script could only
+        // ever run from Oscar's laptop — every image failed with
+        // "spawnSync sips ENOENT" anywhere else. sharp does the same job
+        // (longest edge to LONG_EDGE, JPEG q82) and runs on Linux too, so the
+        // back catalogue can be synced unattended. `.rotate()` applies the
+        // EXIF orientation, which sips did silently; without it a portrait
+        // frame uploads on its side.
+        await sharp(raw)
+          .rotate()
+          .resize(LONG_EDGE, LONG_EDGE, { fit: "inside", withoutEnlargement: true })
+          .jpeg({ quality: 82 })
+          .toFile(join(tmp, file));
         const bytes = readFileSync(join(tmp, file));
         await b2Upload(auth, dest, bytes);
         console.log(`    #${pick.n} -> ${file}  (${(bytes.length / 1024).toFixed(0)} KB)`);
