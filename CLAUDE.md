@@ -16,6 +16,15 @@ Marketing site + client tools for OM Media (video production / digital strategy 
 
 No test runner, no CI config, no `vercel.json`/`vercel.ts`. Checks: `npx tsc --noEmit`, `npm run lint`.
 
+**Before publishing any project page, run `npm run check:media`.** A project
+page is data: it compiles, builds and typechecks perfectly while naming
+photographs nobody ever uploaded. This happened — eighteen back-catalogue
+projects were generated, committed and nearly pushed with every image a 404,
+because the pages were generated from the curation step and
+`sync-project-media.mjs` had never been run for them. Nothing in the build,
+the typecheck or the lint says a word. `check:media` is the only thing that
+does; it exits non-zero and names the projects.
+
 ## Gotchas
 
 - **Don't export plain data from a `"use client"` module and import it into a server component / route handler.** Across the client boundary it becomes a client reference, so e.g. `.map` throws at render time (500, no type error). Shared data lives in `src/content/` (e.g. industry/category data is in `src/content/industries.ts`, not `IndustryGrid.tsx`).
