@@ -1,0 +1,86 @@
+{
+  "slug": "beach-house-margate-outside-interiors",
+  "title": "A Beach House — Margate",
+  "type": "Commercial",
+  "locality": "Margate City, NJ",
+  "client": {
+    "name": "Allison Morgan",
+    "role": "Interior Designer",
+    "company": "Outside Interiors"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "Interiors by Outside Interiors in a modern beach house in Margate — navy velvet, pale oak and a glass stair, with the ocean through every window.",
+  "intro": [
+    "A modern house right on the beach, and every room is set up to look at it. The designers used deep navy upholstery against white walls and pale oak, so the rooms stay grounded against the bright light off the water. The frames are taken with the windows in, exposed to hold the ocean.",
+    "The glass and oak stair is the piece of architecture worth a close look, and the small styling details — glassware on the bar, a coral on the table — finish the set."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-10-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 747369
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "house",
+          "alt": "The house from the street"
+        },
+        {
+          "n": 5,
+          "name": "balcony",
+          "alt": "A balcony over the beach"
+        },
+        {
+          "n": 12,
+          "name": "living-room",
+          "alt": "Living room in navy facing the ocean"
+        },
+        {
+          "n": 8,
+          "name": "fireplace-wall",
+          "alt": "The living room and its marble fireplace wall"
+        },
+        {
+          "n": 14,
+          "name": "kitchen",
+          "alt": "The kitchen island with the ocean beyond"
+        },
+        {
+          "n": 19,
+          "name": "dining",
+          "alt": "Dining table and chandelier"
+        },
+        {
+          "n": 24,
+          "name": "stair",
+          "alt": "The glass and oak stair"
+        },
+        {
+          "n": 33,
+          "name": "bedroom",
+          "alt": "A bedroom with a sculptural pendant"
+        },
+        {
+          "n": 39,
+          "name": "den",
+          "alt": "A den in blue and white facing the beach"
+        },
+        {
+          "n": 43,
+          "name": "bar-detail",
+          "alt": "Glassware against blue tile"
+        }
+      ]
+    }
+  ]
+}

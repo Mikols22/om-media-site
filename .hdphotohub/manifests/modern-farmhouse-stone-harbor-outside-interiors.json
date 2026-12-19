@@ -1,0 +1,57 @@
+{
+  "slug": "modern-farmhouse-stone-harbor-outside-interiors",
+  "b2Prefix": "Galleries/projects/modern-farmhouse-stone-harbor-outside-interiors",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-05-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 530341
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "front"
+        },
+        {
+          "n": 35,
+          "name": "great-room"
+        },
+        {
+          "n": 42,
+          "name": "dining"
+        },
+        {
+          "n": 32,
+          "name": "kitchen"
+        },
+        {
+          "n": 10,
+          "name": "stair"
+        },
+        {
+          "n": 94,
+          "name": "bar"
+        },
+        {
+          "n": 85,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 54,
+          "name": "pool"
+        },
+        {
+          "n": 66,
+          "name": "outdoor-dining"
+        },
+        {
+          "n": 97,
+          "name": "roof-deck"
+        }
+      ]
+    }
+  ]
+}

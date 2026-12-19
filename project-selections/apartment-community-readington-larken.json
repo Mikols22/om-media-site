@@ -16,7 +16,7 @@
     "Amenity photography",
     "Interior photography"
   ],
-  "description": "A new rental community in Readington for Larken Associates — the site against the hills, the clubhouse and pool, the dog park and playground, and the apartments.",
+  "description": "A rental community in Readington for Larken Associates, shot in 2022 and 2023 — the site against the hills, the clubhouse and pool, the play areas, and the apartments.",
   "intro": [
     "A new apartment community has to sell a lifestyle before it has residents, so the amenities come first: the pool deck with its loungers, the clubhouse lounge and screening room, the pet wash, the playground and the walking paths. The aerials put all of it in context against the Cushetunk hills.",
     "The apartments are shot clean and level — kitchen, living room, bath — because renters compare units room by room, and a flattering wide-angle that misleads them costs a lease."
@@ -24,7 +24,7 @@
   "shoots": [
     {
       "id": "main",
-      "label": "Shoot",
+      "label": "2023",
       "date": "2023-05-24",
       "source": {
         "system": "hdphotohub",
@@ -85,6 +85,47 @@
           "n": 57,
           "name": "buildings",
           "alt": "The residential buildings across the pond"
+        }
+      ]
+    },
+    {
+      "id": "shoot-2",
+      "label": "2022",
+      "date": "2022-09-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 743530
+      },
+      "images": [
+        {
+          "n": 7,
+          "name": "clubhouse-lounge",
+          "alt": "The clubhouse lounge and bar"
+        },
+        {
+          "n": 11,
+          "name": "cafe",
+          "alt": "Café seating in the clubhouse"
+        },
+        {
+          "n": 13,
+          "name": "games-room",
+          "alt": "The games room and pool table"
+        },
+        {
+          "n": 23,
+          "name": "fitness",
+          "alt": "The fitness centre"
+        },
+        {
+          "n": 46,
+          "name": "apartment-kitchen",
+          "alt": "An apartment kitchen with a breakfast bar"
+        },
+        {
+          "n": 53,
+          "name": "apartment-bedroom",
+          "alt": "An apartment bedroom"
         }
       ]
     }

@@ -1,0 +1,86 @@
+{
+  "slug": "bayfront-house-avalon-outside-interiors-gold",
+  "title": "A Bayfront House in Grey & Gold — Avalon",
+  "type": "Commercial",
+  "locality": "Avalon, NJ",
+  "client": {
+    "name": "Allison Morgan",
+    "role": "Interior Designer",
+    "company": "Outside Interiors"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "Interiors by Outside Interiors in a bayfront house in Avalon — grey, white and brushed gold, a glass stair, and every room facing the water.",
+  "intro": [
+    "A cool, quiet scheme of greys and whites lifted by brushed gold — starburst pendants, brass fittings, a gilded stair rail. The great room is vaulted and open to the bay, and it is shot down its length to show kitchen, dining and living as one space.",
+    "The stair, in glass and oak, is photographed from above and below; the bunk room, with its built-in ladder, is the frame families ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-03-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 487997
+      },
+      "images": [
+        {
+          "n": 62,
+          "name": "great-room",
+          "alt": "The great room under its vaulted ceiling"
+        },
+        {
+          "n": 65,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 66,
+          "name": "dining",
+          "alt": "The dining table and the kitchen"
+        },
+        {
+          "n": 6,
+          "name": "family-room",
+          "alt": "A family room facing the bay"
+        },
+        {
+          "n": 2,
+          "name": "stair",
+          "alt": "The glass and oak stair"
+        },
+        {
+          "n": 47,
+          "name": "stair-from-above",
+          "alt": "Looking down the stair"
+        },
+        {
+          "n": 34,
+          "name": "pendant",
+          "alt": "A gold starburst pendant"
+        },
+        {
+          "n": 24,
+          "name": "bedroom",
+          "alt": "A bedroom with a view of the lagoon"
+        },
+        {
+          "n": 51,
+          "name": "bunk-room",
+          "alt": "A bunk room with built-in beds"
+        },
+        {
+          "n": 56,
+          "name": "bath",
+          "alt": "A long double vanity"
+        }
+      ]
+    }
+  ]
+}

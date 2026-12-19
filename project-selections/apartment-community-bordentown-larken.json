@@ -1,0 +1,86 @@
+{
+  "slug": "apartment-community-bordentown-larken",
+  "title": "An Apartment Community — Bordentown",
+  "type": "Commercial",
+  "locality": "Bordentown, NJ",
+  "client": {
+    "name": "Larken Associates",
+    "role": "Developer"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Aerial photography",
+    "Amenity photography"
+  ],
+  "description": "A new rental community in Bordentown for Larken Associates — the buildings, the clubhouse, the pool and the play areas.",
+  "intro": [
+    "Shot when the community was newly finished, so the set leads with amenities rather than leasing interiors: the clubhouse lounge and games room, the fitness centre, the pool deck with its umbrellas, the playground and the pet wash.",
+    "The buildings themselves are photographed from the street and the roundabout at the centre of the site, and the aerial shows how the whole community fits together around it."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-09-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746764
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "buildings",
+          "alt": "The residential buildings along the street"
+        },
+        {
+          "n": 3,
+          "name": "courtyard",
+          "alt": "Between the buildings at sunset"
+        },
+        {
+          "n": 5,
+          "name": "clubhouse",
+          "alt": "The clubhouse entrance"
+        },
+        {
+          "n": 8,
+          "name": "lounge",
+          "alt": "The clubhouse lounge"
+        },
+        {
+          "n": 12,
+          "name": "games-room",
+          "alt": "The games room"
+        },
+        {
+          "n": 16,
+          "name": "pool",
+          "alt": "The pool deck"
+        },
+        {
+          "n": 21,
+          "name": "outdoor-dining",
+          "alt": "Outdoor dining under umbrellas"
+        },
+        {
+          "n": 24,
+          "name": "playground",
+          "alt": "The playground"
+        },
+        {
+          "n": 40,
+          "name": "roundabout",
+          "alt": "The roundabout at the heart of the site"
+        },
+        {
+          "n": 42,
+          "name": "aerial",
+          "alt": "The community from the air"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "beach-house-avalon-dl-miner",
+  "b2Prefix": "Galleries/projects/beach-house-avalon-dl-miner",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-09-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746770
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 17,
+          "name": "great-room"
+        },
+        {
+          "n": 19,
+          "name": "kitchen"
+        },
+        {
+          "n": 23,
+          "name": "dining"
+        },
+        {
+          "n": 16,
+          "name": "beams"
+        },
+        {
+          "n": 15,
+          "name": "stair"
+        },
+        {
+          "n": 9,
+          "name": "bunk-room"
+        },
+        {
+          "n": 36,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 32,
+          "name": "vanity"
+        },
+        {
+          "n": 40,
+          "name": "plunge-pool"
+        }
+      ]
+    }
+  ]
+}

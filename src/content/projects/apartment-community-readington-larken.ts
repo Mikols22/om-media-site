@@ -17,14 +17,21 @@ export const project: Project = {
   slug: "apartment-community-readington-larken",
   title: "An Apartment Community — Readington",
   description:
-    "A new rental community in Readington for Larken Associates — the site against the hills, the clubhouse and pool, the dog park and playground, and the apartments.",
+    "A rental community in Readington for Larken Associates, shot in 2022 and 2023 — the site against the hills, the clubhouse and pool, the play areas, and the apartments.",
   type: "Commercial",
 
   shoots: [
     {
       id: "main",
+      label: "2023",
       date: "2023-05-24",
       source: { system: "hdphotohub", siteId: 962449 },
+    },
+    {
+      id: "shoot-2",
+      label: "2022",
+      date: "2022-09-19",
+      source: { system: "hdphotohub", siteId: 743530 },
     },
   ],
 
@@ -57,5 +64,11 @@ export const project: Project = {
     image("main", "09-kitchen.jpg", "An apartment kitchen"),
     image("main", "10-living-room.jpg", "An apartment living room with sliding doors"),
     image("main", "11-buildings.jpg", "The residential buildings across the pond"),
+    image("shoot-2", "01-clubhouse-lounge.jpg", "The clubhouse lounge and bar"),
+    image("shoot-2", "02-cafe.jpg", "Café seating in the clubhouse"),
+    image("shoot-2", "03-games-room.jpg", "The games room and pool table"),
+    image("shoot-2", "04-fitness.jpg", "The fitness centre"),
+    image("shoot-2", "05-apartment-kitchen.jpg", "An apartment kitchen with a breakfast bar"),
+    image("shoot-2", "06-apartment-bedroom.jpg", "An apartment bedroom"),
   ],
 };

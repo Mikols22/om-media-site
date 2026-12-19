@@ -1,0 +1,85 @@
+{
+  "slug": "beach-house-avalon-dl-miner",
+  "title": "A Beach House — Avalon (D.L. Miner)",
+  "type": "Commercial",
+  "locality": "Avalon, NJ",
+  "client": {
+    "name": "D.L. Miner Construction",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A D.L. Miner Construction house in Avalon — double porches out front, pale oak and woven textures inside, and a plunge pool in the yard.",
+  "intro": [
+    "The front of the house is two deep porches, one above the other, and it is shot square on to show how they stack. Inside, the build is all pale oak — floors, beams in a grid over the great room, a stair in black steel and oak — with woven pendants throughout.",
+    "The bunk room with its oak ladders and the plunge pool in the side yard are the two frames a summer renter will remember, so both are in."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-09-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746770
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house and its double porches"
+        },
+        {
+          "n": 17,
+          "name": "great-room",
+          "alt": "The great room under a grid of oak beams"
+        },
+        {
+          "n": 19,
+          "name": "kitchen",
+          "alt": "The kitchen island and woven pendants"
+        },
+        {
+          "n": 23,
+          "name": "dining",
+          "alt": "The round dining table by the windows"
+        },
+        {
+          "n": 16,
+          "name": "beams",
+          "alt": "Oak beams in the ceiling"
+        },
+        {
+          "n": 15,
+          "name": "stair",
+          "alt": "The black steel and oak stair"
+        },
+        {
+          "n": 9,
+          "name": "bunk-room",
+          "alt": "A bunk room with oak ladders"
+        },
+        {
+          "n": 36,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 32,
+          "name": "vanity",
+          "alt": "An oak vanity with brass fittings"
+        },
+        {
+          "n": 40,
+          "name": "plunge-pool",
+          "alt": "The plunge pool and outdoor room"
+        }
+      ]
+    }
+  ]
+}

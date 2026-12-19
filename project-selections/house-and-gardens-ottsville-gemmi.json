@@ -1,0 +1,93 @@
+{
+  "slug": "house-and-gardens-ottsville-gemmi",
+  "title": "A House & Gardens — Ottsville",
+  "type": "Commercial",
+  "locality": "Ottsville, PA",
+  "client": {
+    "name": "John Gemmi",
+    "role": "Builder",
+    "company": "Gemmi Construction"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Aerial photography",
+    "Interior photography",
+    "Landscape photography"
+  ],
+  "description": "A Gemmi Construction house in Ottsville set in a landscape of ponds, boulders and pavilions — shot in autumn, at Christmas, and on a summer evening.",
+  "intro": [
+    "The property is as much landscape as house: a natural pond with a dock, boulder streams, a timber pavilion, a long pool. The best of it was taken on a summer evening with the low sun through the trees, and from the air, which shows how the house, the water and the gardens were planned together.",
+    "Inside, the builder's work is a white kitchen with a big island, a vaulted great room with a stone fireplace — photographed at Christmas with the tree up — and a lower level with a bar and a screening room."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-12-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 439493
+      },
+      "images": [
+        {
+          "n": 117,
+          "name": "aerial",
+          "alt": "The house, pool and pond from the air"
+        },
+        {
+          "n": 121,
+          "name": "pond",
+          "alt": "The house across the pond at sunset"
+        },
+        {
+          "n": 124,
+          "name": "pool-aerial",
+          "alt": "The pool and terrace from above"
+        },
+        {
+          "n": 133,
+          "name": "pavilion",
+          "alt": "The timber pavilion"
+        },
+        {
+          "n": 162,
+          "name": "stream",
+          "alt": "A boulder stream"
+        },
+        {
+          "n": 144,
+          "name": "pool",
+          "alt": "The long pool at dusk"
+        },
+        {
+          "n": 24,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 57,
+          "name": "great-room",
+          "alt": "The vaulted great room at Christmas"
+        },
+        {
+          "n": 102,
+          "name": "bar",
+          "alt": "The lower-level bar"
+        },
+        {
+          "n": 107,
+          "name": "cinema",
+          "alt": "The screening room"
+        },
+        {
+          "n": 94,
+          "name": "courtyard",
+          "alt": "The covered courtyard at the entrance"
+        }
+      ]
+    }
+  ]
+}

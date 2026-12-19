@@ -1,0 +1,86 @@
+{
+  "slug": "shore-house-avalon-outside-interiors-pink",
+  "title": "A Playful Shore House — Avalon",
+  "type": "Commercial",
+  "locality": "Avalon, NJ",
+  "client": {
+    "name": "Allison Morgan",
+    "role": "Interior Designer",
+    "company": "Outside Interiors"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "Interiors by Outside Interiors in an Avalon shore house — woven pendants, white oak panelling, a pink fridge and striped poolside furniture.",
+  "intro": [
+    "This is the designers having fun: a pink retro fridge against navy cabinetry, peach and rattan in a girl's bedroom, a sculptural hand chair, striped upholstery by the pool. The bones are calm — white walls, white oak, woven pendants — so the colour lands where it is meant to.",
+    "The primary bath, wrapped in white oak with a marble tub, is the most grown-up room in the house, and it is shot to show the warmth of the wood against the stone."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-03-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 486096
+      },
+      "images": [
+        {
+          "n": 6,
+          "name": "front",
+          "alt": "The house and its double porches"
+        },
+        {
+          "n": 16,
+          "name": "kitchen",
+          "alt": "The kitchen under woven pendants"
+        },
+        {
+          "n": 22,
+          "name": "living-room",
+          "alt": "The living room in green and blue"
+        },
+        {
+          "n": 26,
+          "name": "porch",
+          "alt": "The covered porch"
+        },
+        {
+          "n": 36,
+          "name": "pool",
+          "alt": "The pool and pool house"
+        },
+        {
+          "n": 37,
+          "name": "pool-house",
+          "alt": "Striped seating in the pool house"
+        },
+        {
+          "n": 41,
+          "name": "bedroom",
+          "alt": "A bedroom in peach and rattan"
+        },
+        {
+          "n": 44,
+          "name": "pink-fridge",
+          "alt": "A pink fridge in navy cabinetry"
+        },
+        {
+          "n": 52,
+          "name": "bath",
+          "alt": "The bath wrapped in white oak"
+        },
+        {
+          "n": 35,
+          "name": "hand-chair",
+          "alt": "A sculptural hand chair"
+        }
+      ]
+    }
+  ]
+}

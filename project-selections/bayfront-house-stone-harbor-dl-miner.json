@@ -1,0 +1,85 @@
+{
+  "slug": "bayfront-house-stone-harbor-dl-miner",
+  "title": "A Bayfront House — Stone Harbor (D.L. Miner)",
+  "type": "Commercial",
+  "locality": "Stone Harbor, NJ",
+  "client": {
+    "name": "D.L. Miner Construction",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A D.L. Miner Construction house on the bay in Stone Harbor — layered porches, a pool on the water, and a stair that winds up three floors.",
+  "intro": [
+    "The builder's work shows best in the parts a buyer walks through: an arched red front door, a stair that coils up three storeys, panelled built-ins and a kitchen in navy and white. The stair is photographed straight up its well, because no other angle shows it.",
+    "The back of the house opens onto the bay, with a pool deck at the water and a screened porch above it, shot on a clear day with the marsh behind."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-09-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746515
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house from the street"
+        },
+        {
+          "n": 4,
+          "name": "front-door",
+          "alt": "The arched red front door"
+        },
+        {
+          "n": 9,
+          "name": "pool",
+          "alt": "The pool deck over the bay"
+        },
+        {
+          "n": 19,
+          "name": "stair",
+          "alt": "The stair from below"
+        },
+        {
+          "n": 22,
+          "name": "family-room",
+          "alt": "Family room facing the water"
+        },
+        {
+          "n": 29,
+          "name": "porch",
+          "alt": "The screened porch over the bay"
+        },
+        {
+          "n": 30,
+          "name": "kitchen",
+          "alt": "The kitchen in white and navy"
+        },
+        {
+          "n": 36,
+          "name": "bunk-room",
+          "alt": "A bunk room in navy"
+        },
+        {
+          "n": 40,
+          "name": "bath",
+          "alt": "A double vanity in white marble"
+        },
+        {
+          "n": 56,
+          "name": "roof-deck",
+          "alt": "The roof deck over the marsh"
+        }
+      ]
+    }
+  ]
+}

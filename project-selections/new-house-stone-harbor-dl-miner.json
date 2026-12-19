@@ -1,0 +1,85 @@
+{
+  "slug": "new-house-stone-harbor-dl-miner",
+  "title": "A New House — Stone Harbor (D.L. Miner)",
+  "type": "Commercial",
+  "locality": "Stone Harbor, NJ",
+  "client": {
+    "name": "D.L. Miner Construction",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A new house by D.L. Miner Construction in Stone Harbor — white board and batten outside, exposed trusses over the great room inside.",
+  "intro": [
+    "The house is a crisp white farmhouse from the street, and the builder's best work is upstairs: an open great room under exposed timber trusses, with the kitchen, dining and living spaces sharing one vaulted ceiling.",
+    "The set keeps to that room and the bedrooms off it, plus the details that a builder is proud of — the stair, the hardware, a tiled range wall — with a covered deck at the back looking over the rooftops to the water."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-09-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746519
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house at dusk from the street"
+        },
+        {
+          "n": 11,
+          "name": "great-room",
+          "alt": "The great room under exposed trusses"
+        },
+        {
+          "n": 12,
+          "name": "kitchen-and-living",
+          "alt": "The kitchen and living room together"
+        },
+        {
+          "n": 13,
+          "name": "trusses",
+          "alt": "The timber trusses over the kitchen"
+        },
+        {
+          "n": 14,
+          "name": "deck",
+          "alt": "The covered deck over the town"
+        },
+        {
+          "n": 15,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 16,
+          "name": "bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 28,
+          "name": "range-wall",
+          "alt": "The range against patterned tile"
+        },
+        {
+          "n": 6,
+          "name": "bunk-room",
+          "alt": "A bedroom with twin beds in navy stripes"
+        },
+        {
+          "n": 8,
+          "name": "den",
+          "alt": "A den with a sectional sofa"
+        }
+      ]
+    }
+  ]
+}

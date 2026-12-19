@@ -1,0 +1,85 @@
+{
+  "slug": "beach-house-ocean-city-dl-miner",
+  "title": "A Beach House — Ocean City (D.L. Miner)",
+  "type": "Commercial",
+  "locality": "Ocean City, NJ",
+  "client": {
+    "name": "D.L. Miner Construction",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A D.L. Miner Construction house in Ocean City — double porches, a white oak stair, and a bright kitchen in white and brass.",
+  "intro": [
+    "The house is classic Jersey shore: two deep porches facing the street, cedar shingle and white trim. Inside it is bright white with white oak floors and an oak-capped stair, and the builder's finish carpentry is in the built-ins around the fireplace and the panelled kitchen.",
+    "It is photographed simply and evenly — a light, clean house shot the way someone would actually see it on a summer morning."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-05-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 543795
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "street",
+          "alt": "The house on its corner"
+        },
+        {
+          "n": 3,
+          "name": "front",
+          "alt": "The double porches"
+        },
+        {
+          "n": 6,
+          "name": "stair",
+          "alt": "The oak-capped stair"
+        },
+        {
+          "n": 14,
+          "name": "living-room",
+          "alt": "Living room with built-ins around the fireplace"
+        },
+        {
+          "n": 20,
+          "name": "great-room",
+          "alt": "The great room and kitchen"
+        },
+        {
+          "n": 21,
+          "name": "kitchen",
+          "alt": "The kitchen island"
+        },
+        {
+          "n": 24,
+          "name": "kitchen-wide",
+          "alt": "The kitchen and its lantern pendant"
+        },
+        {
+          "n": 8,
+          "name": "bedroom",
+          "alt": "A bedroom in blue and white"
+        },
+        {
+          "n": 29,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom and balcony"
+        },
+        {
+          "n": 31,
+          "name": "roof-deck",
+          "alt": "The roof deck over the town"
+        }
+      ]
+    }
+  ]
+}

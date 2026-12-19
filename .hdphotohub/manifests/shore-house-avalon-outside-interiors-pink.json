@@ -1,0 +1,57 @@
+{
+  "slug": "shore-house-avalon-outside-interiors-pink",
+  "b2Prefix": "Galleries/projects/shore-house-avalon-outside-interiors-pink",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-03-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 486096
+      },
+      "select": [
+        {
+          "n": 6,
+          "name": "front"
+        },
+        {
+          "n": 16,
+          "name": "kitchen"
+        },
+        {
+          "n": 22,
+          "name": "living-room"
+        },
+        {
+          "n": 26,
+          "name": "porch"
+        },
+        {
+          "n": 36,
+          "name": "pool"
+        },
+        {
+          "n": 37,
+          "name": "pool-house"
+        },
+        {
+          "n": 41,
+          "name": "bedroom"
+        },
+        {
+          "n": 44,
+          "name": "pink-fridge"
+        },
+        {
+          "n": 52,
+          "name": "bath"
+        },
+        {
+          "n": 35,
+          "name": "hand-chair"
+        }
+      ]
+    }
+  ]
+}

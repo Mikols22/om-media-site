@@ -1,0 +1,57 @@
+{
+  "slug": "bayfront-house-stone-harbor-dl-miner",
+  "b2Prefix": "Galleries/projects/bayfront-house-stone-harbor-dl-miner",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-09-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746515
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "front-door"
+        },
+        {
+          "n": 9,
+          "name": "pool"
+        },
+        {
+          "n": 19,
+          "name": "stair"
+        },
+        {
+          "n": 22,
+          "name": "family-room"
+        },
+        {
+          "n": 29,
+          "name": "porch"
+        },
+        {
+          "n": 30,
+          "name": "kitchen"
+        },
+        {
+          "n": 36,
+          "name": "bunk-room"
+        },
+        {
+          "n": 40,
+          "name": "bath"
+        },
+        {
+          "n": 56,
+          "name": "roof-deck"
+        }
+      ]
+    }
+  ]
+}

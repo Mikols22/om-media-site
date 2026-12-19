@@ -1,0 +1,57 @@
+{
+  "slug": "beach-house-ocean-city-dl-miner",
+  "b2Prefix": "Galleries/projects/beach-house-ocean-city-dl-miner",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-05-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 543795
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "street"
+        },
+        {
+          "n": 3,
+          "name": "front"
+        },
+        {
+          "n": 6,
+          "name": "stair"
+        },
+        {
+          "n": 14,
+          "name": "living-room"
+        },
+        {
+          "n": 20,
+          "name": "great-room"
+        },
+        {
+          "n": 21,
+          "name": "kitchen"
+        },
+        {
+          "n": 24,
+          "name": "kitchen-wide"
+        },
+        {
+          "n": 8,
+          "name": "bedroom"
+        },
+        {
+          "n": 29,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 31,
+          "name": "roof-deck"
+        }
+      ]
+    }
+  ]
+}

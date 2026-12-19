@@ -4,7 +4,7 @@
   "shoots": [
     {
       "id": "main",
-      "label": "Shoot",
+      "label": "2023",
       "date": "2023-05-24",
       "source": {
         "system": "hdphotohub",
@@ -54,6 +54,41 @@
         {
           "n": 57,
           "name": "buildings"
+        }
+      ]
+    },
+    {
+      "id": "shoot-2",
+      "label": "2022",
+      "date": "2022-09-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 743530
+      },
+      "select": [
+        {
+          "n": 7,
+          "name": "clubhouse-lounge"
+        },
+        {
+          "n": 11,
+          "name": "cafe"
+        },
+        {
+          "n": 13,
+          "name": "games-room"
+        },
+        {
+          "n": 23,
+          "name": "fitness"
+        },
+        {
+          "n": 46,
+          "name": "apartment-kitchen"
+        },
+        {
+          "n": 53,
+          "name": "apartment-bedroom"
         }
       ]
     }

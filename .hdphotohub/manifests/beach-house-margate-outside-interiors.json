@@ -1,0 +1,57 @@
+{
+  "slug": "beach-house-margate-outside-interiors",
+  "b2Prefix": "Galleries/projects/beach-house-margate-outside-interiors",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-10-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 747369
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "house"
+        },
+        {
+          "n": 5,
+          "name": "balcony"
+        },
+        {
+          "n": 12,
+          "name": "living-room"
+        },
+        {
+          "n": 8,
+          "name": "fireplace-wall"
+        },
+        {
+          "n": 14,
+          "name": "kitchen"
+        },
+        {
+          "n": 19,
+          "name": "dining"
+        },
+        {
+          "n": 24,
+          "name": "stair"
+        },
+        {
+          "n": 33,
+          "name": "bedroom"
+        },
+        {
+          "n": 39,
+          "name": "den"
+        },
+        {
+          "n": 43,
+          "name": "bar-detail"
+        }
+      ]
+    }
+  ]
+}

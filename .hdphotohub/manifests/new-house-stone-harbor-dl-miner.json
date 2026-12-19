@@ -1,0 +1,57 @@
+{
+  "slug": "new-house-stone-harbor-dl-miner",
+  "b2Prefix": "Galleries/projects/new-house-stone-harbor-dl-miner",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-09-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746519
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 11,
+          "name": "great-room"
+        },
+        {
+          "n": 12,
+          "name": "kitchen-and-living"
+        },
+        {
+          "n": 13,
+          "name": "trusses"
+        },
+        {
+          "n": 14,
+          "name": "deck"
+        },
+        {
+          "n": 15,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 16,
+          "name": "bath"
+        },
+        {
+          "n": 28,
+          "name": "range-wall"
+        },
+        {
+          "n": 6,
+          "name": "bunk-room"
+        },
+        {
+          "n": 8,
+          "name": "den"
+        }
+      ]
+    }
+  ]
+}

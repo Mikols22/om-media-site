@@ -1,0 +1,61 @@
+{
+  "slug": "house-and-gardens-ottsville-gemmi",
+  "b2Prefix": "Galleries/projects/house-and-gardens-ottsville-gemmi",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-12-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 439493
+      },
+      "select": [
+        {
+          "n": 117,
+          "name": "aerial"
+        },
+        {
+          "n": 121,
+          "name": "pond"
+        },
+        {
+          "n": 124,
+          "name": "pool-aerial"
+        },
+        {
+          "n": 133,
+          "name": "pavilion"
+        },
+        {
+          "n": 162,
+          "name": "stream"
+        },
+        {
+          "n": 144,
+          "name": "pool"
+        },
+        {
+          "n": 24,
+          "name": "kitchen"
+        },
+        {
+          "n": 57,
+          "name": "great-room"
+        },
+        {
+          "n": 102,
+          "name": "bar"
+        },
+        {
+          "n": 107,
+          "name": "cinema"
+        },
+        {
+          "n": 94,
+          "name": "courtyard"
+        }
+      ]
+    }
+  ]
+}

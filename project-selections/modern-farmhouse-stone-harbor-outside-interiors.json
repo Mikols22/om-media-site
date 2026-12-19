@@ -1,0 +1,87 @@
+{
+  "slug": "modern-farmhouse-stone-harbor-outside-interiors",
+  "title": "A Modern Farmhouse — Stone Harbor",
+  "type": "Commercial",
+  "locality": "Stone Harbor, NJ",
+  "client": {
+    "name": "Allison Morgan",
+    "role": "Interior Designer",
+    "company": "Outside Interiors"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Architectural photography",
+    "Detail photography"
+  ],
+  "description": "Interiors by Outside Interiors in a new Stone Harbor house — a white great room under a vaulted ceiling, a glass stair, a long pool and a pool house.",
+  "intro": [
+    "Inside, the house is one big white room under a vaulted ceiling with a wall of glass at the gable end, and the designers furnished it in grey and soft blue to keep it calm. The glass and oak stair, the wave-print wallpaper at the bar and the patterned headboard in the primary bedroom are the details that carry the scheme.",
+    "Outside there is a long lap pool, a pool house with a glass wall, and a covered outdoor dining room, all in pale stone — shot under a clear sky to keep the whites clean."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-05-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 530341
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "front",
+          "alt": "The house from the street"
+        },
+        {
+          "n": 35,
+          "name": "great-room",
+          "alt": "The great room under its vaulted ceiling"
+        },
+        {
+          "n": 42,
+          "name": "dining",
+          "alt": "Dining and living under the gable window"
+        },
+        {
+          "n": 32,
+          "name": "kitchen",
+          "alt": "The white kitchen and island"
+        },
+        {
+          "n": 10,
+          "name": "stair",
+          "alt": "The oak and glass stair"
+        },
+        {
+          "n": 94,
+          "name": "bar",
+          "alt": "A bar against wave-print wallpaper"
+        },
+        {
+          "n": 85,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom and its patterned headboard"
+        },
+        {
+          "n": 54,
+          "name": "pool",
+          "alt": "The long pool and pool house"
+        },
+        {
+          "n": 66,
+          "name": "outdoor-dining",
+          "alt": "Covered outdoor dining by the pool"
+        },
+        {
+          "n": 97,
+          "name": "roof-deck",
+          "alt": "The roof deck"
+        }
+      ]
+    }
+  ]
+}

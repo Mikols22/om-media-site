@@ -1,0 +1,57 @@
+{
+  "slug": "apartment-community-bordentown-larken",
+  "b2Prefix": "Galleries/projects/apartment-community-bordentown-larken",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-09-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746764
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "buildings"
+        },
+        {
+          "n": 3,
+          "name": "courtyard"
+        },
+        {
+          "n": 5,
+          "name": "clubhouse"
+        },
+        {
+          "n": 8,
+          "name": "lounge"
+        },
+        {
+          "n": 12,
+          "name": "games-room"
+        },
+        {
+          "n": 16,
+          "name": "pool"
+        },
+        {
+          "n": 21,
+          "name": "outdoor-dining"
+        },
+        {
+          "n": 24,
+          "name": "playground"
+        },
+        {
+          "n": 40,
+          "name": "roundabout"
+        },
+        {
+          "n": 42,
+          "name": "aerial"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "bayfront-house-avalon-outside-interiors-gold",
+  "b2Prefix": "Galleries/projects/bayfront-house-avalon-outside-interiors-gold",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-03-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 487997
+      },
+      "select": [
+        {
+          "n": 62,
+          "name": "great-room"
+        },
+        {
+          "n": 65,
+          "name": "kitchen"
+        },
+        {
+          "n": 66,
+          "name": "dining"
+        },
+        {
+          "n": 6,
+          "name": "family-room"
+        },
+        {
+          "n": 2,
+          "name": "stair"
+        },
+        {
+          "n": 47,
+          "name": "stair-from-above"
+        },
+        {
+          "n": 34,
+          "name": "pendant"
+        },
+        {
+          "n": 24,
+          "name": "bedroom"
+        },
+        {
+          "n": 51,
+          "name": "bunk-room"
+        },
+        {
+          "n": 56,
+          "name": "bath"
+        }
+      ]
+    }
+  ]
+}
