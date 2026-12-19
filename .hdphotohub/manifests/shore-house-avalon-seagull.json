@@ -1,0 +1,41 @@
+{
+  "slug": "shore-house-avalon-seagull",
+  "b2Prefix": "Galleries/projects/shore-house-avalon-seagull",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2022",
+      "date": "2022-04-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 549870
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 4,
+          "name": "photo-03"
+        },
+        {
+          "n": 6,
+          "name": "photo-04"
+        },
+        {
+          "n": 7,
+          "name": "photo-05"
+        },
+        {
+          "n": 9,
+          "name": "photo-06"
+        }
+      ]
+    }
+  ]
+}

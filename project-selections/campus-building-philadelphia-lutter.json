@@ -1,0 +1,64 @@
+{
+  "slug": "campus-building-philadelphia-lutter",
+  "title": "A Campus Building — Philadelphia",
+  "type": "Commercial",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Lutter, Inc.",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A new university building in North Philadelphia, built by Lutter, Inc., photographed from the air.",
+  "intro": [
+    "Aerial coverage of the finished building in its campus setting."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2025",
+      "date": "2025-04-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2101323
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Campus Building — Philadelphia — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "A Campus Building — Philadelphia — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "A Campus Building — Philadelphia — photo 3"
+        },
+        {
+          "n": 15,
+          "name": "photo-04",
+          "alt": "A Campus Building — Philadelphia — photo 4"
+        },
+        {
+          "n": 19,
+          "name": "photo-05",
+          "alt": "A Campus Building — Philadelphia — photo 5"
+        },
+        {
+          "n": 24,
+          "name": "photo-06",
+          "alt": "A Campus Building — Philadelphia — photo 6"
+        }
+      ]
+    }
+  ]
+}

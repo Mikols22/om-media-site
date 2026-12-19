@@ -1,0 +1,41 @@
+{
+  "slug": "warm-modern-interior-villanova",
+  "b2Prefix": "Galleries/projects/warm-modern-interior-villanova",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2024",
+      "date": "2024-10-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1694117
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 5,
+          "name": "photo-03"
+        },
+        {
+          "n": 7,
+          "name": "photo-04"
+        },
+        {
+          "n": 9,
+          "name": "photo-05"
+        },
+        {
+          "n": 11,
+          "name": "photo-06"
+        }
+      ]
+    }
+  ]
+}

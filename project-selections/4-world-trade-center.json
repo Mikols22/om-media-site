@@ -1,0 +1,75 @@
+{
+  "slug": "4-world-trade-center",
+  "title": "4 World Trade Center",
+  "type": "Commercial",
+  "locality": "New York, NY",
+  "client": {
+    "name": "Courtney Squicciarini",
+    "role": "Client",
+    "company": "Silverstein Properties"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "Amenity and office floors at 4 World Trade Center for Silverstein Properties — lounges, work spaces and the views over the harbour.",
+  "intro": [
+    "A tenant-marketing shoot high in the tower: furnished lounges, a timber-lined work room and open offices, with Lower Manhattan beyond the glass."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2023",
+      "date": "2023-02-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 864528
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "4 World Trade Center — photo 1"
+        },
+        {
+          "n": 10,
+          "name": "photo-02",
+          "alt": "4 World Trade Center — photo 2"
+        },
+        {
+          "n": 17,
+          "name": "photo-03",
+          "alt": "4 World Trade Center — photo 3"
+        },
+        {
+          "n": 25,
+          "name": "photo-04",
+          "alt": "4 World Trade Center — photo 4"
+        },
+        {
+          "n": 32,
+          "name": "photo-05",
+          "alt": "4 World Trade Center — photo 5"
+        },
+        {
+          "n": 40,
+          "name": "photo-06",
+          "alt": "4 World Trade Center — photo 6"
+        },
+        {
+          "n": 48,
+          "name": "photo-07",
+          "alt": "4 World Trade Center — photo 7"
+        },
+        {
+          "n": 56,
+          "name": "photo-08",
+          "alt": "4 World Trade Center — photo 8"
+        }
+      ]
+    }
+  ]
+}

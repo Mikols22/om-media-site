@@ -1,0 +1,49 @@
+{
+  "slug": "country-estate-ottsville-gemmi",
+  "b2Prefix": "Galleries/projects/country-estate-ottsville-gemmi",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2022",
+      "date": "2022-10-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 751798
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 14,
+          "name": "photo-02"
+        },
+        {
+          "n": 27,
+          "name": "photo-03"
+        },
+        {
+          "n": 40,
+          "name": "photo-04"
+        },
+        {
+          "n": 52,
+          "name": "photo-05"
+        },
+        {
+          "n": 65,
+          "name": "photo-06"
+        },
+        {
+          "n": 78,
+          "name": "photo-07"
+        },
+        {
+          "n": 91,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

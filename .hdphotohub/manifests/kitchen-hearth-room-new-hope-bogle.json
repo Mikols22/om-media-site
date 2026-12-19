@@ -1,0 +1,41 @@
+{
+  "slug": "kitchen-hearth-room-new-hope-bogle",
+  "b2Prefix": "Galleries/projects/kitchen-hearth-room-new-hope-bogle",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2021",
+      "date": "2021-10-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 393394
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        },
+        {
+          "n": 6,
+          "name": "photo-06"
+        }
+      ]
+    }
+  ]
+}

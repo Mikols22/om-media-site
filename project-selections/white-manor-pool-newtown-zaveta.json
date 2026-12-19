@@ -1,0 +1,74 @@
+{
+  "slug": "white-manor-pool-newtown-zaveta",
+  "title": "A White Manor and Pool — Newtown",
+  "type": "Commercial",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Zaveta Custom Homes",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A white manor house in Newtown by Zaveta Custom Homes — a long kitchen, a wine wall and a pool over the fields.",
+  "intro": [
+    "A bright, crisp house with a glass wine display and a pool looking out across open country."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2023",
+      "date": "2023-09-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1107093
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A White Manor and Pool — Newtown — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "A White Manor and Pool — Newtown — photo 2"
+        },
+        {
+          "n": 17,
+          "name": "photo-03",
+          "alt": "A White Manor and Pool — Newtown — photo 3"
+        },
+        {
+          "n": 25,
+          "name": "photo-04",
+          "alt": "A White Manor and Pool — Newtown — photo 4"
+        },
+        {
+          "n": 34,
+          "name": "photo-05",
+          "alt": "A White Manor and Pool — Newtown — photo 5"
+        },
+        {
+          "n": 42,
+          "name": "photo-06",
+          "alt": "A White Manor and Pool — Newtown — photo 6"
+        },
+        {
+          "n": 50,
+          "name": "photo-07",
+          "alt": "A White Manor and Pool — Newtown — photo 7"
+        },
+        {
+          "n": 58,
+          "name": "photo-08",
+          "alt": "A White Manor and Pool — Newtown — photo 8"
+        }
+      ]
+    }
+  ]
+}

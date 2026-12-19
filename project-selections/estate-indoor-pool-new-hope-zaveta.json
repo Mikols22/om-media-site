@@ -1,0 +1,74 @@
+{
+  "slug": "estate-indoor-pool-new-hope-zaveta",
+  "title": "An Estate with an Indoor Pool — New Hope",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Zaveta Custom Homes",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "An estate in New Hope by Zaveta Custom Homes — the house across its lawns, an indoor pool under timber and a panelled office.",
+  "intro": [
+    "A big house photographed in full: the grounds from the air, the pool hall under a timber roof and the finished rooms."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2021",
+      "date": "2021-10-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 376842
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "An Estate with an Indoor Pool — New Hope — photo 1"
+        },
+        {
+          "n": 33,
+          "name": "photo-02",
+          "alt": "An Estate with an Indoor Pool — New Hope — photo 2"
+        },
+        {
+          "n": 65,
+          "name": "photo-03",
+          "alt": "An Estate with an Indoor Pool — New Hope — photo 3"
+        },
+        {
+          "n": 97,
+          "name": "photo-04",
+          "alt": "An Estate with an Indoor Pool — New Hope — photo 4"
+        },
+        {
+          "n": 128,
+          "name": "photo-05",
+          "alt": "An Estate with an Indoor Pool — New Hope — photo 5"
+        },
+        {
+          "n": 160,
+          "name": "photo-06",
+          "alt": "An Estate with an Indoor Pool — New Hope — photo 6"
+        },
+        {
+          "n": 192,
+          "name": "photo-07",
+          "alt": "An Estate with an Indoor Pool — New Hope — photo 7"
+        },
+        {
+          "n": 224,
+          "name": "photo-08",
+          "alt": "An Estate with an Indoor Pool — New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}

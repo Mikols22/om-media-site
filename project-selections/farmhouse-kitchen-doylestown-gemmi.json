@@ -1,0 +1,76 @@
+{
+  "slug": "farmhouse-kitchen-doylestown-gemmi",
+  "title": "A Farmhouse Kitchen — Doylestown",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "John Gemmi",
+    "role": "Builder",
+    "company": "Gemmi Construction"
+  },
+  "industries": [
+    "commercial",
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A farmhouse kitchen in Doylestown by Gemmi Construction — a pro range, open shelves and a mudroom.",
+  "intro": [
+    "A working kitchen with a big range, timber shelving and a deep farm sink."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2021",
+      "date": "2021-12-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 394334
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Farmhouse Kitchen — Doylestown — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "A Farmhouse Kitchen — Doylestown — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "A Farmhouse Kitchen — Doylestown — photo 3"
+        },
+        {
+          "n": 12,
+          "name": "photo-04",
+          "alt": "A Farmhouse Kitchen — Doylestown — photo 4"
+        },
+        {
+          "n": 15,
+          "name": "photo-05",
+          "alt": "A Farmhouse Kitchen — Doylestown — photo 5"
+        },
+        {
+          "n": 19,
+          "name": "photo-06",
+          "alt": "A Farmhouse Kitchen — Doylestown — photo 6"
+        },
+        {
+          "n": 22,
+          "name": "photo-07",
+          "alt": "A Farmhouse Kitchen — Doylestown — photo 7"
+        },
+        {
+          "n": 26,
+          "name": "photo-08",
+          "alt": "A Farmhouse Kitchen — Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

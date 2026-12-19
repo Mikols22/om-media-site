@@ -1,0 +1,75 @@
+{
+  "slug": "blue-white-interior-newtown-kate-lee",
+  "title": "A Blue-and-White Interior — Newtown",
+  "type": "Commercial",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Kate Lee",
+    "role": "Interior Designer",
+    "company": "Kate Lee Designs"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A Newtown house designed by Kate Lee Designs — blue velvet, a white kitchen and light-filled living rooms.",
+  "intro": [
+    "A calm palette of whites and blues through the kitchen, sitting room and entry."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2023",
+      "date": "2023-04-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 876589
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Blue-and-White Interior — Newtown — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "A Blue-and-White Interior — Newtown — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "A Blue-and-White Interior — Newtown — photo 3"
+        },
+        {
+          "n": 15,
+          "name": "photo-04",
+          "alt": "A Blue-and-White Interior — Newtown — photo 4"
+        },
+        {
+          "n": 19,
+          "name": "photo-05",
+          "alt": "A Blue-and-White Interior — Newtown — photo 5"
+        },
+        {
+          "n": 24,
+          "name": "photo-06",
+          "alt": "A Blue-and-White Interior — Newtown — photo 6"
+        },
+        {
+          "n": 28,
+          "name": "photo-07",
+          "alt": "A Blue-and-White Interior — Newtown — photo 7"
+        },
+        {
+          "n": 33,
+          "name": "photo-08",
+          "alt": "A Blue-and-White Interior — Newtown — photo 8"
+        }
+      ]
+    }
+  ]
+}

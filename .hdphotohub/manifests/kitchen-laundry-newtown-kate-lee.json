@@ -1,0 +1,49 @@
+{
+  "slug": "kitchen-laundry-newtown-kate-lee",
+  "b2Prefix": "Galleries/projects/kitchen-laundry-newtown-kate-lee",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2023",
+      "date": "2023-09-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1071981
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 12,
+          "name": "photo-03"
+        },
+        {
+          "n": 17,
+          "name": "photo-04"
+        },
+        {
+          "n": 23,
+          "name": "photo-05"
+        },
+        {
+          "n": 28,
+          "name": "photo-06"
+        },
+        {
+          "n": 34,
+          "name": "photo-07"
+        },
+        {
+          "n": 39,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

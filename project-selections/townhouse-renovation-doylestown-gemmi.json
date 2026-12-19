@@ -1,0 +1,75 @@
+{
+  "slug": "townhouse-renovation-doylestown-gemmi",
+  "title": "A Townhouse Renovation — Doylestown",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "John Gemmi",
+    "role": "Builder",
+    "company": "Gemmi Construction"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A renovated townhouse in Doylestown by Gemmi Construction — blue-painted rooms, built-ins and an attic bedroom.",
+  "intro": [
+    "Colour and joinery throughout: soft blues, painted built-ins and a long attic bedroom with storage."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2021",
+      "date": "2021-11-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 403536
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Townhouse Renovation — Doylestown — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "A Townhouse Renovation — Doylestown — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "A Townhouse Renovation — Doylestown — photo 3"
+        },
+        {
+          "n": 18,
+          "name": "photo-04",
+          "alt": "A Townhouse Renovation — Doylestown — photo 4"
+        },
+        {
+          "n": 24,
+          "name": "photo-05",
+          "alt": "A Townhouse Renovation — Doylestown — photo 5"
+        },
+        {
+          "n": 30,
+          "name": "photo-06",
+          "alt": "A Townhouse Renovation — Doylestown — photo 6"
+        },
+        {
+          "n": 35,
+          "name": "photo-07",
+          "alt": "A Townhouse Renovation — Doylestown — photo 7"
+        },
+        {
+          "n": 41,
+          "name": "photo-08",
+          "alt": "A Townhouse Renovation — Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "warm-modern-interior-villanova",
+  "title": "A Warm Modern Interior — Villanova",
+  "type": "Commercial",
+  "locality": "Villanova, PA",
+  "client": {
+    "name": "Stephanie Kraus Designs",
+    "role": "Interior Designer"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A warm modern interior in Villanova by Stephanie Kraus Designs — oak, plaster and moody dining.",
+  "intro": [
+    "Oak cabinetry, a deep-toned dining room and carefully styled details."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2024",
+      "date": "2024-10-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1694117
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Warm Modern Interior — Villanova — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "A Warm Modern Interior — Villanova — photo 2"
+        },
+        {
+          "n": 5,
+          "name": "photo-03",
+          "alt": "A Warm Modern Interior — Villanova — photo 3"
+        },
+        {
+          "n": 7,
+          "name": "photo-04",
+          "alt": "A Warm Modern Interior — Villanova — photo 4"
+        },
+        {
+          "n": 9,
+          "name": "photo-05",
+          "alt": "A Warm Modern Interior — Villanova — photo 5"
+        },
+        {
+          "n": 11,
+          "name": "photo-06",
+          "alt": "A Warm Modern Interior — Villanova — photo 6"
+        }
+      ]
+    }
+  ]
+}

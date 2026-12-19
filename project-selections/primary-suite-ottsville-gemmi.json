@@ -1,0 +1,128 @@
+{
+  "slug": "primary-suite-ottsville-gemmi",
+  "title": "A Primary Suite — Ottsville",
+  "type": "Commercial",
+  "locality": "Ottsville, PA",
+  "client": [
+    {
+      "name": "John Gemmi",
+      "role": "Builder",
+      "company": "Gemmi Construction"
+    },
+    {
+      "name": "Interior Design Studio",
+      "role": "Interior Designer"
+    }
+  ],
+  "industries": [
+    "commercial",
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A primary suite in Ottsville by Gemmi Construction with interiors by Interior Design Studio — a tray ceiling, a sitting area and a freestanding tub.",
+  "intro": [
+    "Soft greys and warm light: a bedroom with a lit tray ceiling and a bath built around a sculptural tub."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2025",
+      "date": "2025-03-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2058237
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Primary Suite — Ottsville — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "A Primary Suite — Ottsville — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "A Primary Suite — Ottsville — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "A Primary Suite — Ottsville — photo 4"
+        },
+        {
+          "n": 5,
+          "name": "photo-05",
+          "alt": "A Primary Suite — Ottsville — photo 5"
+        },
+        {
+          "n": 6,
+          "name": "photo-06",
+          "alt": "A Primary Suite — Ottsville — photo 6"
+        },
+        {
+          "n": 7,
+          "name": "photo-07",
+          "alt": "A Primary Suite — Ottsville — photo 7"
+        }
+      ]
+    },
+    {
+      "id": "s1924829",
+      "label": "January 2025",
+      "date": "2025-01-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1924829
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Primary Suite — Ottsville — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "A Primary Suite — Ottsville — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "A Primary Suite — Ottsville — photo 3"
+        },
+        {
+          "n": 11,
+          "name": "photo-04",
+          "alt": "A Primary Suite — Ottsville — photo 4"
+        },
+        {
+          "n": 15,
+          "name": "photo-05",
+          "alt": "A Primary Suite — Ottsville — photo 5"
+        },
+        {
+          "n": 18,
+          "name": "photo-06",
+          "alt": "A Primary Suite — Ottsville — photo 6"
+        },
+        {
+          "n": 22,
+          "name": "photo-07",
+          "alt": "A Primary Suite — Ottsville — photo 7"
+        },
+        {
+          "n": 25,
+          "name": "photo-08",
+          "alt": "A Primary Suite — Ottsville — photo 8"
+        }
+      ]
+    }
+  ]
+}

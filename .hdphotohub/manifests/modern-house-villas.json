@@ -1,0 +1,92 @@
+{
+  "slug": "modern-house-villas",
+  "b2Prefix": "Galleries/projects/modern-house-villas",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2024",
+      "date": "2024-08-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1664082
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 6,
+          "name": "photo-03"
+        },
+        {
+          "n": 8,
+          "name": "photo-04"
+        },
+        {
+          "n": 11,
+          "name": "photo-05"
+        },
+        {
+          "n": 13,
+          "name": "photo-06"
+        },
+        {
+          "n": 16,
+          "name": "photo-07"
+        },
+        {
+          "n": 18,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s1537249",
+      "label": "June 2024",
+      "date": "2024-06-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1537249
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 5,
+          "name": "photo-03"
+        },
+        {
+          "n": 7,
+          "name": "photo-04"
+        },
+        {
+          "n": 10,
+          "name": "photo-05"
+        },
+        {
+          "n": 12,
+          "name": "photo-06"
+        },
+        {
+          "n": 14,
+          "name": "photo-07"
+        },
+        {
+          "n": 16,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "slug": "roofing-projects",
+  "title": "Roofing Projects",
+  "type": "Commercial",
+  "locality": "Bucks County, PA",
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Aerial photography",
+    "Architectural photography"
+  ],
+  "description": "Roofing work photographed from the air — new cedar, slate-look and metal roofs on houses across the region.",
+  "intro": [
+    "A roof is best seen from above. These were shot by drone to show the finished work: the lines, the flashing and how the new roof sits on the house."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2023",
+      "date": "2023-11-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1206708
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Roofing Projects — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "Roofing Projects — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "Roofing Projects — photo 3"
+        },
+        {
+          "n": 11,
+          "name": "photo-04",
+          "alt": "Roofing Projects — photo 4"
+        },
+        {
+          "n": 14,
+          "name": "photo-05",
+          "alt": "Roofing Projects — photo 5"
+        },
+        {
+          "n": 17,
+          "name": "photo-06",
+          "alt": "Roofing Projects — photo 6"
+        }
+      ]
+    },
+    {
+      "id": "s1056409",
+      "label": "October 2023",
+      "date": "2023-10-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1056409
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Roofing Projects — photo 1"
+        },
+        {
+          "n": 10,
+          "name": "photo-02",
+          "alt": "Roofing Projects — photo 2"
+        },
+        {
+          "n": 18,
+          "name": "photo-03",
+          "alt": "Roofing Projects — photo 3"
+        },
+        {
+          "n": 27,
+          "name": "photo-04",
+          "alt": "Roofing Projects — photo 4"
+        },
+        {
+          "n": 35,
+          "name": "photo-05",
+          "alt": "Roofing Projects — photo 5"
+        },
+        {
+          "n": 44,
+          "name": "photo-06",
+          "alt": "Roofing Projects — photo 6"
+        }
+      ]
+    },
+    {
+      "id": "s776198",
+      "label": "November 2022",
+      "date": "2022-11-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 776198
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Roofing Projects — photo 1"
+        },
+        {
+          "n": 16,
+          "name": "photo-02",
+          "alt": "Roofing Projects — photo 2"
+        },
+        {
+          "n": 31,
+          "name": "photo-03",
+          "alt": "Roofing Projects — photo 3"
+        },
+        {
+          "n": 45,
+          "name": "photo-04",
+          "alt": "Roofing Projects — photo 4"
+        },
+        {
+          "n": 60,
+          "name": "photo-05",
+          "alt": "Roofing Projects — photo 5"
+        },
+        {
+          "n": 75,
+          "name": "photo-06",
+          "alt": "Roofing Projects — photo 6"
+        }
+      ]
+    },
+    {
+      "id": "s774431",
+      "label": "November 2022",
+      "date": "2022-11-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 774431
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Roofing Projects — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "Roofing Projects — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "Roofing Projects — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "Roofing Projects — photo 4"
+        },
+        {
+          "n": 11,
+          "name": "photo-05",
+          "alt": "Roofing Projects — photo 5"
+        },
+        {
+          "n": 14,
+          "name": "photo-06",
+          "alt": "Roofing Projects — photo 6"
+        }
+      ]
+    },
+    {
+      "id": "s440416",
+      "label": "December 2021",
+      "date": "2021-12-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 440416
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Roofing Projects — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "Roofing Projects — photo 2"
+        },
+        {
+          "n": 11,
+          "name": "photo-03",
+          "alt": "Roofing Projects — photo 3"
+        },
+        {
+          "n": 16,
+          "name": "photo-04",
+          "alt": "Roofing Projects — photo 4"
+        },
+        {
+          "n": 21,
+          "name": "photo-05",
+          "alt": "Roofing Projects — photo 5"
+        },
+        {
+          "n": 26,
+          "name": "photo-06",
+          "alt": "Roofing Projects — photo 6"
+        }
+      ]
+    }
+  ]
+}

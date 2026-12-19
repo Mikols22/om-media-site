@@ -1,0 +1,74 @@
+{
+  "slug": "stone-house-conservatory-doylestown-ford-3",
+  "title": "A Stone House and Conservatory — Doylestown",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Ford 3 Architects",
+    "role": "Architect"
+  },
+  "industries": [
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone house with a glass conservatory in Doylestown by Ford 3 Architects.",
+  "intro": [
+    "An old stone house with a new steel-and-glass conservatory in the garden, and a reworked kitchen inside."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2023",
+      "date": "2023-11-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1005401
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Stone House and Conservatory — Doylestown — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "A Stone House and Conservatory — Doylestown — photo 2"
+        },
+        {
+          "n": 18,
+          "name": "photo-03",
+          "alt": "A Stone House and Conservatory — Doylestown — photo 3"
+        },
+        {
+          "n": 26,
+          "name": "photo-04",
+          "alt": "A Stone House and Conservatory — Doylestown — photo 4"
+        },
+        {
+          "n": 35,
+          "name": "photo-05",
+          "alt": "A Stone House and Conservatory — Doylestown — photo 5"
+        },
+        {
+          "n": 43,
+          "name": "photo-06",
+          "alt": "A Stone House and Conservatory — Doylestown — photo 6"
+        },
+        {
+          "n": 52,
+          "name": "photo-07",
+          "alt": "A Stone House and Conservatory — Doylestown — photo 7"
+        },
+        {
+          "n": 60,
+          "name": "photo-08",
+          "alt": "A Stone House and Conservatory — Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

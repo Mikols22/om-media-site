@@ -1,0 +1,70 @@
+{
+  "slug": "living-room-bath-jamison",
+  "title": "A Living Room and Bath — Jamison",
+  "type": "Commercial",
+  "locality": "Jamison, PA",
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A white living room with arched windows and a renovated bath in Jamison.",
+  "intro": [
+    "Bright, simple rooms with a homeowner at ease in them."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2024",
+      "date": "2024-06-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1470006
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Living Room and Bath — Jamison — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "A Living Room and Bath — Jamison — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "A Living Room and Bath — Jamison — photo 3"
+        },
+        {
+          "n": 12,
+          "name": "photo-04",
+          "alt": "A Living Room and Bath — Jamison — photo 4"
+        },
+        {
+          "n": 15,
+          "name": "photo-05",
+          "alt": "A Living Room and Bath — Jamison — photo 5"
+        },
+        {
+          "n": 19,
+          "name": "photo-06",
+          "alt": "A Living Room and Bath — Jamison — photo 6"
+        },
+        {
+          "n": 22,
+          "name": "photo-07",
+          "alt": "A Living Room and Bath — Jamison — photo 7"
+        },
+        {
+          "n": 26,
+          "name": "photo-08",
+          "alt": "A Living Room and Bath — Jamison — photo 8"
+        }
+      ]
+    }
+  ]
+}

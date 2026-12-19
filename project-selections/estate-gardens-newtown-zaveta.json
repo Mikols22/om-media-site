@@ -1,0 +1,74 @@
+{
+  "slug": "estate-gardens-newtown-zaveta",
+  "title": "An Estate and Gardens — Newtown",
+  "type": "Commercial",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Zaveta Custom Homes",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "An estate in Newtown by Zaveta Custom Homes — a courtyard, a pool with a spa and stone-stepped gardens.",
+  "intro": [
+    "The outdoor rooms are the story: a gravel court, a pool house, a raised spa and terraced gardens."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2023",
+      "date": "2023-09-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1107098
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "An Estate and Gardens — Newtown — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "An Estate and Gardens — Newtown — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "An Estate and Gardens — Newtown — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "An Estate and Gardens — Newtown — photo 4"
+        },
+        {
+          "n": 26,
+          "name": "photo-05",
+          "alt": "An Estate and Gardens — Newtown — photo 5"
+        },
+        {
+          "n": 32,
+          "name": "photo-06",
+          "alt": "An Estate and Gardens — Newtown — photo 6"
+        },
+        {
+          "n": 38,
+          "name": "photo-07",
+          "alt": "An Estate and Gardens — Newtown — photo 7"
+        },
+        {
+          "n": 44,
+          "name": "photo-08",
+          "alt": "An Estate and Gardens — Newtown — photo 8"
+        }
+      ]
+    }
+  ]
+}

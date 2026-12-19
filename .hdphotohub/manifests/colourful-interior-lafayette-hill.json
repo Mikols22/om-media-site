@@ -1,0 +1,49 @@
+{
+  "slug": "colourful-interior-lafayette-hill",
+  "b2Prefix": "Galleries/projects/colourful-interior-lafayette-hill",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2025",
+      "date": "2025-12-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2662459
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 5,
+          "name": "photo-03"
+        },
+        {
+          "n": 7,
+          "name": "photo-04"
+        },
+        {
+          "n": 10,
+          "name": "photo-05"
+        },
+        {
+          "n": 12,
+          "name": "photo-06"
+        },
+        {
+          "n": 14,
+          "name": "photo-07"
+        },
+        {
+          "n": 16,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

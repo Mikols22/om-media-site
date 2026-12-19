@@ -1,0 +1,132 @@
+{
+  "slug": "kitchen-solebury-middleton-lane",
+  "title": "A Kitchen at Middleton Lane — Solebury",
+  "type": "Commercial",
+  "locality": "Solebury, PA",
+  "client": [
+    {
+      "name": "Probert Construction",
+      "role": "Builder"
+    },
+    {
+      "name": "Freedom Millwork",
+      "role": "Millwork"
+    }
+  ],
+  "industries": [
+    "commercial",
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A kitchen in Solebury built by Probert Construction with millwork by Freedom Millwork.",
+  "intro": [
+    "Custom millwork, a built-in refrigerator wall and a rangetop under a plaster hood, photographed close."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2026",
+      "date": "2026-02-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2788070
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Kitchen at Middleton Lane — Solebury — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "A Kitchen at Middleton Lane — Solebury — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "A Kitchen at Middleton Lane — Solebury — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "A Kitchen at Middleton Lane — Solebury — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "A Kitchen at Middleton Lane — Solebury — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "A Kitchen at Middleton Lane — Solebury — photo 6"
+        },
+        {
+          "n": 18,
+          "name": "photo-07",
+          "alt": "A Kitchen at Middleton Lane — Solebury — photo 7"
+        },
+        {
+          "n": 21,
+          "name": "photo-08",
+          "alt": "A Kitchen at Middleton Lane — Solebury — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s2785619",
+      "label": "January 2026",
+      "date": "2026-01-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2785619
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Kitchen at Middleton Lane — Solebury — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "A Kitchen at Middleton Lane — Solebury — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "A Kitchen at Middleton Lane — Solebury — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "A Kitchen at Middleton Lane — Solebury — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "A Kitchen at Middleton Lane — Solebury — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "A Kitchen at Middleton Lane — Solebury — photo 6"
+        },
+        {
+          "n": 18,
+          "name": "photo-07",
+          "alt": "A Kitchen at Middleton Lane — Solebury — photo 7"
+        },
+        {
+          "n": 21,
+          "name": "photo-08",
+          "alt": "A Kitchen at Middleton Lane — Solebury — photo 8"
+        }
+      ]
+    }
+  ]
+}

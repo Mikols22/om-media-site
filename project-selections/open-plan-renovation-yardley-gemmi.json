@@ -1,0 +1,83 @@
+{
+  "slug": "open-plan-renovation-yardley-gemmi",
+  "title": "An Open-Plan Renovation — Yardley",
+  "type": "Commercial",
+  "locality": "Yardley, PA",
+  "client": [
+    {
+      "name": "John Gemmi",
+      "role": "Builder",
+      "company": "Gemmi Construction"
+    },
+    {
+      "name": "Susan Taylor",
+      "role": "Interior Designer",
+      "company": "Be Susan Design"
+    }
+  ],
+  "industries": [
+    "commercial",
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "An open-plan renovation in Yardley by Gemmi Construction, styled by Be Susan Design — steel-framed glass, a long dining table and a white kitchen.",
+  "intro": [
+    "Walls came down and steel-framed glass went in, joining kitchen, dining and living into one bright run."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 996946
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "An Open-Plan Renovation — Yardley — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "An Open-Plan Renovation — Yardley — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "An Open-Plan Renovation — Yardley — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "An Open-Plan Renovation — Yardley — photo 4"
+        },
+        {
+          "n": 11,
+          "name": "photo-05",
+          "alt": "An Open-Plan Renovation — Yardley — photo 5"
+        },
+        {
+          "n": 14,
+          "name": "photo-06",
+          "alt": "An Open-Plan Renovation — Yardley — photo 6"
+        },
+        {
+          "n": 16,
+          "name": "photo-07",
+          "alt": "An Open-Plan Renovation — Yardley — photo 7"
+        },
+        {
+          "n": 19,
+          "name": "photo-08",
+          "alt": "An Open-Plan Renovation — Yardley — photo 8"
+        }
+      ]
+    }
+  ]
+}

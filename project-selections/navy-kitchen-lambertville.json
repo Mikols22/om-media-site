@@ -1,0 +1,60 @@
+{
+  "slug": "navy-kitchen-lambertville",
+  "title": "A Navy Kitchen — Lambertville",
+  "type": "Commercial",
+  "locality": "Lambertville, NJ",
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A navy and white kitchen in Lambertville — open shelving, a big range and a breakfast bar.",
+  "intro": [
+    "A small kitchen with a strong colour, photographed for the designer."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2024",
+      "date": "2024-06-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1526328
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Navy Kitchen — Lambertville — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "A Navy Kitchen — Lambertville — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "A Navy Kitchen — Lambertville — photo 3"
+        },
+        {
+          "n": 14,
+          "name": "photo-04",
+          "alt": "A Navy Kitchen — Lambertville — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "A Navy Kitchen — Lambertville — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "A Navy Kitchen — Lambertville — photo 6"
+        }
+      ]
+    }
+  ]
+}

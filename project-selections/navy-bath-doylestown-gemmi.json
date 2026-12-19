@@ -1,0 +1,75 @@
+{
+  "slug": "navy-bath-doylestown-gemmi",
+  "title": "A Navy Bath — Doylestown",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "John Gemmi",
+    "role": "Builder",
+    "company": "Gemmi Construction"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A bathroom in Doylestown by Gemmi Construction — navy vanities, a stone shower and white panelling.",
+  "intro": [
+    "A crisp, tailored bath: navy cabinets, nickel fittings and a slate-grey shower."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2021",
+      "date": "2021-12-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 444344
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Navy Bath — Doylestown — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "A Navy Bath — Doylestown — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "A Navy Bath — Doylestown — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "A Navy Bath — Doylestown — photo 4"
+        },
+        {
+          "n": 14,
+          "name": "photo-05",
+          "alt": "A Navy Bath — Doylestown — photo 5"
+        },
+        {
+          "n": 17,
+          "name": "photo-06",
+          "alt": "A Navy Bath — Doylestown — photo 6"
+        },
+        {
+          "n": 20,
+          "name": "photo-07",
+          "alt": "A Navy Bath — Doylestown — photo 7"
+        },
+        {
+          "n": 23,
+          "name": "photo-08",
+          "alt": "A Navy Bath — Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

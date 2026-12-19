@@ -1,0 +1,74 @@
+{
+  "slug": "family-room-doylestown-freedom",
+  "title": "A Family Room and Bath — Doylestown",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Freedom General Contractors",
+    "role": "General Contractor"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A family room with a green feature wall, a bar and a tiled bath in Doylestown, by Freedom General Contractors.",
+  "intro": [
+    "A finished lower level with a media wall, a wet bar and a walk-in shower."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2026",
+      "date": "2026-02-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2735234
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Family Room and Bath — Doylestown — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "A Family Room and Bath — Doylestown — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "A Family Room and Bath — Doylestown — photo 3"
+        },
+        {
+          "n": 11,
+          "name": "photo-04",
+          "alt": "A Family Room and Bath — Doylestown — photo 4"
+        },
+        {
+          "n": 14,
+          "name": "photo-05",
+          "alt": "A Family Room and Bath — Doylestown — photo 5"
+        },
+        {
+          "n": 17,
+          "name": "photo-06",
+          "alt": "A Family Room and Bath — Doylestown — photo 6"
+        },
+        {
+          "n": 21,
+          "name": "photo-07",
+          "alt": "A Family Room and Bath — Doylestown — photo 7"
+        },
+        {
+          "n": 24,
+          "name": "photo-08",
+          "alt": "A Family Room and Bath — Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

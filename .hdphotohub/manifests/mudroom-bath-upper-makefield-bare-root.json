@@ -1,0 +1,49 @@
+{
+  "slug": "mudroom-bath-upper-makefield-bare-root",
+  "b2Prefix": "Galleries/projects/mudroom-bath-upper-makefield-bare-root",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2021",
+      "date": "2021-08-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 355745
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 6,
+          "name": "photo-03"
+        },
+        {
+          "n": 9,
+          "name": "photo-04"
+        },
+        {
+          "n": 11,
+          "name": "photo-05"
+        },
+        {
+          "n": 14,
+          "name": "photo-06"
+        },
+        {
+          "n": 16,
+          "name": "photo-07"
+        },
+        {
+          "n": 19,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

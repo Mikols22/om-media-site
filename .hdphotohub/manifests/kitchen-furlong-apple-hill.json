@@ -1,0 +1,135 @@
+{
+  "slug": "kitchen-furlong-apple-hill",
+  "b2Prefix": "Galleries/projects/kitchen-furlong-apple-hill",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2026",
+      "date": "2026-02-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2788066
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 12,
+          "name": "photo-05"
+        },
+        {
+          "n": 15,
+          "name": "photo-06"
+        },
+        {
+          "n": 18,
+          "name": "photo-07"
+        },
+        {
+          "n": 20,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s2785609",
+      "label": "January 2026",
+      "date": "2026-01-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2785609
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 12,
+          "name": "photo-05"
+        },
+        {
+          "n": 15,
+          "name": "photo-06"
+        },
+        {
+          "n": 18,
+          "name": "photo-07"
+        },
+        {
+          "n": 20,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s2758850",
+      "label": "January 2026",
+      "date": "2026-01-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2758850
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 13,
+          "name": "photo-03"
+        },
+        {
+          "n": 19,
+          "name": "photo-04"
+        },
+        {
+          "n": 24,
+          "name": "photo-05"
+        },
+        {
+          "n": 30,
+          "name": "photo-06"
+        },
+        {
+          "n": 36,
+          "name": "photo-07"
+        },
+        {
+          "n": 42,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "primary-suite-doylestown-freedom",
+  "title": "A Primary Suite — Doylestown",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Freedom General Contractors",
+    "role": "General Contractor"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A primary suite and living room in Doylestown by Freedom General Contractors — vaulted ceilings and board-and-batten walls.",
+  "intro": [
+    "A renovation that opened up the top floor: a vaulted bedroom, a sitting room with a fireplace and a new stair."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2026",
+      "date": "2026-01-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2735262
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Primary Suite — Doylestown — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "A Primary Suite — Doylestown — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "A Primary Suite — Doylestown — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "A Primary Suite — Doylestown — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "A Primary Suite — Doylestown — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "A Primary Suite — Doylestown — photo 6"
+        },
+        {
+          "n": 18,
+          "name": "photo-07",
+          "alt": "A Primary Suite — Doylestown — photo 7"
+        },
+        {
+          "n": 21,
+          "name": "photo-08",
+          "alt": "A Primary Suite — Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

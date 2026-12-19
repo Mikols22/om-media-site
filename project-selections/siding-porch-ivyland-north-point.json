@@ -1,0 +1,54 @@
+{
+  "slug": "siding-porch-ivyland-north-point",
+  "title": "New Siding and Porch — Ivyland",
+  "type": "Commercial",
+  "locality": "Ivyland, PA",
+  "client": {
+    "name": "North Point Exteriors",
+    "role": "Contractor"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "New siding, trim and a wraparound porch on a Victorian in Ivyland by North Point Exteriors.",
+  "intro": [
+    "Exterior work photographed from the street and the air: the porch, the siding and the details."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2025",
+      "date": "2025-09-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2510574
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "New Siding and Porch — Ivyland — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "New Siding and Porch — Ivyland — photo 2"
+        },
+        {
+          "n": 4,
+          "name": "photo-03",
+          "alt": "New Siding and Porch — Ivyland — photo 3"
+        },
+        {
+          "n": 5,
+          "name": "photo-04",
+          "alt": "New Siding and Porch — Ivyland — photo 4"
+        }
+      ]
+    }
+  ]
+}

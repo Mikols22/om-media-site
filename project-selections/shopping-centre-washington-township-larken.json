@@ -1,0 +1,74 @@
+{
+  "slug": "shopping-centre-washington-township-larken",
+  "title": "A Shopping Centre — Washington Township",
+  "type": "Commercial",
+  "locality": "Washington Township, NJ",
+  "client": {
+    "name": "Larken Associates",
+    "role": "Developer"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A shopping centre in Washington Township by Larken Associates — the storefronts, parking and the wider corridor from the air.",
+  "intro": [
+    "Retail leasing photography: the tenants, the lot and how the centre sits on the main road."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2022",
+      "date": "2022-11-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 773312
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Shopping Centre — Washington Township — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "A Shopping Centre — Washington Township — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "A Shopping Centre — Washington Township — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "A Shopping Centre — Washington Township — photo 4"
+        },
+        {
+          "n": 24,
+          "name": "photo-05",
+          "alt": "A Shopping Centre — Washington Township — photo 5"
+        },
+        {
+          "n": 30,
+          "name": "photo-06",
+          "alt": "A Shopping Centre — Washington Township — photo 6"
+        },
+        {
+          "n": 36,
+          "name": "photo-07",
+          "alt": "A Shopping Centre — Washington Township — photo 7"
+        },
+        {
+          "n": 42,
+          "name": "photo-08",
+          "alt": "A Shopping Centre — Washington Township — photo 8"
+        }
+      ]
+    }
+  ]
+}

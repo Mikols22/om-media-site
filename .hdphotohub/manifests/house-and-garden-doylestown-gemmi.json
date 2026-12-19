@@ -1,0 +1,92 @@
+{
+  "slug": "house-and-garden-doylestown-gemmi",
+  "b2Prefix": "Galleries/projects/house-and-garden-doylestown-gemmi",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2025",
+      "date": "2025-07-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2417736
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 14,
+          "name": "photo-05"
+        },
+        {
+          "n": 17,
+          "name": "photo-06"
+        },
+        {
+          "n": 20,
+          "name": "photo-07"
+        },
+        {
+          "n": 23,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s1526305",
+      "label": "June 2024",
+      "date": "2024-06-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1526305
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 14,
+          "name": "photo-04"
+        },
+        {
+          "n": 19,
+          "name": "photo-05"
+        },
+        {
+          "n": 23,
+          "name": "photo-06"
+        },
+        {
+          "n": 28,
+          "name": "photo-07"
+        },
+        {
+          "n": 32,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

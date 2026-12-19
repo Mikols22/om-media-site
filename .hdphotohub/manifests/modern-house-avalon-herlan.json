@@ -1,0 +1,92 @@
+{
+  "slug": "modern-house-avalon-herlan",
+  "b2Prefix": "Galleries/projects/modern-house-avalon-herlan",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1034274
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 11,
+          "name": "photo-04"
+        },
+        {
+          "n": 14,
+          "name": "photo-05"
+        },
+        {
+          "n": 17,
+          "name": "photo-06"
+        },
+        {
+          "n": 21,
+          "name": "photo-07"
+        },
+        {
+          "n": 24,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s876090",
+      "label": "May 2023",
+      "date": "2023-05-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 876090
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 11,
+          "name": "photo-02"
+        },
+        {
+          "n": 20,
+          "name": "photo-03"
+        },
+        {
+          "n": 30,
+          "name": "photo-04"
+        },
+        {
+          "n": 39,
+          "name": "photo-05"
+        },
+        {
+          "n": 49,
+          "name": "photo-06"
+        },
+        {
+          "n": 58,
+          "name": "photo-07"
+        },
+        {
+          "n": 68,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

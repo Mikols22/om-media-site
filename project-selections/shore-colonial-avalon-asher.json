@@ -1,0 +1,75 @@
+{
+  "slug": "shore-colonial-avalon-asher",
+  "title": "A Shore Colonial — Avalon",
+  "type": "Commercial",
+  "locality": "Avalon, NJ",
+  "client": {
+    "name": "Susan Asher",
+    "role": "Architect",
+    "company": "Asher + Slaunwhite Architects"
+  },
+  "industries": [
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A white shore colonial in Avalon by Asher + Slaunwhite — arched mahogany doors, oak stair rails and a fireside living room.",
+  "intro": [
+    "Traditional shore architecture done carefully: a columned front, an arched mahogany entry, and hand-shaped oak on the stair."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2025",
+      "date": "2025-05-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2166082
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Shore Colonial — Avalon — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "A Shore Colonial — Avalon — photo 2"
+        },
+        {
+          "n": 4,
+          "name": "photo-03",
+          "alt": "A Shore Colonial — Avalon — photo 3"
+        },
+        {
+          "n": 6,
+          "name": "photo-04",
+          "alt": "A Shore Colonial — Avalon — photo 4"
+        },
+        {
+          "n": 7,
+          "name": "photo-05",
+          "alt": "A Shore Colonial — Avalon — photo 5"
+        },
+        {
+          "n": 9,
+          "name": "photo-06",
+          "alt": "A Shore Colonial — Avalon — photo 6"
+        },
+        {
+          "n": 10,
+          "name": "photo-07",
+          "alt": "A Shore Colonial — Avalon — photo 7"
+        },
+        {
+          "n": 12,
+          "name": "photo-08",
+          "alt": "A Shore Colonial — Avalon — photo 8"
+        }
+      ]
+    }
+  ]
+}

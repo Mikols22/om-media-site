@@ -1,0 +1,41 @@
+{
+  "slug": "house-and-pool-ottsville-gemmi",
+  "b2Prefix": "Galleries/projects/house-and-pool-ottsville-gemmi",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 970506
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        },
+        {
+          "n": 6,
+          "name": "photo-06"
+        }
+      ]
+    }
+  ]
+}

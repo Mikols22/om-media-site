@@ -1,0 +1,74 @@
+{
+  "slug": "townhomes-hillsborough-larken",
+  "title": "Townhomes — Hillsborough",
+  "type": "Commercial",
+  "locality": "Hillsborough Township, NJ",
+  "client": {
+    "name": "Larken Associates",
+    "role": "Developer"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A townhome community in Hillsborough by Larken Associates — the streetscape from the air and the model interiors.",
+  "intro": [
+    "New townhomes photographed for leasing: aerials of the community and the finished model."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2022",
+      "date": "2022-09-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746766
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Townhomes — Hillsborough — photo 1"
+        },
+        {
+          "n": 10,
+          "name": "photo-02",
+          "alt": "Townhomes — Hillsborough — photo 2"
+        },
+        {
+          "n": 18,
+          "name": "photo-03",
+          "alt": "Townhomes — Hillsborough — photo 3"
+        },
+        {
+          "n": 27,
+          "name": "photo-04",
+          "alt": "Townhomes — Hillsborough — photo 4"
+        },
+        {
+          "n": 35,
+          "name": "photo-05",
+          "alt": "Townhomes — Hillsborough — photo 5"
+        },
+        {
+          "n": 44,
+          "name": "photo-06",
+          "alt": "Townhomes — Hillsborough — photo 6"
+        },
+        {
+          "n": 52,
+          "name": "photo-07",
+          "alt": "Townhomes — Hillsborough — photo 7"
+        },
+        {
+          "n": 61,
+          "name": "photo-08",
+          "alt": "Townhomes — Hillsborough — photo 8"
+        }
+      ]
+    }
+  ]
+}

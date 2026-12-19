@@ -1,0 +1,49 @@
+{
+  "slug": "river-house-new-hope-zaveta",
+  "b2Prefix": "Galleries/projects/river-house-new-hope-zaveta",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2021",
+      "date": "2021-09-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 379872
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 14,
+          "name": "photo-03"
+        },
+        {
+          "n": 21,
+          "name": "photo-04"
+        },
+        {
+          "n": 27,
+          "name": "photo-05"
+        },
+        {
+          "n": 34,
+          "name": "photo-06"
+        },
+        {
+          "n": 40,
+          "name": "photo-07"
+        },
+        {
+          "n": 47,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

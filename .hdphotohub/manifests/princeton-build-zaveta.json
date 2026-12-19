@@ -1,0 +1,41 @@
+{
+  "slug": "princeton-build-zaveta",
+  "b2Prefix": "Galleries/projects/princeton-build-zaveta",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2021",
+      "date": "2021-03-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 226140
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 5,
+          "name": "photo-03"
+        },
+        {
+          "n": 7,
+          "name": "photo-04"
+        },
+        {
+          "n": 9,
+          "name": "photo-05"
+        },
+        {
+          "n": 11,
+          "name": "photo-06"
+        }
+      ]
+    }
+  ]
+}

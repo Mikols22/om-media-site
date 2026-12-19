@@ -1,0 +1,74 @@
+{
+  "slug": "garden-room-newtown-armitage",
+  "title": "A Garden Room and Pool House — Newtown",
+  "type": "Commercial",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Armitage Interiors",
+    "role": "Interior Designer"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A garden room papered in birds and branches, and a black pool house in the woods, designed by Armitage Interiors.",
+  "intro": [
+    "Two small buildings with big personality: a sunroom wrapped in a hand-painted bird wallpaper, and a dark-clad pool house with a wall of glass onto the water."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2024",
+      "date": "2024-11-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1834336
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Garden Room and Pool House — Newtown — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "A Garden Room and Pool House — Newtown — photo 2"
+        },
+        {
+          "n": 11,
+          "name": "photo-03",
+          "alt": "A Garden Room and Pool House — Newtown — photo 3"
+        },
+        {
+          "n": 16,
+          "name": "photo-04",
+          "alt": "A Garden Room and Pool House — Newtown — photo 4"
+        },
+        {
+          "n": 21,
+          "name": "photo-05",
+          "alt": "A Garden Room and Pool House — Newtown — photo 5"
+        },
+        {
+          "n": 26,
+          "name": "photo-06",
+          "alt": "A Garden Room and Pool House — Newtown — photo 6"
+        },
+        {
+          "n": 31,
+          "name": "photo-07",
+          "alt": "A Garden Room and Pool House — Newtown — photo 7"
+        },
+        {
+          "n": 36,
+          "name": "photo-08",
+          "alt": "A Garden Room and Pool House — Newtown — photo 8"
+        }
+      ]
+    }
+  ]
+}

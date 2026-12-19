@@ -1,0 +1,76 @@
+{
+  "slug": "white-kitchen-washington-crossing-gemmi",
+  "title": "A White Kitchen — Washington Crossing",
+  "type": "Commercial",
+  "locality": "Washington Crossing, PA",
+  "client": {
+    "name": "John Gemmi",
+    "role": "Builder",
+    "company": "Gemmi Construction"
+  },
+  "industries": [
+    "commercial",
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A white kitchen with a dark island in Washington Crossing by Gemmi Construction, with a brick fireplace and new stair.",
+  "intro": [
+    "A bright kitchen with a black island, opening to a breakfast room and a family room with a brick hearth."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2022",
+      "date": "2022-03-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 509671
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A White Kitchen — Washington Crossing — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "A White Kitchen — Washington Crossing — photo 2"
+        },
+        {
+          "n": 14,
+          "name": "photo-03",
+          "alt": "A White Kitchen — Washington Crossing — photo 3"
+        },
+        {
+          "n": 21,
+          "name": "photo-04",
+          "alt": "A White Kitchen — Washington Crossing — photo 4"
+        },
+        {
+          "n": 28,
+          "name": "photo-05",
+          "alt": "A White Kitchen — Washington Crossing — photo 5"
+        },
+        {
+          "n": 35,
+          "name": "photo-06",
+          "alt": "A White Kitchen — Washington Crossing — photo 6"
+        },
+        {
+          "n": 41,
+          "name": "photo-07",
+          "alt": "A White Kitchen — Washington Crossing — photo 7"
+        },
+        {
+          "n": 48,
+          "name": "photo-08",
+          "alt": "A White Kitchen — Washington Crossing — photo 8"
+        }
+      ]
+    }
+  ]
+}

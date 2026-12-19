@@ -1,0 +1,75 @@
+{
+  "slug": "office-renovation-doylestown-gemmi",
+  "title": "An Office Building — Doylestown",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "John Gemmi",
+    "role": "Builder",
+    "company": "Gemmi Construction"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A renovated office building in Doylestown by Gemmi Construction — the brick front and the finished interiors.",
+  "intro": [
+    "A commercial renovation photographed for the builder: the exterior and the clean, bright offices inside."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2022",
+      "date": "2022-02-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 474517
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "An Office Building — Doylestown — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "An Office Building — Doylestown — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "An Office Building — Doylestown — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "An Office Building — Doylestown — photo 4"
+        },
+        {
+          "n": 17,
+          "name": "photo-05",
+          "alt": "An Office Building — Doylestown — photo 5"
+        },
+        {
+          "n": 21,
+          "name": "photo-06",
+          "alt": "An Office Building — Doylestown — photo 6"
+        },
+        {
+          "n": 25,
+          "name": "photo-07",
+          "alt": "An Office Building — Doylestown — photo 7"
+        },
+        {
+          "n": 29,
+          "name": "photo-08",
+          "alt": "An Office Building — Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

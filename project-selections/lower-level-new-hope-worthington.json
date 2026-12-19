@@ -1,0 +1,147 @@
+{
+  "slug": "lower-level-new-hope-worthington",
+  "title": "A Lower Level and Pantry — New Hope",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Worthington & Shagen",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial",
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A lower-level bar with stone walls and barn doors, and a white butler's pantry, by Worthington & Shagen in New Hope.",
+  "intro": [
+    "Three visits to the same house: a basement turned into a bar and lounge with stone and black barn doors, and a pantry upstairs with glass-fronted cabinets."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2023",
+      "date": "2023-01-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 828957
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Lower Level and Pantry — New Hope — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "A Lower Level and Pantry — New Hope — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "A Lower Level and Pantry — New Hope — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "A Lower Level and Pantry — New Hope — photo 4"
+        },
+        {
+          "n": 5,
+          "name": "photo-05",
+          "alt": "A Lower Level and Pantry — New Hope — photo 5"
+        },
+        {
+          "n": 6,
+          "name": "photo-06",
+          "alt": "A Lower Level and Pantry — New Hope — photo 6"
+        }
+      ]
+    },
+    {
+      "id": "s372456",
+      "label": "October 2021",
+      "date": "2021-10-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 372456
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Lower Level and Pantry — New Hope — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "A Lower Level and Pantry — New Hope — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "A Lower Level and Pantry — New Hope — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "A Lower Level and Pantry — New Hope — photo 4"
+        },
+        {
+          "n": 11,
+          "name": "photo-05",
+          "alt": "A Lower Level and Pantry — New Hope — photo 5"
+        },
+        {
+          "n": 14,
+          "name": "photo-06",
+          "alt": "A Lower Level and Pantry — New Hope — photo 6"
+        }
+      ]
+    },
+    {
+      "id": "s457335",
+      "label": "January 2021",
+      "date": "2021-01-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 457335
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Lower Level and Pantry — New Hope — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "A Lower Level and Pantry — New Hope — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "A Lower Level and Pantry — New Hope — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "A Lower Level and Pantry — New Hope — photo 4"
+        },
+        {
+          "n": 5,
+          "name": "photo-05",
+          "alt": "A Lower Level and Pantry — New Hope — photo 5"
+        },
+        {
+          "n": 6,
+          "name": "photo-06",
+          "alt": "A Lower Level and Pantry — New Hope — photo 6"
+        }
+      ]
+    }
+  ]
+}

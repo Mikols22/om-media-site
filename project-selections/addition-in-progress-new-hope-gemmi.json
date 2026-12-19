@@ -1,0 +1,75 @@
+{
+  "slug": "addition-in-progress-new-hope-gemmi",
+  "title": "An Addition in Progress — New Hope",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "John Gemmi",
+    "role": "Builder",
+    "company": "Gemmi Construction"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A large addition under construction in New Hope by Gemmi Construction, photographed from the air in autumn.",
+  "intro": [
+    "Progress aerials: the existing house, the new frame and the site among the autumn trees."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2021",
+      "date": "2021-12-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 427642
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "An Addition in Progress — New Hope — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "An Addition in Progress — New Hope — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "An Addition in Progress — New Hope — photo 3"
+        },
+        {
+          "n": 11,
+          "name": "photo-04",
+          "alt": "An Addition in Progress — New Hope — photo 4"
+        },
+        {
+          "n": 14,
+          "name": "photo-05",
+          "alt": "An Addition in Progress — New Hope — photo 5"
+        },
+        {
+          "n": 17,
+          "name": "photo-06",
+          "alt": "An Addition in Progress — New Hope — photo 6"
+        },
+        {
+          "n": 21,
+          "name": "photo-07",
+          "alt": "An Addition in Progress — New Hope — photo 7"
+        },
+        {
+          "n": 24,
+          "name": "photo-08",
+          "alt": "An Addition in Progress — New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}

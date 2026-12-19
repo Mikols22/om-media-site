@@ -1,0 +1,187 @@
+{
+  "slug": "shore-house-margate",
+  "title": "A Shore House — Margate",
+  "type": "Commercial",
+  "locality": "Margate City, NJ",
+  "client": [
+    {
+      "name": "Leeds Builders",
+      "role": "Builder"
+    },
+    {
+      "name": "Outside Interiors",
+      "role": "Interior Designer"
+    },
+    {
+      "name": "Euro Line Designs",
+      "role": "Finishes"
+    }
+  ],
+  "industries": [
+    "commercial",
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A new shore house in Margate built by Leeds Builders, with interiors by Outside Interiors and finishes by Euro Line Designs.",
+  "intro": [
+    "One house photographed for three of the firms that made it: the builder's exteriors, the designer's rooms and the fabricator's stone and tile."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2025",
+      "date": "2025-09-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2465863
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Shore House — Margate — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "A Shore House — Margate — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "A Shore House — Margate — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "A Shore House — Margate — photo 4"
+        },
+        {
+          "n": 14,
+          "name": "photo-05",
+          "alt": "A Shore House — Margate — photo 5"
+        },
+        {
+          "n": 17,
+          "name": "photo-06",
+          "alt": "A Shore House — Margate — photo 6"
+        },
+        {
+          "n": 20,
+          "name": "photo-07",
+          "alt": "A Shore House — Margate — photo 7"
+        },
+        {
+          "n": 23,
+          "name": "photo-08",
+          "alt": "A Shore House — Margate — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s2488286",
+      "label": "August 2025",
+      "date": "2025-08-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2488286
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Shore House — Margate — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "A Shore House — Margate — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "A Shore House — Margate — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "A Shore House — Margate — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "A Shore House — Margate — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "A Shore House — Margate — photo 6"
+        },
+        {
+          "n": 18,
+          "name": "photo-07",
+          "alt": "A Shore House — Margate — photo 7"
+        },
+        {
+          "n": 21,
+          "name": "photo-08",
+          "alt": "A Shore House — Margate — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s2488300",
+      "label": "August 2025",
+      "date": "2025-08-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2488300
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Shore House — Margate — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "A Shore House — Margate — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "A Shore House — Margate — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "A Shore House — Margate — photo 4"
+        },
+        {
+          "n": 13,
+          "name": "photo-05",
+          "alt": "A Shore House — Margate — photo 5"
+        },
+        {
+          "n": 16,
+          "name": "photo-06",
+          "alt": "A Shore House — Margate — photo 6"
+        },
+        {
+          "n": 19,
+          "name": "photo-07",
+          "alt": "A Shore House — Margate — photo 7"
+        },
+        {
+          "n": 22,
+          "name": "photo-08",
+          "alt": "A Shore House — Margate — photo 8"
+        }
+      ]
+    }
+  ]
+}

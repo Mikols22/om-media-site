@@ -1,0 +1,126 @@
+{
+  "slug": "boyds-philadelphia",
+  "title": "Boyd's",
+  "type": "Commercial",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Boyd's",
+    "role": "Client"
+  },
+  "industries": [
+    "commercial",
+    "lifestyle"
+  ],
+  "services": [
+    "Brand photography",
+    "Interior photography"
+  ],
+  "description": "Brand photography for Boyd's — the flagship on Chestnut Street, the Wayne store, the tailors and the people.",
+  "intro": [
+    "Two days with Philadelphia's landmark clothier: the building and the shop floors, the tailoring rooms at work, staff portraits and the delivery fleet out on the road."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2022",
+      "date": "2022-10-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746782
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Boyd's — photo 1"
+        },
+        {
+          "n": 39,
+          "name": "photo-02",
+          "alt": "Boyd's — photo 2"
+        },
+        {
+          "n": 78,
+          "name": "photo-03",
+          "alt": "Boyd's — photo 3"
+        },
+        {
+          "n": 116,
+          "name": "photo-04",
+          "alt": "Boyd's — photo 4"
+        },
+        {
+          "n": 154,
+          "name": "photo-05",
+          "alt": "Boyd's — photo 5"
+        },
+        {
+          "n": 192,
+          "name": "photo-06",
+          "alt": "Boyd's — photo 6"
+        },
+        {
+          "n": 231,
+          "name": "photo-07",
+          "alt": "Boyd's — photo 7"
+        },
+        {
+          "n": 269,
+          "name": "photo-08",
+          "alt": "Boyd's — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s746781",
+      "label": "October 2022",
+      "date": "2022-10-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746781
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Boyd's — photo 1"
+        },
+        {
+          "n": 29,
+          "name": "photo-02",
+          "alt": "Boyd's — photo 2"
+        },
+        {
+          "n": 57,
+          "name": "photo-03",
+          "alt": "Boyd's — photo 3"
+        },
+        {
+          "n": 85,
+          "name": "photo-04",
+          "alt": "Boyd's — photo 4"
+        },
+        {
+          "n": 112,
+          "name": "photo-05",
+          "alt": "Boyd's — photo 5"
+        },
+        {
+          "n": 140,
+          "name": "photo-06",
+          "alt": "Boyd's — photo 6"
+        },
+        {
+          "n": 168,
+          "name": "photo-07",
+          "alt": "Boyd's — photo 7"
+        },
+        {
+          "n": 196,
+          "name": "photo-08",
+          "alt": "Boyd's — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "slug": "kitchen-new-hope-gemmi-5733",
+  "title": "A Blue-and-White Kitchen — New Hope",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "John Gemmi",
+    "role": "Builder",
+    "company": "Gemmi Construction"
+  },
+  "industries": [
+    "commercial",
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A renovated kitchen in New Hope by Gemmi Construction — blue cabinetry, a white island and a range wall, photographed before the holidays and after.",
+  "intro": [
+    "Shot twice: once styled for the holidays, then again in spring for the finished portfolio. Blue-painted cabinets, open shelves and a long island."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2024",
+      "date": "2024-03-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1388816
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Blue-and-White Kitchen — New Hope — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "A Blue-and-White Kitchen — New Hope — photo 2"
+        },
+        {
+          "n": 4,
+          "name": "photo-03",
+          "alt": "A Blue-and-White Kitchen — New Hope — photo 3"
+        },
+        {
+          "n": 5,
+          "name": "photo-04",
+          "alt": "A Blue-and-White Kitchen — New Hope — photo 4"
+        },
+        {
+          "n": 6,
+          "name": "photo-05",
+          "alt": "A Blue-and-White Kitchen — New Hope — photo 5"
+        },
+        {
+          "n": 7,
+          "name": "photo-06",
+          "alt": "A Blue-and-White Kitchen — New Hope — photo 6"
+        },
+        {
+          "n": 9,
+          "name": "photo-07",
+          "alt": "A Blue-and-White Kitchen — New Hope — photo 7"
+        },
+        {
+          "n": 10,
+          "name": "photo-08",
+          "alt": "A Blue-and-White Kitchen — New Hope — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s1206843",
+      "label": "December 2023",
+      "date": "2023-12-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1206843
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Blue-and-White Kitchen — New Hope — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "A Blue-and-White Kitchen — New Hope — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "A Blue-and-White Kitchen — New Hope — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "A Blue-and-White Kitchen — New Hope — photo 4"
+        },
+        {
+          "n": 24,
+          "name": "photo-05",
+          "alt": "A Blue-and-White Kitchen — New Hope — photo 5"
+        },
+        {
+          "n": 30,
+          "name": "photo-06",
+          "alt": "A Blue-and-White Kitchen — New Hope — photo 6"
+        },
+        {
+          "n": 36,
+          "name": "photo-07",
+          "alt": "A Blue-and-White Kitchen — New Hope — photo 7"
+        },
+        {
+          "n": 42,
+          "name": "photo-08",
+          "alt": "A Blue-and-White Kitchen — New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}

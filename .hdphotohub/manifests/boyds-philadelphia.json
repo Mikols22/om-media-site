@@ -1,0 +1,92 @@
+{
+  "slug": "boyds-philadelphia",
+  "b2Prefix": "Galleries/projects/boyds-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2022",
+      "date": "2022-10-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746782
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 39,
+          "name": "photo-02"
+        },
+        {
+          "n": 78,
+          "name": "photo-03"
+        },
+        {
+          "n": 116,
+          "name": "photo-04"
+        },
+        {
+          "n": 154,
+          "name": "photo-05"
+        },
+        {
+          "n": 192,
+          "name": "photo-06"
+        },
+        {
+          "n": 231,
+          "name": "photo-07"
+        },
+        {
+          "n": 269,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s746781",
+      "label": "October 2022",
+      "date": "2022-10-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746781
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 29,
+          "name": "photo-02"
+        },
+        {
+          "n": 57,
+          "name": "photo-03"
+        },
+        {
+          "n": 85,
+          "name": "photo-04"
+        },
+        {
+          "n": 112,
+          "name": "photo-05"
+        },
+        {
+          "n": 140,
+          "name": "photo-06"
+        },
+        {
+          "n": 168,
+          "name": "photo-07"
+        },
+        {
+          "n": 196,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

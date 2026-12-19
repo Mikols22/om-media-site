@@ -1,0 +1,49 @@
+{
+  "slug": "beachfront-build-sea-isle-mclaughlin",
+  "b2Prefix": "Galleries/projects/beachfront-build-sea-isle-mclaughlin",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2024",
+      "date": "2024-04-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1452273
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 27,
+          "name": "photo-02"
+        },
+        {
+          "n": 52,
+          "name": "photo-03"
+        },
+        {
+          "n": 78,
+          "name": "photo-04"
+        },
+        {
+          "n": 104,
+          "name": "photo-05"
+        },
+        {
+          "n": 130,
+          "name": "photo-06"
+        },
+        {
+          "n": 155,
+          "name": "photo-07"
+        },
+        {
+          "n": 181,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

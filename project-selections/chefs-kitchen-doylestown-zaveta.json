@@ -1,0 +1,75 @@
+{
+  "slug": "chefs-kitchen-doylestown-zaveta",
+  "title": "A Chef's Kitchen — Doylestown",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Zaveta Custom Homes",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial",
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A white chef's kitchen in Doylestown by Zaveta Custom Homes.",
+  "intro": [
+    "A big working kitchen with a pro range and a deep island, photographed bright."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2024",
+      "date": "2024-03-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1336695
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Chef's Kitchen — Doylestown — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "A Chef's Kitchen — Doylestown — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "A Chef's Kitchen — Doylestown — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "A Chef's Kitchen — Doylestown — photo 4"
+        },
+        {
+          "n": 6,
+          "name": "photo-05",
+          "alt": "A Chef's Kitchen — Doylestown — photo 5"
+        },
+        {
+          "n": 7,
+          "name": "photo-06",
+          "alt": "A Chef's Kitchen — Doylestown — photo 6"
+        },
+        {
+          "n": 8,
+          "name": "photo-07",
+          "alt": "A Chef's Kitchen — Doylestown — photo 7"
+        },
+        {
+          "n": 9,
+          "name": "photo-08",
+          "alt": "A Chef's Kitchen — Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

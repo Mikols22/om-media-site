@@ -1,0 +1,49 @@
+{
+  "slug": "farmhouse-interior-new-hope-black-eyed-susan",
+  "b2Prefix": "Galleries/projects/farmhouse-interior-new-hope-black-eyed-susan",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2026",
+      "date": "2026-03-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2841835
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 6,
+          "name": "photo-05"
+        },
+        {
+          "n": 7,
+          "name": "photo-06"
+        },
+        {
+          "n": 8,
+          "name": "photo-07"
+        },
+        {
+          "n": 9,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

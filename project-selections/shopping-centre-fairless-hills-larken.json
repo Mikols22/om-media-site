@@ -1,0 +1,74 @@
+{
+  "slug": "shopping-centre-fairless-hills-larken",
+  "title": "A Shopping Centre — Fairless Hills",
+  "type": "Commercial",
+  "locality": "Fairless Hills, PA",
+  "client": {
+    "name": "Larken Associates",
+    "role": "Developer"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A shopping centre in Fairless Hills by Larken Associates, at ground level and from the air.",
+  "intro": [
+    "The storefronts and lot photographed in clear light for leasing brochures."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2023",
+      "date": "2023-10-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1151978
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Shopping Centre — Fairless Hills — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "A Shopping Centre — Fairless Hills — photo 2"
+        },
+        {
+          "n": 20,
+          "name": "photo-03",
+          "alt": "A Shopping Centre — Fairless Hills — photo 3"
+        },
+        {
+          "n": 30,
+          "name": "photo-04",
+          "alt": "A Shopping Centre — Fairless Hills — photo 4"
+        },
+        {
+          "n": 40,
+          "name": "photo-05",
+          "alt": "A Shopping Centre — Fairless Hills — photo 5"
+        },
+        {
+          "n": 50,
+          "name": "photo-06",
+          "alt": "A Shopping Centre — Fairless Hills — photo 6"
+        },
+        {
+          "n": 59,
+          "name": "photo-07",
+          "alt": "A Shopping Centre — Fairless Hills — photo 7"
+        },
+        {
+          "n": 69,
+          "name": "photo-08",
+          "alt": "A Shopping Centre — Fairless Hills — photo 8"
+        }
+      ]
+    }
+  ]
+}

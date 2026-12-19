@@ -1,0 +1,74 @@
+{
+  "slug": "stone-manor-renovation-gladwyne",
+  "title": "A Stone Manor Renovation — Gladwyne",
+  "type": "Commercial",
+  "locality": "Gladwyne, PA",
+  "client": {
+    "name": "Joe Rayer",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone manor in Gladwyne renovated by Joe Rayer — the house on its lawn, the new joinery and the builders on site.",
+  "intro": [
+    "A large renovation recorded for the builder: the restored stone house, new woodwork inside and the team reviewing plans."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2023",
+      "date": "2023-03-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 866214
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Stone Manor Renovation — Gladwyne — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "A Stone Manor Renovation — Gladwyne — photo 2"
+        },
+        {
+          "n": 21,
+          "name": "photo-03",
+          "alt": "A Stone Manor Renovation — Gladwyne — photo 3"
+        },
+        {
+          "n": 31,
+          "name": "photo-04",
+          "alt": "A Stone Manor Renovation — Gladwyne — photo 4"
+        },
+        {
+          "n": 41,
+          "name": "photo-05",
+          "alt": "A Stone Manor Renovation — Gladwyne — photo 5"
+        },
+        {
+          "n": 51,
+          "name": "photo-06",
+          "alt": "A Stone Manor Renovation — Gladwyne — photo 6"
+        },
+        {
+          "n": 61,
+          "name": "photo-07",
+          "alt": "A Stone Manor Renovation — Gladwyne — photo 7"
+        },
+        {
+          "n": 71,
+          "name": "photo-08",
+          "alt": "A Stone Manor Renovation — Gladwyne — photo 8"
+        }
+      ]
+    }
+  ]
+}

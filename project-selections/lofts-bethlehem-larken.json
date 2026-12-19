@@ -1,0 +1,74 @@
+{
+  "slug": "lofts-bethlehem-larken",
+  "title": "Lofts — Bethlehem",
+  "type": "Commercial",
+  "locality": "Bethlehem, PA",
+  "client": {
+    "name": "Larken Associates",
+    "role": "Developer"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A loft building in downtown Bethlehem by Larken Associates — the lobby, the lounge and a floating stair.",
+  "intro": [
+    "The building from the street, then the designed public spaces inside."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2023",
+      "date": "2023-11-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1146979
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Lofts — Bethlehem — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "Lofts — Bethlehem — photo 2"
+        },
+        {
+          "n": 15,
+          "name": "photo-03",
+          "alt": "Lofts — Bethlehem — photo 3"
+        },
+        {
+          "n": 22,
+          "name": "photo-04",
+          "alt": "Lofts — Bethlehem — photo 4"
+        },
+        {
+          "n": 30,
+          "name": "photo-05",
+          "alt": "Lofts — Bethlehem — photo 5"
+        },
+        {
+          "n": 37,
+          "name": "photo-06",
+          "alt": "Lofts — Bethlehem — photo 6"
+        },
+        {
+          "n": 44,
+          "name": "photo-07",
+          "alt": "Lofts — Bethlehem — photo 7"
+        },
+        {
+          "n": 51,
+          "name": "photo-08",
+          "alt": "Lofts — Bethlehem — photo 8"
+        }
+      ]
+    }
+  ]
+}

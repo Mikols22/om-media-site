@@ -1,0 +1,92 @@
+{
+  "slug": "new-construction-west-chester",
+  "b2Prefix": "Galleries/projects/new-construction-west-chester",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2024",
+      "date": "2024-03-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1355065
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 16,
+          "name": "photo-03"
+        },
+        {
+          "n": 23,
+          "name": "photo-04"
+        },
+        {
+          "n": 30,
+          "name": "photo-05"
+        },
+        {
+          "n": 37,
+          "name": "photo-06"
+        },
+        {
+          "n": 45,
+          "name": "photo-07"
+        },
+        {
+          "n": 52,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s298861",
+      "label": "June 2021",
+      "date": "2021-06-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 298861
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 16,
+          "name": "photo-03"
+        },
+        {
+          "n": 23,
+          "name": "photo-04"
+        },
+        {
+          "n": 31,
+          "name": "photo-05"
+        },
+        {
+          "n": 38,
+          "name": "photo-06"
+        },
+        {
+          "n": 46,
+          "name": "photo-07"
+        },
+        {
+          "n": 53,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "model-home-west-chester-ryan-homes",
+  "title": "A Model Home — West Chester",
+  "type": "Commercial",
+  "locality": "West Chester, PA",
+  "client": {
+    "name": "Ryan Homes",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A finished home in West Chester for Ryan Homes — styled dining room, staircase and bedrooms.",
+  "intro": [
+    "Photographed for the builder's sales team: the rooms dressed and ready for buyers."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2021",
+      "date": "2021-07-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 308099
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Model Home — West Chester — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "A Model Home — West Chester — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "A Model Home — West Chester — photo 3"
+        },
+        {
+          "n": 17,
+          "name": "photo-04",
+          "alt": "A Model Home — West Chester — photo 4"
+        },
+        {
+          "n": 23,
+          "name": "photo-05",
+          "alt": "A Model Home — West Chester — photo 5"
+        },
+        {
+          "n": 28,
+          "name": "photo-06",
+          "alt": "A Model Home — West Chester — photo 6"
+        },
+        {
+          "n": 34,
+          "name": "photo-07",
+          "alt": "A Model Home — West Chester — photo 7"
+        },
+        {
+          "n": 39,
+          "name": "photo-08",
+          "alt": "A Model Home — West Chester — photo 8"
+        }
+      ]
+    }
+  ]
+}

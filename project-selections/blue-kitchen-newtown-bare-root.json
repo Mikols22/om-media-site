@@ -1,0 +1,75 @@
+{
+  "slug": "blue-kitchen-newtown-bare-root",
+  "title": "A Blue Kitchen — Newtown",
+  "type": "Commercial",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Nancy Gracia",
+    "role": "Interior Designer",
+    "company": "Bare Root Designs"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A soft-blue kitchen with a walnut island in Newtown by Bare Root Designs.",
+  "intro": [
+    "Pale blue cabinetry, brass lights and a dark wood island, with patterned wallpaper in the pantry."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 938166
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Blue Kitchen — Newtown — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "A Blue Kitchen — Newtown — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "A Blue Kitchen — Newtown — photo 3"
+        },
+        {
+          "n": 8,
+          "name": "photo-04",
+          "alt": "A Blue Kitchen — Newtown — photo 4"
+        },
+        {
+          "n": 11,
+          "name": "photo-05",
+          "alt": "A Blue Kitchen — Newtown — photo 5"
+        },
+        {
+          "n": 13,
+          "name": "photo-06",
+          "alt": "A Blue Kitchen — Newtown — photo 6"
+        },
+        {
+          "n": 16,
+          "name": "photo-07",
+          "alt": "A Blue Kitchen — Newtown — photo 7"
+        },
+        {
+          "n": 18,
+          "name": "photo-08",
+          "alt": "A Blue Kitchen — Newtown — photo 8"
+        }
+      ]
+    }
+  ]
+}

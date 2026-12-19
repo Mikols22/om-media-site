@@ -1,0 +1,49 @@
+{
+  "slug": "farmhouse-washington-crossing-petty",
+  "b2Prefix": "Galleries/projects/farmhouse-washington-crossing-petty",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2021",
+      "date": "2021-12-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 444636
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 12,
+          "name": "photo-03"
+        },
+        {
+          "n": 17,
+          "name": "photo-04"
+        },
+        {
+          "n": 23,
+          "name": "photo-05"
+        },
+        {
+          "n": 28,
+          "name": "photo-06"
+        },
+        {
+          "n": 34,
+          "name": "photo-07"
+        },
+        {
+          "n": 39,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

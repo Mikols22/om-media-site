@@ -1,0 +1,75 @@
+{
+  "slug": "marble-bath-newtown-gemmi",
+  "title": "A Marble Bath — Newtown",
+  "type": "Commercial",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "John Gemmi",
+    "role": "Builder",
+    "company": "Gemmi Construction"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A marble bath in Newtown by Gemmi Construction — with a small canine inspector.",
+  "intro": [
+    "A white marble bath with a niche and a glass shower, and the family dog checking the work."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2024",
+      "date": "2024-06-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1568766
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Marble Bath — Newtown — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "A Marble Bath — Newtown — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "A Marble Bath — Newtown — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "A Marble Bath — Newtown — photo 4"
+        },
+        {
+          "n": 13,
+          "name": "photo-05",
+          "alt": "A Marble Bath — Newtown — photo 5"
+        },
+        {
+          "n": 16,
+          "name": "photo-06",
+          "alt": "A Marble Bath — Newtown — photo 6"
+        },
+        {
+          "n": 19,
+          "name": "photo-07",
+          "alt": "A Marble Bath — Newtown — photo 7"
+        },
+        {
+          "n": 22,
+          "name": "photo-08",
+          "alt": "A Marble Bath — Newtown — photo 8"
+        }
+      ]
+    }
+  ]
+}

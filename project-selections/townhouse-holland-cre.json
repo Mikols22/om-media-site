@@ -1,0 +1,74 @@
+{
+  "slug": "townhouse-holland-cre",
+  "title": "A Townhouse — Holland",
+  "type": "Commercial",
+  "locality": "Holland, PA",
+  "client": {
+    "name": "CRE Development",
+    "role": "Developer"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A renovated townhouse in Holland by CRE Development.",
+  "intro": [
+    "A full refresh of a two-storey townhouse: new floors, kitchen and baths, and a fenced patio garden."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2024",
+      "date": "2024-03-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1367248
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Townhouse — Holland — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "A Townhouse — Holland — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "A Townhouse — Holland — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "A Townhouse — Holland — photo 4"
+        },
+        {
+          "n": 14,
+          "name": "photo-05",
+          "alt": "A Townhouse — Holland — photo 5"
+        },
+        {
+          "n": 17,
+          "name": "photo-06",
+          "alt": "A Townhouse — Holland — photo 6"
+        },
+        {
+          "n": 20,
+          "name": "photo-07",
+          "alt": "A Townhouse — Holland — photo 7"
+        },
+        {
+          "n": 23,
+          "name": "photo-08",
+          "alt": "A Townhouse — Holland — photo 8"
+        }
+      ]
+    }
+  ]
+}

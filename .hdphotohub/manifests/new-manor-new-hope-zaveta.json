@@ -1,0 +1,49 @@
+{
+  "slug": "new-manor-new-hope-zaveta",
+  "b2Prefix": "Galleries/projects/new-manor-new-hope-zaveta",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2024",
+      "date": "2024-11-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1827949
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 19,
+          "name": "photo-02"
+        },
+        {
+          "n": 38,
+          "name": "photo-03"
+        },
+        {
+          "n": 56,
+          "name": "photo-04"
+        },
+        {
+          "n": 74,
+          "name": "photo-05"
+        },
+        {
+          "n": 92,
+          "name": "photo-06"
+        },
+        {
+          "n": 111,
+          "name": "photo-07"
+        },
+        {
+          "n": 129,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

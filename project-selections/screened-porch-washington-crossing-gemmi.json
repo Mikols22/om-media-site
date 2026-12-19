@@ -1,0 +1,65 @@
+{
+  "slug": "screened-porch-washington-crossing-gemmi",
+  "title": "A Screened Porch — Washington Crossing",
+  "type": "Commercial",
+  "locality": "Washington Crossing, PA",
+  "client": {
+    "name": "John Gemmi",
+    "role": "Builder",
+    "company": "Gemmi Construction"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A screened porch and outdoor kitchen in Washington Crossing by Gemmi Construction.",
+  "intro": [
+    "Outdoor living done properly: a screened room with a dining table, a grill station and a beadboard ceiling."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2021",
+      "date": "2021-12-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 444343
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Screened Porch — Washington Crossing — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "A Screened Porch — Washington Crossing — photo 2"
+        },
+        {
+          "n": 5,
+          "name": "photo-03",
+          "alt": "A Screened Porch — Washington Crossing — photo 3"
+        },
+        {
+          "n": 6,
+          "name": "photo-04",
+          "alt": "A Screened Porch — Washington Crossing — photo 4"
+        },
+        {
+          "n": 8,
+          "name": "photo-05",
+          "alt": "A Screened Porch — Washington Crossing — photo 5"
+        },
+        {
+          "n": 10,
+          "name": "photo-06",
+          "alt": "A Screened Porch — Washington Crossing — photo 6"
+        }
+      ]
+    }
+  ]
+}

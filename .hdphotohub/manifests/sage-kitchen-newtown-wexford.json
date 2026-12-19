@@ -1,0 +1,84 @@
+{
+  "slug": "sage-kitchen-newtown-wexford",
+  "b2Prefix": "Galleries/projects/sage-kitchen-newtown-wexford",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2024",
+      "date": "2024-04-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1407952
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        },
+        {
+          "n": 6,
+          "name": "photo-06"
+        }
+      ]
+    },
+    {
+      "id": "s1032652",
+      "label": "June 2023",
+      "date": "2023-06-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1032652
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 5,
+          "name": "photo-03"
+        },
+        {
+          "n": 7,
+          "name": "photo-04"
+        },
+        {
+          "n": 10,
+          "name": "photo-05"
+        },
+        {
+          "n": 12,
+          "name": "photo-06"
+        },
+        {
+          "n": 14,
+          "name": "photo-07"
+        },
+        {
+          "n": 16,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

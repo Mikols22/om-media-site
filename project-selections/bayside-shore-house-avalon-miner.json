@@ -1,0 +1,74 @@
+{
+  "slug": "bayside-shore-house-avalon-miner",
+  "title": "A Bayside Shore House — Avalon",
+  "type": "Commercial",
+  "locality": "Avalon, NJ",
+  "client": {
+    "name": "D.L. Miner Construction",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A new shore house in Avalon by D.L. Miner Construction — white shingle, open baths and porches to the bay.",
+  "intro": [
+    "Built by D.L. Miner and photographed for the firm's portfolio: the front at sunset, then the baths, kitchen and porches."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2022",
+      "date": "2022-04-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 533713
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "photo-01",
+          "alt": "A Bayside Shore House — Avalon — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "A Bayside Shore House — Avalon — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "A Bayside Shore House — Avalon — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "A Bayside Shore House — Avalon — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "A Bayside Shore House — Avalon — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "A Bayside Shore House — Avalon — photo 6"
+        },
+        {
+          "n": 18,
+          "name": "photo-07",
+          "alt": "A Bayside Shore House — Avalon — photo 7"
+        },
+        {
+          "n": 21,
+          "name": "photo-08",
+          "alt": "A Bayside Shore House — Avalon — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "slug": "black-farmhouse-hatfield",
+  "title": "A Black Modern Farmhouse — Hatfield",
+  "type": "Commercial",
+  "locality": "Hatfield, PA",
+  "client": {
+    "name": "Worthington & Shagen",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial",
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A black-clad modern farmhouse in Hatfield by Worthington & Shagen — white oak kitchen, floating vanities and clean gables.",
+  "intro": [
+    "Two gabled wings in black against the sky, and inside a calm white-oak kitchen and baths with floating vanities."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2025",
+      "date": "2025-12-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2710557
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Black Modern Farmhouse — Hatfield — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "A Black Modern Farmhouse — Hatfield — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "A Black Modern Farmhouse — Hatfield — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "A Black Modern Farmhouse — Hatfield — photo 4"
+        },
+        {
+          "n": 11,
+          "name": "photo-05",
+          "alt": "A Black Modern Farmhouse — Hatfield — photo 5"
+        },
+        {
+          "n": 12,
+          "name": "photo-06",
+          "alt": "A Black Modern Farmhouse — Hatfield — photo 6"
+        },
+        {
+          "n": 15,
+          "name": "photo-07",
+          "alt": "A Black Modern Farmhouse — Hatfield — photo 7"
+        },
+        {
+          "n": 17,
+          "name": "photo-08",
+          "alt": "A Black Modern Farmhouse — Hatfield — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s2576597",
+      "label": "November 2025",
+      "date": "2025-11-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2576597
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Black Modern Farmhouse — Hatfield — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "A Black Modern Farmhouse — Hatfield — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "A Black Modern Farmhouse — Hatfield — photo 3"
+        },
+        {
+          "n": 8,
+          "name": "photo-04",
+          "alt": "A Black Modern Farmhouse — Hatfield — photo 4"
+        },
+        {
+          "n": 10,
+          "name": "photo-05",
+          "alt": "A Black Modern Farmhouse — Hatfield — photo 5"
+        },
+        {
+          "n": 12,
+          "name": "photo-06",
+          "alt": "A Black Modern Farmhouse — Hatfield — photo 6"
+        },
+        {
+          "n": 15,
+          "name": "photo-07",
+          "alt": "A Black Modern Farmhouse — Hatfield — photo 7"
+        },
+        {
+          "n": 17,
+          "name": "photo-08",
+          "alt": "A Black Modern Farmhouse — Hatfield — photo 8"
+        }
+      ]
+    }
+  ]
+}

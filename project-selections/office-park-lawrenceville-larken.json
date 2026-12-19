@@ -1,0 +1,74 @@
+{
+  "slug": "office-park-lawrenceville-larken",
+  "title": "An Office Park — Lawrenceville",
+  "type": "Commercial",
+  "locality": "Lawrenceville, NJ",
+  "client": {
+    "name": "Larken Associates",
+    "role": "Developer"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "An office park in Lawrenceville owned by Larken Associates, photographed from the air in autumn.",
+  "intro": [
+    "Aerials and ground views of a low-rise office campus among the trees."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2022",
+      "date": "2022-11-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 773319
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "An Office Park — Lawrenceville — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "An Office Park — Lawrenceville — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "An Office Park — Lawrenceville — photo 3"
+        },
+        {
+          "n": 12,
+          "name": "photo-04",
+          "alt": "An Office Park — Lawrenceville — photo 4"
+        },
+        {
+          "n": 16,
+          "name": "photo-05",
+          "alt": "An Office Park — Lawrenceville — photo 5"
+        },
+        {
+          "n": 20,
+          "name": "photo-06",
+          "alt": "An Office Park — Lawrenceville — photo 6"
+        },
+        {
+          "n": 23,
+          "name": "photo-07",
+          "alt": "An Office Park — Lawrenceville — photo 7"
+        },
+        {
+          "n": 27,
+          "name": "photo-08",
+          "alt": "An Office Park — Lawrenceville — photo 8"
+        }
+      ]
+    }
+  ]
+}

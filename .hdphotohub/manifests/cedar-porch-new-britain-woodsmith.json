@@ -1,0 +1,41 @@
+{
+  "slug": "cedar-porch-new-britain-woodsmith",
+  "b2Prefix": "Galleries/projects/cedar-porch-new-britain-woodsmith",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2022",
+      "date": "2022-07-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 594738
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 4,
+          "name": "photo-03"
+        },
+        {
+          "n": 5,
+          "name": "photo-04"
+        },
+        {
+          "n": 7,
+          "name": "photo-05"
+        },
+        {
+          "n": 8,
+          "name": "photo-06"
+        }
+      ]
+    }
+  ]
+}

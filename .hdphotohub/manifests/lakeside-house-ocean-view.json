@@ -1,0 +1,92 @@
+{
+  "slug": "lakeside-house-ocean-view",
+  "b2Prefix": "Galleries/projects/lakeside-house-ocean-view",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2022",
+      "date": "2022-06-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 563750
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        },
+        {
+          "n": 6,
+          "name": "photo-06"
+        },
+        {
+          "n": 7,
+          "name": "photo-07"
+        },
+        {
+          "n": 8,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s543793",
+      "label": "May 2022",
+      "date": "2022-05-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 543793
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 14,
+          "name": "photo-04"
+        },
+        {
+          "n": 18,
+          "name": "photo-05"
+        },
+        {
+          "n": 22,
+          "name": "photo-06"
+        },
+        {
+          "n": 27,
+          "name": "photo-07"
+        },
+        {
+          "n": 31,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

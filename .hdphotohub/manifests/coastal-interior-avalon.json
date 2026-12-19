@@ -1,0 +1,84 @@
+{
+  "slug": "coastal-interior-avalon",
+  "b2Prefix": "Galleries/projects/coastal-interior-avalon",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2022",
+      "date": "2022-06-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 616148
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        },
+        {
+          "n": 6,
+          "name": "photo-06"
+        }
+      ]
+    },
+    {
+      "id": "s593984",
+      "label": "May 2022",
+      "date": "2022-05-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 593984
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 4,
+          "name": "photo-03"
+        },
+        {
+          "n": 6,
+          "name": "photo-04"
+        },
+        {
+          "n": 8,
+          "name": "photo-05"
+        },
+        {
+          "n": 10,
+          "name": "photo-06"
+        },
+        {
+          "n": 11,
+          "name": "photo-07"
+        },
+        {
+          "n": 13,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

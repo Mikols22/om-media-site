@@ -1,0 +1,64 @@
+{
+  "slug": "kitchen-hearth-room-new-hope-bogle",
+  "title": "A Kitchen and Hearth Room — New Hope",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Bogle Design Group",
+    "role": "Designer"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A white kitchen with a big island and a stone-fireplace hearth room in New Hope, by Bogle Design Group.",
+  "intro": [
+    "A kitchen designed around family life: a long island, a coffee bar, and a sitting area by the stone fireplace."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2021",
+      "date": "2021-10-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 393394
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Kitchen and Hearth Room — New Hope — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "A Kitchen and Hearth Room — New Hope — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "A Kitchen and Hearth Room — New Hope — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "A Kitchen and Hearth Room — New Hope — photo 4"
+        },
+        {
+          "n": 5,
+          "name": "photo-05",
+          "alt": "A Kitchen and Hearth Room — New Hope — photo 5"
+        },
+        {
+          "n": 6,
+          "name": "photo-06",
+          "alt": "A Kitchen and Hearth Room — New Hope — photo 6"
+        }
+      ]
+    }
+  ]
+}

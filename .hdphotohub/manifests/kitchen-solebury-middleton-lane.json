@@ -1,0 +1,92 @@
+{
+  "slug": "kitchen-solebury-middleton-lane",
+  "b2Prefix": "Galleries/projects/kitchen-solebury-middleton-lane",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2026",
+      "date": "2026-02-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2788070
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 12,
+          "name": "photo-05"
+        },
+        {
+          "n": 15,
+          "name": "photo-06"
+        },
+        {
+          "n": 18,
+          "name": "photo-07"
+        },
+        {
+          "n": 21,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s2785619",
+      "label": "January 2026",
+      "date": "2026-01-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2785619
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 12,
+          "name": "photo-05"
+        },
+        {
+          "n": 15,
+          "name": "photo-06"
+        },
+        {
+          "n": 18,
+          "name": "photo-07"
+        },
+        {
+          "n": 21,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

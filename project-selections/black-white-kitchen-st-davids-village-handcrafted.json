@@ -1,0 +1,75 @@
+{
+  "slug": "black-white-kitchen-st-davids-village-handcrafted",
+  "title": "A Black-and-White Kitchen — St Davids",
+  "type": "Commercial",
+  "locality": "St Davids, PA",
+  "client": {
+    "name": "Village Handcrafted Cabinetry",
+    "role": "Cabinetmaker"
+  },
+  "industries": [
+    "interior-design",
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A kitchen with a black range wall and white cabinetry in St Davids by Village Handcrafted Cabinetry.",
+  "intro": [
+    "A strong contrast: a black range alcove set into white cabinetry, with a built-in dresser in the breakfast room."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2024",
+      "date": "2024-08-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1648232
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Black-and-White Kitchen — St Davids — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "A Black-and-White Kitchen — St Davids — photo 2"
+        },
+        {
+          "n": 5,
+          "name": "photo-03",
+          "alt": "A Black-and-White Kitchen — St Davids — photo 3"
+        },
+        {
+          "n": 7,
+          "name": "photo-04",
+          "alt": "A Black-and-White Kitchen — St Davids — photo 4"
+        },
+        {
+          "n": 9,
+          "name": "photo-05",
+          "alt": "A Black-and-White Kitchen — St Davids — photo 5"
+        },
+        {
+          "n": 11,
+          "name": "photo-06",
+          "alt": "A Black-and-White Kitchen — St Davids — photo 6"
+        },
+        {
+          "n": 13,
+          "name": "photo-07",
+          "alt": "A Black-and-White Kitchen — St Davids — photo 7"
+        },
+        {
+          "n": 15,
+          "name": "photo-08",
+          "alt": "A Black-and-White Kitchen — St Davids — photo 8"
+        }
+      ]
+    }
+  ]
+}

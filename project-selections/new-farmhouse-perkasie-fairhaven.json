@@ -1,0 +1,74 @@
+{
+  "slug": "new-farmhouse-perkasie-fairhaven",
+  "title": "A New Farmhouse — Perkasie",
+  "type": "Commercial",
+  "locality": "Perkasie, PA",
+  "client": {
+    "name": "Fairhaven Custom Homes",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A new farmhouse in Perkasie by Fairhaven Custom Homes — a long island, a covered porch and fields all round.",
+  "intro": [
+    "Built on open land and photographed through the seasons' first green: the white farmhouse front, a kitchen with a quartz island and a deep back porch."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2025",
+      "date": "2025-03-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2058818
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A New Farmhouse — Perkasie — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "A New Farmhouse — Perkasie — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "A New Farmhouse — Perkasie — photo 3"
+        },
+        {
+          "n": 15,
+          "name": "photo-04",
+          "alt": "A New Farmhouse — Perkasie — photo 4"
+        },
+        {
+          "n": 20,
+          "name": "photo-05",
+          "alt": "A New Farmhouse — Perkasie — photo 5"
+        },
+        {
+          "n": 25,
+          "name": "photo-06",
+          "alt": "A New Farmhouse — Perkasie — photo 6"
+        },
+        {
+          "n": 29,
+          "name": "photo-07",
+          "alt": "A New Farmhouse — Perkasie — photo 7"
+        },
+        {
+          "n": 34,
+          "name": "photo-08",
+          "alt": "A New Farmhouse — Perkasie — photo 8"
+        }
+      ]
+    }
+  ]
+}

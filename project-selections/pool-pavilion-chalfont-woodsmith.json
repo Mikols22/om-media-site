@@ -1,0 +1,74 @@
+{
+  "slug": "pool-pavilion-chalfont-woodsmith",
+  "title": "A Pool Pavilion — Chalfont",
+  "type": "Commercial",
+  "locality": "Chalfont, PA",
+  "client": {
+    "name": "Woodsmith Construction",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A timber pool pavilion with an outdoor kitchen in Chalfont by Woodsmith Construction.",
+  "intro": [
+    "A cedar pavilion beside the pool with a fireplace, kitchen and lounge, photographed from the air and inside."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2022",
+      "date": "2022-07-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 594740
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Pool Pavilion — Chalfont — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "A Pool Pavilion — Chalfont — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "A Pool Pavilion — Chalfont — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "A Pool Pavilion — Chalfont — photo 4"
+        },
+        {
+          "n": 16,
+          "name": "photo-05",
+          "alt": "A Pool Pavilion — Chalfont — photo 5"
+        },
+        {
+          "n": 20,
+          "name": "photo-06",
+          "alt": "A Pool Pavilion — Chalfont — photo 6"
+        },
+        {
+          "n": 24,
+          "name": "photo-07",
+          "alt": "A Pool Pavilion — Chalfont — photo 7"
+        },
+        {
+          "n": 28,
+          "name": "photo-08",
+          "alt": "A Pool Pavilion — Chalfont — photo 8"
+        }
+      ]
+    }
+  ]
+}

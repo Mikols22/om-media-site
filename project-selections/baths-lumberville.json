@@ -1,0 +1,60 @@
+{
+  "slug": "baths-lumberville",
+  "title": "Baths — Lumberville",
+  "type": "Commercial",
+  "locality": "Lumberville, PA",
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "Two renovated baths in Lumberville — navy and oak vanities, brushed brass and patterned tile.",
+  "intro": [
+    "Small rooms with careful finishes, photographed close."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 937062
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Baths — Lumberville — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "Baths — Lumberville — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "Baths — Lumberville — photo 3"
+        },
+        {
+          "n": 8,
+          "name": "photo-04",
+          "alt": "Baths — Lumberville — photo 4"
+        },
+        {
+          "n": 10,
+          "name": "photo-05",
+          "alt": "Baths — Lumberville — photo 5"
+        },
+        {
+          "n": 12,
+          "name": "photo-06",
+          "alt": "Baths — Lumberville — photo 6"
+        }
+      ]
+    }
+  ]
+}

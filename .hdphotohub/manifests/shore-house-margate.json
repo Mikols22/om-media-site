@@ -1,0 +1,135 @@
+{
+  "slug": "shore-house-margate",
+  "b2Prefix": "Galleries/projects/shore-house-margate",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2025",
+      "date": "2025-09-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2465863
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 14,
+          "name": "photo-05"
+        },
+        {
+          "n": 17,
+          "name": "photo-06"
+        },
+        {
+          "n": 20,
+          "name": "photo-07"
+        },
+        {
+          "n": 23,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s2488286",
+      "label": "August 2025",
+      "date": "2025-08-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2488286
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 12,
+          "name": "photo-05"
+        },
+        {
+          "n": 15,
+          "name": "photo-06"
+        },
+        {
+          "n": 18,
+          "name": "photo-07"
+        },
+        {
+          "n": 21,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s2488300",
+      "label": "August 2025",
+      "date": "2025-08-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2488300
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 13,
+          "name": "photo-05"
+        },
+        {
+          "n": 16,
+          "name": "photo-06"
+        },
+        {
+          "n": 19,
+          "name": "photo-07"
+        },
+        {
+          "n": 22,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

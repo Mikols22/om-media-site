@@ -1,0 +1,181 @@
+{
+  "slug": "roofing-projects",
+  "b2Prefix": "Galleries/projects/roofing-projects",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2023",
+      "date": "2023-11-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1206708
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 11,
+          "name": "photo-04"
+        },
+        {
+          "n": 14,
+          "name": "photo-05"
+        },
+        {
+          "n": 17,
+          "name": "photo-06"
+        }
+      ]
+    },
+    {
+      "id": "s1056409",
+      "label": "October 2023",
+      "date": "2023-10-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1056409
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 10,
+          "name": "photo-02"
+        },
+        {
+          "n": 18,
+          "name": "photo-03"
+        },
+        {
+          "n": 27,
+          "name": "photo-04"
+        },
+        {
+          "n": 35,
+          "name": "photo-05"
+        },
+        {
+          "n": 44,
+          "name": "photo-06"
+        }
+      ]
+    },
+    {
+      "id": "s776198",
+      "label": "November 2022",
+      "date": "2022-11-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 776198
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 16,
+          "name": "photo-02"
+        },
+        {
+          "n": 31,
+          "name": "photo-03"
+        },
+        {
+          "n": 45,
+          "name": "photo-04"
+        },
+        {
+          "n": 60,
+          "name": "photo-05"
+        },
+        {
+          "n": 75,
+          "name": "photo-06"
+        }
+      ]
+    },
+    {
+      "id": "s774431",
+      "label": "November 2022",
+      "date": "2022-11-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 774431
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 6,
+          "name": "photo-03"
+        },
+        {
+          "n": 9,
+          "name": "photo-04"
+        },
+        {
+          "n": 11,
+          "name": "photo-05"
+        },
+        {
+          "n": 14,
+          "name": "photo-06"
+        }
+      ]
+    },
+    {
+      "id": "s440416",
+      "label": "December 2021",
+      "date": "2021-12-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 440416
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 11,
+          "name": "photo-03"
+        },
+        {
+          "n": 16,
+          "name": "photo-04"
+        },
+        {
+          "n": 21,
+          "name": "photo-05"
+        },
+        {
+          "n": 26,
+          "name": "photo-06"
+        }
+      ]
+    }
+  ]
+}

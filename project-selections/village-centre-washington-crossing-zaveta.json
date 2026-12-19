@@ -1,0 +1,64 @@
+{
+  "slug": "village-centre-washington-crossing-zaveta",
+  "title": "A Village Centre — Washington Crossing",
+  "type": "Commercial",
+  "locality": "Washington Crossing, PA",
+  "client": {
+    "name": "Zaveta Custom Homes",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "Aerial photographs of a village centre in Washington Crossing for Zaveta Custom Homes.",
+  "intro": [
+    "Drone views over the commercial centre and its surroundings."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2022",
+      "date": "2022-02-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 470031
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Village Centre — Washington Crossing — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "A Village Centre — Washington Crossing — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "A Village Centre — Washington Crossing — photo 3"
+        },
+        {
+          "n": 5,
+          "name": "photo-04",
+          "alt": "A Village Centre — Washington Crossing — photo 4"
+        },
+        {
+          "n": 6,
+          "name": "photo-05",
+          "alt": "A Village Centre — Washington Crossing — photo 5"
+        },
+        {
+          "n": 7,
+          "name": "photo-06",
+          "alt": "A Village Centre — Washington Crossing — photo 6"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "bath-renovation-solebury",
+  "title": "A Bath Renovation — Solebury",
+  "type": "Commercial",
+  "locality": "Solebury, PA",
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A bath renovation in Solebury — hexagon mosaic, a freestanding tub and a stained-glass panel.",
+  "intro": [
+    "A small project with careful materials: honed stone, a mosaic floor and a tub set under a coloured-glass window."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2022",
+      "date": "2022-01-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 447618
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "photo-01",
+          "alt": "A Bath Renovation — Solebury — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "A Bath Renovation — Solebury — photo 2"
+        },
+        {
+          "n": 5,
+          "name": "photo-03",
+          "alt": "A Bath Renovation — Solebury — photo 3"
+        },
+        {
+          "n": 6,
+          "name": "photo-04",
+          "alt": "A Bath Renovation — Solebury — photo 4"
+        },
+        {
+          "n": 8,
+          "name": "photo-05",
+          "alt": "A Bath Renovation — Solebury — photo 5"
+        },
+        {
+          "n": 10,
+          "name": "photo-06",
+          "alt": "A Bath Renovation — Solebury — photo 6"
+        }
+      ]
+    }
+  ]
+}

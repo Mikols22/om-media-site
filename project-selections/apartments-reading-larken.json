@@ -1,0 +1,74 @@
+{
+  "slug": "apartments-reading-larken",
+  "title": "Apartments — Reading",
+  "type": "Commercial",
+  "locality": "Reading, PA",
+  "client": {
+    "name": "Larken Associates",
+    "role": "Developer"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "An apartment building in Reading by Larken Associates — the lounge, a model unit and the laundry.",
+  "intro": [
+    "Leasing photography for a renovated apartment building, from the residents' lounge to the units."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2023",
+      "date": "2023-11-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1193641
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Apartments — Reading — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "Apartments — Reading — photo 2"
+        },
+        {
+          "n": 20,
+          "name": "photo-03",
+          "alt": "Apartments — Reading — photo 3"
+        },
+        {
+          "n": 30,
+          "name": "photo-04",
+          "alt": "Apartments — Reading — photo 4"
+        },
+        {
+          "n": 39,
+          "name": "photo-05",
+          "alt": "Apartments — Reading — photo 5"
+        },
+        {
+          "n": 49,
+          "name": "photo-06",
+          "alt": "Apartments — Reading — photo 6"
+        },
+        {
+          "n": 58,
+          "name": "photo-07",
+          "alt": "Apartments — Reading — photo 7"
+        },
+        {
+          "n": 68,
+          "name": "photo-08",
+          "alt": "Apartments — Reading — photo 8"
+        }
+      ]
+    }
+  ]
+}

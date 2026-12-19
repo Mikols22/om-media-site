@@ -1,0 +1,61 @@
+{
+  "slug": "shore-house-avalon-seagull",
+  "title": "A Bright Shore House — Avalon",
+  "type": "Commercial",
+  "locality": "Avalon, NJ",
+  "industries": [
+    "commercial",
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A bright shore house in Avalon — a white living room with a fireplace wall and a bedroom over the bay.",
+  "intro": [
+    "Light, layered interiors photographed for the client."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2022",
+      "date": "2022-04-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 549870
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Bright Shore House — Avalon — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "A Bright Shore House — Avalon — photo 2"
+        },
+        {
+          "n": 4,
+          "name": "photo-03",
+          "alt": "A Bright Shore House — Avalon — photo 3"
+        },
+        {
+          "n": 6,
+          "name": "photo-04",
+          "alt": "A Bright Shore House — Avalon — photo 4"
+        },
+        {
+          "n": 7,
+          "name": "photo-05",
+          "alt": "A Bright Shore House — Avalon — photo 5"
+        },
+        {
+          "n": 9,
+          "name": "photo-06",
+          "alt": "A Bright Shore House — Avalon — photo 6"
+        }
+      ]
+    }
+  ]
+}

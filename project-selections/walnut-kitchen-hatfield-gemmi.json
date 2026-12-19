@@ -1,0 +1,76 @@
+{
+  "slug": "walnut-kitchen-hatfield-gemmi",
+  "title": "A Walnut Kitchen — Hatfield",
+  "type": "Commercial",
+  "locality": "Hatfield, PA",
+  "client": {
+    "name": "John Gemmi",
+    "role": "Builder",
+    "company": "Gemmi Construction"
+  },
+  "industries": [
+    "commercial",
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A kitchen in Hatfield by Gemmi Construction — walnut cabinetry, built-in ovens and organised drawers.",
+  "intro": [
+    "A warm, tidy kitchen photographed down to the spice drawer."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2025",
+      "date": "2025-09-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2500083
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Walnut Kitchen — Hatfield — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "A Walnut Kitchen — Hatfield — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "A Walnut Kitchen — Hatfield — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "A Walnut Kitchen — Hatfield — photo 4"
+        },
+        {
+          "n": 25,
+          "name": "photo-05",
+          "alt": "A Walnut Kitchen — Hatfield — photo 5"
+        },
+        {
+          "n": 31,
+          "name": "photo-06",
+          "alt": "A Walnut Kitchen — Hatfield — photo 6"
+        },
+        {
+          "n": 37,
+          "name": "photo-07",
+          "alt": "A Walnut Kitchen — Hatfield — photo 7"
+        },
+        {
+          "n": 43,
+          "name": "photo-08",
+          "alt": "A Walnut Kitchen — Hatfield — photo 8"
+        }
+      ]
+    }
+  ]
+}

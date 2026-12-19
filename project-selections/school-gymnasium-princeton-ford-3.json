@@ -1,0 +1,75 @@
+{
+  "slug": "school-gymnasium-princeton-ford-3",
+  "title": "A School Gymnasium — Princeton",
+  "type": "Commercial",
+  "locality": "Princeton, NJ",
+  "client": {
+    "name": "Ford 3 Architects",
+    "role": "Architect"
+  },
+  "industries": [
+    "architecture",
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A renovated school gymnasium and support spaces in Princeton by Ford 3 Architects — timber trusses, blue walls and a new stair.",
+  "intro": [
+    "The timber-roofed gym is the star, with the locker room, stair and cafeteria following."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2026",
+      "date": "2026-02-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2754406
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A School Gymnasium — Princeton — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "A School Gymnasium — Princeton — photo 2"
+        },
+        {
+          "n": 16,
+          "name": "photo-03",
+          "alt": "A School Gymnasium — Princeton — photo 3"
+        },
+        {
+          "n": 23,
+          "name": "photo-04",
+          "alt": "A School Gymnasium — Princeton — photo 4"
+        },
+        {
+          "n": 30,
+          "name": "photo-05",
+          "alt": "A School Gymnasium — Princeton — photo 5"
+        },
+        {
+          "n": 37,
+          "name": "photo-06",
+          "alt": "A School Gymnasium — Princeton — photo 6"
+        },
+        {
+          "n": 45,
+          "name": "photo-07",
+          "alt": "A School Gymnasium — Princeton — photo 7"
+        },
+        {
+          "n": 52,
+          "name": "photo-08",
+          "alt": "A School Gymnasium — Princeton — photo 8"
+        }
+      ]
+    }
+  ]
+}

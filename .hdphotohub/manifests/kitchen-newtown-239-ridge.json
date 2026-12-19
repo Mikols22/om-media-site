@@ -1,0 +1,135 @@
+{
+  "slug": "kitchen-newtown-239-ridge",
+  "b2Prefix": "Galleries/projects/kitchen-newtown-239-ridge",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2024",
+      "date": "2024-02-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1336673
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        },
+        {
+          "n": 6,
+          "name": "photo-06"
+        },
+        {
+          "n": 7,
+          "name": "photo-07"
+        },
+        {
+          "n": 8,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s1275438",
+      "label": "January 2024",
+      "date": "2024-01-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1275438
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 4,
+          "name": "photo-03"
+        },
+        {
+          "n": 6,
+          "name": "photo-04"
+        },
+        {
+          "n": 8,
+          "name": "photo-05"
+        },
+        {
+          "n": 10,
+          "name": "photo-06"
+        },
+        {
+          "n": 11,
+          "name": "photo-07"
+        },
+        {
+          "n": 13,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s1146382",
+      "label": "September 2023",
+      "date": "2023-09-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1146382
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 12,
+          "name": "photo-03"
+        },
+        {
+          "n": 18,
+          "name": "photo-04"
+        },
+        {
+          "n": 24,
+          "name": "photo-05"
+        },
+        {
+          "n": 30,
+          "name": "photo-06"
+        },
+        {
+          "n": 35,
+          "name": "photo-07"
+        },
+        {
+          "n": 41,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "porch-addition-lansdale-gemmi",
+  "title": "A Porch and Addition — Lansdale",
+  "type": "Commercial",
+  "locality": "Lansdale, PA",
+  "client": {
+    "name": "John Gemmi",
+    "role": "Builder",
+    "company": "Gemmi Construction"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A new screened porch and addition on a Lansdale house by Gemmi Construction.",
+  "intro": [
+    "The new porch blends with the original house: a gabled screened room, a kitchen opened up behind, and a new chimney."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 948407
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Porch and Addition — Lansdale — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "A Porch and Addition — Lansdale — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "A Porch and Addition — Lansdale — photo 3"
+        },
+        {
+          "n": 17,
+          "name": "photo-04",
+          "alt": "A Porch and Addition — Lansdale — photo 4"
+        },
+        {
+          "n": 23,
+          "name": "photo-05",
+          "alt": "A Porch and Addition — Lansdale — photo 5"
+        },
+        {
+          "n": 28,
+          "name": "photo-06",
+          "alt": "A Porch and Addition — Lansdale — photo 6"
+        },
+        {
+          "n": 34,
+          "name": "photo-07",
+          "alt": "A Porch and Addition — Lansdale — photo 7"
+        },
+        {
+          "n": 39,
+          "name": "photo-08",
+          "alt": "A Porch and Addition — Lansdale — photo 8"
+        }
+      ]
+    }
+  ]
+}

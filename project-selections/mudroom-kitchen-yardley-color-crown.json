@@ -1,0 +1,74 @@
+{
+  "slug": "mudroom-kitchen-yardley-color-crown",
+  "title": "A Blue Mudroom and Kitchen — Yardley",
+  "type": "Commercial",
+  "locality": "Yardley, PA",
+  "client": {
+    "name": "Color & Crown Interior Design",
+    "role": "Interior Designer"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A blue mudroom, a reading nook and a terracotta-floored kitchen in Yardley by Color & Crown Interior Design.",
+  "intro": [
+    "Small, well-made spaces: a deep-blue bench nook, peg rails and a breakfast corner on hexagonal terracotta."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2025",
+      "date": "2025-04-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2106165
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Blue Mudroom and Kitchen — Yardley — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "A Blue Mudroom and Kitchen — Yardley — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "A Blue Mudroom and Kitchen — Yardley — photo 3"
+        },
+        {
+          "n": 8,
+          "name": "photo-04",
+          "alt": "A Blue Mudroom and Kitchen — Yardley — photo 4"
+        },
+        {
+          "n": 11,
+          "name": "photo-05",
+          "alt": "A Blue Mudroom and Kitchen — Yardley — photo 5"
+        },
+        {
+          "n": 13,
+          "name": "photo-06",
+          "alt": "A Blue Mudroom and Kitchen — Yardley — photo 6"
+        },
+        {
+          "n": 16,
+          "name": "photo-07",
+          "alt": "A Blue Mudroom and Kitchen — Yardley — photo 7"
+        },
+        {
+          "n": 18,
+          "name": "photo-08",
+          "alt": "A Blue Mudroom and Kitchen — Yardley — photo 8"
+        }
+      ]
+    }
+  ]
+}

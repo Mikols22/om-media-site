@@ -1,0 +1,74 @@
+{
+  "slug": "new-manor-new-hope-zaveta",
+  "title": "A New Manor — New Hope",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Zaveta Custom Homes",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A new manor house in New Hope by Zaveta Custom Homes, photographed as it neared completion.",
+  "intro": [
+    "The stone-and-white house on its new drive, and the bright rooms inside before furnishing."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2024",
+      "date": "2024-11-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1827949
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A New Manor — New Hope — photo 1"
+        },
+        {
+          "n": 19,
+          "name": "photo-02",
+          "alt": "A New Manor — New Hope — photo 2"
+        },
+        {
+          "n": 38,
+          "name": "photo-03",
+          "alt": "A New Manor — New Hope — photo 3"
+        },
+        {
+          "n": 56,
+          "name": "photo-04",
+          "alt": "A New Manor — New Hope — photo 4"
+        },
+        {
+          "n": 74,
+          "name": "photo-05",
+          "alt": "A New Manor — New Hope — photo 5"
+        },
+        {
+          "n": 92,
+          "name": "photo-06",
+          "alt": "A New Manor — New Hope — photo 6"
+        },
+        {
+          "n": 111,
+          "name": "photo-07",
+          "alt": "A New Manor — New Hope — photo 7"
+        },
+        {
+          "n": 129,
+          "name": "photo-08",
+          "alt": "A New Manor — New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}

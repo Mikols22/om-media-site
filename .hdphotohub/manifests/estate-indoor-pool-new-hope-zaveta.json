@@ -1,0 +1,49 @@
+{
+  "slug": "estate-indoor-pool-new-hope-zaveta",
+  "b2Prefix": "Galleries/projects/estate-indoor-pool-new-hope-zaveta",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2021",
+      "date": "2021-10-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 376842
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 33,
+          "name": "photo-02"
+        },
+        {
+          "n": 65,
+          "name": "photo-03"
+        },
+        {
+          "n": 97,
+          "name": "photo-04"
+        },
+        {
+          "n": 128,
+          "name": "photo-05"
+        },
+        {
+          "n": 160,
+          "name": "photo-06"
+        },
+        {
+          "n": 192,
+          "name": "photo-07"
+        },
+        {
+          "n": 224,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

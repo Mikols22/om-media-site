@@ -1,0 +1,49 @@
+{
+  "slug": "vaulted-shore-house-avalon-mclaughlin",
+  "b2Prefix": "Galleries/projects/vaulted-shore-house-avalon-mclaughlin",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2024",
+      "date": "2024-06-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1582238
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 13,
+          "name": "photo-03"
+        },
+        {
+          "n": 19,
+          "name": "photo-04"
+        },
+        {
+          "n": 24,
+          "name": "photo-05"
+        },
+        {
+          "n": 30,
+          "name": "photo-06"
+        },
+        {
+          "n": 36,
+          "name": "photo-07"
+        },
+        {
+          "n": 42,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

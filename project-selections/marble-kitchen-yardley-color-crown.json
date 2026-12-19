@@ -1,0 +1,132 @@
+{
+  "slug": "marble-kitchen-yardley-color-crown",
+  "title": "A Marble Kitchen — Yardley",
+  "type": "Commercial",
+  "locality": "Yardley, PA",
+  "client": [
+    {
+      "name": "Color & Crown Interior Design",
+      "role": "Interior Designer"
+    },
+    {
+      "name": "Lesser Builder",
+      "role": "Builder"
+    }
+  ],
+  "industries": [
+    "interior-design",
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A white kitchen with beams and patterned marble in Yardley, designed by Color & Crown and built by Lesser Builder.",
+  "intro": [
+    "A long island under timber beams, a pro range and a marble backsplash in a patterned cut."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2025",
+      "date": "2025-11-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2675100
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Marble Kitchen — Yardley — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "A Marble Kitchen — Yardley — photo 2"
+        },
+        {
+          "n": 4,
+          "name": "photo-03",
+          "alt": "A Marble Kitchen — Yardley — photo 3"
+        },
+        {
+          "n": 6,
+          "name": "photo-04",
+          "alt": "A Marble Kitchen — Yardley — photo 4"
+        },
+        {
+          "n": 7,
+          "name": "photo-05",
+          "alt": "A Marble Kitchen — Yardley — photo 5"
+        },
+        {
+          "n": 9,
+          "name": "photo-06",
+          "alt": "A Marble Kitchen — Yardley — photo 6"
+        },
+        {
+          "n": 10,
+          "name": "photo-07",
+          "alt": "A Marble Kitchen — Yardley — photo 7"
+        },
+        {
+          "n": 12,
+          "name": "photo-08",
+          "alt": "A Marble Kitchen — Yardley — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s2116774",
+      "label": "April 2025",
+      "date": "2025-04-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2116774
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Marble Kitchen — Yardley — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "A Marble Kitchen — Yardley — photo 2"
+        },
+        {
+          "n": 5,
+          "name": "photo-03",
+          "alt": "A Marble Kitchen — Yardley — photo 3"
+        },
+        {
+          "n": 7,
+          "name": "photo-04",
+          "alt": "A Marble Kitchen — Yardley — photo 4"
+        },
+        {
+          "n": 8,
+          "name": "photo-05",
+          "alt": "A Marble Kitchen — Yardley — photo 5"
+        },
+        {
+          "n": 10,
+          "name": "photo-06",
+          "alt": "A Marble Kitchen — Yardley — photo 6"
+        },
+        {
+          "n": 12,
+          "name": "photo-07",
+          "alt": "A Marble Kitchen — Yardley — photo 7"
+        },
+        {
+          "n": 14,
+          "name": "photo-08",
+          "alt": "A Marble Kitchen — Yardley — photo 8"
+        }
+      ]
+    }
+  ]
+}

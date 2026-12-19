@@ -1,0 +1,74 @@
+{
+  "slug": "timber-living-room-lambertville-zaveta",
+  "title": "A Timber-Beamed House — Lambertville",
+  "type": "Commercial",
+  "locality": "Lambertville, NJ",
+  "client": {
+    "name": "Zaveta Custom Homes",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A house in Lambertville by Zaveta Custom Homes — timber beams, a soaring living room and calm bedrooms.",
+  "intro": [
+    "A newer house with heavy timber inside: exposed beams over the dining table and a tall living room."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2024",
+      "date": "2024-10-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1681878
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Timber-Beamed House — Lambertville — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "A Timber-Beamed House — Lambertville — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "A Timber-Beamed House — Lambertville — photo 3"
+        },
+        {
+          "n": 12,
+          "name": "photo-04",
+          "alt": "A Timber-Beamed House — Lambertville — photo 4"
+        },
+        {
+          "n": 15,
+          "name": "photo-05",
+          "alt": "A Timber-Beamed House — Lambertville — photo 5"
+        },
+        {
+          "n": 19,
+          "name": "photo-06",
+          "alt": "A Timber-Beamed House — Lambertville — photo 6"
+        },
+        {
+          "n": 22,
+          "name": "photo-07",
+          "alt": "A Timber-Beamed House — Lambertville — photo 7"
+        },
+        {
+          "n": 26,
+          "name": "photo-08",
+          "alt": "A Timber-Beamed House — Lambertville — photo 8"
+        }
+      ]
+    }
+  ]
+}

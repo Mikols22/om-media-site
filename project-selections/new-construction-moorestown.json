@@ -1,0 +1,74 @@
+{
+  "slug": "new-construction-moorestown",
+  "title": "New Construction — Moorestown",
+  "type": "Commercial",
+  "locality": "Moorestown, NJ",
+  "client": {
+    "name": "Christine Leigh",
+    "role": "Developer"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A new house in Moorestown for Christine Leigh's development — white kitchen, open plan and finished lower level.",
+  "intro": [
+    "A new-build photographed for its developer, from the front elevation to the mechanicals."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2021",
+      "date": "2021-03-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 219243
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "New Construction — Moorestown — photo 1"
+        },
+        {
+          "n": 19,
+          "name": "photo-02",
+          "alt": "New Construction — Moorestown — photo 2"
+        },
+        {
+          "n": 36,
+          "name": "photo-03",
+          "alt": "New Construction — Moorestown — photo 3"
+        },
+        {
+          "n": 54,
+          "name": "photo-04",
+          "alt": "New Construction — Moorestown — photo 4"
+        },
+        {
+          "n": 71,
+          "name": "photo-05",
+          "alt": "New Construction — Moorestown — photo 5"
+        },
+        {
+          "n": 89,
+          "name": "photo-06",
+          "alt": "New Construction — Moorestown — photo 6"
+        },
+        {
+          "n": 106,
+          "name": "photo-07",
+          "alt": "New Construction — Moorestown — photo 7"
+        },
+        {
+          "n": 124,
+          "name": "photo-08",
+          "alt": "New Construction — Moorestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

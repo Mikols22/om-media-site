@@ -1,0 +1,49 @@
+{
+  "slug": "kitchen-washington-crossing-ford-3",
+  "b2Prefix": "Galleries/projects/kitchen-washington-crossing-ford-3",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2025",
+      "date": "2025-12-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2681252
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 14,
+          "name": "photo-04"
+        },
+        {
+          "n": 18,
+          "name": "photo-05"
+        },
+        {
+          "n": 22,
+          "name": "photo-06"
+        },
+        {
+          "n": 27,
+          "name": "photo-07"
+        },
+        {
+          "n": 31,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

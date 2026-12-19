@@ -1,0 +1,76 @@
+{
+  "slug": "white-walnut-kitchen-perkasie-gemmi",
+  "title": "A White-and-Walnut Kitchen — Perkasie",
+  "type": "Commercial",
+  "locality": "Perkasie, PA",
+  "client": {
+    "name": "John Gemmi",
+    "role": "Builder",
+    "company": "Gemmi Construction"
+  },
+  "industries": [
+    "commercial",
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A white kitchen with a walnut island in Perkasie by Gemmi Construction.",
+  "intro": [
+    "Bright white cabinets, a dark-stained island and a glass-front hutch, photographed in morning light."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 959810
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A White-and-Walnut Kitchen — Perkasie — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "A White-and-Walnut Kitchen — Perkasie — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "A White-and-Walnut Kitchen — Perkasie — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "A White-and-Walnut Kitchen — Perkasie — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "A White-and-Walnut Kitchen — Perkasie — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "A White-and-Walnut Kitchen — Perkasie — photo 6"
+        },
+        {
+          "n": 17,
+          "name": "photo-07",
+          "alt": "A White-and-Walnut Kitchen — Perkasie — photo 7"
+        },
+        {
+          "n": 20,
+          "name": "photo-08",
+          "alt": "A White-and-Walnut Kitchen — Perkasie — photo 8"
+        }
+      ]
+    }
+  ]
+}

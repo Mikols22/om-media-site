@@ -1,0 +1,125 @@
+{
+  "slug": "new-construction-west-chester",
+  "title": "New Construction — West Chester",
+  "type": "Commercial",
+  "locality": "West Chester, PA",
+  "client": {
+    "name": "Christine Leigh",
+    "role": "Developer"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "New houses in West Chester for Christine Leigh's development, across two shoots.",
+  "intro": [
+    "Fresh construction ready for buyers: white kitchens, open stairs and porches onto the woods."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2024",
+      "date": "2024-03-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1355065
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "New Construction — West Chester — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "New Construction — West Chester — photo 2"
+        },
+        {
+          "n": 16,
+          "name": "photo-03",
+          "alt": "New Construction — West Chester — photo 3"
+        },
+        {
+          "n": 23,
+          "name": "photo-04",
+          "alt": "New Construction — West Chester — photo 4"
+        },
+        {
+          "n": 30,
+          "name": "photo-05",
+          "alt": "New Construction — West Chester — photo 5"
+        },
+        {
+          "n": 37,
+          "name": "photo-06",
+          "alt": "New Construction — West Chester — photo 6"
+        },
+        {
+          "n": 45,
+          "name": "photo-07",
+          "alt": "New Construction — West Chester — photo 7"
+        },
+        {
+          "n": 52,
+          "name": "photo-08",
+          "alt": "New Construction — West Chester — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s298861",
+      "label": "June 2021",
+      "date": "2021-06-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 298861
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "New Construction — West Chester — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "New Construction — West Chester — photo 2"
+        },
+        {
+          "n": 16,
+          "name": "photo-03",
+          "alt": "New Construction — West Chester — photo 3"
+        },
+        {
+          "n": 23,
+          "name": "photo-04",
+          "alt": "New Construction — West Chester — photo 4"
+        },
+        {
+          "n": 31,
+          "name": "photo-05",
+          "alt": "New Construction — West Chester — photo 5"
+        },
+        {
+          "n": 38,
+          "name": "photo-06",
+          "alt": "New Construction — West Chester — photo 6"
+        },
+        {
+          "n": 46,
+          "name": "photo-07",
+          "alt": "New Construction — West Chester — photo 7"
+        },
+        {
+          "n": 53,
+          "name": "photo-08",
+          "alt": "New Construction — West Chester — photo 8"
+        }
+      ]
+    }
+  ]
+}

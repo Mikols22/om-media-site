@@ -1,0 +1,74 @@
+{
+  "slug": "apartments-bordentown-larken",
+  "title": "Apartments — Bordentown",
+  "type": "Commercial",
+  "locality": "Bordentown, NJ",
+  "client": {
+    "name": "Larken Associates",
+    "role": "Developer"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A new apartment community in Bordentown by Larken Associates — the building, the amenities and a model unit.",
+  "intro": [
+    "Leasing photography: the four-storey building, the games lounge and the finished apartments."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 962493
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Apartments — Bordentown — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "Apartments — Bordentown — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "Apartments — Bordentown — photo 3"
+        },
+        {
+          "n": 18,
+          "name": "photo-04",
+          "alt": "Apartments — Bordentown — photo 4"
+        },
+        {
+          "n": 24,
+          "name": "photo-05",
+          "alt": "Apartments — Bordentown — photo 5"
+        },
+        {
+          "n": 30,
+          "name": "photo-06",
+          "alt": "Apartments — Bordentown — photo 6"
+        },
+        {
+          "n": 35,
+          "name": "photo-07",
+          "alt": "Apartments — Bordentown — photo 7"
+        },
+        {
+          "n": 41,
+          "name": "photo-08",
+          "alt": "Apartments — Bordentown — photo 8"
+        }
+      ]
+    }
+  ]
+}

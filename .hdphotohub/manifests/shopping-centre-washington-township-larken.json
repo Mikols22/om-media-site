@@ -1,0 +1,49 @@
+{
+  "slug": "shopping-centre-washington-township-larken",
+  "b2Prefix": "Galleries/projects/shopping-centre-washington-township-larken",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2022",
+      "date": "2022-11-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 773312
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 13,
+          "name": "photo-03"
+        },
+        {
+          "n": 19,
+          "name": "photo-04"
+        },
+        {
+          "n": 24,
+          "name": "photo-05"
+        },
+        {
+          "n": 30,
+          "name": "photo-06"
+        },
+        {
+          "n": 36,
+          "name": "photo-07"
+        },
+        {
+          "n": 42,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

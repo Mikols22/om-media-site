@@ -1,0 +1,74 @@
+{
+  "slug": "farmhouse-interior-new-hope-black-eyed-susan",
+  "title": "A Farmhouse Interior — New Hope",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Black Eyed Susan Style",
+    "role": "Interior Designer"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "An open farmhouse interior in New Hope styled by Black Eyed Susan Style — a long island, a dining room under a chandelier and a vaulted living room.",
+  "intro": [
+    "Warm wood floors, timber trusses and a calm palette, styled down to the table settings."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2026",
+      "date": "2026-03-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2841835
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Farmhouse Interior — New Hope — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "A Farmhouse Interior — New Hope — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "A Farmhouse Interior — New Hope — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "A Farmhouse Interior — New Hope — photo 4"
+        },
+        {
+          "n": 6,
+          "name": "photo-05",
+          "alt": "A Farmhouse Interior — New Hope — photo 5"
+        },
+        {
+          "n": 7,
+          "name": "photo-06",
+          "alt": "A Farmhouse Interior — New Hope — photo 6"
+        },
+        {
+          "n": 8,
+          "name": "photo-07",
+          "alt": "A Farmhouse Interior — New Hope — photo 7"
+        },
+        {
+          "n": 9,
+          "name": "photo-08",
+          "alt": "A Farmhouse Interior — New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}

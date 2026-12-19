@@ -1,0 +1,183 @@
+{
+  "slug": "kitchen-newtown-239-ridge",
+  "title": "A Statement Kitchen — Newtown",
+  "type": "Commercial",
+  "locality": "Newtown, PA",
+  "client": [
+    {
+      "name": "Zaveta Custom Homes",
+      "role": "Builder"
+    },
+    {
+      "name": "Bucks County Cabinetry & Design",
+      "role": "Cabinetmaker"
+    }
+  ],
+  "industries": [
+    "commercial",
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A kitchen built by Zaveta Custom Homes with cabinetry by Bucks County Cabinetry — a marble waterfall island, black and natural wood and a run of tall windows.",
+  "intro": [
+    "Photographed three times as the house came together: a long marble island, dark cabinetry with timber accents, and the bathrooms and finishes beyond."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2024",
+      "date": "2024-02-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1336673
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Statement Kitchen — Newtown — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "A Statement Kitchen — Newtown — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "A Statement Kitchen — Newtown — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "A Statement Kitchen — Newtown — photo 4"
+        },
+        {
+          "n": 5,
+          "name": "photo-05",
+          "alt": "A Statement Kitchen — Newtown — photo 5"
+        },
+        {
+          "n": 6,
+          "name": "photo-06",
+          "alt": "A Statement Kitchen — Newtown — photo 6"
+        },
+        {
+          "n": 7,
+          "name": "photo-07",
+          "alt": "A Statement Kitchen — Newtown — photo 7"
+        },
+        {
+          "n": 8,
+          "name": "photo-08",
+          "alt": "A Statement Kitchen — Newtown — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s1275438",
+      "label": "January 2024",
+      "date": "2024-01-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1275438
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Statement Kitchen — Newtown — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "A Statement Kitchen — Newtown — photo 2"
+        },
+        {
+          "n": 4,
+          "name": "photo-03",
+          "alt": "A Statement Kitchen — Newtown — photo 3"
+        },
+        {
+          "n": 6,
+          "name": "photo-04",
+          "alt": "A Statement Kitchen — Newtown — photo 4"
+        },
+        {
+          "n": 8,
+          "name": "photo-05",
+          "alt": "A Statement Kitchen — Newtown — photo 5"
+        },
+        {
+          "n": 10,
+          "name": "photo-06",
+          "alt": "A Statement Kitchen — Newtown — photo 6"
+        },
+        {
+          "n": 11,
+          "name": "photo-07",
+          "alt": "A Statement Kitchen — Newtown — photo 7"
+        },
+        {
+          "n": 13,
+          "name": "photo-08",
+          "alt": "A Statement Kitchen — Newtown — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s1146382",
+      "label": "September 2023",
+      "date": "2023-09-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1146382
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Statement Kitchen — Newtown — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "A Statement Kitchen — Newtown — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "A Statement Kitchen — Newtown — photo 3"
+        },
+        {
+          "n": 18,
+          "name": "photo-04",
+          "alt": "A Statement Kitchen — Newtown — photo 4"
+        },
+        {
+          "n": 24,
+          "name": "photo-05",
+          "alt": "A Statement Kitchen — Newtown — photo 5"
+        },
+        {
+          "n": 30,
+          "name": "photo-06",
+          "alt": "A Statement Kitchen — Newtown — photo 6"
+        },
+        {
+          "n": 35,
+          "name": "photo-07",
+          "alt": "A Statement Kitchen — Newtown — photo 7"
+        },
+        {
+          "n": 41,
+          "name": "photo-08",
+          "alt": "A Statement Kitchen — Newtown — photo 8"
+        }
+      ]
+    }
+  ]
+}

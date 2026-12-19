@@ -1,0 +1,37 @@
+{
+  "slug": "home-bar-lansdale-iavd",
+  "b2Prefix": "Galleries/projects/home-bar-lansdale-iavd",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2025",
+      "date": "2025-03-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2071526
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        }
+      ]
+    }
+  ]
+}

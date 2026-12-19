@@ -1,0 +1,133 @@
+{
+  "slug": "lakeside-house-ocean-view",
+  "title": "A Lakeside House — Ocean View",
+  "type": "Commercial",
+  "locality": "Ocean View, NJ",
+  "client": [
+    {
+      "name": "D.L. Miner Construction",
+      "role": "Builder"
+    },
+    {
+      "name": "Dimitri Armenakis",
+      "role": "Architect",
+      "company": "Asher Architects"
+    }
+  ],
+  "industries": [
+    "commercial",
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A house above a lake in Ocean View, NJ, built by D.L. Miner Construction to a design by Asher Architects — oak kitchen, white baths and the water at sunset.",
+  "intro": [
+    "Shot twice: interiors in the spring, then again for the architect at sunset from the air, with the lake glowing behind."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2022",
+      "date": "2022-06-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 563750
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Lakeside House — Ocean View — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "A Lakeside House — Ocean View — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "A Lakeside House — Ocean View — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "A Lakeside House — Ocean View — photo 4"
+        },
+        {
+          "n": 5,
+          "name": "photo-05",
+          "alt": "A Lakeside House — Ocean View — photo 5"
+        },
+        {
+          "n": 6,
+          "name": "photo-06",
+          "alt": "A Lakeside House — Ocean View — photo 6"
+        },
+        {
+          "n": 7,
+          "name": "photo-07",
+          "alt": "A Lakeside House — Ocean View — photo 7"
+        },
+        {
+          "n": 8,
+          "name": "photo-08",
+          "alt": "A Lakeside House — Ocean View — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s543793",
+      "label": "May 2022",
+      "date": "2022-05-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 543793
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Lakeside House — Ocean View — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "A Lakeside House — Ocean View — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "A Lakeside House — Ocean View — photo 3"
+        },
+        {
+          "n": 14,
+          "name": "photo-04",
+          "alt": "A Lakeside House — Ocean View — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "A Lakeside House — Ocean View — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "A Lakeside House — Ocean View — photo 6"
+        },
+        {
+          "n": 27,
+          "name": "photo-07",
+          "alt": "A Lakeside House — Ocean View — photo 7"
+        },
+        {
+          "n": 31,
+          "name": "photo-08",
+          "alt": "A Lakeside House — Ocean View — photo 8"
+        }
+      ]
+    }
+  ]
+}

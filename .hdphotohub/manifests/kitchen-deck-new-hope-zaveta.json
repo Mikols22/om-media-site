@@ -1,0 +1,49 @@
+{
+  "slug": "kitchen-deck-new-hope-zaveta",
+  "b2Prefix": "Galleries/projects/kitchen-deck-new-hope-zaveta",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2025",
+      "date": "2025-07-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2261311
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 11,
+          "name": "photo-03"
+        },
+        {
+          "n": 16,
+          "name": "photo-04"
+        },
+        {
+          "n": 23,
+          "name": "photo-05"
+        },
+        {
+          "n": 27,
+          "name": "photo-06"
+        },
+        {
+          "n": 32,
+          "name": "photo-07"
+        },
+        {
+          "n": 37,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

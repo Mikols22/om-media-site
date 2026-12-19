@@ -1,0 +1,49 @@
+{
+  "slug": "renovation-pipersville-freedom",
+  "b2Prefix": "Galleries/projects/renovation-pipersville-freedom",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2025",
+      "date": "2025-12-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2707094
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 12,
+          "name": "photo-03"
+        },
+        {
+          "n": 17,
+          "name": "photo-04"
+        },
+        {
+          "n": 22,
+          "name": "photo-05"
+        },
+        {
+          "n": 27,
+          "name": "photo-06"
+        },
+        {
+          "n": 33,
+          "name": "photo-07"
+        },
+        {
+          "n": 38,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

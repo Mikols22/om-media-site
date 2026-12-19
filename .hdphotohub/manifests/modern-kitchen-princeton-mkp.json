@@ -1,0 +1,49 @@
+{
+  "slug": "modern-kitchen-princeton-mkp",
+  "b2Prefix": "Galleries/projects/modern-kitchen-princeton-mkp",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2024",
+      "date": "2024-05-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1516344
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        },
+        {
+          "n": 6,
+          "name": "photo-06"
+        },
+        {
+          "n": 7,
+          "name": "photo-07"
+        },
+        {
+          "n": 8,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

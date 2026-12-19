@@ -1,0 +1,74 @@
+{
+  "slug": "townhome-community-williamstown",
+  "title": "A Townhome Community — Williamstown",
+  "type": "Commercial",
+  "locality": "Williamstown, NJ",
+  "client": {
+    "name": "Ryan Homes",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A new townhome community under construction in Williamstown for Ryan Homes, shot in the snow from the ground and the air.",
+  "intro": [
+    "Progress photography for the builder: the finished blocks, the next phase going up and the site from above."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2026",
+      "date": "2026-02-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2762655
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Townhome Community — Williamstown — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "A Townhome Community — Williamstown — photo 2"
+        },
+        {
+          "n": 5,
+          "name": "photo-03",
+          "alt": "A Townhome Community — Williamstown — photo 3"
+        },
+        {
+          "n": 7,
+          "name": "photo-04",
+          "alt": "A Townhome Community — Williamstown — photo 4"
+        },
+        {
+          "n": 9,
+          "name": "photo-05",
+          "alt": "A Townhome Community — Williamstown — photo 5"
+        },
+        {
+          "n": 11,
+          "name": "photo-06",
+          "alt": "A Townhome Community — Williamstown — photo 6"
+        },
+        {
+          "n": 13,
+          "name": "photo-07",
+          "alt": "A Townhome Community — Williamstown — photo 7"
+        },
+        {
+          "n": 15,
+          "name": "photo-08",
+          "alt": "A Townhome Community — Williamstown — photo 8"
+        }
+      ]
+    }
+  ]
+}

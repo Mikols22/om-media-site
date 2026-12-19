@@ -1,0 +1,74 @@
+{
+  "slug": "new-house-wayne-colonial",
+  "title": "A New House — Wayne",
+  "type": "Commercial",
+  "locality": "Wayne, PA",
+  "client": {
+    "name": "Colonial Construction",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A new house in Wayne by Colonial Construction, from the open frame to the finished front at dusk.",
+  "intro": [
+    "Construction progress and the finished result side by side: the timber frame, then the house lit at twilight."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2023",
+      "date": "2023-01-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 846146
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A New House — Wayne — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "A New House — Wayne — photo 2"
+        },
+        {
+          "n": 5,
+          "name": "photo-03",
+          "alt": "A New House — Wayne — photo 3"
+        },
+        {
+          "n": 7,
+          "name": "photo-04",
+          "alt": "A New House — Wayne — photo 4"
+        },
+        {
+          "n": 8,
+          "name": "photo-05",
+          "alt": "A New House — Wayne — photo 5"
+        },
+        {
+          "n": 11,
+          "name": "photo-06",
+          "alt": "A New House — Wayne — photo 6"
+        },
+        {
+          "n": 12,
+          "name": "photo-07",
+          "alt": "A New House — Wayne — photo 7"
+        },
+        {
+          "n": 14,
+          "name": "photo-08",
+          "alt": "A New House — Wayne — photo 8"
+        }
+      ]
+    }
+  ]
+}

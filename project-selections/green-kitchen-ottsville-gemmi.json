@@ -1,0 +1,76 @@
+{
+  "slug": "green-kitchen-ottsville-gemmi",
+  "title": "A Green-Range Kitchen — Ottsville",
+  "type": "Commercial",
+  "locality": "Ottsville, PA",
+  "client": {
+    "name": "John Gemmi",
+    "role": "Builder",
+    "company": "Gemmi Construction"
+  },
+  "industries": [
+    "commercial",
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A farmhouse kitchen in Ottsville by Gemmi Construction — a green range, reclaimed wood and a library-like dining room.",
+  "intro": [
+    "Character everywhere: a green enamel range, barn-board accents and built-in bookcases around the table."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2022",
+      "date": "2022-06-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 598893
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Green-Range Kitchen — Ottsville — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "A Green-Range Kitchen — Ottsville — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "A Green-Range Kitchen — Ottsville — photo 3"
+        },
+        {
+          "n": 12,
+          "name": "photo-04",
+          "alt": "A Green-Range Kitchen — Ottsville — photo 4"
+        },
+        {
+          "n": 16,
+          "name": "photo-05",
+          "alt": "A Green-Range Kitchen — Ottsville — photo 5"
+        },
+        {
+          "n": 20,
+          "name": "photo-06",
+          "alt": "A Green-Range Kitchen — Ottsville — photo 6"
+        },
+        {
+          "n": 23,
+          "name": "photo-07",
+          "alt": "A Green-Range Kitchen — Ottsville — photo 7"
+        },
+        {
+          "n": 27,
+          "name": "photo-08",
+          "alt": "A Green-Range Kitchen — Ottsville — photo 8"
+        }
+      ]
+    }
+  ]
+}

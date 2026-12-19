@@ -1,0 +1,74 @@
+{
+  "slug": "offices-cherry-hill-ryan-homes",
+  "title": "Offices — Cherry Hill",
+  "type": "Commercial",
+  "locality": "Cherry Hill, NJ",
+  "client": {
+    "name": "Ryan Homes",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A regional office in Cherry Hill for Ryan Homes — the building, the workspaces and the warehouse.",
+  "intro": [
+    "A practical record of a working office: the frontage, the desks and the storage behind."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2021",
+      "date": "2021-09-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 376743
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Offices — Cherry Hill — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "Offices — Cherry Hill — photo 2"
+        },
+        {
+          "n": 16,
+          "name": "photo-03",
+          "alt": "Offices — Cherry Hill — photo 3"
+        },
+        {
+          "n": 23,
+          "name": "photo-04",
+          "alt": "Offices — Cherry Hill — photo 4"
+        },
+        {
+          "n": 31,
+          "name": "photo-05",
+          "alt": "Offices — Cherry Hill — photo 5"
+        },
+        {
+          "n": 38,
+          "name": "photo-06",
+          "alt": "Offices — Cherry Hill — photo 6"
+        },
+        {
+          "n": 46,
+          "name": "photo-07",
+          "alt": "Offices — Cherry Hill — photo 7"
+        },
+        {
+          "n": 53,
+          "name": "photo-08",
+          "alt": "Offices — Cherry Hill — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "siding-porch-ivyland-north-point",
+  "b2Prefix": "Galleries/projects/siding-porch-ivyland-north-point",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2025",
+      "date": "2025-09-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2510574
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 4,
+          "name": "photo-03"
+        },
+        {
+          "n": 5,
+          "name": "photo-04"
+        }
+      ]
+    }
+  ]
+}

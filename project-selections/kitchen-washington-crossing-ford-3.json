@@ -1,0 +1,74 @@
+{
+  "slug": "kitchen-washington-crossing-ford-3",
+  "title": "A Garden Kitchen — Washington Crossing",
+  "type": "Commercial",
+  "locality": "Washington Crossing, PA",
+  "client": {
+    "name": "Ford 3 Architects",
+    "role": "Architect"
+  },
+  "industries": [
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A kitchen and family room opening onto the garden in Washington Crossing, by Ford 3 Architects.",
+  "intro": [
+    "A long island, a wall of windows and a soft green palette, photographed bright."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2025",
+      "date": "2025-12-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2681252
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Garden Kitchen — Washington Crossing — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "A Garden Kitchen — Washington Crossing — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "A Garden Kitchen — Washington Crossing — photo 3"
+        },
+        {
+          "n": 14,
+          "name": "photo-04",
+          "alt": "A Garden Kitchen — Washington Crossing — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "A Garden Kitchen — Washington Crossing — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "A Garden Kitchen — Washington Crossing — photo 6"
+        },
+        {
+          "n": 27,
+          "name": "photo-07",
+          "alt": "A Garden Kitchen — Washington Crossing — photo 7"
+        },
+        {
+          "n": 31,
+          "name": "photo-08",
+          "alt": "A Garden Kitchen — Washington Crossing — photo 8"
+        }
+      ]
+    }
+  ]
+}

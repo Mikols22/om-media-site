@@ -1,0 +1,59 @@
+{
+  "slug": "home-bar-lansdale-iavd",
+  "title": "A Home Bar — Lansdale",
+  "type": "Commercial",
+  "locality": "Lansdale, PA",
+  "client": {
+    "name": "Innovative Audio & Video Design",
+    "role": "AV Integrator"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A dark, lit home bar in Lansdale with automation and AV by Innovative Audio & Video Design.",
+  "intro": [
+    "Backlit shelving, a wine wall and integrated sound, photographed in low light."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2025",
+      "date": "2025-03-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2071526
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Home Bar — Lansdale — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "A Home Bar — Lansdale — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "A Home Bar — Lansdale — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "A Home Bar — Lansdale — photo 4"
+        },
+        {
+          "n": 5,
+          "name": "photo-05",
+          "alt": "A Home Bar — Lansdale — photo 5"
+        }
+      ]
+    }
+  ]
+}

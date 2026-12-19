@@ -1,0 +1,134 @@
+{
+  "slug": "sunroom-kitchen-newtown-gemmi",
+  "title": "A Sunroom and Kitchen — Newtown",
+  "type": "Commercial",
+  "locality": "Newtown, PA",
+  "client": [
+    {
+      "name": "John Gemmi",
+      "role": "Builder",
+      "company": "Gemmi Construction"
+    },
+    {
+      "name": "Nancy Gracia",
+      "role": "Interior Designer",
+      "company": "Bare Root Designs"
+    }
+  ],
+  "industries": [
+    "commercial",
+    "interior-design"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A sunroom and kitchen in Newtown by Gemmi Construction, with interiors by Bare Root Designs.",
+  "intro": [
+    "A bright sunroom with a window seat and a light kitchen, finished with Nancy Gracia's styling."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2022",
+      "date": "2022-07-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 662777
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Sunroom and Kitchen — Newtown — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "A Sunroom and Kitchen — Newtown — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "A Sunroom and Kitchen — Newtown — photo 3"
+        },
+        {
+          "n": 8,
+          "name": "photo-04",
+          "alt": "A Sunroom and Kitchen — Newtown — photo 4"
+        },
+        {
+          "n": 11,
+          "name": "photo-05",
+          "alt": "A Sunroom and Kitchen — Newtown — photo 5"
+        },
+        {
+          "n": 13,
+          "name": "photo-06",
+          "alt": "A Sunroom and Kitchen — Newtown — photo 6"
+        },
+        {
+          "n": 16,
+          "name": "photo-07",
+          "alt": "A Sunroom and Kitchen — Newtown — photo 7"
+        },
+        {
+          "n": 18,
+          "name": "photo-08",
+          "alt": "A Sunroom and Kitchen — Newtown — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s643129",
+      "label": "July 2022",
+      "date": "2022-07-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 643129
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Sunroom and Kitchen — Newtown — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "A Sunroom and Kitchen — Newtown — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "A Sunroom and Kitchen — Newtown — photo 3"
+        },
+        {
+          "n": 18,
+          "name": "photo-04",
+          "alt": "A Sunroom and Kitchen — Newtown — photo 4"
+        },
+        {
+          "n": 23,
+          "name": "photo-05",
+          "alt": "A Sunroom and Kitchen — Newtown — photo 5"
+        },
+        {
+          "n": 29,
+          "name": "photo-06",
+          "alt": "A Sunroom and Kitchen — Newtown — photo 6"
+        },
+        {
+          "n": 34,
+          "name": "photo-07",
+          "alt": "A Sunroom and Kitchen — Newtown — photo 7"
+        },
+        {
+          "n": 40,
+          "name": "photo-08",
+          "alt": "A Sunroom and Kitchen — Newtown — photo 8"
+        }
+      ]
+    }
+  ]
+}

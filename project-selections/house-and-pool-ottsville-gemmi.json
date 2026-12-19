@@ -1,0 +1,65 @@
+{
+  "slug": "house-and-pool-ottsville-gemmi",
+  "title": "A House and Pool — Ottsville",
+  "type": "Commercial",
+  "locality": "Ottsville, PA",
+  "client": {
+    "name": "John Gemmi",
+    "role": "Builder",
+    "company": "Gemmi Construction"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A house in Ottsville by Gemmi Construction — the pool terrace, the gardens and a covered breezeway, photographed from the air.",
+  "intro": [
+    "A summer shoot of the outdoor work: a long pool, stone terraces and a covered walk between the house and garage."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 970506
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A House and Pool — Ottsville — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "A House and Pool — Ottsville — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "A House and Pool — Ottsville — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "A House and Pool — Ottsville — photo 4"
+        },
+        {
+          "n": 5,
+          "name": "photo-05",
+          "alt": "A House and Pool — Ottsville — photo 5"
+        },
+        {
+          "n": 6,
+          "name": "photo-06",
+          "alt": "A House and Pool — Ottsville — photo 6"
+        }
+      ]
+    }
+  ]
+}

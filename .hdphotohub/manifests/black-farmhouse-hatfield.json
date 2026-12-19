@@ -1,0 +1,92 @@
+{
+  "slug": "black-farmhouse-hatfield",
+  "b2Prefix": "Galleries/projects/black-farmhouse-hatfield",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2025",
+      "date": "2025-12-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2710557
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 6,
+          "name": "photo-03"
+        },
+        {
+          "n": 9,
+          "name": "photo-04"
+        },
+        {
+          "n": 11,
+          "name": "photo-05"
+        },
+        {
+          "n": 12,
+          "name": "photo-06"
+        },
+        {
+          "n": 15,
+          "name": "photo-07"
+        },
+        {
+          "n": 17,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s2576597",
+      "label": "November 2025",
+      "date": "2025-11-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2576597
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 6,
+          "name": "photo-03"
+        },
+        {
+          "n": 8,
+          "name": "photo-04"
+        },
+        {
+          "n": 10,
+          "name": "photo-05"
+        },
+        {
+          "n": 12,
+          "name": "photo-06"
+        },
+        {
+          "n": 15,
+          "name": "photo-07"
+        },
+        {
+          "n": 17,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

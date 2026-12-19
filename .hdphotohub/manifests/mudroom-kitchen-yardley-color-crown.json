@@ -1,0 +1,49 @@
+{
+  "slug": "mudroom-kitchen-yardley-color-crown",
+  "b2Prefix": "Galleries/projects/mudroom-kitchen-yardley-color-crown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2025",
+      "date": "2025-04-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2106165
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 6,
+          "name": "photo-03"
+        },
+        {
+          "n": 8,
+          "name": "photo-04"
+        },
+        {
+          "n": 11,
+          "name": "photo-05"
+        },
+        {
+          "n": 13,
+          "name": "photo-06"
+        },
+        {
+          "n": 16,
+          "name": "photo-07"
+        },
+        {
+          "n": 18,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

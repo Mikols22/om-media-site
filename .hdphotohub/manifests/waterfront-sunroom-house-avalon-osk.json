@@ -1,0 +1,80 @@
+{
+  "slug": "waterfront-sunroom-house-avalon-osk",
+  "b2Prefix": "Galleries/projects/waterfront-sunroom-house-avalon-osk",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2023",
+      "date": "2023-01-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 846602
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        }
+      ]
+    },
+    {
+      "id": "s799775",
+      "label": "November 2022",
+      "date": "2022-11-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 799775
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 4,
+          "name": "photo-03"
+        },
+        {
+          "n": 5,
+          "name": "photo-04"
+        },
+        {
+          "n": 6,
+          "name": "photo-05"
+        },
+        {
+          "n": 7,
+          "name": "photo-06"
+        },
+        {
+          "n": 9,
+          "name": "photo-07"
+        },
+        {
+          "n": 10,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

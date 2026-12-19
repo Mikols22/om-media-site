@@ -1,0 +1,88 @@
+{
+  "slug": "primary-suite-ottsville-gemmi",
+  "b2Prefix": "Galleries/projects/primary-suite-ottsville-gemmi",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2025",
+      "date": "2025-03-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2058237
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        },
+        {
+          "n": 6,
+          "name": "photo-06"
+        },
+        {
+          "n": 7,
+          "name": "photo-07"
+        }
+      ]
+    },
+    {
+      "id": "s1924829",
+      "label": "January 2025",
+      "date": "2025-01-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1924829
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 11,
+          "name": "photo-04"
+        },
+        {
+          "n": 15,
+          "name": "photo-05"
+        },
+        {
+          "n": 18,
+          "name": "photo-06"
+        },
+        {
+          "n": 22,
+          "name": "photo-07"
+        },
+        {
+          "n": 25,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "kitchen-deck-new-hope-zaveta",
+  "title": "A Kitchen and Deck — New Hope",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Zaveta Custom Homes",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A kitchen with a long table-island and a deck over the woods in New Hope, by Zaveta Custom Homes.",
+  "intro": [
+    "A family kitchen open to a sunroom and a deck looking into the trees."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2025",
+      "date": "2025-07-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2261311
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Kitchen and Deck — New Hope — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "A Kitchen and Deck — New Hope — photo 2"
+        },
+        {
+          "n": 11,
+          "name": "photo-03",
+          "alt": "A Kitchen and Deck — New Hope — photo 3"
+        },
+        {
+          "n": 16,
+          "name": "photo-04",
+          "alt": "A Kitchen and Deck — New Hope — photo 4"
+        },
+        {
+          "n": 23,
+          "name": "photo-05",
+          "alt": "A Kitchen and Deck — New Hope — photo 5"
+        },
+        {
+          "n": 27,
+          "name": "photo-06",
+          "alt": "A Kitchen and Deck — New Hope — photo 6"
+        },
+        {
+          "n": 32,
+          "name": "photo-07",
+          "alt": "A Kitchen and Deck — New Hope — photo 7"
+        },
+        {
+          "n": 37,
+          "name": "photo-08",
+          "alt": "A Kitchen and Deck — New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}
