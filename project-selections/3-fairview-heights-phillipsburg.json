@@ -1,0 +1,75 @@
+{
+  "slug": "3-fairview-heights-phillipsburg",
+  "title": "3 Fairview Heights, Phillipsburg",
+  "type": "Real Estate",
+  "address": "3 Fairview Heights, Phillipsburg, NJ",
+  "locality": "Phillipsburg, NJ",
+  "client": {
+    "name": "Devon LeCompte",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "3 Fairview Heights in Phillipsburg — listing photography for Devon LeCompte, September 2023.",
+  "intro": [
+    "Photographed for Devon LeCompte's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2023",
+      "date": "2023-09-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1137803
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "3 Fairview Heights, Phillipsburg — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "3 Fairview Heights, Phillipsburg — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "3 Fairview Heights, Phillipsburg — photo 3"
+        },
+        {
+          "n": 18,
+          "name": "photo-04",
+          "alt": "3 Fairview Heights, Phillipsburg — photo 4"
+        },
+        {
+          "n": 23,
+          "name": "photo-05",
+          "alt": "3 Fairview Heights, Phillipsburg — photo 5"
+        },
+        {
+          "n": 29,
+          "name": "photo-06",
+          "alt": "3 Fairview Heights, Phillipsburg — photo 6"
+        },
+        {
+          "n": 34,
+          "name": "photo-07",
+          "alt": "3 Fairview Heights, Phillipsburg — photo 7"
+        },
+        {
+          "n": 40,
+          "name": "photo-08",
+          "alt": "3 Fairview Heights, Phillipsburg — photo 8"
+        }
+      ]
+    }
+  ]
+}

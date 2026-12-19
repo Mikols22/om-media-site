@@ -1,0 +1,49 @@
+{
+  "slug": "276-w-mt-pleasant-ave-ambler",
+  "b2Prefix": "Galleries/projects/276-w-mt-pleasant-ave-ambler",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2021",
+      "date": "2021-01-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 194169
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 13,
+          "name": "photo-04"
+        },
+        {
+          "n": 18,
+          "name": "photo-05"
+        },
+        {
+          "n": 22,
+          "name": "photo-06"
+        },
+        {
+          "n": 26,
+          "name": "photo-07"
+        },
+        {
+          "n": 30,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

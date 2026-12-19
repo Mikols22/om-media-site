@@ -1,0 +1,75 @@
+{
+  "slug": "2500-three-mile-run-rd-perkasie",
+  "title": "2500 Three Mile Run Rd, Perkasie",
+  "type": "Real Estate",
+  "address": "2500 Three Mile Run Rd, Perkasie, PA",
+  "locality": "Perkasie, PA",
+  "client": {
+    "name": "Dana Lansing",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "2500 Three Mile Run Rd in Perkasie — listing photography for Dana Lansing, November 2021.",
+  "intro": [
+    "Photographed for Dana Lansing's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2021",
+      "date": "2021-11-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 409970
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "2500 Three Mile Run Rd, Perkasie — photo 1"
+        },
+        {
+          "n": 14,
+          "name": "photo-02",
+          "alt": "2500 Three Mile Run Rd, Perkasie — photo 2"
+        },
+        {
+          "n": 27,
+          "name": "photo-03",
+          "alt": "2500 Three Mile Run Rd, Perkasie — photo 3"
+        },
+        {
+          "n": 40,
+          "name": "photo-04",
+          "alt": "2500 Three Mile Run Rd, Perkasie — photo 4"
+        },
+        {
+          "n": 52,
+          "name": "photo-05",
+          "alt": "2500 Three Mile Run Rd, Perkasie — photo 5"
+        },
+        {
+          "n": 65,
+          "name": "photo-06",
+          "alt": "2500 Three Mile Run Rd, Perkasie — photo 6"
+        },
+        {
+          "n": 78,
+          "name": "photo-07",
+          "alt": "2500 Three Mile Run Rd, Perkasie — photo 7"
+        },
+        {
+          "n": 91,
+          "name": "photo-08",
+          "alt": "2500 Three Mile Run Rd, Perkasie — photo 8"
+        }
+      ]
+    }
+  ]
+}

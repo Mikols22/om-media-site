@@ -1,0 +1,75 @@
+{
+  "slug": "26-wormansville-rd-pipersville",
+  "title": "26 Wormansville Rd, Pipersville",
+  "type": "Real Estate",
+  "address": "26 Wormansville Rd, Pipersville, PA",
+  "locality": "Pipersville, PA",
+  "client": {
+    "name": "Lisa Povlow",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "26 Wormansville Rd in Pipersville — listing photography for Lisa Povlow, October 2022.",
+  "intro": [
+    "Photographed for Lisa Povlow's listing in October 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2022",
+      "date": "2022-10-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 765067
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "26 Wormansville Rd, Pipersville — photo 1"
+        },
+        {
+          "n": 23,
+          "name": "photo-02",
+          "alt": "26 Wormansville Rd, Pipersville — photo 2"
+        },
+        {
+          "n": 45,
+          "name": "photo-03",
+          "alt": "26 Wormansville Rd, Pipersville — photo 3"
+        },
+        {
+          "n": 67,
+          "name": "photo-04",
+          "alt": "26 Wormansville Rd, Pipersville — photo 4"
+        },
+        {
+          "n": 88,
+          "name": "photo-05",
+          "alt": "26 Wormansville Rd, Pipersville — photo 5"
+        },
+        {
+          "n": 110,
+          "name": "photo-06",
+          "alt": "26 Wormansville Rd, Pipersville — photo 6"
+        },
+        {
+          "n": 132,
+          "name": "photo-07",
+          "alt": "26 Wormansville Rd, Pipersville — photo 7"
+        },
+        {
+          "n": 154,
+          "name": "photo-08",
+          "alt": "26 Wormansville Rd, Pipersville — photo 8"
+        }
+      ]
+    }
+  ]
+}

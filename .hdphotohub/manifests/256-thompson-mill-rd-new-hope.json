@@ -1,0 +1,49 @@
+{
+  "slug": "256-thompson-mill-rd-new-hope",
+  "b2Prefix": "Galleries/projects/256-thompson-mill-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2021",
+      "date": "2021-02-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 213451
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 15,
+          "name": "photo-04"
+        },
+        {
+          "n": 20,
+          "name": "photo-05"
+        },
+        {
+          "n": 25,
+          "name": "photo-06"
+        },
+        {
+          "n": 29,
+          "name": "photo-07"
+        },
+        {
+          "n": 34,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

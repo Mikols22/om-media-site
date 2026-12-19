@@ -1,0 +1,49 @@
+{
+  "slug": "3-wonderview-way-lebanon",
+  "b2Prefix": "Galleries/projects/3-wonderview-way-lebanon",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 953654
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 11,
+          "name": "photo-02"
+        },
+        {
+          "n": 20,
+          "name": "photo-03"
+        },
+        {
+          "n": 30,
+          "name": "photo-04"
+        },
+        {
+          "n": 40,
+          "name": "photo-05"
+        },
+        {
+          "n": 50,
+          "name": "photo-06"
+        },
+        {
+          "n": 59,
+          "name": "photo-07"
+        },
+        {
+          "n": 69,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

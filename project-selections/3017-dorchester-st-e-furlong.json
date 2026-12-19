@@ -1,0 +1,75 @@
+{
+  "slug": "3017-dorchester-st-e-furlong",
+  "title": "3017 Dorchester St E, Furlong",
+  "type": "Real Estate",
+  "address": "3017 Dorchester St E, Furlong, PA",
+  "locality": "Furlong, PA",
+  "client": {
+    "name": "Lisa Povlow",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "3017 Dorchester St E in Furlong — listing photography for Lisa Povlow, June 2022.",
+  "intro": [
+    "Photographed for Lisa Povlow's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2022",
+      "date": "2022-06-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 619913
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "3017 Dorchester St E, Furlong — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "3017 Dorchester St E, Furlong — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "3017 Dorchester St E, Furlong — photo 3"
+        },
+        {
+          "n": 14,
+          "name": "photo-04",
+          "alt": "3017 Dorchester St E, Furlong — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "3017 Dorchester St E, Furlong — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "3017 Dorchester St E, Furlong — photo 6"
+        },
+        {
+          "n": 27,
+          "name": "photo-07",
+          "alt": "3017 Dorchester St E, Furlong — photo 7"
+        },
+        {
+          "n": 31,
+          "name": "photo-08",
+          "alt": "3017 Dorchester St E, Furlong — photo 8"
+        }
+      ]
+    }
+  ]
+}

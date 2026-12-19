@@ -1,0 +1,49 @@
+{
+  "slug": "234-bobwhite-rd-new-hope",
+  "b2Prefix": "Galleries/projects/234-bobwhite-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2022",
+      "date": "2022-04-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 539679
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 4,
+          "name": "photo-03"
+        },
+        {
+          "n": 5,
+          "name": "photo-04"
+        },
+        {
+          "n": 7,
+          "name": "photo-05"
+        },
+        {
+          "n": 8,
+          "name": "photo-06"
+        },
+        {
+          "n": 10,
+          "name": "photo-07"
+        },
+        {
+          "n": 11,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "2299-rosemont-terrace-furlong",
+  "title": "2299 Rosemont Terrace, Furlong",
+  "type": "Real Estate",
+  "address": "2299 Rosemont Terrace, Furlong, PA",
+  "locality": "Furlong, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "2299 Rosemont Terrace in Furlong — listing photography for Cary Simons, January 2023.",
+  "intro": [
+    "Photographed for Cary Simons's listing in January 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2023",
+      "date": "2023-01-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 819763
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "2299 Rosemont Terrace, Furlong — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "2299 Rosemont Terrace, Furlong — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "2299 Rosemont Terrace, Furlong — photo 3"
+        },
+        {
+          "n": 14,
+          "name": "photo-04",
+          "alt": "2299 Rosemont Terrace, Furlong — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "2299 Rosemont Terrace, Furlong — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "2299 Rosemont Terrace, Furlong — photo 6"
+        },
+        {
+          "n": 27,
+          "name": "photo-07",
+          "alt": "2299 Rosemont Terrace, Furlong — photo 7"
+        },
+        {
+          "n": 31,
+          "name": "photo-08",
+          "alt": "2299 Rosemont Terrace, Furlong — photo 8"
+        }
+      ]
+    }
+  ]
+}

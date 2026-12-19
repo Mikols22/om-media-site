@@ -1,0 +1,49 @@
+{
+  "slug": "272-w-ashland-st-doylestown",
+  "b2Prefix": "Galleries/projects/272-w-ashland-st-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2024",
+      "date": "2024-08-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1679872
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 12,
+          "name": "photo-03"
+        },
+        {
+          "n": 18,
+          "name": "photo-04"
+        },
+        {
+          "n": 23,
+          "name": "photo-05"
+        },
+        {
+          "n": 29,
+          "name": "photo-06"
+        },
+        {
+          "n": 34,
+          "name": "photo-07"
+        },
+        {
+          "n": 40,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

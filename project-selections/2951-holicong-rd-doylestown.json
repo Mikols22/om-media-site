@@ -1,0 +1,75 @@
+{
+  "slug": "2951-holicong-rd-doylestown",
+  "title": "2951 Holicong Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "2951 Holicong Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Dana Lansing",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "2951 Holicong Rd in Doylestown — listing photography for Dana Lansing, June 2023.",
+  "intro": [
+    "Photographed for Dana Lansing's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2023",
+      "date": "2023-06-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1008244
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "2951 Holicong Rd, Doylestown — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "2951 Holicong Rd, Doylestown — photo 2"
+        },
+        {
+          "n": 4,
+          "name": "photo-03",
+          "alt": "2951 Holicong Rd, Doylestown — photo 3"
+        },
+        {
+          "n": 6,
+          "name": "photo-04",
+          "alt": "2951 Holicong Rd, Doylestown — photo 4"
+        },
+        {
+          "n": 8,
+          "name": "photo-05",
+          "alt": "2951 Holicong Rd, Doylestown — photo 5"
+        },
+        {
+          "n": 10,
+          "name": "photo-06",
+          "alt": "2951 Holicong Rd, Doylestown — photo 6"
+        },
+        {
+          "n": 12,
+          "name": "photo-07",
+          "alt": "2951 Holicong Rd, Doylestown — photo 7"
+        },
+        {
+          "n": 13,
+          "name": "photo-08",
+          "alt": "2951 Holicong Rd, Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

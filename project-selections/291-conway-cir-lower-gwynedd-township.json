@@ -1,0 +1,75 @@
+{
+  "slug": "291-conway-cir-lower-gwynedd-township",
+  "title": "291 Conway Cir, Lower Gwynedd Township",
+  "type": "Real Estate",
+  "address": "291 Conway Cir, Lower Gwynedd Township, PA",
+  "locality": "Lower Gwynedd Township, PA",
+  "client": {
+    "name": "Wendie Steffens",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "291 Conway Cir in Lower Gwynedd Township — listing photography for Wendie Steffens, February 2023.",
+  "intro": [
+    "Photographed for Wendie Steffens's listing in February 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2023",
+      "date": "2023-02-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 868976
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "291 Conway Cir, Lower Gwynedd Township — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "291 Conway Cir, Lower Gwynedd Township — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "291 Conway Cir, Lower Gwynedd Township — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "291 Conway Cir, Lower Gwynedd Township — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "291 Conway Cir, Lower Gwynedd Township — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "291 Conway Cir, Lower Gwynedd Township — photo 6"
+        },
+        {
+          "n": 26,
+          "name": "photo-07",
+          "alt": "291 Conway Cir, Lower Gwynedd Township — photo 7"
+        },
+        {
+          "n": 30,
+          "name": "photo-08",
+          "alt": "291 Conway Cir, Lower Gwynedd Township — photo 8"
+        }
+      ]
+    }
+  ]
+}

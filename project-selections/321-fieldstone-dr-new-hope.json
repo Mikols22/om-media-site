@@ -1,0 +1,75 @@
+{
+  "slug": "321-fieldstone-dr-new-hope",
+  "title": "321 Fieldstone Dr, New Hope",
+  "type": "Real Estate",
+  "address": "321 Fieldstone Dr, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Stefan Dahlmark",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "321 Fieldstone Dr in New Hope — listing photography for Stefan Dahlmark, February 2023.",
+  "intro": [
+    "Photographed for Stefan Dahlmark's listing in February 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2023",
+      "date": "2023-02-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 858670
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "321 Fieldstone Dr, New Hope — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "321 Fieldstone Dr, New Hope — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "321 Fieldstone Dr, New Hope — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "321 Fieldstone Dr, New Hope — photo 4"
+        },
+        {
+          "n": 13,
+          "name": "photo-05",
+          "alt": "321 Fieldstone Dr, New Hope — photo 5"
+        },
+        {
+          "n": 16,
+          "name": "photo-06",
+          "alt": "321 Fieldstone Dr, New Hope — photo 6"
+        },
+        {
+          "n": 19,
+          "name": "photo-07",
+          "alt": "321 Fieldstone Dr, New Hope — photo 7"
+        },
+        {
+          "n": 22,
+          "name": "photo-08",
+          "alt": "321 Fieldstone Dr, New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}

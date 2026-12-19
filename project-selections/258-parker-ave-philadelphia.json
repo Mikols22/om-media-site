@@ -1,0 +1,75 @@
+{
+  "slug": "258-parker-ave-philadelphia",
+  "title": "258 Parker Ave, Philadelphia",
+  "type": "Real Estate",
+  "address": "258 Parker Ave, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Juliana Martell",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "258 Parker Ave in Philadelphia — listing photography for Juliana Martell, April 2023.",
+  "intro": [
+    "Photographed for Juliana Martell's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2023",
+      "date": "2023-04-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 945166
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "258 Parker Ave, Philadelphia — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "258 Parker Ave, Philadelphia — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "258 Parker Ave, Philadelphia — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "258 Parker Ave, Philadelphia — photo 4"
+        },
+        {
+          "n": 11,
+          "name": "photo-05",
+          "alt": "258 Parker Ave, Philadelphia — photo 5"
+        },
+        {
+          "n": 14,
+          "name": "photo-06",
+          "alt": "258 Parker Ave, Philadelphia — photo 6"
+        },
+        {
+          "n": 16,
+          "name": "photo-07",
+          "alt": "258 Parker Ave, Philadelphia — photo 7"
+        },
+        {
+          "n": 19,
+          "name": "photo-08",
+          "alt": "258 Parker Ave, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "230-lurgan-rd-new-hope",
+  "b2Prefix": "Galleries/projects/230-lurgan-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2023",
+      "date": "2023-04-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 919671
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 14,
+          "name": "photo-02"
+        },
+        {
+          "n": 28,
+          "name": "photo-03"
+        },
+        {
+          "n": 41,
+          "name": "photo-04"
+        },
+        {
+          "n": 55,
+          "name": "photo-05"
+        },
+        {
+          "n": 68,
+          "name": "photo-06"
+        },
+        {
+          "n": 82,
+          "name": "photo-07"
+        },
+        {
+          "n": 95,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "304-goat-hill-rd-lambertville",
+  "b2Prefix": "Galleries/projects/304-goat-hill-rd-lambertville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2025",
+      "date": "2025-05-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2222134
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 6,
+          "name": "photo-03"
+        },
+        {
+          "n": 8,
+          "name": "photo-04"
+        },
+        {
+          "n": 10,
+          "name": "photo-05"
+        },
+        {
+          "n": 12,
+          "name": "photo-06"
+        },
+        {
+          "n": 15,
+          "name": "photo-07"
+        },
+        {
+          "n": 17,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

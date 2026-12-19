@@ -1,0 +1,49 @@
+{
+  "slug": "2417-april-dr-jamison",
+  "b2Prefix": "Galleries/projects/2417-april-dr-jamison",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2023",
+      "date": "2023-09-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1131605
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 12,
+          "name": "photo-02"
+        },
+        {
+          "n": 24,
+          "name": "photo-03"
+        },
+        {
+          "n": 35,
+          "name": "photo-04"
+        },
+        {
+          "n": 46,
+          "name": "photo-05"
+        },
+        {
+          "n": 57,
+          "name": "photo-06"
+        },
+        {
+          "n": 69,
+          "name": "photo-07"
+        },
+        {
+          "n": 80,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

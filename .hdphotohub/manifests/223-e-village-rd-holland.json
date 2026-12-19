@@ -1,0 +1,49 @@
+{
+  "slug": "223-e-village-rd-holland",
+  "b2Prefix": "Galleries/projects/223-e-village-rd-holland",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2025",
+      "date": "2025-01-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1942753
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 14,
+          "name": "photo-05"
+        },
+        {
+          "n": 17,
+          "name": "photo-06"
+        },
+        {
+          "n": 20,
+          "name": "photo-07"
+        },
+        {
+          "n": 23,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

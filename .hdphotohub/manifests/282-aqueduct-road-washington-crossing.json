@@ -1,0 +1,49 @@
+{
+  "slug": "282-aqueduct-road-washington-crossing",
+  "b2Prefix": "Galleries/projects/282-aqueduct-road-washington-crossing",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2021",
+      "date": "2021-01-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 199359
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 15,
+          "name": "photo-03"
+        },
+        {
+          "n": 22,
+          "name": "photo-04"
+        },
+        {
+          "n": 28,
+          "name": "photo-05"
+        },
+        {
+          "n": 35,
+          "name": "photo-06"
+        },
+        {
+          "n": 42,
+          "name": "photo-07"
+        },
+        {
+          "n": 49,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

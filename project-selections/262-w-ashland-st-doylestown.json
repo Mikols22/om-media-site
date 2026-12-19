@@ -1,0 +1,75 @@
+{
+  "slug": "262-w-ashland-st-doylestown",
+  "title": "262 W Ashland St, Doylestown",
+  "type": "Real Estate",
+  "address": "262 W Ashland St, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Clinton Polchan",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "262 W Ashland St in Doylestown — listing photography for Clinton Polchan, December 2022.",
+  "intro": [
+    "Photographed for Clinton Polchan's listing in December 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2022",
+      "date": "2022-12-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 817412
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "262 W Ashland St, Doylestown — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "262 W Ashland St, Doylestown — photo 2"
+        },
+        {
+          "n": 5,
+          "name": "photo-03",
+          "alt": "262 W Ashland St, Doylestown — photo 3"
+        },
+        {
+          "n": 7,
+          "name": "photo-04",
+          "alt": "262 W Ashland St, Doylestown — photo 4"
+        },
+        {
+          "n": 9,
+          "name": "photo-05",
+          "alt": "262 W Ashland St, Doylestown — photo 5"
+        },
+        {
+          "n": 11,
+          "name": "photo-06",
+          "alt": "262 W Ashland St, Doylestown — photo 6"
+        },
+        {
+          "n": 13,
+          "name": "photo-07",
+          "alt": "262 W Ashland St, Doylestown — photo 7"
+        },
+        {
+          "n": 15,
+          "name": "photo-08",
+          "alt": "262 W Ashland St, Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

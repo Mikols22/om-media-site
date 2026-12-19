@@ -1,0 +1,49 @@
+{
+  "slug": "2901-street-rd-doylestown",
+  "b2Prefix": "Galleries/projects/2901-street-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2024",
+      "date": "2024-09-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1693365
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 12,
+          "name": "photo-03"
+        },
+        {
+          "n": 18,
+          "name": "photo-04"
+        },
+        {
+          "n": 24,
+          "name": "photo-05"
+        },
+        {
+          "n": 30,
+          "name": "photo-06"
+        },
+        {
+          "n": 35,
+          "name": "photo-07"
+        },
+        {
+          "n": 41,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

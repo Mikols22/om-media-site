@@ -1,0 +1,75 @@
+{
+  "slug": "232-atlee-rd-wayne",
+  "title": "232 Atlee Rd, Wayne",
+  "type": "Real Estate",
+  "address": "232 Atlee Rd, Wayne, PA",
+  "locality": "Wayne, PA",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "232 Atlee Rd in Wayne — listing photography for Lavinia Smerconish, January 2025.",
+  "intro": [
+    "Photographed for Lavinia Smerconish's listing in January 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2025",
+      "date": "2025-01-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1922108
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "232 Atlee Rd, Wayne — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "232 Atlee Rd, Wayne — photo 2"
+        },
+        {
+          "n": 4,
+          "name": "photo-03",
+          "alt": "232 Atlee Rd, Wayne — photo 3"
+        },
+        {
+          "n": 5,
+          "name": "photo-04",
+          "alt": "232 Atlee Rd, Wayne — photo 4"
+        },
+        {
+          "n": 6,
+          "name": "photo-05",
+          "alt": "232 Atlee Rd, Wayne — photo 5"
+        },
+        {
+          "n": 7,
+          "name": "photo-06",
+          "alt": "232 Atlee Rd, Wayne — photo 6"
+        },
+        {
+          "n": 9,
+          "name": "photo-07",
+          "alt": "232 Atlee Rd, Wayne — photo 7"
+        },
+        {
+          "n": 10,
+          "name": "photo-08",
+          "alt": "232 Atlee Rd, Wayne — photo 8"
+        }
+      ]
+    }
+  ]
+}

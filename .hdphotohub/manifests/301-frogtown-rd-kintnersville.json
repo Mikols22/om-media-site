@@ -1,0 +1,49 @@
+{
+  "slug": "301-frogtown-rd-kintnersville",
+  "b2Prefix": "Galleries/projects/301-frogtown-rd-kintnersville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2021",
+      "date": "2021-06-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 305261
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 10,
+          "name": "photo-02"
+        },
+        {
+          "n": 19,
+          "name": "photo-03"
+        },
+        {
+          "n": 28,
+          "name": "photo-04"
+        },
+        {
+          "n": 38,
+          "name": "photo-05"
+        },
+        {
+          "n": 47,
+          "name": "photo-06"
+        },
+        {
+          "n": 56,
+          "name": "photo-07"
+        },
+        {
+          "n": 65,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

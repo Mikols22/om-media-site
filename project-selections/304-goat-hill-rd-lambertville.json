@@ -1,0 +1,75 @@
+{
+  "slug": "304-goat-hill-rd-lambertville",
+  "title": "304 Goat Hill Rd, Lambertville",
+  "type": "Real Estate",
+  "address": "304 Goat Hill Rd, Lambertville, NJ",
+  "locality": "Lambertville, NJ",
+  "client": {
+    "name": "Laurie Madaus",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "304 Goat Hill Rd in Lambertville — listing photography for Laurie Madaus, May 2025.",
+  "intro": [
+    "Photographed for Laurie Madaus's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2025",
+      "date": "2025-05-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2222134
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "304 Goat Hill Rd, Lambertville — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "304 Goat Hill Rd, Lambertville — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "304 Goat Hill Rd, Lambertville — photo 3"
+        },
+        {
+          "n": 8,
+          "name": "photo-04",
+          "alt": "304 Goat Hill Rd, Lambertville — photo 4"
+        },
+        {
+          "n": 10,
+          "name": "photo-05",
+          "alt": "304 Goat Hill Rd, Lambertville — photo 5"
+        },
+        {
+          "n": 12,
+          "name": "photo-06",
+          "alt": "304 Goat Hill Rd, Lambertville — photo 6"
+        },
+        {
+          "n": 15,
+          "name": "photo-07",
+          "alt": "304 Goat Hill Rd, Lambertville — photo 7"
+        },
+        {
+          "n": 17,
+          "name": "photo-08",
+          "alt": "304 Goat Hill Rd, Lambertville — photo 8"
+        }
+      ]
+    }
+  ]
+}

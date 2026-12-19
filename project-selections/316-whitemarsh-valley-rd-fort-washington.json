@@ -1,0 +1,75 @@
+{
+  "slug": "316-whitemarsh-valley-rd-fort-washington",
+  "title": "316 Whitemarsh Valley Rd, Fort Washington",
+  "type": "Real Estate",
+  "address": "316 Whitemarsh Valley Rd, Fort Washington, PA",
+  "locality": "Fort Washington, PA",
+  "client": {
+    "name": "Wendie Steffens",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "316 Whitemarsh Valley Rd in Fort Washington — listing photography for Wendie Steffens, September 2021.",
+  "intro": [
+    "Photographed for Wendie Steffens's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2021",
+      "date": "2021-09-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 372702
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "316 Whitemarsh Valley Rd, Fort Washington — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "316 Whitemarsh Valley Rd, Fort Washington — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "316 Whitemarsh Valley Rd, Fort Washington — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "316 Whitemarsh Valley Rd, Fort Washington — photo 4"
+        },
+        {
+          "n": 25,
+          "name": "photo-05",
+          "alt": "316 Whitemarsh Valley Rd, Fort Washington — photo 5"
+        },
+        {
+          "n": 31,
+          "name": "photo-06",
+          "alt": "316 Whitemarsh Valley Rd, Fort Washington — photo 6"
+        },
+        {
+          "n": 37,
+          "name": "photo-07",
+          "alt": "316 Whitemarsh Valley Rd, Fort Washington — photo 7"
+        },
+        {
+          "n": 43,
+          "name": "photo-08",
+          "alt": "316 Whitemarsh Valley Rd, Fort Washington — photo 8"
+        }
+      ]
+    }
+  ]
+}

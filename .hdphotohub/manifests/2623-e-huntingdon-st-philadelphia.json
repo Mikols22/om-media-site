@@ -1,0 +1,49 @@
+{
+  "slug": "2623-e-huntingdon-st-philadelphia",
+  "b2Prefix": "Galleries/projects/2623-e-huntingdon-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2025",
+      "date": "2025-07-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2365469
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 11,
+          "name": "photo-04"
+        },
+        {
+          "n": 14,
+          "name": "photo-05"
+        },
+        {
+          "n": 17,
+          "name": "photo-06"
+        },
+        {
+          "n": 21,
+          "name": "photo-07"
+        },
+        {
+          "n": 24,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

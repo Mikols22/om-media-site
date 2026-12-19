@@ -1,0 +1,75 @@
+{
+  "slug": "230-lurgan-rd-new-hope",
+  "title": "230 Lurgan Rd, New Hope",
+  "type": "Real Estate",
+  "address": "230 Lurgan Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Linda Danese",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "230 Lurgan Rd in New Hope — listing photography for Linda Danese, April 2023.",
+  "intro": [
+    "Photographed for Linda Danese's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2023",
+      "date": "2023-04-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 919671
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "230 Lurgan Rd, New Hope — photo 1"
+        },
+        {
+          "n": 14,
+          "name": "photo-02",
+          "alt": "230 Lurgan Rd, New Hope — photo 2"
+        },
+        {
+          "n": 28,
+          "name": "photo-03",
+          "alt": "230 Lurgan Rd, New Hope — photo 3"
+        },
+        {
+          "n": 41,
+          "name": "photo-04",
+          "alt": "230 Lurgan Rd, New Hope — photo 4"
+        },
+        {
+          "n": 55,
+          "name": "photo-05",
+          "alt": "230 Lurgan Rd, New Hope — photo 5"
+        },
+        {
+          "n": 68,
+          "name": "photo-06",
+          "alt": "230 Lurgan Rd, New Hope — photo 6"
+        },
+        {
+          "n": 82,
+          "name": "photo-07",
+          "alt": "230 Lurgan Rd, New Hope — photo 7"
+        },
+        {
+          "n": 95,
+          "name": "photo-08",
+          "alt": "230 Lurgan Rd, New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}

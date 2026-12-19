@@ -1,0 +1,75 @@
+{
+  "slug": "26-lehigh-dr-richboro",
+  "title": "26 Lehigh Dr, Richboro",
+  "type": "Real Estate",
+  "address": "26 Lehigh Dr, Richboro, PA",
+  "locality": "Richboro, PA",
+  "client": {
+    "name": "Mary Mazza",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "26 Lehigh Dr in Richboro — listing photography for Mary Mazza, February 2024.",
+  "intro": [
+    "Photographed for Mary Mazza's listing in February 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2024",
+      "date": "2024-02-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1311957
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "26 Lehigh Dr, Richboro — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "26 Lehigh Dr, Richboro — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "26 Lehigh Dr, Richboro — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "26 Lehigh Dr, Richboro — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "26 Lehigh Dr, Richboro — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "26 Lehigh Dr, Richboro — photo 6"
+        },
+        {
+          "n": 26,
+          "name": "photo-07",
+          "alt": "26 Lehigh Dr, Richboro — photo 7"
+        },
+        {
+          "n": 30,
+          "name": "photo-08",
+          "alt": "26 Lehigh Dr, Richboro — photo 8"
+        }
+      ]
+    }
+  ]
+}

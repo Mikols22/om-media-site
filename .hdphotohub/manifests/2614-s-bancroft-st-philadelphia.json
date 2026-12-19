@@ -1,0 +1,49 @@
+{
+  "slug": "2614-s-bancroft-st-philadelphia",
+  "b2Prefix": "Galleries/projects/2614-s-bancroft-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2022",
+      "date": "2022-02-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 480326
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 13,
+          "name": "photo-04"
+        },
+        {
+          "n": 16,
+          "name": "photo-05"
+        },
+        {
+          "n": 20,
+          "name": "photo-06"
+        },
+        {
+          "n": 24,
+          "name": "photo-07"
+        },
+        {
+          "n": 28,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

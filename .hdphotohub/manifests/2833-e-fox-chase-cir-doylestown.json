@@ -1,0 +1,49 @@
+{
+  "slug": "2833-e-fox-chase-cir-doylestown",
+  "b2Prefix": "Galleries/projects/2833-e-fox-chase-cir-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2023",
+      "date": "2023-06-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 999427
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 9,
+          "name": "photo-02"
+        },
+        {
+          "n": 17,
+          "name": "photo-03"
+        },
+        {
+          "n": 25,
+          "name": "photo-04"
+        },
+        {
+          "n": 34,
+          "name": "photo-05"
+        },
+        {
+          "n": 42,
+          "name": "photo-06"
+        },
+        {
+          "n": 50,
+          "name": "photo-07"
+        },
+        {
+          "n": 58,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

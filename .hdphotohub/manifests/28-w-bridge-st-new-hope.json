@@ -1,0 +1,92 @@
+{
+  "slug": "28-w-bridge-st-new-hope",
+  "b2Prefix": "Galleries/projects/28-w-bridge-st-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2021",
+      "date": "2021-08-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 340525
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 13,
+          "name": "photo-05"
+        },
+        {
+          "n": 16,
+          "name": "photo-06"
+        },
+        {
+          "n": 19,
+          "name": "photo-07"
+        },
+        {
+          "n": 22,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s307606",
+      "label": "June 2021",
+      "date": "2021-06-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 307606
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 13,
+          "name": "photo-05"
+        },
+        {
+          "n": 16,
+          "name": "photo-06"
+        },
+        {
+          "n": 19,
+          "name": "photo-07"
+        },
+        {
+          "n": 22,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

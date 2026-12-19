@@ -1,0 +1,49 @@
+{
+  "slug": "26-orchid-ln-cherry-hill",
+  "b2Prefix": "Galleries/projects/26-orchid-ln-cherry-hill",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2024",
+      "date": "2024-06-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1562494
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 11,
+          "name": "photo-03"
+        },
+        {
+          "n": 16,
+          "name": "photo-04"
+        },
+        {
+          "n": 22,
+          "name": "photo-05"
+        },
+        {
+          "n": 27,
+          "name": "photo-06"
+        },
+        {
+          "n": 32,
+          "name": "photo-07"
+        },
+        {
+          "n": 37,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

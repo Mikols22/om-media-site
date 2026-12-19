@@ -1,0 +1,49 @@
+{
+  "slug": "22-heritage-hills-dr-washington-crossing",
+  "b2Prefix": "Galleries/projects/22-heritage-hills-dr-washington-crossing",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2025",
+      "date": "2025-06-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2266989
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 13,
+          "name": "photo-05"
+        },
+        {
+          "n": 16,
+          "name": "photo-06"
+        },
+        {
+          "n": 19,
+          "name": "photo-07"
+        },
+        {
+          "n": 22,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

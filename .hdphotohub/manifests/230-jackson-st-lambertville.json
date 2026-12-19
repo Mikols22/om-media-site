@@ -1,0 +1,49 @@
+{
+  "slug": "230-jackson-st-lambertville",
+  "b2Prefix": "Galleries/projects/230-jackson-st-lambertville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2023",
+      "date": "2023-06-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1002957
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 12,
+          "name": "photo-03"
+        },
+        {
+          "n": 17,
+          "name": "photo-04"
+        },
+        {
+          "n": 22,
+          "name": "photo-05"
+        },
+        {
+          "n": 27,
+          "name": "photo-06"
+        },
+        {
+          "n": 33,
+          "name": "photo-07"
+        },
+        {
+          "n": 38,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

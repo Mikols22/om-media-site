@@ -1,0 +1,49 @@
+{
+  "slug": "2688-red-gate-dr-doylestown",
+  "b2Prefix": "Galleries/projects/2688-red-gate-dr-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2023",
+      "date": "2023-07-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1031236
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 13,
+          "name": "photo-02"
+        },
+        {
+          "n": 24,
+          "name": "photo-03"
+        },
+        {
+          "n": 36,
+          "name": "photo-04"
+        },
+        {
+          "n": 47,
+          "name": "photo-05"
+        },
+        {
+          "n": 59,
+          "name": "photo-06"
+        },
+        {
+          "n": 70,
+          "name": "photo-07"
+        },
+        {
+          "n": 82,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

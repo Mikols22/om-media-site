@@ -1,0 +1,75 @@
+{
+  "slug": "2729-river-rd-new-hope",
+  "title": "2729 River Rd, New Hope",
+  "type": "Real Estate",
+  "address": "2729 River Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Beth Danese",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "2729 River Rd in New Hope — listing photography for Beth Danese, November 2022.",
+  "intro": [
+    "Photographed for Beth Danese's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2022",
+      "date": "2022-11-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 782546
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "2729 River Rd, New Hope — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "2729 River Rd, New Hope — photo 2"
+        },
+        {
+          "n": 11,
+          "name": "photo-03",
+          "alt": "2729 River Rd, New Hope — photo 3"
+        },
+        {
+          "n": 16,
+          "name": "photo-04",
+          "alt": "2729 River Rd, New Hope — photo 4"
+        },
+        {
+          "n": 22,
+          "name": "photo-05",
+          "alt": "2729 River Rd, New Hope — photo 5"
+        },
+        {
+          "n": 27,
+          "name": "photo-06",
+          "alt": "2729 River Rd, New Hope — photo 6"
+        },
+        {
+          "n": 32,
+          "name": "photo-07",
+          "alt": "2729 River Rd, New Hope — photo 7"
+        },
+        {
+          "n": 37,
+          "name": "photo-08",
+          "alt": "2729 River Rd, New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}

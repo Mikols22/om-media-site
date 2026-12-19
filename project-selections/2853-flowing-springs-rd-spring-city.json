@@ -1,0 +1,75 @@
+{
+  "slug": "2853-flowing-springs-rd-spring-city",
+  "title": "2853 Flowing Springs Rd, Spring City",
+  "type": "Real Estate",
+  "address": "2853 Flowing Springs Rd, Spring City, PA",
+  "locality": "Spring City, PA",
+  "client": {
+    "name": "Mark Hildebrand",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "2853 Flowing Springs Rd in Spring City — listing photography for Mark Hildebrand, November 2023.",
+  "intro": [
+    "Photographed for Mark Hildebrand's listing in November 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2023",
+      "date": "2023-11-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1197187
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "2853 Flowing Springs Rd, Spring City — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "2853 Flowing Springs Rd, Spring City — photo 2"
+        },
+        {
+          "n": 16,
+          "name": "photo-03",
+          "alt": "2853 Flowing Springs Rd, Spring City — photo 3"
+        },
+        {
+          "n": 23,
+          "name": "photo-04",
+          "alt": "2853 Flowing Springs Rd, Spring City — photo 4"
+        },
+        {
+          "n": 30,
+          "name": "photo-05",
+          "alt": "2853 Flowing Springs Rd, Spring City — photo 5"
+        },
+        {
+          "n": 37,
+          "name": "photo-06",
+          "alt": "2853 Flowing Springs Rd, Spring City — photo 6"
+        },
+        {
+          "n": 45,
+          "name": "photo-07",
+          "alt": "2853 Flowing Springs Rd, Spring City — photo 7"
+        },
+        {
+          "n": 52,
+          "name": "photo-08",
+          "alt": "2853 Flowing Springs Rd, Spring City — photo 8"
+        }
+      ]
+    }
+  ]
+}

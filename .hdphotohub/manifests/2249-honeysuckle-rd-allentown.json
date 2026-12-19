@@ -1,0 +1,49 @@
+{
+  "slug": "2249-honeysuckle-rd-allentown",
+  "b2Prefix": "Galleries/projects/2249-honeysuckle-rd-allentown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2021",
+      "date": "2021-06-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 299826
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 16,
+          "name": "photo-03"
+        },
+        {
+          "n": 23,
+          "name": "photo-04"
+        },
+        {
+          "n": 30,
+          "name": "photo-05"
+        },
+        {
+          "n": 37,
+          "name": "photo-06"
+        },
+        {
+          "n": 45,
+          "name": "photo-07"
+        },
+        {
+          "n": 52,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

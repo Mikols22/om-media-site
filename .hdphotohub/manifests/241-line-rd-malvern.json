@@ -1,0 +1,49 @@
+{
+  "slug": "241-line-rd-malvern",
+  "b2Prefix": "Galleries/projects/241-line-rd-malvern",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2025",
+      "date": "2025-07-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2333429
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 10,
+          "name": "photo-02"
+        },
+        {
+          "n": 18,
+          "name": "photo-03"
+        },
+        {
+          "n": 27,
+          "name": "photo-04"
+        },
+        {
+          "n": 35,
+          "name": "photo-05"
+        },
+        {
+          "n": 44,
+          "name": "photo-06"
+        },
+        {
+          "n": 52,
+          "name": "photo-07"
+        },
+        {
+          "n": 61,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

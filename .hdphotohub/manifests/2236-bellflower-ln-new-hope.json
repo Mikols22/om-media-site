@@ -1,0 +1,49 @@
+{
+  "slug": "2236-bellflower-ln-new-hope",
+  "b2Prefix": "Galleries/projects/2236-bellflower-ln-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2023",
+      "date": "2023-09-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1127467
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 16,
+          "name": "photo-03"
+        },
+        {
+          "n": 23,
+          "name": "photo-04"
+        },
+        {
+          "n": 31,
+          "name": "photo-05"
+        },
+        {
+          "n": 38,
+          "name": "photo-06"
+        },
+        {
+          "n": 46,
+          "name": "photo-07"
+        },
+        {
+          "n": 53,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

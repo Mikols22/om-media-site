@@ -1,0 +1,75 @@
+{
+  "slug": "264-s-11th-st-philadelphia",
+  "title": "264 S 11th St, Philadelphia",
+  "type": "Real Estate",
+  "address": "264 S 11th St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Franz Rabauer",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "264 S 11th St in Philadelphia — listing photography for Franz Rabauer, July 2023.",
+  "intro": [
+    "Photographed for Franz Rabauer's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2023",
+      "date": "2023-07-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1034380
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "264 S 11th St, Philadelphia — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "264 S 11th St, Philadelphia — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "264 S 11th St, Philadelphia — photo 3"
+        },
+        {
+          "n": 15,
+          "name": "photo-04",
+          "alt": "264 S 11th St, Philadelphia — photo 4"
+        },
+        {
+          "n": 20,
+          "name": "photo-05",
+          "alt": "264 S 11th St, Philadelphia — photo 5"
+        },
+        {
+          "n": 25,
+          "name": "photo-06",
+          "alt": "264 S 11th St, Philadelphia — photo 6"
+        },
+        {
+          "n": 29,
+          "name": "photo-07",
+          "alt": "264 S 11th St, Philadelphia — photo 7"
+        },
+        {
+          "n": 34,
+          "name": "photo-08",
+          "alt": "264 S 11th St, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

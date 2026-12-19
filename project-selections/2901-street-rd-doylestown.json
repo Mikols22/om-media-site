@@ -1,0 +1,75 @@
+{
+  "slug": "2901-street-rd-doylestown",
+  "title": "2901 Street Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "2901 Street Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Louise Williamson",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "2901 Street Rd in Doylestown — listing photography for Louise Williamson, September 2024.",
+  "intro": [
+    "Photographed for Louise Williamson's listing in September 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2024",
+      "date": "2024-09-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1693365
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "2901 Street Rd, Doylestown — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "2901 Street Rd, Doylestown — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "2901 Street Rd, Doylestown — photo 3"
+        },
+        {
+          "n": 18,
+          "name": "photo-04",
+          "alt": "2901 Street Rd, Doylestown — photo 4"
+        },
+        {
+          "n": 24,
+          "name": "photo-05",
+          "alt": "2901 Street Rd, Doylestown — photo 5"
+        },
+        {
+          "n": 30,
+          "name": "photo-06",
+          "alt": "2901 Street Rd, Doylestown — photo 6"
+        },
+        {
+          "n": 35,
+          "name": "photo-07",
+          "alt": "2901 Street Rd, Doylestown — photo 7"
+        },
+        {
+          "n": 41,
+          "name": "photo-08",
+          "alt": "2901 Street Rd, Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

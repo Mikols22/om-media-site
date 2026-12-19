@@ -1,0 +1,75 @@
+{
+  "slug": "325-olive-ave-horsham",
+  "title": "325 Olive Ave, Horsham",
+  "type": "Real Estate",
+  "address": "325 Olive Ave, Horsham, PA",
+  "locality": "Horsham, PA",
+  "client": {
+    "name": "Kurt Marhefka",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "325 Olive Ave in Horsham — listing photography for Kurt Marhefka, March 2026.",
+  "intro": [
+    "Photographed for Kurt Marhefka's listing in March 2026: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2026",
+      "date": "2026-03-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2828836
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "325 Olive Ave, Horsham — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "325 Olive Ave, Horsham — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "325 Olive Ave, Horsham — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "325 Olive Ave, Horsham — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "325 Olive Ave, Horsham — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "325 Olive Ave, Horsham — photo 6"
+        },
+        {
+          "n": 18,
+          "name": "photo-07",
+          "alt": "325 Olive Ave, Horsham — photo 7"
+        },
+        {
+          "n": 21,
+          "name": "photo-08",
+          "alt": "325 Olive Ave, Horsham — photo 8"
+        }
+      ]
+    }
+  ]
+}

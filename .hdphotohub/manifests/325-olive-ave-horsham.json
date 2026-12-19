@@ -1,0 +1,49 @@
+{
+  "slug": "325-olive-ave-horsham",
+  "b2Prefix": "Galleries/projects/325-olive-ave-horsham",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2026",
+      "date": "2026-03-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2828836
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 12,
+          "name": "photo-05"
+        },
+        {
+          "n": 15,
+          "name": "photo-06"
+        },
+        {
+          "n": 18,
+          "name": "photo-07"
+        },
+        {
+          "n": 21,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

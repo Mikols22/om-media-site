@@ -1,0 +1,49 @@
+{
+  "slug": "2299-rosemont-terrace-furlong",
+  "b2Prefix": "Galleries/projects/2299-rosemont-terrace-furlong",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2023",
+      "date": "2023-01-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 819763
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 14,
+          "name": "photo-04"
+        },
+        {
+          "n": 18,
+          "name": "photo-05"
+        },
+        {
+          "n": 22,
+          "name": "photo-06"
+        },
+        {
+          "n": 27,
+          "name": "photo-07"
+        },
+        {
+          "n": 31,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

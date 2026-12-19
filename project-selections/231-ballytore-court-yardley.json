@@ -1,0 +1,75 @@
+{
+  "slug": "231-ballytore-court-yardley",
+  "title": "231 Ballytore Court, Yardley",
+  "type": "Real Estate",
+  "address": "231 Ballytore Court, Yardley, PA",
+  "locality": "Yardley, PA",
+  "client": {
+    "name": "Beth Danese",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "231 Ballytore Court in Yardley — listing photography for Beth Danese, January 2021.",
+  "intro": [
+    "Photographed for Beth Danese's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2021",
+      "date": "2021-01-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 197179
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "231 Ballytore Court, Yardley — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "231 Ballytore Court, Yardley — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "231 Ballytore Court, Yardley — photo 3"
+        },
+        {
+          "n": 18,
+          "name": "photo-04",
+          "alt": "231 Ballytore Court, Yardley — photo 4"
+        },
+        {
+          "n": 24,
+          "name": "photo-05",
+          "alt": "231 Ballytore Court, Yardley — photo 5"
+        },
+        {
+          "n": 30,
+          "name": "photo-06",
+          "alt": "231 Ballytore Court, Yardley — photo 6"
+        },
+        {
+          "n": 35,
+          "name": "photo-07",
+          "alt": "231 Ballytore Court, Yardley — photo 7"
+        },
+        {
+          "n": 41,
+          "name": "photo-08",
+          "alt": "231 Ballytore Court, Yardley — photo 8"
+        }
+      ]
+    }
+  ]
+}

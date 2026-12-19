@@ -1,0 +1,49 @@
+{
+  "slug": "2523-wellington-way-telford",
+  "b2Prefix": "Galleries/projects/2523-wellington-way-telford",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 955859
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 13,
+          "name": "photo-04"
+        },
+        {
+          "n": 16,
+          "name": "photo-05"
+        },
+        {
+          "n": 20,
+          "name": "photo-06"
+        },
+        {
+          "n": 24,
+          "name": "photo-07"
+        },
+        {
+          "n": 28,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

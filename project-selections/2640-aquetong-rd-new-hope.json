@@ -1,0 +1,75 @@
+{
+  "slug": "2640-aquetong-rd-new-hope",
+  "title": "2640 Aquetong Rd, New Hope",
+  "type": "Real Estate",
+  "address": "2640 Aquetong Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Michael Cosdon",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "2640 Aquetong Rd in New Hope — listing photography for Michael Cosdon, April 2024.",
+  "intro": [
+    "Photographed for Michael Cosdon's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2024",
+      "date": "2024-04-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1416783
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "photo-01",
+          "alt": "2640 Aquetong Rd, New Hope — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "2640 Aquetong Rd, New Hope — photo 2"
+        },
+        {
+          "n": 17,
+          "name": "photo-03",
+          "alt": "2640 Aquetong Rd, New Hope — photo 3"
+        },
+        {
+          "n": 25,
+          "name": "photo-04",
+          "alt": "2640 Aquetong Rd, New Hope — photo 4"
+        },
+        {
+          "n": 34,
+          "name": "photo-05",
+          "alt": "2640 Aquetong Rd, New Hope — photo 5"
+        },
+        {
+          "n": 42,
+          "name": "photo-06",
+          "alt": "2640 Aquetong Rd, New Hope — photo 6"
+        },
+        {
+          "n": 50,
+          "name": "photo-07",
+          "alt": "2640 Aquetong Rd, New Hope — photo 7"
+        },
+        {
+          "n": 58,
+          "name": "photo-08",
+          "alt": "2640 Aquetong Rd, New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "25-bowen-ave-woodstown",
+  "title": "25 Bowen Ave, Woodstown",
+  "type": "Real Estate",
+  "address": "25 Bowen Ave, Woodstown, NJ",
+  "locality": "Woodstown, NJ",
+  "client": {
+    "name": "Juliana Martell",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "25 Bowen Ave in Woodstown — listing photography for Juliana Martell, April 2023.",
+  "intro": [
+    "Photographed for Juliana Martell's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2023",
+      "date": "2023-04-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 915228
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "25 Bowen Ave, Woodstown — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "25 Bowen Ave, Woodstown — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "25 Bowen Ave, Woodstown — photo 3"
+        },
+        {
+          "n": 18,
+          "name": "photo-04",
+          "alt": "25 Bowen Ave, Woodstown — photo 4"
+        },
+        {
+          "n": 23,
+          "name": "photo-05",
+          "alt": "25 Bowen Ave, Woodstown — photo 5"
+        },
+        {
+          "n": 29,
+          "name": "photo-06",
+          "alt": "25 Bowen Ave, Woodstown — photo 6"
+        },
+        {
+          "n": 34,
+          "name": "photo-07",
+          "alt": "25 Bowen Ave, Woodstown — photo 7"
+        },
+        {
+          "n": 40,
+          "name": "photo-08",
+          "alt": "25 Bowen Ave, Woodstown — photo 8"
+        }
+      ]
+    }
+  ]
+}

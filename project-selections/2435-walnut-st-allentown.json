@@ -1,0 +1,75 @@
+{
+  "slug": "2435-walnut-st-allentown",
+  "title": "2435 Walnut St, Allentown",
+  "type": "Real Estate",
+  "address": "2435 Walnut St, Allentown, PA",
+  "locality": "Allentown, PA",
+  "client": {
+    "name": "Katie Werner",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "2435 Walnut St in Allentown — listing photography for Katie Werner, November 2021.",
+  "intro": [
+    "Photographed for Katie Werner's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2021",
+      "date": "2021-11-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 419919
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "2435 Walnut St, Allentown — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "2435 Walnut St, Allentown — photo 2"
+        },
+        {
+          "n": 14,
+          "name": "photo-03",
+          "alt": "2435 Walnut St, Allentown — photo 3"
+        },
+        {
+          "n": 20,
+          "name": "photo-04",
+          "alt": "2435 Walnut St, Allentown — photo 4"
+        },
+        {
+          "n": 26,
+          "name": "photo-05",
+          "alt": "2435 Walnut St, Allentown — photo 5"
+        },
+        {
+          "n": 32,
+          "name": "photo-06",
+          "alt": "2435 Walnut St, Allentown — photo 6"
+        },
+        {
+          "n": 39,
+          "name": "photo-07",
+          "alt": "2435 Walnut St, Allentown — photo 7"
+        },
+        {
+          "n": 45,
+          "name": "photo-08",
+          "alt": "2435 Walnut St, Allentown — photo 8"
+        }
+      ]
+    }
+  ]
+}

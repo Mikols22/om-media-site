@@ -1,0 +1,75 @@
+{
+  "slug": "307-hamlet-drive-chalfont",
+  "title": "307 Hamlet Drive, Chalfont",
+  "type": "Real Estate",
+  "address": "307 Hamlet Drive, Chalfont, PA",
+  "locality": "Chalfont, PA",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "307 Hamlet Drive in Chalfont — listing photography for Caryn Black, March 2022.",
+  "intro": [
+    "Photographed for Caryn Black's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2022",
+      "date": "2022-03-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 522841
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "307 Hamlet Drive, Chalfont — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "307 Hamlet Drive, Chalfont — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "307 Hamlet Drive, Chalfont — photo 3"
+        },
+        {
+          "n": 17,
+          "name": "photo-04",
+          "alt": "307 Hamlet Drive, Chalfont — photo 4"
+        },
+        {
+          "n": 23,
+          "name": "photo-05",
+          "alt": "307 Hamlet Drive, Chalfont — photo 5"
+        },
+        {
+          "n": 28,
+          "name": "photo-06",
+          "alt": "307 Hamlet Drive, Chalfont — photo 6"
+        },
+        {
+          "n": 34,
+          "name": "photo-07",
+          "alt": "307 Hamlet Drive, Chalfont — photo 7"
+        },
+        {
+          "n": 39,
+          "name": "photo-08",
+          "alt": "307 Hamlet Drive, Chalfont — photo 8"
+        }
+      ]
+    }
+  ]
+}

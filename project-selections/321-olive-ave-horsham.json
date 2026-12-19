@@ -1,0 +1,75 @@
+{
+  "slug": "321-olive-ave-horsham",
+  "title": "321 Olive Ave, Horsham",
+  "type": "Real Estate",
+  "address": "321 Olive Ave, Horsham, PA",
+  "locality": "Horsham, PA",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "321 Olive Ave in Horsham — listing photography for Ali Jankowski, October 2024.",
+  "intro": [
+    "Photographed for Ali Jankowski's listing in October 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2024",
+      "date": "2024-10-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1780856
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "321 Olive Ave, Horsham — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "321 Olive Ave, Horsham — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "321 Olive Ave, Horsham — photo 3"
+        },
+        {
+          "n": 18,
+          "name": "photo-04",
+          "alt": "321 Olive Ave, Horsham — photo 4"
+        },
+        {
+          "n": 23,
+          "name": "photo-05",
+          "alt": "321 Olive Ave, Horsham — photo 5"
+        },
+        {
+          "n": 29,
+          "name": "photo-06",
+          "alt": "321 Olive Ave, Horsham — photo 6"
+        },
+        {
+          "n": 34,
+          "name": "photo-07",
+          "alt": "321 Olive Ave, Horsham — photo 7"
+        },
+        {
+          "n": 40,
+          "name": "photo-08",
+          "alt": "321 Olive Ave, Horsham — photo 8"
+        }
+      ]
+    }
+  ]
+}

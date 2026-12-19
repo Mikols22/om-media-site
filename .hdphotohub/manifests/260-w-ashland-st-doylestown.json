@@ -1,0 +1,92 @@
+{
+  "slug": "260-w-ashland-st-doylestown",
+  "b2Prefix": "Galleries/projects/260-w-ashland-st-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2022",
+      "date": "2022-02-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 470236
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 13,
+          "name": "photo-04"
+        },
+        {
+          "n": 18,
+          "name": "photo-05"
+        },
+        {
+          "n": 22,
+          "name": "photo-06"
+        },
+        {
+          "n": 26,
+          "name": "photo-07"
+        },
+        {
+          "n": 30,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s338295",
+      "label": "August 2021",
+      "date": "2021-08-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 338295
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 9,
+          "name": "photo-02"
+        },
+        {
+          "n": 17,
+          "name": "photo-03"
+        },
+        {
+          "n": 25,
+          "name": "photo-04"
+        },
+        {
+          "n": 33,
+          "name": "photo-05"
+        },
+        {
+          "n": 41,
+          "name": "photo-06"
+        },
+        {
+          "n": 49,
+          "name": "photo-07"
+        },
+        {
+          "n": 57,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

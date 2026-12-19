@@ -1,0 +1,49 @@
+{
+  "slug": "251-n-sproul-rd-broomall",
+  "b2Prefix": "Galleries/projects/251-n-sproul-rd-broomall",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2021",
+      "date": "2021-10-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 400260
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 9,
+          "name": "photo-02"
+        },
+        {
+          "n": 18,
+          "name": "photo-03"
+        },
+        {
+          "n": 26,
+          "name": "photo-04"
+        },
+        {
+          "n": 34,
+          "name": "photo-05"
+        },
+        {
+          "n": 42,
+          "name": "photo-06"
+        },
+        {
+          "n": 51,
+          "name": "photo-07"
+        },
+        {
+          "n": 59,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

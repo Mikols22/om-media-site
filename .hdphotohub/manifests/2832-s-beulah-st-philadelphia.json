@@ -1,0 +1,49 @@
+{
+  "slug": "2832-s-beulah-st-philadelphia",
+  "b2Prefix": "Galleries/projects/2832-s-beulah-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2021",
+      "date": "2021-12-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 431221
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 15,
+          "name": "photo-04"
+        },
+        {
+          "n": 20,
+          "name": "photo-05"
+        },
+        {
+          "n": 25,
+          "name": "photo-06"
+        },
+        {
+          "n": 29,
+          "name": "photo-07"
+        },
+        {
+          "n": 34,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

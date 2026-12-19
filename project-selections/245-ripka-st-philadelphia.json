@@ -1,0 +1,75 @@
+{
+  "slug": "245-ripka-st-philadelphia",
+  "title": "245 Ripka St, Philadelphia",
+  "type": "Real Estate",
+  "address": "245 Ripka St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Rachel Crowl-McGrath",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "245 Ripka St in Philadelphia — listing photography for Rachel Crowl-McGrath, May 2022.",
+  "intro": [
+    "Photographed for Rachel Crowl-McGrath's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2022",
+      "date": "2022-05-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 554918
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "photo-01",
+          "alt": "245 Ripka St, Philadelphia — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "245 Ripka St, Philadelphia — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "245 Ripka St, Philadelphia — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "245 Ripka St, Philadelphia — photo 4"
+        },
+        {
+          "n": 16,
+          "name": "photo-05",
+          "alt": "245 Ripka St, Philadelphia — photo 5"
+        },
+        {
+          "n": 20,
+          "name": "photo-06",
+          "alt": "245 Ripka St, Philadelphia — photo 6"
+        },
+        {
+          "n": 24,
+          "name": "photo-07",
+          "alt": "245 Ripka St, Philadelphia — photo 7"
+        },
+        {
+          "n": 28,
+          "name": "photo-08",
+          "alt": "245 Ripka St, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

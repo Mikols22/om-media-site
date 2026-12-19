@@ -1,0 +1,49 @@
+{
+  "slug": "30-alyssa-dr-newtown",
+  "b2Prefix": "Galleries/projects/30-alyssa-dr-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2022",
+      "date": "2022-01-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 456946
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 14,
+          "name": "photo-03"
+        },
+        {
+          "n": 20,
+          "name": "photo-04"
+        },
+        {
+          "n": 26,
+          "name": "photo-05"
+        },
+        {
+          "n": 32,
+          "name": "photo-06"
+        },
+        {
+          "n": 39,
+          "name": "photo-07"
+        },
+        {
+          "n": 45,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

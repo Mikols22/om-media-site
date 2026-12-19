@@ -1,0 +1,49 @@
+{
+  "slug": "226-cafferty-rd-ottsville",
+  "b2Prefix": "Galleries/projects/226-cafferty-rd-ottsville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2025",
+      "date": "2025-08-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2451433
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 11,
+          "name": "photo-02"
+        },
+        {
+          "n": 22,
+          "name": "photo-03"
+        },
+        {
+          "n": 32,
+          "name": "photo-04"
+        },
+        {
+          "n": 42,
+          "name": "photo-05"
+        },
+        {
+          "n": 52,
+          "name": "photo-06"
+        },
+        {
+          "n": 63,
+          "name": "photo-07"
+        },
+        {
+          "n": 73,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

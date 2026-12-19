@@ -1,0 +1,49 @@
+{
+  "slug": "232-atlee-rd-wayne",
+  "b2Prefix": "Galleries/projects/232-atlee-rd-wayne",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2025",
+      "date": "2025-01-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1922108
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 4,
+          "name": "photo-03"
+        },
+        {
+          "n": 5,
+          "name": "photo-04"
+        },
+        {
+          "n": 6,
+          "name": "photo-05"
+        },
+        {
+          "n": 7,
+          "name": "photo-06"
+        },
+        {
+          "n": 9,
+          "name": "photo-07"
+        },
+        {
+          "n": 10,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

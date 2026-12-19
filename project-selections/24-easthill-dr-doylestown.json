@@ -1,0 +1,75 @@
+{
+  "slug": "24-easthill-dr-doylestown",
+  "title": "24 Easthill Dr, Doylestown",
+  "type": "Real Estate",
+  "address": "24 Easthill Dr, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Amy Emery",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "24 Easthill Dr in Doylestown — listing photography for Amy Emery, April 2022.",
+  "intro": [
+    "Photographed for Amy Emery's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2022",
+      "date": "2022-04-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 526259
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "24 Easthill Dr, Doylestown — photo 1"
+        },
+        {
+          "n": 12,
+          "name": "photo-02",
+          "alt": "24 Easthill Dr, Doylestown — photo 2"
+        },
+        {
+          "n": 24,
+          "name": "photo-03",
+          "alt": "24 Easthill Dr, Doylestown — photo 3"
+        },
+        {
+          "n": 35,
+          "name": "photo-04",
+          "alt": "24 Easthill Dr, Doylestown — photo 4"
+        },
+        {
+          "n": 46,
+          "name": "photo-05",
+          "alt": "24 Easthill Dr, Doylestown — photo 5"
+        },
+        {
+          "n": 57,
+          "name": "photo-06",
+          "alt": "24 Easthill Dr, Doylestown — photo 6"
+        },
+        {
+          "n": 69,
+          "name": "photo-07",
+          "alt": "24 Easthill Dr, Doylestown — photo 7"
+        },
+        {
+          "n": 80,
+          "name": "photo-08",
+          "alt": "24 Easthill Dr, Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "2707-river-rd-new-hope",
+  "b2Prefix": "Galleries/projects/2707-river-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 989579
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 12,
+          "name": "photo-04"
+        },
+        {
+          "n": 16,
+          "name": "photo-05"
+        },
+        {
+          "n": 20,
+          "name": "photo-06"
+        },
+        {
+          "n": 23,
+          "name": "photo-07"
+        },
+        {
+          "n": 27,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s764083",
+      "label": "October 2022",
+      "date": "2022-10-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 764083
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 15,
+          "name": "photo-02"
+        },
+        {
+          "n": 29,
+          "name": "photo-03"
+        },
+        {
+          "n": 43,
+          "name": "photo-04"
+        },
+        {
+          "n": 56,
+          "name": "photo-05"
+        },
+        {
+          "n": 70,
+          "name": "photo-06"
+        },
+        {
+          "n": 84,
+          "name": "photo-07"
+        },
+        {
+          "n": 98,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

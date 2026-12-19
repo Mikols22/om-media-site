@@ -1,0 +1,49 @@
+{
+  "slug": "245-ripka-st-philadelphia",
+  "b2Prefix": "Galleries/projects/245-ripka-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2022",
+      "date": "2022-05-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 554918
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 13,
+          "name": "photo-04"
+        },
+        {
+          "n": 16,
+          "name": "photo-05"
+        },
+        {
+          "n": 20,
+          "name": "photo-06"
+        },
+        {
+          "n": 24,
+          "name": "photo-07"
+        },
+        {
+          "n": 28,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

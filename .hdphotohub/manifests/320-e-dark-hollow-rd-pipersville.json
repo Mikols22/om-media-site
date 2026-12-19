@@ -1,0 +1,49 @@
+{
+  "slug": "320-e-dark-hollow-rd-pipersville",
+  "b2Prefix": "Galleries/projects/320-e-dark-hollow-rd-pipersville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2021",
+      "date": "2021-10-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 405190
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 15,
+          "name": "photo-02"
+        },
+        {
+          "n": 28,
+          "name": "photo-03"
+        },
+        {
+          "n": 42,
+          "name": "photo-04"
+        },
+        {
+          "n": 56,
+          "name": "photo-05"
+        },
+        {
+          "n": 70,
+          "name": "photo-06"
+        },
+        {
+          "n": 83,
+          "name": "photo-07"
+        },
+        {
+          "n": 97,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

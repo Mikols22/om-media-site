@@ -1,0 +1,135 @@
+{
+  "slug": "246-n-3rd-st-philadelphia",
+  "b2Prefix": "Galleries/projects/246-n-3rd-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2022",
+      "date": "2022-05-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 581720
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 12,
+          "name": "photo-03"
+        },
+        {
+          "n": 17,
+          "name": "photo-04"
+        },
+        {
+          "n": 22,
+          "name": "photo-05"
+        },
+        {
+          "n": 27,
+          "name": "photo-06"
+        },
+        {
+          "n": 33,
+          "name": "photo-07"
+        },
+        {
+          "n": 38,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s415884",
+      "label": "November 2021",
+      "date": "2021-11-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 415884
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 13,
+          "name": "photo-04"
+        },
+        {
+          "n": 17,
+          "name": "photo-05"
+        },
+        {
+          "n": 21,
+          "name": "photo-06"
+        },
+        {
+          "n": 25,
+          "name": "photo-07"
+        },
+        {
+          "n": 29,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s402398",
+      "label": "October 2021",
+      "date": "2021-10-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 402398
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 15,
+          "name": "photo-04"
+        },
+        {
+          "n": 20,
+          "name": "photo-05"
+        },
+        {
+          "n": 25,
+          "name": "photo-06"
+        },
+        {
+          "n": 29,
+          "name": "photo-07"
+        },
+        {
+          "n": 34,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

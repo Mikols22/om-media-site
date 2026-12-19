@@ -1,0 +1,49 @@
+{
+  "slug": "30-w-bells-mill-rd-philadelphia",
+  "b2Prefix": "Galleries/projects/30-w-bells-mill-rd-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2021",
+      "date": "2021-10-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 396992
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 16,
+          "name": "photo-02"
+        },
+        {
+          "n": 31,
+          "name": "photo-03"
+        },
+        {
+          "n": 46,
+          "name": "photo-04"
+        },
+        {
+          "n": 62,
+          "name": "photo-05"
+        },
+        {
+          "n": 77,
+          "name": "photo-06"
+        },
+        {
+          "n": 92,
+          "name": "photo-07"
+        },
+        {
+          "n": 107,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

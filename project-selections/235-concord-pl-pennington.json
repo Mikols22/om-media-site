@@ -1,0 +1,75 @@
+{
+  "slug": "235-concord-pl-pennington",
+  "title": "235 Concord Pl, Pennington",
+  "type": "Real Estate",
+  "address": "235 Concord Pl, Pennington, NJ",
+  "locality": "Pennington, NJ",
+  "client": {
+    "name": "Tara DiBianca-Coldwell Banker Hearthside",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "235 Concord Pl in Pennington — listing photography for Tara DiBianca-Coldwell Banker Hearthside, September 2024.",
+  "intro": [
+    "Photographed for Tara DiBianca-Coldwell Banker Hearthside's listing in September 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2024",
+      "date": "2024-09-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1753957
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "235 Concord Pl, Pennington — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "235 Concord Pl, Pennington — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "235 Concord Pl, Pennington — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "235 Concord Pl, Pennington — photo 4"
+        },
+        {
+          "n": 13,
+          "name": "photo-05",
+          "alt": "235 Concord Pl, Pennington — photo 5"
+        },
+        {
+          "n": 16,
+          "name": "photo-06",
+          "alt": "235 Concord Pl, Pennington — photo 6"
+        },
+        {
+          "n": 19,
+          "name": "photo-07",
+          "alt": "235 Concord Pl, Pennington — photo 7"
+        },
+        {
+          "n": 22,
+          "name": "photo-08",
+          "alt": "235 Concord Pl, Pennington — photo 8"
+        }
+      ]
+    }
+  ]
+}

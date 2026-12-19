@@ -1,0 +1,75 @@
+{
+  "slug": "301-frogtown-rd-kintnersville",
+  "title": "301 Frogtown Rd, Kintnersville",
+  "type": "Real Estate",
+  "address": "301 Frogtown Rd, Kintnersville, PA",
+  "locality": "Kintnersville, PA",
+  "client": {
+    "name": "Petrina Unger",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "301 Frogtown Rd in Kintnersville — listing photography for Petrina Unger, June 2021.",
+  "intro": [
+    "Photographed for Petrina Unger's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2021",
+      "date": "2021-06-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 305261
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "301 Frogtown Rd, Kintnersville — photo 1"
+        },
+        {
+          "n": 10,
+          "name": "photo-02",
+          "alt": "301 Frogtown Rd, Kintnersville — photo 2"
+        },
+        {
+          "n": 19,
+          "name": "photo-03",
+          "alt": "301 Frogtown Rd, Kintnersville — photo 3"
+        },
+        {
+          "n": 28,
+          "name": "photo-04",
+          "alt": "301 Frogtown Rd, Kintnersville — photo 4"
+        },
+        {
+          "n": 38,
+          "name": "photo-05",
+          "alt": "301 Frogtown Rd, Kintnersville — photo 5"
+        },
+        {
+          "n": 47,
+          "name": "photo-06",
+          "alt": "301 Frogtown Rd, Kintnersville — photo 6"
+        },
+        {
+          "n": 56,
+          "name": "photo-07",
+          "alt": "301 Frogtown Rd, Kintnersville — photo 7"
+        },
+        {
+          "n": 65,
+          "name": "photo-08",
+          "alt": "301 Frogtown Rd, Kintnersville — photo 8"
+        }
+      ]
+    }
+  ]
+}

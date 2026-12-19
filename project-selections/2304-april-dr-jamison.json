@@ -1,0 +1,75 @@
+{
+  "slug": "2304-april-dr-jamison",
+  "title": "2304 April Dr, Jamison",
+  "type": "Real Estate",
+  "address": "2304 April Dr, Jamison, PA",
+  "locality": "Jamison, PA",
+  "client": {
+    "name": "Lisa Povlow",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "2304 April Dr in Jamison — listing photography for Lisa Povlow, May 2022.",
+  "intro": [
+    "Photographed for Lisa Povlow's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2022",
+      "date": "2022-05-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 565141
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "2304 April Dr, Jamison — photo 1"
+        },
+        {
+          "n": 10,
+          "name": "photo-02",
+          "alt": "2304 April Dr, Jamison — photo 2"
+        },
+        {
+          "n": 19,
+          "name": "photo-03",
+          "alt": "2304 April Dr, Jamison — photo 3"
+        },
+        {
+          "n": 28,
+          "name": "photo-04",
+          "alt": "2304 April Dr, Jamison — photo 4"
+        },
+        {
+          "n": 38,
+          "name": "photo-05",
+          "alt": "2304 April Dr, Jamison — photo 5"
+        },
+        {
+          "n": 47,
+          "name": "photo-06",
+          "alt": "2304 April Dr, Jamison — photo 6"
+        },
+        {
+          "n": 56,
+          "name": "photo-07",
+          "alt": "2304 April Dr, Jamison — photo 7"
+        },
+        {
+          "n": 65,
+          "name": "photo-08",
+          "alt": "2304 April Dr, Jamison — photo 8"
+        }
+      ]
+    }
+  ]
+}

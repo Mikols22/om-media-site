@@ -1,0 +1,75 @@
+{
+  "slug": "270-rocksville-rd-holland",
+  "title": "270 Rocksville Rd, Holland",
+  "type": "Real Estate",
+  "address": "270 Rocksville Rd, Holland, PA",
+  "locality": "Holland, PA",
+  "client": {
+    "name": "Lisa Povlow",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "270 Rocksville Rd in Holland — listing photography for Lisa Povlow, July 2025.",
+  "intro": [
+    "Photographed for Lisa Povlow's listing in July 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2025",
+      "date": "2025-07-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2350304
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "270 Rocksville Rd, Holland — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "270 Rocksville Rd, Holland — photo 2"
+        },
+        {
+          "n": 11,
+          "name": "photo-03",
+          "alt": "270 Rocksville Rd, Holland — photo 3"
+        },
+        {
+          "n": 16,
+          "name": "photo-04",
+          "alt": "270 Rocksville Rd, Holland — photo 4"
+        },
+        {
+          "n": 22,
+          "name": "photo-05",
+          "alt": "270 Rocksville Rd, Holland — photo 5"
+        },
+        {
+          "n": 27,
+          "name": "photo-06",
+          "alt": "270 Rocksville Rd, Holland — photo 6"
+        },
+        {
+          "n": 32,
+          "name": "photo-07",
+          "alt": "270 Rocksville Rd, Holland — photo 7"
+        },
+        {
+          "n": 37,
+          "name": "photo-08",
+          "alt": "270 Rocksville Rd, Holland — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "31-orange-ave-ambler",
+  "b2Prefix": "Galleries/projects/31-orange-ave-ambler",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2021",
+      "date": "2021-11-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 409751
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 14,
+          "name": "photo-04"
+        },
+        {
+          "n": 19,
+          "name": "photo-05"
+        },
+        {
+          "n": 23,
+          "name": "photo-06"
+        },
+        {
+          "n": 28,
+          "name": "photo-07"
+        },
+        {
+          "n": 32,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}
