@@ -1,0 +1,53 @@
+{
+  "slug": "brokerage-awards-dinner-capital-grille",
+  "b2Prefix": "Galleries/projects/brokerage-awards-dinner-capital-grille",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-04-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2026296
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "restaurant"
+        },
+        {
+          "n": 2,
+          "name": "place-setting"
+        },
+        {
+          "n": 4,
+          "name": "tables"
+        },
+        {
+          "n": 13,
+          "name": "dessert"
+        },
+        {
+          "n": 14,
+          "name": "reception"
+        },
+        {
+          "n": 18,
+          "name": "award"
+        },
+        {
+          "n": 44,
+          "name": "dinner"
+        },
+        {
+          "n": 54,
+          "name": "room"
+        },
+        {
+          "n": 60,
+          "name": "speech"
+        }
+      ]
+    }
+  ]
+}

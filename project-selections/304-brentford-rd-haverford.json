@@ -1,0 +1,85 @@
+{
+  "slug": "304-brentford-rd-haverford",
+  "title": "304 Brentford Rd, Haverford",
+  "type": "Real Estate",
+  "address": "304 Brentford Rd, Haverford, PA",
+  "locality": "Haverford, PA",
+  "client": {
+    "name": "Fern Vernick",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone Tudor in Haverford, fully renovated inside — a marble-island kitchen, bright art-filled rooms, and a terrace in the garden.",
+  "intro": [
+    "The outside is classic Main Line Tudor, photographed at dusk with every window lit. The inside has been completely redone in white with herringbone oak, a kitchen in book-matched marble, and the owner's bold art on every wall."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2172786
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The stone Tudor at dusk"
+        },
+        {
+          "n": 4,
+          "name": "front",
+          "alt": "The stone front"
+        },
+        {
+          "n": 10,
+          "name": "door",
+          "alt": "The arched front door"
+        },
+        {
+          "n": 21,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 28,
+          "name": "kitchen",
+          "alt": "The kitchen and its marble island"
+        },
+        {
+          "n": 42,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 38,
+          "name": "study",
+          "alt": "The study"
+        },
+        {
+          "n": 33,
+          "name": "stair",
+          "alt": "The stair from above"
+        },
+        {
+          "n": 50,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 58,
+          "name": "terrace",
+          "alt": "The garden terrace"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "2100-hamilton-st-philadelphia",
+  "b2Prefix": "Galleries/projects/2100-hamilton-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-03-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2030876
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "skyline"
+        },
+        {
+          "n": 3,
+          "name": "building"
+        },
+        {
+          "n": 6,
+          "name": "view"
+        },
+        {
+          "n": 8,
+          "name": "lobby"
+        },
+        {
+          "n": 18,
+          "name": "pool"
+        },
+        {
+          "n": 24,
+          "name": "living-room"
+        },
+        {
+          "n": 26,
+          "name": "open-plan"
+        },
+        {
+          "n": 31,
+          "name": "terrace"
+        },
+        {
+          "n": 35,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 47,
+          "name": "roof-garden"
+        }
+      ]
+    }
+  ]
+}

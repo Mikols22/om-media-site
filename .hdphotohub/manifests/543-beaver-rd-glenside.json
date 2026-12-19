@@ -1,0 +1,53 @@
+{
+  "slug": "543-beaver-rd-glenside",
+  "b2Prefix": "Galleries/projects/543-beaver-rd-glenside",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2193050
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "living-room"
+        },
+        {
+          "n": 7,
+          "name": "dining"
+        },
+        {
+          "n": 9,
+          "name": "kitchen"
+        },
+        {
+          "n": 14,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 18,
+          "name": "lower-level"
+        },
+        {
+          "n": 26,
+          "name": "bedroom"
+        },
+        {
+          "n": 33,
+          "name": "patio"
+        },
+        {
+          "n": 37,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

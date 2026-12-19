@@ -1,0 +1,57 @@
+{
+  "slug": "6450-old-carversville-rd-lumberville",
+  "b2Prefix": "Galleries/projects/6450-old-carversville-rd-lumberville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2186464
+      },
+      "select": [
+        {
+          "n": 6,
+          "name": "stair"
+        },
+        {
+          "n": 9,
+          "name": "living-room"
+        },
+        {
+          "n": 11,
+          "name": "dining"
+        },
+        {
+          "n": 17,
+          "name": "library"
+        },
+        {
+          "n": 19,
+          "name": "great-room"
+        },
+        {
+          "n": 22,
+          "name": "kitchen"
+        },
+        {
+          "n": 24,
+          "name": "breakfast"
+        },
+        {
+          "n": 27,
+          "name": "den"
+        },
+        {
+          "n": 40,
+          "name": "landing"
+        },
+        {
+          "n": 50,
+          "name": "primary-bath"
+        }
+      ]
+    }
+  ]
+}

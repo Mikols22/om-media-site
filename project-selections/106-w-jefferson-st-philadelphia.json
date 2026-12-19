@@ -1,0 +1,86 @@
+{
+  "slug": "106-w-jefferson-st-philadelphia",
+  "title": "106 W Jefferson St, Philadelphia",
+  "type": "Real Estate",
+  "address": "106 W Jefferson St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A converted brick house in Philadelphia with an open kitchen, a garage, and a roof deck with a pergola and skyline views.",
+  "intro": [
+    "The roof deck and the skyline view are what this house sells, so the aerials and the pergola frames lead. Inside, the main floor is open with a white kitchen and red pendants, and the bedrooms are bright and new."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-04-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2161540
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "aerial",
+          "alt": "The house and roof deck from the air"
+        },
+        {
+          "n": 9,
+          "name": "roof-deck",
+          "alt": "The roof deck and its pergola"
+        },
+        {
+          "n": 7,
+          "name": "skyline",
+          "alt": "The skyline from above the house"
+        },
+        {
+          "n": 11,
+          "name": "entrance",
+          "alt": "The entrance and its teal door"
+        },
+        {
+          "n": 21,
+          "name": "kitchen",
+          "alt": "The open kitchen"
+        },
+        {
+          "n": 24,
+          "name": "living-room",
+          "alt": "The living area"
+        },
+        {
+          "n": 34,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        },
+        {
+          "n": 36,
+          "name": "rooftop",
+          "alt": "The rooftop pergola"
+        },
+        {
+          "n": 42,
+          "name": "front",
+          "alt": "The brick front"
+        },
+        {
+          "n": 47,
+          "name": "neighbourhood",
+          "alt": "The neighbourhood from above"
+        }
+      ]
+    }
+  ]
+}

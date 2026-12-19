@@ -1,0 +1,85 @@
+{
+  "slug": "2100-hamilton-st-philadelphia",
+  "title": "2100 Hamilton St, Philadelphia",
+  "type": "Real Estate",
+  "address": "2100 Hamilton St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A condo in a new building on the Benjamin Franklin Parkway — an indoor pool, a roof garden, and a private terrace looking at the skyline.",
+  "intro": [
+    "A city listing where the building is half the story: an indoor pool, a gym, a landscaped roof garden and a lobby like a hotel. The unit itself has floor-to-ceiling glass and a private terrace facing the skyline, which is what the opening aerials set up."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-03-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2030876
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "skyline",
+          "alt": "The Philadelphia skyline at dusk"
+        },
+        {
+          "n": 3,
+          "name": "building",
+          "alt": "The building from the air"
+        },
+        {
+          "n": 6,
+          "name": "view",
+          "alt": "The view to the skyline from the terrace"
+        },
+        {
+          "n": 8,
+          "name": "lobby",
+          "alt": "The lobby"
+        },
+        {
+          "n": 18,
+          "name": "pool",
+          "alt": "The indoor pool"
+        },
+        {
+          "n": 24,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 26,
+          "name": "open-plan",
+          "alt": "The open living and dining area"
+        },
+        {
+          "n": 31,
+          "name": "terrace",
+          "alt": "The private terrace"
+        },
+        {
+          "n": 35,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 47,
+          "name": "roof-garden",
+          "alt": "The roof garden"
+        }
+      ]
+    }
+  ]
+}

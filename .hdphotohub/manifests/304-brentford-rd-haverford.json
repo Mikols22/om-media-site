@@ -1,0 +1,57 @@
+{
+  "slug": "304-brentford-rd-haverford",
+  "b2Prefix": "Galleries/projects/304-brentford-rd-haverford",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2172786
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 4,
+          "name": "front"
+        },
+        {
+          "n": 10,
+          "name": "door"
+        },
+        {
+          "n": 21,
+          "name": "living-room"
+        },
+        {
+          "n": 28,
+          "name": "kitchen"
+        },
+        {
+          "n": 42,
+          "name": "dining"
+        },
+        {
+          "n": 38,
+          "name": "study"
+        },
+        {
+          "n": 33,
+          "name": "stair"
+        },
+        {
+          "n": 50,
+          "name": "family-room"
+        },
+        {
+          "n": 58,
+          "name": "terrace"
+        }
+      ]
+    }
+  ]
+}

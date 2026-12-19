@@ -1,0 +1,85 @@
+{
+  "slug": "5694-s-deer-run-rd-doylestown",
+  "title": "5694 S Deer Run Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "5694 S Deer Run Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A house in Doylestown with a timber-ceilinged sunroom, a pool, and a garden with a fish pond and paths through the trees.",
+  "intro": [
+    "The owners are gardeners, and the property shows it: a pool deck surrounded by planting, a fish pond, arbours and paths through the woods. Inside, a sunroom under a timber ceiling looks over it all, and the rooms are full of colour and collections."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-03-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2080091
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 3,
+          "name": "living-room",
+          "alt": "The living room and grand piano"
+        },
+        {
+          "n": 6,
+          "name": "breakfast",
+          "alt": "The breakfast room in green"
+        },
+        {
+          "n": 9,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 13,
+          "name": "family-room",
+          "alt": "The family room and brick fireplace"
+        },
+        {
+          "n": 14,
+          "name": "sunroom",
+          "alt": "The sunroom under a timber ceiling"
+        },
+        {
+          "n": 23,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 39,
+          "name": "pool",
+          "alt": "The pool"
+        },
+        {
+          "n": 36,
+          "name": "garden",
+          "alt": "The garden and fish pond"
+        },
+        {
+          "n": 46,
+          "name": "house",
+          "alt": "The house among its gardens"
+        }
+      ]
+    }
+  ]
+}

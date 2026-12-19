@@ -1,0 +1,53 @@
+{
+  "slug": "1716-cambridge-st-unit-3-philadelphia",
+  "b2Prefix": "Galleries/projects/1716-cambridge-st-unit-3-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2196230
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "building"
+        },
+        {
+          "n": 4,
+          "name": "entrance"
+        },
+        {
+          "n": 7,
+          "name": "open-plan"
+        },
+        {
+          "n": 11,
+          "name": "kitchen"
+        },
+        {
+          "n": 13,
+          "name": "dining"
+        },
+        {
+          "n": 15,
+          "name": "bedroom"
+        },
+        {
+          "n": 22,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 26,
+          "name": "shower"
+        },
+        {
+          "n": 27,
+          "name": "balcony"
+        }
+      ]
+    }
+  ]
+}

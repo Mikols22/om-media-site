@@ -1,0 +1,85 @@
+{
+  "slug": "207-laurel-ln-haverford",
+  "title": "207 Laurel Ln, Haverford",
+  "type": "Real Estate",
+  "address": "207 Laurel Ln, Haverford, PA",
+  "locality": "Haverford, PA",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone house in Haverford with a turret, a glass conservatory, formal gardens, a striped garden pavilion and a pool.",
+  "intro": [
+    "The gardens are a big part of this listing — a motor court ringed with clipped boxwood, a pool framed in hedges, and a striped canvas pavilion for dining outside. Inside, the rooms are soft and light, with a conservatory full of plants and a primary suite with its own fireplace."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2168043
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The stone house and its courtyard"
+        },
+        {
+          "n": 5,
+          "name": "entrance",
+          "alt": "The arched entrance under the ivy"
+        },
+        {
+          "n": 6,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 10,
+          "name": "conservatory",
+          "alt": "The conservatory"
+        },
+        {
+          "n": 12,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 23,
+          "name": "stair",
+          "alt": "The stair"
+        },
+        {
+          "n": 24,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 28,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 48,
+          "name": "pavilion",
+          "alt": "The garden pavilion"
+        },
+        {
+          "n": 52,
+          "name": "pool",
+          "alt": "The pool"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "539-berkley-pl-harleysville",
+  "title": "539 Berkley Pl, Harleysville",
+  "type": "Real Estate",
+  "address": "539 Berkley Pl, Harleysville, PA",
+  "locality": "Harleysville, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A newer end-unit townhouse in Harleysville with an open main floor, a white kitchen with an island, and a deck over the lawn.",
+  "intro": [
+    "A newer end unit with an open, bright main floor — living room, kitchen and dining all in one space — plus a deck and a big shared lawn behind."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2194728
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The townhouse and its garages"
+        },
+        {
+          "n": 6,
+          "name": "entrance",
+          "alt": "The front door"
+        },
+        {
+          "n": 10,
+          "name": "open-plan",
+          "alt": "The open main floor"
+        },
+        {
+          "n": 12,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 14,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 17,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 21,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 23,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        },
+        {
+          "n": 34,
+          "name": "deck",
+          "alt": "The deck over the lawn"
+        }
+      ]
+    }
+  ]
+}

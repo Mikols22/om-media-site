@@ -1,0 +1,57 @@
+{
+  "slug": "106-w-jefferson-st-philadelphia",
+  "b2Prefix": "Galleries/projects/106-w-jefferson-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-04-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2161540
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "aerial"
+        },
+        {
+          "n": 9,
+          "name": "roof-deck"
+        },
+        {
+          "n": 7,
+          "name": "skyline"
+        },
+        {
+          "n": 11,
+          "name": "entrance"
+        },
+        {
+          "n": 21,
+          "name": "kitchen"
+        },
+        {
+          "n": 24,
+          "name": "living-room"
+        },
+        {
+          "n": 34,
+          "name": "bedroom"
+        },
+        {
+          "n": 36,
+          "name": "rooftop"
+        },
+        {
+          "n": 42,
+          "name": "front"
+        },
+        {
+          "n": 47,
+          "name": "neighbourhood"
+        }
+      ]
+    }
+  ]
+}

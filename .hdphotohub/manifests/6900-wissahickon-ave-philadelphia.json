@@ -1,0 +1,57 @@
+{
+  "slug": "6900-wissahickon-ave-philadelphia",
+  "b2Prefix": "Galleries/projects/6900-wissahickon-ave-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-03-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2055992
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 9,
+          "name": "entrance"
+        },
+        {
+          "n": 12,
+          "name": "stair"
+        },
+        {
+          "n": 14,
+          "name": "sunroom"
+        },
+        {
+          "n": 19,
+          "name": "dining"
+        },
+        {
+          "n": 23,
+          "name": "living-room"
+        },
+        {
+          "n": 27,
+          "name": "bar"
+        },
+        {
+          "n": 35,
+          "name": "kitchen"
+        },
+        {
+          "n": 44,
+          "name": "landing"
+        },
+        {
+          "n": 48,
+          "name": "primary-bath"
+        }
+      ]
+    }
+  ]
+}

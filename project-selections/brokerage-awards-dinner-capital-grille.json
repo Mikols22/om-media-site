@@ -1,0 +1,80 @@
+{
+  "slug": "brokerage-awards-dinner-capital-grille",
+  "title": "An Awards Dinner — Coldwell Banker Hearthside",
+  "type": "Commercial",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Coldwell Banker Hearthside",
+    "role": "Client"
+  },
+  "industries": [
+    "events"
+  ],
+  "services": [
+    "Event photography",
+    "Food photography"
+  ],
+  "description": "An agent awards dinner for Coldwell Banker Hearthside at The Capital Grille — the tables, the speeches and the people.",
+  "intro": [
+    "Awards dinners are for the agents in the room, so the set is about them: the tables set with the brokerage's programmes, the award winners with their plaques, and the conversation across the red booths.",
+    "The restaurant is dark and warm, which is beautiful and hard to shoot. The frames are exposed for faces and lit to keep the red walls and the art around them."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-04-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2026296
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "restaurant",
+          "alt": "The Capital Grille"
+        },
+        {
+          "n": 2,
+          "name": "place-setting",
+          "alt": "A place setting and the evening's programme"
+        },
+        {
+          "n": 4,
+          "name": "tables",
+          "alt": "Tables set for dinner"
+        },
+        {
+          "n": 13,
+          "name": "dessert",
+          "alt": "Dessert"
+        },
+        {
+          "n": 14,
+          "name": "reception",
+          "alt": "The reception"
+        },
+        {
+          "n": 18,
+          "name": "award",
+          "alt": "An award winner with her plaque"
+        },
+        {
+          "n": 44,
+          "name": "dinner",
+          "alt": "Guests at dinner"
+        },
+        {
+          "n": 54,
+          "name": "room",
+          "alt": "The room during dinner"
+        },
+        {
+          "n": 60,
+          "name": "speech",
+          "alt": "A speech during dinner"
+        }
+      ]
+    }
+  ]
+}

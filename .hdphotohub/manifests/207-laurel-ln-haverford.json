@@ -1,0 +1,57 @@
+{
+  "slug": "207-laurel-ln-haverford",
+  "b2Prefix": "Galleries/projects/207-laurel-ln-haverford",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2168043
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "entrance"
+        },
+        {
+          "n": 6,
+          "name": "living-room"
+        },
+        {
+          "n": 10,
+          "name": "conservatory"
+        },
+        {
+          "n": 12,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 23,
+          "name": "stair"
+        },
+        {
+          "n": 24,
+          "name": "dining"
+        },
+        {
+          "n": 28,
+          "name": "kitchen"
+        },
+        {
+          "n": 48,
+          "name": "pavilion"
+        },
+        {
+          "n": 52,
+          "name": "pool"
+        }
+      ]
+    }
+  ]
+}

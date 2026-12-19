@@ -1,0 +1,53 @@
+{
+  "slug": "539-berkley-pl-harleysville",
+  "b2Prefix": "Galleries/projects/539-berkley-pl-harleysville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2194728
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 6,
+          "name": "entrance"
+        },
+        {
+          "n": 10,
+          "name": "open-plan"
+        },
+        {
+          "n": 12,
+          "name": "living-room"
+        },
+        {
+          "n": 14,
+          "name": "kitchen"
+        },
+        {
+          "n": 17,
+          "name": "dining"
+        },
+        {
+          "n": 21,
+          "name": "primary-bath"
+        },
+        {
+          "n": 23,
+          "name": "bedroom"
+        },
+        {
+          "n": 34,
+          "name": "deck"
+        }
+      ]
+    }
+  ]
+}

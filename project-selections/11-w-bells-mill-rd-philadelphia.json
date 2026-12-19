@@ -1,0 +1,85 @@
+{
+  "slug": "11-w-bells-mill-rd-philadelphia",
+  "title": "11 W Bells Mill Rd, Philadelphia",
+  "type": "Real Estate",
+  "address": "11 W Bells Mill Rd, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Melissa Klick",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone colonial in Chestnut Hill with a green library, a beamed kitchen, a screened porch and a pool in its garden.",
+  "intro": [
+    "A classic Chestnut Hill house photographed in spring with the gardens coming in. Inside, it is traditional and colourful: a library in deep green, a beamed kitchen, a stair that spirals up three floors. Outside, a screened porch, a courtyard terrace and a pool."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-04-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2009669
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The stone colonial in spring"
+        },
+        {
+          "n": 4,
+          "name": "foyer",
+          "alt": "The foyer"
+        },
+        {
+          "n": 6,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 10,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 12,
+          "name": "library",
+          "alt": "The library in green"
+        },
+        {
+          "n": 15,
+          "name": "kitchen",
+          "alt": "The kitchen under timber beams"
+        },
+        {
+          "n": 34,
+          "name": "stair",
+          "alt": "The stair from above"
+        },
+        {
+          "n": 36,
+          "name": "porch",
+          "alt": "The screened porch"
+        },
+        {
+          "n": 38,
+          "name": "pool",
+          "alt": "The pool"
+        },
+        {
+          "n": 44,
+          "name": "terrace",
+          "alt": "The courtyard terrace"
+        }
+      ]
+    }
+  ]
+}

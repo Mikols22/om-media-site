@@ -1,0 +1,57 @@
+{
+  "slug": "11-w-bells-mill-rd-philadelphia",
+  "b2Prefix": "Galleries/projects/11-w-bells-mill-rd-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-04-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2009669
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "foyer"
+        },
+        {
+          "n": 6,
+          "name": "living-room"
+        },
+        {
+          "n": 10,
+          "name": "dining"
+        },
+        {
+          "n": 12,
+          "name": "library"
+        },
+        {
+          "n": 15,
+          "name": "kitchen"
+        },
+        {
+          "n": 34,
+          "name": "stair"
+        },
+        {
+          "n": 36,
+          "name": "porch"
+        },
+        {
+          "n": 38,
+          "name": "pool"
+        },
+        {
+          "n": 44,
+          "name": "terrace"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "543-beaver-rd-glenside",
+  "title": "543 Beaver Rd, Glenside",
+  "type": "Real Estate",
+  "address": "543 Beaver Rd, Glenside, PA",
+  "locality": "Glenside, PA",
+  "client": {
+    "name": "Kim Whetzel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A cape cod in Glenside with an updated kitchen, a finished lower level, bedrooms under the eaves and a patio garden.",
+  "intro": [
+    "A well-loved cape on a leafy street, shown warm and lived-in: a living room around the fireplace, an updated white kitchen, bedrooms under the eaves, and a patio garden behind a fence."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2193050
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The cape cod and its front garden"
+        },
+        {
+          "n": 4,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 7,
+          "name": "dining",
+          "alt": "The dining nook"
+        },
+        {
+          "n": 9,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 14,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 18,
+          "name": "lower-level",
+          "alt": "The finished lower level"
+        },
+        {
+          "n": 26,
+          "name": "bedroom",
+          "alt": "A bedroom under the eaves"
+        },
+        {
+          "n": 33,
+          "name": "patio",
+          "alt": "The patio"
+        },
+        {
+          "n": 37,
+          "name": "rear",
+          "alt": "The back of the house"
+        }
+      ]
+    }
+  ]
+}

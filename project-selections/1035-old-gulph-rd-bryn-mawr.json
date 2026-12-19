@@ -1,0 +1,85 @@
+{
+  "slug": "1035-old-gulph-rd-bryn-mawr",
+  "title": "1035 Old Gulph Rd, Bryn Mawr",
+  "type": "Real Estate",
+  "address": "1035 Old Gulph Rd, Bryn Mawr, PA",
+  "locality": "Bryn Mawr, PA",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A renovated colonial in Bryn Mawr — a white kitchen with a terracotta floor, a vaulted family room with a stone fireplace, and a lower level in navy with a wine wall.",
+  "intro": [
+    "A house redone with confident decorating: white and blue throughout, a family room under timber beams around a stone fireplace, a big white kitchen on terracotta tile, and a lower level painted dark with a wine wall and a games area."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-04-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2100362
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "entrance",
+          "alt": "The entrance and its glazed door"
+        },
+        {
+          "n": 6,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 10,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 12,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 16,
+          "name": "kitchen-arch",
+          "alt": "The kitchen through an arched opening"
+        },
+        {
+          "n": 20,
+          "name": "family-room",
+          "alt": "The family room and stone fireplace"
+        },
+        {
+          "n": 27,
+          "name": "lower-level",
+          "alt": "The lower-level den in navy"
+        },
+        {
+          "n": 26,
+          "name": "wine-wall",
+          "alt": "The lower level and its wine wall"
+        },
+        {
+          "n": 43,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 46,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "3-valley-view-rd-philadelphia",
+  "b2Prefix": "Galleries/projects/3-valley-view-rd-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-03-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2009222
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "drive"
+        },
+        {
+          "n": 5,
+          "name": "door"
+        },
+        {
+          "n": 8,
+          "name": "foyer"
+        },
+        {
+          "n": 11,
+          "name": "living-room"
+        },
+        {
+          "n": 13,
+          "name": "study"
+        },
+        {
+          "n": 15,
+          "name": "kitchen"
+        },
+        {
+          "n": 22,
+          "name": "family-room"
+        },
+        {
+          "n": 28,
+          "name": "primary-bath"
+        },
+        {
+          "n": 38,
+          "name": "wine-cellar"
+        },
+        {
+          "n": 45,
+          "name": "terrace"
+        }
+      ]
+    }
+  ]
+}

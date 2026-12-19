@@ -1,0 +1,85 @@
+{
+  "slug": "6450-old-carversville-rd-lumberville",
+  "title": "6450 Old Carversville Rd, Lumberville",
+  "type": "Real Estate",
+  "address": "6450 Old Carversville Rd, Lumberville, PA",
+  "locality": "Lumberville, PA",
+  "client": {
+    "name": "Laurie Madaus",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A new house in Lumberville with a curving stair, a navy library, a great room under a gallery and a long white oak kitchen.",
+  "intro": [
+    "A new house finished with real confidence: a curving black-railed stair, a navy library with a bar, a great room with a gallery above, and a white oak kitchen with an island long enough to seat eight. The owners appear in the opening frames of the original set; this selection keeps to the house."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2186464
+      },
+      "images": [
+        {
+          "n": 6,
+          "name": "stair",
+          "alt": "The curving stair"
+        },
+        {
+          "n": 9,
+          "name": "living-room",
+          "alt": "The living room in pale blue"
+        },
+        {
+          "n": 11,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 17,
+          "name": "library",
+          "alt": "The library in navy"
+        },
+        {
+          "n": 19,
+          "name": "great-room",
+          "alt": "The great room under its gallery"
+        },
+        {
+          "n": 22,
+          "name": "kitchen",
+          "alt": "The kitchen and its long island"
+        },
+        {
+          "n": 24,
+          "name": "breakfast",
+          "alt": "The breakfast table"
+        },
+        {
+          "n": 27,
+          "name": "den",
+          "alt": "The den in navy"
+        },
+        {
+          "n": 40,
+          "name": "landing",
+          "alt": "The upstairs landing"
+        },
+        {
+          "n": 50,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        }
+      ]
+    }
+  ]
+}

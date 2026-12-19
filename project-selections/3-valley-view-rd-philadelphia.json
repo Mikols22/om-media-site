@@ -1,0 +1,85 @@
+{
+  "slug": "3-valley-view-rd-philadelphia",
+  "title": "3 Valley View Rd, Philadelphia",
+  "type": "Real Estate",
+  "address": "3 Valley View Rd, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Melissa Klick",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone and stucco house in Chestnut Hill — a coffered kitchen, a panelled study, a stone fireplace, a wine cellar and a terrace.",
+  "intro": [
+    "A newer house built with old materials — stone, stucco and an arched oak door — on a private, gated drive. Inside, a white kitchen under a coffered ceiling, a mahogany-panelled study, a family room with a stone fireplace and a lower level with a wine cellar."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-03-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2009222
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "drive",
+          "alt": "The house at the end of its drive"
+        },
+        {
+          "n": 5,
+          "name": "door",
+          "alt": "The arched oak front door"
+        },
+        {
+          "n": 8,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 11,
+          "name": "living-room",
+          "alt": "The living room and piano"
+        },
+        {
+          "n": 13,
+          "name": "study",
+          "alt": "The panelled study"
+        },
+        {
+          "n": 15,
+          "name": "kitchen",
+          "alt": "The kitchen under a coffered ceiling"
+        },
+        {
+          "n": 22,
+          "name": "family-room",
+          "alt": "The family room and stone fireplace"
+        },
+        {
+          "n": 28,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 38,
+          "name": "wine-cellar",
+          "alt": "The wine cellar"
+        },
+        {
+          "n": 45,
+          "name": "terrace",
+          "alt": "The terrace"
+        }
+      ]
+    }
+  ]
+}

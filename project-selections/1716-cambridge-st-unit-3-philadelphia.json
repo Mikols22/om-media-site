@@ -1,0 +1,80 @@
+{
+  "slug": "1716-cambridge-st-unit-3-philadelphia",
+  "title": "1716 Cambridge St Unit 3, Philadelphia",
+  "type": "Real Estate",
+  "address": "1716 Cambridge St Unit 3, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A new-construction condo in Philadelphia — an open kitchen and living area, two bedrooms, and a private balcony.",
+  "intro": [
+    "A bright, modern unit in a new building: an open plan with a white kitchen and island, two bedrooms with their own baths, and a balcony over the street."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2196230
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "building",
+          "alt": "The building on Cambridge Street"
+        },
+        {
+          "n": 4,
+          "name": "entrance",
+          "alt": "The entrance"
+        },
+        {
+          "n": 7,
+          "name": "open-plan",
+          "alt": "The open living and kitchen"
+        },
+        {
+          "n": 11,
+          "name": "kitchen",
+          "alt": "The kitchen island"
+        },
+        {
+          "n": 13,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 15,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        },
+        {
+          "n": 22,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 26,
+          "name": "shower",
+          "alt": "The primary shower"
+        },
+        {
+          "n": 27,
+          "name": "balcony",
+          "alt": "The balcony"
+        }
+      ]
+    }
+  ]
+}

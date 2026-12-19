@@ -1,0 +1,85 @@
+{
+  "slug": "864-grubbs-mill-rd-newtown-square",
+  "title": "864 Grubbs Mill Rd, Newtown Square",
+  "type": "Real Estate",
+  "address": "864 Grubbs Mill Rd, Newtown Square, PA",
+  "locality": "Newtown Square, PA",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A restored farmhouse in Newtown Square — whitewashed brick, a stone wing, a dark-wood kitchen and wide plank floors.",
+  "intro": [
+    "A historic farmhouse restored with a modern hand: whitewashed walls, a stone wing kept raw, wide pale floorboards, a kitchen in dark wood with a matte black island, and fireplaces in almost every room. The house sits in open fields, and the last frame looks out over them."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-03-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2015343
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The white farmhouse"
+        },
+        {
+          "n": 3,
+          "name": "house-and-wall",
+          "alt": "The house and its stone wall"
+        },
+        {
+          "n": 6,
+          "name": "stone-wing",
+          "alt": "The stone wing"
+        },
+        {
+          "n": 9,
+          "name": "mudroom",
+          "alt": "The mudroom against the stone wall"
+        },
+        {
+          "n": 12,
+          "name": "great-room",
+          "alt": "The great room and its fireplace"
+        },
+        {
+          "n": 14,
+          "name": "kitchen",
+          "alt": "The kitchen in dark wood"
+        },
+        {
+          "n": 13,
+          "name": "mural",
+          "alt": "The mural wall in the living room"
+        },
+        {
+          "n": 24,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 30,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 60,
+          "name": "view",
+          "alt": "The view over the fields"
+        }
+      ]
+    }
+  ]
+}

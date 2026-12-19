@@ -1,0 +1,57 @@
+{
+  "slug": "5694-s-deer-run-rd-doylestown",
+  "b2Prefix": "Galleries/projects/5694-s-deer-run-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-03-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2080091
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "foyer"
+        },
+        {
+          "n": 3,
+          "name": "living-room"
+        },
+        {
+          "n": 6,
+          "name": "breakfast"
+        },
+        {
+          "n": 9,
+          "name": "kitchen"
+        },
+        {
+          "n": 13,
+          "name": "family-room"
+        },
+        {
+          "n": 14,
+          "name": "sunroom"
+        },
+        {
+          "n": 23,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 39,
+          "name": "pool"
+        },
+        {
+          "n": 36,
+          "name": "garden"
+        },
+        {
+          "n": 46,
+          "name": "house"
+        }
+      ]
+    }
+  ]
+}

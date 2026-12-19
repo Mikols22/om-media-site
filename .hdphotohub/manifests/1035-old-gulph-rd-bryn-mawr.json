@@ -1,0 +1,57 @@
+{
+  "slug": "1035-old-gulph-rd-bryn-mawr",
+  "b2Prefix": "Galleries/projects/1035-old-gulph-rd-bryn-mawr",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-04-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2100362
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "entrance"
+        },
+        {
+          "n": 6,
+          "name": "living-room"
+        },
+        {
+          "n": 10,
+          "name": "dining"
+        },
+        {
+          "n": 12,
+          "name": "kitchen"
+        },
+        {
+          "n": 16,
+          "name": "kitchen-arch"
+        },
+        {
+          "n": 20,
+          "name": "family-room"
+        },
+        {
+          "n": 27,
+          "name": "lower-level"
+        },
+        {
+          "n": 26,
+          "name": "wine-wall"
+        },
+        {
+          "n": 43,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 46,
+          "name": "primary-bath"
+        }
+      ]
+    }
+  ]
+}

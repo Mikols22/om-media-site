@@ -1,0 +1,57 @@
+{
+  "slug": "864-grubbs-mill-rd-newtown-square",
+  "b2Prefix": "Galleries/projects/864-grubbs-mill-rd-newtown-square",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-03-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2015343
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 3,
+          "name": "house-and-wall"
+        },
+        {
+          "n": 6,
+          "name": "stone-wing"
+        },
+        {
+          "n": 9,
+          "name": "mudroom"
+        },
+        {
+          "n": 12,
+          "name": "great-room"
+        },
+        {
+          "n": 14,
+          "name": "kitchen"
+        },
+        {
+          "n": 13,
+          "name": "mural"
+        },
+        {
+          "n": 24,
+          "name": "living-room"
+        },
+        {
+          "n": 30,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 60,
+          "name": "view"
+        }
+      ]
+    }
+  ]
+}
