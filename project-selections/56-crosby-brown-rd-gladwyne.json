@@ -1,0 +1,85 @@
+{
+  "slug": "56-crosby-brown-rd-gladwyne",
+  "title": "56 Crosby Brown Rd, Gladwyne",
+  "type": "Real Estate",
+  "address": "56 Crosby Brown Rd, Gladwyne, PA",
+  "locality": "Gladwyne, PA",
+  "client": {
+    "name": "Franz Rabauer",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone Tudor estate in Gladwyne — a vaulted loggia, a great hall with a minstrel's gallery, a carved kitchen, and grounds lit at dusk.",
+  "intro": [
+    "A house on the scale of a small castle, photographed at dusk from the air and then room by room: a vaulted stone loggia, a great hall with a gallery, a dining room under beams with tapestries on the walls, a carved dark-wood kitchen. The interiors are full of collections and the photographs are lit to keep their warmth."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1177844
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The stone manor at dusk from the air"
+        },
+        {
+          "n": 3,
+          "name": "courtyard",
+          "alt": "The courtyard and lawn"
+        },
+        {
+          "n": 6,
+          "name": "front",
+          "alt": "The stone front"
+        },
+        {
+          "n": 9,
+          "name": "loggia",
+          "alt": "The loggia"
+        },
+        {
+          "n": 12,
+          "name": "stair",
+          "alt": "The stair hall"
+        },
+        {
+          "n": 19,
+          "name": "great-hall",
+          "alt": "The great hall"
+        },
+        {
+          "n": 26,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 35,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 44,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 57,
+          "name": "stair-from-above",
+          "alt": "The stair from above"
+        }
+      ]
+    }
+  ]
+}

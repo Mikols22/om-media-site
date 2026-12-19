@@ -1,0 +1,86 @@
+{
+  "slug": "214-s-sugan-rd-new-hope",
+  "title": "214 S Sugan Rd, New Hope",
+  "type": "Real Estate",
+  "address": "214 S Sugan Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Dana Lansing",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone and clapboard colonial in New Hope with a pool, a garden, a finished lower level with a bar and library, and a big kitchen.",
+  "intro": [
+    "A family house on a planted lot, shot in full autumn colour. Inside it is warm and lived-in — a two-storey foyer, a family room around a stone fireplace, a big cherry kitchen — and the lower level adds a bar and a library."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1178183
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The stone and clapboard colonial"
+        },
+        {
+          "n": 3,
+          "name": "aerial",
+          "alt": "The house and pool from above"
+        },
+        {
+          "n": 6,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 9,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 34,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 41,
+          "name": "living-room",
+          "alt": "The living room and stone fireplace"
+        },
+        {
+          "n": 46,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 54,
+          "name": "lower-level",
+          "alt": "The lower-level bar and library"
+        },
+        {
+          "n": 59,
+          "name": "garden",
+          "alt": "The garden"
+        },
+        {
+          "n": 60,
+          "name": "rear",
+          "alt": "The back of the house"
+        }
+      ]
+    }
+  ]
+}

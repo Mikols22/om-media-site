@@ -1,0 +1,75 @@
+{
+  "slug": "109-mercer-st-newtown",
+  "title": "109 Mercer St, Newtown",
+  "type": "Real Estate",
+  "address": "109 Mercer St, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Clinton Polchan",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A brick twin in Newtown borough with a front porch, an updated kitchen and a garden with a shed.",
+  "intro": [
+    "A historic brick twin on a borough street, updated inside with a white kitchen and bright rooms. The front porch and the fenced garden out back make it."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-04-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1394823
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The brick twin and its porch"
+        },
+        {
+          "n": 4,
+          "name": "porch",
+          "alt": "The front porch"
+        },
+        {
+          "n": 7,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 10,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 18,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        },
+        {
+          "n": 23,
+          "name": "bath",
+          "alt": "The bath"
+        },
+        {
+          "n": 28,
+          "name": "garden",
+          "alt": "The garden and shed"
+        }
+      ]
+    }
+  ]
+}

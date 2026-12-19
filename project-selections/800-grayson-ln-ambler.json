@@ -1,0 +1,86 @@
+{
+  "slug": "800-grayson-ln-ambler",
+  "title": "800 Grayson Ln, Ambler",
+  "type": "Real Estate",
+  "address": "800 Grayson Ln, Ambler, PA",
+  "locality": "Ambler, PA",
+  "client": {
+    "name": "Melissa Klick",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A new-construction house in an Ambler community — an open great room and kitchen, a deck, and a neighbourhood still being built.",
+  "intro": [
+    "A brand-new house photographed empty, so the finishes carry the listing: wide oak floors, a white kitchen with a dark island and a big hood, a great room with a fireplace, and a marble primary bath. The aerials show the community going up around it."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-12-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1222989
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "aerial",
+          "alt": "The new community from the air"
+        },
+        {
+          "n": 14,
+          "name": "entrance",
+          "alt": "The community entrance"
+        },
+        {
+          "n": 19,
+          "name": "deck",
+          "alt": "The deck"
+        },
+        {
+          "n": 21,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 24,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 29,
+          "name": "great-room",
+          "alt": "The great room and fireplace"
+        },
+        {
+          "n": 36,
+          "name": "kitchen",
+          "alt": "The kitchen and its island"
+        },
+        {
+          "n": 55,
+          "name": "range",
+          "alt": "The range and its hood"
+        },
+        {
+          "n": 52,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 13,
+          "name": "overhead",
+          "alt": "The streets from directly above"
+        }
+      ]
+    }
+  ]
+}

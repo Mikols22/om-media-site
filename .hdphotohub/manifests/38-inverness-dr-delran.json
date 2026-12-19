@@ -1,0 +1,49 @@
+{
+  "slug": "38-inverness-dr-delran",
+  "b2Prefix": "Galleries/projects/38-inverness-dr-delran",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-12-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1230729
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "living-room"
+        },
+        {
+          "n": 6,
+          "name": "dining"
+        },
+        {
+          "n": 8,
+          "name": "kitchen"
+        },
+        {
+          "n": 14,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 21,
+          "name": "lower-level"
+        },
+        {
+          "n": 26,
+          "name": "patio"
+        },
+        {
+          "n": 29,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "2905-ash-mill-rd-doylestown",
+  "b2Prefix": "Galleries/projects/2905-ash-mill-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-04-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1365305
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 3,
+          "name": "night"
+        },
+        {
+          "n": 9,
+          "name": "tower"
+        },
+        {
+          "n": 15,
+          "name": "pool"
+        },
+        {
+          "n": 18,
+          "name": "pool-wall"
+        },
+        {
+          "n": 29,
+          "name": "glass-wall"
+        },
+        {
+          "n": 41,
+          "name": "living-room"
+        },
+        {
+          "n": 45,
+          "name": "dining"
+        },
+        {
+          "n": 48,
+          "name": "study"
+        },
+        {
+          "n": 54,
+          "name": "kitchen"
+        }
+      ]
+    }
+  ]
+}

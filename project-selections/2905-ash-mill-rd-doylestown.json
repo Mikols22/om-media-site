@@ -1,0 +1,85 @@
+{
+  "slug": "2905-ash-mill-rd-doylestown",
+  "title": "2905 Ash Mill Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "2905 Ash Mill Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Laurie Dau",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A modernist house in the woods outside Doylestown — glass walls, a double-height living room, a lap pool and a red-doored entry.",
+  "intro": [
+    "A house that is pure architecture: white walls, glass grids and a red front door set among bare trees, photographed at dusk when the glass glows. Inside, the double-height living room looks straight into the woods; outside, a long lap pool runs between white walls."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-04-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1365305
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The modern house lit at dusk"
+        },
+        {
+          "n": 3,
+          "name": "night",
+          "alt": "The house from the deck at dusk"
+        },
+        {
+          "n": 9,
+          "name": "tower",
+          "alt": "The house in the woods"
+        },
+        {
+          "n": 15,
+          "name": "pool",
+          "alt": "The lap pool"
+        },
+        {
+          "n": 18,
+          "name": "pool-wall",
+          "alt": "The pool and its white walls"
+        },
+        {
+          "n": 29,
+          "name": "glass-wall",
+          "alt": "The glass wall of the living room"
+        },
+        {
+          "n": 41,
+          "name": "living-room",
+          "alt": "The double-height living room"
+        },
+        {
+          "n": 45,
+          "name": "dining",
+          "alt": "The dining room and stair"
+        },
+        {
+          "n": 48,
+          "name": "study",
+          "alt": "The study"
+        },
+        {
+          "n": 54,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        }
+      ]
+    }
+  ]
+}

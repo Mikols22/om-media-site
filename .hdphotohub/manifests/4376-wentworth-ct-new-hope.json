@@ -1,0 +1,57 @@
+{
+  "slug": "4376-wentworth-ct-new-hope",
+  "b2Prefix": "Galleries/projects/4376-wentworth-ct-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1187868
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "rear"
+        },
+        {
+          "n": 6,
+          "name": "patio"
+        },
+        {
+          "n": 8,
+          "name": "foyer"
+        },
+        {
+          "n": 11,
+          "name": "study"
+        },
+        {
+          "n": 14,
+          "name": "living-room"
+        },
+        {
+          "n": 19,
+          "name": "kitchen"
+        },
+        {
+          "n": 26,
+          "name": "family-room"
+        },
+        {
+          "n": 35,
+          "name": "lower-level"
+        },
+        {
+          "n": 45,
+          "name": "primary-bedroom"
+        }
+      ]
+    }
+  ]
+}

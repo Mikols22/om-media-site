@@ -1,0 +1,57 @@
+{
+  "slug": "3720-windy-bush-rd-new-hope",
+  "b2Prefix": "Galleries/projects/3720-windy-bush-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-04-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1397221
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "pool"
+        },
+        {
+          "n": 3,
+          "name": "great-room"
+        },
+        {
+          "n": 12,
+          "name": "foyer"
+        },
+        {
+          "n": 16,
+          "name": "dining"
+        },
+        {
+          "n": 20,
+          "name": "bar"
+        },
+        {
+          "n": 22,
+          "name": "kitchen"
+        },
+        {
+          "n": 25,
+          "name": "breakfast"
+        },
+        {
+          "n": 48,
+          "name": "patio"
+        },
+        {
+          "n": 50,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

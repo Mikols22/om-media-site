@@ -1,0 +1,86 @@
+{
+  "slug": "480-morris-rd-ambler",
+  "title": "480 Morris Rd, Ambler",
+  "type": "Real Estate",
+  "address": "480 Morris Rd, Ambler, PA",
+  "locality": "Ambler, PA",
+  "client": {
+    "name": "Melissa Klick",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone Italianate house in Ambler on landscaped grounds — a long veranda, ornate plasterwork, a big white kitchen and a pool.",
+  "intro": [
+    "A rare 19th-century Italianate house, restored and photographed in late spring. The veranda runs the length of the front; inside, the plasterwork, marble fireplaces and an oval stair that spirals up through the house are the details that make it."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-04-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1436573
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "aerial",
+          "alt": "The Italianate house and its grounds from the air"
+        },
+        {
+          "n": 6,
+          "name": "front",
+          "alt": "The stone front and its veranda"
+        },
+        {
+          "n": 10,
+          "name": "veranda",
+          "alt": "The veranda"
+        },
+        {
+          "n": 14,
+          "name": "foyer",
+          "alt": "The foyer"
+        },
+        {
+          "n": 17,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 21,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 32,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 42,
+          "name": "stair",
+          "alt": "The stair from above"
+        },
+        {
+          "n": 48,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 24,
+          "name": "pool",
+          "alt": "The pool from an upstairs window"
+        }
+      ]
+    }
+  ]
+}

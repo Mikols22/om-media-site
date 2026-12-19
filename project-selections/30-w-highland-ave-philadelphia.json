@@ -1,0 +1,86 @@
+{
+  "slug": "30-w-highland-ave-philadelphia",
+  "title": "30 W Highland Ave, Philadelphia",
+  "type": "Real Estate",
+  "address": "30 W Highland Ave, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Kim Whetzel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A new modern townhouse in Chestnut Hill — oak and black kitchen, walls of glass, a floating stair and a roof deck.",
+  "intro": [
+    "A new row of townhouses in brick, stone and black siding, with this one finished in oak and black inside: a kitchen in rift oak with a black stone backsplash, a living room around a fireplace, and a roof deck over the treetops."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-11-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1184316
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The modern townhouse"
+        },
+        {
+          "n": 4,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 6,
+          "name": "dining",
+          "alt": "The dining area by the windows"
+        },
+        {
+          "n": 12,
+          "name": "kitchen",
+          "alt": "The kitchen in oak and black"
+        },
+        {
+          "n": 17,
+          "name": "open-plan",
+          "alt": "The open main floor"
+        },
+        {
+          "n": 23,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 25,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 37,
+          "name": "stair",
+          "alt": "The stair from above"
+        },
+        {
+          "n": 39,
+          "name": "roof-deck",
+          "alt": "The roof deck"
+        },
+        {
+          "n": 50,
+          "name": "aerial",
+          "alt": "The row from the air"
+        }
+      ]
+    }
+  ]
+}

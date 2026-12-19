@@ -1,0 +1,85 @@
+{
+  "slug": "2113-race-st-philadelphia",
+  "title": "2113 Race St, Philadelphia",
+  "type": "Real Estate",
+  "address": "2113 Race St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Valerie Patterson",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A modern townhouse near Logan Square with a floating stair, a courtyard, an elevator and a roof deck facing the skyline.",
+  "intro": [
+    "A four-storey city house with the whole skyline at the top: the roof deck and its views open and close the set. In between, a living room with a linear fireplace, a sleek kitchen, a floating black stair, a private courtyard and a marble primary bath."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1188653
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "front",
+          "alt": "The modern townhouse"
+        },
+        {
+          "n": 12,
+          "name": "living-room",
+          "alt": "The living room and its fireplace"
+        },
+        {
+          "n": 16,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 18,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 22,
+          "name": "stair",
+          "alt": "The floating stair"
+        },
+        {
+          "n": 26,
+          "name": "courtyard",
+          "alt": "The courtyard"
+        },
+        {
+          "n": 41,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 46,
+          "name": "balcony",
+          "alt": "The balcony and the skyline"
+        },
+        {
+          "n": 53,
+          "name": "roof-deck",
+          "alt": "The roof deck"
+        },
+        {
+          "n": 56,
+          "name": "skyline",
+          "alt": "The skyline from above"
+        }
+      ]
+    }
+  ]
+}

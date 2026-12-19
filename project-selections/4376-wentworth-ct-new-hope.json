@@ -1,0 +1,85 @@
+{
+  "slug": "4376-wentworth-ct-new-hope",
+  "title": "4376 Wentworth Ct, New Hope",
+  "type": "Real Estate",
+  "address": "4376 Wentworth Ct, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Sarah Peters",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A brick-front colonial in New Hope with a curving stair, a stone-fireplace family room, a finished lower level and a patio with an outdoor kitchen.",
+  "intro": [
+    "A big family house styled bright and comfortable: a curving stair in a two-storey foyer, a white kitchen opening to a family room with a stone fireplace, a finished lower level, and a patio with an outdoor kitchen under the trees."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1187868
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The brick-front colonial"
+        },
+        {
+          "n": 5,
+          "name": "rear",
+          "alt": "The back of the house and patio"
+        },
+        {
+          "n": 6,
+          "name": "patio",
+          "alt": "The patio and outdoor kitchen"
+        },
+        {
+          "n": 8,
+          "name": "foyer",
+          "alt": "The foyer and curving stair"
+        },
+        {
+          "n": 11,
+          "name": "study",
+          "alt": "The study"
+        },
+        {
+          "n": 14,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 19,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 26,
+          "name": "family-room",
+          "alt": "The family room and stone fireplace"
+        },
+        {
+          "n": 35,
+          "name": "lower-level",
+          "alt": "The finished lower level"
+        },
+        {
+          "n": 45,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        }
+      ]
+    }
+  ]
+}

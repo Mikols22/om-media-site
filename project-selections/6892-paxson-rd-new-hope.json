@@ -1,0 +1,86 @@
+{
+  "slug": "6892-paxson-rd-new-hope",
+  "title": "6892 Paxson Rd, New Hope",
+  "type": "Real Estate",
+  "address": "6892 Paxson Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Paul Tackowiak",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A new timber-frame barn house in New Hope — a great room under trusses with a wall of glass, a studio, and woods all around.",
+  "intro": [
+    "A modern barn in red board and batten set into an autumn hillside. Inside, a great room under heavy timber trusses with a wall of glass onto the woods, a bright kitchen, a library wall and an artist's studio. The aerials show it alone in the trees."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1126064
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "house",
+          "alt": "The barn house among the autumn trees"
+        },
+        {
+          "n": 3,
+          "name": "barn",
+          "alt": "The long red barn"
+        },
+        {
+          "n": 7,
+          "name": "aerial",
+          "alt": "The house in the woods from directly above"
+        },
+        {
+          "n": 15,
+          "name": "great-room",
+          "alt": "The great room under timber trusses"
+        },
+        {
+          "n": 19,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 20,
+          "name": "library",
+          "alt": "The built-in library"
+        },
+        {
+          "n": 21,
+          "name": "bath",
+          "alt": "The bath"
+        },
+        {
+          "n": 26,
+          "name": "chandelier",
+          "alt": "The chandelier under the trusses"
+        },
+        {
+          "n": 28,
+          "name": "studio",
+          "alt": "The studio"
+        },
+        {
+          "n": 32,
+          "name": "rear",
+          "alt": "The barn from the lawn"
+        }
+      ]
+    }
+  ]
+}

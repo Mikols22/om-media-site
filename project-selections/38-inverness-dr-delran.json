@@ -1,0 +1,75 @@
+{
+  "slug": "38-inverness-dr-delran",
+  "title": "38 Inverness Dr, Delran",
+  "type": "Real Estate",
+  "address": "38 Inverness Dr, Delran, NJ",
+  "locality": "Delran, NJ",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A colonial in Delran with an updated kitchen, a fireplace, a finished lower level and a patio.",
+  "intro": [
+    "A family house with new floors, a white kitchen and a finished lower level, shown bright and lived-in."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-12-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1230729
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house in winter"
+        },
+        {
+          "n": 4,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 6,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 8,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 14,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 21,
+          "name": "lower-level",
+          "alt": "The finished lower level"
+        },
+        {
+          "n": 26,
+          "name": "patio",
+          "alt": "The patio"
+        },
+        {
+          "n": 29,
+          "name": "rear",
+          "alt": "The back of the house"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "1130-w-bristol-rd-warminster",
+  "title": "1130 W Bristol Rd, Warminster",
+  "type": "Real Estate",
+  "address": "1130 W Bristol Rd, Warminster, PA",
+  "locality": "Warminster, PA",
+  "client": {
+    "name": "Stacy Hilman",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A colonial in Warminster with a renovated kitchen, a freeform pool, an outdoor bar, and a converted barn, all on a big lot.",
+  "intro": [
+    "A family house sold on its back yard: a freeform pool, an outdoor bar with stools, string lights, and an old barn turned into a lounge. Shot by day and again at dusk when the lights come on."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-04-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1399683
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The colonial at dusk"
+        },
+        {
+          "n": 9,
+          "name": "kitchen",
+          "alt": "The kitchen and navy island"
+        },
+        {
+          "n": 11,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 12,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 19,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 29,
+          "name": "bar",
+          "alt": "The outdoor bar"
+        },
+        {
+          "n": 35,
+          "name": "pool",
+          "alt": "The pool and patio"
+        },
+        {
+          "n": 39,
+          "name": "barn",
+          "alt": "The converted barn"
+        },
+        {
+          "n": 46,
+          "name": "aerial",
+          "alt": "The property from the air"
+        },
+        {
+          "n": 55,
+          "name": "pool-dusk",
+          "alt": "The pool at dusk"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "214-s-sugan-rd-new-hope",
+  "b2Prefix": "Galleries/projects/214-s-sugan-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1178183
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 3,
+          "name": "aerial"
+        },
+        {
+          "n": 6,
+          "name": "foyer"
+        },
+        {
+          "n": 9,
+          "name": "family-room"
+        },
+        {
+          "n": 34,
+          "name": "dining"
+        },
+        {
+          "n": 41,
+          "name": "living-room"
+        },
+        {
+          "n": 46,
+          "name": "kitchen"
+        },
+        {
+          "n": 54,
+          "name": "lower-level"
+        },
+        {
+          "n": 59,
+          "name": "garden"
+        },
+        {
+          "n": 60,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

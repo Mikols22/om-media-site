@@ -1,0 +1,85 @@
+{
+  "slug": "3720-windy-bush-rd-new-hope",
+  "title": "3720 Windy Bush Rd, New Hope",
+  "type": "Real Estate",
+  "address": "3720 Windy Bush Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A New Hope house full of colour and art — painted rooms in every shade, a bar in lime and red, and a pool in a sculpture garden.",
+  "intro": [
+    "The owners are collectors and every room shows it, painted in bold colour and hung with art. The listing photographs it as it was lived in, because the colour is the character; outside, a pool and sculptures in the garden."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-04-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1397221
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house and its gardens"
+        },
+        {
+          "n": 5,
+          "name": "pool",
+          "alt": "The pool and sculpture garden"
+        },
+        {
+          "n": 3,
+          "name": "great-room",
+          "alt": "The great room"
+        },
+        {
+          "n": 12,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 16,
+          "name": "dining",
+          "alt": "The dining room in colour"
+        },
+        {
+          "n": 20,
+          "name": "bar",
+          "alt": "The bar in lime and red"
+        },
+        {
+          "n": 22,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 25,
+          "name": "breakfast",
+          "alt": "The breakfast room in turquoise"
+        },
+        {
+          "n": 48,
+          "name": "patio",
+          "alt": "The patio and awning"
+        },
+        {
+          "n": 50,
+          "name": "rear",
+          "alt": "The back of the house and pool"
+        }
+      ]
+    }
+  ]
+}

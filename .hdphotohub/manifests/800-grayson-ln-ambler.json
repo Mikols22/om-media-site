@@ -1,0 +1,57 @@
+{
+  "slug": "800-grayson-ln-ambler",
+  "b2Prefix": "Galleries/projects/800-grayson-ln-ambler",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-12-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1222989
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "aerial"
+        },
+        {
+          "n": 14,
+          "name": "entrance"
+        },
+        {
+          "n": 19,
+          "name": "deck"
+        },
+        {
+          "n": 21,
+          "name": "foyer"
+        },
+        {
+          "n": 24,
+          "name": "living-room"
+        },
+        {
+          "n": 29,
+          "name": "great-room"
+        },
+        {
+          "n": 36,
+          "name": "kitchen"
+        },
+        {
+          "n": 55,
+          "name": "range"
+        },
+        {
+          "n": 52,
+          "name": "primary-bath"
+        },
+        {
+          "n": 13,
+          "name": "overhead"
+        }
+      ]
+    }
+  ]
+}

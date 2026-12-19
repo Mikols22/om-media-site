@@ -1,0 +1,57 @@
+{
+  "slug": "56-crosby-brown-rd-gladwyne",
+  "b2Prefix": "Galleries/projects/56-crosby-brown-rd-gladwyne",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1177844
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 3,
+          "name": "courtyard"
+        },
+        {
+          "n": 6,
+          "name": "front"
+        },
+        {
+          "n": 9,
+          "name": "loggia"
+        },
+        {
+          "n": 12,
+          "name": "stair"
+        },
+        {
+          "n": 19,
+          "name": "great-hall"
+        },
+        {
+          "n": 26,
+          "name": "dining"
+        },
+        {
+          "n": 35,
+          "name": "family-room"
+        },
+        {
+          "n": 44,
+          "name": "kitchen"
+        },
+        {
+          "n": 57,
+          "name": "stair-from-above"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "12-watson-mill-ln-newtown",
+  "title": "12 Watson Mill Ln, Newtown",
+  "type": "Real Estate",
+  "address": "12 Watson Mill Ln, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Madeline Jones",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A brick townhouse in Newtown with a striking cobalt-blue kitchen, a living room with a fireplace, and a lower level with a wine wall.",
+  "intro": [
+    "The kitchen is the showstopper — high-gloss cobalt cabinets and stainless steel under open shelves — and the rest of the house is bright and modern, with a lower-level lounge and a wall of wine."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-02-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1314692
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The brick townhouse"
+        },
+        {
+          "n": 8,
+          "name": "town",
+          "alt": "The neighbourhood from the air"
+        },
+        {
+          "n": 9,
+          "name": "entrance",
+          "alt": "The entrance"
+        },
+        {
+          "n": 12,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 17,
+          "name": "kitchen",
+          "alt": "The kitchen in cobalt blue"
+        },
+        {
+          "n": 16,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 27,
+          "name": "lower-level",
+          "alt": "The lower-level lounge"
+        },
+        {
+          "n": 30,
+          "name": "wine",
+          "alt": "The wine wall"
+        },
+        {
+          "n": 33,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 23,
+          "name": "deck",
+          "alt": "The deck"
+        }
+      ]
+    }
+  ]
+}

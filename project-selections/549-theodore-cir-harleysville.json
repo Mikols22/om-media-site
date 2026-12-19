@@ -1,0 +1,81 @@
+{
+  "slug": "549-theodore-cir-harleysville",
+  "title": "549 Theodore Cir, Harleysville",
+  "type": "Real Estate",
+  "address": "549 Theodore Cir, Harleysville, PA",
+  "locality": "Harleysville, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone-front colonial in Harleysville with a resort back yard — a freeform pool and spa, a rock waterfall, a pergola and an outdoor kitchen.",
+  "intro": [
+    "This listing was built around the yard: a freeform pool with a spa and a rock waterfall, a pergola over the deck, an outdoor kitchen and a fenced lawn backing onto fields. The aerials show it all in its rural setting."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1172882
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The stone-front colonial"
+        },
+        {
+          "n": 4,
+          "name": "porch",
+          "alt": "The front porch"
+        },
+        {
+          "n": 5,
+          "name": "aerial",
+          "alt": "The house in the fields from the air"
+        },
+        {
+          "n": 10,
+          "name": "deck",
+          "alt": "The deck"
+        },
+        {
+          "n": 13,
+          "name": "pergola",
+          "alt": "The pergola and outdoor kitchen"
+        },
+        {
+          "n": 16,
+          "name": "pool",
+          "alt": "The pool and spa"
+        },
+        {
+          "n": 18,
+          "name": "waterfall",
+          "alt": "The rock waterfall into the pool"
+        },
+        {
+          "n": 22,
+          "name": "pool-aerial",
+          "alt": "The pool and yard from above"
+        },
+        {
+          "n": 24,
+          "name": "countryside",
+          "alt": "The countryside around the house"
+        }
+      ]
+    }
+  ]
+}

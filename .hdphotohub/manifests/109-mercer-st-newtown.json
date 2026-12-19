@@ -1,0 +1,49 @@
+{
+  "slug": "109-mercer-st-newtown",
+  "b2Prefix": "Galleries/projects/109-mercer-st-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-04-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1394823
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "porch"
+        },
+        {
+          "n": 7,
+          "name": "living-room"
+        },
+        {
+          "n": 10,
+          "name": "dining"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 18,
+          "name": "bedroom"
+        },
+        {
+          "n": 23,
+          "name": "bath"
+        },
+        {
+          "n": 28,
+          "name": "garden"
+        }
+      ]
+    }
+  ]
+}

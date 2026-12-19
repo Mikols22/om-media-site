@@ -1,0 +1,57 @@
+{
+  "slug": "480-morris-rd-ambler",
+  "b2Prefix": "Galleries/projects/480-morris-rd-ambler",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-04-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1436573
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "aerial"
+        },
+        {
+          "n": 6,
+          "name": "front"
+        },
+        {
+          "n": 10,
+          "name": "veranda"
+        },
+        {
+          "n": 14,
+          "name": "foyer"
+        },
+        {
+          "n": 17,
+          "name": "living-room"
+        },
+        {
+          "n": 21,
+          "name": "dining"
+        },
+        {
+          "n": 32,
+          "name": "kitchen"
+        },
+        {
+          "n": 42,
+          "name": "stair"
+        },
+        {
+          "n": 48,
+          "name": "primary-bath"
+        },
+        {
+          "n": 24,
+          "name": "pool"
+        }
+      ]
+    }
+  ]
+}

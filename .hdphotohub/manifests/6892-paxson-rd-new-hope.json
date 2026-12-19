@@ -1,0 +1,57 @@
+{
+  "slug": "6892-paxson-rd-new-hope",
+  "b2Prefix": "Galleries/projects/6892-paxson-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1126064
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "house"
+        },
+        {
+          "n": 3,
+          "name": "barn"
+        },
+        {
+          "n": 7,
+          "name": "aerial"
+        },
+        {
+          "n": 15,
+          "name": "great-room"
+        },
+        {
+          "n": 19,
+          "name": "kitchen"
+        },
+        {
+          "n": 20,
+          "name": "library"
+        },
+        {
+          "n": 21,
+          "name": "bath"
+        },
+        {
+          "n": 26,
+          "name": "chandelier"
+        },
+        {
+          "n": 28,
+          "name": "studio"
+        },
+        {
+          "n": 32,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

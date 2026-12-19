@@ -1,0 +1,57 @@
+{
+  "slug": "2113-race-st-philadelphia",
+  "b2Prefix": "Galleries/projects/2113-race-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1188653
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "front"
+        },
+        {
+          "n": 12,
+          "name": "living-room"
+        },
+        {
+          "n": 16,
+          "name": "dining"
+        },
+        {
+          "n": 18,
+          "name": "kitchen"
+        },
+        {
+          "n": 22,
+          "name": "stair"
+        },
+        {
+          "n": 26,
+          "name": "courtyard"
+        },
+        {
+          "n": 41,
+          "name": "primary-bath"
+        },
+        {
+          "n": 46,
+          "name": "balcony"
+        },
+        {
+          "n": 53,
+          "name": "roof-deck"
+        },
+        {
+          "n": 56,
+          "name": "skyline"
+        }
+      ]
+    }
+  ]
+}

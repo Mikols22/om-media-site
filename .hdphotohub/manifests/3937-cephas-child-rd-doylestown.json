@@ -1,0 +1,49 @@
+{
+  "slug": "3937-cephas-child-rd-doylestown",
+  "b2Prefix": "Galleries/projects/3937-cephas-child-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-03-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1341864
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "living-room"
+        },
+        {
+          "n": 7,
+          "name": "dining"
+        },
+        {
+          "n": 9,
+          "name": "kitchen"
+        },
+        {
+          "n": 11,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 22,
+          "name": "lower-level"
+        },
+        {
+          "n": 29,
+          "name": "pond"
+        },
+        {
+          "n": 33,
+          "name": "aerial"
+        }
+      ]
+    }
+  ]
+}

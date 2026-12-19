@@ -1,0 +1,76 @@
+{
+  "slug": "3937-cephas-child-rd-doylestown",
+  "title": "3937 Cephas Child Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "3937 Cephas Child Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Neal Cohen",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A townhouse in a Doylestown community with a big kitchen, a finished lower level and a view over the pond.",
+  "intro": [
+    "A roomy townhouse in a walkable community: a big kitchen, a formal dining room, a finished lower level, and a view across the pond from the back, which the aerials show off."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-03-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1341864
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The townhouse row"
+        },
+        {
+          "n": 5,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 7,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 9,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 11,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 22,
+          "name": "lower-level",
+          "alt": "The finished lower level"
+        },
+        {
+          "n": 29,
+          "name": "pond",
+          "alt": "The view across the pond"
+        },
+        {
+          "n": 33,
+          "name": "aerial",
+          "alt": "The neighbourhood from the air"
+        }
+      ]
+    }
+  ]
+}

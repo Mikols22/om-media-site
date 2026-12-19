@@ -1,0 +1,57 @@
+{
+  "slug": "1130-w-bristol-rd-warminster",
+  "b2Prefix": "Galleries/projects/1130-w-bristol-rd-warminster",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-04-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1399683
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 9,
+          "name": "kitchen"
+        },
+        {
+          "n": 11,
+          "name": "living-room"
+        },
+        {
+          "n": 12,
+          "name": "dining"
+        },
+        {
+          "n": 19,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 29,
+          "name": "bar"
+        },
+        {
+          "n": 35,
+          "name": "pool"
+        },
+        {
+          "n": 39,
+          "name": "barn"
+        },
+        {
+          "n": 46,
+          "name": "aerial"
+        },
+        {
+          "n": 55,
+          "name": "pool-dusk"
+        }
+      ]
+    }
+  ]
+}

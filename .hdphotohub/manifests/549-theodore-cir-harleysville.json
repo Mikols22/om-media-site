@@ -1,0 +1,53 @@
+{
+  "slug": "549-theodore-cir-harleysville",
+  "b2Prefix": "Galleries/projects/549-theodore-cir-harleysville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1172882
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "porch"
+        },
+        {
+          "n": 5,
+          "name": "aerial"
+        },
+        {
+          "n": 10,
+          "name": "deck"
+        },
+        {
+          "n": 13,
+          "name": "pergola"
+        },
+        {
+          "n": 16,
+          "name": "pool"
+        },
+        {
+          "n": 18,
+          "name": "waterfall"
+        },
+        {
+          "n": 22,
+          "name": "pool-aerial"
+        },
+        {
+          "n": 24,
+          "name": "countryside"
+        }
+      ]
+    }
+  ]
+}

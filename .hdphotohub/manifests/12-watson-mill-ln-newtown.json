@@ -1,0 +1,57 @@
+{
+  "slug": "12-watson-mill-ln-newtown",
+  "b2Prefix": "Galleries/projects/12-watson-mill-ln-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-02-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1314692
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 8,
+          "name": "town"
+        },
+        {
+          "n": 9,
+          "name": "entrance"
+        },
+        {
+          "n": 12,
+          "name": "dining"
+        },
+        {
+          "n": 17,
+          "name": "kitchen"
+        },
+        {
+          "n": 16,
+          "name": "living-room"
+        },
+        {
+          "n": 27,
+          "name": "lower-level"
+        },
+        {
+          "n": 30,
+          "name": "wine"
+        },
+        {
+          "n": 33,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 23,
+          "name": "deck"
+        }
+      ]
+    }
+  ]
+}

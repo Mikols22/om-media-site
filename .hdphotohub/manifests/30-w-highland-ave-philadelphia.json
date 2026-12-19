@@ -1,0 +1,57 @@
+{
+  "slug": "30-w-highland-ave-philadelphia",
+  "b2Prefix": "Galleries/projects/30-w-highland-ave-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-11-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1184316
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "living-room"
+        },
+        {
+          "n": 6,
+          "name": "dining"
+        },
+        {
+          "n": 12,
+          "name": "kitchen"
+        },
+        {
+          "n": 17,
+          "name": "open-plan"
+        },
+        {
+          "n": 23,
+          "name": "family-room"
+        },
+        {
+          "n": 25,
+          "name": "primary-bath"
+        },
+        {
+          "n": 37,
+          "name": "stair"
+        },
+        {
+          "n": 39,
+          "name": "roof-deck"
+        },
+        {
+          "n": 50,
+          "name": "aerial"
+        }
+      ]
+    }
+  ]
+}
