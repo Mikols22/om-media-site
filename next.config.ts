@@ -28,6 +28,11 @@ const nextConfig: NextConfig = {
       { source: "/portfolio", destination: "/work", permanent: true },
       { source: "/portfolio/interiors", destination: "/portfolio/interior-design", permanent: true },
       { source: "/cart", destination: "/book", permanent: true },
+      // Two Avalon shoots were filed as listings under their street
+      // addresses; they were design/architecture work, so the address must not
+      // stay in the URL. Old links (and search results) follow these.
+      { source: "/work/4485-4th-ave-avalon", destination: "/work/courtyard-pool-house-avalon", permanent: true },
+      { source: "/work/126-76th-st-avalon", destination: "/work/dune-house-avalon", permanent: true },
     ];
   },
   images: {

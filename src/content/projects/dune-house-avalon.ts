@@ -1,24 +1,24 @@
 import { getAssetUrl } from "@/lib/assets";
 import type { Project, ProjectImage } from "@/content/projects/types";
 
-const PREFIX = "Galleries/projects/126-76th-st-avalon";
+const PREFIX = "Galleries/projects/dune-house-avalon";
 
 function image(shoot: string, file: string, alt: string): ProjectImage {
   return {
-    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/126-76th-st-avalon/${shoot}/${file}`),
+    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/dune-house-avalon/${shoot}/${file}`),
     alt,
     shootId: shoot,
   };
 }
 
-/** Generated from project-selections/126-76th-st-avalon.json — edit that, then re-run
+/** Generated from project-selections/dune-house-avalon.json — edit that, then re-run
  *  scripts/generate-project-pages.mjs. Source: CRM project cmnnbuwp5036o3mnpc9t9t7wn. */
 export const project: Project = {
-  slug: "126-76th-st-avalon",
-  title: "126 76th St, Avalon",
+  slug: "dune-house-avalon",
+  title: "A House on the Dunes — Avalon",
   description:
     "A beachfront house on the dunes at Avalon — shot at sunrise and sunset from the air, and from the rooms that all face the water.",
-  type: "Real Estate",
+  type: "Commercial",
 
   shoots: [
     {
@@ -28,16 +28,20 @@ export const project: Project = {
     },
   ],
 
-  address: "126 76th St, Avalon, NJ",
   locality: "Avalon, NJ",
 
-  industries: ["real-estate"],
+  industries: ["architecture", "interior-design"],
   services: ["Architectural photography", "Twilight photography", "Aerial photography"],
 
   credits: [
     {
-      name: "Dimitri Armenakis",
-      role: "Listing Agent",
+      name: "Susan Asher",
+      role: "Architect",
+      company: "Asher + Slaunwhite Architects",
+    },
+    {
+      name: "Outside Interiors",
+      role: "Interior Designer",
     },
   ],
 

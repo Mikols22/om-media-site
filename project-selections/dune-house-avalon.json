@@ -1,19 +1,26 @@
 {
-  "slug": "126-76th-st-avalon",
+  "slug": "dune-house-avalon",
   "crmProjectId": "cmnnbuwp5036o3mnpc9t9t7wn",
-  "title": "126 76th St, Avalon",
-  "address": "126 76th St, Avalon, NJ",
-  "type": "Real Estate",
+  "title": "A House on the Dunes — Avalon",
+  "type": "Commercial",
   "locality": "Avalon, NJ",
   "date": "2024-06-10",
   "shootId": "main",
   "shootLabel": "Shoot",
-  "client": {
-    "name": "Dimitri Armenakis",
-    "role": "Listing Agent"
-  },
+  "client": [
+    {
+      "name": "Susan Asher",
+      "role": "Architect",
+      "company": "Asher + Slaunwhite Architects"
+    },
+    {
+      "name": "Outside Interiors",
+      "role": "Interior Designer"
+    }
+  ],
   "industries": [
-    "real-estate"
+    "architecture",
+    "interior-design"
   ],
   "services": [
     "Architectural photography",

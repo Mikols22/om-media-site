@@ -1,19 +1,26 @@
 {
-  "slug": "4485-4th-ave-avalon",
+  "slug": "courtyard-pool-house-avalon",
   "crmProjectId": "cmnnbuy8m039f3mnpz2265c41",
-  "title": "4485 4th Ave, Avalon",
-  "address": "4485 4th Ave, Avalon, NJ",
-  "type": "Real Estate",
+  "title": "A Courtyard Pool House — Avalon",
+  "type": "Commercial",
   "locality": "Avalon, NJ",
   "date": "2024-05-28",
   "shootId": "main",
   "shootLabel": "Shoot",
-  "client": {
-    "name": "Dimitri Armenakis",
-    "role": "Listing Agent"
-  },
+  "client": [
+    {
+      "name": "Susan Asher",
+      "role": "Architect",
+      "company": "Asher + Slaunwhite Architects"
+    },
+    {
+      "name": "Outside Interiors",
+      "role": "Interior Designer"
+    }
+  ],
   "industries": [
-    "real-estate"
+    "architecture",
+    "interior-design"
   ],
   "services": [
     "Architectural photography",

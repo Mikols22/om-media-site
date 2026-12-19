@@ -1,24 +1,24 @@
 import { getAssetUrl } from "@/lib/assets";
 import type { Project, ProjectImage } from "@/content/projects/types";
 
-const PREFIX = "Galleries/projects/4485-4th-ave-avalon";
+const PREFIX = "Galleries/projects/courtyard-pool-house-avalon";
 
 function image(shoot: string, file: string, alt: string): ProjectImage {
   return {
-    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/4485-4th-ave-avalon/${shoot}/${file}`),
+    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/courtyard-pool-house-avalon/${shoot}/${file}`),
     alt,
     shootId: shoot,
   };
 }
 
-/** Generated from project-selections/4485-4th-ave-avalon.json — edit that, then re-run
+/** Generated from project-selections/courtyard-pool-house-avalon.json — edit that, then re-run
  *  scripts/generate-project-pages.mjs. Source: CRM project cmnnbuy8m039f3mnpz2265c41. */
 export const project: Project = {
-  slug: "4485-4th-ave-avalon",
-  title: "4485 4th Ave, Avalon",
+  slug: "courtyard-pool-house-avalon",
+  title: "A Courtyard Pool House — Avalon",
   description:
     "A modern shore house in Avalon with a pool in the middle of it — twilight elevations and aerials over the whole block.",
-  type: "Real Estate",
+  type: "Commercial",
 
   shoots: [
     {
@@ -28,16 +28,20 @@ export const project: Project = {
     },
   ],
 
-  address: "4485 4th Ave, Avalon, NJ",
   locality: "Avalon, NJ",
 
-  industries: ["real-estate"],
+  industries: ["architecture", "interior-design"],
   services: ["Architectural photography", "Twilight photography", "Aerial photography"],
 
   credits: [
     {
-      name: "Dimitri Armenakis",
-      role: "Listing Agent",
+      name: "Susan Asher",
+      role: "Architect",
+      company: "Asher + Slaunwhite Architects",
+    },
+    {
+      name: "Outside Interiors",
+      role: "Interior Designer",
     },
   ],
 

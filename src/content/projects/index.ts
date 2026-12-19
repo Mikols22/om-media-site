@@ -19,7 +19,6 @@ import { project as p12CraigRdNeshanicStation } from "@/content/projects/12-crai
 import { project as p120BroadwayNewYork } from "@/content/projects/120-broadway-new-york";
 import { project as p123CourtStNewtown } from "@/content/projects/123-court-st-newtown";
 import { project as p1230MtPleasantRdVillanova } from "@/content/projects/1230-mt-pleasant-rd-villanova";
-import { project as p12676thStAvalon } from "@/content/projects/126-76th-st-avalon";
 import { project as p13RopeWalkRdUpperBlackEddy } from "@/content/projects/13-rope-walk-rd-upper-black-eddy";
 import { project as p1320HuntsmanLnGladwyne } from "@/content/projects/1320-huntsman-ln-gladwyne";
 import { project as p1341FordingBrookRdAmbler } from "@/content/projects/1341-fording-brook-rd-ambler";
@@ -64,7 +63,6 @@ import { project as p42HarbourtonWoodsvilleRdPennington } from "@/content/projec
 import { project as p43ElmStQuakertown } from "@/content/projects/43-elm-st-quakertown";
 import { project as p43VanSantRdNewHope } from "@/content/projects/43-van-sant-rd-new-hope";
 import { project as p435BellaCircleDoylestown } from "@/content/projects/435-bella-circle-doylestown";
-import { project as p44854thAveAvalon } from "@/content/projects/4485-4th-ave-avalon";
 import { project as p465EStateStDoylestown } from "@/content/projects/465-e-state-st-doylestown";
 import { project as p480WhiteOakRdBlueBell } from "@/content/projects/480-white-oak-rd-blue-bell";
 import { project as p5PembertonLnDoylestown } from "@/content/projects/5-pemberton-ln-doylestown";
@@ -106,8 +104,10 @@ import { project as capeHouseWestHarwich } from "@/content/projects/cape-house-w
 import { project as cedarAndMahoganyNewHope } from "@/content/projects/cedar-and-mahogany-new-hope";
 import { project as communityBrandShootDoylestown } from "@/content/projects/community-brand-shoot-doylestown";
 import { project as corporateHeadshotsCranford } from "@/content/projects/corporate-headshots-cranford";
+import { project as courtyardPoolHouseAvalon } from "@/content/projects/courtyard-pool-house-avalon";
 import { project as darkKitchenNewHopeRiverRd } from "@/content/projects/dark-kitchen-new-hope-river-rd";
 import { project as doylestownCountryClub } from "@/content/projects/doylestown-country-club";
+import { project as duneHouseAvalon } from "@/content/projects/dune-house-avalon";
 import { project as fairmountCountryClub } from "@/content/projects/fairmount-country-club";
 import { project as flourtownKitchenTotalPro } from "@/content/projects/flourtown-kitchen-total-pro";
 import { project as gemmiDeckAndPorchYardley } from "@/content/projects/gemmi-deck-and-porch-yardley";
@@ -178,7 +178,6 @@ export const projects: Project[] = [
   p120BroadwayNewYork,
   p123CourtStNewtown,
   p1230MtPleasantRdVillanova,
-  p12676thStAvalon,
   p13RopeWalkRdUpperBlackEddy,
   p1320HuntsmanLnGladwyne,
   p1341FordingBrookRdAmbler,
@@ -223,7 +222,6 @@ export const projects: Project[] = [
   p43ElmStQuakertown,
   p43VanSantRdNewHope,
   p435BellaCircleDoylestown,
-  p44854thAveAvalon,
   p465EStateStDoylestown,
   p480WhiteOakRdBlueBell,
   p5PembertonLnDoylestown,
@@ -265,8 +263,10 @@ export const projects: Project[] = [
   cedarAndMahoganyNewHope,
   communityBrandShootDoylestown,
   corporateHeadshotsCranford,
+  courtyardPoolHouseAvalon,
   darkKitchenNewHopeRiverRd,
   doylestownCountryClub,
+  duneHouseAvalon,
   fairmountCountryClub,
   flourtownKitchenTotalPro,
   gemmiDeckAndPorchYardley,
