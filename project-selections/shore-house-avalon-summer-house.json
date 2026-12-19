@@ -1,0 +1,114 @@
+{
+  "slug": "shore-house-avalon-summer-house",
+  "title": "A Shore House — Avalon",
+  "type": "Commercial",
+  "locality": "Avalon, NJ",
+  "client": [
+    {
+      "name": "Summer House Design Group",
+      "role": "Interior Designer"
+    },
+    {
+      "name": "Paul Kiss",
+      "role": "Architect",
+      "company": "OSK Architecture"
+    },
+    {
+      "name": "Sonoma Welding",
+      "role": "Metalwork"
+    },
+    {
+      "name": "Island Home Showroom",
+      "role": "Furnishings"
+    }
+  ],
+  "industries": [
+    "interior-design",
+    "architecture",
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Twilight photography",
+    "Aerial photography"
+  ],
+  "description": "A new shore house in Avalon shot for the four firms who made it — the architect, the interior designers, the metalworker and the furnishings showroom.",
+  "intro": [
+    "Four clients, one house, and each wanted something different from the same day: the architect the massing at dusk and the plan from above, the designers the rooms and the people behind them, the metalworker the stair rail that curls up three storeys, the showroom the furniture in place. The set is built so every firm gets its frames without any of them looking like a different house.",
+    "The stair is the centrepiece, so it is shot three ways — across the living room, straight up the well past the glass chandeliers, and straight down. The exteriors are taken at twilight with every window lit and the pool on, which is the one time of day a three-storey house on a narrow lot can be seen whole."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2512711
+      },
+      "images": [
+        {
+          "n": 61,
+          "name": "twilight-front",
+          "alt": "The house at twilight from the street, every window lit"
+        },
+        {
+          "n": 66,
+          "name": "twilight-pool",
+          "alt": "The back of the house and the pool from the air at dusk"
+        },
+        {
+          "n": 64,
+          "name": "pool",
+          "alt": "The pool and pool house at dusk"
+        },
+        {
+          "n": 1,
+          "name": "living-and-stair",
+          "alt": "The living room under a curving staircase and oak-panelled wall"
+        },
+        {
+          "n": 125,
+          "name": "kitchen",
+          "alt": "Kitchen with a navy island and woven stools"
+        },
+        {
+          "n": 7,
+          "name": "dining",
+          "alt": "Round dining table under a brass chandelier"
+        },
+        {
+          "n": 31,
+          "name": "chandeliers",
+          "alt": "Glass chandeliers hanging in the stairwell, from above"
+        },
+        {
+          "n": 51,
+          "name": "stair-well",
+          "alt": "Looking up the curved stair"
+        },
+        {
+          "n": 26,
+          "name": "porch",
+          "alt": "Screened porch with sofas and a dining table"
+        },
+        {
+          "n": 107,
+          "name": "primary-bedroom",
+          "alt": "Primary bedroom under a timber beam, balcony doors open"
+        },
+        {
+          "n": 18,
+          "name": "powder-room",
+          "alt": "A blue sink and glass sconce in the powder room"
+        },
+        {
+          "n": 96,
+          "name": "designers",
+          "alt": "The two designers on the stair"
+        }
+      ]
+    }
+  ]
+}

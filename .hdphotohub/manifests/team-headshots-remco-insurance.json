@@ -1,0 +1,57 @@
+{
+  "slug": "team-headshots-remco-insurance",
+  "b2Prefix": "Galleries/projects/team-headshots-remco-insurance",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-03-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2738752
+      },
+      "select": [
+        {
+          "n": 9,
+          "name": "team-office"
+        },
+        {
+          "n": 6,
+          "name": "team-outside"
+        },
+        {
+          "n": 1,
+          "name": "team-white"
+        },
+        {
+          "n": 4,
+          "name": "team-grey"
+        },
+        {
+          "n": 11,
+          "name": "headshot-1"
+        },
+        {
+          "n": 15,
+          "name": "headshot-2"
+        },
+        {
+          "n": 26,
+          "name": "headshot-3"
+        },
+        {
+          "n": 29,
+          "name": "headshot-4"
+        },
+        {
+          "n": 39,
+          "name": "headshot-5"
+        },
+        {
+          "n": 36,
+          "name": "headshot-6"
+        }
+      ]
+    }
+  ]
+}

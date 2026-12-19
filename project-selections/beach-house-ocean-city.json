@@ -1,0 +1,104 @@
+{
+  "slug": "beach-house-ocean-city",
+  "title": "A Beach House — Ocean City",
+  "type": "Commercial",
+  "locality": "Ocean City, NJ",
+  "client": [
+    {
+      "name": "McLaughlin Construction",
+      "role": "Builder"
+    },
+    {
+      "name": "Allison Morgan",
+      "role": "Interior Designer",
+      "company": "Outside Interiors"
+    }
+  ],
+  "industries": [
+    "interior-design",
+    "commercial"
+  ],
+  "services": [
+    "Interior photography",
+    "Architectural photography",
+    "Detail photography"
+  ],
+  "description": "A new house on the beach in Ocean City, built by McLaughlin Construction and furnished by Outside Interiors — white oak, green marble, and a deck straight onto the dunes.",
+  "intro": [
+    "The main floor is one long room with the ocean at the far end, and the whole house is built in white oak — the kitchen cabinetry, the stair, the panelling around the doors. The risk with that much of one wood is that every frame looks the same, so the set keeps changing scale: the kitchen wide, the stair from below and then from straight above, and the knots and fittings close.",
+    "The deck is shot with the sliding wall fully open, because that is the point of the house. Inside, the light off the water is bright enough to flatten everything, so the interiors are held back to keep the colour in the green marble and the blue upholstery the designer used to tie the rooms to the view."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-11-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2653328
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "kitchen",
+          "alt": "White oak kitchen and island with tan leather stools, the stair rising behind"
+        },
+        {
+          "n": 3,
+          "name": "living-room",
+          "alt": "Living room under timber beams, the glass wall open to the deck"
+        },
+        {
+          "n": 9,
+          "name": "deck",
+          "alt": "The deck looking over the dunes to the ocean"
+        },
+        {
+          "n": 7,
+          "name": "dining",
+          "alt": "Oval dining table beside glass-fronted cabinets"
+        },
+        {
+          "n": 13,
+          "name": "guest-bedroom",
+          "alt": "A bedroom with sliding doors to a balcony over the beach"
+        },
+        {
+          "n": 52,
+          "name": "primary-bedroom",
+          "alt": "Primary bedroom under a vaulted ceiling, teal chairs either side"
+        },
+        {
+          "n": 51,
+          "name": "stair-hall",
+          "alt": "The oak stair and a sculptural mirror in the entry hall"
+        },
+        {
+          "n": 49,
+          "name": "stair-from-above",
+          "alt": "Looking straight down the stairwell past an oak-panelled wall"
+        },
+        {
+          "n": 26,
+          "name": "stair-underside",
+          "alt": "The underside of the oak stair"
+        },
+        {
+          "n": 47,
+          "name": "knot-wall",
+          "alt": "Ceramic knots mounted on the wall beside the stair"
+        },
+        {
+          "n": 20,
+          "name": "marble-sink",
+          "alt": "A sink set into green-veined marble"
+        },
+        {
+          "n": 39,
+          "name": "powder-room",
+          "alt": "A yellow vanity on blue and white hexagon tile"
+        }
+      ]
+    }
+  ]
+}

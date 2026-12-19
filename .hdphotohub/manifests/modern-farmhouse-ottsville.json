@@ -1,0 +1,61 @@
+{
+  "slug": "modern-farmhouse-ottsville",
+  "b2Prefix": "Galleries/projects/modern-farmhouse-ottsville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2533416
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "exterior"
+        },
+        {
+          "n": 3,
+          "name": "front-porch"
+        },
+        {
+          "n": 9,
+          "name": "living-through-glass"
+        },
+        {
+          "n": 10,
+          "name": "living-room"
+        },
+        {
+          "n": 12,
+          "name": "kitchen"
+        },
+        {
+          "n": 14,
+          "name": "kitchen-window"
+        },
+        {
+          "n": 20,
+          "name": "dining"
+        },
+        {
+          "n": 24,
+          "name": "stair-detail"
+        },
+        {
+          "n": 33,
+          "name": "bedroom"
+        },
+        {
+          "n": 32,
+          "name": "bath"
+        },
+        {
+          "n": 40,
+          "name": "rear-porch"
+        }
+      ]
+    }
+  ]
+}

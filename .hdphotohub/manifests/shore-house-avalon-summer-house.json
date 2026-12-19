@@ -1,0 +1,65 @@
+{
+  "slug": "shore-house-avalon-summer-house",
+  "b2Prefix": "Galleries/projects/shore-house-avalon-summer-house",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2512711
+      },
+      "select": [
+        {
+          "n": 61,
+          "name": "twilight-front"
+        },
+        {
+          "n": 66,
+          "name": "twilight-pool"
+        },
+        {
+          "n": 64,
+          "name": "pool"
+        },
+        {
+          "n": 1,
+          "name": "living-and-stair"
+        },
+        {
+          "n": 125,
+          "name": "kitchen"
+        },
+        {
+          "n": 7,
+          "name": "dining"
+        },
+        {
+          "n": 31,
+          "name": "chandeliers"
+        },
+        {
+          "n": 51,
+          "name": "stair-well"
+        },
+        {
+          "n": 26,
+          "name": "porch"
+        },
+        {
+          "n": 107,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 18,
+          "name": "powder-room"
+        },
+        {
+          "n": 96,
+          "name": "designers"
+        }
+      ]
+    }
+  ]
+}

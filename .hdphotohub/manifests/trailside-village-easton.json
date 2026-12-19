@@ -1,0 +1,57 @@
+{
+  "slug": "trailside-village-easton",
+  "b2Prefix": "Galleries/projects/trailside-village-easton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-03-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2856278
+      },
+      "select": [
+        {
+          "n": 145,
+          "name": "clubhouse-lounge"
+        },
+        {
+          "n": 140,
+          "name": "game-room"
+        },
+        {
+          "n": 139,
+          "name": "arcade-and-bar"
+        },
+        {
+          "n": 143,
+          "name": "clubhouse-kitchen"
+        },
+        {
+          "n": 142,
+          "name": "lounge-seating"
+        },
+        {
+          "n": 9,
+          "name": "apartment-kitchen"
+        },
+        {
+          "n": 101,
+          "name": "open-plan"
+        },
+        {
+          "n": 20,
+          "name": "bathroom"
+        },
+        {
+          "n": 14,
+          "name": "ground-floor-balcony"
+        },
+        {
+          "n": 115,
+          "name": "upper-balcony"
+        }
+      ]
+    }
+  ]
+}

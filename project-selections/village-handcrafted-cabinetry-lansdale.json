@@ -1,0 +1,128 @@
+{
+  "slug": "village-handcrafted-cabinetry-lansdale",
+  "title": "Village Handcrafted Cabinetry — Lansdale",
+  "type": "Commercial",
+  "locality": "Lansdale, PA",
+  "client": {
+    "name": "Village Handcrafted Cabinetry",
+    "role": "Client"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Brand photography",
+    "Headshots",
+    "Showroom photography",
+    "Detail photography"
+  ],
+  "description": "A cabinetmaker's brand shoot in two parts — the showroom where kitchens are sold, and the shop floor in Lansdale where they are built.",
+  "intro": [
+    "Cabinetry is bought in a showroom and made in a factory, and most cabinet companies only ever show the first. This set shows both, because the shop is the argument: the CNC router, the edge-bander, the spray booth and the people sanding a drawer box by hand are why the drawer in the showroom closes the way it does.",
+    "The showroom half was shot a year earlier and is lit like a finished kitchen — marble, brass, a bar finished in black. The shop half is shot like reportage, with the team at work rather than posed, and the owners and staff photographed in front of the showroom lights so the portraits and the product share a look."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "The shop",
+      "date": "2025-10-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2424734
+      },
+      "images": [
+        {
+          "n": 10,
+          "name": "owners",
+          "alt": "The owners in front of the showroom lights"
+        },
+        {
+          "n": 81,
+          "name": "showroom-meeting",
+          "alt": "Talking a client through finishes at the showroom table"
+        },
+        {
+          "n": 86,
+          "name": "door-samples",
+          "alt": "Going through door samples with clients"
+        },
+        {
+          "n": 110,
+          "name": "crafted-to-last",
+          "alt": "The Crafted to Last sign painted on the shop wall"
+        },
+        {
+          "n": 113,
+          "name": "table-saw",
+          "alt": "Two cabinetmakers working at the table saw"
+        },
+        {
+          "n": 119,
+          "name": "cnc-router",
+          "alt": "The CNC router on the shop floor"
+        },
+        {
+          "n": 152,
+          "name": "edge-bander",
+          "alt": "Setting up the edge-bander"
+        },
+        {
+          "n": 96,
+          "name": "bench-work",
+          "alt": "Assembling panels at the bench"
+        },
+        {
+          "n": 133,
+          "name": "sanding",
+          "alt": "Sanding a cabinet box by hand"
+        },
+        {
+          "n": 101,
+          "name": "spray-booth",
+          "alt": "Spraying finish onto a cabinet panel"
+        }
+      ]
+    },
+    {
+      "id": "shoot-2",
+      "label": "The showroom",
+      "date": "2024-12-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1887151
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "showroom-kitchen",
+          "alt": "White showroom kitchen with brass pendants and a dark island"
+        },
+        {
+          "n": 21,
+          "name": "showroom-bar",
+          "alt": "A bar display finished in black with leather stools"
+        },
+        {
+          "n": 14,
+          "name": "drawer-detail",
+          "alt": "Fluted drawer fronts and a brass pull, the drawer open"
+        },
+        {
+          "n": 28,
+          "name": "sample-wall",
+          "alt": "The wall of door samples under timber beams"
+        },
+        {
+          "n": 35,
+          "name": "hardware-wall",
+          "alt": "Boards of cabinet hardware"
+        },
+        {
+          "n": 42,
+          "name": "vanity-display",
+          "alt": "An arched oak cabinet beside a vanity display"
+        }
+      ]
+    }
+  ]
+}

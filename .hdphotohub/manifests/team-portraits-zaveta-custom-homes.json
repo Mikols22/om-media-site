@@ -1,0 +1,57 @@
+{
+  "slug": "team-portraits-zaveta-custom-homes",
+  "b2Prefix": "Galleries/projects/team-portraits-zaveta-custom-homes",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2579672
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "portrait-1"
+        },
+        {
+          "n": 7,
+          "name": "portrait-1-full"
+        },
+        {
+          "n": 9,
+          "name": "portrait-2"
+        },
+        {
+          "n": 18,
+          "name": "portrait-3"
+        },
+        {
+          "n": 21,
+          "name": "portrait-4"
+        },
+        {
+          "n": 27,
+          "name": "portrait-5"
+        },
+        {
+          "n": 35,
+          "name": "portrait-6"
+        },
+        {
+          "n": 45,
+          "name": "portrait-7"
+        },
+        {
+          "n": 48,
+          "name": "portrait-8"
+        },
+        {
+          "n": 52,
+          "name": "portrait-9"
+        }
+      ]
+    }
+  ]
+}

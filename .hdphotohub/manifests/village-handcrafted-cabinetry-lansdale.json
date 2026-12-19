@@ -1,0 +1,92 @@
+{
+  "slug": "village-handcrafted-cabinetry-lansdale",
+  "b2Prefix": "Galleries/projects/village-handcrafted-cabinetry-lansdale",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "The shop",
+      "date": "2025-10-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2424734
+      },
+      "select": [
+        {
+          "n": 10,
+          "name": "owners"
+        },
+        {
+          "n": 81,
+          "name": "showroom-meeting"
+        },
+        {
+          "n": 86,
+          "name": "door-samples"
+        },
+        {
+          "n": 110,
+          "name": "crafted-to-last"
+        },
+        {
+          "n": 113,
+          "name": "table-saw"
+        },
+        {
+          "n": 119,
+          "name": "cnc-router"
+        },
+        {
+          "n": 152,
+          "name": "edge-bander"
+        },
+        {
+          "n": 96,
+          "name": "bench-work"
+        },
+        {
+          "n": 133,
+          "name": "sanding"
+        },
+        {
+          "n": 101,
+          "name": "spray-booth"
+        }
+      ]
+    },
+    {
+      "id": "shoot-2",
+      "label": "The showroom",
+      "date": "2024-12-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1887151
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "showroom-kitchen"
+        },
+        {
+          "n": 21,
+          "name": "showroom-bar"
+        },
+        {
+          "n": 14,
+          "name": "drawer-detail"
+        },
+        {
+          "n": 28,
+          "name": "sample-wall"
+        },
+        {
+          "n": 35,
+          "name": "hardware-wall"
+        },
+        {
+          "n": 42,
+          "name": "vanity-display"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "team-headshots-remco-insurance",
+  "title": "Team Headshots — Remco Insurance",
+  "type": "Commercial",
+  "locality": "Trevose, PA",
+  "client": {
+    "name": "Remco Insurance Services",
+    "role": "Client"
+  },
+  "industries": [
+    "headshots",
+    "commercial"
+  ],
+  "services": [
+    "Headshots",
+    "Team photography"
+  ],
+  "description": "Headshots and group portraits for an insurance agency — one consistent backdrop for every person, and the whole team in four settings.",
+  "intro": [
+    "Team headshots have one rule that matters more than any other: they have to match. A website's staff page reads as a firm only if every face has the same light, the same backdrop and the same crop, so every individual here is shot on one mottled blue with the light fixed in place, and people stepped in and out of the same spot.",
+    "The group shots are done several ways on purpose — on white, on grey, outside against the building and inside the office — because a group photo gets used in very different places, from a printed brochure to a social banner, and one background never suits all of them."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-03-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2738752
+      },
+      "images": [
+        {
+          "n": 9,
+          "name": "team-office",
+          "alt": "The whole team in the office"
+        },
+        {
+          "n": 6,
+          "name": "team-outside",
+          "alt": "The team outside the office building"
+        },
+        {
+          "n": 1,
+          "name": "team-white",
+          "alt": "The team on white"
+        },
+        {
+          "n": 4,
+          "name": "team-grey",
+          "alt": "The team on grey"
+        },
+        {
+          "n": 11,
+          "name": "headshot-1",
+          "alt": "Headshot on a mottled blue backdrop"
+        },
+        {
+          "n": 15,
+          "name": "headshot-2",
+          "alt": "Headshot on a mottled blue backdrop"
+        },
+        {
+          "n": 26,
+          "name": "headshot-3",
+          "alt": "Headshot on a mottled blue backdrop"
+        },
+        {
+          "n": 29,
+          "name": "headshot-4",
+          "alt": "Headshot on a mottled blue backdrop"
+        },
+        {
+          "n": 39,
+          "name": "headshot-5",
+          "alt": "Headshot on a mottled blue backdrop"
+        },
+        {
+          "n": 36,
+          "name": "headshot-6",
+          "alt": "Headshot on a mottled blue backdrop"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "modern-farmhouse-ottsville",
+  "title": "A Modern Farmhouse — Ottsville",
+  "type": "Commercial",
+  "locality": "Ottsville, PA",
+  "client": {
+    "name": "Tim Fair",
+    "role": "Builder",
+    "company": "Fairhaven Custom Homes"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "A new modern farmhouse in Ottsville by Fairhaven Custom Homes — white board and batten outside, oak and black steel within, and fields on every side.",
+  "intro": [
+    "The house sits in open farmland, so the view is half the design: black-framed glass runs along the back of it, and the covered porches face the fields. The exteriors are shot under a clear sky to keep the white siding clean, and wide enough to show the house belongs to its land rather than to a street.",
+    "Inside, the builder's details are the oak — cabinets, a floating stair with black steel spindles, open shelves — set against white walls and black window frames. The steel-and-glass partition by the living room is shot through, not around, because it is the one piece that tells you this is not a stock plan."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2533416
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "exterior",
+          "alt": "The house across the lawn under a blue sky"
+        },
+        {
+          "n": 3,
+          "name": "front-porch",
+          "alt": "The front porch with timber columns and a lounge chair"
+        },
+        {
+          "n": 9,
+          "name": "living-through-glass",
+          "alt": "The living room through a black steel and glass partition"
+        },
+        {
+          "n": 10,
+          "name": "living-room",
+          "alt": "Living room with glass doors onto the fields"
+        },
+        {
+          "n": 12,
+          "name": "kitchen",
+          "alt": "Oak kitchen with a green island and stools"
+        },
+        {
+          "n": 14,
+          "name": "kitchen-window",
+          "alt": "The kitchen sink under a black-framed window"
+        },
+        {
+          "n": 20,
+          "name": "dining",
+          "alt": "Dining table and bench by sliding doors to the patio"
+        },
+        {
+          "n": 24,
+          "name": "stair-detail",
+          "alt": "Oak treads and black steel spindles on the stair"
+        },
+        {
+          "n": 33,
+          "name": "bedroom",
+          "alt": "A bedroom with black-framed windows on two sides"
+        },
+        {
+          "n": 32,
+          "name": "bath",
+          "alt": "A freestanding tub under a corner window"
+        },
+        {
+          "n": 40,
+          "name": "rear-porch",
+          "alt": "The covered rear porch and dining table"
+        }
+      ]
+    }
+  ]
+}

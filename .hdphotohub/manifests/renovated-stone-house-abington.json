@@ -1,0 +1,61 @@
+{
+  "slug": "renovated-stone-house-abington",
+  "b2Prefix": "Galleries/projects/renovated-stone-house-abington",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-11-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2417772
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "kitchen"
+        },
+        {
+          "n": 7,
+          "name": "kitchen-and-dining"
+        },
+        {
+          "n": 5,
+          "name": "dining-room"
+        },
+        {
+          "n": 9,
+          "name": "family-room"
+        },
+        {
+          "n": 31,
+          "name": "pot-filler"
+        },
+        {
+          "n": 13,
+          "name": "mudroom"
+        },
+        {
+          "n": 10,
+          "name": "bar-room"
+        },
+        {
+          "n": 39,
+          "name": "bar-shelf"
+        },
+        {
+          "n": 36,
+          "name": "bar-cabinet"
+        },
+        {
+          "n": 48,
+          "name": "den"
+        },
+        {
+          "n": 66,
+          "name": "christmas-kitchen"
+        }
+      ]
+    }
+  ]
+}

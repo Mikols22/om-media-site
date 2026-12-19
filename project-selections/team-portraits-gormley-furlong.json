@@ -1,0 +1,86 @@
+{
+  "slug": "team-portraits-gormley-furlong",
+  "title": "Team Portraits — Gormley Furlong Wealth Advisory Group",
+  "type": "Commercial",
+  "locality": "Morrisville, PA",
+  "client": {
+    "name": "Gormley Furlong Wealth Advisory Group",
+    "role": "Client"
+  },
+  "industries": [
+    "headshots",
+    "commercial"
+  ],
+  "services": [
+    "Headshots",
+    "Team photography"
+  ],
+  "description": "Headshots and team portraits for a wealth advisory group — individual portraits on navy, and the team together in the lobby of their building.",
+  "intro": [
+    "A wealth advisory practice sells trust, and its headshots are often the first thing a prospective client looks at, so these are kept classic: navy jackets against a deep blue backdrop, light from one side, nothing that will look dated in five years.",
+    "The group portraits move out of the studio setup into the lobby, using the stone wall and the glass stair as a backdrop. The team is arranged both seated and standing, and in smaller pairs and trios for the advisors who work together, so the firm has a picture for every page of its site."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-01-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2718674
+      },
+      "images": [
+        {
+          "n": 40,
+          "name": "team-lobby",
+          "alt": "The team in the lobby, a stone wall and glass stair behind"
+        },
+        {
+          "n": 44,
+          "name": "team-seated",
+          "alt": "The team seated and standing in the lobby"
+        },
+        {
+          "n": 51,
+          "name": "advisor-team",
+          "alt": "An advisor team of four on the stair landing"
+        },
+        {
+          "n": 55,
+          "name": "advisor-pair",
+          "alt": "Two advisors together in the lobby"
+        },
+        {
+          "n": 1,
+          "name": "headshot-1",
+          "alt": "Headshot on a deep blue backdrop"
+        },
+        {
+          "n": 4,
+          "name": "headshot-2",
+          "alt": "Headshot on a deep blue backdrop"
+        },
+        {
+          "n": 10,
+          "name": "headshot-3",
+          "alt": "Headshot on a deep blue backdrop"
+        },
+        {
+          "n": 17,
+          "name": "headshot-4",
+          "alt": "Headshot on a deep blue backdrop"
+        },
+        {
+          "n": 24,
+          "name": "headshot-5",
+          "alt": "Headshot on a deep blue backdrop"
+        },
+        {
+          "n": 30,
+          "name": "headshot-6",
+          "alt": "Headshot on a deep blue backdrop"
+        }
+      ]
+    }
+  ]
+}

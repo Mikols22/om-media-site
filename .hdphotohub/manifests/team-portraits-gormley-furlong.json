@@ -1,0 +1,57 @@
+{
+  "slug": "team-portraits-gormley-furlong",
+  "b2Prefix": "Galleries/projects/team-portraits-gormley-furlong",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-01-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2718674
+      },
+      "select": [
+        {
+          "n": 40,
+          "name": "team-lobby"
+        },
+        {
+          "n": 44,
+          "name": "team-seated"
+        },
+        {
+          "n": 51,
+          "name": "advisor-team"
+        },
+        {
+          "n": 55,
+          "name": "advisor-pair"
+        },
+        {
+          "n": 1,
+          "name": "headshot-1"
+        },
+        {
+          "n": 4,
+          "name": "headshot-2"
+        },
+        {
+          "n": 10,
+          "name": "headshot-3"
+        },
+        {
+          "n": 17,
+          "name": "headshot-4"
+        },
+        {
+          "n": 24,
+          "name": "headshot-5"
+        },
+        {
+          "n": 30,
+          "name": "headshot-6"
+        }
+      ]
+    }
+  ]
+}

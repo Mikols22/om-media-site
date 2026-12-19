@@ -1,0 +1,65 @@
+{
+  "slug": "beach-house-ocean-city",
+  "b2Prefix": "Galleries/projects/beach-house-ocean-city",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-11-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2653328
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "kitchen"
+        },
+        {
+          "n": 3,
+          "name": "living-room"
+        },
+        {
+          "n": 9,
+          "name": "deck"
+        },
+        {
+          "n": 7,
+          "name": "dining"
+        },
+        {
+          "n": 13,
+          "name": "guest-bedroom"
+        },
+        {
+          "n": 52,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 51,
+          "name": "stair-hall"
+        },
+        {
+          "n": 49,
+          "name": "stair-from-above"
+        },
+        {
+          "n": 26,
+          "name": "stair-underside"
+        },
+        {
+          "n": 47,
+          "name": "knot-wall"
+        },
+        {
+          "n": 20,
+          "name": "marble-sink"
+        },
+        {
+          "n": 39,
+          "name": "powder-room"
+        }
+      ]
+    }
+  ]
+}

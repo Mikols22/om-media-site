@@ -1,0 +1,87 @@
+{
+  "slug": "team-portraits-zaveta-custom-homes",
+  "title": "Team Portraits — Zaveta Custom Homes",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Travis Hutchison",
+    "role": "Builder",
+    "company": "Zaveta Custom Homes"
+  },
+  "industries": [
+    "headshots",
+    "commercial"
+  ],
+  "services": [
+    "Headshots",
+    "Team photography"
+  ],
+  "description": "Outdoor portraits of the Zaveta Custom Homes team, shot against one of their own houses.",
+  "intro": [
+    "A custom builder's team photos should look like they were taken at work, not in a studio, so these were shot outside one of Zaveta's finished houses with its stonework and glass softly out of focus behind each person. The setting does the branding without a logo in the frame.",
+    "Everyone is lit and framed the same way so the portraits line up on a team page, with the office staff in jackets and the field team in company shirts — the people a client meets in the sales office and the people they meet on site."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2579672
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "portrait-1",
+          "alt": "Portrait in front of a stone house and glass conservatory"
+        },
+        {
+          "n": 7,
+          "name": "portrait-1-full",
+          "alt": "Full-length portrait in the garden"
+        },
+        {
+          "n": 9,
+          "name": "portrait-2",
+          "alt": "Portrait in a company shirt"
+        },
+        {
+          "n": 18,
+          "name": "portrait-3",
+          "alt": "Portrait in a company shirt"
+        },
+        {
+          "n": 21,
+          "name": "portrait-4",
+          "alt": "Portrait in a jacket and glasses"
+        },
+        {
+          "n": 27,
+          "name": "portrait-5",
+          "alt": "Portrait in a company shirt"
+        },
+        {
+          "n": 35,
+          "name": "portrait-6",
+          "alt": "Portrait in front of the house"
+        },
+        {
+          "n": 45,
+          "name": "portrait-7",
+          "alt": "Portrait in a company shirt"
+        },
+        {
+          "n": 48,
+          "name": "portrait-8",
+          "alt": "Portrait in a navy vest"
+        },
+        {
+          "n": 52,
+          "name": "portrait-9",
+          "alt": "Portrait in a company shirt"
+        }
+      ]
+    }
+  ]
+}

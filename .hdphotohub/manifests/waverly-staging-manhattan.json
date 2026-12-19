@@ -1,0 +1,65 @@
+{
+  "slug": "waverly-staging-manhattan",
+  "b2Prefix": "Galleries/projects/waverly-staging-manhattan",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-12-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2711004
+      },
+      "select": [
+        {
+          "n": 9,
+          "name": "living-room"
+        },
+        {
+          "n": 39,
+          "name": "loft-living"
+        },
+        {
+          "n": 123,
+          "name": "open-plan"
+        },
+        {
+          "n": 168,
+          "name": "fireplace-room"
+        },
+        {
+          "n": 89,
+          "name": "styling-dining"
+        },
+        {
+          "n": 142,
+          "name": "consultation"
+        },
+        {
+          "n": 13,
+          "name": "art-and-console"
+        },
+        {
+          "n": 16,
+          "name": "bedroom"
+        },
+        {
+          "n": 161,
+          "name": "bedroom-prints"
+        },
+        {
+          "n": 176,
+          "name": "window-dining"
+        },
+        {
+          "n": 66,
+          "name": "bedroom-bench"
+        },
+        {
+          "n": 194,
+          "name": "facade"
+        }
+      ]
+    }
+  ]
+}
