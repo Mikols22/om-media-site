@@ -1,0 +1,65 @@
+{
+  "slug": "274-almond-dr-lansdale",
+  "b2Prefix": "Galleries/projects/274-almond-dr-lansdale",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-07-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 658086
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "front"
+        },
+        {
+          "n": 1,
+          "name": "row"
+        },
+        {
+          "n": 3,
+          "name": "front-door"
+        },
+        {
+          "n": 20,
+          "name": "kitchen-and-dining"
+        },
+        {
+          "n": 21,
+          "name": "kitchen"
+        },
+        {
+          "n": 26,
+          "name": "dining-detail"
+        },
+        {
+          "n": 29,
+          "name": "living-room"
+        },
+        {
+          "n": 30,
+          "name": "living-to-kitchen"
+        },
+        {
+          "n": 14,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 18,
+          "name": "bath"
+        },
+        {
+          "n": 32,
+          "name": "deck"
+        },
+        {
+          "n": 33,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

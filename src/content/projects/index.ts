@@ -48,6 +48,7 @@ import { project as p250RiverRdNewHope } from "@/content/projects/250-river-rd-n
 import { project as p261S22ndStPhiladelphia } from "@/content/projects/261-s-22nd-st-philadelphia";
 import { project as p2650EHuntingdonStPhiladelphia } from "@/content/projects/2650-e-huntingdon-st-philadelphia";
 import { project as p269GlenmoorRdGladwyne } from "@/content/projects/269-glenmoor-rd-gladwyne";
+import { project as p274AlmondDrLansdale } from "@/content/projects/274-almond-dr-lansdale";
 import { project as p2996NSuganRdNewHope } from "@/content/projects/2996-n-sugan-rd-new-hope";
 import { project as p300RockRdELambertville } from "@/content/projects/300-rock-rd-e-lambertville";
 import { project as p324ThompsonMillRdNewHope } from "@/content/projects/324-thompson-mill-rd-new-hope";
@@ -225,6 +226,7 @@ export const projects: Project[] = [
   p261S22ndStPhiladelphia,
   p2650EHuntingdonStPhiladelphia,
   p269GlenmoorRdGladwyne,
+  p274AlmondDrLansdale,
   p2996NSuganRdNewHope,
   p300RockRdELambertville,
   p324ThompsonMillRdNewHope,

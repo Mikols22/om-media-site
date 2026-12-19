@@ -1,0 +1,92 @@
+{
+  "slug": "274-almond-dr-lansdale",
+  "title": "274 Almond Dr, Lansdale",
+  "type": "Real Estate",
+  "address": "274 Almond Dr, Lansdale, PA",
+  "locality": "Lansdale, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "An end-unit townhouse in Lansdale — an open kitchen and dining floor, a tray-ceilinged primary bedroom, and a deck over the garage.",
+  "intro": [
+    "An end unit is worth more than the units beside it, so the exteriors make the most of the corner: the brick front with its standing-seam canopy, the side elevation with its extra windows, and the back with the deck over the garage.",
+    "Inside, the main floor runs front to back, so the kitchen, dining and living rooms are shot down its length to show it as one space, and the rooms upstairs are kept plain and level."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-07-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 658086
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "front",
+          "alt": "The end-unit front in brick and siding"
+        },
+        {
+          "n": 1,
+          "name": "row",
+          "alt": "The row from the corner"
+        },
+        {
+          "n": 3,
+          "name": "front-door",
+          "alt": "The front door under a metal canopy"
+        },
+        {
+          "n": 20,
+          "name": "kitchen-and-dining",
+          "alt": "Kitchen and dining room down the length of the main floor"
+        },
+        {
+          "n": 21,
+          "name": "kitchen",
+          "alt": "Kitchen island with granite counters and metal stools"
+        },
+        {
+          "n": 26,
+          "name": "dining-detail",
+          "alt": "A bar cabinet beside the dining table"
+        },
+        {
+          "n": 29,
+          "name": "living-room",
+          "alt": "Living room with a sectional sofa"
+        },
+        {
+          "n": 30,
+          "name": "living-to-kitchen",
+          "alt": "The living room looking through to the kitchen"
+        },
+        {
+          "n": 14,
+          "name": "primary-bedroom",
+          "alt": "Primary bedroom under a tray ceiling"
+        },
+        {
+          "n": 18,
+          "name": "bath",
+          "alt": "Double vanity between two windows"
+        },
+        {
+          "n": 32,
+          "name": "deck",
+          "alt": "The deck under a market umbrella"
+        },
+        {
+          "n": 33,
+          "name": "rear",
+          "alt": "The back of the house and the deck over the garage"
+        }
+      ]
+    }
+  ]
+}
