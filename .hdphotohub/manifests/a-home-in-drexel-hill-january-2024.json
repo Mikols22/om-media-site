@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-drexel-hill-january-2024",
+  "b2Prefix": "Galleries/projects/a-home-in-drexel-hill-january-2024",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2024",
+      "date": "2024-01-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1283345
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 6,
+          "name": "photo-03"
+        },
+        {
+          "n": 9,
+          "name": "photo-04"
+        },
+        {
+          "n": 12,
+          "name": "photo-05"
+        },
+        {
+          "n": 15,
+          "name": "photo-06"
+        },
+        {
+          "n": 17,
+          "name": "photo-07"
+        },
+        {
+          "n": 20,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

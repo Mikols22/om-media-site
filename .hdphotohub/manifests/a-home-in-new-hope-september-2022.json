@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-new-hope-september-2022",
+  "b2Prefix": "Galleries/projects/a-home-in-new-hope-september-2022",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2022",
+      "date": "2022-09-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 747594
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 14,
+          "name": "photo-02"
+        },
+        {
+          "n": 26,
+          "name": "photo-03"
+        },
+        {
+          "n": 39,
+          "name": "photo-04"
+        },
+        {
+          "n": 51,
+          "name": "photo-05"
+        },
+        {
+          "n": 64,
+          "name": "photo-06"
+        },
+        {
+          "n": 76,
+          "name": "photo-07"
+        },
+        {
+          "n": 89,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "a-home-in-new-hope-november-2021-2",
+  "b2Prefix": "Galleries/projects/a-home-in-new-hope-november-2021-2",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2021",
+      "date": "2021-11-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 422249
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        }
+      ]
+    }
+  ]
+}

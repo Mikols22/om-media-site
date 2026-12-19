@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-pennsauken-township-august-2024",
+  "title": "A Home in Pennsauken Township — August 2024",
+  "type": "Commercial",
+  "locality": "Pennsauken Township, NJ",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Pennsauken Township, photographed in August 2024.",
+  "intro": [
+    "Residential photography in Pennsauken Township: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2024",
+      "date": "2024-08-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1672477
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Pennsauken Township — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "A home in Pennsauken Township — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "A home in Pennsauken Township — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "A home in Pennsauken Township — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "A home in Pennsauken Township — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "A home in Pennsauken Township — photo 6"
+        },
+        {
+          "n": 18,
+          "name": "photo-07",
+          "alt": "A home in Pennsauken Township — photo 7"
+        },
+        {
+          "n": 21,
+          "name": "photo-08",
+          "alt": "A home in Pennsauken Township — photo 8"
+        }
+      ]
+    }
+  ]
+}

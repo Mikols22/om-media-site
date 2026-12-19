@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-pennington-june-2021",
+  "b2Prefix": "Galleries/projects/a-home-in-pennington-june-2021",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2021",
+      "date": "2021-06-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 295421
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 14,
+          "name": "photo-03"
+        },
+        {
+          "n": 20,
+          "name": "photo-04"
+        },
+        {
+          "n": 27,
+          "name": "photo-05"
+        },
+        {
+          "n": 33,
+          "name": "photo-06"
+        },
+        {
+          "n": 40,
+          "name": "photo-07"
+        },
+        {
+          "n": 46,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

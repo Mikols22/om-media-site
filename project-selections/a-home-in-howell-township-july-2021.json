@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-howell-township-july-2021",
+  "title": "A Home in Howell Township — July 2021",
+  "type": "Commercial",
+  "locality": "Howell Township, NJ",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Howell Township, photographed in July 2021.",
+  "intro": [
+    "Residential photography in Howell Township: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2021",
+      "date": "2021-07-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 321986
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Howell Township — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "A home in Howell Township — photo 2"
+        },
+        {
+          "n": 21,
+          "name": "photo-03",
+          "alt": "A home in Howell Township — photo 3"
+        },
+        {
+          "n": 31,
+          "name": "photo-04",
+          "alt": "A home in Howell Township — photo 4"
+        },
+        {
+          "n": 40,
+          "name": "photo-05",
+          "alt": "A home in Howell Township — photo 5"
+        },
+        {
+          "n": 50,
+          "name": "photo-06",
+          "alt": "A home in Howell Township — photo 6"
+        },
+        {
+          "n": 60,
+          "name": "photo-07",
+          "alt": "A home in Howell Township — photo 7"
+        },
+        {
+          "n": 70,
+          "name": "photo-08",
+          "alt": "A home in Howell Township — photo 8"
+        }
+      ]
+    }
+  ]
+}

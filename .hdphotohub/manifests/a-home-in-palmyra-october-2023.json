@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-palmyra-october-2023",
+  "b2Prefix": "Galleries/projects/a-home-in-palmyra-october-2023",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2023",
+      "date": "2023-10-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1185067
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 13,
+          "name": "photo-05"
+        },
+        {
+          "n": 16,
+          "name": "photo-06"
+        },
+        {
+          "n": 20,
+          "name": "photo-07"
+        },
+        {
+          "n": 22,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

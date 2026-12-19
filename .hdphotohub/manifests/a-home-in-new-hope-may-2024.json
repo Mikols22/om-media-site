@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-new-hope-may-2024",
+  "b2Prefix": "Galleries/projects/a-home-in-new-hope-may-2024",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2024",
+      "date": "2024-05-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1467477
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 16,
+          "name": "photo-02"
+        },
+        {
+          "n": 31,
+          "name": "photo-03"
+        },
+        {
+          "n": 46,
+          "name": "photo-04"
+        },
+        {
+          "n": 61,
+          "name": "photo-05"
+        },
+        {
+          "n": 76,
+          "name": "photo-06"
+        },
+        {
+          "n": 91,
+          "name": "photo-07"
+        },
+        {
+          "n": 106,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

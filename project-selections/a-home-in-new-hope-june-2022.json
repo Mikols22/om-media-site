@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-new-hope-june-2022",
+  "title": "A Home in New Hope — June 2022",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in New Hope, photographed in June 2022.",
+  "intro": [
+    "Residential photography in New Hope: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2022",
+      "date": "2022-06-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 623366
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "photo-01",
+          "alt": "A home in New Hope — photo 1"
+        },
+        {
+          "n": 13,
+          "name": "photo-02",
+          "alt": "A home in New Hope — photo 2"
+        },
+        {
+          "n": 25,
+          "name": "photo-03",
+          "alt": "A home in New Hope — photo 3"
+        },
+        {
+          "n": 37,
+          "name": "photo-04",
+          "alt": "A home in New Hope — photo 4"
+        },
+        {
+          "n": 48,
+          "name": "photo-05",
+          "alt": "A home in New Hope — photo 5"
+        },
+        {
+          "n": 60,
+          "name": "photo-06",
+          "alt": "A home in New Hope — photo 6"
+        },
+        {
+          "n": 72,
+          "name": "photo-07",
+          "alt": "A home in New Hope — photo 7"
+        },
+        {
+          "n": 84,
+          "name": "photo-08",
+          "alt": "A home in New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}

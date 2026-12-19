@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-new-hope-august-2021",
+  "b2Prefix": "Galleries/projects/a-home-in-new-hope-august-2021",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2021",
+      "date": "2021-08-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 350786
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 14,
+          "name": "photo-02"
+        },
+        {
+          "n": 27,
+          "name": "photo-03"
+        },
+        {
+          "n": 40,
+          "name": "photo-04"
+        },
+        {
+          "n": 53,
+          "name": "photo-05"
+        },
+        {
+          "n": 66,
+          "name": "photo-06"
+        },
+        {
+          "n": 79,
+          "name": "photo-07"
+        },
+        {
+          "n": 92,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

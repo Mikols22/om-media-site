@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-havertown-march-2022",
+  "title": "A Home in Havertown — March 2022",
+  "type": "Commercial",
+  "locality": "Havertown, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Havertown, photographed in March 2022.",
+  "intro": [
+    "Residential photography in Havertown: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2022",
+      "date": "2022-03-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 511683
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Havertown — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "A home in Havertown — photo 2"
+        },
+        {
+          "n": 16,
+          "name": "photo-03",
+          "alt": "A home in Havertown — photo 3"
+        },
+        {
+          "n": 24,
+          "name": "photo-04",
+          "alt": "A home in Havertown — photo 4"
+        },
+        {
+          "n": 32,
+          "name": "photo-05",
+          "alt": "A home in Havertown — photo 5"
+        },
+        {
+          "n": 40,
+          "name": "photo-06",
+          "alt": "A home in Havertown — photo 6"
+        },
+        {
+          "n": 47,
+          "name": "photo-07",
+          "alt": "A home in Havertown — photo 7"
+        },
+        {
+          "n": 55,
+          "name": "photo-08",
+          "alt": "A home in Havertown — photo 8"
+        }
+      ]
+    }
+  ]
+}

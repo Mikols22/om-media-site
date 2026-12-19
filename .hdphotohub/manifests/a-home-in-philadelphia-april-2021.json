@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-philadelphia-april-2021",
+  "b2Prefix": "Galleries/projects/a-home-in-philadelphia-april-2021",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2021",
+      "date": "2021-04-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 257300
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 12,
+          "name": "photo-03"
+        },
+        {
+          "n": 17,
+          "name": "photo-04"
+        },
+        {
+          "n": 22,
+          "name": "photo-05"
+        },
+        {
+          "n": 27,
+          "name": "photo-06"
+        },
+        {
+          "n": 33,
+          "name": "photo-07"
+        },
+        {
+          "n": 38,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

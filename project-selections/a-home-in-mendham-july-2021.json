@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-mendham-july-2021",
+  "title": "A Home in Mendham — July 2021",
+  "type": "Commercial",
+  "locality": "Mendham, NJ",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Mendham, photographed in July 2021.",
+  "intro": [
+    "Residential photography in Mendham: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2021",
+      "date": "2021-07-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 325016
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Mendham — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "A home in Mendham — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "A home in Mendham — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "A home in Mendham — photo 4"
+        },
+        {
+          "n": 17,
+          "name": "photo-05",
+          "alt": "A home in Mendham — photo 5"
+        },
+        {
+          "n": 21,
+          "name": "photo-06",
+          "alt": "A home in Mendham — photo 6"
+        },
+        {
+          "n": 25,
+          "name": "photo-07",
+          "alt": "A home in Mendham — photo 7"
+        },
+        {
+          "n": 29,
+          "name": "photo-08",
+          "alt": "A home in Mendham — photo 8"
+        }
+      ]
+    }
+  ]
+}

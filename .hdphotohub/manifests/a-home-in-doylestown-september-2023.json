@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-doylestown-september-2023",
+  "b2Prefix": "Galleries/projects/a-home-in-doylestown-september-2023",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2023",
+      "date": "2023-09-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1143362
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 11,
+          "name": "photo-03"
+        },
+        {
+          "n": 16,
+          "name": "photo-04"
+        },
+        {
+          "n": 22,
+          "name": "photo-05"
+        },
+        {
+          "n": 27,
+          "name": "photo-06"
+        },
+        {
+          "n": 32,
+          "name": "photo-07"
+        },
+        {
+          "n": 37,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

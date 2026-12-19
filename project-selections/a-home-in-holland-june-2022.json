@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-holland-june-2022",
+  "title": "A Home in Holland — June 2022",
+  "type": "Commercial",
+  "locality": "Holland, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Holland, photographed in June 2022.",
+  "intro": [
+    "Residential photography in Holland: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2022",
+      "date": "2022-06-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 608868
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Holland — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "A home in Holland — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "A home in Holland — photo 3"
+        },
+        {
+          "n": 14,
+          "name": "photo-04",
+          "alt": "A home in Holland — photo 4"
+        },
+        {
+          "n": 19,
+          "name": "photo-05",
+          "alt": "A home in Holland — photo 5"
+        },
+        {
+          "n": 23,
+          "name": "photo-06",
+          "alt": "A home in Holland — photo 6"
+        },
+        {
+          "n": 28,
+          "name": "photo-07",
+          "alt": "A home in Holland — photo 7"
+        },
+        {
+          "n": 32,
+          "name": "photo-08",
+          "alt": "A home in Holland — photo 8"
+        }
+      ]
+    }
+  ]
+}

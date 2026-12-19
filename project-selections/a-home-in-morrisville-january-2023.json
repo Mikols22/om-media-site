@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-morrisville-january-2023",
+  "title": "A Home in Morrisville — January 2023",
+  "type": "Commercial",
+  "locality": "Morrisville, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Morrisville, photographed in January 2023.",
+  "intro": [
+    "Residential photography in Morrisville: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2023",
+      "date": "2023-01-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 823844
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Morrisville — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "A home in Morrisville — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "A home in Morrisville — photo 3"
+        },
+        {
+          "n": 18,
+          "name": "photo-04",
+          "alt": "A home in Morrisville — photo 4"
+        },
+        {
+          "n": 23,
+          "name": "photo-05",
+          "alt": "A home in Morrisville — photo 5"
+        },
+        {
+          "n": 29,
+          "name": "photo-06",
+          "alt": "A home in Morrisville — photo 6"
+        },
+        {
+          "n": 34,
+          "name": "photo-07",
+          "alt": "A home in Morrisville — photo 7"
+        },
+        {
+          "n": 40,
+          "name": "photo-08",
+          "alt": "A home in Morrisville — photo 8"
+        }
+      ]
+    }
+  ]
+}

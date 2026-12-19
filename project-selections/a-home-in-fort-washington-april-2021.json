@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-fort-washington-april-2021",
+  "title": "A Home in Fort Washington — April 2021",
+  "type": "Commercial",
+  "locality": "Fort Washington, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Fort Washington, photographed in April 2021.",
+  "intro": [
+    "Residential photography in Fort Washington: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2021",
+      "date": "2021-04-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 241343
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Fort Washington — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "A home in Fort Washington — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "A home in Fort Washington — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "A home in Fort Washington — photo 4"
+        },
+        {
+          "n": 25,
+          "name": "photo-05",
+          "alt": "A home in Fort Washington — photo 5"
+        },
+        {
+          "n": 31,
+          "name": "photo-06",
+          "alt": "A home in Fort Washington — photo 6"
+        },
+        {
+          "n": 37,
+          "name": "photo-07",
+          "alt": "A home in Fort Washington — photo 7"
+        },
+        {
+          "n": 43,
+          "name": "photo-08",
+          "alt": "A home in Fort Washington — photo 8"
+        }
+      ]
+    }
+  ]
+}

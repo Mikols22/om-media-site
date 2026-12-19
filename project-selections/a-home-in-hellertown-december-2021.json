@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-hellertown-december-2021",
+  "title": "A Home in Hellertown — December 2021",
+  "type": "Commercial",
+  "locality": "Hellertown, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Hellertown, photographed in December 2021.",
+  "intro": [
+    "Residential photography in Hellertown: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2021",
+      "date": "2021-12-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 444499
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Hellertown — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "A home in Hellertown — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "A home in Hellertown — photo 3"
+        },
+        {
+          "n": 18,
+          "name": "photo-04",
+          "alt": "A home in Hellertown — photo 4"
+        },
+        {
+          "n": 23,
+          "name": "photo-05",
+          "alt": "A home in Hellertown — photo 5"
+        },
+        {
+          "n": 29,
+          "name": "photo-06",
+          "alt": "A home in Hellertown — photo 6"
+        },
+        {
+          "n": 34,
+          "name": "photo-07",
+          "alt": "A home in Hellertown — photo 7"
+        },
+        {
+          "n": 40,
+          "name": "photo-08",
+          "alt": "A home in Hellertown — photo 8"
+        }
+      ]
+    }
+  ]
+}

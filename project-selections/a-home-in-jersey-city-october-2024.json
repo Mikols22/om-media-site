@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-jersey-city-october-2024",
+  "title": "A Home in Jersey City — October 2024",
+  "type": "Commercial",
+  "locality": "Jersey City, NJ",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Jersey City, photographed in October 2024.",
+  "intro": [
+    "Residential photography in Jersey City: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2024",
+      "date": "2024-10-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1789896
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Jersey City — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "A home in Jersey City — photo 2"
+        },
+        {
+          "n": 14,
+          "name": "photo-03",
+          "alt": "A home in Jersey City — photo 3"
+        },
+        {
+          "n": 21,
+          "name": "photo-04",
+          "alt": "A home in Jersey City — photo 4"
+        },
+        {
+          "n": 28,
+          "name": "photo-05",
+          "alt": "A home in Jersey City — photo 5"
+        },
+        {
+          "n": 35,
+          "name": "photo-06",
+          "alt": "A home in Jersey City — photo 6"
+        },
+        {
+          "n": 41,
+          "name": "photo-07",
+          "alt": "A home in Jersey City — photo 7"
+        },
+        {
+          "n": 48,
+          "name": "photo-08",
+          "alt": "A home in Jersey City — photo 8"
+        }
+      ]
+    }
+  ]
+}

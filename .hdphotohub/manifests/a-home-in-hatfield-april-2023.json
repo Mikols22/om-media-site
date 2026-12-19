@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-hatfield-april-2023",
+  "b2Prefix": "Galleries/projects/a-home-in-hatfield-april-2023",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2023",
+      "date": "2023-04-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 913180
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 13,
+          "name": "photo-03"
+        },
+        {
+          "n": 19,
+          "name": "photo-04"
+        },
+        {
+          "n": 25,
+          "name": "photo-05"
+        },
+        {
+          "n": 31,
+          "name": "photo-06"
+        },
+        {
+          "n": 37,
+          "name": "photo-07"
+        },
+        {
+          "n": 43,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

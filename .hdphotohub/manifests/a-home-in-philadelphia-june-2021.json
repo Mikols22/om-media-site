@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-philadelphia-june-2021",
+  "b2Prefix": "Galleries/projects/a-home-in-philadelphia-june-2021",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2021",
+      "date": "2021-06-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 295532
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 14,
+          "name": "photo-03"
+        },
+        {
+          "n": 21,
+          "name": "photo-04"
+        },
+        {
+          "n": 28,
+          "name": "photo-05"
+        },
+        {
+          "n": 35,
+          "name": "photo-06"
+        },
+        {
+          "n": 41,
+          "name": "photo-07"
+        },
+        {
+          "n": 48,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

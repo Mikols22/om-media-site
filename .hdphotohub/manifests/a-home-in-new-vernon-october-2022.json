@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-new-vernon-october-2022",
+  "b2Prefix": "Galleries/projects/a-home-in-new-vernon-october-2022",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2022",
+      "date": "2022-10-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 779375
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 16,
+          "name": "photo-02"
+        },
+        {
+          "n": 31,
+          "name": "photo-03"
+        },
+        {
+          "n": 46,
+          "name": "photo-04"
+        },
+        {
+          "n": 62,
+          "name": "photo-05"
+        },
+        {
+          "n": 77,
+          "name": "photo-06"
+        },
+        {
+          "n": 92,
+          "name": "photo-07"
+        },
+        {
+          "n": 107,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

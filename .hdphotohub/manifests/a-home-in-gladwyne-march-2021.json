@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-gladwyne-march-2021",
+  "b2Prefix": "Galleries/projects/a-home-in-gladwyne-march-2021",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2021",
+      "date": "2021-03-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 227286
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 16,
+          "name": "photo-02"
+        },
+        {
+          "n": 31,
+          "name": "photo-03"
+        },
+        {
+          "n": 46,
+          "name": "photo-04"
+        },
+        {
+          "n": 60,
+          "name": "photo-05"
+        },
+        {
+          "n": 75,
+          "name": "photo-06"
+        },
+        {
+          "n": 90,
+          "name": "photo-07"
+        },
+        {
+          "n": 105,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

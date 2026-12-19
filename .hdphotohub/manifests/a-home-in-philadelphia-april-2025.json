@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-philadelphia-april-2025",
+  "b2Prefix": "Galleries/projects/a-home-in-philadelphia-april-2025",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2025",
+      "date": "2025-04-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2128780
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 12,
+          "name": "photo-02"
+        },
+        {
+          "n": 23,
+          "name": "photo-03"
+        },
+        {
+          "n": 34,
+          "name": "photo-04"
+        },
+        {
+          "n": 44,
+          "name": "photo-05"
+        },
+        {
+          "n": 55,
+          "name": "photo-06"
+        },
+        {
+          "n": 66,
+          "name": "photo-07"
+        },
+        {
+          "n": 77,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

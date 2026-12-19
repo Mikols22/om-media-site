@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-jackson-township-june-2022",
+  "title": "A Home in Jackson Township — June 2022",
+  "type": "Commercial",
+  "locality": "Jackson Township, NJ",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Jackson Township, photographed in June 2022.",
+  "intro": [
+    "Residential photography in Jackson Township: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2022",
+      "date": "2022-06-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 624490
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Jackson Township — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "A home in Jackson Township — photo 2"
+        },
+        {
+          "n": 20,
+          "name": "photo-03",
+          "alt": "A home in Jackson Township — photo 3"
+        },
+        {
+          "n": 30,
+          "name": "photo-04",
+          "alt": "A home in Jackson Township — photo 4"
+        },
+        {
+          "n": 40,
+          "name": "photo-05",
+          "alt": "A home in Jackson Township — photo 5"
+        },
+        {
+          "n": 50,
+          "name": "photo-06",
+          "alt": "A home in Jackson Township — photo 6"
+        },
+        {
+          "n": 59,
+          "name": "photo-07",
+          "alt": "A home in Jackson Township — photo 7"
+        },
+        {
+          "n": 69,
+          "name": "photo-08",
+          "alt": "A home in Jackson Township — photo 8"
+        }
+      ]
+    }
+  ]
+}

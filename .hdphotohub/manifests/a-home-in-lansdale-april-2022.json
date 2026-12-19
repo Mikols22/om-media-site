@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-lansdale-april-2022",
+  "b2Prefix": "Galleries/projects/a-home-in-lansdale-april-2022",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2022",
+      "date": "2022-04-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 513182
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 10,
+          "name": "photo-02"
+        },
+        {
+          "n": 20,
+          "name": "photo-03"
+        },
+        {
+          "n": 29,
+          "name": "photo-04"
+        },
+        {
+          "n": 38,
+          "name": "photo-05"
+        },
+        {
+          "n": 47,
+          "name": "photo-06"
+        },
+        {
+          "n": 57,
+          "name": "photo-07"
+        },
+        {
+          "n": 66,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

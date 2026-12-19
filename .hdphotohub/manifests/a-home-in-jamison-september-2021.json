@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-jamison-september-2021",
+  "b2Prefix": "Galleries/projects/a-home-in-jamison-september-2021",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2021",
+      "date": "2021-09-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 378409
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 11,
+          "name": "photo-02"
+        },
+        {
+          "n": 22,
+          "name": "photo-03"
+        },
+        {
+          "n": 32,
+          "name": "photo-04"
+        },
+        {
+          "n": 42,
+          "name": "photo-05"
+        },
+        {
+          "n": 52,
+          "name": "photo-06"
+        },
+        {
+          "n": 63,
+          "name": "photo-07"
+        },
+        {
+          "n": 73,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

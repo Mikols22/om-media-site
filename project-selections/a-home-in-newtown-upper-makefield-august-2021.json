@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-newtown-upper-makefield-august-2021",
+  "title": "A Home in Newtown, Upper Makefield — August 2021",
+  "type": "Commercial",
+  "locality": "Newtown, Upper Makefield, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Newtown, Upper Makefield, photographed in August 2021.",
+  "intro": [
+    "Residential photography in Newtown, Upper Makefield: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2021",
+      "date": "2021-08-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 337942
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Newtown, Upper Makefield — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "A home in Newtown, Upper Makefield — photo 2"
+        },
+        {
+          "n": 21,
+          "name": "photo-03",
+          "alt": "A home in Newtown, Upper Makefield — photo 3"
+        },
+        {
+          "n": 31,
+          "name": "photo-04",
+          "alt": "A home in Newtown, Upper Makefield — photo 4"
+        },
+        {
+          "n": 40,
+          "name": "photo-05",
+          "alt": "A home in Newtown, Upper Makefield — photo 5"
+        },
+        {
+          "n": 50,
+          "name": "photo-06",
+          "alt": "A home in Newtown, Upper Makefield — photo 6"
+        },
+        {
+          "n": 60,
+          "name": "photo-07",
+          "alt": "A home in Newtown, Upper Makefield — photo 7"
+        },
+        {
+          "n": 70,
+          "name": "photo-08",
+          "alt": "A home in Newtown, Upper Makefield — photo 8"
+        }
+      ]
+    }
+  ]
+}

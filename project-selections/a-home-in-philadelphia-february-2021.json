@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-philadelphia-february-2021",
+  "title": "A Home in Philadelphia — February 2021",
+  "type": "Commercial",
+  "locality": "Philadelphia, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Philadelphia, photographed in February 2021.",
+  "intro": [
+    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2021",
+      "date": "2021-02-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 213515
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Philadelphia — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "A home in Philadelphia — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "A home in Philadelphia — photo 3"
+        },
+        {
+          "n": 15,
+          "name": "photo-04",
+          "alt": "A home in Philadelphia — photo 4"
+        },
+        {
+          "n": 20,
+          "name": "photo-05",
+          "alt": "A home in Philadelphia — photo 5"
+        },
+        {
+          "n": 25,
+          "name": "photo-06",
+          "alt": "A home in Philadelphia — photo 6"
+        },
+        {
+          "n": 29,
+          "name": "photo-07",
+          "alt": "A home in Philadelphia — photo 7"
+        },
+        {
+          "n": 34,
+          "name": "photo-08",
+          "alt": "A home in Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

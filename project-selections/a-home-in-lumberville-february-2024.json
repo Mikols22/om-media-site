@@ -1,0 +1,60 @@
+{
+  "slug": "a-home-in-lumberville-february-2024",
+  "title": "A Home in Lumberville — February 2024",
+  "type": "Commercial",
+  "locality": "Lumberville, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Lumberville, photographed in February 2024.",
+  "intro": [
+    "Residential photography in Lumberville: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2024",
+      "date": "2024-02-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1316965
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Lumberville — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "A home in Lumberville — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "A home in Lumberville — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "A home in Lumberville — photo 4"
+        },
+        {
+          "n": 5,
+          "name": "photo-05",
+          "alt": "A home in Lumberville — photo 5"
+        },
+        {
+          "n": 6,
+          "name": "photo-06",
+          "alt": "A home in Lumberville — photo 6"
+        }
+      ]
+    }
+  ]
+}

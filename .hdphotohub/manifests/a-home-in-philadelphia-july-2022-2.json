@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-philadelphia-july-2022-2",
+  "b2Prefix": "Galleries/projects/a-home-in-philadelphia-july-2022-2",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2022",
+      "date": "2022-07-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 628463
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 11,
+          "name": "photo-04"
+        },
+        {
+          "n": 15,
+          "name": "photo-05"
+        },
+        {
+          "n": 18,
+          "name": "photo-06"
+        },
+        {
+          "n": 22,
+          "name": "photo-07"
+        },
+        {
+          "n": 25,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

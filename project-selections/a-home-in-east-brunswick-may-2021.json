@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-east-brunswick-may-2021",
+  "title": "A Home in East Brunswick — May 2021",
+  "type": "Commercial",
+  "locality": "East Brunswick, NJ",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in East Brunswick, photographed in May 2021.",
+  "intro": [
+    "Residential photography in East Brunswick: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2021",
+      "date": "2021-05-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 282604
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in East Brunswick — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "A home in East Brunswick — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "A home in East Brunswick — photo 3"
+        },
+        {
+          "n": 15,
+          "name": "photo-04",
+          "alt": "A home in East Brunswick — photo 4"
+        },
+        {
+          "n": 19,
+          "name": "photo-05",
+          "alt": "A home in East Brunswick — photo 5"
+        },
+        {
+          "n": 24,
+          "name": "photo-06",
+          "alt": "A home in East Brunswick — photo 6"
+        },
+        {
+          "n": 28,
+          "name": "photo-07",
+          "alt": "A home in East Brunswick — photo 7"
+        },
+        {
+          "n": 33,
+          "name": "photo-08",
+          "alt": "A home in East Brunswick — photo 8"
+        }
+      ]
+    }
+  ]
+}

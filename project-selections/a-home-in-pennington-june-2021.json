@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-pennington-june-2021",
+  "title": "A Home in Pennington — June 2021",
+  "type": "Commercial",
+  "locality": "Pennington, NJ",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Pennington, photographed in June 2021.",
+  "intro": [
+    "Residential photography in Pennington: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2021",
+      "date": "2021-06-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 295421
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "photo-01",
+          "alt": "A home in Pennington — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "A home in Pennington — photo 2"
+        },
+        {
+          "n": 14,
+          "name": "photo-03",
+          "alt": "A home in Pennington — photo 3"
+        },
+        {
+          "n": 20,
+          "name": "photo-04",
+          "alt": "A home in Pennington — photo 4"
+        },
+        {
+          "n": 27,
+          "name": "photo-05",
+          "alt": "A home in Pennington — photo 5"
+        },
+        {
+          "n": 33,
+          "name": "photo-06",
+          "alt": "A home in Pennington — photo 6"
+        },
+        {
+          "n": 40,
+          "name": "photo-07",
+          "alt": "A home in Pennington — photo 7"
+        },
+        {
+          "n": 46,
+          "name": "photo-08",
+          "alt": "A home in Pennington — photo 8"
+        }
+      ]
+    }
+  ]
+}

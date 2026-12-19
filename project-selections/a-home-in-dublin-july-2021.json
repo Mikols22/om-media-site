@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-dublin-july-2021",
+  "title": "A Home in Dublin — July 2021",
+  "type": "Commercial",
+  "locality": "Dublin, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Dublin, photographed in July 2021.",
+  "intro": [
+    "Residential photography in Dublin: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2021",
+      "date": "2021-07-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 310802
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Dublin — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "A home in Dublin — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "A home in Dublin — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "A home in Dublin — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "A home in Dublin — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "A home in Dublin — photo 6"
+        },
+        {
+          "n": 26,
+          "name": "photo-07",
+          "alt": "A home in Dublin — photo 7"
+        },
+        {
+          "n": 30,
+          "name": "photo-08",
+          "alt": "A home in Dublin — photo 8"
+        }
+      ]
+    }
+  ]
+}

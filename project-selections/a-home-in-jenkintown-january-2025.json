@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-jenkintown-january-2025",
+  "title": "A Home in Jenkintown — January 2025",
+  "type": "Commercial",
+  "locality": "Jenkintown, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Jenkintown, photographed in January 2025.",
+  "intro": [
+    "Residential photography in Jenkintown: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2025",
+      "date": "2025-01-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1914063
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Jenkintown — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "A home in Jenkintown — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "A home in Jenkintown — photo 3"
+        },
+        {
+          "n": 17,
+          "name": "photo-04",
+          "alt": "A home in Jenkintown — photo 4"
+        },
+        {
+          "n": 22,
+          "name": "photo-05",
+          "alt": "A home in Jenkintown — photo 5"
+        },
+        {
+          "n": 27,
+          "name": "photo-06",
+          "alt": "A home in Jenkintown — photo 6"
+        },
+        {
+          "n": 33,
+          "name": "photo-07",
+          "alt": "A home in Jenkintown — photo 7"
+        },
+        {
+          "n": 38,
+          "name": "photo-08",
+          "alt": "A home in Jenkintown — photo 8"
+        }
+      ]
+    }
+  ]
+}

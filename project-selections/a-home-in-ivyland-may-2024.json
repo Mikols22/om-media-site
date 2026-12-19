@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-ivyland-may-2024",
+  "title": "A Home in Ivyland — May 2024",
+  "type": "Commercial",
+  "locality": "Ivyland, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Ivyland, photographed in May 2024.",
+  "intro": [
+    "Residential photography in Ivyland: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2024",
+      "date": "2024-05-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1481150
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Ivyland — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "A home in Ivyland — photo 2"
+        },
+        {
+          "n": 14,
+          "name": "photo-03",
+          "alt": "A home in Ivyland — photo 3"
+        },
+        {
+          "n": 20,
+          "name": "photo-04",
+          "alt": "A home in Ivyland — photo 4"
+        },
+        {
+          "n": 27,
+          "name": "photo-05",
+          "alt": "A home in Ivyland — photo 5"
+        },
+        {
+          "n": 33,
+          "name": "photo-06",
+          "alt": "A home in Ivyland — photo 6"
+        },
+        {
+          "n": 40,
+          "name": "photo-07",
+          "alt": "A home in Ivyland — photo 7"
+        },
+        {
+          "n": 46,
+          "name": "photo-08",
+          "alt": "A home in Ivyland — photo 8"
+        }
+      ]
+    }
+  ]
+}

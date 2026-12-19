@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-lansdale-april-2023",
+  "title": "A Home in Lansdale — April 2023",
+  "type": "Commercial",
+  "locality": "Lansdale, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Lansdale, photographed in April 2023.",
+  "intro": [
+    "Residential photography in Lansdale: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2023",
+      "date": "2023-04-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 917229
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Lansdale — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "A home in Lansdale — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "A home in Lansdale — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "A home in Lansdale — photo 4"
+        },
+        {
+          "n": 13,
+          "name": "photo-05",
+          "alt": "A home in Lansdale — photo 5"
+        },
+        {
+          "n": 16,
+          "name": "photo-06",
+          "alt": "A home in Lansdale — photo 6"
+        },
+        {
+          "n": 19,
+          "name": "photo-07",
+          "alt": "A home in Lansdale — photo 7"
+        },
+        {
+          "n": 22,
+          "name": "photo-08",
+          "alt": "A home in Lansdale — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-flemington-july-2023",
+  "b2Prefix": "Galleries/projects/a-home-in-flemington-july-2023",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2023",
+      "date": "2023-07-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1051207
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 11,
+          "name": "photo-03"
+        },
+        {
+          "n": 16,
+          "name": "photo-04"
+        },
+        {
+          "n": 21,
+          "name": "photo-05"
+        },
+        {
+          "n": 26,
+          "name": "photo-06"
+        },
+        {
+          "n": 31,
+          "name": "photo-07"
+        },
+        {
+          "n": 36,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-new-hope-june-2022-2",
+  "b2Prefix": "Galleries/projects/a-home-in-new-hope-june-2022-2",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2022",
+      "date": "2022-06-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 604733
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 12,
+          "name": "photo-02"
+        },
+        {
+          "n": 22,
+          "name": "photo-03"
+        },
+        {
+          "n": 33,
+          "name": "photo-04"
+        },
+        {
+          "n": 43,
+          "name": "photo-05"
+        },
+        {
+          "n": 54,
+          "name": "photo-06"
+        },
+        {
+          "n": 64,
+          "name": "photo-07"
+        },
+        {
+          "n": 75,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

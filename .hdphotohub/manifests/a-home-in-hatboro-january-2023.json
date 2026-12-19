@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-hatboro-january-2023",
+  "b2Prefix": "Galleries/projects/a-home-in-hatboro-january-2023",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2023",
+      "date": "2023-01-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 824881
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 13,
+          "name": "photo-04"
+        },
+        {
+          "n": 17,
+          "name": "photo-05"
+        },
+        {
+          "n": 21,
+          "name": "photo-06"
+        },
+        {
+          "n": 25,
+          "name": "photo-07"
+        },
+        {
+          "n": 29,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

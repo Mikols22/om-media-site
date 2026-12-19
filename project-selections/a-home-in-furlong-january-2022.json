@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-furlong-january-2022",
+  "title": "A Home in Furlong — January 2022",
+  "type": "Commercial",
+  "locality": "Furlong, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Furlong, photographed in January 2022.",
+  "intro": [
+    "Residential photography in Furlong: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2022",
+      "date": "2022-01-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 464968
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Furlong — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "A home in Furlong — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "A home in Furlong — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "A home in Furlong — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "A home in Furlong — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "A home in Furlong — photo 6"
+        },
+        {
+          "n": 26,
+          "name": "photo-07",
+          "alt": "A home in Furlong — photo 7"
+        },
+        {
+          "n": 30,
+          "name": "photo-08",
+          "alt": "A home in Furlong — photo 8"
+        }
+      ]
+    }
+  ]
+}
