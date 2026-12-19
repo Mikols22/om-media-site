@@ -1,0 +1,92 @@
+{
+  "slug": "house-newtown-kate-lee",
+  "title": "A House in Newtown — Kate Lee Designs",
+  "type": "Commercial",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Kate Lee",
+    "role": "Interior Designer",
+    "company": "Kate Lee Designs"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Styling photography",
+    "Aerial photography"
+  ],
+  "description": "Interiors by Kate Lee Designs in a large Newtown house — navy velvet, black iron, pop art and a covered outdoor room.",
+  "intro": [
+    "The designer worked with strong contrasts here — white walls against near-black floors, a black iron stair rail, navy velvet, and big, colourful art — so the set is shot to keep the blacks deep and the whites clean without either one swallowing the other.",
+    "The art is part of the scheme and is given room in the frames, and so is the dog, who has the run of the house and belongs in the portfolio as much as the furniture does."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2193774
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "aerial",
+          "alt": "The house and its lawn from the air"
+        },
+        {
+          "n": 2,
+          "name": "stair",
+          "alt": "The curving stair with a black iron rail"
+        },
+        {
+          "n": 3,
+          "name": "dining",
+          "alt": "The dining room and a crystal chandelier"
+        },
+        {
+          "n": 9,
+          "name": "family-room",
+          "alt": "Family room in navy velvet by the windows"
+        },
+        {
+          "n": 14,
+          "name": "kitchen",
+          "alt": "The kitchen island under glass pendants"
+        },
+        {
+          "n": 27,
+          "name": "great-room",
+          "alt": "The great room under timber beams"
+        },
+        {
+          "n": 28,
+          "name": "living-room",
+          "alt": "A living room in grey and fur throws"
+        },
+        {
+          "n": 16,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 18,
+          "name": "bath",
+          "alt": "A bath under a crystal chandelier on a patterned floor"
+        },
+        {
+          "n": 35,
+          "name": "outdoor-room",
+          "alt": "The covered outdoor room with a stone fireplace"
+        },
+        {
+          "n": 33,
+          "name": "dog",
+          "alt": "The family's French bulldog"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "shore-house-stone-harbor-wolstenholme",
+  "b2Prefix": "Galleries/projects/shore-house-stone-harbor-wolstenholme",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-07-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2429036
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "twilight-front"
+        },
+        {
+          "n": 66,
+          "name": "twilight-pool"
+        },
+        {
+          "n": 4,
+          "name": "front"
+        },
+        {
+          "n": 16,
+          "name": "great-room"
+        },
+        {
+          "n": 24,
+          "name": "living-room"
+        },
+        {
+          "n": 37,
+          "name": "kitchen"
+        },
+        {
+          "n": 39,
+          "name": "range"
+        },
+        {
+          "n": 12,
+          "name": "bar"
+        },
+        {
+          "n": 48,
+          "name": "bedroom"
+        },
+        {
+          "n": 7,
+          "name": "shower"
+        },
+        {
+          "n": 65,
+          "name": "porch"
+        },
+        {
+          "n": 14,
+          "name": "bunk-room"
+        }
+      ]
+    }
+  ]
+}

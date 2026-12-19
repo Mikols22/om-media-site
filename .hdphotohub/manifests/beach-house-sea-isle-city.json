@@ -1,0 +1,61 @@
+{
+  "slug": "beach-house-sea-isle-city",
+  "b2Prefix": "Galleries/projects/beach-house-sea-isle-city",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2465854
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "aerial"
+        },
+        {
+          "n": 25,
+          "name": "deck"
+        },
+        {
+          "n": 27,
+          "name": "deck-view"
+        },
+        {
+          "n": 32,
+          "name": "living-room"
+        },
+        {
+          "n": 35,
+          "name": "great-room"
+        },
+        {
+          "n": 40,
+          "name": "dining"
+        },
+        {
+          "n": 21,
+          "name": "powder-room"
+        },
+        {
+          "n": 7,
+          "name": "green-vanity"
+        },
+        {
+          "n": 16,
+          "name": "bunk-room"
+        },
+        {
+          "n": 49,
+          "name": "plunge-pool"
+        }
+      ]
+    }
+  ]
+}

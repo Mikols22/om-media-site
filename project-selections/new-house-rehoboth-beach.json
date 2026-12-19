@@ -1,0 +1,92 @@
+{
+  "slug": "new-house-rehoboth-beach",
+  "title": "A New House — Rehoboth Beach",
+  "type": "Commercial",
+  "locality": "Rehoboth Beach, DE",
+  "client": {
+    "name": "Joey Fragomele",
+    "role": "Builder",
+    "company": "Colonial Construction"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "A new house in Rehoboth Beach by Colonial Construction — coral front doors, white oak inside, and a screened porch onto the pines.",
+  "intro": [
+    "The house is quiet on the outside — white siding, black windows, a pair of coral doors — so the exteriors are kept simple and symmetrical, and the colour does the talking.",
+    "Inside it gets louder: a fish-print wallpaper in the bath, a bright painting over every room, rattan pendants, and a lit quartzite counter that glows from behind. The builder's finish shows in the oak floors, the stair and the detail at the counter edge, so those get their own frames."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2312644
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house across the lawn under the pines"
+        },
+        {
+          "n": 4,
+          "name": "entry",
+          "alt": "The entry with coral double doors"
+        },
+        {
+          "n": 12,
+          "name": "great-room",
+          "alt": "The great room and kitchen under rattan pendants"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen island and range"
+        },
+        {
+          "n": 18,
+          "name": "living-room",
+          "alt": "Living room around a low coffee table"
+        },
+        {
+          "n": 20,
+          "name": "dining",
+          "alt": "Round dining table by black-framed doors"
+        },
+        {
+          "n": 23,
+          "name": "bedroom",
+          "alt": "A bedroom in white and coral"
+        },
+        {
+          "n": 25,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom under a tray ceiling"
+        },
+        {
+          "n": 26,
+          "name": "bath",
+          "alt": "A freestanding tub against floral wallpaper"
+        },
+        {
+          "n": 22,
+          "name": "porch",
+          "alt": "The screened porch onto the trees"
+        },
+        {
+          "n": 28,
+          "name": "lit-quartzite",
+          "alt": "Backlit quartzite on the counter"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "kitchen-remodel-hatfield",
+  "b2Prefix": "Galleries/projects/kitchen-remodel-hatfield",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2558968
+      },
+      "select": [
+        {
+          "n": 40,
+          "name": "kitchen"
+        },
+        {
+          "n": 37,
+          "name": "kitchen-sink"
+        },
+        {
+          "n": 10,
+          "name": "range-wall"
+        },
+        {
+          "n": 11,
+          "name": "ovens"
+        },
+        {
+          "n": 16,
+          "name": "marble-edge"
+        },
+        {
+          "n": 24,
+          "name": "knife-drawer"
+        },
+        {
+          "n": 27,
+          "name": "spice-drawer"
+        },
+        {
+          "n": 22,
+          "name": "styled-counter"
+        },
+        {
+          "n": 6,
+          "name": "credenza"
+        },
+        {
+          "n": 3,
+          "name": "laundry"
+        }
+      ]
+    }
+  ]
+}

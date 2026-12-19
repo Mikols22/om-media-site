@@ -1,0 +1,57 @@
+{
+  "slug": "outdoor-rooms-woodsmith-construction",
+  "b2Prefix": "Galleries/projects/outdoor-rooms-woodsmith-construction",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2287135
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "screened-porch"
+        },
+        {
+          "n": 3,
+          "name": "porch-interior"
+        },
+        {
+          "n": 5,
+          "name": "porch-view"
+        },
+        {
+          "n": 11,
+          "name": "cedar-ceiling"
+        },
+        {
+          "n": 17,
+          "name": "pavilion"
+        },
+        {
+          "n": 19,
+          "name": "pool-and-pavilion"
+        },
+        {
+          "n": 21,
+          "name": "pavilion-interior"
+        },
+        {
+          "n": 25,
+          "name": "covered-deck"
+        },
+        {
+          "n": 26,
+          "name": "covered-deck-wide"
+        },
+        {
+          "n": 30,
+          "name": "covered-deck-exterior"
+        }
+      ]
+    }
+  ]
+}

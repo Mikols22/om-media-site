@@ -1,0 +1,86 @@
+{
+  "slug": "shore-house-interiors-avalon-color-crown",
+  "title": "A Shore House Interior — Avalon",
+  "type": "Commercial",
+  "locality": "Avalon, NJ",
+  "client": {
+    "name": "Color & Crown Interior Design",
+    "role": "Interior Designer"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Styling photography",
+    "Brand photography"
+  ],
+  "description": "Interiors by Color & Crown in an Avalon shore house — pale blues, woven textures, and the designer at work in the rooms.",
+  "intro": [
+    "A light, soft scheme like this is easy to overexpose into nothing, so the frames are held back enough to keep the pale blue in the upholstery and the pattern in the wallpaper and the stair runner — the details are the design here, and they have to survive.",
+    "Part of the set is shot for the designer's own brand, with her styling the dining table and sitting in the rooms, so the portfolio shows the person as well as the work."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2444787
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "living-room",
+          "alt": "Living room in white and pale blue under a vaulted ceiling"
+        },
+        {
+          "n": 3,
+          "name": "open-plan",
+          "alt": "Living room looking through to the kitchen"
+        },
+        {
+          "n": 9,
+          "name": "kitchen",
+          "alt": "Kitchen with rattan stools at the island"
+        },
+        {
+          "n": 14,
+          "name": "dining-table",
+          "alt": "Round dining table set with greenery"
+        },
+        {
+          "n": 10,
+          "name": "styling",
+          "alt": "The designer styling the dining table"
+        },
+        {
+          "n": 20,
+          "name": "family-room",
+          "alt": "Family room around a timber ottoman"
+        },
+        {
+          "n": 21,
+          "name": "designer",
+          "alt": "The designer in the family room"
+        },
+        {
+          "n": 18,
+          "name": "stair",
+          "alt": "The stair and its patterned runner"
+        },
+        {
+          "n": 16,
+          "name": "fabric-detail",
+          "alt": "Pleated shade against floral wallpaper"
+        },
+        {
+          "n": 33,
+          "name": "stair-hall",
+          "alt": "Console table at the foot of the stair"
+        }
+      ]
+    }
+  ]
+}

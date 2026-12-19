@@ -1,0 +1,57 @@
+{
+  "slug": "industrial-park-flemington-larken",
+  "b2Prefix": "Galleries/projects/industrial-park-flemington-larken",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2276044
+      },
+      "select": [
+        {
+          "n": 9,
+          "name": "park-aerial"
+        },
+        {
+          "n": 11,
+          "name": "aerial-front"
+        },
+        {
+          "n": 1,
+          "name": "frontage"
+        },
+        {
+          "n": 32,
+          "name": "office-corner"
+        },
+        {
+          "n": 17,
+          "name": "building"
+        },
+        {
+          "n": 66,
+          "name": "entrance"
+        },
+        {
+          "n": 76,
+          "name": "loading-docks"
+        },
+        {
+          "n": 62,
+          "name": "warehouse"
+        },
+        {
+          "n": 53,
+          "name": "warehouse-wide"
+        },
+        {
+          "n": 55,
+          "name": "office"
+        }
+      ]
+    }
+  ]
+}

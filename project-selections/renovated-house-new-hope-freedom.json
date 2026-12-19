@@ -1,0 +1,93 @@
+{
+  "slug": "renovated-house-new-hope-freedom",
+  "title": "A Renovated House — New Hope",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Steve Turbyfill",
+    "role": "General Contractor",
+    "company": "Freedom General Contractors"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Detail photography",
+    "Aerial photography"
+  ],
+  "description": "A whole-house renovation in New Hope by Freedom General Contractors — a new great room with a wall of glass, and a kitchen in cream and quartzite.",
+  "intro": [
+    "The big change in this house is the great room: a vaulted addition with windows on three sides looking straight into the trees. It is shot square to its fireplace wall at the hour when the outside and inside exposures are close, so the view reads without the room going dark.",
+    "The kitchen is all cream cabinetry and a wild, rust-veined quartzite, and the set spends time on it — the hood and open shelves, the slab up close, the brass pulls against the stone. The aerial at the start shows how the addition sits on the back of the original house."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2240815
+      },
+      "images": [
+        {
+          "n": 4,
+          "name": "aerial",
+          "alt": "The house and new addition from the air"
+        },
+        {
+          "n": 2,
+          "name": "house",
+          "alt": "The house across the lawn"
+        },
+        {
+          "n": 15,
+          "name": "great-room",
+          "alt": "The great room with windows on three sides"
+        },
+        {
+          "n": 27,
+          "name": "fireplace-wall",
+          "alt": "The fireplace wall between two big windows"
+        },
+        {
+          "n": 9,
+          "name": "kitchen",
+          "alt": "The kitchen in cream cabinetry with an island"
+        },
+        {
+          "n": 20,
+          "name": "range",
+          "alt": "The range under a plaster hood and open shelves"
+        },
+        {
+          "n": 21,
+          "name": "quartzite",
+          "alt": "The quartzite slab up close"
+        },
+        {
+          "n": 24,
+          "name": "pulls",
+          "alt": "Brass pulls against the quartzite"
+        },
+        {
+          "n": 14,
+          "name": "dining",
+          "alt": "The dining room and a long timber table"
+        },
+        {
+          "n": 36,
+          "name": "bedroom",
+          "alt": "A bedroom opening to the garden"
+        },
+        {
+          "n": 48,
+          "name": "copper-sink",
+          "alt": "A copper vessel sink and brass faucet"
+        }
+      ]
+    }
+  ]
+}

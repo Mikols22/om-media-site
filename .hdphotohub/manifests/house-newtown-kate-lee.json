@@ -1,0 +1,61 @@
+{
+  "slug": "house-newtown-kate-lee",
+  "b2Prefix": "Galleries/projects/house-newtown-kate-lee",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2193774
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "aerial"
+        },
+        {
+          "n": 2,
+          "name": "stair"
+        },
+        {
+          "n": 3,
+          "name": "dining"
+        },
+        {
+          "n": 9,
+          "name": "family-room"
+        },
+        {
+          "n": 14,
+          "name": "kitchen"
+        },
+        {
+          "n": 27,
+          "name": "great-room"
+        },
+        {
+          "n": 28,
+          "name": "living-room"
+        },
+        {
+          "n": 16,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 18,
+          "name": "bath"
+        },
+        {
+          "n": 35,
+          "name": "outdoor-room"
+        },
+        {
+          "n": 33,
+          "name": "dog"
+        }
+      ]
+    }
+  ]
+}

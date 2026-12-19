@@ -1,0 +1,57 @@
+{
+  "slug": "kitchen-and-powder-room-new-hope-zaveta",
+  "b2Prefix": "Galleries/projects/kitchen-and-powder-room-new-hope-zaveta",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2253026
+      },
+      "select": [
+        {
+          "n": 34,
+          "name": "kitchen"
+        },
+        {
+          "n": 35,
+          "name": "kitchen-wide"
+        },
+        {
+          "n": 11,
+          "name": "kitchen-window"
+        },
+        {
+          "n": 15,
+          "name": "sink"
+        },
+        {
+          "n": 17,
+          "name": "pendants"
+        },
+        {
+          "n": 24,
+          "name": "range-knobs"
+        },
+        {
+          "n": 26,
+          "name": "pulls"
+        },
+        {
+          "n": 18,
+          "name": "place-setting"
+        },
+        {
+          "n": 40,
+          "name": "powder-room"
+        },
+        {
+          "n": 7,
+          "name": "faucet"
+        }
+      ]
+    }
+  ]
+}

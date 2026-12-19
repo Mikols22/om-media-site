@@ -1,0 +1,86 @@
+{
+  "slug": "industrial-park-flemington-larken",
+  "title": "Industrial Park — Flemington",
+  "type": "Commercial",
+  "locality": "Flemington, NJ",
+  "client": {
+    "name": "Larken Associates",
+    "role": "Developer"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Aerial photography",
+    "Commercial real estate photography"
+  ],
+  "description": "A new flex-industrial park in Flemington for Larken Associates — the buildings from the air, the glass office corners, and the warehouse space inside.",
+  "intro": [
+    "Industrial buildings are leased on numbers, but the photographs still decide who picks up the phone. The aerials give the site plan in one frame — how many buildings, how much parking, how close the highway is — and the ground-level frames show the things a tenant asks about: the glass office corner, the drive-in doors and the loading docks.",
+    "Inside, the warehouse bays are empty and very large, so they are shot from the corner with the full ceiling height in frame, and the office suites are kept bright and plain to show they are ready to move into."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2276044
+      },
+      "images": [
+        {
+          "n": 9,
+          "name": "park-aerial",
+          "alt": "The park from the air, farmland behind"
+        },
+        {
+          "n": 11,
+          "name": "aerial-front",
+          "alt": "The buildings and their loading courts from above"
+        },
+        {
+          "n": 1,
+          "name": "frontage",
+          "alt": "The frontage of one building"
+        },
+        {
+          "n": 32,
+          "name": "office-corner",
+          "alt": "A glazed office corner on one building"
+        },
+        {
+          "n": 17,
+          "name": "building",
+          "alt": "A building and its landscaped entrance"
+        },
+        {
+          "n": 66,
+          "name": "entrance",
+          "alt": "A tenant entrance under a blue canopy"
+        },
+        {
+          "n": 76,
+          "name": "loading-docks",
+          "alt": "Loading docks and steel stair"
+        },
+        {
+          "n": 62,
+          "name": "warehouse",
+          "alt": "An empty warehouse bay"
+        },
+        {
+          "n": 53,
+          "name": "warehouse-wide",
+          "alt": "A warehouse bay from the corner"
+        },
+        {
+          "n": 55,
+          "name": "office",
+          "alt": "An office suite with a window to the trees"
+        }
+      ]
+    }
+  ]
+}

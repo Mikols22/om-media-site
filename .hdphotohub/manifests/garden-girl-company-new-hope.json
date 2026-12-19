@@ -1,0 +1,57 @@
+{
+  "slug": "garden-girl-company-new-hope",
+  "b2Prefix": "Galleries/projects/garden-girl-company-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2296736
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "estate-aerial"
+        },
+        {
+          "n": 17,
+          "name": "terrace-aerial"
+        },
+        {
+          "n": 2,
+          "name": "house"
+        },
+        {
+          "n": 9,
+          "name": "roses"
+        },
+        {
+          "n": 23,
+          "name": "pool-garden"
+        },
+        {
+          "n": 25,
+          "name": "planter"
+        },
+        {
+          "n": 26,
+          "name": "flowers"
+        },
+        {
+          "n": 41,
+          "name": "planter-detail"
+        },
+        {
+          "n": 10,
+          "name": "watering"
+        },
+        {
+          "n": 32,
+          "name": "truck"
+        }
+      ]
+    }
+  ]
+}

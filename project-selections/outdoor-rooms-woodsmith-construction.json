@@ -1,0 +1,85 @@
+{
+  "slug": "outdoor-rooms-woodsmith-construction",
+  "title": "Outdoor Rooms — Woodsmith Construction",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Woodsmith Construction",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Exterior photography"
+  ],
+  "description": "Screened porches, pool pavilions and covered decks built by Woodsmith Construction across Bucks County.",
+  "intro": [
+    "Outdoor rooms are sold on two things: how they sit against the house, and what it feels like to be inside them. So each structure is shot both ways — from the lawn to show the roofline tying into the house, and from inside to show the ceiling, the light and the view out.",
+    "The cedar ceilings are the builder's signature and are lit and exposed to keep their colour, especially in the screened porch where the string lights make them glow."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2287135
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "screened-porch",
+          "alt": "A screened porch added to the back of a house"
+        },
+        {
+          "n": 3,
+          "name": "porch-interior",
+          "alt": "Inside the screened porch under string lights"
+        },
+        {
+          "n": 5,
+          "name": "porch-view",
+          "alt": "The porch looking out over the lawn"
+        },
+        {
+          "n": 11,
+          "name": "cedar-ceiling",
+          "alt": "The cedar ceiling and its trusses"
+        },
+        {
+          "n": 17,
+          "name": "pavilion",
+          "alt": "A pool pavilion beside a spa"
+        },
+        {
+          "n": 19,
+          "name": "pool-and-pavilion",
+          "alt": "The pool, spa and pavilion"
+        },
+        {
+          "n": 21,
+          "name": "pavilion-interior",
+          "alt": "Outdoor kitchen and seating under the pavilion"
+        },
+        {
+          "n": 25,
+          "name": "covered-deck",
+          "alt": "A covered deck with ceiling fans"
+        },
+        {
+          "n": 26,
+          "name": "covered-deck-wide",
+          "alt": "The covered deck and its furniture"
+        },
+        {
+          "n": 30,
+          "name": "covered-deck-exterior",
+          "alt": "The covered deck from the lawn"
+        }
+      ]
+    }
+  ]
+}

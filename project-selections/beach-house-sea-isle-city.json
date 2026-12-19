@@ -1,0 +1,103 @@
+{
+  "slug": "beach-house-sea-isle-city",
+  "title": "A Beach House — Sea Isle City",
+  "type": "Commercial",
+  "locality": "Sea Isle City, NJ",
+  "client": [
+    {
+      "name": "Allison Morgan",
+      "role": "Interior Designer",
+      "company": "Outside Interiors"
+    },
+    {
+      "name": "McLaughlin Construction",
+      "role": "Builder"
+    },
+    {
+      "name": "Hargest Cabinetry",
+      "role": "Cabinetmaker"
+    }
+  ],
+  "industries": [
+    "interior-design",
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A new house on the dunes at Sea Isle City — built by McLaughlin Construction, cabinetry by Hargest, interiors by Outside Interiors.",
+  "intro": [
+    "The house sits right on the dune line with the ocean behind it, so the exteriors are taken from the air and from the street at an angle that keeps both the building and the beach in frame. The deck, with its glass rail and outdoor kitchen, is the room the house was built around.",
+    "Inside, the designer leaned on pattern — a botanical wallpaper in the dining room, a deep blue paper in the powder room, a green vanity, bunk rooms for a crowd — and the set gives each of those a frame of its own between the wide shots of the main floor."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2465854
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house over the dunes from the street"
+        },
+        {
+          "n": 4,
+          "name": "aerial",
+          "alt": "The house and its decks from the air"
+        },
+        {
+          "n": 25,
+          "name": "deck",
+          "alt": "The covered deck over the dunes"
+        },
+        {
+          "n": 27,
+          "name": "deck-view",
+          "alt": "Looking from the deck across the dunes to the ocean"
+        },
+        {
+          "n": 32,
+          "name": "living-room",
+          "alt": "Living room under a woven pendant"
+        },
+        {
+          "n": 35,
+          "name": "great-room",
+          "alt": "The great room with a linear fireplace"
+        },
+        {
+          "n": 40,
+          "name": "dining",
+          "alt": "Dining room with a botanical mural"
+        },
+        {
+          "n": 21,
+          "name": "powder-room",
+          "alt": "A powder room in deep blue paper and brass"
+        },
+        {
+          "n": 7,
+          "name": "green-vanity",
+          "alt": "A green vanity under a round mirror"
+        },
+        {
+          "n": 16,
+          "name": "bunk-room",
+          "alt": "A bunk room in navy plaid"
+        },
+        {
+          "n": 49,
+          "name": "plunge-pool",
+          "alt": "The plunge pool in the side garden"
+        }
+      ]
+    }
+  ]
+}

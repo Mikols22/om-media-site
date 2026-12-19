@@ -1,0 +1,86 @@
+{
+  "slug": "garden-girl-company-new-hope",
+  "title": "The Garden Girl Company — New Hope",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "The Garden Girl Company",
+    "role": "Client"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Brand photography",
+    "Garden photography",
+    "Aerial photography"
+  ],
+  "description": "A brand shoot for a New Hope garden company — the estate gardens they keep, from the air and up close, and the crew at work in them.",
+  "intro": [
+    "A garden company's work changes every week, so the shoot was timed for early summer when the beds were full: roses along the fence, planters spilling over at the door, the pool garden in flower. The aerials show the scale of the property they look after; the close frames show the planting itself.",
+    "The brand half follows the team — watering, unloading mulch from the truck, working the beds — because a client choosing a garden company is choosing the people who will be on their property every week."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2296736
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "estate-aerial",
+          "alt": "The property and its gardens from the air"
+        },
+        {
+          "n": 17,
+          "name": "terrace-aerial",
+          "alt": "The terrace and planting from directly above"
+        },
+        {
+          "n": 2,
+          "name": "house",
+          "alt": "The house and its planted front"
+        },
+        {
+          "n": 9,
+          "name": "roses",
+          "alt": "Roses along the fence beside a stone path"
+        },
+        {
+          "n": 23,
+          "name": "pool-garden",
+          "alt": "The pool garden and pavilion"
+        },
+        {
+          "n": 25,
+          "name": "planter",
+          "alt": "A large planter by the pool"
+        },
+        {
+          "n": 26,
+          "name": "flowers",
+          "alt": "Flowers in a mixed bed, up close"
+        },
+        {
+          "n": 41,
+          "name": "planter-detail",
+          "alt": "A planter spilling over on the brick terrace"
+        },
+        {
+          "n": 10,
+          "name": "watering",
+          "alt": "Watering the beds along the house"
+        },
+        {
+          "n": 32,
+          "name": "truck",
+          "alt": "Unloading mulch from the company truck"
+        }
+      ]
+    }
+  ]
+}

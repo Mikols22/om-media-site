@@ -1,0 +1,88 @@
+{
+  "slug": "barn-restoration-stockton",
+  "title": "A Barn Restoration — Stockton",
+  "type": "Commercial",
+  "locality": "Stockton, NJ",
+  "client": {
+    "name": "John Gemmi",
+    "role": "Builder",
+    "company": "Gemmi Construction"
+  },
+  "industries": [
+    "commercial",
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "A Gemmi Construction restoration of a timber-frame barn in Stockton — red siding, a stone foundation, and the old frame left open inside.",
+  "intro": [
+    "A barn conversion is judged on what was kept. The timber frame, the stone foundation and the reclaimed boards are all original, and the set is shot to show them as structure rather than decoration — wide enough to read the bents and the loft, close enough to see the pegs and the saw marks.",
+    "The new work is there too, but quietly: a spiral stair in steel and oak, glass doors set into the old openings, a games room in the stone-walled lower level. Outside, the barn is shot under the willows from both gable ends, because a building this size only reads in its setting."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-07-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2417174
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "barn",
+          "alt": "The red barn under a willow"
+        },
+        {
+          "n": 2,
+          "name": "gable",
+          "alt": "The gable end and its new glass doors"
+        },
+        {
+          "n": 51,
+          "name": "barns",
+          "alt": "The barn and its outbuilding across the lawn"
+        },
+        {
+          "n": 5,
+          "name": "interior",
+          "alt": "The main floor with the stair and glass doors"
+        },
+        {
+          "n": 41,
+          "name": "main-floor",
+          "alt": "The main floor under the timber frame"
+        },
+        {
+          "n": 48,
+          "name": "loft",
+          "alt": "The loft and the frame from above"
+        },
+        {
+          "n": 12,
+          "name": "stalls",
+          "alt": "Reclaimed board partitions on the upper floor"
+        },
+        {
+          "n": 31,
+          "name": "spiral-stair",
+          "alt": "The spiral stair from above"
+        },
+        {
+          "n": 8,
+          "name": "games-room",
+          "alt": "Pool table in the stone-walled lower level"
+        },
+        {
+          "n": 7,
+          "name": "lower-level",
+          "alt": "The lower level under its beams"
+        }
+      ]
+    }
+  ]
+}

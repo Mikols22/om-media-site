@@ -1,0 +1,61 @@
+{
+  "slug": "renovated-house-new-hope-freedom",
+  "b2Prefix": "Galleries/projects/renovated-house-new-hope-freedom",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2240815
+      },
+      "select": [
+        {
+          "n": 4,
+          "name": "aerial"
+        },
+        {
+          "n": 2,
+          "name": "house"
+        },
+        {
+          "n": 15,
+          "name": "great-room"
+        },
+        {
+          "n": 27,
+          "name": "fireplace-wall"
+        },
+        {
+          "n": 9,
+          "name": "kitchen"
+        },
+        {
+          "n": 20,
+          "name": "range"
+        },
+        {
+          "n": 21,
+          "name": "quartzite"
+        },
+        {
+          "n": 24,
+          "name": "pulls"
+        },
+        {
+          "n": 14,
+          "name": "dining"
+        },
+        {
+          "n": 36,
+          "name": "bedroom"
+        },
+        {
+          "n": 48,
+          "name": "copper-sink"
+        }
+      ]
+    }
+  ]
+}

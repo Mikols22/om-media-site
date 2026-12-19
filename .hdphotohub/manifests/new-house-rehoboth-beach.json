@@ -1,0 +1,61 @@
+{
+  "slug": "new-house-rehoboth-beach",
+  "b2Prefix": "Galleries/projects/new-house-rehoboth-beach",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2312644
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "entry"
+        },
+        {
+          "n": 12,
+          "name": "great-room"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 18,
+          "name": "living-room"
+        },
+        {
+          "n": 20,
+          "name": "dining"
+        },
+        {
+          "n": 23,
+          "name": "bedroom"
+        },
+        {
+          "n": 25,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 26,
+          "name": "bath"
+        },
+        {
+          "n": 22,
+          "name": "porch"
+        },
+        {
+          "n": 28,
+          "name": "lit-quartzite"
+        }
+      ]
+    }
+  ]
+}

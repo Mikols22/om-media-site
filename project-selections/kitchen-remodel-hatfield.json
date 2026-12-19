@@ -1,0 +1,93 @@
+{
+  "slug": "kitchen-remodel-hatfield",
+  "title": "A Kitchen Remodel — Hatfield",
+  "type": "Commercial",
+  "locality": "Hatfield, PA",
+  "client": [
+    {
+      "name": "Village Handcrafted Cabinetry",
+      "role": "Cabinetmaker"
+    },
+    {
+      "name": "Beth Farquharson Design",
+      "role": "Interior Designer"
+    }
+  ],
+  "industries": [
+    "commercial",
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Detail photography",
+    "Product photography"
+  ],
+  "description": "A kitchen in Hatfield built by Village Handcrafted Cabinetry and designed by Beth Farquharson — warm wood, charcoal uppers and green-grey marble.",
+  "intro": [
+    "A cabinetmaker and a designer share this set, so it moves between the room and the box. The wide frames show the whole kitchen opening to the dining room; the close ones open the drawers, because the knife block, the spice insert and the way a drawer box is built are what a cabinet client is paying for.",
+    "The wood is a warm, reddish species against charcoal upper cabinets and a heavily veined marble, so the colour is held carefully — too warm and the cabinets turn orange, too cool and the marble goes grey and flat."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2558968
+      },
+      "images": [
+        {
+          "n": 40,
+          "name": "kitchen",
+          "alt": "The kitchen and island opening to the dining room"
+        },
+        {
+          "n": 37,
+          "name": "kitchen-sink",
+          "alt": "The sink run under charcoal upper cabinets"
+        },
+        {
+          "n": 10,
+          "name": "range-wall",
+          "alt": "The range wall in marble and charcoal"
+        },
+        {
+          "n": 11,
+          "name": "ovens",
+          "alt": "Wall ovens set into wood cabinetry"
+        },
+        {
+          "n": 16,
+          "name": "marble-edge",
+          "alt": "The marble counter edge over the cabinet"
+        },
+        {
+          "n": 24,
+          "name": "knife-drawer",
+          "alt": "An open drawer with a knife block insert"
+        },
+        {
+          "n": 27,
+          "name": "spice-drawer",
+          "alt": "A spice drawer pulled open"
+        },
+        {
+          "n": 22,
+          "name": "styled-counter",
+          "alt": "A cutting board with bread and tomatoes on the marble"
+        },
+        {
+          "n": 6,
+          "name": "credenza",
+          "alt": "A low credenza under a framed drawing"
+        },
+        {
+          "n": 3,
+          "name": "laundry",
+          "alt": "The laundry room in teal cabinetry"
+        }
+      ]
+    }
+  ]
+}

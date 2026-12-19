@@ -1,0 +1,57 @@
+{
+  "slug": "barn-restoration-stockton",
+  "b2Prefix": "Galleries/projects/barn-restoration-stockton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-07-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2417174
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "barn"
+        },
+        {
+          "n": 2,
+          "name": "gable"
+        },
+        {
+          "n": 51,
+          "name": "barns"
+        },
+        {
+          "n": 5,
+          "name": "interior"
+        },
+        {
+          "n": 41,
+          "name": "main-floor"
+        },
+        {
+          "n": 48,
+          "name": "loft"
+        },
+        {
+          "n": 12,
+          "name": "stalls"
+        },
+        {
+          "n": 31,
+          "name": "spiral-stair"
+        },
+        {
+          "n": 8,
+          "name": "games-room"
+        },
+        {
+          "n": 7,
+          "name": "lower-level"
+        }
+      ]
+    }
+  ]
+}

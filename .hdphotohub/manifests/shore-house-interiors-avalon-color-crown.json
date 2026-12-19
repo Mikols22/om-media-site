@@ -1,0 +1,57 @@
+{
+  "slug": "shore-house-interiors-avalon-color-crown",
+  "b2Prefix": "Galleries/projects/shore-house-interiors-avalon-color-crown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2444787
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "living-room"
+        },
+        {
+          "n": 3,
+          "name": "open-plan"
+        },
+        {
+          "n": 9,
+          "name": "kitchen"
+        },
+        {
+          "n": 14,
+          "name": "dining-table"
+        },
+        {
+          "n": 10,
+          "name": "styling"
+        },
+        {
+          "n": 20,
+          "name": "family-room"
+        },
+        {
+          "n": 21,
+          "name": "designer"
+        },
+        {
+          "n": 18,
+          "name": "stair"
+        },
+        {
+          "n": 16,
+          "name": "fabric-detail"
+        },
+        {
+          "n": 33,
+          "name": "stair-hall"
+        }
+      ]
+    }
+  ]
+}
