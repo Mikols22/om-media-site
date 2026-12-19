@@ -1,0 +1,86 @@
+{
+  "slug": "2096-holicong-rd-new-hope",
+  "title": "2096 Holicong Rd, New Hope",
+  "type": "Real Estate",
+  "address": "2096 Holicong Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Kurt Marhefka",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A contemporary house on open land in New Hope — a vaulted great room, a glass sunroom and wide views over the fields.",
+  "intro": [
+    "The house is a 1980s contemporary with big vaulted rooms and a glass-walled sunroom, photographed empty, so the frames lean on light and volume. The aerials matter here: the lot is large and open, and they show the house's place in the surrounding farmland."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-02-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2791442
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "house",
+          "alt": "The house among the trees in winter"
+        },
+        {
+          "n": 5,
+          "name": "great-room",
+          "alt": "The vaulted great room"
+        },
+        {
+          "n": 7,
+          "name": "living-room",
+          "alt": "The living room through French doors"
+        },
+        {
+          "n": 17,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 21,
+          "name": "sunroom",
+          "alt": "The sunroom and its windows"
+        },
+        {
+          "n": 28,
+          "name": "balcony",
+          "alt": "The balcony over the sunroom"
+        },
+        {
+          "n": 13,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        },
+        {
+          "n": 32,
+          "name": "bath",
+          "alt": "A renovated bath"
+        },
+        {
+          "n": 36,
+          "name": "aerial",
+          "alt": "The house from the air"
+        },
+        {
+          "n": 40,
+          "name": "land",
+          "alt": "The house and its land"
+        }
+      ]
+    }
+  ]
+}

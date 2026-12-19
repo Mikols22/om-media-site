@@ -1,0 +1,85 @@
+{
+  "slug": "314-fitzwater-st-philadelphia",
+  "title": "314 Fitzwater St, Philadelphia",
+  "type": "Real Estate",
+  "address": "314 Fitzwater St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Eric Feinberg",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A converted brick building in Queen Village, Philadelphia — exposed joists and brick walls, an open main floor, and a private courtyard.",
+  "intro": [
+    "The original structure is the selling point: old timber joists and brick walls left exposed over a wide, open main floor. The set opens with the skyline from above the neighbourhood to place it, then works through the loft-like rooms, and ends in the courtyard, which in this part of the city is rare."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-03-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2870192
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "skyline",
+          "alt": "The Philadelphia skyline from above Queen Village"
+        },
+        {
+          "n": 10,
+          "name": "front",
+          "alt": "The brick front on Fitzwater Street"
+        },
+        {
+          "n": 15,
+          "name": "great-room",
+          "alt": "The great room under timber joists and brick"
+        },
+        {
+          "n": 19,
+          "name": "kitchen",
+          "alt": "The kitchen and dining area"
+        },
+        {
+          "n": 25,
+          "name": "ceiling",
+          "alt": "Exposed timber joists over the main floor"
+        },
+        {
+          "n": 38,
+          "name": "den",
+          "alt": "A den against the brick wall"
+        },
+        {
+          "n": 45,
+          "name": "study",
+          "alt": "A study with built-in shelves"
+        },
+        {
+          "n": 58,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom and fireplace"
+        },
+        {
+          "n": 44,
+          "name": "bath",
+          "alt": "A bath with a glass shower"
+        },
+        {
+          "n": 70,
+          "name": "courtyard",
+          "alt": "The rear courtyard"
+        }
+      ]
+    }
+  ]
+}

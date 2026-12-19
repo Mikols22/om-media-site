@@ -1,0 +1,57 @@
+{
+  "slug": "518-thornbury-ln-haverford",
+  "b2Prefix": "Galleries/projects/518-thornbury-ln-haverford",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-02-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2788078
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "foyer"
+        },
+        {
+          "n": 4,
+          "name": "living-room"
+        },
+        {
+          "n": 6,
+          "name": "sunroom"
+        },
+        {
+          "n": 9,
+          "name": "dining"
+        },
+        {
+          "n": 13,
+          "name": "library"
+        },
+        {
+          "n": 15,
+          "name": "kitchen"
+        },
+        {
+          "n": 23,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 24,
+          "name": "primary-bath"
+        },
+        {
+          "n": 29,
+          "name": "back-stair"
+        },
+        {
+          "n": 36,
+          "name": "attic-bedroom"
+        }
+      ]
+    }
+  ]
+}

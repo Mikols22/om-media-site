@@ -1,0 +1,61 @@
+{
+  "slug": "2-cedar-ln-erwinna",
+  "b2Prefix": "Galleries/projects/2-cedar-ln-erwinna",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-01-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2758823
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "entrance"
+        },
+        {
+          "n": 6,
+          "name": "gates"
+        },
+        {
+          "n": 9,
+          "name": "great-room"
+        },
+        {
+          "n": 15,
+          "name": "fireplace"
+        },
+        {
+          "n": 20,
+          "name": "dining"
+        },
+        {
+          "n": 23,
+          "name": "kitchen"
+        },
+        {
+          "n": 33,
+          "name": "library"
+        },
+        {
+          "n": 41,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 45,
+          "name": "primary-bath"
+        },
+        {
+          "n": 60,
+          "name": "treehouse"
+        }
+      ]
+    }
+  ]
+}

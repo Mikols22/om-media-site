@@ -1,0 +1,85 @@
+{
+  "slug": "1-steeplechase-dr-doylestown",
+  "title": "1 Steeplechase Dr, Doylestown",
+  "type": "Real Estate",
+  "address": "1 Steeplechase Dr, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Jeff McGeary",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A renovated brick colonial in Doylestown — a white kitchen with a navy island, a stone fireplace, and a new primary bath.",
+  "intro": [
+    "A classic Bucks County colonial that has been brought up to date inside: a white kitchen with a navy island, wide oak floors, a panelled office wall in blue, and a primary bath with a freestanding tub. Shot in winter with the house bright against the snow."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-01-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2770828
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The brick colonial in the snow"
+        },
+        {
+          "n": 4,
+          "name": "entrance",
+          "alt": "The front door"
+        },
+        {
+          "n": 5,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 7,
+          "name": "office",
+          "alt": "A home office with a blue panelled wall"
+        },
+        {
+          "n": 11,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 17,
+          "name": "family-room",
+          "alt": "The family room and its stone fireplace"
+        },
+        {
+          "n": 24,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 25,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 36,
+          "name": "rear",
+          "alt": "The back of the house"
+        }
+      ]
+    }
+  ]
+}

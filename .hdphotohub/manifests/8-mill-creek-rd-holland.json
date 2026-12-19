@@ -1,0 +1,61 @@
+{
+  "slug": "8-mill-creek-rd-holland",
+  "b2Prefix": "Galleries/projects/8-mill-creek-rd-holland",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-02-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2802673
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "porch"
+        },
+        {
+          "n": 5,
+          "name": "foyer"
+        },
+        {
+          "n": 7,
+          "name": "stair-from-above"
+        },
+        {
+          "n": 8,
+          "name": "living-room"
+        },
+        {
+          "n": 11,
+          "name": "dining"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 18,
+          "name": "family-room"
+        },
+        {
+          "n": 26,
+          "name": "lower-level"
+        },
+        {
+          "n": 34,
+          "name": "primary-bath"
+        },
+        {
+          "n": 48,
+          "name": "aerial"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "5-glen-eagles-dr-new-hope",
+  "title": "5 Glen Eagles Dr, New Hope",
+  "type": "Real Estate",
+  "address": "5 Glen Eagles Dr, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Nick Esser",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A wooded property in New Hope with a resort back yard — a freeform pool and spa, a timber cabana, and a deck wrapped around the house.",
+  "intro": [
+    "The back of this house is the listing: a lagoon pool with a raised spa and waterfalls, a thatched bar, and a cabana with its own outdoor room, all cut into the woods. The aerials show the whole yard at once and the ground frames show what it is like to sit in it. Inside, the two-storey family room with its stone fireplace and the white kitchen are the rooms that carry the house."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 3091107
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "aerial",
+          "alt": "The house and its pool from the air"
+        },
+        {
+          "n": 3,
+          "name": "rear",
+          "alt": "The back of the house over the pool"
+        },
+        {
+          "n": 11,
+          "name": "pool",
+          "alt": "The pool, spa and cabana"
+        },
+        {
+          "n": 13,
+          "name": "cabana",
+          "alt": "The timber cabana and its outdoor room"
+        },
+        {
+          "n": 26,
+          "name": "great-room",
+          "alt": "The two-storey family room and stone fireplace"
+        },
+        {
+          "n": 29,
+          "name": "dining",
+          "alt": "The breakfast room off the kitchen"
+        },
+        {
+          "n": 33,
+          "name": "kitchen",
+          "alt": "The white kitchen and island"
+        },
+        {
+          "n": 19,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom and fireplace"
+        },
+        {
+          "n": 21,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 58,
+          "name": "deck",
+          "alt": "The deck and outdoor dining"
+        },
+        {
+          "n": 70,
+          "name": "drive",
+          "alt": "The house at the end of its drive"
+        }
+      ]
+    }
+  ]
+}

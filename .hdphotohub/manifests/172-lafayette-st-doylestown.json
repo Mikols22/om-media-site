@@ -1,0 +1,61 @@
+{
+  "slug": "172-lafayette-st-doylestown",
+  "b2Prefix": "Galleries/projects/172-lafayette-st-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-03-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2908575
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "front"
+        },
+        {
+          "n": 14,
+          "name": "outdoor-room"
+        },
+        {
+          "n": 10,
+          "name": "patio"
+        },
+        {
+          "n": 6,
+          "name": "garage"
+        },
+        {
+          "n": 16,
+          "name": "foyer"
+        },
+        {
+          "n": 22,
+          "name": "dining"
+        },
+        {
+          "n": 24,
+          "name": "kitchen"
+        },
+        {
+          "n": 30,
+          "name": "family-room"
+        },
+        {
+          "n": 34,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 38,
+          "name": "primary-bath"
+        },
+        {
+          "n": 41,
+          "name": "mudroom"
+        }
+      ]
+    }
+  ]
+}

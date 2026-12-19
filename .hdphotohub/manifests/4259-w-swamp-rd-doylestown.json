@@ -1,0 +1,57 @@
+{
+  "slug": "4259-w-swamp-rd-doylestown",
+  "b2Prefix": "Galleries/projects/4259-w-swamp-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-01-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2777917
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "reception"
+        },
+        {
+          "n": 2,
+          "name": "meeting-room"
+        },
+        {
+          "n": 3,
+          "name": "boardroom"
+        },
+        {
+          "n": 5,
+          "name": "office"
+        },
+        {
+          "n": 6,
+          "name": "kitchen"
+        },
+        {
+          "n": 4,
+          "name": "pantry"
+        },
+        {
+          "n": 25,
+          "name": "suite"
+        },
+        {
+          "n": 26,
+          "name": "break-room"
+        },
+        {
+          "n": 30,
+          "name": "corridor"
+        },
+        {
+          "n": 40,
+          "name": "lobby"
+        }
+      ]
+    }
+  ]
+}

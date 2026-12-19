@@ -1,0 +1,61 @@
+{
+  "slug": "1033-sugartown-rd-berwyn",
+  "b2Prefix": "Galleries/projects/1033-sugartown-rd-berwyn",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-02-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2770386
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "aerial"
+        },
+        {
+          "n": 3,
+          "name": "aerial-front"
+        },
+        {
+          "n": 10,
+          "name": "hall"
+        },
+        {
+          "n": 15,
+          "name": "living-room"
+        },
+        {
+          "n": 20,
+          "name": "gallery"
+        },
+        {
+          "n": 21,
+          "name": "library"
+        },
+        {
+          "n": 26,
+          "name": "dining"
+        },
+        {
+          "n": 34,
+          "name": "kitchen"
+        },
+        {
+          "n": 36,
+          "name": "family-room"
+        },
+        {
+          "n": 53,
+          "name": "indoor-pool"
+        },
+        {
+          "n": 58,
+          "name": "billiards"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "132-parsons-ln-newtown",
+  "b2Prefix": "Galleries/projects/132-parsons-ln-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-02-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2802438
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 4,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "aerial"
+        },
+        {
+          "n": 8,
+          "name": "foyer"
+        },
+        {
+          "n": 11,
+          "name": "sunroom"
+        },
+        {
+          "n": 13,
+          "name": "dining"
+        },
+        {
+          "n": 15,
+          "name": "family-room"
+        },
+        {
+          "n": 18,
+          "name": "kitchen"
+        },
+        {
+          "n": 34,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 36,
+          "name": "primary-bath"
+        }
+      ]
+    }
+  ]
+}

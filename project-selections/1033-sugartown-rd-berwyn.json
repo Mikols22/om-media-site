@@ -1,0 +1,91 @@
+{
+  "slug": "1033-sugartown-rd-berwyn",
+  "title": "1033 Sugartown Rd, Berwyn",
+  "type": "Real Estate",
+  "address": "1033 Sugartown Rd, Berwyn, PA",
+  "locality": "Berwyn, PA",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A Tudor-style manor in Berwyn on open land — a great hall, a panelled library, an arched gallery and an indoor pool.",
+  "intro": [
+    "A house of this size is understood from the air first, so the set opens there, in snow, with the house and its courtyards drawn on the white. Inside, the rooms are the craftsmanship: beamed ceilings, a library in carved oak, an arched gallery along the garden side, and an indoor pool under timber trusses. Each is shot wide enough to show its scale."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-02-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2770386
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "aerial",
+          "alt": "The house in the snow from the air"
+        },
+        {
+          "n": 3,
+          "name": "aerial-front",
+          "alt": "The house and courtyard from above"
+        },
+        {
+          "n": 10,
+          "name": "hall",
+          "alt": "The great hall and stair"
+        },
+        {
+          "n": 15,
+          "name": "living-room",
+          "alt": "The living room under timber beams"
+        },
+        {
+          "n": 20,
+          "name": "gallery",
+          "alt": "The arched gallery"
+        },
+        {
+          "n": 21,
+          "name": "library",
+          "alt": "The panelled library"
+        },
+        {
+          "n": 26,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 34,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 36,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 53,
+          "name": "indoor-pool",
+          "alt": "The indoor pool"
+        },
+        {
+          "n": 58,
+          "name": "billiards",
+          "alt": "The billiards room"
+        }
+      ]
+    }
+  ]
+}

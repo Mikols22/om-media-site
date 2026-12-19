@@ -1,0 +1,95 @@
+{
+  "slug": "26-w-old-gulph-rd-gladwyne",
+  "title": "26 W Old Gulph Rd, Gladwyne",
+  "type": "Real Estate",
+  "address": "26 W Old Gulph Rd, Gladwyne, PA",
+  "locality": "Gladwyne, PA",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone Normandy-style manor in Gladwyne behind its own gates — turrets, a glass-roofed great room, a library gallery and a spiral stair.",
+  "intro": [
+    "Houses like this are photographed for the drama they already have: the courtyard at dusk with every window lit, a great room under a glass roof, a library gallery, a spiral stair seen from above. The interiors are full of colour and collections, so each room is framed to read as one strong idea rather than a busy one."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-04-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2962787
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The house at dusk from the courtyard"
+        },
+        {
+          "n": 2,
+          "name": "gates",
+          "alt": "The entrance gates"
+        },
+        {
+          "n": 4,
+          "name": "front",
+          "alt": "The stone front and its turrets"
+        },
+        {
+          "n": 15,
+          "name": "great-room",
+          "alt": "The great room under a glass roof"
+        },
+        {
+          "n": 17,
+          "name": "music-room",
+          "alt": "A music room behind arched windows"
+        },
+        {
+          "n": 21,
+          "name": "dining",
+          "alt": "The dining room in red and green"
+        },
+        {
+          "n": 27,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 35,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 18,
+          "name": "billiards",
+          "alt": "The billiards room"
+        },
+        {
+          "n": 46,
+          "name": "cinema",
+          "alt": "The home theater"
+        },
+        {
+          "n": 55,
+          "name": "spiral-stair",
+          "alt": "A spiral stair from above"
+        },
+        {
+          "n": 72,
+          "name": "library",
+          "alt": "The library gallery"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "26-w-old-gulph-rd-gladwyne",
+  "b2Prefix": "Galleries/projects/26-w-old-gulph-rd-gladwyne",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-04-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2962787
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 2,
+          "name": "gates"
+        },
+        {
+          "n": 4,
+          "name": "front"
+        },
+        {
+          "n": 15,
+          "name": "great-room"
+        },
+        {
+          "n": 17,
+          "name": "music-room"
+        },
+        {
+          "n": 21,
+          "name": "dining"
+        },
+        {
+          "n": 27,
+          "name": "kitchen"
+        },
+        {
+          "n": 35,
+          "name": "family-room"
+        },
+        {
+          "n": 18,
+          "name": "billiards"
+        },
+        {
+          "n": 46,
+          "name": "cinema"
+        },
+        {
+          "n": 55,
+          "name": "spiral-stair"
+        },
+        {
+          "n": 72,
+          "name": "library"
+        }
+      ]
+    }
+  ]
+}

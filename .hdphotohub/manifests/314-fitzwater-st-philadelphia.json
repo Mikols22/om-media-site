@@ -1,0 +1,57 @@
+{
+  "slug": "314-fitzwater-st-philadelphia",
+  "b2Prefix": "Galleries/projects/314-fitzwater-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-03-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2870192
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "skyline"
+        },
+        {
+          "n": 10,
+          "name": "front"
+        },
+        {
+          "n": 15,
+          "name": "great-room"
+        },
+        {
+          "n": 19,
+          "name": "kitchen"
+        },
+        {
+          "n": 25,
+          "name": "ceiling"
+        },
+        {
+          "n": 38,
+          "name": "den"
+        },
+        {
+          "n": 45,
+          "name": "study"
+        },
+        {
+          "n": 58,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 44,
+          "name": "bath"
+        },
+        {
+          "n": 70,
+          "name": "courtyard"
+        }
+      ]
+    }
+  ]
+}

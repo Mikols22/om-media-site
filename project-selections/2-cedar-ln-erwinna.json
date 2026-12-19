@@ -1,0 +1,90 @@
+{
+  "slug": "2-cedar-ln-erwinna",
+  "title": "2 Cedar Ln, Erwinna",
+  "type": "Real Estate",
+  "address": "2 Cedar Ln, Erwinna, PA",
+  "locality": "Erwinna, PA",
+  "client": {
+    "name": "Evan Walton",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A white European-style house on a wooded, gated lot in Erwinna — a vaulted great room with a wall of windows, a beamed kitchen and a library.",
+  "intro": [
+    "The house sits behind iron gates in the woods, and it was photographed after a snowfall that suits its white stucco. Inside, the great room is the moment — a vaulted ceiling, a wall of arched windows and a stone fireplace — and the beamed kitchen and library carry the same warmth through the rest of the house."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-01-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2758823
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house in the snow"
+        },
+        {
+          "n": 4,
+          "name": "entrance",
+          "alt": "The arched front door"
+        },
+        {
+          "n": 6,
+          "name": "gates",
+          "alt": "The entrance gates"
+        },
+        {
+          "n": 9,
+          "name": "great-room",
+          "alt": "The great room under a vaulted ceiling"
+        },
+        {
+          "n": 15,
+          "name": "fireplace",
+          "alt": "The stone fireplace and arched cabinets"
+        },
+        {
+          "n": 20,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 23,
+          "name": "kitchen",
+          "alt": "The kitchen under timber beams"
+        },
+        {
+          "n": 33,
+          "name": "library",
+          "alt": "The library"
+        },
+        {
+          "n": 41,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 45,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 60,
+          "name": "treehouse",
+          "alt": "A treehouse in the woods"
+        }
+      ]
+    }
+  ]
+}

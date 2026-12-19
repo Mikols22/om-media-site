@@ -1,0 +1,61 @@
+{
+  "slug": "5-glen-eagles-dr-new-hope",
+  "b2Prefix": "Galleries/projects/5-glen-eagles-dr-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-05-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 3091107
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "aerial"
+        },
+        {
+          "n": 3,
+          "name": "rear"
+        },
+        {
+          "n": 11,
+          "name": "pool"
+        },
+        {
+          "n": 13,
+          "name": "cabana"
+        },
+        {
+          "n": 26,
+          "name": "great-room"
+        },
+        {
+          "n": 29,
+          "name": "dining"
+        },
+        {
+          "n": 33,
+          "name": "kitchen"
+        },
+        {
+          "n": 19,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 21,
+          "name": "primary-bath"
+        },
+        {
+          "n": 58,
+          "name": "deck"
+        },
+        {
+          "n": 70,
+          "name": "drive"
+        }
+      ]
+    }
+  ]
+}

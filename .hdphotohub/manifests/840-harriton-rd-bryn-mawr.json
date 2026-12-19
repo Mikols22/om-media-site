@@ -1,0 +1,65 @@
+{
+  "slug": "840-harriton-rd-bryn-mawr",
+  "b2Prefix": "Galleries/projects/840-harriton-rd-bryn-mawr",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-03-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2894345
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "entrance"
+        },
+        {
+          "n": 7,
+          "name": "foyer"
+        },
+        {
+          "n": 9,
+          "name": "living-room"
+        },
+        {
+          "n": 14,
+          "name": "dining"
+        },
+        {
+          "n": 20,
+          "name": "kitchen"
+        },
+        {
+          "n": 24,
+          "name": "family-room"
+        },
+        {
+          "n": 45,
+          "name": "primary-bath"
+        },
+        {
+          "n": 52,
+          "name": "bar"
+        },
+        {
+          "n": 56,
+          "name": "cinema"
+        },
+        {
+          "n": 62,
+          "name": "pool"
+        },
+        {
+          "n": 68,
+          "name": "aerial"
+        }
+      ]
+    }
+  ]
+}

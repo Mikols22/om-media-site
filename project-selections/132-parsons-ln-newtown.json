@@ -1,0 +1,86 @@
+{
+  "slug": "132-parsons-ln-newtown",
+  "title": "132 Parsons Ln, Newtown",
+  "type": "Real Estate",
+  "address": "132 Parsons Ln, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Revi Haviv",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A brick colonial in Newtown on a wide lot — a two-storey foyer, a sunroom with a piano, a stone fireplace in the family room.",
+  "intro": [
+    "Photographed after a snowfall, which is a gift for a brick house: the exteriors are clean and bright and the twilight frame glows. Inside the house is big and orderly, so the rooms are shot from their corners to show the sequence from the two-storey foyer through the sunroom and kitchen to the family room."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-02-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2802438
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The house at dusk in the snow"
+        },
+        {
+          "n": 4,
+          "name": "front",
+          "alt": "The brick front"
+        },
+        {
+          "n": 5,
+          "name": "aerial",
+          "alt": "The house and its lot from the air"
+        },
+        {
+          "n": 8,
+          "name": "foyer",
+          "alt": "The two-storey foyer and stair"
+        },
+        {
+          "n": 11,
+          "name": "sunroom",
+          "alt": "A sunroom with a grand piano"
+        },
+        {
+          "n": 13,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 15,
+          "name": "family-room",
+          "alt": "The family room and its stone fireplace"
+        },
+        {
+          "n": 18,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 34,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 36,
+          "name": "primary-bath",
+          "alt": "The primary bath and its tub"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "2096-holicong-rd-new-hope",
+  "b2Prefix": "Galleries/projects/2096-holicong-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-02-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2791442
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "house"
+        },
+        {
+          "n": 5,
+          "name": "great-room"
+        },
+        {
+          "n": 7,
+          "name": "living-room"
+        },
+        {
+          "n": 17,
+          "name": "kitchen"
+        },
+        {
+          "n": 21,
+          "name": "sunroom"
+        },
+        {
+          "n": 28,
+          "name": "balcony"
+        },
+        {
+          "n": 13,
+          "name": "bedroom"
+        },
+        {
+          "n": 32,
+          "name": "bath"
+        },
+        {
+          "n": 36,
+          "name": "aerial"
+        },
+        {
+          "n": 40,
+          "name": "land"
+        }
+      ]
+    }
+  ]
+}

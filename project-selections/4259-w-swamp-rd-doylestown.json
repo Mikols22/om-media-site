@@ -1,0 +1,85 @@
+{
+  "slug": "4259-w-swamp-rd-doylestown",
+  "title": "4259 W Swamp Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "4259 W Swamp Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Kylie Miller",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "Office space in Doylestown for lease — finished suites with a boardroom and kitchen, and more space being fitted out.",
+  "intro": [
+    "A commercial listing photographed for leasing: the finished suite first — reception, boardroom, offices and kitchen — and then the newly fitted spaces, so a prospective tenant can see both what is ready now and the standard the rest is being built to."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-01-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2777917
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "reception",
+          "alt": "The reception area"
+        },
+        {
+          "n": 2,
+          "name": "meeting-room",
+          "alt": "A small meeting room"
+        },
+        {
+          "n": 3,
+          "name": "boardroom",
+          "alt": "The boardroom"
+        },
+        {
+          "n": 5,
+          "name": "office",
+          "alt": "A private office"
+        },
+        {
+          "n": 6,
+          "name": "kitchen",
+          "alt": "The office kitchen"
+        },
+        {
+          "n": 4,
+          "name": "pantry",
+          "alt": "A coffee station"
+        },
+        {
+          "n": 25,
+          "name": "suite",
+          "alt": "A suite with new floors"
+        },
+        {
+          "n": 26,
+          "name": "break-room",
+          "alt": "A break room in blue cabinetry"
+        },
+        {
+          "n": 30,
+          "name": "corridor",
+          "alt": "The corridor between suites"
+        },
+        {
+          "n": 40,
+          "name": "lobby",
+          "alt": "The lobby"
+        }
+      ]
+    }
+  ]
+}

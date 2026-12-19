@@ -1,0 +1,90 @@
+{
+  "slug": "172-lafayette-st-doylestown",
+  "title": "172 Lafayette St, Doylestown",
+  "type": "Real Estate",
+  "address": "172 Lafayette St, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Lisa Povlow",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A renovated house in Doylestown borough with a covered outdoor room and fireplace, a carriage-house garage and a white and black kitchen.",
+  "intro": [
+    "Walkable to town, which is half of what a buyer here is paying for, and the rest is the outdoor space: a covered room with a stone fireplace, a patio and a garage built to match the house. Inside, the kitchen and family room open into each other under timber beams, with black windows and a stone fireplace tying it together."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-03-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2908575
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "front",
+          "alt": "The house and its front porch"
+        },
+        {
+          "n": 14,
+          "name": "outdoor-room",
+          "alt": "The covered outdoor room and fireplace"
+        },
+        {
+          "n": 10,
+          "name": "patio",
+          "alt": "The patio dining table"
+        },
+        {
+          "n": 6,
+          "name": "garage",
+          "alt": "The carriage-house garage"
+        },
+        {
+          "n": 16,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 22,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 24,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 30,
+          "name": "family-room",
+          "alt": "The family room and stone fireplace"
+        },
+        {
+          "n": 34,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 38,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 41,
+          "name": "mudroom",
+          "alt": "The mudroom"
+        }
+      ]
+    }
+  ]
+}

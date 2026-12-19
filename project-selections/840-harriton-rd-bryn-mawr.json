@@ -1,0 +1,96 @@
+{
+  "slug": "840-harriton-rd-bryn-mawr",
+  "title": "840 Harriton Rd, Bryn Mawr",
+  "type": "Real Estate",
+  "address": "840 Harriton Rd, Bryn Mawr, PA",
+  "locality": "Bryn Mawr, PA",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone manor house on a wooded acre in Bryn Mawr — formal rooms, a white kitchen, a lower level with a bar and theatre, and a pool.",
+  "intro": [
+    "A traditional Main Line house photographed in early spring, when the gardens are starting and the light is soft. The set moves from the formal front rooms to the white kitchen and family room, then down to a lower level built for entertaining, and finishes at the pool and from the air, where the size of the lot is clear."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-03-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2894345
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The stone house and its gardens"
+        },
+        {
+          "n": 4,
+          "name": "entrance",
+          "alt": "The front door between columns"
+        },
+        {
+          "n": 7,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 9,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 14,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 20,
+          "name": "kitchen",
+          "alt": "The kitchen and its island"
+        },
+        {
+          "n": 24,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 45,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 52,
+          "name": "bar",
+          "alt": "The lower-level bar"
+        },
+        {
+          "n": 56,
+          "name": "cinema",
+          "alt": "The home theater"
+        },
+        {
+          "n": 62,
+          "name": "pool",
+          "alt": "The pool and the back of the house"
+        },
+        {
+          "n": 68,
+          "name": "aerial",
+          "alt": "The house and pool from the air"
+        }
+      ]
+    }
+  ]
+}

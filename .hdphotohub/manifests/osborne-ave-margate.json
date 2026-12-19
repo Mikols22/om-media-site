@@ -1,0 +1,61 @@
+{
+  "slug": "osborne-ave-margate",
+  "b2Prefix": "Galleries/projects/osborne-ave-margate",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-04-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2908226
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "pool-overhead"
+        },
+        {
+          "n": 13,
+          "name": "beach"
+        },
+        {
+          "n": 26,
+          "name": "pool"
+        },
+        {
+          "n": 20,
+          "name": "porch"
+        },
+        {
+          "n": 34,
+          "name": "living-room"
+        },
+        {
+          "n": 39,
+          "name": "dining"
+        },
+        {
+          "n": 41,
+          "name": "kitchen"
+        },
+        {
+          "n": 51,
+          "name": "powder-room"
+        },
+        {
+          "n": 54,
+          "name": "bedroom"
+        },
+        {
+          "n": 68,
+          "name": "primary-bath"
+        }
+      ]
+    }
+  ]
+}

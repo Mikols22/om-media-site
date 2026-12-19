@@ -1,0 +1,90 @@
+{
+  "slug": "osborne-ave-margate",
+  "title": "Osborne Ave, Margate",
+  "type": "Real Estate",
+  "address": "Osborne Ave, Margate, NJ",
+  "locality": "Margate, NJ",
+  "client": {
+    "name": "Kati Neustadter",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A shingle house with a wraparound porch a block from the beach in Margate, with a pool in the yard.",
+  "intro": [
+    "The house is classic Margate — cedar shingle, a deep wraparound porch and a pool tucked behind a fence — and the aerials show how close it sits to the beach. Inside it is light and comfortable, a living room around the fireplace, an open kitchen, and bedrooms in soft blue and white."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-04-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2908226
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house and its wraparound porch"
+        },
+        {
+          "n": 4,
+          "name": "pool-overhead",
+          "alt": "The pool and yard from above"
+        },
+        {
+          "n": 13,
+          "name": "beach",
+          "alt": "The beach a short walk away"
+        },
+        {
+          "n": 26,
+          "name": "pool",
+          "alt": "The pool and the back of the house"
+        },
+        {
+          "n": 20,
+          "name": "porch",
+          "alt": "The porch and its rockers"
+        },
+        {
+          "n": 34,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 39,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 41,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 51,
+          "name": "powder-room",
+          "alt": "A powder room in blue paper"
+        },
+        {
+          "n": 54,
+          "name": "bedroom",
+          "alt": "A bedroom in blue"
+        },
+        {
+          "n": 68,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        }
+      ]
+    }
+  ]
+}

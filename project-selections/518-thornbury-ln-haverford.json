@@ -1,0 +1,85 @@
+{
+  "slug": "518-thornbury-ln-haverford",
+  "title": "518 Thornbury Ln, Haverford",
+  "type": "Real Estate",
+  "address": "518 Thornbury Ln, Haverford, PA",
+  "locality": "Haverford, PA",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A traditional house in Haverford with a panelled library, a garden-room sunroom, and a big family kitchen.",
+  "intro": [
+    "The house is full of character and colour, and the set lets each room show its own: a sunroom papered in green trellis, a mahogany-panelled library with a curved bookcase wall, a formal living room in pink and floral. The kitchen and the bedrooms upstairs are calmer and are shot to give a buyer a sense of how the family part of the house works."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-02-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2788078
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 4,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 6,
+          "name": "sunroom",
+          "alt": "A sunroom in green trellis paper"
+        },
+        {
+          "n": 9,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 13,
+          "name": "library",
+          "alt": "The panelled library"
+        },
+        {
+          "n": 15,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 23,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 24,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 29,
+          "name": "back-stair",
+          "alt": "The back stair"
+        },
+        {
+          "n": 36,
+          "name": "attic-bedroom",
+          "alt": "A bedroom under the eaves"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "53-nedsland-ave-titusville",
+  "b2Prefix": "Galleries/projects/53-nedsland-ave-titusville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-04-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2896688
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 6,
+          "name": "river"
+        },
+        {
+          "n": 14,
+          "name": "house"
+        },
+        {
+          "n": 19,
+          "name": "front-door"
+        },
+        {
+          "n": 25,
+          "name": "deck"
+        },
+        {
+          "n": 41,
+          "name": "family-room"
+        },
+        {
+          "n": 45,
+          "name": "kitchen"
+        },
+        {
+          "n": 39,
+          "name": "dining"
+        },
+        {
+          "n": 61,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 57,
+          "name": "loft"
+        },
+        {
+          "n": 23,
+          "name": "yard"
+        }
+      ]
+    }
+  ]
+}

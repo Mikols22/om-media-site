@@ -1,0 +1,90 @@
+{
+  "slug": "53-nedsland-ave-titusville",
+  "title": "53 Nedsland Ave, Titusville",
+  "type": "Real Estate",
+  "address": "53 Nedsland Ave, Titusville, NJ",
+  "locality": "Titusville, NJ",
+  "client": {
+    "name": "Madeline Jones",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A blue colonial farmhouse in Titusville near the Delaware, with beamed rooms, two fireplaces and a big yard.",
+  "intro": [
+    "An old house by the river, so the set opens with the setting: the Delaware from the air and the house among its trees and outbuildings. Inside, the original character is what sells it — a walk-in stone hearth, timber beams through the kitchen and the primary bedroom, and bedrooms tucked under the eaves."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-04-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2896688
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The house at dusk"
+        },
+        {
+          "n": 6,
+          "name": "river",
+          "alt": "The Delaware River from above the town"
+        },
+        {
+          "n": 14,
+          "name": "house",
+          "alt": "The house and its outbuildings"
+        },
+        {
+          "n": 19,
+          "name": "front-door",
+          "alt": "The red front door"
+        },
+        {
+          "n": 25,
+          "name": "deck",
+          "alt": "The deck off the back of the house"
+        },
+        {
+          "n": 41,
+          "name": "family-room",
+          "alt": "The family room around a stone hearth"
+        },
+        {
+          "n": 45,
+          "name": "kitchen",
+          "alt": "The kitchen under timber beams"
+        },
+        {
+          "n": 39,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 61,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom and its fireplace"
+        },
+        {
+          "n": 57,
+          "name": "loft",
+          "alt": "A bedroom under the eaves"
+        },
+        {
+          "n": 23,
+          "name": "yard",
+          "alt": "The back yard and play set"
+        }
+      ]
+    }
+  ]
+}
