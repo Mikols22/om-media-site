@@ -1,0 +1,37 @@
+{
+  "slug": "1341-fording-brook-rd-ambler",
+  "crmProjectId": null,
+  "title": "1341 Fording Brook Rd, Ambler",
+  "type": "Real Estate",
+  "address": "1341 Fording Brook Rd, Ambler, PA",
+  "locality": "Ambler, PA",
+  "date": "2026-03-05",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "source": { "system": "hdphotohub", "siteId": 2860764 },
+  "client": { "name": "Wendie Steffens", "role": "Listing Agent" },
+  "industries": ["real-estate"],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Exterior photography"
+  ],
+  "description": "A brick colonial in Ambler with a circular drive, a billiards room, a theatre and a pool.",
+  "intro": [
+    "Fifty-six frames for one house sounds excessive until you walk it. There is a formal living room and a family room and a billiards room and a theatre and a gym, and a buyer at this level wants to see all of them, because the question they are answering is whether the house has the rooms their life needs.",
+    "The discipline on a set this long is consistency. Every room gets the same treatment — straight verticals, one light temperature, the window exposure held so the grass outside stays green — so that scrolling forty pictures feels like walking through one house rather than flipping through forty.",
+    "The vaulted family room is the best thing in it, and it is shot from the one corner where the trusses, the chimney and the window wall all land in the same frame."
+  ],
+  "images": [
+    { "n": 1, "name": "front-elevation", "alt": "The house and its circular drive" },
+    { "n": 13, "name": "kitchen", "alt": "The kitchen and island" },
+    { "n": 22, "name": "family-room", "alt": "The vaulted family room and its chimney" },
+    { "n": 7, "name": "living-room", "alt": "The formal living room" },
+    { "n": 19, "name": "dining", "alt": "The dining room" },
+    { "n": 9, "name": "billiards", "alt": "The billiards room" },
+    { "n": 27, "name": "theatre", "alt": "The theatre room" },
+    { "n": 28, "name": "primary-bedroom", "alt": "The primary bedroom" },
+    { "n": 46, "name": "covered-patio", "alt": "The covered patio" },
+    { "n": 56, "name": "pool", "alt": "The pool" }
+  ]
+}

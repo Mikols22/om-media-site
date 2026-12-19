@@ -1,0 +1,35 @@
+{
+  "slug": "twyl-trolley-new-hope",
+  "crmProjectId": null,
+  "title": "Twyl",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "date": "2026-04-07",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "source": { "system": "hdphotohub", "siteId": 2956294 },
+  "client": { "name": "Kira Barrett", "role": "Client" },
+  "industries": ["commercial", "lifestyle"],
+  "services": [
+    "Brand photography",
+    "Lifestyle photography",
+    "Detail photography"
+  ],
+  "description": "A brand shoot for Twyl — the trolley, its lettering, and the woman who runs it.",
+  "intro": [
+    "The whole brand is one object. A red trolley with wooden posts, teal bench seats and \"every visit is a new adventure\" down the flank — so the shoot had to work as a product shoot and a portrait session at once, and the vehicle had to look like somewhere you would want to be rather than a bus in a driveway.",
+    "The exteriors place it: a long private drive, trees, nothing industrial in frame. The interiors are where it earns the tagline, so those are shot from inside looking down the aisle, with the light coming through both rows of windows. The owner is in the doorway because that is where the two halves meet."
+  ],
+  "images": [
+    { "n": 5, "name": "trolley-side", "alt": "The Twyl trolley side-on, parked on a private drive" },
+    { "n": 24, "name": "trolley-front", "alt": "The trolley from the front three-quarter" },
+    { "n": 22, "name": "lettering-flank", "alt": "The branded flank, lettered down its length" },
+    { "n": 16, "name": "logo-detail", "alt": "The Twyl wordmark on the red panel" },
+    { "n": 40, "name": "interior-aisle", "alt": "Inside the trolley — wooden posts, teal benches, windows down both sides" },
+    { "n": 34, "name": "owner-doorway", "alt": "The owner in the open doorway" },
+    { "n": 39, "name": "owner-seated", "alt": "The owner seated on a bench inside" },
+    { "n": 53, "name": "owner-standing", "alt": "The owner standing in the doorway" },
+    { "n": 29, "name": "trolley-at-house", "alt": "The trolley waiting at the house" },
+    { "n": 68, "name": "owner-step", "alt": "The owner on the step at the rear door" }
+  ]
+}

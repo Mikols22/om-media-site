@@ -1,0 +1,37 @@
+{
+  "slug": "3741-river-rd-lumberville",
+  "crmProjectId": null,
+  "title": "3741 River Rd, Lumberville",
+  "type": "Real Estate",
+  "address": "3741 River Rd, Lumberville, PA",
+  "locality": "Lumberville, PA",
+  "date": "2026-02-16",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "source": { "system": "hdphotohub", "siteId": 2818458 },
+  "client": { "name": "Ali Jankowski", "role": "Listing Agent" },
+  "industries": ["real-estate"],
+  "services": [
+    "Interior photography",
+    "Architectural photography",
+    "Exterior photography"
+  ],
+  "description": "A rebuilt village house on River Road in Lumberville — green cabinetry, an orange door, and the Delaware across the way.",
+  "intro": [
+    "Lumberville is about four buildings long, and the house sits in the middle of it with the river on one side and the general store on the other. A buyer looking at this listing is buying the village as much as the house, so the set goes outside more than a suburban shoot would: the road, the water through the bare trees, and the store's own sign, which has been there since 1770 and says where you are better than any caption.",
+    "The inside is a full renovation done in a restrained palette — pale blue-grey walls, white trim, a deep green island — and it photographs best left cool. Warming it up would make it look like every other flipped farmhouse.",
+    "February helps here. With the leaves down the river is visible from the porch, which is true for about four months of the year and worth showing while it lasts."
+  ],
+  "images": [
+    { "n": 30, "name": "front-door", "alt": "The orange front door under the porch" },
+    { "n": 8, "name": "kitchen", "alt": "The kitchen and its green island" },
+    { "n": 5, "name": "living-room", "alt": "The living room and fireplace" },
+    { "n": 12, "name": "open-plan", "alt": "Through from the living room to the kitchen" },
+    { "n": 15, "name": "bedroom", "alt": "A bedroom under the vaulted ceiling" },
+    { "n": 20, "name": "vanity", "alt": "The navy vanity in the bath" },
+    { "n": 25, "name": "porch", "alt": "The covered porch" },
+    { "n": 17, "name": "deck-view", "alt": "From the deck toward the river" },
+    { "n": 32, "name": "river", "alt": "The Delaware through the trees" },
+    { "n": 36, "name": "general-store", "alt": "The Lumberville General Store sign next door" }
+  ]
+}

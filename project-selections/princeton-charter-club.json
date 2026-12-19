@@ -1,0 +1,36 @@
+{
+  "slug": "princeton-charter-club",
+  "crmProjectId": null,
+  "title": "Princeton Charter Club",
+  "type": "Commercial",
+  "locality": "Princeton, NJ",
+  "date": "2026-04-13",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "source": { "system": "hdphotohub", "siteId": 2973481 },
+  "client": { "name": "Ford 3 Architects", "role": "Architect" },
+  "industries": ["architecture", "commercial", "hospitality"],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "The architects' record of the finished work at Charter Club on Prospect Avenue — the stone facade, the stair hall, the new dining room and a terrace full of students.",
+  "intro": [
+    "Charter Club has stood on Prospect Avenue since 1914, and a building that old gets photographed badly in one particular way: as an empty monument. Beautiful stone, beautiful stair, nobody in it. That is not what the building is for and it is not what an architect wants to show a committee.",
+    "So the terrace frames were made at lunchtime with the tables full. The red umbrellas are up, people are eating, and the scale of the place finally reads. Everything else in the set is quieter — the stair hall, the balcony above it, the panelled rooms, the new dining room with its wall of glass — and it can afford to be quiet because the busy frames have already done their job.",
+    "The last frame is the dedication paver set into the walk. It names the project and thanks the people who paid for it, which is the part of a renovation that photographs least often and matters most to the client."
+  ],
+  "images": [
+    { "n": 4, "name": "facade", "alt": "The stone facade and double stair" },
+    { "n": 19, "name": "terrace", "alt": "The terrace at lunch, umbrellas up" },
+    { "n": 38, "name": "aerial", "alt": "The clubhouse and its roofs from above" },
+    { "n": 2, "name": "stair-hall", "alt": "The main stair hall" },
+    { "n": 23, "name": "balcony", "alt": "The balcony over the stair" },
+    { "n": 11, "name": "glass-dining", "alt": "The dining room behind its wall of glass" },
+    { "n": 3, "name": "dining-room", "alt": "A panelled dining room" },
+    { "n": 15, "name": "billiards", "alt": "The billiards room" },
+    { "n": 29, "name": "covered-porch", "alt": "The covered porch and its tables" },
+    { "n": 43, "name": "dedication", "alt": "The dedication paver set into the walk" }
+  ]
+}

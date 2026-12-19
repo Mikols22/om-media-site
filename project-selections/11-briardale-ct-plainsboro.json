@@ -1,0 +1,38 @@
+{
+  "slug": "11-briardale-ct-plainsboro",
+  "crmProjectId": null,
+  "title": "11 Briardale Ct, Plainsboro",
+  "type": "Real Estate",
+  "address": "11 Briardale Ct, Plainsboro, NJ",
+  "locality": "Plainsboro, NJ",
+  "date": "2026-03-09",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "source": { "system": "hdphotohub", "siteId": 2868858 },
+  "client": { "name": "Yael Zakut", "role": "Listing Agent" },
+  "industries": ["real-estate"],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography",
+    "Exterior photography"
+  ],
+  "description": "A colonial on a Plainsboro cul-de-sac with a two-storey family room and a finished basement theatre under a fibre-optic ceiling.",
+  "intro": [
+    "Every room in this house is a different colour, and most of them are strong — lilac, sage, cornflower, and a basement done in deep red. That is a white balance problem in forty acts: a camera set neutral will push the sage grey and the red orange, and a set shot that way looks like forty different houses.",
+    "So each room is balanced on its own and checked against the trim, which is white everywhere and makes a reliable reference. The result keeps the colours as the owners chose them, which is the honest thing to show a buyer who is going to walk in and see exactly that.",
+    "The theatre downstairs has a fibre-optic ceiling made to look like a night sky. It only reads with the room lights off and a long exposure, so it was shot that way, on a tripod, with the screen left dark."
+  ],
+  "images": [
+    { "n": 1, "name": "front-elevation", "alt": "The house from the cul-de-sac" },
+    { "n": 6, "name": "aerial", "alt": "The property from above" },
+    { "n": 17, "name": "kitchen", "alt": "The kitchen and breakfast area" },
+    { "n": 19, "name": "family-room", "alt": "The two-storey family room" },
+    { "n": 28, "name": "primary-bedroom", "alt": "The primary bedroom" },
+    { "n": 32, "name": "primary-bath", "alt": "The primary bath" },
+    { "n": 41, "name": "theatre", "alt": "The basement theatre under its fibre-optic ceiling" },
+    { "n": 39, "name": "bar", "alt": "The basement bar" },
+    { "n": 47, "name": "patio", "alt": "The paver patio" },
+    { "n": 44, "name": "rear-elevation", "alt": "The back of the house and the lawn" }
+  ]
+}

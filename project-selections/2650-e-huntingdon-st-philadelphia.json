@@ -1,0 +1,37 @@
+{
+  "slug": "2650-e-huntingdon-st-philadelphia",
+  "crmProjectId": null,
+  "title": "2650 E Huntingdon St, Philadelphia",
+  "type": "Real Estate",
+  "address": "2650 E Huntingdon St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "date": "2026-02-16",
+  "shootId": "main",
+  "shootLabel": "Shoot",
+  "source": { "system": "hdphotohub", "siteId": 2818444 },
+  "client": { "name": "Ali Jankowski", "role": "Listing Agent" },
+  "industries": ["real-estate"],
+  "services": [
+    "Interior photography",
+    "Aerial photography",
+    "Architectural photography"
+  ],
+  "description": "A new-build townhome in Port Richmond with a roof deck pointed straight at Center City.",
+  "intro": [
+    "The house is new, white-walled and bright, and on its own it looks like a hundred other new builds. What it has that they don't is the skyline, and the whole shoot is organised around getting that into the frame as often as honestly possible.",
+    "So the aerials come first and go up high enough to put Center City behind the roofline, the roof deck is shot toward the towers rather than back at the stair bulkhead, and the bedrooms are framed to keep the windows in shot.",
+    "Interiors in a new build need very little: white walls bounce everything, so the job is mostly keeping the colour honest between the warm floors and the cool daylight, and not letting the rooms go flat."
+  ],
+  "images": [
+    { "n": 3, "name": "aerial-row", "alt": "The townhome row with Center City behind" },
+    { "n": 30, "name": "skyline", "alt": "Center City from above the block" },
+    { "n": 1, "name": "exterior", "alt": "The front of the house" },
+    { "n": 9, "name": "living-room", "alt": "The living room and the open stair" },
+    { "n": 11, "name": "dining", "alt": "Dining through to the kitchen" },
+    { "n": 14, "name": "kitchen", "alt": "The kitchen in white and stainless" },
+    { "n": 22, "name": "primary-bath", "alt": "The double vanity in the primary bath" },
+    { "n": 24, "name": "primary-bedroom", "alt": "The primary bedroom and its windows" },
+    { "n": 27, "name": "roof-deck", "alt": "The roof deck set for dinner" },
+    { "n": 29, "name": "roof-view", "alt": "Looking out from the roof deck" }
+  ]
+}
