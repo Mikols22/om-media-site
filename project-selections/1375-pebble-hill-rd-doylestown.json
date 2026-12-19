@@ -1,0 +1,86 @@
+{
+  "slug": "1375-pebble-hill-rd-doylestown",
+  "title": "1375 Pebble Hill Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "1375 Pebble Hill Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Mary Ellen O'Brien",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A new modern house on a hilltop in Doylestown — white cubes with wood accents, a floating stair, a sauna and an infinity-edge pool over the fields.",
+  "intro": [
+    "A rare piece of modern architecture in the countryside: white boxes stacked on a hilltop with wood-clad openings, a floating stair, a sauna, and a long pool looking out over open farmland. Shot at sunset from the air and by day."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-09-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 745874
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "aerial-dusk",
+          "alt": "The modern house and pool at dusk"
+        },
+        {
+          "n": 5,
+          "name": "aerial",
+          "alt": "The house on its hill from the air"
+        },
+        {
+          "n": 10,
+          "name": "pool",
+          "alt": "The house and pool"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 16,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 19,
+          "name": "stair",
+          "alt": "The floating stair"
+        },
+        {
+          "n": 21,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 26,
+          "name": "sauna",
+          "alt": "The sauna"
+        },
+        {
+          "n": 36,
+          "name": "pool-view",
+          "alt": "The pool and the fields"
+        },
+        {
+          "n": 56,
+          "name": "terrace",
+          "alt": "The terrace and the view"
+        }
+      ]
+    }
+  ]
+}

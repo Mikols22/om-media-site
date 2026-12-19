@@ -1,0 +1,85 @@
+{
+  "slug": "529-e-gravers-ln-wyndmoor",
+  "title": "529 E Gravers Ln, Wyndmoor",
+  "type": "Real Estate",
+  "address": "529 E Gravers Ln, Wyndmoor, PA",
+  "locality": "Wyndmoor, PA",
+  "client": {
+    "name": "Team Whetzel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A Victorian in Wyndmoor with colourful rooms, a vaulted kitchen and family room, and a garden with a pergola built from tree branches.",
+  "intro": [
+    "A Victorian house with a lot of personality — a red study, a green bedroom, a panelled stair — and a renovated vaulted kitchen and family room at the back. The garden, with its branch-built pergola, is a world of its own."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-08-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 744735
+      },
+      "images": [
+        {
+          "n": 3,
+          "name": "front",
+          "alt": "The Victorian among its gardens"
+        },
+        {
+          "n": 5,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 8,
+          "name": "kitchen-and-family",
+          "alt": "The kitchen and family room"
+        },
+        {
+          "n": 12,
+          "name": "study",
+          "alt": "The study in red"
+        },
+        {
+          "n": 13,
+          "name": "stair",
+          "alt": "The panelled stair"
+        },
+        {
+          "n": 17,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 21,
+          "name": "bedroom",
+          "alt": "A bedroom in green"
+        },
+        {
+          "n": 35,
+          "name": "pergola",
+          "alt": "The timber pergola"
+        },
+        {
+          "n": 38,
+          "name": "house",
+          "alt": "The house from the garden"
+        },
+        {
+          "n": 45,
+          "name": "garden",
+          "alt": "The back garden"
+        }
+      ]
+    }
+  ]
+}

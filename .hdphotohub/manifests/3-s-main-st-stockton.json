@@ -1,0 +1,53 @@
+{
+  "slug": "3-s-main-st-stockton",
+  "b2Prefix": "Galleries/projects/3-s-main-st-stockton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-09-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 745922
+      },
+      "select": [
+        {
+          "n": 21,
+          "name": "front"
+        },
+        {
+          "n": 23,
+          "name": "stone-building"
+        },
+        {
+          "n": 26,
+          "name": "garden"
+        },
+        {
+          "n": 1,
+          "name": "kitchen"
+        },
+        {
+          "n": 7,
+          "name": "parlour"
+        },
+        {
+          "n": 16,
+          "name": "bay-room"
+        },
+        {
+          "n": 37,
+          "name": "barn-room"
+        },
+        {
+          "n": 40,
+          "name": "barn-loft"
+        },
+        {
+          "n": 27,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

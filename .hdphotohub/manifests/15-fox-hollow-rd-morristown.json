@@ -1,0 +1,57 @@
+{
+  "slug": "15-fox-hollow-rd-morristown",
+  "b2Prefix": "Galleries/projects/15-fox-hollow-rd-morristown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-09-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746493
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "foyer"
+        },
+        {
+          "n": 7,
+          "name": "living-room"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 18,
+          "name": "range"
+        },
+        {
+          "n": 22,
+          "name": "sunroom"
+        },
+        {
+          "n": 24,
+          "name": "dining"
+        },
+        {
+          "n": 27,
+          "name": "family-room"
+        },
+        {
+          "n": 36,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 57,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

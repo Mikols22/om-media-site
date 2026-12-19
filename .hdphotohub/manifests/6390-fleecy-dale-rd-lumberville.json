@@ -1,0 +1,57 @@
+{
+  "slug": "6390-fleecy-dale-rd-lumberville",
+  "b2Prefix": "Galleries/projects/6390-fleecy-dale-rd-lumberville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-08-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 744702
+      },
+      "select": [
+        {
+          "n": 49,
+          "name": "front"
+        },
+        {
+          "n": 48,
+          "name": "aerial"
+        },
+        {
+          "n": 15,
+          "name": "fireplace"
+        },
+        {
+          "n": 18,
+          "name": "living-room"
+        },
+        {
+          "n": 26,
+          "name": "primary-bath"
+        },
+        {
+          "n": 28,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 36,
+          "name": "great-room"
+        },
+        {
+          "n": 39,
+          "name": "kitchen"
+        },
+        {
+          "n": 41,
+          "name": "dining"
+        },
+        {
+          "n": 45,
+          "name": "woods"
+        }
+      ]
+    }
+  ]
+}

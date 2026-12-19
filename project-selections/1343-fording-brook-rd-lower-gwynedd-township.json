@@ -1,0 +1,85 @@
+{
+  "slug": "1343-fording-brook-rd-lower-gwynedd-township",
+  "title": "1343 Fording Brook Rd, Lower Gwynedd Township",
+  "type": "Real Estate",
+  "address": "1343 Fording Brook Rd, Lower Gwynedd Township, PA",
+  "locality": "Lower Gwynedd Township, PA",
+  "client": {
+    "name": "Wendie Steffens",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone manor in Lower Gwynedd — a panelled library, a kitchen with a stone fireplace, and a lower level with a bar, wine room and theatre.",
+  "intro": [
+    "A big stone house, shot at dusk and then room by room. The main floor has a mahogany library, a breakfast room in blue and a kitchen built around a stone fireplace; the lower level adds a bar, a barrel-vaulted wine room and a home theatre."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-10-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 752642
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The stone manor at dusk"
+        },
+        {
+          "n": 5,
+          "name": "breakfast",
+          "alt": "The breakfast room in blue"
+        },
+        {
+          "n": 8,
+          "name": "stair",
+          "alt": "The curving stair"
+        },
+        {
+          "n": 11,
+          "name": "library",
+          "alt": "The panelled library"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen and its stone fireplace"
+        },
+        {
+          "n": 18,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 39,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 43,
+          "name": "bar",
+          "alt": "The lower-level bar"
+        },
+        {
+          "n": 45,
+          "name": "wine-room",
+          "alt": "The wine tasting room"
+        },
+        {
+          "n": 46,
+          "name": "theater",
+          "alt": "The home theatre"
+        }
+      ]
+    }
+  ]
+}

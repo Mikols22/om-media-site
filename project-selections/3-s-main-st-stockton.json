@@ -1,0 +1,80 @@
+{
+  "slug": "3-s-main-st-stockton",
+  "title": "3 S Main St, Stockton",
+  "type": "Real Estate",
+  "address": "3 S Main St, Stockton, NJ",
+  "locality": "Stockton, NJ",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A village house on Main Street in Stockton with a converted stone barn behind it — original rooms and a timber-and-stone studio space.",
+  "intro": [
+    "Two buildings in one listing: a 19th-century village house with original woodwork and colourful rooms, and behind it a stone barn converted into an open studio with timber posts and a wall of glass."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-09-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 745922
+      },
+      "images": [
+        {
+          "n": 21,
+          "name": "front",
+          "alt": "The house on Main Street"
+        },
+        {
+          "n": 23,
+          "name": "stone-building",
+          "alt": "The stone outbuilding"
+        },
+        {
+          "n": 26,
+          "name": "garden",
+          "alt": "The garden behind the house"
+        },
+        {
+          "n": 1,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 7,
+          "name": "parlour",
+          "alt": "The front parlour"
+        },
+        {
+          "n": 16,
+          "name": "bay-room",
+          "alt": "A room with a bay window"
+        },
+        {
+          "n": 37,
+          "name": "barn-room",
+          "alt": "The converted stone barn"
+        },
+        {
+          "n": 40,
+          "name": "barn-loft",
+          "alt": "The barn's loft and windows"
+        },
+        {
+          "n": 27,
+          "name": "rear",
+          "alt": "The stone barn from the garden"
+        }
+      ]
+    }
+  ]
+}

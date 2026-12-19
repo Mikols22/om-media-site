@@ -1,0 +1,57 @@
+{
+  "slug": "529-e-gravers-ln-wyndmoor",
+  "b2Prefix": "Galleries/projects/529-e-gravers-ln-wyndmoor",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-08-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 744735
+      },
+      "select": [
+        {
+          "n": 3,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "living-room"
+        },
+        {
+          "n": 8,
+          "name": "kitchen-and-family"
+        },
+        {
+          "n": 12,
+          "name": "study"
+        },
+        {
+          "n": 13,
+          "name": "stair"
+        },
+        {
+          "n": 17,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 21,
+          "name": "bedroom"
+        },
+        {
+          "n": 35,
+          "name": "pergola"
+        },
+        {
+          "n": 38,
+          "name": "house"
+        },
+        {
+          "n": 45,
+          "name": "garden"
+        }
+      ]
+    }
+  ]
+}

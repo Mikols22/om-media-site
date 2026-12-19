@@ -1,0 +1,57 @@
+{
+  "slug": "628-warren-glen-rd-bloomsbury",
+  "b2Prefix": "Galleries/projects/628-warren-glen-rd-bloomsbury",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-11-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 785949
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 3,
+          "name": "porch"
+        },
+        {
+          "n": 7,
+          "name": "foyer"
+        },
+        {
+          "n": 11,
+          "name": "living-room"
+        },
+        {
+          "n": 14,
+          "name": "kitchen"
+        },
+        {
+          "n": 42,
+          "name": "aerial"
+        },
+        {
+          "n": 45,
+          "name": "stables"
+        },
+        {
+          "n": 34,
+          "name": "riding-arena"
+        },
+        {
+          "n": 53,
+          "name": "barn-aisle"
+        },
+        {
+          "n": 57,
+          "name": "bank-barn"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "1343-fording-brook-rd-lower-gwynedd-township",
+  "b2Prefix": "Galleries/projects/1343-fording-brook-rd-lower-gwynedd-township",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-10-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 752642
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 5,
+          "name": "breakfast"
+        },
+        {
+          "n": 8,
+          "name": "stair"
+        },
+        {
+          "n": 11,
+          "name": "library"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 18,
+          "name": "family-room"
+        },
+        {
+          "n": 39,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 43,
+          "name": "bar"
+        },
+        {
+          "n": 45,
+          "name": "wine-room"
+        },
+        {
+          "n": 46,
+          "name": "theater"
+        }
+      ]
+    }
+  ]
+}

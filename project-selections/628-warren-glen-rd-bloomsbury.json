@@ -1,0 +1,86 @@
+{
+  "slug": "628-warren-glen-rd-bloomsbury",
+  "title": "628 Warren Glen Rd, Bloomsbury",
+  "type": "Real Estate",
+  "address": "628 Warren Glen Rd, Bloomsbury, NJ",
+  "locality": "Bloomsbury, NJ",
+  "client": {
+    "name": "Devon LeCompte",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "An equestrian farm in Bloomsbury — a farmhouse with a wraparound porch, stables, an indoor riding arena and a timber bank barn, all in the hills.",
+  "intro": [
+    "A horse property, so the land and the buildings come first: fields running up into the hills, a white stable block, an indoor arena under steel trusses, and a timber bank barn with a loft. The house has a wraparound porch looking over all of it."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-11-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 785949
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The farmhouse and its wraparound porch"
+        },
+        {
+          "n": 3,
+          "name": "porch",
+          "alt": "The porch over the valley"
+        },
+        {
+          "n": 7,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 11,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 14,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 42,
+          "name": "aerial",
+          "alt": "The farm and its fields from the air"
+        },
+        {
+          "n": 45,
+          "name": "stables",
+          "alt": "The stable buildings"
+        },
+        {
+          "n": 34,
+          "name": "riding-arena",
+          "alt": "The indoor riding arena"
+        },
+        {
+          "n": 53,
+          "name": "barn-aisle",
+          "alt": "The barn aisle"
+        },
+        {
+          "n": 57,
+          "name": "bank-barn",
+          "alt": "The timber bank barn"
+        }
+      ]
+    }
+  ]
+}

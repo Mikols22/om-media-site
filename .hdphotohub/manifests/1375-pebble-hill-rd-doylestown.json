@@ -1,0 +1,57 @@
+{
+  "slug": "1375-pebble-hill-rd-doylestown",
+  "b2Prefix": "Galleries/projects/1375-pebble-hill-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-09-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 745874
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "aerial-dusk"
+        },
+        {
+          "n": 5,
+          "name": "aerial"
+        },
+        {
+          "n": 10,
+          "name": "pool"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 16,
+          "name": "dining"
+        },
+        {
+          "n": 19,
+          "name": "stair"
+        },
+        {
+          "n": 21,
+          "name": "living-room"
+        },
+        {
+          "n": 26,
+          "name": "sauna"
+        },
+        {
+          "n": 36,
+          "name": "pool-view"
+        },
+        {
+          "n": 56,
+          "name": "terrace"
+        }
+      ]
+    }
+  ]
+}

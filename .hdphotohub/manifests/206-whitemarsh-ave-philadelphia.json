@@ -1,0 +1,57 @@
+{
+  "slug": "206-whitemarsh-ave-philadelphia",
+  "b2Prefix": "Galleries/projects/206-whitemarsh-ave-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-10-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 755341
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "columns"
+        },
+        {
+          "n": 6,
+          "name": "aerial"
+        },
+        {
+          "n": 8,
+          "name": "hall"
+        },
+        {
+          "n": 9,
+          "name": "living-room"
+        },
+        {
+          "n": 28,
+          "name": "family-room"
+        },
+        {
+          "n": 31,
+          "name": "sitting-room"
+        },
+        {
+          "n": 34,
+          "name": "dining"
+        },
+        {
+          "n": 40,
+          "name": "pool"
+        },
+        {
+          "n": 46,
+          "name": "terrace"
+        }
+      ]
+    }
+  ]
+}

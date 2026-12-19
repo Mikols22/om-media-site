@@ -1,0 +1,85 @@
+{
+  "slug": "15-fox-hollow-rd-morristown",
+  "title": "15 Fox Hollow Rd, Morristown",
+  "type": "Real Estate",
+  "address": "15 Fox Hollow Rd, Morristown, NJ",
+  "locality": "Morristown, NJ",
+  "client": {
+    "name": "Kathleen Boyd",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A brick Tudor in Morristown — a kitchen with a brick hearth, a beamed family room, a sunroom and a primary suite with a fireplace.",
+  "intro": [
+    "A big Tudor on a wooded lot, renovated inside: a white kitchen built around an old brick hearth, a sunroom with an exposed brick wall, a family room under beams, and bedrooms with their own fireplaces."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-09-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746493
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The brick Tudor among its trees"
+        },
+        {
+          "n": 4,
+          "name": "foyer",
+          "alt": "The foyer"
+        },
+        {
+          "n": 7,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen and its brick hearth"
+        },
+        {
+          "n": 18,
+          "name": "range",
+          "alt": "The range"
+        },
+        {
+          "n": 22,
+          "name": "sunroom",
+          "alt": "The sunroom with its brick wall"
+        },
+        {
+          "n": 24,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 27,
+          "name": "family-room",
+          "alt": "The beamed family room"
+        },
+        {
+          "n": 36,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom and fireplace"
+        },
+        {
+          "n": 57,
+          "name": "rear",
+          "alt": "The garden front"
+        }
+      ]
+    }
+  ]
+}

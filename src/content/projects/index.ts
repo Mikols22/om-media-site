@@ -50,11 +50,14 @@ import { project as p132ParsonsLnNewtown } from "@/content/projects/132-parsons-
 import { project as p1320HuntsmanLnGladwyne } from "@/content/projects/1320-huntsman-ln-gladwyne";
 import { project as p1325SummerhillLnGladwyne } from "@/content/projects/1325-summerhill-ln-gladwyne";
 import { project as p1341FordingBrookRdAmbler } from "@/content/projects/1341-fording-brook-rd-ambler";
+import { project as p1343FordingBrookRdLowerGwyneddTownship } from "@/content/projects/1343-fording-brook-rd-lower-gwynedd-township";
 import { project as p1343WaverlyRdGladwyne } from "@/content/projects/1343-waverly-rd-gladwyne";
+import { project as p1375PebbleHillRdDoylestown } from "@/content/projects/1375-pebble-hill-rd-doylestown";
 import { project as p14LongmeadowDrNewtown } from "@/content/projects/14-longmeadow-dr-newtown";
 import { project as p14MeadowbrookCtNewHope } from "@/content/projects/14-meadowbrook-ct-new-hope";
 import { project as p1438VestraRdNorthWales } from "@/content/projects/1438-vestra-rd-north-wales";
 import { project as p1440CloverlyLnJenkintown } from "@/content/projects/1440-cloverly-ln-jenkintown";
+import { project as p15FoxHollowRdMorristown } from "@/content/projects/15-fox-hollow-rd-morristown";
 import { project as p15SMainStNewHope } from "@/content/projects/15-s-main-st-new-hope";
 import { project as p1512SiloRdMorrisville } from "@/content/projects/1512-silo-rd-morrisville";
 import { project as p1515SugarBottomRdFurlong } from "@/content/projects/1515-sugar-bottom-rd-furlong";
@@ -96,6 +99,7 @@ import { project as p2025FreehLnQuakertown } from "@/content/projects/2025-freeh
 import { project as p203WecksPondRdNewHope } from "@/content/projects/203-wecks-pond-rd-new-hope";
 import { project as p2041DelanceyStPhiladelphia } from "@/content/projects/2041-delancey-st-philadelphia";
 import { project as p205WecksPondRdNewHope } from "@/content/projects/205-wecks-pond-rd-new-hope";
+import { project as p206WhitemarshAvePhiladelphia } from "@/content/projects/206-whitemarsh-ave-philadelphia";
 import { project as p2062SilverwoodDrNewtown } from "@/content/projects/2062-silverwood-dr-newtown";
 import { project as p207LaurelLnHaverford } from "@/content/projects/207-laurel-ln-haverford";
 import { project as p2096HolicongRdNewHope } from "@/content/projects/2096-holicong-rd-new-hope";
@@ -128,6 +132,7 @@ import { project as p275WoodcockLnAmbler } from "@/content/projects/275-woodcock
 import { project as p2775RiverRdNewHope } from "@/content/projects/2775-river-rd-new-hope";
 import { project as p2905AshMillRdDoylestown } from "@/content/projects/2905-ash-mill-rd-doylestown";
 import { project as p2996NSuganRdNewHope } from "@/content/projects/2996-n-sugan-rd-new-hope";
+import { project as p3SMainStStockton } from "@/content/projects/3-s-main-st-stockton";
 import { project as p3SteeplechaseDrDoylestown } from "@/content/projects/3-steeplechase-dr-doylestown";
 import { project as p3ValleyViewRdPhiladelphia } from "@/content/projects/3-valley-view-rd-philadelphia";
 import { project as p30WHighlandAvePhiladelphia } from "@/content/projects/30-w-highland-ave-philadelphia";
@@ -186,6 +191,7 @@ import { project as p510WindingWayMerionStation } from "@/content/projects/510-w
 import { project as p518ThornburyLnHaverford } from "@/content/projects/518-thornbury-ln-haverford";
 import { project as p5188MountainTopRdENewHope } from "@/content/projects/5188-mountain-top-rd-e-new-hope";
 import { project as p5220LoveringDrDoylestown } from "@/content/projects/5220-lovering-dr-doylestown";
+import { project as p529EGraversLnWyndmoor } from "@/content/projects/529-e-gravers-ln-wyndmoor";
 import { project as p53HaystackCirPhoenixville } from "@/content/projects/53-haystack-cir-phoenixville";
 import { project as p53NedslandAveTitusville } from "@/content/projects/53-nedsland-ave-titusville";
 import { project as p539BerkleyPlHarleysville } from "@/content/projects/539-berkley-pl-harleysville";
@@ -206,7 +212,9 @@ import { project as p6169CarversvilleRdDoylestown } from "@/content/projects/616
 import { project as p6200ArgosDrBlueBell } from "@/content/projects/6200-argos-dr-blue-bell";
 import { project as p6220SheaffLnFortWashington } from "@/content/projects/6220-sheaff-ln-fort-washington";
 import { project as p6230SawMillRdNewHope } from "@/content/projects/6230-saw-mill-rd-new-hope";
+import { project as p628WarrenGlenRdBloomsbury } from "@/content/projects/628-warren-glen-rd-bloomsbury";
 import { project as p6336EValleyGreenRdFlourtown } from "@/content/projects/6336-e-valley-green-rd-flourtown";
+import { project as p6390FleecyDaleRdLumberville } from "@/content/projects/6390-fleecy-dale-rd-lumberville";
 import { project as p6450OldCarversvilleRdLumberville } from "@/content/projects/6450-old-carversville-rd-lumberville";
 import { project as p6464OldCarversvilleRdNewHope } from "@/content/projects/6464-old-carversville-rd-new-hope";
 import { project as p648CreightonRdVillanova } from "@/content/projects/648-creighton-rd-villanova";
@@ -455,11 +463,14 @@ export const projects: Project[] = [
   p1320HuntsmanLnGladwyne,
   p1325SummerhillLnGladwyne,
   p1341FordingBrookRdAmbler,
+  p1343FordingBrookRdLowerGwyneddTownship,
   p1343WaverlyRdGladwyne,
+  p1375PebbleHillRdDoylestown,
   p14LongmeadowDrNewtown,
   p14MeadowbrookCtNewHope,
   p1438VestraRdNorthWales,
   p1440CloverlyLnJenkintown,
+  p15FoxHollowRdMorristown,
   p15SMainStNewHope,
   p1512SiloRdMorrisville,
   p1515SugarBottomRdFurlong,
@@ -501,6 +512,7 @@ export const projects: Project[] = [
   p203WecksPondRdNewHope,
   p2041DelanceyStPhiladelphia,
   p205WecksPondRdNewHope,
+  p206WhitemarshAvePhiladelphia,
   p2062SilverwoodDrNewtown,
   p207LaurelLnHaverford,
   p2096HolicongRdNewHope,
@@ -533,6 +545,7 @@ export const projects: Project[] = [
   p2775RiverRdNewHope,
   p2905AshMillRdDoylestown,
   p2996NSuganRdNewHope,
+  p3SMainStStockton,
   p3SteeplechaseDrDoylestown,
   p3ValleyViewRdPhiladelphia,
   p30WHighlandAvePhiladelphia,
@@ -591,6 +604,7 @@ export const projects: Project[] = [
   p518ThornburyLnHaverford,
   p5188MountainTopRdENewHope,
   p5220LoveringDrDoylestown,
+  p529EGraversLnWyndmoor,
   p53HaystackCirPhoenixville,
   p53NedslandAveTitusville,
   p539BerkleyPlHarleysville,
@@ -611,7 +625,9 @@ export const projects: Project[] = [
   p6200ArgosDrBlueBell,
   p6220SheaffLnFortWashington,
   p6230SawMillRdNewHope,
+  p628WarrenGlenRdBloomsbury,
   p6336EValleyGreenRdFlourtown,
+  p6390FleecyDaleRdLumberville,
   p6450OldCarversvilleRdLumberville,
   p6464OldCarversvilleRdNewHope,
   p648CreightonRdVillanova,

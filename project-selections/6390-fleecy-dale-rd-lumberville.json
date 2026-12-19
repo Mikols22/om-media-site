@@ -1,0 +1,86 @@
+{
+  "slug": "6390-fleecy-dale-rd-lumberville",
+  "title": "6390 Fleecy Dale Rd, Lumberville",
+  "type": "Real Estate",
+  "address": "6390 Fleecy Dale Rd, Lumberville, PA",
+  "locality": "Lumberville, PA",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A mid-century stone house in the woods at Lumberville — curved stone walls, oak joinery, fireplaces and a creek gorge below.",
+  "intro": [
+    "A mid-century house built of local stone, set over a wooded gorge, and updated with warm oak and modern fittings. The curved stone fireplace walls are the heart of it, and the windows look straight into the trees."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-08-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 744702
+      },
+      "images": [
+        {
+          "n": 49,
+          "name": "front",
+          "alt": "The stone house in the woods"
+        },
+        {
+          "n": 48,
+          "name": "aerial",
+          "alt": "The house in the trees from above"
+        },
+        {
+          "n": 15,
+          "name": "fireplace",
+          "alt": "The stone fireplace"
+        },
+        {
+          "n": 18,
+          "name": "living-room",
+          "alt": "The living room and stair"
+        },
+        {
+          "n": 26,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 28,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom and fireplace"
+        },
+        {
+          "n": 36,
+          "name": "great-room",
+          "alt": "The great room"
+        },
+        {
+          "n": 39,
+          "name": "kitchen",
+          "alt": "The kitchen in oak"
+        },
+        {
+          "n": 41,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 45,
+          "name": "woods",
+          "alt": "The woods around the house"
+        }
+      ]
+    }
+  ]
+}
