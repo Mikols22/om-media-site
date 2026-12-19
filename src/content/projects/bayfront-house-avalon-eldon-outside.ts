@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "bayfront-house-avalon-eldon-outside",
-  title: "A Bayfront House — Avalon",
+  title: "A Lagoon House — Avalon",
   description:
-    "A bayfront house in Avalon built by Eldon Builders with interiors by Outside Interiors — navy and white, a timber ceiling, and a pool on the lagoon.",
+    "A house on a lagoon in Avalon built by Eldon Builders with interiors by Outside Interiors — navy and white, a timber ceiling, and a pool on the lagoon.",
   type: "Commercial",
 
   shoots: [
