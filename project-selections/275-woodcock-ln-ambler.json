@@ -1,0 +1,81 @@
+{
+  "slug": "275-woodcock-ln-ambler",
+  "title": "275 Woodcock Ln, Ambler",
+  "type": "Real Estate",
+  "address": "275 Woodcock Ln, Ambler, PA",
+  "locality": "Ambler, PA",
+  "client": {
+    "name": "Wendie Steffens",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A brick colonial in Ambler with a library, a spiral stair, and a pool and brick terrace in the back garden.",
+  "intro": [
+    "The back garden is where this house shines — a freeform pool and spa set in brick terraces — and it is shot from the ground and the air. Inside, the library, a spiral stair up to a loft and a big kitchen are the frames that separate it from other colonials."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2519817
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The brick colonial across its lawn"
+        },
+        {
+          "n": 5,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 6,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 10,
+          "name": "library",
+          "alt": "The library"
+        },
+        {
+          "n": 12,
+          "name": "spiral-stair",
+          "alt": "The spiral stair"
+        },
+        {
+          "n": 15,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 25,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 44,
+          "name": "pool",
+          "alt": "The pool and spa"
+        },
+        {
+          "n": 49,
+          "name": "aerial",
+          "alt": "The pool from above"
+        }
+      ]
+    }
+  ]
+}

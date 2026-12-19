@@ -1,0 +1,57 @@
+{
+  "slug": "2472-river-rd-new-hope",
+  "b2Prefix": "Galleries/projects/2472-river-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2478388
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "canal"
+        },
+        {
+          "n": 3,
+          "name": "path"
+        },
+        {
+          "n": 9,
+          "name": "kitchen"
+        },
+        {
+          "n": 20,
+          "name": "great-room"
+        },
+        {
+          "n": 22,
+          "name": "living-room"
+        },
+        {
+          "n": 28,
+          "name": "bedroom"
+        },
+        {
+          "n": 33,
+          "name": "bath"
+        },
+        {
+          "n": 11,
+          "name": "deck"
+        },
+        {
+          "n": 56,
+          "name": "garden"
+        },
+        {
+          "n": 53,
+          "name": "river"
+        }
+      ]
+    }
+  ]
+}

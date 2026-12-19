@@ -1,0 +1,57 @@
+{
+  "slug": "216-laurel-ln-haverford",
+  "b2Prefix": "Galleries/projects/216-laurel-ln-haverford",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2532276
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 2,
+          "name": "pool-dusk"
+        },
+        {
+          "n": 5,
+          "name": "front"
+        },
+        {
+          "n": 11,
+          "name": "foyer"
+        },
+        {
+          "n": 14,
+          "name": "living-room"
+        },
+        {
+          "n": 18,
+          "name": "dining"
+        },
+        {
+          "n": 22,
+          "name": "kitchen"
+        },
+        {
+          "n": 42,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 53,
+          "name": "pool"
+        },
+        {
+          "n": 59,
+          "name": "porch"
+        }
+      ]
+    }
+  ]
+}

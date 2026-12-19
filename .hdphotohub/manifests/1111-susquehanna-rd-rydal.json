@@ -1,0 +1,57 @@
+{
+  "slug": "1111-susquehanna-rd-rydal",
+  "b2Prefix": "Galleries/projects/1111-susquehanna-rd-rydal",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2494542
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "drive"
+        },
+        {
+          "n": 2,
+          "name": "courtyard"
+        },
+        {
+          "n": 8,
+          "name": "kitchen"
+        },
+        {
+          "n": 4,
+          "name": "dining"
+        },
+        {
+          "n": 10,
+          "name": "fireplace"
+        },
+        {
+          "n": 58,
+          "name": "living-room"
+        },
+        {
+          "n": 60,
+          "name": "dining-room"
+        },
+        {
+          "n": 50,
+          "name": "sunroom"
+        },
+        {
+          "n": 17,
+          "name": "primary-bath"
+        },
+        {
+          "n": 40,
+          "name": "pool"
+        }
+      ]
+    }
+  ]
+}

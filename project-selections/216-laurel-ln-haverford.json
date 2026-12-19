@@ -1,0 +1,85 @@
+{
+  "slug": "216-laurel-ln-haverford",
+  "title": "216 Laurel Ln, Haverford",
+  "type": "Real Estate",
+  "address": "216 Laurel Ln, Haverford, PA",
+  "locality": "Haverford, PA",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone colonial under mature trees in Haverford — formal rooms, a primary suite with a fireplace, and a long pool across the lawn.",
+  "intro": [
+    "A classic Main Line stone house, shot at dusk and by day. The lawn and the old trees are the frame for everything, and the long rectangular pool at the back is shown from the porch and from across the grass. Inside, the rooms are traditional and immaculate."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2532276
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The stone house at dusk"
+        },
+        {
+          "n": 2,
+          "name": "pool-dusk",
+          "alt": "The pool at dusk"
+        },
+        {
+          "n": 5,
+          "name": "front",
+          "alt": "The stone front under its old trees"
+        },
+        {
+          "n": 11,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 14,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 18,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 22,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 42,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom and fireplace"
+        },
+        {
+          "n": 53,
+          "name": "pool",
+          "alt": "The pool and lawn"
+        },
+        {
+          "n": 59,
+          "name": "porch",
+          "alt": "The covered porch"
+        }
+      ]
+    }
+  ]
+}

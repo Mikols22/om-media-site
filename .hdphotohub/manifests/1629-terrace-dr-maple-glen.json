@@ -1,0 +1,49 @@
+{
+  "slug": "1629-terrace-dr-maple-glen",
+  "b2Prefix": "Galleries/projects/1629-terrace-dr-maple-glen",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2481191
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "front"
+        },
+        {
+          "n": 7,
+          "name": "living-room"
+        },
+        {
+          "n": 10,
+          "name": "dining"
+        },
+        {
+          "n": 11,
+          "name": "kitchen"
+        },
+        {
+          "n": 16,
+          "name": "family-room"
+        },
+        {
+          "n": 18,
+          "name": "sunroom"
+        },
+        {
+          "n": 23,
+          "name": "bedroom"
+        },
+        {
+          "n": 32,
+          "name": "yard"
+        }
+      ]
+    }
+  ]
+}

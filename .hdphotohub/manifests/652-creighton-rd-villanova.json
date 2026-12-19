@@ -1,0 +1,53 @@
+{
+  "slug": "652-creighton-rd-villanova",
+  "b2Prefix": "Galleries/projects/652-creighton-rd-villanova",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2546416
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "pool-dusk"
+        },
+        {
+          "n": 2,
+          "name": "aerial"
+        },
+        {
+          "n": 5,
+          "name": "pool"
+        },
+        {
+          "n": 11,
+          "name": "pool-house"
+        },
+        {
+          "n": 13,
+          "name": "terrace"
+        },
+        {
+          "n": 15,
+          "name": "entrance"
+        },
+        {
+          "n": 24,
+          "name": "evening"
+        },
+        {
+          "n": 27,
+          "name": "great-room"
+        },
+        {
+          "n": 33,
+          "name": "kitchen"
+        }
+      ]
+    }
+  ]
+}

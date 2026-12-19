@@ -1,0 +1,53 @@
+{
+  "slug": "275-woodcock-ln-ambler",
+  "b2Prefix": "Galleries/projects/275-woodcock-ln-ambler",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2519817
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "foyer"
+        },
+        {
+          "n": 6,
+          "name": "dining"
+        },
+        {
+          "n": 10,
+          "name": "library"
+        },
+        {
+          "n": 12,
+          "name": "spiral-stair"
+        },
+        {
+          "n": 15,
+          "name": "kitchen"
+        },
+        {
+          "n": 25,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 44,
+          "name": "pool"
+        },
+        {
+          "n": 49,
+          "name": "aerial"
+        }
+      ]
+    }
+  ]
+}

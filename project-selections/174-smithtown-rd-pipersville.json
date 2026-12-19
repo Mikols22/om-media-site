@@ -1,0 +1,86 @@
+{
+  "slug": "174-smithtown-rd-pipersville",
+  "title": "174 Smithtown Rd, Pipersville",
+  "type": "Real Estate",
+  "address": "174 Smithtown Rd, Pipersville, PA",
+  "locality": "Pipersville, PA",
+  "client": {
+    "name": "Tina Kennedy",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A colonial on open acreage in Pipersville — a pond, a barn, rolling lawns, and a family room with a stone fireplace.",
+  "intro": [
+    "A property sold on its land: striped lawns, a pond, an outbuilding and views across the Bucks County farmland, all clearest from the air. Inside, the family room, sunroom and kitchen open to the views."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2492293
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "aerial",
+          "alt": "The house and its fields from the air"
+        },
+        {
+          "n": 2,
+          "name": "front",
+          "alt": "The house across its lawn"
+        },
+        {
+          "n": 5,
+          "name": "porch",
+          "alt": "The stone front porch"
+        },
+        {
+          "n": 8,
+          "name": "rear",
+          "alt": "The back of the house and patio"
+        },
+        {
+          "n": 15,
+          "name": "pond",
+          "alt": "The pond"
+        },
+        {
+          "n": 20,
+          "name": "land",
+          "alt": "The house in the surrounding farmland"
+        },
+        {
+          "n": 29,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 31,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 51,
+          "name": "family-room",
+          "alt": "The family room and stone fireplace"
+        },
+        {
+          "n": 57,
+          "name": "sunroom",
+          "alt": "The sunroom"
+        }
+      ]
+    }
+  ]
+}

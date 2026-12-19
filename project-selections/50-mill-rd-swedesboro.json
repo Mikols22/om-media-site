@@ -1,0 +1,91 @@
+{
+  "slug": "50-mill-rd-swedesboro",
+  "title": "50 Mill Rd, Swedesboro",
+  "type": "Real Estate",
+  "address": "50 Mill Rd, Swedesboro, NJ",
+  "locality": "Swedesboro, NJ",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone and timber estate in Swedesboro on a vast lot — a trussed great room on a checkerboard floor, a coffered kitchen, a bar, and a pool.",
+  "intro": [
+    "A house built big in every direction: a great room under heavy timber trusses on a marble checkerboard floor, a kitchen under coffered beams, a turquoise pantry, a bar, and a pool and gardens laid out on open land. The aerials give the scale; the interiors give the detail."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2487823
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "aerial",
+          "alt": "The estate and its grounds from the air"
+        },
+        {
+          "n": 5,
+          "name": "overhead",
+          "alt": "The house and pool from directly above"
+        },
+        {
+          "n": 10,
+          "name": "front",
+          "alt": "The stone house"
+        },
+        {
+          "n": 12,
+          "name": "great-room",
+          "alt": "The great room under its timber trusses"
+        },
+        {
+          "n": 16,
+          "name": "dining",
+          "alt": "The dining area by the window wall"
+        },
+        {
+          "n": 21,
+          "name": "kitchen",
+          "alt": "The kitchen under coffered beams"
+        },
+        {
+          "n": 27,
+          "name": "turquoise-room",
+          "alt": "A pantry in turquoise and damask"
+        },
+        {
+          "n": 33,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 36,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 51,
+          "name": "bar",
+          "alt": "The bar"
+        },
+        {
+          "n": 60,
+          "name": "pool",
+          "alt": "The pool"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "983-derring-ln-bryn-mawr",
+  "title": "983 Derring Ln, Bryn Mawr",
+  "type": "Real Estate",
+  "address": "983 Derring Ln, Bryn Mawr, PA",
+  "locality": "Bryn Mawr, PA",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A French country house on a wooded lot in Bryn Mawr — a library, a bright kitchen, a deck with an outdoor kitchen, and a big lawn.",
+  "intro": [
+    "A family house on a generous, private lot, which the aerials show off. Inside, the rooms are colourful and comfortable — a living room with a white piano, a library with built-ins, a bright kitchen opening onto the deck."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2520316
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house among its trees"
+        },
+        {
+          "n": 4,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 6,
+          "name": "living-room",
+          "alt": "The living room and its piano"
+        },
+        {
+          "n": 8,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 10,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 17,
+          "name": "library",
+          "alt": "The library"
+        },
+        {
+          "n": 14,
+          "name": "deck",
+          "alt": "The deck and outdoor kitchen"
+        },
+        {
+          "n": 24,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 42,
+          "name": "aerial",
+          "alt": "The house and lawn from the air"
+        }
+      ]
+    }
+  ]
+}

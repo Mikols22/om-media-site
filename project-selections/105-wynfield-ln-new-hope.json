@@ -1,0 +1,85 @@
+{
+  "slug": "105-wynfield-ln-new-hope",
+  "title": "105 Wynfield Ln, New Hope",
+  "type": "Real Estate",
+  "address": "105 Wynfield Ln, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone and clapboard house on a landscaped lot in New Hope — a sage-green library, a great room with a stone fireplace, and a lower level with a bar.",
+  "intro": [
+    "A big, light house on a beautifully planted lot. The rooms are styled simply so the architecture reads — a black fireplace in the dining room, built-ins in sage in the library, a great room under tall windows with a stone fireplace — and the lower level adds a bar and games room."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2490486
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "front",
+          "alt": "The stone and clapboard house across its lawn"
+        },
+        {
+          "n": 5,
+          "name": "entrance",
+          "alt": "The arched stone entrance"
+        },
+        {
+          "n": 6,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 9,
+          "name": "dining",
+          "alt": "The dining room and its black fireplace"
+        },
+        {
+          "n": 14,
+          "name": "library",
+          "alt": "The library in sage built-ins"
+        },
+        {
+          "n": 19,
+          "name": "great-room",
+          "alt": "The great room and stone fireplace"
+        },
+        {
+          "n": 24,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 29,
+          "name": "breakfast",
+          "alt": "The breakfast room"
+        },
+        {
+          "n": 37,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 57,
+          "name": "lower-level",
+          "alt": "The lower-level bar"
+        }
+      ]
+    }
+  ]
+}

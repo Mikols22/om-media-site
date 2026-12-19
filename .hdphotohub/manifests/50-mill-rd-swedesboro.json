@@ -1,0 +1,61 @@
+{
+  "slug": "50-mill-rd-swedesboro",
+  "b2Prefix": "Galleries/projects/50-mill-rd-swedesboro",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2487823
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "aerial"
+        },
+        {
+          "n": 5,
+          "name": "overhead"
+        },
+        {
+          "n": 10,
+          "name": "front"
+        },
+        {
+          "n": 12,
+          "name": "great-room"
+        },
+        {
+          "n": 16,
+          "name": "dining"
+        },
+        {
+          "n": 21,
+          "name": "kitchen"
+        },
+        {
+          "n": 27,
+          "name": "turquoise-room"
+        },
+        {
+          "n": 33,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 36,
+          "name": "primary-bath"
+        },
+        {
+          "n": 51,
+          "name": "bar"
+        },
+        {
+          "n": 60,
+          "name": "pool"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "888-gainsway-rd-morrisville",
+  "title": "888 Gainsway Rd, Morrisville",
+  "type": "Real Estate",
+  "address": "888 Gainsway Rd, Morrisville, PA",
+  "locality": "Morrisville, PA",
+  "client": {
+    "name": "Mary Mazza",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A colonial in Morrisville with a curving stair, a timber-ceilinged family room and a landscaped patio garden.",
+  "intro": [
+    "The gardens are the standout, a stone patio wrapped in planting and a wide lawn, so they get generous frames. Inside, the curving stair, the timber-ceilinged family room with its stone fireplace and the bright kitchen carry the house."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2521087
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house across its gardens"
+        },
+        {
+          "n": 3,
+          "name": "foyer",
+          "alt": "The foyer and its curving stair"
+        },
+        {
+          "n": 5,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 7,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 15,
+          "name": "family-room",
+          "alt": "The family room under a timber ceiling"
+        },
+        {
+          "n": 18,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 21,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 32,
+          "name": "patio",
+          "alt": "The garden patio"
+        },
+        {
+          "n": 35,
+          "name": "rear",
+          "alt": "The back of the house"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "2472-river-rd-new-hope",
+  "title": "2472 River Rd, New Hope",
+  "type": "Real Estate",
+  "address": "2472 River Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A yellow cottage on the canal in New Hope — timber-beamed rooms, a garden patio, and the towpath and the river at the door.",
+  "intro": [
+    "The setting is what you buy: the cottage sits on the Delaware Canal with the towpath outside and the river a few steps beyond. Inside, a timber-beamed great room and cosy bedrooms under the eaves keep the character of the place."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2478388
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "canal",
+          "alt": "The yellow cottage across the canal"
+        },
+        {
+          "n": 3,
+          "name": "path",
+          "alt": "The garden path to the door"
+        },
+        {
+          "n": 9,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 20,
+          "name": "great-room",
+          "alt": "The great room under timber beams"
+        },
+        {
+          "n": 22,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 28,
+          "name": "bedroom",
+          "alt": "A bedroom under the eaves"
+        },
+        {
+          "n": 33,
+          "name": "bath",
+          "alt": "The bath"
+        },
+        {
+          "n": 11,
+          "name": "deck",
+          "alt": "The deck"
+        },
+        {
+          "n": 56,
+          "name": "garden",
+          "alt": "The garden and patio"
+        },
+        {
+          "n": 53,
+          "name": "river",
+          "alt": "The Delaware nearby"
+        }
+      ]
+    }
+  ]
+}

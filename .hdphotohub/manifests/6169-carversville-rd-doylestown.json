@@ -1,0 +1,53 @@
+{
+  "slug": "6169-carversville-rd-doylestown",
+  "b2Prefix": "Galleries/projects/6169-carversville-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-08-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2488135
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 3,
+          "name": "houses"
+        },
+        {
+          "n": 5,
+          "name": "porch"
+        },
+        {
+          "n": 7,
+          "name": "stair"
+        },
+        {
+          "n": 10,
+          "name": "living-room"
+        },
+        {
+          "n": 12,
+          "name": "kitchen"
+        },
+        {
+          "n": 16,
+          "name": "dining"
+        },
+        {
+          "n": 18,
+          "name": "bedroom"
+        },
+        {
+          "n": 24,
+          "name": "porch-rear"
+        }
+      ]
+    }
+  ]
+}

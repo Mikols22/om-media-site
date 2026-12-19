@@ -1,0 +1,57 @@
+{
+  "slug": "648-creighton-rd-villanova",
+  "b2Prefix": "Galleries/projects/648-creighton-rd-villanova",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2546401
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 2,
+          "name": "turret"
+        },
+        {
+          "n": 6,
+          "name": "aerial"
+        },
+        {
+          "n": 16,
+          "name": "front"
+        },
+        {
+          "n": 26,
+          "name": "garden-allee"
+        },
+        {
+          "n": 39,
+          "name": "terrace"
+        },
+        {
+          "n": 43,
+          "name": "foyer"
+        },
+        {
+          "n": 49,
+          "name": "dining"
+        },
+        {
+          "n": 53,
+          "name": "living-room"
+        },
+        {
+          "n": 56,
+          "name": "garden-room"
+        }
+      ]
+    }
+  ]
+}

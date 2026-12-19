@@ -1,0 +1,57 @@
+{
+  "slug": "77-frankenfield-rd-ottsville",
+  "b2Prefix": "Galleries/projects/77-frankenfield-rd-ottsville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2562354
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "aerial-dusk"
+        },
+        {
+          "n": 2,
+          "name": "dusk"
+        },
+        {
+          "n": 4,
+          "name": "front"
+        },
+        {
+          "n": 6,
+          "name": "entrance"
+        },
+        {
+          "n": 32,
+          "name": "great-room"
+        },
+        {
+          "n": 34,
+          "name": "fireplace"
+        },
+        {
+          "n": 39,
+          "name": "kitchen"
+        },
+        {
+          "n": 50,
+          "name": "range"
+        },
+        {
+          "n": 18,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 22,
+          "name": "primary-bath"
+        }
+      ]
+    }
+  ]
+}

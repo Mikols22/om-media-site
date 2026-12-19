@@ -1,0 +1,53 @@
+{
+  "slug": "888-gainsway-rd-morrisville",
+  "b2Prefix": "Galleries/projects/888-gainsway-rd-morrisville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2521087
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 3,
+          "name": "foyer"
+        },
+        {
+          "n": 5,
+          "name": "living-room"
+        },
+        {
+          "n": 7,
+          "name": "kitchen"
+        },
+        {
+          "n": 15,
+          "name": "family-room"
+        },
+        {
+          "n": 18,
+          "name": "dining"
+        },
+        {
+          "n": 21,
+          "name": "primary-bath"
+        },
+        {
+          "n": 32,
+          "name": "patio"
+        },
+        {
+          "n": 35,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

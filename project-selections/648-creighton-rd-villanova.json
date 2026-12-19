@@ -1,0 +1,86 @@
+{
+  "slug": "648-creighton-rd-villanova",
+  "title": "648 Creighton Rd, Villanova",
+  "type": "Real Estate",
+  "address": "648 Creighton Rd, Villanova, PA",
+  "locality": "Villanova, PA",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone Normandy manor in Villanova — slate turrets, a formal garden allée with a water rill, and grand rooms behind a curving stair.",
+  "intro": [
+    "The house is grand and the gardens grander, so the set spends time outside: the turreted front at dusk, a long allée with a water rill down the middle, and terraces lit at night. Inside, a curving stair in a round foyer leads to formal rooms finished with real care."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2546401
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The stone manor at dusk"
+        },
+        {
+          "n": 2,
+          "name": "turret",
+          "alt": "The turret and entrance at dusk"
+        },
+        {
+          "n": 6,
+          "name": "aerial",
+          "alt": "The house and gardens from above"
+        },
+        {
+          "n": 16,
+          "name": "front",
+          "alt": "The front court"
+        },
+        {
+          "n": 26,
+          "name": "garden-allee",
+          "alt": "The garden allée and its water rill"
+        },
+        {
+          "n": 39,
+          "name": "terrace",
+          "alt": "The terrace lit at night"
+        },
+        {
+          "n": 43,
+          "name": "foyer",
+          "alt": "The foyer and its curving stair"
+        },
+        {
+          "n": 49,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 53,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 56,
+          "name": "garden-room",
+          "alt": "The garden room and its stone fireplace"
+        }
+      ]
+    }
+  ]
+}

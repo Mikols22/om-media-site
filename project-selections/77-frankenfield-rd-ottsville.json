@@ -1,0 +1,86 @@
+{
+  "slug": "77-frankenfield-rd-ottsville",
+  "title": "77 Frankenfield Rd, Ottsville",
+  "type": "Real Estate",
+  "address": "77 Frankenfield Rd, Ottsville, PA",
+  "locality": "Ottsville, PA",
+  "client": {
+    "name": "Ewa Sadok",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A new modern farmhouse on open land in Ottsville — black and white board and batten, a glass-walled great room, and a kitchen built for cooking.",
+  "intro": [
+    "A new build, so the photographs are about the design: two sharp gables in white board and batten with black windows, a great room glazed to the fields with a black panelled fireplace wall, and a kitchen with a long island and a double range. The aerial at dusk shows how much land comes with it."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2562354
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "aerial-dusk",
+          "alt": "The house on its land at dusk from the air"
+        },
+        {
+          "n": 2,
+          "name": "dusk",
+          "alt": "The front at dusk"
+        },
+        {
+          "n": 4,
+          "name": "front",
+          "alt": "The modern farmhouse front"
+        },
+        {
+          "n": 6,
+          "name": "entrance",
+          "alt": "The entrance and its glass doors"
+        },
+        {
+          "n": 32,
+          "name": "great-room",
+          "alt": "The great room and its glass wall"
+        },
+        {
+          "n": 34,
+          "name": "fireplace",
+          "alt": "The black panelled fireplace wall"
+        },
+        {
+          "n": 39,
+          "name": "kitchen",
+          "alt": "The kitchen and its long island"
+        },
+        {
+          "n": 50,
+          "name": "range",
+          "alt": "The double range"
+        },
+        {
+          "n": 18,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 22,
+          "name": "primary-bath",
+          "alt": "The primary bath in black and marble"
+        }
+      ]
+    }
+  ]
+}

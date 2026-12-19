@@ -1,0 +1,57 @@
+{
+  "slug": "174-smithtown-rd-pipersville",
+  "b2Prefix": "Galleries/projects/174-smithtown-rd-pipersville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2492293
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "aerial"
+        },
+        {
+          "n": 2,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "porch"
+        },
+        {
+          "n": 8,
+          "name": "rear"
+        },
+        {
+          "n": 15,
+          "name": "pond"
+        },
+        {
+          "n": 20,
+          "name": "land"
+        },
+        {
+          "n": 29,
+          "name": "dining"
+        },
+        {
+          "n": 31,
+          "name": "kitchen"
+        },
+        {
+          "n": 51,
+          "name": "family-room"
+        },
+        {
+          "n": 57,
+          "name": "sunroom"
+        }
+      ]
+    }
+  ]
+}

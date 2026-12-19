@@ -1,0 +1,80 @@
+{
+  "slug": "6169-carversville-rd-doylestown",
+  "title": "6169 Carversville Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "6169 Carversville Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Jay Spaziano",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A white farmhouse beside a creek in Carversville — timber beams in the kitchen, a stone wall in the dining room, and porches front and back.",
+  "intro": [
+    "Carversville is a hamlet of old houses along a creek, and this one sits right on it, which the opening frames make the most of. Inside, the old house shows in the beams over the kitchen and the stone wall in the dining room."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-08-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2488135
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The farmhouse and the creek"
+        },
+        {
+          "n": 3,
+          "name": "houses",
+          "alt": "The house and its neighbours along the creek"
+        },
+        {
+          "n": 5,
+          "name": "porch",
+          "alt": "The front porch"
+        },
+        {
+          "n": 7,
+          "name": "stair",
+          "alt": "The stair"
+        },
+        {
+          "n": 10,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 12,
+          "name": "kitchen",
+          "alt": "The kitchen under timber beams"
+        },
+        {
+          "n": 16,
+          "name": "dining",
+          "alt": "The dining room and stone wall"
+        },
+        {
+          "n": 18,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        },
+        {
+          "n": 24,
+          "name": "porch-rear",
+          "alt": "The covered back porch"
+        }
+      ]
+    }
+  ]
+}

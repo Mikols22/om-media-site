@@ -1,0 +1,86 @@
+{
+  "slug": "3533-state-rte-2012-union-dale",
+  "title": "3533 State Rte 2012, Union Dale",
+  "type": "Real Estate",
+  "address": "3533 State Rte 2012, Union Dale, PA",
+  "locality": "Union Dale, PA",
+  "client": {
+    "name": "Devon LeCompte",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A large stone and shingle house in the Endless Mountains at Union Dale — an indoor pool, a library, and land among the hills.",
+  "intro": [
+    "Far from the city and built for groups: an indoor pool, a big upstairs great room, bunk rooms, a library and a patio with a fire pit. The aerials, some taken at dusk with the house lit, show it in the folds of the hills with fenced paddocks around it."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2568482
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The house lit at dusk"
+        },
+        {
+          "n": 3,
+          "name": "gate",
+          "alt": "The stone gate posts"
+        },
+        {
+          "n": 6,
+          "name": "indoor-pool",
+          "alt": "The indoor pool"
+        },
+        {
+          "n": 4,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 25,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 29,
+          "name": "library",
+          "alt": "The library"
+        },
+        {
+          "n": 16,
+          "name": "great-room",
+          "alt": "The upstairs great room"
+        },
+        {
+          "n": 36,
+          "name": "patio",
+          "alt": "The patio and fire pit"
+        },
+        {
+          "n": 41,
+          "name": "aerial",
+          "alt": "The estate in the hills from the air"
+        },
+        {
+          "n": 55,
+          "name": "aerial-dusk",
+          "alt": "The house lit among the trees at dusk"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "1629-terrace-dr-maple-glen",
+  "title": "1629 Terrace Dr, Maple Glen",
+  "type": "Real Estate",
+  "address": "1629 Terrace Dr, Maple Glen, PA",
+  "locality": "Maple Glen, PA",
+  "client": {
+    "name": "Jason Katz",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A renovated ranch house in Maple Glen with a white kitchen, a brick fireplace under skylights, and a pine-panelled sunroom onto a big yard.",
+  "intro": [
+    "An updated single-storey house, photographed bright and empty with light staging. The family room with its brick fireplace and skylights, and the pine-ceilinged sunroom, are the rooms with character; the big, private back yard is the rest of the story."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2481191
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "front",
+          "alt": "The ranch house and its drive"
+        },
+        {
+          "n": 7,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 10,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 11,
+          "name": "kitchen",
+          "alt": "The white kitchen"
+        },
+        {
+          "n": 16,
+          "name": "family-room",
+          "alt": "The family room and brick fireplace"
+        },
+        {
+          "n": 18,
+          "name": "sunroom",
+          "alt": "The pine-ceilinged sunroom"
+        },
+        {
+          "n": 23,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        },
+        {
+          "n": 32,
+          "name": "yard",
+          "alt": "The back yard"
+        }
+      ]
+    }
+  ]
+}

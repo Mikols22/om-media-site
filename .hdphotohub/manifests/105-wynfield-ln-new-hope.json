@@ -1,0 +1,57 @@
+{
+  "slug": "105-wynfield-ln-new-hope",
+  "b2Prefix": "Galleries/projects/105-wynfield-ln-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2490486
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "entrance"
+        },
+        {
+          "n": 6,
+          "name": "foyer"
+        },
+        {
+          "n": 9,
+          "name": "dining"
+        },
+        {
+          "n": 14,
+          "name": "library"
+        },
+        {
+          "n": 19,
+          "name": "great-room"
+        },
+        {
+          "n": 24,
+          "name": "kitchen"
+        },
+        {
+          "n": 29,
+          "name": "breakfast"
+        },
+        {
+          "n": 37,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 57,
+          "name": "lower-level"
+        }
+      ]
+    }
+  ]
+}

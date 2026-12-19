@@ -1,0 +1,81 @@
+{
+  "slug": "652-creighton-rd-villanova",
+  "title": "652 Creighton Rd, Villanova",
+  "type": "Real Estate",
+  "address": "652 Creighton Rd, Villanova, PA",
+  "locality": "Villanova, PA",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A pool house and gardens on Creighton Road in Villanova — a freeform pool, stone terraces and a timber-ceilinged great room.",
+  "intro": [
+    "This parcel is a pavilion in a garden: a freeform pool, stone terraces stepping down the lawn, and a board-and-batten pool house with a great room under a timber ceiling. It was photographed at dusk as well as by day, because the lighting in the garden is part of the design."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2546416
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "pool-dusk",
+          "alt": "The pool and pool house at dusk"
+        },
+        {
+          "n": 2,
+          "name": "aerial",
+          "alt": "The pool and gardens from above"
+        },
+        {
+          "n": 5,
+          "name": "pool",
+          "alt": "The pool and its terrace"
+        },
+        {
+          "n": 11,
+          "name": "pool-house",
+          "alt": "The pool house"
+        },
+        {
+          "n": 13,
+          "name": "terrace",
+          "alt": "The terrace and outdoor seating"
+        },
+        {
+          "n": 15,
+          "name": "entrance",
+          "alt": "The pool house entrance under a pergola"
+        },
+        {
+          "n": 24,
+          "name": "evening",
+          "alt": "The terraces at dusk"
+        },
+        {
+          "n": 27,
+          "name": "great-room",
+          "alt": "The great room under its timber ceiling"
+        },
+        {
+          "n": 33,
+          "name": "kitchen",
+          "alt": "The kitchen and dining table"
+        }
+      ]
+    }
+  ]
+}

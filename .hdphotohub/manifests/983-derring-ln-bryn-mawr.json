@@ -1,0 +1,53 @@
+{
+  "slug": "983-derring-ln-bryn-mawr",
+  "b2Prefix": "Galleries/projects/983-derring-ln-bryn-mawr",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2520316
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "foyer"
+        },
+        {
+          "n": 6,
+          "name": "living-room"
+        },
+        {
+          "n": 8,
+          "name": "dining"
+        },
+        {
+          "n": 10,
+          "name": "kitchen"
+        },
+        {
+          "n": 17,
+          "name": "library"
+        },
+        {
+          "n": 14,
+          "name": "deck"
+        },
+        {
+          "n": 24,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 42,
+          "name": "aerial"
+        }
+      ]
+    }
+  ]
+}

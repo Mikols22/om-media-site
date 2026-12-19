@@ -1,0 +1,85 @@
+{
+  "slug": "3-steeplechase-dr-doylestown",
+  "title": "3 Steeplechase Dr, Doylestown",
+  "type": "Real Estate",
+  "address": "3 Steeplechase Dr, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Caitlin Deppeler",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stucco and stone house in Doylestown with a two-storey family room and a private back garden with a pool and decking.",
+  "intro": [
+    "The back garden is a small resort — a rectangular pool, layered decks and planting all round — and it gets several frames. Inside, the two-storey family room with its brick fireplace is the house's main room."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-08-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2476207
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The stucco and stone house"
+        },
+        {
+          "n": 3,
+          "name": "entrance",
+          "alt": "The front entrance"
+        },
+        {
+          "n": 6,
+          "name": "family-room",
+          "alt": "The two-storey family room"
+        },
+        {
+          "n": 12,
+          "name": "breakfast",
+          "alt": "The breakfast room"
+        },
+        {
+          "n": 14,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 16,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 20,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 23,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 37,
+          "name": "pool",
+          "alt": "The pool and deck"
+        },
+        {
+          "n": 41,
+          "name": "garden",
+          "alt": "The garden and shed"
+        }
+      ]
+    }
+  ]
+}

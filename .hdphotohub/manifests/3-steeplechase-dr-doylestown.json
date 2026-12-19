@@ -1,0 +1,57 @@
+{
+  "slug": "3-steeplechase-dr-doylestown",
+  "b2Prefix": "Galleries/projects/3-steeplechase-dr-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-08-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2476207
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 3,
+          "name": "entrance"
+        },
+        {
+          "n": 6,
+          "name": "family-room"
+        },
+        {
+          "n": 12,
+          "name": "breakfast"
+        },
+        {
+          "n": 14,
+          "name": "kitchen"
+        },
+        {
+          "n": 16,
+          "name": "dining"
+        },
+        {
+          "n": 20,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 23,
+          "name": "primary-bath"
+        },
+        {
+          "n": 37,
+          "name": "pool"
+        },
+        {
+          "n": 41,
+          "name": "garden"
+        }
+      ]
+    }
+  ]
+}

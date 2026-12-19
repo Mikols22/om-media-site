@@ -1,0 +1,57 @@
+{
+  "slug": "3533-state-rte-2012-union-dale",
+  "b2Prefix": "Galleries/projects/3533-state-rte-2012-union-dale",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-09-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2568482
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 3,
+          "name": "gate"
+        },
+        {
+          "n": 6,
+          "name": "indoor-pool"
+        },
+        {
+          "n": 4,
+          "name": "living-room"
+        },
+        {
+          "n": 25,
+          "name": "kitchen"
+        },
+        {
+          "n": 29,
+          "name": "library"
+        },
+        {
+          "n": 16,
+          "name": "great-room"
+        },
+        {
+          "n": 36,
+          "name": "patio"
+        },
+        {
+          "n": 41,
+          "name": "aerial"
+        },
+        {
+          "n": 55,
+          "name": "aerial-dusk"
+        }
+      ]
+    }
+  ]
+}
