@@ -1,0 +1,86 @@
+{
+  "slug": "6567-upper-york-rd-new-hope",
+  "title": "6567 Upper York Rd, New Hope",
+  "type": "Real Estate",
+  "address": "6567 Upper York Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Jenna Busik",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A farmhouse on a wooded hillside in New Hope — a vaulted dining room, a kitchen under an arched window, a wine room, and stone patios in the garden.",
+  "intro": [
+    "The setting is a gardener's — mature planting, stone walls and patios stepping down the hill — and the house is full of light, with a vaulted dining room and a kitchen under a big arched window. A wine room behind barn doors is the surprise."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-07-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2304279
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house on its hillside"
+        },
+        {
+          "n": 3,
+          "name": "garden",
+          "alt": "The house among the gardens"
+        },
+        {
+          "n": 6,
+          "name": "living-room",
+          "alt": "The living room and stone fireplace"
+        },
+        {
+          "n": 12,
+          "name": "dining",
+          "alt": "The dining room under its vaulted ceiling"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen under an arched window"
+        },
+        {
+          "n": 21,
+          "name": "wine-room",
+          "alt": "The wine room"
+        },
+        {
+          "n": 23,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 31,
+          "name": "patio",
+          "alt": "The stone patio"
+        },
+        {
+          "n": 38,
+          "name": "lower-porch",
+          "alt": "The covered lower porch"
+        },
+        {
+          "n": 45,
+          "name": "aerial",
+          "alt": "The house in the trees from the air"
+        }
+      ]
+    }
+  ]
+}

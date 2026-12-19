@@ -1,0 +1,85 @@
+{
+  "slug": "1325-summerhill-ln-gladwyne",
+  "title": "1325 Summerhill Ln, Gladwyne",
+  "type": "Real Estate",
+  "address": "1325 Summerhill Ln, Gladwyne, PA",
+  "locality": "Gladwyne, PA",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone house in Gladwyne with a panelled library, a vaulted great room, a lower-level bar and billiards room, and a pergola with an outdoor fireplace.",
+  "intro": [
+    "A big family house in a classic Main Line style: fieldstone and white trim outside, and inside a vaulted great room, a mahogany-panelled library, a kitchen with a big island, and a lower level for entertaining. The garden has a pergola with a stone fireplace."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2318939
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The stone house and its drive"
+        },
+        {
+          "n": 5,
+          "name": "entrance",
+          "alt": "The front entrance"
+        },
+        {
+          "n": 7,
+          "name": "stair",
+          "alt": "The stair"
+        },
+        {
+          "n": 8,
+          "name": "great-room",
+          "alt": "The vaulted great room"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 55,
+          "name": "library",
+          "alt": "The panelled library"
+        },
+        {
+          "n": 17,
+          "name": "lower-level",
+          "alt": "The lower-level bar and billiards"
+        },
+        {
+          "n": 26,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 48,
+          "name": "pergola",
+          "alt": "The pergola and outdoor fireplace"
+        },
+        {
+          "n": 49,
+          "name": "lawn",
+          "alt": "The lawn"
+        }
+      ]
+    }
+  ]
+}

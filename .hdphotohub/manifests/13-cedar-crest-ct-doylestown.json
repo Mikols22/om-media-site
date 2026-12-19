@@ -1,0 +1,57 @@
+{
+  "slug": "13-cedar-crest-ct-doylestown",
+  "b2Prefix": "Galleries/projects/13-cedar-crest-ct-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-07-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2384413
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 7,
+          "name": "foyer"
+        },
+        {
+          "n": 9,
+          "name": "living-room"
+        },
+        {
+          "n": 11,
+          "name": "dining"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 18,
+          "name": "sunroom"
+        },
+        {
+          "n": 19,
+          "name": "family-room"
+        },
+        {
+          "n": 32,
+          "name": "primary-bath"
+        },
+        {
+          "n": 46,
+          "name": "deck"
+        },
+        {
+          "n": 52,
+          "name": "aerial"
+        }
+      ]
+    }
+  ]
+}

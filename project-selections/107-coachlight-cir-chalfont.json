@@ -1,0 +1,85 @@
+{
+  "slug": "107-coachlight-cir-chalfont",
+  "title": "107 Coachlight Cir, Chalfont",
+  "type": "Real Estate",
+  "address": "107 Coachlight Cir, Chalfont, PA",
+  "locality": "Chalfont, PA",
+  "client": {
+    "name": "Jordan Wiener",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone-fronted house in Chalfont with a pool, a pavilion with an outdoor fireplace, and a lower level with a bar and billiards.",
+  "intro": [
+    "A house built for weekends at home: a pool with water features, a pavilion with an outdoor fireplace and kitchen, and a lower level with a bar and pool table. The main rooms are bright and open, with a two-storey family room around a stone fireplace."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-08-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2396398
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The stone-fronted house"
+        },
+        {
+          "n": 5,
+          "name": "foyer",
+          "alt": "The foyer"
+        },
+        {
+          "n": 7,
+          "name": "living-room",
+          "alt": "The living room and grand piano"
+        },
+        {
+          "n": 13,
+          "name": "family-room",
+          "alt": "The family room and stone fireplace"
+        },
+        {
+          "n": 17,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 25,
+          "name": "lower-level",
+          "alt": "The lower-level bar and billiards"
+        },
+        {
+          "n": 33,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 50,
+          "name": "pavilion",
+          "alt": "The pool pavilion and outdoor fireplace"
+        },
+        {
+          "n": 56,
+          "name": "pool",
+          "alt": "The pool and its water features"
+        },
+        {
+          "n": 60,
+          "name": "yard",
+          "alt": "The yard and pavilion"
+        }
+      ]
+    }
+  ]
+}

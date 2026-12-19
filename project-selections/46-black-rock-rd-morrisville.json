@@ -1,0 +1,81 @@
+{
+  "slug": "46-black-rock-rd-morrisville",
+  "title": "46 Black Rock Rd, Morrisville",
+  "type": "Real Estate",
+  "address": "46 Black Rock Rd, Morrisville, PA",
+  "locality": "Morrisville, PA",
+  "client": {
+    "name": "Martin Millner",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A ranch house on a big lot in Morrisville with a sunroom, a family room with a brick fireplace, and a pool in the back yard.",
+  "intro": [
+    "A single-storey house with room to spread out: a sunroom, a family room around a brick fireplace, a skylit kitchen, and a big, fenced back yard with a pool."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-07-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2342477
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "drive",
+          "alt": "The house and its drive"
+        },
+        {
+          "n": 3,
+          "name": "front",
+          "alt": "The ranch house among its trees"
+        },
+        {
+          "n": 8,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 11,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 13,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 19,
+          "name": "family-room",
+          "alt": "The family room and brick fireplace"
+        },
+        {
+          "n": 25,
+          "name": "sunroom",
+          "alt": "The sunroom"
+        },
+        {
+          "n": 34,
+          "name": "pool",
+          "alt": "The pool and back yard"
+        },
+        {
+          "n": 39,
+          "name": "aerial",
+          "alt": "The house from above"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "1179-colts-ln-morrisville",
+  "b2Prefix": "Galleries/projects/1179-colts-ln-morrisville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-07-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2397207
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "aerial"
+        },
+        {
+          "n": 7,
+          "name": "office"
+        },
+        {
+          "n": 10,
+          "name": "living-room"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 17,
+          "name": "family-room"
+        },
+        {
+          "n": 30,
+          "name": "primary-bath"
+        },
+        {
+          "n": 36,
+          "name": "pool"
+        },
+        {
+          "n": 41,
+          "name": "pavilion"
+        },
+        {
+          "n": 53,
+          "name": "pool-overhead"
+        }
+      ]
+    }
+  ]
+}

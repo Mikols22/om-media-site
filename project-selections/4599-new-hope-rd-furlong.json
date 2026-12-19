@@ -1,0 +1,86 @@
+{
+  "slug": "4599-new-hope-rd-furlong",
+  "title": "4599 New Hope Rd, Furlong",
+  "type": "Real Estate",
+  "address": "4599 New Hope Rd, Furlong, PA",
+  "locality": "Furlong, PA",
+  "client": {
+    "name": "Patrick Mencel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone and stucco house on a hilltop lot in Furlong, with a two-storey family room and views over the Bucks County countryside.",
+  "intro": [
+    "The setting is the story — the house sits high on a big lot with views over farmland — so the set opens at sunset and returns to the air later. Inside, a two-storey family room with a stone fireplace and a cherry kitchen are the main rooms."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-07-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2404361
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The house at sunset"
+        },
+        {
+          "n": 2,
+          "name": "front",
+          "alt": "The house across its lawn"
+        },
+        {
+          "n": 6,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 8,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 9,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 11,
+          "name": "family-room",
+          "alt": "The two-storey family room and stone fireplace"
+        },
+        {
+          "n": 45,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 13,
+          "name": "deck",
+          "alt": "The deck"
+        },
+        {
+          "n": 36,
+          "name": "aerial",
+          "alt": "The house on its hill from the air"
+        },
+        {
+          "n": 42,
+          "name": "aerial-wide",
+          "alt": "The house and the countryside around it"
+        }
+      ]
+    }
+  ]
+}

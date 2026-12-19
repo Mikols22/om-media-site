@@ -1,0 +1,57 @@
+{
+  "slug": "4599-new-hope-rd-furlong",
+  "b2Prefix": "Galleries/projects/4599-new-hope-rd-furlong",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-07-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2404361
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 2,
+          "name": "front"
+        },
+        {
+          "n": 6,
+          "name": "foyer"
+        },
+        {
+          "n": 8,
+          "name": "living-room"
+        },
+        {
+          "n": 9,
+          "name": "dining"
+        },
+        {
+          "n": 11,
+          "name": "family-room"
+        },
+        {
+          "n": 45,
+          "name": "kitchen"
+        },
+        {
+          "n": 13,
+          "name": "deck"
+        },
+        {
+          "n": 36,
+          "name": "aerial"
+        },
+        {
+          "n": 42,
+          "name": "aerial-wide"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "46-black-rock-rd-morrisville",
+  "b2Prefix": "Galleries/projects/46-black-rock-rd-morrisville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-07-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2342477
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "drive"
+        },
+        {
+          "n": 3,
+          "name": "front"
+        },
+        {
+          "n": 8,
+          "name": "living-room"
+        },
+        {
+          "n": 11,
+          "name": "kitchen"
+        },
+        {
+          "n": 13,
+          "name": "dining"
+        },
+        {
+          "n": 19,
+          "name": "family-room"
+        },
+        {
+          "n": 25,
+          "name": "sunroom"
+        },
+        {
+          "n": 34,
+          "name": "pool"
+        },
+        {
+          "n": 39,
+          "name": "aerial"
+        }
+      ]
+    }
+  ]
+}

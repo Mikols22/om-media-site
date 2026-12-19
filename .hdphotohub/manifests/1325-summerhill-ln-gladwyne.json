@@ -1,0 +1,57 @@
+{
+  "slug": "1325-summerhill-ln-gladwyne",
+  "b2Prefix": "Galleries/projects/1325-summerhill-ln-gladwyne",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2318939
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "entrance"
+        },
+        {
+          "n": 7,
+          "name": "stair"
+        },
+        {
+          "n": 8,
+          "name": "great-room"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 55,
+          "name": "library"
+        },
+        {
+          "n": 17,
+          "name": "lower-level"
+        },
+        {
+          "n": 26,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 48,
+          "name": "pergola"
+        },
+        {
+          "n": 49,
+          "name": "lawn"
+        }
+      ]
+    }
+  ]
+}

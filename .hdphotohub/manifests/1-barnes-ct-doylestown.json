@@ -1,0 +1,49 @@
+{
+  "slug": "1-barnes-ct-doylestown",
+  "b2Prefix": "Galleries/projects/1-barnes-ct-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-08-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2471474
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 3,
+          "name": "sunroom"
+        },
+        {
+          "n": 5,
+          "name": "living-room"
+        },
+        {
+          "n": 8,
+          "name": "dining"
+        },
+        {
+          "n": 10,
+          "name": "kitchen"
+        },
+        {
+          "n": 15,
+          "name": "bedroom"
+        },
+        {
+          "n": 18,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 22,
+          "name": "garden"
+        }
+      ]
+    }
+  ]
+}

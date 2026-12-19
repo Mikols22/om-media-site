@@ -1,0 +1,57 @@
+{
+  "slug": "410-rockwood-path-new-hope",
+  "b2Prefix": "Galleries/projects/410-rockwood-path-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-07-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2347282
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 3,
+          "name": "entrance"
+        },
+        {
+          "n": 4,
+          "name": "foyer"
+        },
+        {
+          "n": 6,
+          "name": "living-room"
+        },
+        {
+          "n": 7,
+          "name": "dining"
+        },
+        {
+          "n": 13,
+          "name": "family-room"
+        },
+        {
+          "n": 14,
+          "name": "kitchen"
+        },
+        {
+          "n": 41,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 44,
+          "name": "primary-bath"
+        },
+        {
+          "n": 58,
+          "name": "patio"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "103-cedar-glen-dr-new-hope",
+  "title": "103 Cedar Glen Dr, New Hope",
+  "type": "Real Estate",
+  "address": "103 Cedar Glen Dr, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Jay Spaziano",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone colonial on a wooded lot in New Hope — a curving stair, a panelled family room with a stone fireplace, and a deck in the trees.",
+  "intro": [
+    "A traditional house set deep in mature trees. Inside, a curving stair, a formal dining room for a crowd, and a wood-panelled family room around a stone fireplace carry the character."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-07-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2396971
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The stone colonial among its trees"
+        },
+        {
+          "n": 4,
+          "name": "foyer",
+          "alt": "The foyer"
+        },
+        {
+          "n": 5,
+          "name": "stair",
+          "alt": "The curving stair"
+        },
+        {
+          "n": 6,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 8,
+          "name": "living-room",
+          "alt": "The living room and grand piano"
+        },
+        {
+          "n": 12,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 17,
+          "name": "family-room",
+          "alt": "The panelled family room and stone fireplace"
+        },
+        {
+          "n": 16,
+          "name": "deck",
+          "alt": "The deck in the trees"
+        },
+        {
+          "n": 26,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 36,
+          "name": "rear",
+          "alt": "The house from the garden"
+        }
+      ]
+    }
+  ]
+}

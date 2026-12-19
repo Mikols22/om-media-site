@@ -1,0 +1,57 @@
+{
+  "slug": "802-collegeville-rd-phoenixville",
+  "b2Prefix": "Galleries/projects/802-collegeville-rd-phoenixville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2309212
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "porch"
+        },
+        {
+          "n": 5,
+          "name": "living-room"
+        },
+        {
+          "n": 10,
+          "name": "kitchen"
+        },
+        {
+          "n": 13,
+          "name": "fireplace"
+        },
+        {
+          "n": 15,
+          "name": "bath"
+        },
+        {
+          "n": 17,
+          "name": "bedroom"
+        },
+        {
+          "n": 22,
+          "name": "attic-bedroom"
+        },
+        {
+          "n": 28,
+          "name": "deck"
+        },
+        {
+          "n": 34,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

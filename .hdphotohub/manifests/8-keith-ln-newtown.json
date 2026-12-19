@@ -1,0 +1,49 @@
+{
+  "slug": "8-keith-ln-newtown",
+  "b2Prefix": "Galleries/projects/8-keith-ln-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-08-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2448534
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "rear"
+        },
+        {
+          "n": 6,
+          "name": "outdoor-room"
+        },
+        {
+          "n": 9,
+          "name": "outdoor-kitchen"
+        },
+        {
+          "n": 11,
+          "name": "pool"
+        },
+        {
+          "n": 16,
+          "name": "pool-wide"
+        },
+        {
+          "n": 20,
+          "name": "aerial"
+        },
+        {
+          "n": 25,
+          "name": "overhead"
+        },
+        {
+          "n": 29,
+          "name": "front"
+        }
+      ]
+    }
+  ]
+}

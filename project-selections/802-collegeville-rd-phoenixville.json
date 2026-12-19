@@ -1,0 +1,85 @@
+{
+  "slug": "802-collegeville-rd-phoenixville",
+  "title": "802 Collegeville Rd, Phoenixville",
+  "type": "Real Estate",
+  "address": "802 Collegeville Rd, Phoenixville, PA",
+  "locality": "Phoenixville, PA",
+  "client": {
+    "name": "Katy Keyes",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A newly renovated farmhouse in Phoenixville — an open main floor, a new kitchen with a stone fireplace, and bedrooms under the eaves.",
+  "intro": [
+    "A farmhouse taken back to the studs and rebuilt, photographed empty so the new work shows: an open main floor, a white kitchen beside the original stone fireplace, new baths and bedrooms tucked under the roof."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2309212
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The renovated farmhouse"
+        },
+        {
+          "n": 4,
+          "name": "porch",
+          "alt": "The front porch"
+        },
+        {
+          "n": 5,
+          "name": "living-room",
+          "alt": "The open living area"
+        },
+        {
+          "n": 10,
+          "name": "kitchen",
+          "alt": "The new kitchen"
+        },
+        {
+          "n": 13,
+          "name": "fireplace",
+          "alt": "The kitchen's stone fireplace"
+        },
+        {
+          "n": 15,
+          "name": "bath",
+          "alt": "A new bath"
+        },
+        {
+          "n": 17,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        },
+        {
+          "n": 22,
+          "name": "attic-bedroom",
+          "alt": "A bedroom under the eaves"
+        },
+        {
+          "n": 28,
+          "name": "deck",
+          "alt": "The deck"
+        },
+        {
+          "n": 34,
+          "name": "rear",
+          "alt": "The house across its lawn"
+        }
+      ]
+    }
+  ]
+}

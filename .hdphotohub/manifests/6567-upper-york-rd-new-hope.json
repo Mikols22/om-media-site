@@ -1,0 +1,57 @@
+{
+  "slug": "6567-upper-york-rd-new-hope",
+  "b2Prefix": "Galleries/projects/6567-upper-york-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-07-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2304279
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 3,
+          "name": "garden"
+        },
+        {
+          "n": 6,
+          "name": "living-room"
+        },
+        {
+          "n": 12,
+          "name": "dining"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 21,
+          "name": "wine-room"
+        },
+        {
+          "n": 23,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 31,
+          "name": "patio"
+        },
+        {
+          "n": 38,
+          "name": "lower-porch"
+        },
+        {
+          "n": 45,
+          "name": "aerial"
+        }
+      ]
+    }
+  ]
+}

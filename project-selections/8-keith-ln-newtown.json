@@ -1,0 +1,76 @@
+{
+  "slug": "8-keith-ln-newtown",
+  "title": "8 Keith Ln, Newtown",
+  "type": "Real Estate",
+  "address": "8 Keith Ln, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Mesina Rutstein",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A Newtown house with a resort back yard — a covered outdoor room with a fireplace and kitchen, and a freeform pool with a grotto and spa.",
+  "intro": [
+    "This listing was all about the outdoor space, and the shoot was too: a timber-ceilinged outdoor room with a stone fireplace and full kitchen, then a freeform pool with a rock grotto, a raised spa and lush planting all round, shot from the ground and the air."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-08-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2448534
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "rear",
+          "alt": "The back of the house and covered patio"
+        },
+        {
+          "n": 6,
+          "name": "outdoor-room",
+          "alt": "The covered outdoor room and fireplace"
+        },
+        {
+          "n": 9,
+          "name": "outdoor-kitchen",
+          "alt": "The outdoor kitchen"
+        },
+        {
+          "n": 11,
+          "name": "pool",
+          "alt": "The pool and grotto"
+        },
+        {
+          "n": 16,
+          "name": "pool-wide",
+          "alt": "The pool, spa and gardens"
+        },
+        {
+          "n": 20,
+          "name": "aerial",
+          "alt": "The pool and gardens from the air"
+        },
+        {
+          "n": 25,
+          "name": "overhead",
+          "alt": "The pool from directly above"
+        },
+        {
+          "n": 29,
+          "name": "front",
+          "alt": "The house from the front"
+        }
+      ]
+    }
+  ]
+}

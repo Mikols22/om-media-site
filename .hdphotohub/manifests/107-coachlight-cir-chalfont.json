@@ -1,0 +1,57 @@
+{
+  "slug": "107-coachlight-cir-chalfont",
+  "b2Prefix": "Galleries/projects/107-coachlight-cir-chalfont",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-08-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2396398
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "foyer"
+        },
+        {
+          "n": 7,
+          "name": "living-room"
+        },
+        {
+          "n": 13,
+          "name": "family-room"
+        },
+        {
+          "n": 17,
+          "name": "kitchen"
+        },
+        {
+          "n": 25,
+          "name": "lower-level"
+        },
+        {
+          "n": 33,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 50,
+          "name": "pavilion"
+        },
+        {
+          "n": 56,
+          "name": "pool"
+        },
+        {
+          "n": 60,
+          "name": "yard"
+        }
+      ]
+    }
+  ]
+}

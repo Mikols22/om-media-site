@@ -1,0 +1,80 @@
+{
+  "slug": "111-w-hillcrest-ave-havertown",
+  "title": "111 W Hillcrest Ave, Havertown",
+  "type": "Real Estate",
+  "address": "111 W Hillcrest Ave, Havertown, PA",
+  "locality": "Havertown, PA",
+  "client": {
+    "name": "Jason Katz",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone cottage in Havertown with a front porch, a bright white kitchen and a bedroom under the roof.",
+  "intro": [
+    "A classic stone and shingle Havertown cottage, updated simply: white walls, black fixtures, a crisp kitchen, and a bedroom tucked under the roof. The front porch and the back garden finish it."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2304081
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The stone cottage"
+        },
+        {
+          "n": 3,
+          "name": "porch",
+          "alt": "The front porch"
+        },
+        {
+          "n": 6,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 8,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 10,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 14,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        },
+        {
+          "n": 18,
+          "name": "attic-bedroom",
+          "alt": "The bedroom under the roof"
+        },
+        {
+          "n": 22,
+          "name": "bath",
+          "alt": "The bath"
+        },
+        {
+          "n": 25,
+          "name": "rear",
+          "alt": "The back garden"
+        }
+      ]
+    }
+  ]
+}

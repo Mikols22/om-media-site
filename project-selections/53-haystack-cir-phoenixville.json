@@ -1,0 +1,86 @@
+{
+  "slug": "53-haystack-cir-phoenixville",
+  "title": "53 Haystack Cir, Phoenixville",
+  "type": "Real Estate",
+  "address": "53 Haystack Cir, Phoenixville, PA",
+  "locality": "Phoenixville, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A colonial on a big, open lot in Phoenixville — a bright kitchen and breakfast room, a deck, and rolling lawns.",
+  "intro": [
+    "A family house sold on its space — a big kitchen with an island and breakfast room, a deck over the lawn, and a lot that the aerials show sitting among fields and woods."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-08-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2450285
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house across its lawn"
+        },
+        {
+          "n": 3,
+          "name": "foyer",
+          "alt": "The foyer"
+        },
+        {
+          "n": 5,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 8,
+          "name": "family-room",
+          "alt": "The family room and fireplace"
+        },
+        {
+          "n": 10,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 13,
+          "name": "breakfast",
+          "alt": "The breakfast area"
+        },
+        {
+          "n": 16,
+          "name": "deck",
+          "alt": "The deck over the yard"
+        },
+        {
+          "n": 24,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 49,
+          "name": "aerial",
+          "alt": "The house in the countryside from the air"
+        },
+        {
+          "n": 56,
+          "name": "rear",
+          "alt": "The back of the house and lawn"
+        }
+      ]
+    }
+  ]
+}

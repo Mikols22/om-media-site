@@ -1,0 +1,86 @@
+{
+  "slug": "1179-colts-ln-morrisville",
+  "title": "1179 Colts Ln, Morrisville",
+  "type": "Real Estate",
+  "address": "1179 Colts Ln, Morrisville, PA",
+  "locality": "Morrisville, PA",
+  "client": {
+    "name": "Jay Spaziano",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A colonial in Morrisville with a resort back yard — a freeform pool and spa, a pavilion with an outdoor kitchen and fireplace, and a renovated kitchen inside.",
+  "intro": [
+    "The yard is the reason to look: a freeform pool and spa among clipped hedges and umbrellas, and a pavilion with its own kitchen and fireplace, shown from the ground and straight down from the air. Inside, a renovated kitchen in grey and marble and a family room with a stone fireplace."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-07-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2397207
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house across its lawn"
+        },
+        {
+          "n": 4,
+          "name": "aerial",
+          "alt": "The house and pool from the air"
+        },
+        {
+          "n": 7,
+          "name": "office",
+          "alt": "The panelled study"
+        },
+        {
+          "n": 10,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen and its marble island"
+        },
+        {
+          "n": 17,
+          "name": "family-room",
+          "alt": "The family room and stone fireplace"
+        },
+        {
+          "n": 30,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 36,
+          "name": "pool",
+          "alt": "The pool and spa"
+        },
+        {
+          "n": 41,
+          "name": "pavilion",
+          "alt": "The pavilion and outdoor kitchen"
+        },
+        {
+          "n": 53,
+          "name": "pool-overhead",
+          "alt": "The pool from directly above"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "111-w-hillcrest-ave-havertown",
+  "b2Prefix": "Galleries/projects/111-w-hillcrest-ave-havertown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2304081
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 3,
+          "name": "porch"
+        },
+        {
+          "n": 6,
+          "name": "living-room"
+        },
+        {
+          "n": 8,
+          "name": "dining"
+        },
+        {
+          "n": 10,
+          "name": "kitchen"
+        },
+        {
+          "n": 14,
+          "name": "bedroom"
+        },
+        {
+          "n": 18,
+          "name": "attic-bedroom"
+        },
+        {
+          "n": 22,
+          "name": "bath"
+        },
+        {
+          "n": 25,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

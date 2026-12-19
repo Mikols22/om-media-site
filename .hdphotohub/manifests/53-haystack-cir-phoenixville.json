@@ -1,0 +1,57 @@
+{
+  "slug": "53-haystack-cir-phoenixville",
+  "b2Prefix": "Galleries/projects/53-haystack-cir-phoenixville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-08-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2450285
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 3,
+          "name": "foyer"
+        },
+        {
+          "n": 5,
+          "name": "dining"
+        },
+        {
+          "n": 8,
+          "name": "family-room"
+        },
+        {
+          "n": 10,
+          "name": "kitchen"
+        },
+        {
+          "n": 13,
+          "name": "breakfast"
+        },
+        {
+          "n": 16,
+          "name": "deck"
+        },
+        {
+          "n": 24,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 49,
+          "name": "aerial"
+        },
+        {
+          "n": 56,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

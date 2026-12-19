@@ -1,0 +1,86 @@
+{
+  "slug": "25-hillyer-ln-newtown",
+  "title": "25 Hillyer Ln, Newtown",
+  "type": "Real Estate",
+  "address": "25 Hillyer Ln, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Stacy Hilman",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone-fronted house in a Newtown community — a beamed family room, a sunroom dining room, and a finished lower level with a bar.",
+  "intro": [
+    "A big, carefully finished house in a newer community: a beamed family room with a fireplace, a dining room in a sunroom of windows, a white kitchen, and a lower level with a full bar. The aerial shows the neighbourhood and the open land around it."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-08-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2453993
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house and its stone front"
+        },
+        {
+          "n": 5,
+          "name": "living-room",
+          "alt": "The living room and built-ins"
+        },
+        {
+          "n": 7,
+          "name": "foyer",
+          "alt": "The foyer and dining room"
+        },
+        {
+          "n": 11,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 13,
+          "name": "family-room",
+          "alt": "The family room under timber beams"
+        },
+        {
+          "n": 16,
+          "name": "sunroom",
+          "alt": "The sunroom dining room"
+        },
+        {
+          "n": 18,
+          "name": "patio",
+          "alt": "The patio"
+        },
+        {
+          "n": 19,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 29,
+          "name": "lower-level",
+          "alt": "The finished lower level and bar"
+        },
+        {
+          "n": 51,
+          "name": "aerial",
+          "alt": "The community from the air"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "103-cedar-glen-dr-new-hope",
+  "b2Prefix": "Galleries/projects/103-cedar-glen-dr-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-07-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2396971
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "foyer"
+        },
+        {
+          "n": 5,
+          "name": "stair"
+        },
+        {
+          "n": 6,
+          "name": "dining"
+        },
+        {
+          "n": 8,
+          "name": "living-room"
+        },
+        {
+          "n": 12,
+          "name": "kitchen"
+        },
+        {
+          "n": 17,
+          "name": "family-room"
+        },
+        {
+          "n": 16,
+          "name": "deck"
+        },
+        {
+          "n": 26,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 36,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

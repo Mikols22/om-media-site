@@ -1,0 +1,57 @@
+{
+  "slug": "25-hillyer-ln-newtown",
+  "b2Prefix": "Galleries/projects/25-hillyer-ln-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-08-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2453993
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "living-room"
+        },
+        {
+          "n": 7,
+          "name": "foyer"
+        },
+        {
+          "n": 11,
+          "name": "kitchen"
+        },
+        {
+          "n": 13,
+          "name": "family-room"
+        },
+        {
+          "n": 16,
+          "name": "sunroom"
+        },
+        {
+          "n": 18,
+          "name": "patio"
+        },
+        {
+          "n": 19,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 29,
+          "name": "lower-level"
+        },
+        {
+          "n": 51,
+          "name": "aerial"
+        }
+      ]
+    }
+  ]
+}

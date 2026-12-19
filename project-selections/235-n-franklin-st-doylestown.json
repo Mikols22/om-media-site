@@ -1,0 +1,75 @@
+{
+  "slug": "235-n-franklin-st-doylestown",
+  "title": "235 N Franklin St, Doylestown",
+  "type": "Real Estate",
+  "address": "235 N Franklin St, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Gwen Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A ranch house in Doylestown borough with an updated kitchen, a sunroom, and a garden with an outdoor stone fireplace.",
+  "intro": [
+    "A single-storey house in town with a garden that has been loved: a patio, an outdoor stone fireplace and mature planting. Inside, an open kitchen and dining area and a sunroom."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-08-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2430809
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The ranch house and its garden"
+        },
+        {
+          "n": 4,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 7,
+          "name": "kitchen",
+          "alt": "The kitchen and dining area"
+        },
+        {
+          "n": 12,
+          "name": "sunroom",
+          "alt": "The sunroom"
+        },
+        {
+          "n": 13,
+          "name": "bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 20,
+          "name": "patio",
+          "alt": "The patio"
+        },
+        {
+          "n": 22,
+          "name": "fireplace",
+          "alt": "The outdoor stone fireplace"
+        },
+        {
+          "n": 25,
+          "name": "garden",
+          "alt": "The back garden"
+        }
+      ]
+    }
+  ]
+}

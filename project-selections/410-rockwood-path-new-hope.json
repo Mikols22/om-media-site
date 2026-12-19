@@ -1,0 +1,85 @@
+{
+  "slug": "410-rockwood-path-new-hope",
+  "title": "410 Rockwood Path, New Hope",
+  "type": "Real Estate",
+  "address": "410 Rockwood Path, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Amanda Moeser",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone-fronted colonial on a wooded lot in New Hope — black-framed windows throughout, a stone fireplace, and a patio under a pergola.",
+  "intro": [
+    "The house has been freshened with black-framed windows and white walls, which make the stone fireplace in the family room and the wide oak floors stand out. Outside, a patio and pergola sit in mature planting."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-07-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2347282
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The stone-fronted house across its lawn"
+        },
+        {
+          "n": 3,
+          "name": "entrance",
+          "alt": "The front door under its portico"
+        },
+        {
+          "n": 4,
+          "name": "foyer",
+          "alt": "The foyer"
+        },
+        {
+          "n": 6,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 7,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 13,
+          "name": "family-room",
+          "alt": "The family room and stone fireplace"
+        },
+        {
+          "n": 14,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 41,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 44,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 58,
+          "name": "patio",
+          "alt": "The patio and pergola"
+        }
+      ]
+    }
+  ]
+}

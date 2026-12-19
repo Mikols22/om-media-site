@@ -1,0 +1,75 @@
+{
+  "slug": "1-barnes-ct-doylestown",
+  "title": "1 Barnes Ct, Doylestown",
+  "type": "Real Estate",
+  "address": "1 Barnes Ct, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Mary Ellen O'Brien",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "An old house in Doylestown borough with a walk-in fireplace, a sunroom and a private garden.",
+  "intro": [
+    "A historic house within walking distance of town. The living room's walk-in fireplace and the panelled woodwork are its character, and the sunroom and the garden out back are what make it easy to live in."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-08-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2471474
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The yellow house on its street"
+        },
+        {
+          "n": 3,
+          "name": "sunroom",
+          "alt": "The sunroom"
+        },
+        {
+          "n": 5,
+          "name": "living-room",
+          "alt": "The living room and its walk-in fireplace"
+        },
+        {
+          "n": 8,
+          "name": "dining",
+          "alt": "The dining nook"
+        },
+        {
+          "n": 10,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 15,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        },
+        {
+          "n": 18,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 22,
+          "name": "garden",
+          "alt": "The garden"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "235-n-franklin-st-doylestown",
+  "b2Prefix": "Galleries/projects/235-n-franklin-st-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-08-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2430809
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "living-room"
+        },
+        {
+          "n": 7,
+          "name": "kitchen"
+        },
+        {
+          "n": 12,
+          "name": "sunroom"
+        },
+        {
+          "n": 13,
+          "name": "bedroom"
+        },
+        {
+          "n": 20,
+          "name": "patio"
+        },
+        {
+          "n": 22,
+          "name": "fireplace"
+        },
+        {
+          "n": 25,
+          "name": "garden"
+        }
+      ]
+    }
+  ]
+}
