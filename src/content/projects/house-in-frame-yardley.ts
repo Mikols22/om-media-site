@@ -15,7 +15,7 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "house-in-frame-yardley",
-  title: "A House in Frame — Yardley",
+  title: "A New Home Taking Shape — Yardley",
   description:
     "A Zaveta Custom Homes build in Yardley photographed in January, framed and sheathed with the trades inside.",
   type: "Commercial",

@@ -15,7 +15,7 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project cmwfh2sr90003l508ijnj6u3o. */
 export const project: Project = {
   slug: "wyndmoor-bathrooms-rolf-schroeder",
-  title: "Two Bathrooms, Wyndmoor — Rolf Schroeder GC",
+  title: "Two Refined Bathrooms — Wyndmoor",
   description:
     "Two bathrooms in a Wyndmoor house, photographed for the contractor — fluted cabinetry, soapstone, patterned cement tile and unlacquered brass.",
   type: "Commercial",

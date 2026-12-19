@@ -15,7 +15,7 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project cmnnbufzm02f73mnpqlghs3dq. */
 export const project: Project = {
   slug: "basement-cinema-build-warminster",
-  title: "Basement Cinema Build — Total Pro Contracting",
+  title: "A Private Basement Cinema — Total Pro Contracting",
   description:
     "A basement taken from bare framing to a finished cinema, photographed through the build — the crew at work, then the room they made.",
   type: "Commercial",

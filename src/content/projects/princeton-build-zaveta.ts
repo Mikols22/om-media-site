@@ -15,7 +15,7 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "princeton-build-zaveta",
-  title: "A Princeton Build in Progress",
+  title: "A Princeton Home Taking Shape",
   description:
     "A large new house going up in Princeton for Zaveta Custom Homes, photographed from the air.",
   type: "Commercial",
@@ -46,11 +46,11 @@ export const project: Project = {
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Princeton Build in Progress — photo 1"),
-    image("main", "02-photo-02.jpg", "A Princeton Build in Progress — photo 2"),
-    image("main", "03-photo-03.jpg", "A Princeton Build in Progress — photo 3"),
-    image("main", "04-photo-04.jpg", "A Princeton Build in Progress — photo 4"),
-    image("main", "05-photo-05.jpg", "A Princeton Build in Progress — photo 5"),
-    image("main", "06-photo-06.jpg", "A Princeton Build in Progress — photo 6"),
+    image("main", "01-photo-01.jpg", "A Princeton Home Taking Shape — photo 1"),
+    image("main", "02-photo-02.jpg", "A Princeton Home Taking Shape — photo 2"),
+    image("main", "03-photo-03.jpg", "A Princeton Home Taking Shape — photo 3"),
+    image("main", "04-photo-04.jpg", "A Princeton Home Taking Shape — photo 4"),
+    image("main", "05-photo-05.jpg", "A Princeton Home Taking Shape — photo 5"),
+    image("main", "06-photo-06.jpg", "A Princeton Home Taking Shape — photo 6"),
   ],
 };

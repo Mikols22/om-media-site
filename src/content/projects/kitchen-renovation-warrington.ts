@@ -15,7 +15,7 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project cmnnbtl3801283mnpujnklhe2. */
 export const project: Project = {
   slug: "kitchen-renovation-warrington",
-  title: "Kitchen Renovation — Total Pro Contracting",
+  title: "A Renovated Kitchen — Total Pro Contracting",
   description:
     "A kitchen renovation photographed for the contractor, with the crew still in it — granite, white cabinetry and matte black fittings.",
   type: "Commercial",

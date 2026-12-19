@@ -15,7 +15,7 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "siding-porch-ivyland-north-point",
-  title: "New Siding and Porch — Ivyland",
+  title: "A Fresh Exterior and Porch — Ivyland",
   description:
     "New siding, trim and a wraparound porch on a Victorian in Ivyland by North Point Exteriors.",
   type: "Commercial",
@@ -46,9 +46,9 @@ export const project: Project = {
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "New Siding and Porch — Ivyland — photo 1"),
-    image("main", "02-photo-02.jpg", "New Siding and Porch — Ivyland — photo 2"),
-    image("main", "03-photo-03.jpg", "New Siding and Porch — Ivyland — photo 3"),
-    image("main", "04-photo-04.jpg", "New Siding and Porch — Ivyland — photo 4"),
+    image("main", "01-photo-01.jpg", "A Fresh Exterior and Porch — Ivyland — photo 1"),
+    image("main", "02-photo-02.jpg", "A Fresh Exterior and Porch — Ivyland — photo 2"),
+    image("main", "03-photo-03.jpg", "A Fresh Exterior and Porch — Ivyland — photo 3"),
+    image("main", "04-photo-04.jpg", "A Fresh Exterior and Porch — Ivyland — photo 4"),
   ],
 };

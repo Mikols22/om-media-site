@@ -15,7 +15,7 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project cmnnbum7o02on3mnpukfwgslv. */
 export const project: Project = {
   slug: "a-house-from-teardown-to-trim-new-hope",
-  title: "A House from Teardown to Trim",
+  title: "A New Home, From First Frame to Final Trim",
   description:
     "A full build record in New Hope for Gemmi Construction — the old house coming down, the footings, the pour, the envelope, the stone, and the trim.",
   type: "Commercial",

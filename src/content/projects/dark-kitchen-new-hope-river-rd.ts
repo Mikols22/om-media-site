@@ -15,7 +15,7 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project cmnnbu0br01qv3mnpn5ow48j2. */
 export const project: Project = {
   slug: "dark-kitchen-new-hope-river-rd",
-  title: "A Dark Kitchen & Library — New Hope",
+  title: "A Moody Kitchen & Library — New Hope",
   description:
     "A moody interior photographed for the designer — book-matched marble, black and brass, and the vignettes styled to be shot.",
   type: "Commercial",

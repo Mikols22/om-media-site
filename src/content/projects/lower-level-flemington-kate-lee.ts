@@ -15,7 +15,7 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "lower-level-flemington-kate-lee",
-  title: "A Lower Level — Flemington",
+  title: "A Designed Lower Level — Flemington",
   description:
     "A lower level in Flemington by Kate Lee Designs — a bar, a glass wine room, a cigar lounge in black and gold, and a marble bath.",
   type: "Commercial",

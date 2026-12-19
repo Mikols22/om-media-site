@@ -15,7 +15,7 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project cmnxnw6zb0008jo04t5uqjurp. */
 export const project: Project = {
   slug: "new-siding-ivyland",
-  title: "New Siding — Ivyland",
+  title: "A Fresh New Exterior — Ivyland",
   description:
     "A Victorian house in Ivyland in new siding, from the ground and the air.",
   type: "Commercial",
@@ -46,15 +46,15 @@ export const project: Project = {
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "New Siding — Ivyland — photo 1"),
-    image("main", "02-photo-02.jpg", "New Siding — Ivyland — photo 2"),
-    image("main", "03-photo-03.jpg", "New Siding — Ivyland — photo 3"),
-    image("main", "04-photo-04.jpg", "New Siding — Ivyland — photo 4"),
-    image("main", "05-photo-05.jpg", "New Siding — Ivyland — photo 5"),
-    image("main", "06-photo-06.jpg", "New Siding — Ivyland — photo 6"),
-    image("main", "07-photo-07.jpg", "New Siding — Ivyland — photo 7"),
-    image("main", "08-photo-08.jpg", "New Siding — Ivyland — photo 8"),
-    image("main", "09-photo-09.jpg", "New Siding — Ivyland — photo 9"),
-    image("main", "10-photo-10.jpg", "New Siding — Ivyland — photo 10"),
+    image("main", "01-photo-01.jpg", "A Fresh New Exterior — Ivyland — photo 1"),
+    image("main", "02-photo-02.jpg", "A Fresh New Exterior — Ivyland — photo 2"),
+    image("main", "03-photo-03.jpg", "A Fresh New Exterior — Ivyland — photo 3"),
+    image("main", "04-photo-04.jpg", "A Fresh New Exterior — Ivyland — photo 4"),
+    image("main", "05-photo-05.jpg", "A Fresh New Exterior — Ivyland — photo 5"),
+    image("main", "06-photo-06.jpg", "A Fresh New Exterior — Ivyland — photo 6"),
+    image("main", "07-photo-07.jpg", "A Fresh New Exterior — Ivyland — photo 7"),
+    image("main", "08-photo-08.jpg", "A Fresh New Exterior — Ivyland — photo 8"),
+    image("main", "09-photo-09.jpg", "A Fresh New Exterior — Ivyland — photo 9"),
+    image("main", "10-photo-10.jpg", "A Fresh New Exterior — Ivyland — photo 10"),
   ],
 };

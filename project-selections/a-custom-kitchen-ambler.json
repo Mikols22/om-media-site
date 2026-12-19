@@ -1,7 +1,7 @@
 {
   "slug": "a-custom-kitchen-ambler",
   "crmProjectId": "cmsovvzae0001l4040f51t3fb",
-  "title": "A Custom Kitchen — Ambler",
+  "title": "A White Oak & Marble Kitchen — Ambler",
   "type": "Commercial",
   "locality": "Ambler, PA",
   "client": {
@@ -30,22 +30,22 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Custom Kitchen — Ambler — photo 1"
+          "alt": "A White Oak & Marble Kitchen — Ambler — photo 1"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A Custom Kitchen — Ambler — photo 2"
+          "alt": "A White Oak & Marble Kitchen — Ambler — photo 2"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "A Custom Kitchen — Ambler — photo 3"
+          "alt": "A White Oak & Marble Kitchen — Ambler — photo 3"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "A Custom Kitchen — Ambler — photo 4"
+          "alt": "A White Oak & Marble Kitchen — Ambler — photo 4"
         }
       ]
     }

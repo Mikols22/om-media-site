@@ -15,7 +15,7 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "kitchen-remodel-hatfield",
-  title: "A Kitchen Remodel — Hatfield",
+  title: "A Beautifully Remodelled Kitchen — Hatfield",
   description:
     "A kitchen in Hatfield built by Village Handcrafted Cabinetry and designed by Beth Farquharson — warm wood, charcoal uppers and green-grey marble.",
   type: "Commercial",

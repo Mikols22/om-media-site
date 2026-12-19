@@ -15,7 +15,7 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "basement-finish-north-wales",
-  title: "A Basement Finish — North Wales",
+  title: "A Finished Lower Level — North Wales",
   description:
     "A Total Pro Contracting basement finish in North Wales, shot from bare drywall to the lit stair.",
   type: "Commercial",

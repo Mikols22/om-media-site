@@ -1166,7 +1166,6 @@ import { project as p99HollybrookeDrLanghorne } from "@/content/projects/99-holl
 import { project as p999RandolphDrYardley } from "@/content/projects/999-randolph-dr-yardley";
 import { project as aBasementRenovationDoylestown } from "@/content/projects/a-basement-renovation-doylestown";
 import { project as aBeachHouseLongport } from "@/content/projects/a-beach-house-longport";
-import { project as aBlackFarmhouseHatfield } from "@/content/projects/a-black-farmhouse-hatfield";
 import { project as aCanalSideHouseNewHope } from "@/content/projects/a-canal-side-house-new-hope";
 import { project as aCustomKitchenAmbler } from "@/content/projects/a-custom-kitchen-ambler";
 import { project as aCustomStaircaseDoylestown } from "@/content/projects/a-custom-staircase-doylestown";
@@ -2997,7 +2996,6 @@ export const projects: Project[] = [
   p999RandolphDrYardley,
   aBasementRenovationDoylestown,
   aBeachHouseLongport,
-  aBlackFarmhouseHatfield,
   aCanalSideHouseNewHope,
   aCustomKitchenAmbler,
   aCustomStaircaseDoylestown,

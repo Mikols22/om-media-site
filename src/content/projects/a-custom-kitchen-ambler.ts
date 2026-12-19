@@ -15,7 +15,7 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project cmsovvzae0001l4040f51t3fb. */
 export const project: Project = {
   slug: "a-custom-kitchen-ambler",
-  title: "A Custom Kitchen — Ambler",
+  title: "A White Oak & Marble Kitchen — Ambler",
   description:
     "A white-oak and marble kitchen in Ambler for the builder who made it.",
   type: "Commercial",
@@ -47,9 +47,9 @@ export const project: Project = {
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Custom Kitchen — Ambler — photo 1"),
-    image("main", "02-photo-02.jpg", "A Custom Kitchen — Ambler — photo 2"),
-    image("main", "03-photo-03.jpg", "A Custom Kitchen — Ambler — photo 3"),
-    image("main", "04-photo-04.jpg", "A Custom Kitchen — Ambler — photo 4"),
+    image("main", "01-photo-01.jpg", "A White Oak & Marble Kitchen — Ambler — photo 1"),
+    image("main", "02-photo-02.jpg", "A White Oak & Marble Kitchen — Ambler — photo 2"),
+    image("main", "03-photo-03.jpg", "A White Oak & Marble Kitchen — Ambler — photo 3"),
+    image("main", "04-photo-04.jpg", "A White Oak & Marble Kitchen — Ambler — photo 4"),
   ],
 };

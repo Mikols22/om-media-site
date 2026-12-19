@@ -15,7 +15,7 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "black-modern-house-solebury",
-  title: "A Black Modern House — Solebury",
+  title: "A Bold Black Modern House — Solebury",
   description:
     "A modern house in Solebury by Wolstenholme Associates — black board and batten in the woods, and white oak and daylight inside.",
   type: "Commercial",

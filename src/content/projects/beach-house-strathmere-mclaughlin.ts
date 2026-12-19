@@ -15,7 +15,7 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project cmnnbto9x017q3mnpm0kku6xb. */
 export const project: Project = {
   slug: "beach-house-strathmere-mclaughlin",
-  title: "Beach House — McLaughlin Construction",
+  title: "A Beach House — Strathmere",
   description:
     "A modern beach house in Strathmere photographed for the builder — cedar and white, teal tile, and a wall built for surfboards.",
   type: "Commercial",

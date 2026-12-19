@@ -1,7 +1,7 @@
 {
   "slug": "a-new-build-yardley-zaveta",
   "crmProjectId": "cmnnbtgi100v43mnpit1rhm2m",
-  "title": "A New Build — Yardley",
+  "title": "A Custom New Build — Yardley",
   "type": "Commercial",
   "locality": "Yardley, PA",
   "client": {
@@ -29,52 +29,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A New Build — Yardley — photo 1"
+          "alt": "A Custom New Build — Yardley — photo 1"
         },
         {
           "n": 14,
           "name": "photo-02",
-          "alt": "A New Build — Yardley — photo 2"
+          "alt": "A Custom New Build — Yardley — photo 2"
         },
         {
           "n": 27,
           "name": "photo-03",
-          "alt": "A New Build — Yardley — photo 3"
+          "alt": "A Custom New Build — Yardley — photo 3"
         },
         {
           "n": 41,
           "name": "photo-04",
-          "alt": "A New Build — Yardley — photo 4"
+          "alt": "A Custom New Build — Yardley — photo 4"
         },
         {
           "n": 54,
           "name": "photo-05",
-          "alt": "A New Build — Yardley — photo 5"
+          "alt": "A Custom New Build — Yardley — photo 5"
         },
         {
           "n": 67,
           "name": "photo-06",
-          "alt": "A New Build — Yardley — photo 6"
+          "alt": "A Custom New Build — Yardley — photo 6"
         },
         {
           "n": 80,
           "name": "photo-07",
-          "alt": "A New Build — Yardley — photo 7"
+          "alt": "A Custom New Build — Yardley — photo 7"
         },
         {
           "n": 94,
           "name": "photo-08",
-          "alt": "A New Build — Yardley — photo 8"
+          "alt": "A Custom New Build — Yardley — photo 8"
         },
         {
           "n": 107,
           "name": "photo-09",
-          "alt": "A New Build — Yardley — photo 9"
+          "alt": "A Custom New Build — Yardley — photo 9"
         },
         {
           "n": 120,
           "name": "photo-10",
-          "alt": "A New Build — Yardley — photo 10"
+          "alt": "A Custom New Build — Yardley — photo 10"
         }
       ]
     }
