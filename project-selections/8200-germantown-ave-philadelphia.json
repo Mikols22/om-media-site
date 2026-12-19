@@ -1,0 +1,76 @@
+{
+  "slug": "8200-germantown-ave-philadelphia",
+  "title": "8200 Germantown Ave, Philadelphia",
+  "type": "Real Estate",
+  "address": "8200 Germantown Ave, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Melissa Klick",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A penthouse in Chestnut Hill sold as a shell — windows on three sides, a private roof terrace, and the treetops all round.",
+  "intro": [
+    "An unusual listing: a penthouse sold before fit-out, so the photographs show the raw space, the windows on three sides and the private roof terrace, and the aerials show where it sits above Germantown Avenue. The virtually staged frames in this set are left out; these are the space as it was."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2238679
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "lobby",
+          "alt": "The building lobby"
+        },
+        {
+          "n": 4,
+          "name": "raw-space",
+          "alt": "The penthouse shell with windows on three sides"
+        },
+        {
+          "n": 10,
+          "name": "windows",
+          "alt": "Floor-to-ceiling windows over the trees"
+        },
+        {
+          "n": 14,
+          "name": "corner",
+          "alt": "The corner of the penthouse"
+        },
+        {
+          "n": 21,
+          "name": "terrace",
+          "alt": "The rooftop terrace"
+        },
+        {
+          "n": 25,
+          "name": "terrace-edge",
+          "alt": "The terrace and its glass rail"
+        },
+        {
+          "n": 28,
+          "name": "aerial",
+          "alt": "The building from the air"
+        },
+        {
+          "n": 30,
+          "name": "roof",
+          "alt": "The building and its roof terrace"
+        }
+      ]
+    }
+  ]
+}

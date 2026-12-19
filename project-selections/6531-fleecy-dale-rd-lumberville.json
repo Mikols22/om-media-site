@@ -1,0 +1,85 @@
+{
+  "slug": "6531-fleecy-dale-rd-lumberville",
+  "title": "6531 Fleecy Dale Rd, Lumberville",
+  "type": "Real Estate",
+  "address": "6531 Fleecy Dale Rd, Lumberville, PA",
+  "locality": "Lumberville, PA",
+  "client": {
+    "name": "Revi Haviv",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A shingle house in the woods at Lumberville — a beamed kitchen, a screened porch, and terraced gardens all around.",
+  "intro": [
+    "The gardens make this house: terraced beds, stone paths and mature planting wrapping the whole hillside, all shot in early summer when they were full. Inside, a beamed kitchen, a wide-board living room and a screened porch look out over them."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2304046
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house on its hillside"
+        },
+        {
+          "n": 3,
+          "name": "garden",
+          "alt": "The garden path"
+        },
+        {
+          "n": 7,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 9,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 11,
+          "name": "kitchen",
+          "alt": "The kitchen under timber beams"
+        },
+        {
+          "n": 19,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 22,
+          "name": "porch",
+          "alt": "The screened porch"
+        },
+        {
+          "n": 25,
+          "name": "garden-view",
+          "alt": "The terraced gardens"
+        },
+        {
+          "n": 36,
+          "name": "side",
+          "alt": "The side of the house and stone path"
+        },
+        {
+          "n": 38,
+          "name": "plantings",
+          "alt": "The planting around the house"
+        }
+      ]
+    }
+  ]
+}

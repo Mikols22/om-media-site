@@ -1,0 +1,57 @@
+{
+  "slug": "412-rockwood-path-new-hope",
+  "b2Prefix": "Galleries/projects/412-rockwood-path-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2256413
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "foyer"
+        },
+        {
+          "n": 6,
+          "name": "living-room"
+        },
+        {
+          "n": 7,
+          "name": "dining"
+        },
+        {
+          "n": 10,
+          "name": "study"
+        },
+        {
+          "n": 13,
+          "name": "great-room"
+        },
+        {
+          "n": 17,
+          "name": "kitchen"
+        },
+        {
+          "n": 28,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 45,
+          "name": "theater"
+        },
+        {
+          "n": 52,
+          "name": "lower-level"
+        }
+      ]
+    }
+  ]
+}

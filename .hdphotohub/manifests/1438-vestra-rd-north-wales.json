@@ -1,0 +1,57 @@
+{
+  "slug": "1438-vestra-rd-north-wales",
+  "b2Prefix": "Galleries/projects/1438-vestra-rd-north-wales",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2285228
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 7,
+          "name": "foyer"
+        },
+        {
+          "n": 9,
+          "name": "living-room"
+        },
+        {
+          "n": 12,
+          "name": "kitchen"
+        },
+        {
+          "n": 15,
+          "name": "breakfast"
+        },
+        {
+          "n": 21,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 19,
+          "name": "primary-bath"
+        },
+        {
+          "n": 41,
+          "name": "covered-patio"
+        },
+        {
+          "n": 45,
+          "name": "pool"
+        },
+        {
+          "n": 53,
+          "name": "pool-overhead"
+        }
+      ]
+    }
+  ]
+}

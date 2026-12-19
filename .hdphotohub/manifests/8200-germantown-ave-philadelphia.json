@@ -1,0 +1,49 @@
+{
+  "slug": "8200-germantown-ave-philadelphia",
+  "b2Prefix": "Galleries/projects/8200-germantown-ave-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2238679
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "lobby"
+        },
+        {
+          "n": 4,
+          "name": "raw-space"
+        },
+        {
+          "n": 10,
+          "name": "windows"
+        },
+        {
+          "n": 14,
+          "name": "corner"
+        },
+        {
+          "n": 21,
+          "name": "terrace"
+        },
+        {
+          "n": 25,
+          "name": "terrace-edge"
+        },
+        {
+          "n": 28,
+          "name": "aerial"
+        },
+        {
+          "n": 30,
+          "name": "roof"
+        }
+      ]
+    }
+  ]
+}

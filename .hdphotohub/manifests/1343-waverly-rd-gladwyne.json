@@ -1,0 +1,57 @@
+{
+  "slug": "1343-waverly-rd-gladwyne",
+  "b2Prefix": "Galleries/projects/1343-waverly-rd-gladwyne",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2165893
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "gates"
+        },
+        {
+          "n": 5,
+          "name": "front"
+        },
+        {
+          "n": 9,
+          "name": "pavilion"
+        },
+        {
+          "n": 21,
+          "name": "pool"
+        },
+        {
+          "n": 26,
+          "name": "aerial"
+        },
+        {
+          "n": 32,
+          "name": "putting-green"
+        },
+        {
+          "n": 46,
+          "name": "foyer"
+        },
+        {
+          "n": 50,
+          "name": "family-room"
+        },
+        {
+          "n": 57,
+          "name": "kitchen"
+        },
+        {
+          "n": 59,
+          "name": "great-room"
+        }
+      ]
+    }
+  ]
+}

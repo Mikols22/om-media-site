@@ -1,0 +1,86 @@
+{
+  "slug": "brokerage-event-coldwell-banker-hearthside",
+  "title": "An Agent Event — Coldwell Banker Hearthside",
+  "type": "Commercial",
+  "locality": "Bethlehem, PA",
+  "client": {
+    "name": "Coldwell Banker Hearthside",
+    "role": "Client"
+  },
+  "industries": [
+    "events"
+  ],
+  "services": [
+    "Event photography",
+    "Headshots",
+    "Food photography"
+  ],
+  "description": "An agent appreciation event for Coldwell Banker Hearthside in Bethlehem — a full room, a catered spread, and a pop-up headshot studio.",
+  "intro": [
+    "A brokerage event is shot for two audiences: the agents who were there and want to share it, and the agents who weren't and might join next time. So the set covers the room filling up under the arched windows, the food, the branded gifts on the tables, and the people.",
+    "The headshot station was part of the day — a backdrop and lights set up in a corner so every agent left with a new portrait — and it is shown working, because it is the kind of thing that gets agents to come."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2277992
+      },
+      "images": [
+        {
+          "n": 15,
+          "name": "room",
+          "alt": "The room filling up under the arched windows"
+        },
+        {
+          "n": 49,
+          "name": "full-room",
+          "alt": "The full room in the afternoon"
+        },
+        {
+          "n": 4,
+          "name": "charcuterie",
+          "alt": "The charcuterie spread"
+        },
+        {
+          "n": 12,
+          "name": "bites",
+          "alt": "Passed bites on a board"
+        },
+        {
+          "n": 9,
+          "name": "programme",
+          "alt": "The brokerage's printed programme"
+        },
+        {
+          "n": 45,
+          "name": "headshot-studio",
+          "alt": "The pop-up headshot studio"
+        },
+        {
+          "n": 48,
+          "name": "headshot",
+          "alt": "A headshot session in progress"
+        },
+        {
+          "n": 54,
+          "name": "gifts",
+          "alt": "Branded tumblers for guests"
+        },
+        {
+          "n": 27,
+          "name": "crowd",
+          "alt": "Agents talking at the tables"
+        },
+        {
+          "n": 17,
+          "name": "guests",
+          "alt": "Guests at the event"
+        }
+      ]
+    }
+  ]
+}

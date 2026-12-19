@@ -1,0 +1,57 @@
+{
+  "slug": "510-winding-way-merion-station",
+  "b2Prefix": "Galleries/projects/510-winding-way-merion-station",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2304016
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "porch"
+        },
+        {
+          "n": 7,
+          "name": "kitchen"
+        },
+        {
+          "n": 8,
+          "name": "dining"
+        },
+        {
+          "n": 13,
+          "name": "living-room"
+        },
+        {
+          "n": 16,
+          "name": "family-room"
+        },
+        {
+          "n": 27,
+          "name": "lower-level"
+        },
+        {
+          "n": 42,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 44,
+          "name": "primary-bath"
+        },
+        {
+          "n": 49,
+          "name": "patio"
+        }
+      ]
+    }
+  ]
+}

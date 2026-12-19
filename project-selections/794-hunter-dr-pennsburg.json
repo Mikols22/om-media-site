@@ -1,0 +1,75 @@
+{
+  "slug": "794-hunter-dr-pennsburg",
+  "title": "794 Hunter Dr, Pennsburg",
+  "type": "Real Estate",
+  "address": "794 Hunter Dr, Pennsburg, PA",
+  "locality": "Pennsburg, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A colonial in Pennsburg with an open kitchen and family room, four bedrooms and a big, open back yard.",
+  "intro": [
+    "A straightforward family house shown clean and empty-bright: the open kitchen and dining area, the family room onto the yard, the bedrooms, and a big flat lawn out back."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2279946
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house and its garage"
+        },
+        {
+          "n": 4,
+          "name": "porch",
+          "alt": "The front porch"
+        },
+        {
+          "n": 5,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 10,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 12,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 15,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 23,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 18,
+          "name": "rear",
+          "alt": "The back of the house and yard"
+        }
+      ]
+    }
+  ]
+}

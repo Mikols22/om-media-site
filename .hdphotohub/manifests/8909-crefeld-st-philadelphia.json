@@ -1,0 +1,57 @@
+{
+  "slug": "8909-crefeld-st-philadelphia",
+  "b2Prefix": "Galleries/projects/8909-crefeld-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2281294
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 6,
+          "name": "carriage-arch"
+        },
+        {
+          "n": 9,
+          "name": "rear"
+        },
+        {
+          "n": 14,
+          "name": "door"
+        },
+        {
+          "n": 16,
+          "name": "courtyard"
+        },
+        {
+          "n": 18,
+          "name": "terrace"
+        },
+        {
+          "n": 19,
+          "name": "pool"
+        },
+        {
+          "n": 22,
+          "name": "pool-terrace"
+        },
+        {
+          "n": 25,
+          "name": "dining-terrace"
+        },
+        {
+          "n": 31,
+          "name": "aerial"
+        }
+      ]
+    }
+  ]
+}

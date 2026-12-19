@@ -1,0 +1,86 @@
+{
+  "slug": "352-stenton-ave-plymouth-meeting",
+  "title": "352 Stenton Ave, Plymouth Meeting",
+  "type": "Real Estate",
+  "address": "352 Stenton Ave, Plymouth Meeting, PA",
+  "locality": "Plymouth Meeting, PA",
+  "client": {
+    "name": "Melissa Klick",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A restored stone farmhouse in Plymouth Meeting — wide-board floors, a beamed kitchen with a French range, a walk-in fireplace and park-like grounds.",
+  "intro": [
+    "An old farmhouse restored with real care, so the set spends time on the details: wide pegged boards, an old brass box lock on a plank door, a French range under a brick hood, a walk-in stone fireplace. The aerials and the front frames show the grounds and gardens it sits in."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2136988
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "aerial",
+          "alt": "The house and its grounds from the air"
+        },
+        {
+          "n": 7,
+          "name": "front",
+          "alt": "The stone house"
+        },
+        {
+          "n": 9,
+          "name": "porch",
+          "alt": "The front porch"
+        },
+        {
+          "n": 19,
+          "name": "door-detail",
+          "alt": "An old brass box lock"
+        },
+        {
+          "n": 21,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 23,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 29,
+          "name": "kitchen",
+          "alt": "The kitchen under timber beams"
+        },
+        {
+          "n": 34,
+          "name": "range",
+          "alt": "The French range"
+        },
+        {
+          "n": 37,
+          "name": "family-room",
+          "alt": "The family room and walk-in fireplace"
+        },
+        {
+          "n": 57,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        }
+      ]
+    }
+  ]
+}

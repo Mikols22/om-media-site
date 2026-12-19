@@ -1,0 +1,53 @@
+{
+  "slug": "111-meadowview-dr-doylestown",
+  "b2Prefix": "Galleries/projects/111-meadowview-dr-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2182876
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "front-wide"
+        },
+        {
+          "n": 11,
+          "name": "gym"
+        },
+        {
+          "n": 13,
+          "name": "barn-loft"
+        },
+        {
+          "n": 16,
+          "name": "barn"
+        },
+        {
+          "n": 18,
+          "name": "pool"
+        },
+        {
+          "n": 21,
+          "name": "pool-wide"
+        },
+        {
+          "n": 23,
+          "name": "aerial"
+        },
+        {
+          "n": 30,
+          "name": "aerial-wide"
+        }
+      ]
+    }
+  ]
+}

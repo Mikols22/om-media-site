@@ -1,0 +1,53 @@
+{
+  "slug": "personal-branding-portraits-haverford",
+  "b2Prefix": "Galleries/projects/personal-branding-portraits-haverford",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2253014
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "kitchen"
+        },
+        {
+          "n": 11,
+          "name": "doorway"
+        },
+        {
+          "n": 17,
+          "name": "study"
+        },
+        {
+          "n": 20,
+          "name": "study-close"
+        },
+        {
+          "n": 26,
+          "name": "kitchen-orange"
+        },
+        {
+          "n": 31,
+          "name": "living-room"
+        },
+        {
+          "n": 40,
+          "name": "porch"
+        },
+        {
+          "n": 44,
+          "name": "garden"
+        },
+        {
+          "n": 49,
+          "name": "porch-full"
+        }
+      ]
+    }
+  ]
+}

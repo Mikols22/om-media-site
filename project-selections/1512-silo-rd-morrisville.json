@@ -1,0 +1,85 @@
+{
+  "slug": "1512-silo-rd-morrisville",
+  "title": "1512 Silo Rd, Morrisville",
+  "type": "Real Estate",
+  "address": "1512 Silo Rd, Morrisville, PA",
+  "locality": "Morrisville, PA",
+  "client": {
+    "name": "Martin Millner",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A brick colonial on a wooded lot in Morrisville — a curving stair, a family room with a brick fireplace, a sunroom and a deck.",
+  "intro": [
+    "A traditional family house with lots of space: formal rooms, a big white kitchen, a family room around a brick fireplace, a skylit sunroom, a games room downstairs, and a deck over the yard."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2281390
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The brick colonial"
+        },
+        {
+          "n": 6,
+          "name": "foyer",
+          "alt": "The foyer and curving stair"
+        },
+        {
+          "n": 7,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 9,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 11,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 17,
+          "name": "family-room",
+          "alt": "The family room and brick fireplace"
+        },
+        {
+          "n": 23,
+          "name": "sunroom",
+          "alt": "The sunroom"
+        },
+        {
+          "n": 29,
+          "name": "lower-level",
+          "alt": "The lower-level games room"
+        },
+        {
+          "n": 37,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 47,
+          "name": "deck",
+          "alt": "The deck"
+        }
+      ]
+    }
+  ]
+}

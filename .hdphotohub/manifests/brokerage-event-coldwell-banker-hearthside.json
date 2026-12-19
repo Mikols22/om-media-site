@@ -1,0 +1,57 @@
+{
+  "slug": "brokerage-event-coldwell-banker-hearthside",
+  "b2Prefix": "Galleries/projects/brokerage-event-coldwell-banker-hearthside",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2277992
+      },
+      "select": [
+        {
+          "n": 15,
+          "name": "room"
+        },
+        {
+          "n": 49,
+          "name": "full-room"
+        },
+        {
+          "n": 4,
+          "name": "charcuterie"
+        },
+        {
+          "n": 12,
+          "name": "bites"
+        },
+        {
+          "n": 9,
+          "name": "programme"
+        },
+        {
+          "n": 45,
+          "name": "headshot-studio"
+        },
+        {
+          "n": 48,
+          "name": "headshot"
+        },
+        {
+          "n": 54,
+          "name": "gifts"
+        },
+        {
+          "n": 27,
+          "name": "crowd"
+        },
+        {
+          "n": 17,
+          "name": "guests"
+        }
+      ]
+    }
+  ]
+}

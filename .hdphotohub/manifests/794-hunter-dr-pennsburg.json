@@ -1,0 +1,49 @@
+{
+  "slug": "794-hunter-dr-pennsburg",
+  "b2Prefix": "Galleries/projects/794-hunter-dr-pennsburg",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2279946
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "porch"
+        },
+        {
+          "n": 5,
+          "name": "foyer"
+        },
+        {
+          "n": 10,
+          "name": "dining"
+        },
+        {
+          "n": 12,
+          "name": "kitchen"
+        },
+        {
+          "n": 15,
+          "name": "family-room"
+        },
+        {
+          "n": 23,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 18,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

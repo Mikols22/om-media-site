@@ -1,0 +1,85 @@
+{
+  "slug": "412-rockwood-path-new-hope",
+  "title": "412 Rockwood Path, New Hope",
+  "type": "Real Estate",
+  "address": "412 Rockwood Path, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Amanda Moeser",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A big house on a landscaped lot in New Hope — arched front doors, a panelled study, a cherry kitchen, and a lower level with a theatre.",
+  "intro": [
+    "A family house with every room taken seriously: a foyer behind arched doors, a cherry-panelled study, a great room with a stone fireplace, a big cherry kitchen, and a lower level with a home theatre and a games area."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2256413
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house at the end of its drive"
+        },
+        {
+          "n": 4,
+          "name": "foyer",
+          "alt": "The foyer and arched doors"
+        },
+        {
+          "n": 6,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 7,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 10,
+          "name": "study",
+          "alt": "The panelled study"
+        },
+        {
+          "n": 13,
+          "name": "great-room",
+          "alt": "The great room"
+        },
+        {
+          "n": 17,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 28,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 45,
+          "name": "theater",
+          "alt": "The home theater"
+        },
+        {
+          "n": 52,
+          "name": "lower-level",
+          "alt": "The lower-level family room"
+        }
+      ]
+    }
+  ]
+}

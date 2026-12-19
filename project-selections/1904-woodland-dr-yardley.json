@@ -1,0 +1,80 @@
+{
+  "slug": "1904-woodland-dr-yardley",
+  "title": "1904 woodland dr, Yardley",
+  "type": "Real Estate",
+  "address": "1904 woodland dr, Yardley, PA",
+  "locality": "Yardley, PA",
+  "client": {
+    "name": "Charlie Rushing",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A split-level in Yardley on a big, shady lot — an updated kitchen, a family room with a stone fireplace, and a patio under old trees.",
+  "intro": [
+    "A well-kept family house on a generous lot: an updated white kitchen, bright bedrooms, a family room around a stone fireplace, and a big back yard with a patio under mature trees."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2298181
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house across its lawn"
+        },
+        {
+          "n": 8,
+          "name": "entrance",
+          "alt": "The red front door"
+        },
+        {
+          "n": 10,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 13,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 15,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 24,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        },
+        {
+          "n": 37,
+          "name": "family-room",
+          "alt": "The family room and stone fireplace"
+        },
+        {
+          "n": 48,
+          "name": "patio",
+          "alt": "The patio"
+        },
+        {
+          "n": 51,
+          "name": "yard",
+          "alt": "The big back yard"
+        }
+      ]
+    }
+  ]
+}

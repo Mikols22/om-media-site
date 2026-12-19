@@ -1,0 +1,85 @@
+{
+  "slug": "510-winding-way-merion-station",
+  "title": "510 Winding Way, Merion Station",
+  "type": "Real Estate",
+  "address": "510 Winding Way, Merion Station, PA",
+  "locality": "Merion Station, PA",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A renovated stone and clapboard house in Merion Station — a white kitchen with a big island, a finished lower level, and a stone patio under the trees.",
+  "intro": [
+    "Fully renovated and staged bright, so the set shows the new work: a white kitchen with a long island, an open living room with a fireplace, a finished lower level, and a primary bath with a freestanding tub. The garden patio is shaded by old trees."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2304016
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house behind its front garden"
+        },
+        {
+          "n": 5,
+          "name": "porch",
+          "alt": "The porch"
+        },
+        {
+          "n": 7,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 8,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 13,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 16,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 27,
+          "name": "lower-level",
+          "alt": "The finished lower level"
+        },
+        {
+          "n": 42,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 44,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 49,
+          "name": "patio",
+          "alt": "The stone patio in the garden"
+        }
+      ]
+    }
+  ]
+}

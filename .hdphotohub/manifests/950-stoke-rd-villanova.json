@@ -1,0 +1,57 @@
+{
+  "slug": "950-stoke-rd-villanova",
+  "b2Prefix": "Galleries/projects/950-stoke-rd-villanova",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2281366
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "cabin"
+        },
+        {
+          "n": 5,
+          "name": "great-room"
+        },
+        {
+          "n": 8,
+          "name": "living-room"
+        },
+        {
+          "n": 10,
+          "name": "kitchen"
+        },
+        {
+          "n": 12,
+          "name": "study"
+        },
+        {
+          "n": 15,
+          "name": "dining"
+        },
+        {
+          "n": 18,
+          "name": "porch"
+        },
+        {
+          "n": 20,
+          "name": "terrace"
+        },
+        {
+          "n": 22,
+          "name": "aerial"
+        },
+        {
+          "n": 36,
+          "name": "overhead"
+        }
+      ]
+    }
+  ]
+}

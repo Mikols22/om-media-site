@@ -1,0 +1,53 @@
+{
+  "slug": "1904-woodland-dr-yardley",
+  "b2Prefix": "Galleries/projects/1904-woodland-dr-yardley",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2298181
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 8,
+          "name": "entrance"
+        },
+        {
+          "n": 10,
+          "name": "living-room"
+        },
+        {
+          "n": 13,
+          "name": "dining"
+        },
+        {
+          "n": 15,
+          "name": "kitchen"
+        },
+        {
+          "n": 24,
+          "name": "bedroom"
+        },
+        {
+          "n": 37,
+          "name": "family-room"
+        },
+        {
+          "n": 48,
+          "name": "patio"
+        },
+        {
+          "n": 51,
+          "name": "yard"
+        }
+      ]
+    }
+  ]
+}

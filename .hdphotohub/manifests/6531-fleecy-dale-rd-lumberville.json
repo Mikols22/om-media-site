@@ -1,0 +1,57 @@
+{
+  "slug": "6531-fleecy-dale-rd-lumberville",
+  "b2Prefix": "Galleries/projects/6531-fleecy-dale-rd-lumberville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2304046
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 3,
+          "name": "garden"
+        },
+        {
+          "n": 7,
+          "name": "living-room"
+        },
+        {
+          "n": 9,
+          "name": "dining"
+        },
+        {
+          "n": 11,
+          "name": "kitchen"
+        },
+        {
+          "n": 19,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 22,
+          "name": "porch"
+        },
+        {
+          "n": 25,
+          "name": "garden-view"
+        },
+        {
+          "n": 36,
+          "name": "side"
+        },
+        {
+          "n": 38,
+          "name": "plantings"
+        }
+      ]
+    }
+  ]
+}

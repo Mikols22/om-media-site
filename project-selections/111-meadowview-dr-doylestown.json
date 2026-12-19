@@ -1,0 +1,81 @@
+{
+  "slug": "111-meadowview-dr-doylestown",
+  "title": "111 Meadowview Dr, Doylestown",
+  "type": "Real Estate",
+  "address": "111 Meadowview Dr, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Jay Spaziano",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A large house on acreage in Doylestown with a pool and a barn that holds a full indoor basketball court.",
+  "intro": [
+    "The barn is the headline: a full-height indoor basketball court with a loft above it, built to match the house. The rest is the estate — a gravel drive, a pool and terrace, and open land all around, shown from the air."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2182876
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house at the end of its drive"
+        },
+        {
+          "n": 5,
+          "name": "front-wide",
+          "alt": "The house across the lawn"
+        },
+        {
+          "n": 11,
+          "name": "gym",
+          "alt": "The barn's indoor basketball court"
+        },
+        {
+          "n": 13,
+          "name": "barn-loft",
+          "alt": "The barn loft"
+        },
+        {
+          "n": 16,
+          "name": "barn",
+          "alt": "The barn"
+        },
+        {
+          "n": 18,
+          "name": "pool",
+          "alt": "The pool and terrace"
+        },
+        {
+          "n": 21,
+          "name": "pool-wide",
+          "alt": "The pool and pool house"
+        },
+        {
+          "n": 23,
+          "name": "aerial",
+          "alt": "The house and pool from the air"
+        },
+        {
+          "n": 30,
+          "name": "aerial-wide",
+          "alt": "The estate in the countryside"
+        }
+      ]
+    }
+  ]
+}

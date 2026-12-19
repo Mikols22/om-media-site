@@ -1,0 +1,57 @@
+{
+  "slug": "352-stenton-ave-plymouth-meeting",
+  "b2Prefix": "Galleries/projects/352-stenton-ave-plymouth-meeting",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2136988
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "aerial"
+        },
+        {
+          "n": 7,
+          "name": "front"
+        },
+        {
+          "n": 9,
+          "name": "porch"
+        },
+        {
+          "n": 19,
+          "name": "door-detail"
+        },
+        {
+          "n": 21,
+          "name": "dining"
+        },
+        {
+          "n": 23,
+          "name": "living-room"
+        },
+        {
+          "n": 29,
+          "name": "kitchen"
+        },
+        {
+          "n": 34,
+          "name": "range"
+        },
+        {
+          "n": 37,
+          "name": "family-room"
+        },
+        {
+          "n": 57,
+          "name": "primary-bedroom"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "950-stoke-rd-villanova",
+  "title": "950 Stoke Rd, Villanova",
+  "type": "Real Estate",
+  "address": "950 Stoke Rd, Villanova, PA",
+  "locality": "Villanova, PA",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A log house on a park-like estate in Villanova — a stone fireplace, a covered porch, a stone terrace and acres of lawn.",
+  "intro": [
+    "A surprising house for the Main Line: a log lodge set in rolling, park-like grounds. Inside, it is warm wood, a big stone fireplace, red doors and collections everywhere; outside, a deep porch and a stone terrace look over the lawns, which the aerials show in full."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2281366
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "cabin",
+          "alt": "The log house across its lawn"
+        },
+        {
+          "n": 5,
+          "name": "great-room",
+          "alt": "The great room and stone fireplace"
+        },
+        {
+          "n": 8,
+          "name": "living-room",
+          "alt": "The living room and its red door"
+        },
+        {
+          "n": 10,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 12,
+          "name": "study",
+          "alt": "The study"
+        },
+        {
+          "n": 15,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 18,
+          "name": "porch",
+          "alt": "The covered porch"
+        },
+        {
+          "n": 20,
+          "name": "terrace",
+          "alt": "The stone terrace"
+        },
+        {
+          "n": 22,
+          "name": "aerial",
+          "alt": "The house on its lawn from the air"
+        },
+        {
+          "n": 36,
+          "name": "overhead",
+          "alt": "The estate from directly above"
+        }
+      ]
+    }
+  ]
+}

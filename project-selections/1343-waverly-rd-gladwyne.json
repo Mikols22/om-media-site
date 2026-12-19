@@ -1,0 +1,86 @@
+{
+  "slug": "1343-waverly-rd-gladwyne",
+  "title": "1343 Waverly Rd, Gladwyne",
+  "type": "Real Estate",
+  "address": "1343 Waverly Rd, Gladwyne, PA",
+  "locality": "Gladwyne, PA",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone estate in Gladwyne behind iron gates — a pool and pavilion, a putting green, a sports court and formal gardens.",
+  "intro": [
+    "Estate photography is mostly about the grounds, and these are remarkable: gated stone front, a pool with a stone pavilion, a putting green, a sports court and acres of lawn. The aerials put it all on one page; inside, the rooms are bright and formal."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2165893
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "gates",
+          "alt": "The house through its gates"
+        },
+        {
+          "n": 5,
+          "name": "front",
+          "alt": "The stone front"
+        },
+        {
+          "n": 9,
+          "name": "pavilion",
+          "alt": "The pool pavilion"
+        },
+        {
+          "n": 21,
+          "name": "pool",
+          "alt": "The pool and pavilion"
+        },
+        {
+          "n": 26,
+          "name": "aerial",
+          "alt": "The estate from the air"
+        },
+        {
+          "n": 32,
+          "name": "putting-green",
+          "alt": "The putting green"
+        },
+        {
+          "n": 46,
+          "name": "foyer",
+          "alt": "The foyer"
+        },
+        {
+          "n": 50,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 57,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 59,
+          "name": "great-room",
+          "alt": "The great room"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "personal-branding-portraits-haverford",
+  "title": "Personal Branding Portraits — Haverford",
+  "type": "Commercial",
+  "locality": "Haverford, PA",
+  "client": {
+    "name": "Sarah West",
+    "role": "Client"
+  },
+  "industries": [
+    "headshots",
+    "lifestyle"
+  ],
+  "services": [
+    "Personal branding photography",
+    "Portraits"
+  ],
+  "description": "A personal branding session for a Main Line real estate agent — three outfits, three settings, one afternoon.",
+  "intro": [
+    "Agents sell themselves before they sell a house, so this session was built to give one person a year of material: a kitchen frame, a library frame and a porch frame, each in a different outfit, so the photographs can run on a website, a listing presentation and social media without repeating.",
+    "It was shot in a real house rather than a studio, with natural light from the windows and the garden behind, because a real estate agent's brand should look like the homes they sell."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2253014
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "kitchen",
+          "alt": "In the kitchen in a pink dress"
+        },
+        {
+          "n": 11,
+          "name": "doorway",
+          "alt": "Against a red Dutch door"
+        },
+        {
+          "n": 17,
+          "name": "study",
+          "alt": "At a desk in a panelled study"
+        },
+        {
+          "n": 20,
+          "name": "study-close",
+          "alt": "A close portrait in the study"
+        },
+        {
+          "n": 26,
+          "name": "kitchen-orange",
+          "alt": "In the kitchen in orange"
+        },
+        {
+          "n": 31,
+          "name": "living-room",
+          "alt": "Seated in the living room"
+        },
+        {
+          "n": 40,
+          "name": "porch",
+          "alt": "On the porch in a linen blazer"
+        },
+        {
+          "n": 44,
+          "name": "garden",
+          "alt": "Against the garden"
+        },
+        {
+          "n": 49,
+          "name": "porch-full",
+          "alt": "Full length on the porch"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "1512-silo-rd-morrisville",
+  "b2Prefix": "Galleries/projects/1512-silo-rd-morrisville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2281390
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 6,
+          "name": "foyer"
+        },
+        {
+          "n": 7,
+          "name": "living-room"
+        },
+        {
+          "n": 9,
+          "name": "dining"
+        },
+        {
+          "n": 11,
+          "name": "kitchen"
+        },
+        {
+          "n": 17,
+          "name": "family-room"
+        },
+        {
+          "n": 23,
+          "name": "sunroom"
+        },
+        {
+          "n": 29,
+          "name": "lower-level"
+        },
+        {
+          "n": 37,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 47,
+          "name": "deck"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "1438-vestra-rd-north-wales",
+  "title": "1438 Vestra Rd, North Wales",
+  "type": "Real Estate",
+  "address": "1438 Vestra Rd, North Wales, PA",
+  "locality": "North Wales, PA",
+  "client": {
+    "name": "Jason Katz",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A contemporary house in North Wales — a two-storey living room with a stone fireplace, a modern kitchen, and a freeform pool on a wooded lot.",
+  "intro": [
+    "A 1980s contemporary updated with dark cabinetry, wide floors and big windows. The two-storey living room around its stone fireplace is the main room, and outside a covered patio and a freeform pool sit in a big, wooded yard."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-06-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2285228
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The contemporary house among its plantings"
+        },
+        {
+          "n": 7,
+          "name": "foyer",
+          "alt": "The foyer and open stair"
+        },
+        {
+          "n": 9,
+          "name": "living-room",
+          "alt": "The two-storey living room and stone fireplace"
+        },
+        {
+          "n": 12,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 15,
+          "name": "breakfast",
+          "alt": "The breakfast room"
+        },
+        {
+          "n": 21,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 19,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 41,
+          "name": "covered-patio",
+          "alt": "The covered patio"
+        },
+        {
+          "n": 45,
+          "name": "pool",
+          "alt": "The pool and lawn"
+        },
+        {
+          "n": 53,
+          "name": "pool-overhead",
+          "alt": "The pool from directly above"
+        }
+      ]
+    }
+  ]
+}
