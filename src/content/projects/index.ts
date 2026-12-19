@@ -58,7 +58,6 @@ import { project as p3836SmokeRdDoylestown } from "@/content/projects/3836-smoke
 import { project as p3870YorkRdFurlong } from "@/content/projects/3870-york-rd-furlong";
 import { project as p401SMainStDoylestown } from "@/content/projects/401-s-main-st-doylestown";
 import { project as p415HunterRdOley } from "@/content/projects/415-hunter-rd-oley";
-import { project as p417CollegeAveHaverford } from "@/content/projects/417-college-ave-haverford";
 import { project as p42HarbourtonWoodsvilleRdPennington } from "@/content/projects/42-harbourton-woodsville-rd-pennington";
 import { project as p43ElmStQuakertown } from "@/content/projects/43-elm-st-quakertown";
 import { project as p43VanSantRdNewHope } from "@/content/projects/43-van-sant-rd-new-hope";
@@ -126,6 +125,7 @@ import { project as modernHouseDoylestownArchitecture } from "@/content/projects
 import { project as mrBucksCounty } from "@/content/projects/mr-bucks-county";
 import { project as newBuildPrincetonZaveta } from "@/content/projects/new-build-princeton-zaveta";
 import { project as newBuildWashingtonCrossing } from "@/content/projects/new-build-washington-crossing";
+import { project as newHouseHaverford } from "@/content/projects/new-house-haverford";
 import { project as newHouseLevittown } from "@/content/projects/new-house-levittown";
 import { project as newtownInteriorsNancyGracia } from "@/content/projects/newtown-interiors-nancy-gracia";
 import { project as noneSuchFarmMarketDoylestown } from "@/content/projects/none-such-farm-market-doylestown";
@@ -217,7 +217,6 @@ export const projects: Project[] = [
   p3870YorkRdFurlong,
   p401SMainStDoylestown,
   p415HunterRdOley,
-  p417CollegeAveHaverford,
   p42HarbourtonWoodsvilleRdPennington,
   p43ElmStQuakertown,
   p43VanSantRdNewHope,
@@ -285,6 +284,7 @@ export const projects: Project[] = [
   mrBucksCounty,
   newBuildPrincetonZaveta,
   newBuildWashingtonCrossing,
+  newHouseHaverford,
   newHouseLevittown,
   newtownInteriorsNancyGracia,
   noneSuchFarmMarketDoylestown,

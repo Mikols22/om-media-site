@@ -1,24 +1,24 @@
 import { getAssetUrl } from "@/lib/assets";
 import type { Project, ProjectImage } from "@/content/projects/types";
 
-const PREFIX = "Galleries/projects/417-college-ave-haverford";
+const PREFIX = "Galleries/projects/new-house-haverford";
 
 function image(shoot: string, file: string, alt: string): ProjectImage {
   return {
-    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/417-college-ave-haverford/${shoot}/${file}`),
+    src: getAssetUrl(`${PREFIX}/${shoot}/${file}`, `/images/projects/new-house-haverford/${shoot}/${file}`),
     alt,
     shootId: shoot,
   };
 }
 
-/** Generated from project-selections/417-college-ave-haverford.json — edit that, then re-run
+/** Generated from project-selections/new-house-haverford.json — edit that, then re-run
  *  scripts/generate-project-pages.mjs. Source: CRM project cmnnbvha2041k3mnp68qkjxtz. */
 export const project: Project = {
-  slug: "417-college-ave-haverford",
-  title: "417 College Ave, Haverford",
+  slug: "new-house-haverford",
+  title: "A New House — Haverford",
   description:
-    "A new house on College Avenue photographed empty — twilight elevations, and the brass and marble shot close enough to judge.",
-  type: "Real Estate",
+    "A new house in Haverford photographed empty — twilight elevations, and the brass and marble shot close enough to judge.",
+  type: "Commercial",
 
   shoots: [
     {
@@ -28,16 +28,16 @@ export const project: Project = {
     },
   ],
 
-  address: "417 College Ave, Haverford, PA",
   locality: "Haverford, PA",
 
-  industries: ["real-estate"],
+  industries: ["commercial"],
   services: ["Architectural photography", "Twilight photography", "Detail photography"],
 
   credits: [
     {
       name: "Joe Rayer",
-      role: "Client",
+      role: "Builder",
+      company: "Rayer Homes",
     },
   ],
 
