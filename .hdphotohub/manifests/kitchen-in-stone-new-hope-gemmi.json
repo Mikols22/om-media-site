@@ -1,0 +1,57 @@
+{
+  "slug": "kitchen-in-stone-new-hope-gemmi",
+  "b2Prefix": "Galleries/projects/kitchen-in-stone-new-hope-gemmi",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-01-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1924834
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "kitchen"
+        },
+        {
+          "n": 4,
+          "name": "island"
+        },
+        {
+          "n": 7,
+          "name": "breakfast-nook"
+        },
+        {
+          "n": 9,
+          "name": "kitchen-wide"
+        },
+        {
+          "n": 14,
+          "name": "pot-filler"
+        },
+        {
+          "n": 20,
+          "name": "pot-filler-detail"
+        },
+        {
+          "n": 21,
+          "name": "shelf"
+        },
+        {
+          "n": 23,
+          "name": "stone-detail"
+        },
+        {
+          "n": 29,
+          "name": "dining"
+        },
+        {
+          "n": 43,
+          "name": "kitchen-length"
+        }
+      ]
+    }
+  ]
+}

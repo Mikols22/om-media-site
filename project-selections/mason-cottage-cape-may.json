@@ -1,0 +1,91 @@
+{
+  "slug": "mason-cottage-cape-may",
+  "title": "The Mason Cottage — Cape May",
+  "type": "Commercial",
+  "locality": "Cape May, NJ",
+  "client": {
+    "name": "Kimberly Gilbert",
+    "role": "Innkeeper"
+  },
+  "industries": [
+    "hospitality"
+  ],
+  "services": [
+    "Hospitality photography",
+    "Interior photography",
+    "Food photography"
+  ],
+  "description": "A Victorian bed and breakfast in Cape May — the guest rooms, the parlour, breakfast, and the house lit up on its street at dusk.",
+  "intro": [
+    "An inn sells rooms one at a time, so every guest room gets a frame that a booking site can use on its own: the bed, the window and the wallpaper, each room's own pattern and colour, with the period furniture kept in. The baths and the small touches — the monogrammed robes, a claw-foot tub with a book and a glass of wine — are what guests remember, and they are shot close.",
+    "The house itself is photographed at dusk from across the street, porches lit, because that is the picture that says Cape May before anyone reads a word. Breakfast is shot on the morning, plated as it is served."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-02-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1929660
+      },
+      "images": [
+        {
+          "n": 99,
+          "name": "dusk",
+          "alt": "The inn at dusk from across the street"
+        },
+        {
+          "n": 100,
+          "name": "street",
+          "alt": "The street outside at twilight"
+        },
+        {
+          "n": 71,
+          "name": "parlour",
+          "alt": "The parlour with its fireplace and period furniture"
+        },
+        {
+          "n": 82,
+          "name": "dining-room",
+          "alt": "The breakfast room set for guests"
+        },
+        {
+          "n": 85,
+          "name": "breakfast",
+          "alt": "Fresh fruit served at breakfast"
+        },
+        {
+          "n": 1,
+          "name": "suite",
+          "alt": "A suite with a fireplace and sitting area"
+        },
+        {
+          "n": 6,
+          "name": "guest-room",
+          "alt": "A guest room bed under a gilt bracket"
+        },
+        {
+          "n": 46,
+          "name": "yellow-room",
+          "alt": "A guest room in yellow with a fireplace"
+        },
+        {
+          "n": 64,
+          "name": "red-room",
+          "alt": "A guest room in red damask"
+        },
+        {
+          "n": 41,
+          "name": "tub",
+          "alt": "A claw-foot tub with a bath caddy and book"
+        },
+        {
+          "n": 77,
+          "name": "mugs",
+          "alt": "The inn's own mugs on the sideboard"
+        }
+      ]
+    }
+  ]
+}

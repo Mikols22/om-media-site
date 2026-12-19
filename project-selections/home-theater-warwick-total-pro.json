@@ -1,0 +1,86 @@
+{
+  "slug": "home-theater-warwick-total-pro",
+  "title": "A Home Theater Build — Warwick",
+  "type": "Commercial",
+  "locality": "Warwick, PA",
+  "client": {
+    "name": "Luke Kleiger",
+    "role": "General Contractor",
+    "company": "Total Pro Contracting"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Construction progress photography",
+    "Interior photography"
+  ],
+  "description": "A Total Pro Contracting basement theatre in Warwick, from bare framing through marble tile to tiered seats under blue light.",
+  "intro": [
+    "This set follows a basement from studs to screening room. The early frames are the crew framing and cutting; the middle is the floor, large-format marble-look tile laid by hand around the tiered platform; and the end is the finished room in teal panelling with brass sconces and two rows of recliners.",
+    "The finished theatre is lit only by its LED strips and sconces, so it is shot with that light leading, to show it the way it will actually be used — with the lights down and the screen on."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-11-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1200930
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "framing",
+          "alt": "Cutting lumber for the framing"
+        },
+        {
+          "n": 14,
+          "name": "ceiling-framing",
+          "alt": "Framing the ceiling around the ductwork"
+        },
+        {
+          "n": 22,
+          "name": "framed",
+          "alt": "The basement fully framed"
+        },
+        {
+          "n": 46,
+          "name": "tile-cutting",
+          "alt": "Cutting large-format tile"
+        },
+        {
+          "n": 77,
+          "name": "tile-setting",
+          "alt": "Setting tile around the platform"
+        },
+        {
+          "n": 56,
+          "name": "tile-floor",
+          "alt": "The tile floor laid"
+        },
+        {
+          "n": 106,
+          "name": "theater",
+          "alt": "The finished theatre and its recliners"
+        },
+        {
+          "n": 141,
+          "name": "theater-screen",
+          "alt": "The tiered seats facing the screen"
+        },
+        {
+          "n": 128,
+          "name": "sconces",
+          "alt": "Brass sconces on teal panelling"
+        },
+        {
+          "n": 138,
+          "name": "snack-bar",
+          "alt": "The snack bar with drinks fridges and popcorn cart"
+        }
+      ]
+    }
+  ]
+}

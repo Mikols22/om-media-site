@@ -1,0 +1,61 @@
+{
+  "slug": "modern-beachfront-house-avalon-asher",
+  "b2Prefix": "Galleries/projects/modern-beachfront-house-avalon-asher",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2114522
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "twilight"
+        },
+        {
+          "n": 5,
+          "name": "twilight-side"
+        },
+        {
+          "n": 9,
+          "name": "aerial"
+        },
+        {
+          "n": 13,
+          "name": "beach"
+        },
+        {
+          "n": 30,
+          "name": "stair"
+        },
+        {
+          "n": 32,
+          "name": "living-and-stair"
+        },
+        {
+          "n": 39,
+          "name": "kitchen"
+        },
+        {
+          "n": 23,
+          "name": "family-room"
+        },
+        {
+          "n": 58,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 62,
+          "name": "terrace"
+        },
+        {
+          "n": 82,
+          "name": "top-floor"
+        }
+      ]
+    }
+  ]
+}

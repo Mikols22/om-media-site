@@ -1,0 +1,91 @@
+{
+  "slug": "black-modern-house-solebury",
+  "title": "A Black Modern House — Solebury",
+  "type": "Commercial",
+  "locality": "Solebury, PA",
+  "client": {
+    "name": "John Wolstenholme",
+    "role": "Architect",
+    "company": "Wolstenholme Associates"
+  },
+  "industries": [
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A modern house in Solebury by Wolstenholme Associates — black board and batten in the woods, and white oak and daylight inside.",
+  "intro": [
+    "From the road this house is a long black gabled form against the trees, and the exteriors are shot head-on and from the corners to show its simple massing. The only warmth outside is the oak at the front door, which is the hint of what is inside.",
+    "Inside, it is the reverse: white walls, a ceiling that goes all the way up to the ridge, and white oak everywhere — the kitchen, the stair, the built-ins. The living room is anchored by a black fireplace wall that brings the outside in."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-05-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1457756
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The black house in front of the woods"
+        },
+        {
+          "n": 5,
+          "name": "gable",
+          "alt": "The gable end and its black cladding"
+        },
+        {
+          "n": 6,
+          "name": "corner",
+          "alt": "The house from the corner"
+        },
+        {
+          "n": 17,
+          "name": "living-room",
+          "alt": "Living room around a black fireplace wall"
+        },
+        {
+          "n": 18,
+          "name": "black-and-oak",
+          "alt": "Black panelling meeting white oak"
+        },
+        {
+          "n": 20,
+          "name": "kitchen",
+          "alt": "The white oak kitchen under the ridge"
+        },
+        {
+          "n": 19,
+          "name": "kitchen-and-dining",
+          "alt": "Kitchen and dining under a gallery"
+        },
+        {
+          "n": 26,
+          "name": "gallery",
+          "alt": "The upstairs gallery over the main room"
+        },
+        {
+          "n": 27,
+          "name": "bedroom",
+          "alt": "A bedroom looking into the trees"
+        },
+        {
+          "n": 28,
+          "name": "bath",
+          "alt": "An oak vanity in the bath"
+        },
+        {
+          "n": 31,
+          "name": "gym",
+          "alt": "The home gym"
+        }
+      ]
+    }
+  ]
+}

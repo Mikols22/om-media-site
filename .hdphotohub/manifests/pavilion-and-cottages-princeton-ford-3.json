@@ -1,0 +1,65 @@
+{
+  "slug": "pavilion-and-cottages-princeton-ford-3",
+  "b2Prefix": "Galleries/projects/pavilion-and-cottages-princeton-ford-3",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Winter",
+      "date": "2024-02-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1295610
+      },
+      "select": [
+        {
+          "n": 4,
+          "name": "pavilion-dusk"
+        },
+        {
+          "n": 8,
+          "name": "roof-edge"
+        },
+        {
+          "n": 16,
+          "name": "pavilion-curve"
+        },
+        {
+          "n": 2,
+          "name": "aerial-dusk"
+        },
+        {
+          "n": 51,
+          "name": "pavilion-interior"
+        },
+        {
+          "n": 99,
+          "name": "ceiling"
+        },
+        {
+          "n": 62,
+          "name": "slats"
+        },
+        {
+          "n": 93,
+          "name": "cottage-doors"
+        },
+        {
+          "n": 84,
+          "name": "cottage-kitchen"
+        },
+        {
+          "n": 117,
+          "name": "roof-aerial"
+        },
+        {
+          "n": 138,
+          "name": "pavilion-summer"
+        },
+        {
+          "n": 152,
+          "name": "cottages"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "pavilion-and-cottages-princeton-ford-3",
+  "title": "A Pavilion & Cottages — Princeton",
+  "type": "Commercial",
+  "locality": "Princeton, NJ",
+  "client": {
+    "name": "Kristin Convery",
+    "role": "Architect",
+    "company": "Ford 3 Architects"
+  },
+  "industries": [
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Twilight photography",
+    "Aerial photography",
+    "Interior photography"
+  ],
+  "description": "A Ford 3 Architects campus in Princeton — a curving glass pavilion under a slatted timber ceiling, and a cluster of small houses around a garden.",
+  "intro": [
+    "The pavilion is a single curving room wrapped in glass fins under a wave of timber slats, and it is photographed twice: in winter at blue hour, glowing from inside across the frosted grass, and in summer with the meadow planting grown in. From the air its oval roof and solar array read against the landscape.",
+    "The cottages are the opposite in spirit — gabled, colourful, close together around a shared garden path — and the set gives them their own frames, plus the interiors of the pavilion where the ceiling does all the work."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Winter",
+      "date": "2024-02-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1295610
+      },
+      "images": [
+        {
+          "n": 4,
+          "name": "pavilion-dusk",
+          "alt": "The glass pavilion glowing at blue hour"
+        },
+        {
+          "n": 8,
+          "name": "roof-edge",
+          "alt": "The curving roof edge against the evening sky"
+        },
+        {
+          "n": 16,
+          "name": "pavilion-curve",
+          "alt": "The pavilion's curved glass wall"
+        },
+        {
+          "n": 2,
+          "name": "aerial-dusk",
+          "alt": "The campus from the air at dusk"
+        },
+        {
+          "n": 51,
+          "name": "pavilion-interior",
+          "alt": "Inside the pavilion under the slatted ceiling"
+        },
+        {
+          "n": 99,
+          "name": "ceiling",
+          "alt": "The timber ceiling sweeping over the hall"
+        },
+        {
+          "n": 62,
+          "name": "slats",
+          "alt": "The timber slats up close"
+        },
+        {
+          "n": 93,
+          "name": "cottage-doors",
+          "alt": "Coloured front doors on the cottages"
+        },
+        {
+          "n": 84,
+          "name": "cottage-kitchen",
+          "alt": "A cottage kitchen in navy"
+        },
+        {
+          "n": 117,
+          "name": "roof-aerial",
+          "alt": "The pavilion roof and solar array from above"
+        },
+        {
+          "n": 138,
+          "name": "pavilion-summer",
+          "alt": "The pavilion in summer, the meadow grown in"
+        },
+        {
+          "n": 152,
+          "name": "cottages",
+          "alt": "The cottages around their garden path"
+        }
+      ]
+    }
+  ]
+}

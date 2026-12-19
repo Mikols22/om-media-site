@@ -1,0 +1,57 @@
+{
+  "slug": "shopping-center-allentown-larken",
+  "b2Prefix": "Galleries/projects/shopping-center-allentown-larken",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1152047
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "frontage"
+        },
+        {
+          "n": 11,
+          "name": "anchors"
+        },
+        {
+          "n": 13,
+          "name": "entrance-arch"
+        },
+        {
+          "n": 22,
+          "name": "pad-building"
+        },
+        {
+          "n": 29,
+          "name": "aerial-lot"
+        },
+        {
+          "n": 36,
+          "name": "drive-aisle"
+        },
+        {
+          "n": 46,
+          "name": "grocery"
+        },
+        {
+          "n": 53,
+          "name": "storefronts"
+        },
+        {
+          "n": 59,
+          "name": "storefronts-2"
+        },
+        {
+          "n": 74,
+          "name": "cinema"
+        }
+      ]
+    }
+  ]
+}

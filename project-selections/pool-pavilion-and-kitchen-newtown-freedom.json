@@ -1,0 +1,93 @@
+{
+  "slug": "pool-pavilion-and-kitchen-newtown-freedom",
+  "title": "Pool, Pavilion & Kitchen — Newtown",
+  "type": "Commercial",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Steve Turbyfill",
+    "role": "General Contractor",
+    "company": "Freedom General Contractors"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Aerial photography",
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "A Freedom General Contractors project in Newtown — a covered outdoor room, a pool and spa with stone waterfalls, and a white kitchen inside.",
+  "intro": [
+    "The back of this property was rebuilt as a resort: a timber-ceilinged pavilion with a fireplace and an outdoor kitchen, a freeform pool with a raised spa and boulder waterfalls, and a stone chimney tying it all back to the house. From the air the plan is obvious; on the ground it is about the materials, so the set does both.",
+    "Inside, the same contractor redid the kitchen in white with brushed nickel and brass, and the close frames — the hood studded with rivets, the mesh cabinet fronts, a laundry in navy — are what show the finish carpentry."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-06-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1550244
+      },
+      "images": [
+        {
+          "n": 16,
+          "name": "aerial",
+          "alt": "The house, pool and pavilion from the air"
+        },
+        {
+          "n": 19,
+          "name": "pool-aerial",
+          "alt": "The pool and spa from directly above"
+        },
+        {
+          "n": 1,
+          "name": "pavilion",
+          "alt": "Inside the pavilion under a timber ceiling"
+        },
+        {
+          "n": 3,
+          "name": "outdoor-kitchen",
+          "alt": "The pavilion's outdoor kitchen and bar"
+        },
+        {
+          "n": 31,
+          "name": "pool",
+          "alt": "The pool, spa and boulder edge"
+        },
+        {
+          "n": 44,
+          "name": "waterfall",
+          "alt": "A stone waterfall into the spa"
+        },
+        {
+          "n": 46,
+          "name": "fireplace",
+          "alt": "The stone fireplace beside the spa"
+        },
+        {
+          "n": 7,
+          "name": "kitchen",
+          "alt": "The kitchen island under glass pendants"
+        },
+        {
+          "n": 54,
+          "name": "hood",
+          "alt": "A riveted range hood"
+        },
+        {
+          "n": 56,
+          "name": "cabinet-detail",
+          "alt": "Mesh cabinet fronts and brass pulls"
+        },
+        {
+          "n": 63,
+          "name": "laundry",
+          "alt": "A laundry room in navy cabinetry"
+        }
+      ]
+    }
+  ]
+}

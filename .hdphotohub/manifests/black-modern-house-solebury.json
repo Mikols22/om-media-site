@@ -1,0 +1,61 @@
+{
+  "slug": "black-modern-house-solebury",
+  "b2Prefix": "Galleries/projects/black-modern-house-solebury",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-05-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1457756
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "gable"
+        },
+        {
+          "n": 6,
+          "name": "corner"
+        },
+        {
+          "n": 17,
+          "name": "living-room"
+        },
+        {
+          "n": 18,
+          "name": "black-and-oak"
+        },
+        {
+          "n": 20,
+          "name": "kitchen"
+        },
+        {
+          "n": 19,
+          "name": "kitchen-and-dining"
+        },
+        {
+          "n": 26,
+          "name": "gallery"
+        },
+        {
+          "n": 27,
+          "name": "bedroom"
+        },
+        {
+          "n": 28,
+          "name": "bath"
+        },
+        {
+          "n": 31,
+          "name": "gym"
+        }
+      ]
+    }
+  ]
+}

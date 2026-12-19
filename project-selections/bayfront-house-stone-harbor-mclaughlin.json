@@ -1,0 +1,91 @@
+{
+  "slug": "bayfront-house-stone-harbor-mclaughlin",
+  "title": "A Bayfront House — Stone Harbor",
+  "type": "Commercial",
+  "locality": "Stone Harbor, NJ",
+  "client": {
+    "name": "McLaughlin Construction",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Aerial photography",
+    "Interior photography"
+  ],
+  "description": "A McLaughlin Construction house on the bay in Stone Harbor — a pool at the water, a pub in the basement and vaulted ceilings over the marsh.",
+  "intro": [
+    "This house was built to entertain, and the set follows the party: the pool and deck at the bay's edge, the great room under a vaulted, ribbed ceiling, and a full bar downstairs with its own sign over the bottles.",
+    "From the air the lot reads clearly — house, pool, dock and the marsh beyond — and from the decks the view runs straight across the water, so the outdoor frames are taken late in the morning with the flag up and the bay blue."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-06-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1557519
+      },
+      "images": [
+        {
+          "n": 3,
+          "name": "front",
+          "alt": "The front of the house and its shingle gables"
+        },
+        {
+          "n": 13,
+          "name": "aerial-rear",
+          "alt": "The back of the house, pool and dock from the air"
+        },
+        {
+          "n": 17,
+          "name": "pool-overhead",
+          "alt": "The pool from directly above"
+        },
+        {
+          "n": 35,
+          "name": "pool",
+          "alt": "The pool at the edge of the bay"
+        },
+        {
+          "n": 57,
+          "name": "deck",
+          "alt": "A deck table looking across the marsh"
+        },
+        {
+          "n": 47,
+          "name": "great-room",
+          "alt": "The great room toward the bay"
+        },
+        {
+          "n": 52,
+          "name": "vaulted-ceiling",
+          "alt": "The vaulted ceiling and its chandeliers"
+        },
+        {
+          "n": 50,
+          "name": "kitchen",
+          "alt": "The kitchen island in navy and white"
+        },
+        {
+          "n": 22,
+          "name": "pub-sign",
+          "alt": "The sign over the basement bar"
+        },
+        {
+          "n": 28,
+          "name": "bar",
+          "alt": "The basement bar and its stools"
+        },
+        {
+          "n": 40,
+          "name": "family-room",
+          "alt": "A family room with a linear fireplace"
+        }
+      ]
+    }
+  ]
+}

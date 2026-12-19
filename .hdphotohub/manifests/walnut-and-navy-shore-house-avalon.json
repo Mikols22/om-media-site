@@ -1,0 +1,61 @@
+{
+  "slug": "walnut-and-navy-shore-house-avalon",
+  "b2Prefix": "Galleries/projects/walnut-and-navy-shore-house-avalon",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2261135
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 7,
+          "name": "living-room"
+        },
+        {
+          "n": 14,
+          "name": "dining"
+        },
+        {
+          "n": 18,
+          "name": "bar"
+        },
+        {
+          "n": 26,
+          "name": "kitchen"
+        },
+        {
+          "n": 28,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 23,
+          "name": "sunburst-light"
+        },
+        {
+          "n": 39,
+          "name": "vanity"
+        },
+        {
+          "n": 44,
+          "name": "bedroom"
+        },
+        {
+          "n": 57,
+          "name": "guest-bedroom"
+        },
+        {
+          "n": 52,
+          "name": "powder-room"
+        }
+      ]
+    }
+  ]
+}

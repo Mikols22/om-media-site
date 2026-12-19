@@ -1,0 +1,88 @@
+{
+  "slug": "showroom-bucks-county-cabinetry",
+  "title": "Showroom — Bucks County Cabinetry & Design",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Tony Volpe",
+    "role": "Cabinetmaker",
+    "company": "Bucks County Cabinetry & Design"
+  },
+  "industries": [
+    "interior-design",
+    "commercial"
+  ],
+  "services": [
+    "Showroom photography",
+    "Detail photography",
+    "Product photography"
+  ],
+  "description": "The Doylestown showroom of Bucks County Cabinetry & Design — a European kitchen display and everything that slides out of it.",
+  "intro": [
+    "A cabinetry showroom is really selling the inside of a cabinet: the drawer that holds every knife, the pull-out pantry, the tray that rises out of the island. So the kitchen is shot once wide to set the scene, and then mostly opened up.",
+    "The cabinets are handle-less and flat, so the light is kept low and raking to show the edges and the grain, and every insert is styled with real things — plates, utensils, a cast-iron pot — so a client can see how they would use it."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-04-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1412836
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "showroom",
+          "alt": "The showroom kitchen and its island"
+        },
+        {
+          "n": 6,
+          "name": "island",
+          "alt": "The island under the windows"
+        },
+        {
+          "n": 3,
+          "name": "island-tray",
+          "alt": "A tray extending from the island"
+        },
+        {
+          "n": 9,
+          "name": "island-detail",
+          "alt": "The island's marble top over its steel frame"
+        },
+        {
+          "n": 7,
+          "name": "styled-board",
+          "alt": "A charcuterie board on the marble"
+        },
+        {
+          "n": 14,
+          "name": "cutlery-drawer",
+          "alt": "An open cutlery drawer in oak dividers"
+        },
+        {
+          "n": 15,
+          "name": "knife-drawer",
+          "alt": "A knife drawer and its insert"
+        },
+        {
+          "n": 17,
+          "name": "pull-out-pantry",
+          "alt": "A pull-out pantry with a cast-iron pot"
+        },
+        {
+          "n": 18,
+          "name": "deep-drawers",
+          "alt": "Deep drawers holding pots and boxes"
+        },
+        {
+          "n": 21,
+          "name": "open-shelving",
+          "alt": "Utensils in an open-shelf insert"
+        }
+      ]
+    }
+  ]
+}

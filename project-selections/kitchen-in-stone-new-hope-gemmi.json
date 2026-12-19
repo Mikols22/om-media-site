@@ -1,0 +1,86 @@
+{
+  "slug": "kitchen-in-stone-new-hope-gemmi",
+  "title": "A Kitchen in Stone — New Hope",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "John Gemmi",
+    "role": "Builder",
+    "company": "Gemmi Construction"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "A Gemmi Construction kitchen in New Hope built against an old fieldstone wall — white cabinetry, pine floors and a brass pot filler set into the stone.",
+  "intro": [
+    "The stone wall is the reason this kitchen looks the way it does. It was kept and cleaned rather than covered, and the new kitchen was built against it — the range sits under it, the pot filler is fixed straight into it, and a plant grows out of a crevice by the breakfast nook.",
+    "So the set alternates between the room and the wall: wide frames down the length of the kitchen to the garden doors, and close ones of the stone, the brass and the joinery where the new work meets the old."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-01-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1924834
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "kitchen",
+          "alt": "The kitchen from the range end toward the garden"
+        },
+        {
+          "n": 4,
+          "name": "island",
+          "alt": "The island and the stone wall beyond"
+        },
+        {
+          "n": 7,
+          "name": "breakfast-nook",
+          "alt": "Breakfast nook against the fieldstone wall"
+        },
+        {
+          "n": 9,
+          "name": "kitchen-wide",
+          "alt": "White cabinetry and the brick-and-stone range wall"
+        },
+        {
+          "n": 14,
+          "name": "pot-filler",
+          "alt": "A brass pot filler fixed into the stone"
+        },
+        {
+          "n": 20,
+          "name": "pot-filler-detail",
+          "alt": "The pot filler arm against the stonework"
+        },
+        {
+          "n": 21,
+          "name": "shelf",
+          "alt": "An open shelf with an under-light"
+        },
+        {
+          "n": 23,
+          "name": "stone-detail",
+          "alt": "A plant growing from the old stone wall"
+        },
+        {
+          "n": 29,
+          "name": "dining",
+          "alt": "Dining room built-ins and a long table"
+        },
+        {
+          "n": 43,
+          "name": "kitchen-length",
+          "alt": "The length of the kitchen on pine floors"
+        }
+      ]
+    }
+  ]
+}

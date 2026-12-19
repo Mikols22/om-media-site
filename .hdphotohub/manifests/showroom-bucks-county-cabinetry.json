@@ -1,0 +1,57 @@
+{
+  "slug": "showroom-bucks-county-cabinetry",
+  "b2Prefix": "Galleries/projects/showroom-bucks-county-cabinetry",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-04-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1412836
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "showroom"
+        },
+        {
+          "n": 6,
+          "name": "island"
+        },
+        {
+          "n": 3,
+          "name": "island-tray"
+        },
+        {
+          "n": 9,
+          "name": "island-detail"
+        },
+        {
+          "n": 7,
+          "name": "styled-board"
+        },
+        {
+          "n": 14,
+          "name": "cutlery-drawer"
+        },
+        {
+          "n": 15,
+          "name": "knife-drawer"
+        },
+        {
+          "n": 17,
+          "name": "pull-out-pantry"
+        },
+        {
+          "n": 18,
+          "name": "deep-drawers"
+        },
+        {
+          "n": 21,
+          "name": "open-shelving"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "mason-cottage-cape-may",
+  "b2Prefix": "Galleries/projects/mason-cottage-cape-may",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-02-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1929660
+      },
+      "select": [
+        {
+          "n": 99,
+          "name": "dusk"
+        },
+        {
+          "n": 100,
+          "name": "street"
+        },
+        {
+          "n": 71,
+          "name": "parlour"
+        },
+        {
+          "n": 82,
+          "name": "dining-room"
+        },
+        {
+          "n": 85,
+          "name": "breakfast"
+        },
+        {
+          "n": 1,
+          "name": "suite"
+        },
+        {
+          "n": 6,
+          "name": "guest-room"
+        },
+        {
+          "n": 46,
+          "name": "yellow-room"
+        },
+        {
+          "n": 64,
+          "name": "red-room"
+        },
+        {
+          "n": 41,
+          "name": "tub"
+        },
+        {
+          "n": 77,
+          "name": "mugs"
+        }
+      ]
+    }
+  ]
+}

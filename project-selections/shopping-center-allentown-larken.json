@@ -1,0 +1,85 @@
+{
+  "slug": "shopping-center-allentown-larken",
+  "title": "Shopping Center — Allentown",
+  "type": "Commercial",
+  "locality": "Allentown, PA",
+  "client": {
+    "name": "Larken Associates",
+    "role": "Developer"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Commercial real estate photography",
+    "Aerial photography"
+  ],
+  "description": "A shopping center in Allentown photographed for Larken Associates — the full frontage, the anchors, the pad sites and the parking from above.",
+  "intro": [
+    "Retail leasing photography has to answer practical questions: how big the frontage is, who the anchors are, how much parking there is and how easy it is to get in. The aerials take care of the layout; the ground frames run the length of the storefronts so a prospective tenant can see the neighbours they would have.",
+    "It was shot on a clear autumn morning with the lot busy but not full — empty reads as a centre in trouble, packed hides the building."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1152047
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "frontage",
+          "alt": "The full frontage across the parking lot"
+        },
+        {
+          "n": 11,
+          "name": "anchors",
+          "alt": "The grocery and office-supply anchors"
+        },
+        {
+          "n": 13,
+          "name": "entrance-arch",
+          "alt": "The center's arched entrance feature"
+        },
+        {
+          "n": 22,
+          "name": "pad-building",
+          "alt": "A pad building at the edge of the site"
+        },
+        {
+          "n": 29,
+          "name": "aerial-lot",
+          "alt": "The parking field from above"
+        },
+        {
+          "n": 36,
+          "name": "drive-aisle",
+          "alt": "The main drive aisle and its trees"
+        },
+        {
+          "n": 46,
+          "name": "grocery",
+          "alt": "The grocery anchor"
+        },
+        {
+          "n": 53,
+          "name": "storefronts",
+          "alt": "A run of smaller storefronts"
+        },
+        {
+          "n": 59,
+          "name": "storefronts-2",
+          "alt": "Restaurants and services along the frontage"
+        },
+        {
+          "n": 74,
+          "name": "cinema",
+          "alt": "The cinema at the end of the site"
+        }
+      ]
+    }
+  ]
+}

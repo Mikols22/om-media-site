@@ -1,0 +1,86 @@
+{
+  "slug": "lower-level-flemington-kate-lee",
+  "title": "A Lower Level — Flemington",
+  "type": "Commercial",
+  "locality": "Flemington, NJ",
+  "client": {
+    "name": "Kate Lee",
+    "role": "Interior Designer",
+    "company": "Kate Lee Designs"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "A lower level in Flemington by Kate Lee Designs — a bar, a glass wine room, a cigar lounge in black and gold, and a marble bath.",
+  "intro": [
+    "This basement is a run of rooms built for entertaining, each with its own mood: a billiards room in charcoal panelling, a long bar backlit under bottles, a glass-walled wine room, and a dark lounge in patterned tile and leather. The set moves through them in the order a guest would.",
+    "Dark rooms like these are lit for the photographs one at a time so the black finishes keep their texture, and the bath at the end — gold fittings on cream marble — is the bright counterpoint."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-04-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2090055
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "billiards",
+          "alt": "The billiards room in charcoal panelling"
+        },
+        {
+          "n": 13,
+          "name": "bar",
+          "alt": "The bar and its stools under a lit ceiling"
+        },
+        {
+          "n": 15,
+          "name": "bottles",
+          "alt": "Bottles on the mirrored back bar"
+        },
+        {
+          "n": 29,
+          "name": "bar-pendants",
+          "alt": "Crystal pendants over the bar counter"
+        },
+        {
+          "n": 20,
+          "name": "wine-room",
+          "alt": "The glass-walled wine room"
+        },
+        {
+          "n": 21,
+          "name": "wine-wall",
+          "alt": "Wine bottles racked on the wall"
+        },
+        {
+          "n": 23,
+          "name": "lounge",
+          "alt": "A lounge in black and gold with a leather sofa"
+        },
+        {
+          "n": 17,
+          "name": "family-room",
+          "alt": "A family room around the fireplace"
+        },
+        {
+          "n": 4,
+          "name": "bath",
+          "alt": "The bath in cream marble"
+        },
+        {
+          "n": 8,
+          "name": "bath-detail",
+          "alt": "Bottles on a marble shelf beside gold fittings"
+        }
+      ]
+    }
+  ]
+}

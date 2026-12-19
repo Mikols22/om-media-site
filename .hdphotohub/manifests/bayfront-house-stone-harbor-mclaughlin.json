@@ -1,0 +1,61 @@
+{
+  "slug": "bayfront-house-stone-harbor-mclaughlin",
+  "b2Prefix": "Galleries/projects/bayfront-house-stone-harbor-mclaughlin",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-06-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1557519
+      },
+      "select": [
+        {
+          "n": 3,
+          "name": "front"
+        },
+        {
+          "n": 13,
+          "name": "aerial-rear"
+        },
+        {
+          "n": 17,
+          "name": "pool-overhead"
+        },
+        {
+          "n": 35,
+          "name": "pool"
+        },
+        {
+          "n": 57,
+          "name": "deck"
+        },
+        {
+          "n": 47,
+          "name": "great-room"
+        },
+        {
+          "n": 52,
+          "name": "vaulted-ceiling"
+        },
+        {
+          "n": 50,
+          "name": "kitchen"
+        },
+        {
+          "n": 22,
+          "name": "pub-sign"
+        },
+        {
+          "n": 28,
+          "name": "bar"
+        },
+        {
+          "n": 40,
+          "name": "family-room"
+        }
+      ]
+    }
+  ]
+}

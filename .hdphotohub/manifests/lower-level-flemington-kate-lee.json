@@ -1,0 +1,57 @@
+{
+  "slug": "lower-level-flemington-kate-lee",
+  "b2Prefix": "Galleries/projects/lower-level-flemington-kate-lee",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-04-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2090055
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "billiards"
+        },
+        {
+          "n": 13,
+          "name": "bar"
+        },
+        {
+          "n": 15,
+          "name": "bottles"
+        },
+        {
+          "n": 29,
+          "name": "bar-pendants"
+        },
+        {
+          "n": 20,
+          "name": "wine-room"
+        },
+        {
+          "n": 21,
+          "name": "wine-wall"
+        },
+        {
+          "n": 23,
+          "name": "lounge"
+        },
+        {
+          "n": 17,
+          "name": "family-room"
+        },
+        {
+          "n": 4,
+          "name": "bath"
+        },
+        {
+          "n": 8,
+          "name": "bath-detail"
+        }
+      ]
+    }
+  ]
+}

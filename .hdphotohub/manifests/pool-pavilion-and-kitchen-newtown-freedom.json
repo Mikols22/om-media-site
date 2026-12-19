@@ -1,0 +1,61 @@
+{
+  "slug": "pool-pavilion-and-kitchen-newtown-freedom",
+  "b2Prefix": "Galleries/projects/pool-pavilion-and-kitchen-newtown-freedom",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-06-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1550244
+      },
+      "select": [
+        {
+          "n": 16,
+          "name": "aerial"
+        },
+        {
+          "n": 19,
+          "name": "pool-aerial"
+        },
+        {
+          "n": 1,
+          "name": "pavilion"
+        },
+        {
+          "n": 3,
+          "name": "outdoor-kitchen"
+        },
+        {
+          "n": 31,
+          "name": "pool"
+        },
+        {
+          "n": 44,
+          "name": "waterfall"
+        },
+        {
+          "n": 46,
+          "name": "fireplace"
+        },
+        {
+          "n": 7,
+          "name": "kitchen"
+        },
+        {
+          "n": 54,
+          "name": "hood"
+        },
+        {
+          "n": 56,
+          "name": "cabinet-detail"
+        },
+        {
+          "n": 63,
+          "name": "laundry"
+        }
+      ]
+    }
+  ]
+}

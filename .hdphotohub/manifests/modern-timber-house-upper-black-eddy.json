@@ -1,0 +1,61 @@
+{
+  "slug": "modern-timber-house-upper-black-eddy",
+  "b2Prefix": "Galleries/projects/modern-timber-house-upper-black-eddy",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-06-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1532980
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 2,
+          "name": "dusk-side"
+        },
+        {
+          "n": 4,
+          "name": "aerial"
+        },
+        {
+          "n": 3,
+          "name": "river"
+        },
+        {
+          "n": 6,
+          "name": "blue-hour"
+        },
+        {
+          "n": 11,
+          "name": "entrance"
+        },
+        {
+          "n": 14,
+          "name": "living-room"
+        },
+        {
+          "n": 16,
+          "name": "kitchen"
+        },
+        {
+          "n": 19,
+          "name": "stair"
+        },
+        {
+          "n": 24,
+          "name": "reading-room"
+        },
+        {
+          "n": 27,
+          "name": "bath"
+        }
+      ]
+    }
+  ]
+}

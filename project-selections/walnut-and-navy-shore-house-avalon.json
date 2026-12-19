@@ -1,0 +1,99 @@
+{
+  "slug": "walnut-and-navy-shore-house-avalon",
+  "title": "Walnut & Navy — A Shore House in Avalon",
+  "type": "Commercial",
+  "locality": "Avalon, NJ",
+  "client": [
+    {
+      "name": "Allison Morgan",
+      "role": "Interior Designer",
+      "company": "Outside Interiors"
+    },
+    {
+      "name": "Winfield Developers",
+      "role": "Builder"
+    }
+  ],
+  "industries": [
+    "interior-design",
+    "commercial"
+  ],
+  "services": [
+    "Interior photography",
+    "Architectural photography",
+    "Detail photography"
+  ],
+  "description": "A new shore house in Avalon built by Winfield Developers with interiors by Outside Interiors — dark walnut, navy, brass and a lot of pattern.",
+  "intro": [
+    "Most shore houses go pale; this one goes dark. Walnut built-ins line the dining room and the bar, the kitchen hood is clad in wood, and the living room's media wall is painted navy. The set is exposed to keep the depth in the wood without losing the bright windows behind it.",
+    "The brass is the thread through the house — a sunburst ceiling light, the bar fittings, campaign pulls on the vanity — and the designer's pattern work, from the striped rugs to the leaf-print powder room, gets close frames of its own."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2261135
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house from the street, brick chimney and arched front door"
+        },
+        {
+          "n": 7,
+          "name": "living-room",
+          "alt": "Living room in front of a navy media wall"
+        },
+        {
+          "n": 14,
+          "name": "dining",
+          "alt": "Dining room against walnut built-ins"
+        },
+        {
+          "n": 18,
+          "name": "bar",
+          "alt": "Glasses and bottles on the bar against veined marble"
+        },
+        {
+          "n": 26,
+          "name": "kitchen",
+          "alt": "Kitchen with a walnut hood and navy island"
+        },
+        {
+          "n": 28,
+          "name": "kitchen-island",
+          "alt": "The island and stools under glass pendants"
+        },
+        {
+          "n": 23,
+          "name": "sunburst-light",
+          "alt": "A brass sunburst ceiling light"
+        },
+        {
+          "n": 39,
+          "name": "vanity",
+          "alt": "A sculpted sink over a walnut vanity with brass pulls"
+        },
+        {
+          "n": 44,
+          "name": "bedroom",
+          "alt": "A bedroom in navy stripes under a sailing painting"
+        },
+        {
+          "n": 57,
+          "name": "guest-bedroom",
+          "alt": "A guest bedroom in pale blue"
+        },
+        {
+          "n": 52,
+          "name": "powder-room",
+          "alt": "A powder room in navy leaf paper"
+        }
+      ]
+    }
+  ]
+}

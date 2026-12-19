@@ -1,0 +1,85 @@
+{
+  "slug": "memorabilia-room-newtown-village",
+  "title": "A Memorabilia Room — Newtown",
+  "type": "Commercial",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Village Handcrafted Cabinetry",
+    "role": "Cabinetmaker"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "Custom cabinetry by Village Handcrafted for a private sports collection in Newtown — a long gallery of lit cases, a screening bar and a ballfield mural room.",
+  "intro": [
+    "This is a cabinetmaker's showpiece: a basement given over to a collection, with lit glass cases down both sides of a corridor, a screening bar in dark stained wood and red fabric, and a final room painted as a cornfield ballpark.",
+    "The collection is the client's, so the frames are built around the joinery rather than the objects — the crown mouldings, the brass hardware, the way the cases are lit — with the room shot wide enough to show how much cabinetry it took."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-04-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2058512
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "gallery",
+          "alt": "The gallery corridor lined with lit cases"
+        },
+        {
+          "n": 20,
+          "name": "cases",
+          "alt": "Glass display cases in dark stained wood"
+        },
+        {
+          "n": 21,
+          "name": "case-wall",
+          "alt": "A wall of display cabinetry"
+        },
+        {
+          "n": 9,
+          "name": "screening-bar",
+          "alt": "The screening bar in dark wood and red fabric"
+        },
+        {
+          "n": 13,
+          "name": "moulding",
+          "alt": "Carved mouldings in the screening room"
+        },
+        {
+          "n": 14,
+          "name": "moulding-detail",
+          "alt": "Crown and panel mouldings in stained wood"
+        },
+        {
+          "n": 4,
+          "name": "case-detail",
+          "alt": "Brass hardware on a display case"
+        },
+        {
+          "n": 27,
+          "name": "mural-room",
+          "alt": "The ballfield mural room and glove chair"
+        },
+        {
+          "n": 28,
+          "name": "mural-room-wide",
+          "alt": "The mural room from the doorway"
+        },
+        {
+          "n": 33,
+          "name": "mural",
+          "alt": "The painted ballfield mural"
+        }
+      ]
+    }
+  ]
+}

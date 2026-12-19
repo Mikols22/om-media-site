@@ -1,0 +1,57 @@
+{
+  "slug": "memorabilia-room-newtown-village",
+  "b2Prefix": "Galleries/projects/memorabilia-room-newtown-village",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-04-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2058512
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "gallery"
+        },
+        {
+          "n": 20,
+          "name": "cases"
+        },
+        {
+          "n": 21,
+          "name": "case-wall"
+        },
+        {
+          "n": 9,
+          "name": "screening-bar"
+        },
+        {
+          "n": 13,
+          "name": "moulding"
+        },
+        {
+          "n": 14,
+          "name": "moulding-detail"
+        },
+        {
+          "n": 4,
+          "name": "case-detail"
+        },
+        {
+          "n": 27,
+          "name": "mural-room"
+        },
+        {
+          "n": 28,
+          "name": "mural-room-wide"
+        },
+        {
+          "n": 33,
+          "name": "mural"
+        }
+      ]
+    }
+  ]
+}

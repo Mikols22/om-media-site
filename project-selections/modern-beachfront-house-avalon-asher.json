@@ -1,0 +1,93 @@
+{
+  "slug": "modern-beachfront-house-avalon-asher",
+  "title": "A Modern Beachfront House — Avalon",
+  "type": "Commercial",
+  "locality": "Avalon, NJ",
+  "client": {
+    "name": "Susan Asher",
+    "role": "Architect",
+    "company": "Asher + Slaunwhite Architects"
+  },
+  "industries": [
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Twilight photography",
+    "Aerial photography",
+    "Interior photography"
+  ],
+  "description": "A modern beachfront house in Avalon by Asher + Slaunwhite — stacked terraces, a floating stair, and the ocean from every level.",
+  "intro": [
+    "The house is a stack of white volumes stepping back from the beach, each with its own terrace, and it is best understood from two places: the street at twilight with every floor lit, and the air, where the terraces and the roof deck read as one composition against the dunes.",
+    "Inside, the architect's move is the stair — open treads and black steel climbing past a wall of painted topographic lines — so it is photographed from the bottom, the top and straight through the treads. The upper floors are shot toward the water, because the view is what the plan was drawn for."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2114522
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "twilight",
+          "alt": "The house at twilight from the street"
+        },
+        {
+          "n": 5,
+          "name": "twilight-side",
+          "alt": "The house and its terraces at dusk"
+        },
+        {
+          "n": 9,
+          "name": "aerial",
+          "alt": "The terraces and roof deck from the air"
+        },
+        {
+          "n": 13,
+          "name": "beach",
+          "alt": "The beach and ocean in front of the house"
+        },
+        {
+          "n": 30,
+          "name": "stair",
+          "alt": "The open stair over the painted wall"
+        },
+        {
+          "n": 32,
+          "name": "living-and-stair",
+          "alt": "The living room beside the floating stair"
+        },
+        {
+          "n": 39,
+          "name": "kitchen",
+          "alt": "The kitchen with red pendants and a blue island"
+        },
+        {
+          "n": 23,
+          "name": "family-room",
+          "alt": "A family room in teal velvet"
+        },
+        {
+          "n": 58,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 62,
+          "name": "terrace",
+          "alt": "A terrace over the dunes"
+        },
+        {
+          "n": 82,
+          "name": "top-floor",
+          "alt": "The top-floor room open on three sides to the view"
+        }
+      ]
+    }
+  ]
+}

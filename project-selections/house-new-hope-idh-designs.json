@@ -1,0 +1,90 @@
+{
+  "slug": "house-new-hope-idh-designs",
+  "title": "A House in New Hope — IDH Designs",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Donna Hoffman",
+    "role": "Interior Designer",
+    "company": "IDH Designs"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography"
+  ],
+  "description": "Interiors by IDH Designs in a large New Hope house — a black marble entry, a screening room, an indoor pool and a games room.",
+  "intro": [
+    "The house is large and each room was designed with its own character, so the set is a tour: a black marble entry with a curving stair, a cinema with green swivel seats, a bar, an office in blue, and an indoor pool under a timber roof.",
+    "The designer used dark stone and saturated colour against white, which is the hardest thing to photograph cleanly, so the rooms are lit to keep the blacks rich and the blues true. The games room at the end, with its arcade cabinets and gallery-print art, is the fun part."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-02-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1335578
+      },
+      "images": [
+        {
+          "n": 7,
+          "name": "entry",
+          "alt": "The black marble entry and curving stair"
+        },
+        {
+          "n": 8,
+          "name": "entry-lounge",
+          "alt": "A lounge off the entry in black and ochre"
+        },
+        {
+          "n": 2,
+          "name": "cinema",
+          "alt": "The screening room with green swivel chairs"
+        },
+        {
+          "n": 3,
+          "name": "bar",
+          "alt": "The bar and its stools"
+        },
+        {
+          "n": 18,
+          "name": "living-room",
+          "alt": "Living room open to the dining room"
+        },
+        {
+          "n": 16,
+          "name": "office",
+          "alt": "An office in blue built-ins"
+        },
+        {
+          "n": 17,
+          "name": "study",
+          "alt": "A study with a wall of windows"
+        },
+        {
+          "n": 15,
+          "name": "bedroom",
+          "alt": "A bedroom in navy and white"
+        },
+        {
+          "n": 14,
+          "name": "bath",
+          "alt": "A copper soaking tub under a window"
+        },
+        {
+          "n": 27,
+          "name": "indoor-pool",
+          "alt": "The indoor pool under a timber roof"
+        },
+        {
+          "n": 30,
+          "name": "games-room",
+          "alt": "The games room with arcade cabinets"
+        }
+      ]
+    }
+  ]
+}

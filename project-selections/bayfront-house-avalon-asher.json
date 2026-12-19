@@ -1,0 +1,91 @@
+{
+  "slug": "bayfront-house-avalon-asher",
+  "title": "A Bayfront House — Avalon",
+  "type": "Commercial",
+  "locality": "Avalon, NJ",
+  "client": {
+    "name": "Susan Asher",
+    "role": "Architect",
+    "company": "Asher + Slaunwhite Architects"
+  },
+  "industries": [
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A bayfront house in Avalon by Asher + Slaunwhite — cedar and shingle, deep porches over the docks, and a stair wrapped in cable rail.",
+  "intro": [
+    "On the bay side of the island the view is boats and marsh rather than surf, and this house is built around its docks: porches on every level, a pool deck at the water, a covered swing facing the marina. The exteriors are shot from the street and from the water so both faces of the house are clear.",
+    "Inside, the architect's detailing is warm and plain — white shiplap, oak trim and treads, a cable rail that keeps the stairwell open — and the rooms are photographed toward the windows so the bay is always in frame."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-09-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1708279
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house from the street under a clear sky"
+        },
+        {
+          "n": 4,
+          "name": "pool-terrace",
+          "alt": "The pool terrace and house from the bay side"
+        },
+        {
+          "n": 6,
+          "name": "docks",
+          "alt": "The house and its docks from the water"
+        },
+        {
+          "n": 12,
+          "name": "side",
+          "alt": "The house and its landscaped side yard"
+        },
+        {
+          "n": 14,
+          "name": "front-door",
+          "alt": "The glass front door in a cedar-lined entry"
+        },
+        {
+          "n": 18,
+          "name": "mudroom",
+          "alt": "A mudroom bench under a citrus-print wall"
+        },
+        {
+          "n": 23,
+          "name": "stair",
+          "alt": "The stair and its cable rail"
+        },
+        {
+          "n": 24,
+          "name": "dining",
+          "alt": "Dining room by a wall of windows"
+        },
+        {
+          "n": 26,
+          "name": "living-room",
+          "alt": "Living room facing the bay"
+        },
+        {
+          "n": 30,
+          "name": "porch-swing",
+          "alt": "A porch swing over the marina"
+        },
+        {
+          "n": 33,
+          "name": "pool-deck",
+          "alt": "The pool deck beside the boats"
+        }
+      ]
+    }
+  ]
+}

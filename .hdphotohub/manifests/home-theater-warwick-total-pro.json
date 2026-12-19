@@ -1,0 +1,57 @@
+{
+  "slug": "home-theater-warwick-total-pro",
+  "b2Prefix": "Galleries/projects/home-theater-warwick-total-pro",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-11-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1200930
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "framing"
+        },
+        {
+          "n": 14,
+          "name": "ceiling-framing"
+        },
+        {
+          "n": 22,
+          "name": "framed"
+        },
+        {
+          "n": 46,
+          "name": "tile-cutting"
+        },
+        {
+          "n": 77,
+          "name": "tile-setting"
+        },
+        {
+          "n": 56,
+          "name": "tile-floor"
+        },
+        {
+          "n": 106,
+          "name": "theater"
+        },
+        {
+          "n": 141,
+          "name": "theater-screen"
+        },
+        {
+          "n": 128,
+          "name": "sconces"
+        },
+        {
+          "n": 138,
+          "name": "snack-bar"
+        }
+      ]
+    }
+  ]
+}

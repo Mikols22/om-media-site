@@ -1,0 +1,93 @@
+{
+  "slug": "modern-timber-house-upper-black-eddy",
+  "title": "A Modern Timber House — Upper Black Eddy",
+  "type": "Commercial",
+  "locality": "Upper Black Eddy, PA",
+  "client": {
+    "name": "John Wolstenholme",
+    "role": "Architect",
+    "company": "Wolstenholme Associates"
+  },
+  "industries": [
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Twilight photography",
+    "Aerial photography",
+    "Interior photography"
+  ],
+  "description": "A modern house in weathered timber above the Delaware in Upper Black Eddy, designed by Wolstenholme Associates.",
+  "intro": [
+    "Clad in grey timber with windows cut in at odd sizes, this house is meant to look like it belongs to the woods, and it does — which makes it hard to see. It is shot at dusk with the inside lit, when the windows turn into the pattern the architect drew, and from the air to show it perched over the river.",
+    "Inside it is white, calm and full of trees: a double-height living room behind a wall of glass, a dark stone kitchen, a stair in oak. The interiors are taken toward the windows, because every room was designed around what it looks at."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-06-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1532980
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The timber house at dusk, windows lit"
+        },
+        {
+          "n": 2,
+          "name": "dusk-side",
+          "alt": "The house and terrace at dusk"
+        },
+        {
+          "n": 4,
+          "name": "aerial",
+          "alt": "The house in the trees from the air"
+        },
+        {
+          "n": 3,
+          "name": "river",
+          "alt": "The river at dusk below the house"
+        },
+        {
+          "n": 6,
+          "name": "blue-hour",
+          "alt": "The house under a blue sky after sunset"
+        },
+        {
+          "n": 11,
+          "name": "entrance",
+          "alt": "The lit entrance step in the timber cladding"
+        },
+        {
+          "n": 14,
+          "name": "living-room",
+          "alt": "The double-height living room and its glass wall"
+        },
+        {
+          "n": 16,
+          "name": "kitchen",
+          "alt": "A dark stone kitchen beneath clerestory windows"
+        },
+        {
+          "n": 19,
+          "name": "stair",
+          "alt": "The oak stair and dining table"
+        },
+        {
+          "n": 24,
+          "name": "reading-room",
+          "alt": "A reading room with a picture window onto the woods"
+        },
+        {
+          "n": 27,
+          "name": "bath",
+          "alt": "A double vanity in dark tile"
+        }
+      ]
+    }
+  ]
+}

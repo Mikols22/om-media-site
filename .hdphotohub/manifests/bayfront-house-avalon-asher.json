@@ -1,0 +1,61 @@
+{
+  "slug": "bayfront-house-avalon-asher",
+  "b2Prefix": "Galleries/projects/bayfront-house-avalon-asher",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-09-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1708279
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "pool-terrace"
+        },
+        {
+          "n": 6,
+          "name": "docks"
+        },
+        {
+          "n": 12,
+          "name": "side"
+        },
+        {
+          "n": 14,
+          "name": "front-door"
+        },
+        {
+          "n": 18,
+          "name": "mudroom"
+        },
+        {
+          "n": 23,
+          "name": "stair"
+        },
+        {
+          "n": 24,
+          "name": "dining"
+        },
+        {
+          "n": 26,
+          "name": "living-room"
+        },
+        {
+          "n": 30,
+          "name": "porch-swing"
+        },
+        {
+          "n": 33,
+          "name": "pool-deck"
+        }
+      ]
+    }
+  ]
+}

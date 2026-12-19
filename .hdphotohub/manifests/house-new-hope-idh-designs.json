@@ -1,0 +1,61 @@
+{
+  "slug": "house-new-hope-idh-designs",
+  "b2Prefix": "Galleries/projects/house-new-hope-idh-designs",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-02-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1335578
+      },
+      "select": [
+        {
+          "n": 7,
+          "name": "entry"
+        },
+        {
+          "n": 8,
+          "name": "entry-lounge"
+        },
+        {
+          "n": 2,
+          "name": "cinema"
+        },
+        {
+          "n": 3,
+          "name": "bar"
+        },
+        {
+          "n": 18,
+          "name": "living-room"
+        },
+        {
+          "n": 16,
+          "name": "office"
+        },
+        {
+          "n": 17,
+          "name": "study"
+        },
+        {
+          "n": 15,
+          "name": "bedroom"
+        },
+        {
+          "n": 14,
+          "name": "bath"
+        },
+        {
+          "n": 27,
+          "name": "indoor-pool"
+        },
+        {
+          "n": 30,
+          "name": "games-room"
+        }
+      ]
+    }
+  ]
+}
