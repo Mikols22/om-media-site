@@ -1,0 +1,57 @@
+{
+  "slug": "apartment-community-cherry-hill",
+  "b2Prefix": "Galleries/projects/apartment-community-cherry-hill",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-05-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 270862
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "entrance"
+        },
+        {
+          "n": 4,
+          "name": "aerial"
+        },
+        {
+          "n": 7,
+          "name": "pond"
+        },
+        {
+          "n": 3,
+          "name": "building"
+        },
+        {
+          "n": 57,
+          "name": "indoor-pool"
+        },
+        {
+          "n": 60,
+          "name": "lounge"
+        },
+        {
+          "n": 61,
+          "name": "billiards"
+        },
+        {
+          "n": 56,
+          "name": "fitness"
+        },
+        {
+          "n": 65,
+          "name": "screening-room"
+        },
+        {
+          "n": 35,
+          "name": "apartment"
+        }
+      ]
+    }
+  ]
+}

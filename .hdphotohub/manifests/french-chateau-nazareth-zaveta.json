@@ -1,0 +1,61 @@
+{
+  "slug": "french-chateau-nazareth-zaveta",
+  "b2Prefix": "Galleries/projects/french-chateau-nazareth-zaveta",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-11-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 425821
+      },
+      "select": [
+        {
+          "n": 114,
+          "name": "estate-aerial"
+        },
+        {
+          "n": 126,
+          "name": "approach"
+        },
+        {
+          "n": 1,
+          "name": "pool-aerial"
+        },
+        {
+          "n": 145,
+          "name": "lagoon-pool"
+        },
+        {
+          "n": 139,
+          "name": "turret"
+        },
+        {
+          "n": 16,
+          "name": "spiral-stair"
+        },
+        {
+          "n": 30,
+          "name": "stair-from-above"
+        },
+        {
+          "n": 25,
+          "name": "marble-fireplace"
+        },
+        {
+          "n": 36,
+          "name": "kitchen"
+        },
+        {
+          "n": 45,
+          "name": "dressing-room"
+        },
+        {
+          "n": 9,
+          "name": "construction"
+        }
+      ]
+    }
+  ]
+}

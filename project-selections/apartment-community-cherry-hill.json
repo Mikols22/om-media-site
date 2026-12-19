@@ -1,0 +1,87 @@
+{
+  "slug": "apartment-community-cherry-hill",
+  "title": "An Apartment Community — Cherry Hill",
+  "type": "Commercial",
+  "locality": "Cherry Hill, NJ",
+  "client": {
+    "name": "Dante Cassano",
+    "role": "Developer",
+    "company": "Ryan Homes"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Aerial photography",
+    "Amenity photography"
+  ],
+  "description": "A rental community in Cherry Hill — the buildings and grounds from the air, and the clubhouse with its indoor pool, lounge and games room.",
+  "intro": [
+    "The amenities are what set this community apart, so the clubhouse gets most of the set: an indoor pool and spa, a library lounge with a chandelier, a billiards room, a fitness centre and a screening room. The aerials show the buildings around their pond and the green space between them.",
+    "The apartments themselves are shown plainly — a kitchen and a living room — enough to show the finish level without making the page a floor-plan catalogue."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-05-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 270862
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "entrance",
+          "alt": "The community entrance and clubhouse"
+        },
+        {
+          "n": 4,
+          "name": "aerial",
+          "alt": "The community from the air"
+        },
+        {
+          "n": 7,
+          "name": "pond",
+          "alt": "The buildings around the pond"
+        },
+        {
+          "n": 3,
+          "name": "building",
+          "alt": "A residential building"
+        },
+        {
+          "n": 57,
+          "name": "indoor-pool",
+          "alt": "The indoor pool and spa"
+        },
+        {
+          "n": 60,
+          "name": "lounge",
+          "alt": "The library lounge"
+        },
+        {
+          "n": 61,
+          "name": "billiards",
+          "alt": "The billiards room"
+        },
+        {
+          "n": 56,
+          "name": "fitness",
+          "alt": "The fitness centre"
+        },
+        {
+          "n": 65,
+          "name": "screening-room",
+          "alt": "The screening room"
+        },
+        {
+          "n": 35,
+          "name": "apartment",
+          "alt": "An apartment kitchen and living room"
+        }
+      ]
+    }
+  ]
+}

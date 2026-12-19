@@ -1,0 +1,86 @@
+{
+  "slug": "pools-and-patios-river-valley",
+  "title": "Pools & Patios — River Valley",
+  "type": "Commercial",
+  "locality": "Wrightsville, PA",
+  "client": {
+    "name": "Chris Chwal",
+    "role": "Builder",
+    "company": "River Valley"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Aerial photography",
+    "Exterior photography"
+  ],
+  "description": "Pools, patios and landscapes built by River Valley — a set of backyard projects photographed from the ground and the air.",
+  "intro": [
+    "Pool work is best explained from above: the shape of the pool, how the patio wraps it, where the planting and boulders sit, and how it all relates to the house. Each project here gets an aerial for the plan and a ground frame for how it feels to stand in it.",
+    "Shot on clear summer days with the water at its bluest, and with the furniture out, because a buyer is picturing themselves using it."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-10-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 405203
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "pool-aerial",
+          "alt": "A pool and house from the air"
+        },
+        {
+          "n": 4,
+          "name": "pool",
+          "alt": "A rectangular pool and its umbrella"
+        },
+        {
+          "n": 11,
+          "name": "pool-length",
+          "alt": "Down the length of the pool"
+        },
+        {
+          "n": 13,
+          "name": "deck",
+          "alt": "A covered deck over the pool"
+        },
+        {
+          "n": 26,
+          "name": "freeform-aerial",
+          "alt": "A freeform pool from directly above"
+        },
+        {
+          "n": 29,
+          "name": "stone-steps",
+          "alt": "Stone steps down to the pool"
+        },
+        {
+          "n": 31,
+          "name": "freeform-pool",
+          "alt": "The freeform pool and the house"
+        },
+        {
+          "n": 33,
+          "name": "patio",
+          "alt": "A patio and boulder walls"
+        },
+        {
+          "n": 42,
+          "name": "pool-overhead",
+          "alt": "A pool and patio from above"
+        },
+        {
+          "n": 43,
+          "name": "pavilion",
+          "alt": "An outdoor kitchen under a pavilion"
+        }
+      ]
+    }
+  ]
+}

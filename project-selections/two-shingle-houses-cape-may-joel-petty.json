@@ -1,0 +1,86 @@
+{
+  "slug": "two-shingle-houses-cape-may-joel-petty",
+  "title": "Two Shingle Houses — Cape May",
+  "type": "Commercial",
+  "locality": "Cape May, NJ",
+  "client": {
+    "name": "Joel Petty",
+    "role": "Architect",
+    "company": "Joel Petty Architect"
+  },
+  "industries": [
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "Two Cape May houses by Joel Petty Architect — a cedar-shingled gambrel on the beach block, and a white farmhouse renovation.",
+  "intro": [
+    "The first house is classic Cape May shingle style, a big gambrel in weathered cedar with a carriage house behind and a screened porch facing the ocean; the second is a white farmhouse given a new kitchen and an open stair.",
+    "Both are shot square on from the street, because their façades are the point, and inside the frames favour what the architect changed: the screened porch, the timber-lined kitchen, and a stair photographed up its well."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-04-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 256125
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "shingle-house",
+          "alt": "The cedar-shingled house from the street"
+        },
+        {
+          "n": 6,
+          "name": "shingle-corner",
+          "alt": "The house from the corner"
+        },
+        {
+          "n": 24,
+          "name": "carriage-house",
+          "alt": "The carriage house and its hammock"
+        },
+        {
+          "n": 31,
+          "name": "porch",
+          "alt": "The screened porch"
+        },
+        {
+          "n": 8,
+          "name": "family-room",
+          "alt": "The family room in navy"
+        },
+        {
+          "n": 26,
+          "name": "kitchen",
+          "alt": "The kitchen in wood and white"
+        },
+        {
+          "n": 52,
+          "name": "farmhouse",
+          "alt": "The white farmhouse"
+        },
+        {
+          "n": 39,
+          "name": "farmhouse-dining",
+          "alt": "The farmhouse dining room"
+        },
+        {
+          "n": 40,
+          "name": "farmhouse-kitchen",
+          "alt": "The farmhouse kitchen"
+        },
+        {
+          "n": 47,
+          "name": "stair",
+          "alt": "Looking up the stair"
+        }
+      ]
+    }
+  ]
+}

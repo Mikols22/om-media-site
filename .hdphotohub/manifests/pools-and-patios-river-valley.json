@@ -1,0 +1,57 @@
+{
+  "slug": "pools-and-patios-river-valley",
+  "b2Prefix": "Galleries/projects/pools-and-patios-river-valley",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-10-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 405203
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "pool-aerial"
+        },
+        {
+          "n": 4,
+          "name": "pool"
+        },
+        {
+          "n": 11,
+          "name": "pool-length"
+        },
+        {
+          "n": 13,
+          "name": "deck"
+        },
+        {
+          "n": 26,
+          "name": "freeform-aerial"
+        },
+        {
+          "n": 29,
+          "name": "stone-steps"
+        },
+        {
+          "n": 31,
+          "name": "freeform-pool"
+        },
+        {
+          "n": 33,
+          "name": "patio"
+        },
+        {
+          "n": 42,
+          "name": "pool-overhead"
+        },
+        {
+          "n": 43,
+          "name": "pavilion"
+        }
+      ]
+    }
+  ]
+}

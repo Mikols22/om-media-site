@@ -1,0 +1,81 @@
+{
+  "slug": "modern-farmhouse-newtown-kate-lee",
+  "title": "A Modern Farmhouse — Newtown (Kate Lee)",
+  "type": "Commercial",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Kate Lee",
+    "role": "Interior Designer",
+    "company": "Kate Lee Designs"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Styling photography"
+  ],
+  "description": "Interiors by Kate Lee Designs in a new modern farmhouse in Newtown — white oak, black steel doors and soft grey.",
+  "intro": [
+    "The house is a white board-and-batten farmhouse with black windows, and the designer carried that contrast inside: black steel glazed doors to the sitting room, a black fireplace wall, white oak floors and soft grey upholstery.",
+    "It is a small set, but it covers the house's main rooms and a couple of styled details, shot bright to match the house."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-07-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 303526
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "front",
+          "alt": "The house and its long porch"
+        },
+        {
+          "n": 3,
+          "name": "entry",
+          "alt": "The entry and black stair rail"
+        },
+        {
+          "n": 6,
+          "name": "steel-doors",
+          "alt": "Black steel doors to the sitting room"
+        },
+        {
+          "n": 9,
+          "name": "sitting-room",
+          "alt": "The sitting room in white"
+        },
+        {
+          "n": 14,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 16,
+          "name": "styled-board",
+          "alt": "A board with apples on the marble"
+        },
+        {
+          "n": 20,
+          "name": "family-room",
+          "alt": "The family room and black fireplace wall"
+        },
+        {
+          "n": 22,
+          "name": "dining",
+          "alt": "The dining table and chandelier"
+        },
+        {
+          "n": 8,
+          "name": "styled-table",
+          "alt": "A styled tray with hydrangeas"
+        }
+      ]
+    }
+  ]
+}

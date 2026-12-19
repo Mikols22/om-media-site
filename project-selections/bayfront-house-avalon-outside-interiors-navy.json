@@ -1,0 +1,87 @@
+{
+  "slug": "bayfront-house-avalon-outside-interiors-navy",
+  "title": "A Bayfront House in Navy — Avalon",
+  "type": "Commercial",
+  "locality": "Avalon, NJ",
+  "client": {
+    "name": "Allison Morgan",
+    "role": "Interior Designer",
+    "company": "Outside Interiors"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Brand photography",
+    "Lifestyle photography"
+  ],
+  "description": "Interiors by Outside Interiors in a bayfront house in Avalon — navy and white, cane bistro chairs, and the design team at work on the deck.",
+  "intro": [
+    "The house opens onto the bay, and the scheme is crisp navy and white — a navy kitchen with cane bistro stools, blue velvet in the family room, a stair photographed straight down its square well. The opening frame is the pool deck at sunset with the bay going pink, which is the house's best moment.",
+    "Part of the day was shot for the firm itself, with the designers styling a table, opening wine on the deck and together on the sofa, so the studio has portraits in its own work."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-10-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 353488
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "sunset",
+          "alt": "The pool deck at sunset over the bay"
+        },
+        {
+          "n": 31,
+          "name": "front",
+          "alt": "The house from the street"
+        },
+        {
+          "n": 56,
+          "name": "kitchen",
+          "alt": "The navy kitchen and its cane stools"
+        },
+        {
+          "n": 27,
+          "name": "dining",
+          "alt": "The dining table facing the water"
+        },
+        {
+          "n": 52,
+          "name": "family-room",
+          "alt": "The family room in blue"
+        },
+        {
+          "n": 51,
+          "name": "stair",
+          "alt": "The stair from above"
+        },
+        {
+          "n": 62,
+          "name": "deck",
+          "alt": "The covered deck over the bay"
+        },
+        {
+          "n": 2,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 11,
+          "name": "bath",
+          "alt": "A freestanding tub"
+        },
+        {
+          "n": 77,
+          "name": "team",
+          "alt": "The design team in the living room"
+        }
+      ]
+    }
+  ]
+}

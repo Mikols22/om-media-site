@@ -1,0 +1,57 @@
+{
+  "slug": "barn-house-newtown-joel-petty",
+  "b2Prefix": "Galleries/projects/barn-house-newtown-joel-petty",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-04-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 256117
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "drive"
+        },
+        {
+          "n": 7,
+          "name": "barn"
+        },
+        {
+          "n": 9,
+          "name": "porch"
+        },
+        {
+          "n": 12,
+          "name": "entry-hall"
+        },
+        {
+          "n": 17,
+          "name": "great-room"
+        },
+        {
+          "n": 16,
+          "name": "fireplace"
+        },
+        {
+          "n": 22,
+          "name": "kitchen"
+        },
+        {
+          "n": 15,
+          "name": "spiral-stair"
+        },
+        {
+          "n": 33,
+          "name": "stair-from-above"
+        },
+        {
+          "n": 36,
+          "name": "bath"
+        }
+      ]
+    }
+  ]
+}

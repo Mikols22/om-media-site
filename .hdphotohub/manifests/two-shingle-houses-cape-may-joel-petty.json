@@ -1,0 +1,57 @@
+{
+  "slug": "two-shingle-houses-cape-may-joel-petty",
+  "b2Prefix": "Galleries/projects/two-shingle-houses-cape-may-joel-petty",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-04-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 256125
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "shingle-house"
+        },
+        {
+          "n": 6,
+          "name": "shingle-corner"
+        },
+        {
+          "n": 24,
+          "name": "carriage-house"
+        },
+        {
+          "n": 31,
+          "name": "porch"
+        },
+        {
+          "n": 8,
+          "name": "family-room"
+        },
+        {
+          "n": 26,
+          "name": "kitchen"
+        },
+        {
+          "n": 52,
+          "name": "farmhouse"
+        },
+        {
+          "n": 39,
+          "name": "farmhouse-dining"
+        },
+        {
+          "n": 40,
+          "name": "farmhouse-kitchen"
+        },
+        {
+          "n": 47,
+          "name": "stair"
+        }
+      ]
+    }
+  ]
+}

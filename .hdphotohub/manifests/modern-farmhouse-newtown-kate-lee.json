@@ -1,0 +1,53 @@
+{
+  "slug": "modern-farmhouse-newtown-kate-lee",
+  "b2Prefix": "Galleries/projects/modern-farmhouse-newtown-kate-lee",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-07-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 303526
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "front"
+        },
+        {
+          "n": 3,
+          "name": "entry"
+        },
+        {
+          "n": 6,
+          "name": "steel-doors"
+        },
+        {
+          "n": 9,
+          "name": "sitting-room"
+        },
+        {
+          "n": 14,
+          "name": "kitchen"
+        },
+        {
+          "n": 16,
+          "name": "styled-board"
+        },
+        {
+          "n": 20,
+          "name": "family-room"
+        },
+        {
+          "n": 22,
+          "name": "dining"
+        },
+        {
+          "n": 8,
+          "name": "styled-table"
+        }
+      ]
+    }
+  ]
+}

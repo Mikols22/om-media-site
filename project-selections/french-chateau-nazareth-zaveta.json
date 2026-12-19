@@ -1,0 +1,93 @@
+{
+  "slug": "french-chateau-nazareth-zaveta",
+  "title": "A French Château — Nazareth",
+  "type": "Commercial",
+  "locality": "Nazareth, PA",
+  "client": {
+    "name": "Travis Hutchison",
+    "role": "Builder",
+    "company": "Zaveta Custom Homes"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Aerial photography",
+    "Interior photography",
+    "Construction progress photography"
+  ],
+  "description": "A Zaveta Custom Homes estate in Nazareth — a stone château with turrets, a lagoon pool among boulders, and modern interiors in grey and black steel.",
+  "intro": [
+    "Few houses get built at this scale, so the set covers the whole arc: the stone shell rising on bare farmland, the lagoon pool being shaped among artificial boulders, and finally the finished estate from the air with its allées and formal gardens laid out in front.",
+    "Inside, the style turns modern — a spiral stair in black steel that is photographed straight down its well, a marble fireplace wall, grey kitchens with steel shelving. Those are the frames that show the builder's finish carpentry rather than the size of the house."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-11-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 425821
+      },
+      "images": [
+        {
+          "n": 114,
+          "name": "estate-aerial",
+          "alt": "The estate and its gardens from the air"
+        },
+        {
+          "n": 126,
+          "name": "approach",
+          "alt": "The approach between the formal gardens"
+        },
+        {
+          "n": 1,
+          "name": "pool-aerial",
+          "alt": "The house and the lagoon pool from above"
+        },
+        {
+          "n": 145,
+          "name": "lagoon-pool",
+          "alt": "The lagoon pool among the boulders"
+        },
+        {
+          "n": 139,
+          "name": "turret",
+          "alt": "A stone turret"
+        },
+        {
+          "n": 16,
+          "name": "spiral-stair",
+          "alt": "The black steel spiral stair"
+        },
+        {
+          "n": 30,
+          "name": "stair-from-above",
+          "alt": "Looking down the spiral stair"
+        },
+        {
+          "n": 25,
+          "name": "marble-fireplace",
+          "alt": "A fireplace wall in grey marble"
+        },
+        {
+          "n": 36,
+          "name": "kitchen",
+          "alt": "The kitchen and its island"
+        },
+        {
+          "n": 45,
+          "name": "dressing-room",
+          "alt": "A dressing room in walnut"
+        },
+        {
+          "n": 9,
+          "name": "construction",
+          "alt": "The house under construction"
+        }
+      ]
+    }
+  ]
+}

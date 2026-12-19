@@ -1,0 +1,86 @@
+{
+  "slug": "barn-house-newtown-joel-petty",
+  "title": "A Barn House — Newtown",
+  "type": "Commercial",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Joel Petty",
+    "role": "Architect",
+    "company": "Joel Petty Architect"
+  },
+  "industries": [
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A converted barn in Newtown by Joel Petty Architect — red siding and stone outside, old timber frame and a spiral stair within.",
+  "intro": [
+    "The barn keeps its red siding, stone piers and lane of mature trees, and it is shot from the end of the drive so you arrive the way a visitor does. Inside, the original timber frame was left exposed and the rooms built around it.",
+    "The architect's best moves are the stair — a black spiral that winds up through the frame — and the timber-lined great room with its stone fireplace, both photographed wide enough to show the old structure overhead."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-04-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 256117
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "drive",
+          "alt": "The barn at the end of its drive"
+        },
+        {
+          "n": 7,
+          "name": "barn",
+          "alt": "The barn house in red and stone"
+        },
+        {
+          "n": 9,
+          "name": "porch",
+          "alt": "The covered porch"
+        },
+        {
+          "n": 12,
+          "name": "entry-hall",
+          "alt": "The entry hall under old beams"
+        },
+        {
+          "n": 17,
+          "name": "great-room",
+          "alt": "The great room under the timber frame"
+        },
+        {
+          "n": 16,
+          "name": "fireplace",
+          "alt": "The stone fireplace"
+        },
+        {
+          "n": 22,
+          "name": "kitchen",
+          "alt": "The kitchen in sage"
+        },
+        {
+          "n": 15,
+          "name": "spiral-stair",
+          "alt": "The black spiral stair"
+        },
+        {
+          "n": 33,
+          "name": "stair-from-above",
+          "alt": "Looking down the spiral stair"
+        },
+        {
+          "n": 36,
+          "name": "bath",
+          "alt": "A bath with a blue vanity"
+        }
+      ]
+    }
+  ]
+}

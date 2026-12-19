@@ -94,10 +94,12 @@ import { project as p909NewBrunswickAvePhillipsburg } from "@/content/projects/9
 import { project as aFramePipersville } from "@/content/projects/a-frame-pipersville";
 import { project as aHouseFromTeardownToTrimNewHope } from "@/content/projects/a-house-from-teardown-to-trim-new-hope";
 import { project as apartmentCommunityBordentownLarken } from "@/content/projects/apartment-community-bordentown-larken";
+import { project as apartmentCommunityCherryHill } from "@/content/projects/apartment-community-cherry-hill";
 import { project as apartmentCommunityClifton } from "@/content/projects/apartment-community-clifton";
 import { project as apartmentCommunityReadingtonLarken } from "@/content/projects/apartment-community-readington-larken";
 import { project as apartmentRittenhouseSquare } from "@/content/projects/apartment-rittenhouse-square";
 import { project as baciRistoranteDoylestown } from "@/content/projects/baci-ristorante-doylestown";
+import { project as barnHouseNewtownJoelPetty } from "@/content/projects/barn-house-newtown-joel-petty";
 import { project as barnRestorationStockton } from "@/content/projects/barn-restoration-stockton";
 import { project as basementBuildWarrington } from "@/content/projects/basement-build-warrington";
 import { project as basementCinemaBuildWarminster } from "@/content/projects/basement-cinema-build-warminster";
@@ -107,6 +109,7 @@ import { project as bathGymAndSaunaDoylestownZaveta } from "@/content/projects/b
 import { project as bayfrontHouseAvalonAsher } from "@/content/projects/bayfront-house-avalon-asher";
 import { project as bayfrontHouseAvalonEldonOutside } from "@/content/projects/bayfront-house-avalon-eldon-outside";
 import { project as bayfrontHouseAvalonOutsideInteriorsGold } from "@/content/projects/bayfront-house-avalon-outside-interiors-gold";
+import { project as bayfrontHouseAvalonOutsideInteriorsNavy } from "@/content/projects/bayfront-house-avalon-outside-interiors-navy";
 import { project as bayfrontHouseStoneHarborDlMiner } from "@/content/projects/bayfront-house-stone-harbor-dl-miner";
 import { project as bayfrontHouseStoneHarborMclaughlin } from "@/content/projects/bayfront-house-stone-harbor-mclaughlin";
 import { project as bayfrontInteriorsAvalonOutsideInteriors } from "@/content/projects/bayfront-interiors-avalon-outside-interiors";
@@ -132,6 +135,7 @@ import { project as duneHouseAvalon } from "@/content/projects/dune-house-avalon
 import { project as fairmountCountryClub } from "@/content/projects/fairmount-country-club";
 import { project as fallFestivalWarwickFarmBrewing } from "@/content/projects/fall-festival-warwick-farm-brewing";
 import { project as flourtownKitchenTotalPro } from "@/content/projects/flourtown-kitchen-total-pro";
+import { project as frenchChateauNazarethZaveta } from "@/content/projects/french-chateau-nazareth-zaveta";
 import { project as gardenGirlCompanyNewHope } from "@/content/projects/garden-girl-company-new-hope";
 import { project as gemmiDeckAndPorchYardley } from "@/content/projects/gemmi-deck-and-porch-yardley";
 import { project as holidayShowroomSusanTaylor } from "@/content/projects/holiday-showroom-susan-taylor";
@@ -162,6 +166,7 @@ import { project as millworkPrinceton } from "@/content/projects/millwork-prince
 import { project as modernAgrarianHouseAmbler } from "@/content/projects/modern-agrarian-house-ambler";
 import { project as modernBeachfrontHouseAvalonAsher } from "@/content/projects/modern-beachfront-house-avalon-asher";
 import { project as modernDuneHouseCapeMay } from "@/content/projects/modern-dune-house-cape-may";
+import { project as modernFarmhouseNewtownKateLee } from "@/content/projects/modern-farmhouse-newtown-kate-lee";
 import { project as modernFarmhouseOttsville } from "@/content/projects/modern-farmhouse-ottsville";
 import { project as modernFarmhouseStoneHarborOutsideInteriors } from "@/content/projects/modern-farmhouse-stone-harbor-outside-interiors";
 import { project as modernHouseDoylestownArchitecture } from "@/content/projects/modern-house-doylestown-architecture";
@@ -181,6 +186,7 @@ import { project as outdoorRoomsWoodsmithConstruction } from "@/content/projects
 import { project as pavilionAndCottagesPrincetonFord3 } from "@/content/projects/pavilion-and-cottages-princeton-ford-3";
 import { project as pavilionPoolAndHouseNewHopeGemmi } from "@/content/projects/pavilion-pool-and-house-new-hope-gemmi";
 import { project as poolPavilionAndKitchenNewtownFreedom } from "@/content/projects/pool-pavilion-and-kitchen-newtown-freedom";
+import { project as poolsAndPatiosRiverValley } from "@/content/projects/pools-and-patios-river-valley";
 import { project as primaryBathNewHopeGemmi } from "@/content/projects/primary-bath-new-hope-gemmi";
 import { project as princetonCharterClub } from "@/content/projects/princeton-charter-club";
 import { project as radiantHeatInstallBethlehem } from "@/content/projects/radiant-heat-install-bethlehem";
@@ -211,6 +217,7 @@ import { project as theTileStudioDoylestown } from "@/content/projects/the-tile-
 import { project as theWaterworksNewHope } from "@/content/projects/the-waterworks-new-hope";
 import { project as timberPavilionPerkasie } from "@/content/projects/timber-pavilion-perkasie";
 import { project as trailsideVillageEaston } from "@/content/projects/trailside-village-easton";
+import { project as twoShingleHousesCapeMayJoelPetty } from "@/content/projects/two-shingle-houses-cape-may-joel-petty";
 import { project as twylTrolleyNewHope } from "@/content/projects/twyl-trolley-new-hope";
 import { project as villageHandcraftedCabinetryLansdale } from "@/content/projects/village-handcrafted-cabinetry-lansdale";
 import { project as walnutAndNavyShoreHouseAvalon } from "@/content/projects/walnut-and-navy-shore-house-avalon";
@@ -322,10 +329,12 @@ export const projects: Project[] = [
   aFramePipersville,
   aHouseFromTeardownToTrimNewHope,
   apartmentCommunityBordentownLarken,
+  apartmentCommunityCherryHill,
   apartmentCommunityClifton,
   apartmentCommunityReadingtonLarken,
   apartmentRittenhouseSquare,
   baciRistoranteDoylestown,
+  barnHouseNewtownJoelPetty,
   barnRestorationStockton,
   basementBuildWarrington,
   basementCinemaBuildWarminster,
@@ -335,6 +344,7 @@ export const projects: Project[] = [
   bayfrontHouseAvalonAsher,
   bayfrontHouseAvalonEldonOutside,
   bayfrontHouseAvalonOutsideInteriorsGold,
+  bayfrontHouseAvalonOutsideInteriorsNavy,
   bayfrontHouseStoneHarborDlMiner,
   bayfrontHouseStoneHarborMclaughlin,
   bayfrontInteriorsAvalonOutsideInteriors,
@@ -360,6 +370,7 @@ export const projects: Project[] = [
   fairmountCountryClub,
   fallFestivalWarwickFarmBrewing,
   flourtownKitchenTotalPro,
+  frenchChateauNazarethZaveta,
   gardenGirlCompanyNewHope,
   gemmiDeckAndPorchYardley,
   holidayShowroomSusanTaylor,
@@ -390,6 +401,7 @@ export const projects: Project[] = [
   modernAgrarianHouseAmbler,
   modernBeachfrontHouseAvalonAsher,
   modernDuneHouseCapeMay,
+  modernFarmhouseNewtownKateLee,
   modernFarmhouseOttsville,
   modernFarmhouseStoneHarborOutsideInteriors,
   modernHouseDoylestownArchitecture,
@@ -409,6 +421,7 @@ export const projects: Project[] = [
   pavilionAndCottagesPrincetonFord3,
   pavilionPoolAndHouseNewHopeGemmi,
   poolPavilionAndKitchenNewtownFreedom,
+  poolsAndPatiosRiverValley,
   primaryBathNewHopeGemmi,
   princetonCharterClub,
   radiantHeatInstallBethlehem,
@@ -439,6 +452,7 @@ export const projects: Project[] = [
   theWaterworksNewHope,
   timberPavilionPerkasie,
   trailsideVillageEaston,
+  twoShingleHousesCapeMayJoelPetty,
   twylTrolleyNewHope,
   villageHandcraftedCabinetryLansdale,
   walnutAndNavyShoreHouseAvalon,

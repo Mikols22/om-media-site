@@ -1,0 +1,57 @@
+{
+  "slug": "bayfront-house-avalon-outside-interiors-navy",
+  "b2Prefix": "Galleries/projects/bayfront-house-avalon-outside-interiors-navy",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-10-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 353488
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "sunset"
+        },
+        {
+          "n": 31,
+          "name": "front"
+        },
+        {
+          "n": 56,
+          "name": "kitchen"
+        },
+        {
+          "n": 27,
+          "name": "dining"
+        },
+        {
+          "n": 52,
+          "name": "family-room"
+        },
+        {
+          "n": 51,
+          "name": "stair"
+        },
+        {
+          "n": 62,
+          "name": "deck"
+        },
+        {
+          "n": 2,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 11,
+          "name": "bath"
+        },
+        {
+          "n": 77,
+          "name": "team"
+        }
+      ]
+    }
+  ]
+}
