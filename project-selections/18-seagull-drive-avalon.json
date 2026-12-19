@@ -1,0 +1,55 @@
+{
+  "slug": "18-seagull-drive-avalon",
+  "title": "18 Seagull Drive, Avalon",
+  "type": "Real Estate",
+  "address": "18 Seagull Drive, Avalon, NJ",
+  "locality": "Avalon, NJ",
+  "client": {
+    "name": "Nicholas Giuffre",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "18 Seagull Drive in Avalon — listing photography for Nicholas Giuffre, April 2022.",
+  "intro": [
+    "Photographed for Nicholas Giuffre's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2022",
+      "date": "2022-04-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 556786
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "photo-01",
+          "alt": "18 Seagull Drive, Avalon — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "18 Seagull Drive, Avalon — photo 2"
+        },
+        {
+          "n": 4,
+          "name": "photo-03",
+          "alt": "18 Seagull Drive, Avalon — photo 3"
+        },
+        {
+          "n": 5,
+          "name": "photo-04",
+          "alt": "18 Seagull Drive, Avalon — photo 4"
+        }
+      ]
+    }
+  ]
+}

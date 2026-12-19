@@ -1,0 +1,75 @@
+{
+  "slug": "1490-granary-rd-blue-bell",
+  "title": "1490 Granary Rd, Blue Bell",
+  "type": "Real Estate",
+  "address": "1490 Granary Rd, Blue Bell, PA",
+  "locality": "Blue Bell, PA",
+  "client": {
+    "name": "Wendie Steffens",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "1490 Granary Rd in Blue Bell — listing photography for Wendie Steffens, April 2021.",
+  "intro": [
+    "Photographed for Wendie Steffens's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2021",
+      "date": "2021-04-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 251834
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "1490 Granary Rd, Blue Bell — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "1490 Granary Rd, Blue Bell — photo 2"
+        },
+        {
+          "n": 16,
+          "name": "photo-03",
+          "alt": "1490 Granary Rd, Blue Bell — photo 3"
+        },
+        {
+          "n": 23,
+          "name": "photo-04",
+          "alt": "1490 Granary Rd, Blue Bell — photo 4"
+        },
+        {
+          "n": 31,
+          "name": "photo-05",
+          "alt": "1490 Granary Rd, Blue Bell — photo 5"
+        },
+        {
+          "n": 38,
+          "name": "photo-06",
+          "alt": "1490 Granary Rd, Blue Bell — photo 6"
+        },
+        {
+          "n": 46,
+          "name": "photo-07",
+          "alt": "1490 Granary Rd, Blue Bell — photo 7"
+        },
+        {
+          "n": 53,
+          "name": "photo-08",
+          "alt": "1490 Granary Rd, Blue Bell — photo 8"
+        }
+      ]
+    }
+  ]
+}

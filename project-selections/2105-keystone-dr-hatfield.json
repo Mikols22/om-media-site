@@ -1,0 +1,75 @@
+{
+  "slug": "2105-keystone-dr-hatfield",
+  "title": "2105 Keystone Dr, Hatfield",
+  "type": "Real Estate",
+  "address": "2105 Keystone Dr, Hatfield, PA",
+  "locality": "Hatfield, PA",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "2105 Keystone Dr in Hatfield — listing photography for Ali Jankowski, February 2024.",
+  "intro": [
+    "Photographed for Ali Jankowski's listing in February 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2024",
+      "date": "2024-02-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1288784
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "2105 Keystone Dr, Hatfield — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "2105 Keystone Dr, Hatfield — photo 2"
+        },
+        {
+          "n": 14,
+          "name": "photo-03",
+          "alt": "2105 Keystone Dr, Hatfield — photo 3"
+        },
+        {
+          "n": 21,
+          "name": "photo-04",
+          "alt": "2105 Keystone Dr, Hatfield — photo 4"
+        },
+        {
+          "n": 27,
+          "name": "photo-05",
+          "alt": "2105 Keystone Dr, Hatfield — photo 5"
+        },
+        {
+          "n": 34,
+          "name": "photo-06",
+          "alt": "2105 Keystone Dr, Hatfield — photo 6"
+        },
+        {
+          "n": 40,
+          "name": "photo-07",
+          "alt": "2105 Keystone Dr, Hatfield — photo 7"
+        },
+        {
+          "n": 47,
+          "name": "photo-08",
+          "alt": "2105 Keystone Dr, Hatfield — photo 8"
+        }
+      ]
+    }
+  ]
+}

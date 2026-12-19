@@ -1,0 +1,49 @@
+{
+  "slug": "2-earles-ln-newtown-square",
+  "b2Prefix": "Galleries/projects/2-earles-ln-newtown-square",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2025",
+      "date": "2025-04-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2168070
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 13,
+          "name": "photo-05"
+        },
+        {
+          "n": 16,
+          "name": "photo-06"
+        },
+        {
+          "n": 19,
+          "name": "photo-07"
+        },
+        {
+          "n": 22,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

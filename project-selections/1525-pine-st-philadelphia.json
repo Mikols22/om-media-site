@@ -1,0 +1,75 @@
+{
+  "slug": "1525-pine-st-philadelphia",
+  "title": "1525 Pine St, Philadelphia",
+  "type": "Real Estate",
+  "address": "1525 Pine St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Alon Seltzer",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "1525 Pine St in Philadelphia — listing photography for Alon Seltzer, February 2023.",
+  "intro": [
+    "Photographed for Alon Seltzer's listing in February 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2023",
+      "date": "2023-02-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 848886
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "1525 Pine St, Philadelphia — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "1525 Pine St, Philadelphia — photo 2"
+        },
+        {
+          "n": 17,
+          "name": "photo-03",
+          "alt": "1525 Pine St, Philadelphia — photo 3"
+        },
+        {
+          "n": 25,
+          "name": "photo-04",
+          "alt": "1525 Pine St, Philadelphia — photo 4"
+        },
+        {
+          "n": 34,
+          "name": "photo-05",
+          "alt": "1525 Pine St, Philadelphia — photo 5"
+        },
+        {
+          "n": 42,
+          "name": "photo-06",
+          "alt": "1525 Pine St, Philadelphia — photo 6"
+        },
+        {
+          "n": 50,
+          "name": "photo-07",
+          "alt": "1525 Pine St, Philadelphia — photo 7"
+        },
+        {
+          "n": 58,
+          "name": "photo-08",
+          "alt": "1525 Pine St, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

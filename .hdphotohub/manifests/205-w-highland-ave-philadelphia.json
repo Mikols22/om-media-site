@@ -1,0 +1,49 @@
+{
+  "slug": "205-w-highland-ave-philadelphia",
+  "b2Prefix": "Galleries/projects/205-w-highland-ave-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2023",
+      "date": "2023-03-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 913969
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 4,
+          "name": "photo-03"
+        },
+        {
+          "n": 5,
+          "name": "photo-04"
+        },
+        {
+          "n": 6,
+          "name": "photo-05"
+        },
+        {
+          "n": 7,
+          "name": "photo-06"
+        },
+        {
+          "n": 9,
+          "name": "photo-07"
+        },
+        {
+          "n": 10,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

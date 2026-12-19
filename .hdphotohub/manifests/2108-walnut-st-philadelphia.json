@@ -1,0 +1,92 @@
+{
+  "slug": "2108-walnut-st-philadelphia",
+  "b2Prefix": "Galleries/projects/2108-walnut-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2023",
+      "date": "2023-04-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 919724
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 14,
+          "name": "photo-03"
+        },
+        {
+          "n": 20,
+          "name": "photo-04"
+        },
+        {
+          "n": 26,
+          "name": "photo-05"
+        },
+        {
+          "n": 32,
+          "name": "photo-06"
+        },
+        {
+          "n": 39,
+          "name": "photo-07"
+        },
+        {
+          "n": 45,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s766933",
+      "label": "November 2022",
+      "date": "2022-11-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 766933
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 13,
+          "name": "photo-02"
+        },
+        {
+          "n": 24,
+          "name": "photo-03"
+        },
+        {
+          "n": 36,
+          "name": "photo-04"
+        },
+        {
+          "n": 47,
+          "name": "photo-05"
+        },
+        {
+          "n": 59,
+          "name": "photo-06"
+        },
+        {
+          "n": 70,
+          "name": "photo-07"
+        },
+        {
+          "n": 82,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

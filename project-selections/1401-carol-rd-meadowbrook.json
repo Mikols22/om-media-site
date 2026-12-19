@@ -1,0 +1,75 @@
+{
+  "slug": "1401-carol-rd-meadowbrook",
+  "title": "1401 Carol Rd, Meadowbrook",
+  "type": "Real Estate",
+  "address": "1401 Carol Rd, Meadowbrook, PA",
+  "locality": "Meadowbrook, PA",
+  "client": {
+    "name": "Nina Furia",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "1401 Carol Rd in Meadowbrook — listing photography for Nina Furia, April 2022.",
+  "intro": [
+    "Photographed for Nina Furia's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2022",
+      "date": "2022-04-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 529022
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "1401 Carol Rd, Meadowbrook — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "1401 Carol Rd, Meadowbrook — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "1401 Carol Rd, Meadowbrook — photo 3"
+        },
+        {
+          "n": 14,
+          "name": "photo-04",
+          "alt": "1401 Carol Rd, Meadowbrook — photo 4"
+        },
+        {
+          "n": 19,
+          "name": "photo-05",
+          "alt": "1401 Carol Rd, Meadowbrook — photo 5"
+        },
+        {
+          "n": 23,
+          "name": "photo-06",
+          "alt": "1401 Carol Rd, Meadowbrook — photo 6"
+        },
+        {
+          "n": 28,
+          "name": "photo-07",
+          "alt": "1401 Carol Rd, Meadowbrook — photo 7"
+        },
+        {
+          "n": 32,
+          "name": "photo-08",
+          "alt": "1401 Carol Rd, Meadowbrook — photo 8"
+        }
+      ]
+    }
+  ]
+}

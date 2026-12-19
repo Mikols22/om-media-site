@@ -1,0 +1,75 @@
+{
+  "slug": "213-douglass-ave-haddonfield",
+  "title": "213 Douglass Ave, Haddonfield",
+  "type": "Real Estate",
+  "address": "213 Douglass Ave, Haddonfield, NJ",
+  "locality": "Haddonfield, NJ",
+  "client": {
+    "name": "Allen Kravitz",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "213 Douglass Ave in Haddonfield — listing photography for Allen Kravitz, November 2021.",
+  "intro": [
+    "Photographed for Allen Kravitz's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2021",
+      "date": "2021-11-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 427318
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "213 Douglass Ave, Haddonfield — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "213 Douglass Ave, Haddonfield — photo 2"
+        },
+        {
+          "n": 16,
+          "name": "photo-03",
+          "alt": "213 Douglass Ave, Haddonfield — photo 3"
+        },
+        {
+          "n": 24,
+          "name": "photo-04",
+          "alt": "213 Douglass Ave, Haddonfield — photo 4"
+        },
+        {
+          "n": 32,
+          "name": "photo-05",
+          "alt": "213 Douglass Ave, Haddonfield — photo 5"
+        },
+        {
+          "n": 40,
+          "name": "photo-06",
+          "alt": "213 Douglass Ave, Haddonfield — photo 6"
+        },
+        {
+          "n": 47,
+          "name": "photo-07",
+          "alt": "213 Douglass Ave, Haddonfield — photo 7"
+        },
+        {
+          "n": 55,
+          "name": "photo-08",
+          "alt": "213 Douglass Ave, Haddonfield — photo 8"
+        }
+      ]
+    }
+  ]
+}

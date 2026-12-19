@@ -1,0 +1,75 @@
+{
+  "slug": "175-wiltshire-ln-warminster",
+  "title": "175 Wiltshire Ln, Warminster",
+  "type": "Real Estate",
+  "address": "175 Wiltshire Ln, Warminster, PA",
+  "locality": "Warminster, PA",
+  "client": {
+    "name": "Stacy Hilman",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "175 Wiltshire Ln in Warminster — listing photography for Stacy Hilman, April 2025.",
+  "intro": [
+    "Photographed for Stacy Hilman's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2025",
+      "date": "2025-04-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2029751
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "175 Wiltshire Ln, Warminster — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "175 Wiltshire Ln, Warminster — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "175 Wiltshire Ln, Warminster — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "175 Wiltshire Ln, Warminster — photo 4"
+        },
+        {
+          "n": 26,
+          "name": "photo-05",
+          "alt": "175 Wiltshire Ln, Warminster — photo 5"
+        },
+        {
+          "n": 32,
+          "name": "photo-06",
+          "alt": "175 Wiltshire Ln, Warminster — photo 6"
+        },
+        {
+          "n": 38,
+          "name": "photo-07",
+          "alt": "175 Wiltshire Ln, Warminster — photo 7"
+        },
+        {
+          "n": 44,
+          "name": "photo-08",
+          "alt": "175 Wiltshire Ln, Warminster — photo 8"
+        }
+      ]
+    }
+  ]
+}

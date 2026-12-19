@@ -1,0 +1,75 @@
+{
+  "slug": "210-sandpiper-ct-pennington",
+  "title": "210 Sandpiper Ct, Pennington",
+  "type": "Real Estate",
+  "address": "210 Sandpiper Ct, Pennington, NJ",
+  "locality": "Pennington, NJ",
+  "client": {
+    "name": "Dave Marcolla",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "210 Sandpiper Ct in Pennington — listing photography for Dave Marcolla, April 2021.",
+  "intro": [
+    "Photographed for Dave Marcolla's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2021",
+      "date": "2021-04-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 243097
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "210 Sandpiper Ct, Pennington — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "210 Sandpiper Ct, Pennington — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "210 Sandpiper Ct, Pennington — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "210 Sandpiper Ct, Pennington — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "210 Sandpiper Ct, Pennington — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "210 Sandpiper Ct, Pennington — photo 6"
+        },
+        {
+          "n": 26,
+          "name": "photo-07",
+          "alt": "210 Sandpiper Ct, Pennington — photo 7"
+        },
+        {
+          "n": 30,
+          "name": "photo-08",
+          "alt": "210 Sandpiper Ct, Pennington — photo 8"
+        }
+      ]
+    }
+  ]
+}

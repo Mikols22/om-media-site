@@ -1,0 +1,126 @@
+{
+  "slug": "182-w-court-st-doylestown",
+  "title": "182 W Court St, Doylestown",
+  "type": "Real Estate",
+  "address": "182 W Court St, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Clinton Polchan",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "182 W Court St in Doylestown — listing photography for Clinton Polchan, October 2025.",
+  "intro": [
+    "Photographed for Clinton Polchan's listing in October 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2025",
+      "date": "2025-10-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2627671
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "182 W Court St, Doylestown — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "182 W Court St, Doylestown — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "182 W Court St, Doylestown — photo 3"
+        },
+        {
+          "n": 12,
+          "name": "photo-04",
+          "alt": "182 W Court St, Doylestown — photo 4"
+        },
+        {
+          "n": 16,
+          "name": "photo-05",
+          "alt": "182 W Court St, Doylestown — photo 5"
+        },
+        {
+          "n": 20,
+          "name": "photo-06",
+          "alt": "182 W Court St, Doylestown — photo 6"
+        },
+        {
+          "n": 23,
+          "name": "photo-07",
+          "alt": "182 W Court St, Doylestown — photo 7"
+        },
+        {
+          "n": 27,
+          "name": "photo-08",
+          "alt": "182 W Court St, Doylestown — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s819781",
+      "label": "December 2022",
+      "date": "2022-12-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 819781
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "182 W Court St, Doylestown — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "182 W Court St, Doylestown — photo 2"
+        },
+        {
+          "n": 4,
+          "name": "photo-03",
+          "alt": "182 W Court St, Doylestown — photo 3"
+        },
+        {
+          "n": 6,
+          "name": "photo-04",
+          "alt": "182 W Court St, Doylestown — photo 4"
+        },
+        {
+          "n": 8,
+          "name": "photo-05",
+          "alt": "182 W Court St, Doylestown — photo 5"
+        },
+        {
+          "n": 10,
+          "name": "photo-06",
+          "alt": "182 W Court St, Doylestown — photo 6"
+        },
+        {
+          "n": 11,
+          "name": "photo-07",
+          "alt": "182 W Court St, Doylestown — photo 7"
+        },
+        {
+          "n": 13,
+          "name": "photo-08",
+          "alt": "182 W Court St, Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

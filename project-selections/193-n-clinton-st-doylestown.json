@@ -1,0 +1,75 @@
+{
+  "slug": "193-n-clinton-st-doylestown",
+  "title": "193 N Clinton St, Doylestown",
+  "type": "Real Estate",
+  "address": "193 N Clinton St, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Jeff Lavine",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "193 N Clinton St in Doylestown — listing photography for Jeff Lavine, April 2022.",
+  "intro": [
+    "Photographed for Jeff Lavine's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2022",
+      "date": "2022-04-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 522792
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "193 N Clinton St, Doylestown — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "193 N Clinton St, Doylestown — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "193 N Clinton St, Doylestown — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "193 N Clinton St, Doylestown — photo 4"
+        },
+        {
+          "n": 24,
+          "name": "photo-05",
+          "alt": "193 N Clinton St, Doylestown — photo 5"
+        },
+        {
+          "n": 30,
+          "name": "photo-06",
+          "alt": "193 N Clinton St, Doylestown — photo 6"
+        },
+        {
+          "n": 36,
+          "name": "photo-07",
+          "alt": "193 N Clinton St, Doylestown — photo 7"
+        },
+        {
+          "n": 42,
+          "name": "photo-08",
+          "alt": "193 N Clinton St, Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

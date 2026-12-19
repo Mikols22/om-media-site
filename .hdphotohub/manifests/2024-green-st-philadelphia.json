@@ -1,0 +1,92 @@
+{
+  "slug": "2024-green-st-philadelphia",
+  "b2Prefix": "Galleries/projects/2024-green-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2025",
+      "date": "2025-02-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1985288
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 14,
+          "name": "photo-03"
+        },
+        {
+          "n": 20,
+          "name": "photo-04"
+        },
+        {
+          "n": 26,
+          "name": "photo-05"
+        },
+        {
+          "n": 32,
+          "name": "photo-06"
+        },
+        {
+          "n": 39,
+          "name": "photo-07"
+        },
+        {
+          "n": 45,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s1678257",
+      "label": "August 2024",
+      "date": "2024-08-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1678257
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 12,
+          "name": "photo-05"
+        },
+        {
+          "n": 15,
+          "name": "photo-06"
+        },
+        {
+          "n": 18,
+          "name": "photo-07"
+        },
+        {
+          "n": 21,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

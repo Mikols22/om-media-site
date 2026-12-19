@@ -1,0 +1,49 @@
+{
+  "slug": "2105-keystone-dr-hatfield",
+  "b2Prefix": "Galleries/projects/2105-keystone-dr-hatfield",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2024",
+      "date": "2024-02-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1288784
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 14,
+          "name": "photo-03"
+        },
+        {
+          "n": 21,
+          "name": "photo-04"
+        },
+        {
+          "n": 27,
+          "name": "photo-05"
+        },
+        {
+          "n": 34,
+          "name": "photo-06"
+        },
+        {
+          "n": 40,
+          "name": "photo-07"
+        },
+        {
+          "n": 47,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

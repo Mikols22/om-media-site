@@ -1,0 +1,49 @@
+{
+  "slug": "1608-mount-vernon-philadelphia",
+  "b2Prefix": "Galleries/projects/1608-mount-vernon-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2021",
+      "date": "2021-03-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 219097
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 12,
+          "name": "photo-03"
+        },
+        {
+          "n": 18,
+          "name": "photo-04"
+        },
+        {
+          "n": 23,
+          "name": "photo-05"
+        },
+        {
+          "n": 29,
+          "name": "photo-06"
+        },
+        {
+          "n": 34,
+          "name": "photo-07"
+        },
+        {
+          "n": 40,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

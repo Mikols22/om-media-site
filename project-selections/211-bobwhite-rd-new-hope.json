@@ -1,0 +1,75 @@
+{
+  "slug": "211-bobwhite-rd-new-hope",
+  "title": "211 Bobwhite Rd, New Hope",
+  "type": "Real Estate",
+  "address": "211 Bobwhite Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Dana Lansing",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "211 Bobwhite Rd in New Hope — listing photography for Dana Lansing, May 2022.",
+  "intro": [
+    "Photographed for Dana Lansing's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2022",
+      "date": "2022-05-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 589308
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "211 Bobwhite Rd, New Hope — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "211 Bobwhite Rd, New Hope — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "211 Bobwhite Rd, New Hope — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "211 Bobwhite Rd, New Hope — photo 4"
+        },
+        {
+          "n": 24,
+          "name": "photo-05",
+          "alt": "211 Bobwhite Rd, New Hope — photo 5"
+        },
+        {
+          "n": 30,
+          "name": "photo-06",
+          "alt": "211 Bobwhite Rd, New Hope — photo 6"
+        },
+        {
+          "n": 36,
+          "name": "photo-07",
+          "alt": "211 Bobwhite Rd, New Hope — photo 7"
+        },
+        {
+          "n": 42,
+          "name": "photo-08",
+          "alt": "211 Bobwhite Rd, New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}

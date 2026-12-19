@@ -1,0 +1,49 @@
+{
+  "slug": "21-w-shore-drive-pennington",
+  "b2Prefix": "Galleries/projects/21-w-shore-drive-pennington",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2021",
+      "date": "2021-04-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 232767
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 14,
+          "name": "photo-03"
+        },
+        {
+          "n": 21,
+          "name": "photo-04"
+        },
+        {
+          "n": 27,
+          "name": "photo-05"
+        },
+        {
+          "n": 34,
+          "name": "photo-06"
+        },
+        {
+          "n": 40,
+          "name": "photo-07"
+        },
+        {
+          "n": 47,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

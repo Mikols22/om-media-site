@@ -1,0 +1,49 @@
+{
+  "slug": "1416-taylor-rd-lansdale",
+  "b2Prefix": "Galleries/projects/1416-taylor-rd-lansdale",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2023",
+      "date": "2023-10-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1162448
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 13,
+          "name": "photo-04"
+        },
+        {
+          "n": 18,
+          "name": "photo-05"
+        },
+        {
+          "n": 22,
+          "name": "photo-06"
+        },
+        {
+          "n": 26,
+          "name": "photo-07"
+        },
+        {
+          "n": 30,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "208-rockwood-path-new-hope",
+  "b2Prefix": "Galleries/projects/208-rockwood-path-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2021",
+      "date": "2021-01-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 203011
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 13,
+          "name": "photo-02"
+        },
+        {
+          "n": 26,
+          "name": "photo-03"
+        },
+        {
+          "n": 38,
+          "name": "photo-04"
+        },
+        {
+          "n": 51,
+          "name": "photo-05"
+        },
+        {
+          "n": 63,
+          "name": "photo-06"
+        },
+        {
+          "n": 76,
+          "name": "photo-07"
+        },
+        {
+          "n": 88,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

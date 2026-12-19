@@ -1,0 +1,49 @@
+{
+  "slug": "1524-n-trooper-rd-norristown",
+  "b2Prefix": "Galleries/projects/1524-n-trooper-rd-norristown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2022",
+      "date": "2022-07-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 665230
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 12,
+          "name": "photo-02"
+        },
+        {
+          "n": 22,
+          "name": "photo-03"
+        },
+        {
+          "n": 33,
+          "name": "photo-04"
+        },
+        {
+          "n": 43,
+          "name": "photo-05"
+        },
+        {
+          "n": 54,
+          "name": "photo-06"
+        },
+        {
+          "n": 64,
+          "name": "photo-07"
+        },
+        {
+          "n": 75,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

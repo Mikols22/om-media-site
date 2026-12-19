@@ -1,0 +1,75 @@
+{
+  "slug": "145-old-new-rd-warrington",
+  "title": "145 Old New Rd, Warrington",
+  "type": "Real Estate",
+  "address": "145 Old New Rd, Warrington, PA",
+  "locality": "Warrington, PA",
+  "client": {
+    "name": "Jeff Lavine",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "145 Old New Rd in Warrington — listing photography for Jeff Lavine, March 2023.",
+  "intro": [
+    "Photographed for Jeff Lavine's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2023",
+      "date": "2023-03-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 870453
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "145 Old New Rd, Warrington — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "145 Old New Rd, Warrington — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "145 Old New Rd, Warrington — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "145 Old New Rd, Warrington — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "145 Old New Rd, Warrington — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "145 Old New Rd, Warrington — photo 6"
+        },
+        {
+          "n": 26,
+          "name": "photo-07",
+          "alt": "145 Old New Rd, Warrington — photo 7"
+        },
+        {
+          "n": 30,
+          "name": "photo-08",
+          "alt": "145 Old New Rd, Warrington — photo 8"
+        }
+      ]
+    }
+  ]
+}

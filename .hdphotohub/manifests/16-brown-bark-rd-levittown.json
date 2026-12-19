@@ -1,0 +1,49 @@
+{
+  "slug": "16-brown-bark-rd-levittown",
+  "b2Prefix": "Galleries/projects/16-brown-bark-rd-levittown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2021",
+      "date": "2021-04-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 241819
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 13,
+          "name": "photo-05"
+        },
+        {
+          "n": 16,
+          "name": "photo-06"
+        },
+        {
+          "n": 19,
+          "name": "photo-07"
+        },
+        {
+          "n": 22,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

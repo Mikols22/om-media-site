@@ -1,0 +1,75 @@
+{
+  "slug": "211-plymouth-rd-blue-bell",
+  "title": "211 Plymouth Rd, Blue Bell",
+  "type": "Real Estate",
+  "address": "211 Plymouth Rd, Blue Bell, PA",
+  "locality": "Blue Bell, PA",
+  "client": {
+    "name": "Ryan Cortez",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "211 Plymouth Rd in Blue Bell — listing photography for Ryan Cortez, February 2024.",
+  "intro": [
+    "Photographed for Ryan Cortez's listing in February 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2024",
+      "date": "2024-02-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1324008
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "211 Plymouth Rd, Blue Bell — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "211 Plymouth Rd, Blue Bell — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "211 Plymouth Rd, Blue Bell — photo 3"
+        },
+        {
+          "n": 18,
+          "name": "photo-04",
+          "alt": "211 Plymouth Rd, Blue Bell — photo 4"
+        },
+        {
+          "n": 24,
+          "name": "photo-05",
+          "alt": "211 Plymouth Rd, Blue Bell — photo 5"
+        },
+        {
+          "n": 30,
+          "name": "photo-06",
+          "alt": "211 Plymouth Rd, Blue Bell — photo 6"
+        },
+        {
+          "n": 35,
+          "name": "photo-07",
+          "alt": "211 Plymouth Rd, Blue Bell — photo 7"
+        },
+        {
+          "n": 41,
+          "name": "photo-08",
+          "alt": "211 Plymouth Rd, Blue Bell — photo 8"
+        }
+      ]
+    }
+  ]
+}

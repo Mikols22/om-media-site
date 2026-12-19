@@ -1,0 +1,49 @@
+{
+  "slug": "2016-bainbridge-st-philadelphia",
+  "b2Prefix": "Galleries/projects/2016-bainbridge-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 948978
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 12,
+          "name": "photo-04"
+        },
+        {
+          "n": 15,
+          "name": "photo-05"
+        },
+        {
+          "n": 19,
+          "name": "photo-06"
+        },
+        {
+          "n": 22,
+          "name": "photo-07"
+        },
+        {
+          "n": 26,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

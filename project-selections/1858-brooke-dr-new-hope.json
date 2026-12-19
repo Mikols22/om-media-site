@@ -1,0 +1,75 @@
+{
+  "slug": "1858-brooke-dr-new-hope",
+  "title": "1858 Brooke Dr, New Hope",
+  "type": "Real Estate",
+  "address": "1858 Brooke Dr, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Dana Lansing",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "1858 Brooke Dr in New Hope — listing photography for Dana Lansing, September 2022.",
+  "intro": [
+    "Photographed for Dana Lansing's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2022",
+      "date": "2022-09-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 747359
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "1858 Brooke Dr, New Hope — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "1858 Brooke Dr, New Hope — photo 2"
+        },
+        {
+          "n": 22,
+          "name": "photo-03",
+          "alt": "1858 Brooke Dr, New Hope — photo 3"
+        },
+        {
+          "n": 32,
+          "name": "photo-04",
+          "alt": "1858 Brooke Dr, New Hope — photo 4"
+        },
+        {
+          "n": 42,
+          "name": "photo-05",
+          "alt": "1858 Brooke Dr, New Hope — photo 5"
+        },
+        {
+          "n": 52,
+          "name": "photo-06",
+          "alt": "1858 Brooke Dr, New Hope — photo 6"
+        },
+        {
+          "n": 63,
+          "name": "photo-07",
+          "alt": "1858 Brooke Dr, New Hope — photo 7"
+        },
+        {
+          "n": 73,
+          "name": "photo-08",
+          "alt": "1858 Brooke Dr, New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}

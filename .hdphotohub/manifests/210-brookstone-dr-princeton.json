@@ -1,0 +1,49 @@
+{
+  "slug": "210-brookstone-dr-princeton",
+  "b2Prefix": "Galleries/projects/210-brookstone-dr-princeton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2023",
+      "date": "2023-03-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 880449
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 15,
+          "name": "photo-02"
+        },
+        {
+          "n": 30,
+          "name": "photo-03"
+        },
+        {
+          "n": 44,
+          "name": "photo-04"
+        },
+        {
+          "n": 59,
+          "name": "photo-05"
+        },
+        {
+          "n": 73,
+          "name": "photo-06"
+        },
+        {
+          "n": 88,
+          "name": "photo-07"
+        },
+        {
+          "n": 102,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

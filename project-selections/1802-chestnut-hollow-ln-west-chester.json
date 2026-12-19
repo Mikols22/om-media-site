@@ -1,0 +1,75 @@
+{
+  "slug": "1802-chestnut-hollow-ln-west-chester",
+  "title": "1802 Chestnut Hollow Ln, West Chester",
+  "type": "Real Estate",
+  "address": "1802 Chestnut Hollow Ln, West Chester, PA",
+  "locality": "West Chester, PA",
+  "client": {
+    "name": "Mark Hildebrand",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "1802 Chestnut Hollow Ln in West Chester — listing photography for Mark Hildebrand, October 2023.",
+  "intro": [
+    "Photographed for Mark Hildebrand's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2023",
+      "date": "2023-10-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1155577
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "1802 Chestnut Hollow Ln, West Chester — photo 1"
+        },
+        {
+          "n": 17,
+          "name": "photo-02",
+          "alt": "1802 Chestnut Hollow Ln, West Chester — photo 2"
+        },
+        {
+          "n": 33,
+          "name": "photo-03",
+          "alt": "1802 Chestnut Hollow Ln, West Chester — photo 3"
+        },
+        {
+          "n": 49,
+          "name": "photo-04",
+          "alt": "1802 Chestnut Hollow Ln, West Chester — photo 4"
+        },
+        {
+          "n": 64,
+          "name": "photo-05",
+          "alt": "1802 Chestnut Hollow Ln, West Chester — photo 5"
+        },
+        {
+          "n": 80,
+          "name": "photo-06",
+          "alt": "1802 Chestnut Hollow Ln, West Chester — photo 6"
+        },
+        {
+          "n": 96,
+          "name": "photo-07",
+          "alt": "1802 Chestnut Hollow Ln, West Chester — photo 7"
+        },
+        {
+          "n": 112,
+          "name": "photo-08",
+          "alt": "1802 Chestnut Hollow Ln, West Chester — photo 8"
+        }
+      ]
+    }
+  ]
+}

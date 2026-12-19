@@ -1,0 +1,75 @@
+{
+  "slug": "20-primrose-ln-basking-ridge",
+  "title": "20 Primrose Ln, Basking Ridge",
+  "type": "Real Estate",
+  "address": "20 Primrose Ln, Basking Ridge, NJ",
+  "locality": "Basking Ridge, NJ",
+  "client": {
+    "name": "Jon Buryk",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "20 Primrose Ln in Basking Ridge — listing photography for Jon Buryk, May 2021.",
+  "intro": [
+    "Photographed for Jon Buryk's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2021",
+      "date": "2021-05-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 270220
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "20 Primrose Ln, Basking Ridge — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "20 Primrose Ln, Basking Ridge — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "20 Primrose Ln, Basking Ridge — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "20 Primrose Ln, Basking Ridge — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "20 Primrose Ln, Basking Ridge — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "20 Primrose Ln, Basking Ridge — photo 6"
+        },
+        {
+          "n": 26,
+          "name": "photo-07",
+          "alt": "20 Primrose Ln, Basking Ridge — photo 7"
+        },
+        {
+          "n": 30,
+          "name": "photo-08",
+          "alt": "20 Primrose Ln, Basking Ridge — photo 8"
+        }
+      ]
+    }
+  ]
+}

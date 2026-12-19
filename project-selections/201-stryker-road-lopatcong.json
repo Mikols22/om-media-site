@@ -1,0 +1,75 @@
+{
+  "slug": "201-stryker-road-lopatcong",
+  "title": "201 Stryker Road, Lopatcong",
+  "type": "Real Estate",
+  "address": "201 Stryker Road, Lopatcong, NJ",
+  "locality": "Lopatcong, NJ",
+  "client": {
+    "name": "Larken Associates",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "201 Stryker Road in Lopatcong — listing photography for Larken Associates, November 2022.",
+  "intro": [
+    "Photographed for Larken Associates's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2022",
+      "date": "2022-11-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 773306
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "201 Stryker Road, Lopatcong — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "201 Stryker Road, Lopatcong — photo 2"
+        },
+        {
+          "n": 5,
+          "name": "photo-03",
+          "alt": "201 Stryker Road, Lopatcong — photo 3"
+        },
+        {
+          "n": 7,
+          "name": "photo-04",
+          "alt": "201 Stryker Road, Lopatcong — photo 4"
+        },
+        {
+          "n": 10,
+          "name": "photo-05",
+          "alt": "201 Stryker Road, Lopatcong — photo 5"
+        },
+        {
+          "n": 12,
+          "name": "photo-06",
+          "alt": "201 Stryker Road, Lopatcong — photo 6"
+        },
+        {
+          "n": 14,
+          "name": "photo-07",
+          "alt": "201 Stryker Road, Lopatcong — photo 7"
+        },
+        {
+          "n": 16,
+          "name": "photo-08",
+          "alt": "201 Stryker Road, Lopatcong — photo 8"
+        }
+      ]
+    }
+  ]
+}

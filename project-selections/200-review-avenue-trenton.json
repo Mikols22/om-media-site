@@ -1,0 +1,75 @@
+{
+  "slug": "200-review-avenue-trenton",
+  "title": "200 Review Avenue, Trenton",
+  "type": "Real Estate",
+  "address": "200 Review Avenue, Trenton, NJ",
+  "locality": "Trenton, NJ",
+  "client": {
+    "name": "Beth Danese",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "200 Review Avenue in Trenton — listing photography for Beth Danese, May 2021.",
+  "intro": [
+    "Photographed for Beth Danese's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2021",
+      "date": "2021-05-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 258704
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "200 Review Avenue, Trenton — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "200 Review Avenue, Trenton — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "200 Review Avenue, Trenton — photo 3"
+        },
+        {
+          "n": 15,
+          "name": "photo-04",
+          "alt": "200 Review Avenue, Trenton — photo 4"
+        },
+        {
+          "n": 19,
+          "name": "photo-05",
+          "alt": "200 Review Avenue, Trenton — photo 5"
+        },
+        {
+          "n": 24,
+          "name": "photo-06",
+          "alt": "200 Review Avenue, Trenton — photo 6"
+        },
+        {
+          "n": 28,
+          "name": "photo-07",
+          "alt": "200 Review Avenue, Trenton — photo 7"
+        },
+        {
+          "n": 33,
+          "name": "photo-08",
+          "alt": "200 Review Avenue, Trenton — photo 8"
+        }
+      ]
+    }
+  ]
+}

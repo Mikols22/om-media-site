@@ -1,0 +1,75 @@
+{
+  "slug": "201-palmer-alley-newtown",
+  "title": "201 Palmer Alley, Newtown",
+  "type": "Real Estate",
+  "address": "201 Palmer Alley, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Dave Marcolla",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "201 Palmer Alley in Newtown — listing photography for Dave Marcolla, August 2023.",
+  "intro": [
+    "Photographed for Dave Marcolla's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2023",
+      "date": "2023-08-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1099841
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "201 Palmer Alley, Newtown — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "201 Palmer Alley, Newtown — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "201 Palmer Alley, Newtown — photo 3"
+        },
+        {
+          "n": 17,
+          "name": "photo-04",
+          "alt": "201 Palmer Alley, Newtown — photo 4"
+        },
+        {
+          "n": 23,
+          "name": "photo-05",
+          "alt": "201 Palmer Alley, Newtown — photo 5"
+        },
+        {
+          "n": 28,
+          "name": "photo-06",
+          "alt": "201 Palmer Alley, Newtown — photo 6"
+        },
+        {
+          "n": 34,
+          "name": "photo-07",
+          "alt": "201 Palmer Alley, Newtown — photo 7"
+        },
+        {
+          "n": 39,
+          "name": "photo-08",
+          "alt": "201 Palmer Alley, Newtown — photo 8"
+        }
+      ]
+    }
+  ]
+}

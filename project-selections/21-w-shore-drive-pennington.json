@@ -1,0 +1,75 @@
+{
+  "slug": "21-w-shore-drive-pennington",
+  "title": "21 W. Shore Drive, Pennington",
+  "type": "Real Estate",
+  "address": "21 W. Shore Drive, Pennington, NJ",
+  "locality": "Pennington, NJ",
+  "client": {
+    "name": "Dave Marcolla",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "21 W. Shore Drive in Pennington — listing photography for Dave Marcolla, April 2021.",
+  "intro": [
+    "Photographed for Dave Marcolla's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2021",
+      "date": "2021-04-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 232767
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "21 W. Shore Drive, Pennington — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "21 W. Shore Drive, Pennington — photo 2"
+        },
+        {
+          "n": 14,
+          "name": "photo-03",
+          "alt": "21 W. Shore Drive, Pennington — photo 3"
+        },
+        {
+          "n": 21,
+          "name": "photo-04",
+          "alt": "21 W. Shore Drive, Pennington — photo 4"
+        },
+        {
+          "n": 27,
+          "name": "photo-05",
+          "alt": "21 W. Shore Drive, Pennington — photo 5"
+        },
+        {
+          "n": 34,
+          "name": "photo-06",
+          "alt": "21 W. Shore Drive, Pennington — photo 6"
+        },
+        {
+          "n": 40,
+          "name": "photo-07",
+          "alt": "21 W. Shore Drive, Pennington — photo 7"
+        },
+        {
+          "n": 47,
+          "name": "photo-08",
+          "alt": "21 W. Shore Drive, Pennington — photo 8"
+        }
+      ]
+    }
+  ]
+}

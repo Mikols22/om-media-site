@@ -1,0 +1,75 @@
+{
+  "slug": "1903-rose-valley-way-ambler",
+  "title": "1903 Rose Valley Way, Ambler",
+  "type": "Real Estate",
+  "address": "1903 Rose Valley Way, Ambler, PA",
+  "locality": "Ambler, PA",
+  "client": {
+    "name": "Wendie Steffens",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "1903 Rose Valley Way in Ambler — listing photography for Wendie Steffens, March 2022.",
+  "intro": [
+    "Photographed for Wendie Steffens's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2022",
+      "date": "2022-03-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 493462
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "1903 Rose Valley Way, Ambler — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "1903 Rose Valley Way, Ambler — photo 2"
+        },
+        {
+          "n": 14,
+          "name": "photo-03",
+          "alt": "1903 Rose Valley Way, Ambler — photo 3"
+        },
+        {
+          "n": 21,
+          "name": "photo-04",
+          "alt": "1903 Rose Valley Way, Ambler — photo 4"
+        },
+        {
+          "n": 28,
+          "name": "photo-05",
+          "alt": "1903 Rose Valley Way, Ambler — photo 5"
+        },
+        {
+          "n": 35,
+          "name": "photo-06",
+          "alt": "1903 Rose Valley Way, Ambler — photo 6"
+        },
+        {
+          "n": 41,
+          "name": "photo-07",
+          "alt": "1903 Rose Valley Way, Ambler — photo 7"
+        },
+        {
+          "n": 48,
+          "name": "photo-08",
+          "alt": "1903 Rose Valley Way, Ambler — photo 8"
+        }
+      ]
+    }
+  ]
+}

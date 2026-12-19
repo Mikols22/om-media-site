@@ -1,0 +1,75 @@
+{
+  "slug": "205-strykers-rd-phillipsburg",
+  "title": "205 Strykers Rd, Phillipsburg",
+  "type": "Real Estate",
+  "address": "205 Strykers Rd, Phillipsburg, NJ",
+  "locality": "Phillipsburg, NJ",
+  "client": {
+    "name": "Larken Associates",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "205 Strykers Rd in Phillipsburg — listing photography for Larken Associates, November 2022.",
+  "intro": [
+    "Photographed for Larken Associates's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2022",
+      "date": "2022-11-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 773302
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "205 Strykers Rd, Phillipsburg — photo 1"
+        },
+        {
+          "n": 10,
+          "name": "photo-02",
+          "alt": "205 Strykers Rd, Phillipsburg — photo 2"
+        },
+        {
+          "n": 18,
+          "name": "photo-03",
+          "alt": "205 Strykers Rd, Phillipsburg — photo 3"
+        },
+        {
+          "n": 27,
+          "name": "photo-04",
+          "alt": "205 Strykers Rd, Phillipsburg — photo 4"
+        },
+        {
+          "n": 35,
+          "name": "photo-05",
+          "alt": "205 Strykers Rd, Phillipsburg — photo 5"
+        },
+        {
+          "n": 44,
+          "name": "photo-06",
+          "alt": "205 Strykers Rd, Phillipsburg — photo 6"
+        },
+        {
+          "n": 52,
+          "name": "photo-07",
+          "alt": "205 Strykers Rd, Phillipsburg — photo 7"
+        },
+        {
+          "n": 61,
+          "name": "photo-08",
+          "alt": "205 Strykers Rd, Phillipsburg — photo 8"
+        }
+      ]
+    }
+  ]
+}

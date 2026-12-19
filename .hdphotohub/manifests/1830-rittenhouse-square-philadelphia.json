@@ -1,0 +1,49 @@
+{
+  "slug": "1830-rittenhouse-square-philadelphia",
+  "b2Prefix": "Galleries/projects/1830-rittenhouse-square-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2022",
+      "date": "2022-11-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 789879
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 9,
+          "name": "photo-02"
+        },
+        {
+          "n": 18,
+          "name": "photo-03"
+        },
+        {
+          "n": 26,
+          "name": "photo-04"
+        },
+        {
+          "n": 34,
+          "name": "photo-05"
+        },
+        {
+          "n": 42,
+          "name": "photo-06"
+        },
+        {
+          "n": 51,
+          "name": "photo-07"
+        },
+        {
+          "n": 59,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

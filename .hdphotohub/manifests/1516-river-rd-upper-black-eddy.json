@@ -1,0 +1,49 @@
+{
+  "slug": "1516-river-rd-upper-black-eddy",
+  "b2Prefix": "Galleries/projects/1516-river-rd-upper-black-eddy",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2022",
+      "date": "2022-05-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 572780
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 13,
+          "name": "photo-03"
+        },
+        {
+          "n": 19,
+          "name": "photo-04"
+        },
+        {
+          "n": 26,
+          "name": "photo-05"
+        },
+        {
+          "n": 32,
+          "name": "photo-06"
+        },
+        {
+          "n": 38,
+          "name": "photo-07"
+        },
+        {
+          "n": 44,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

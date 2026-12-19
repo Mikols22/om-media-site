@@ -1,0 +1,75 @@
+{
+  "slug": "200-e-hillcrest-ave-philadelphia",
+  "title": "200 E Hillcrest Ave, Philadelphia",
+  "type": "Real Estate",
+  "address": "200 E Hillcrest Ave, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Kim Whetzel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "200 E Hillcrest Ave in Philadelphia — listing photography for Kim Whetzel, March 2025.",
+  "intro": [
+    "Photographed for Kim Whetzel's listing in March 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2025",
+      "date": "2025-03-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2043998
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "200 E Hillcrest Ave, Philadelphia — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "200 E Hillcrest Ave, Philadelphia — photo 2"
+        },
+        {
+          "n": 16,
+          "name": "photo-03",
+          "alt": "200 E Hillcrest Ave, Philadelphia — photo 3"
+        },
+        {
+          "n": 23,
+          "name": "photo-04",
+          "alt": "200 E Hillcrest Ave, Philadelphia — photo 4"
+        },
+        {
+          "n": 31,
+          "name": "photo-05",
+          "alt": "200 E Hillcrest Ave, Philadelphia — photo 5"
+        },
+        {
+          "n": 38,
+          "name": "photo-06",
+          "alt": "200 E Hillcrest Ave, Philadelphia — photo 6"
+        },
+        {
+          "n": 46,
+          "name": "photo-07",
+          "alt": "200 E Hillcrest Ave, Philadelphia — photo 7"
+        },
+        {
+          "n": 53,
+          "name": "photo-08",
+          "alt": "200 E Hillcrest Ave, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

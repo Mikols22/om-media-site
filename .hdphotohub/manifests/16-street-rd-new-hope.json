@@ -1,0 +1,49 @@
+{
+  "slug": "16-street-rd-new-hope",
+  "b2Prefix": "Galleries/projects/16-street-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2025",
+      "date": "2025-10-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2604205
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 10,
+          "name": "photo-02"
+        },
+        {
+          "n": 20,
+          "name": "photo-03"
+        },
+        {
+          "n": 29,
+          "name": "photo-04"
+        },
+        {
+          "n": 39,
+          "name": "photo-05"
+        },
+        {
+          "n": 48,
+          "name": "photo-06"
+        },
+        {
+          "n": 58,
+          "name": "photo-07"
+        },
+        {
+          "n": 67,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

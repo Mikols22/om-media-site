@@ -1,0 +1,49 @@
+{
+  "slug": "141-riverview-ave-yardley",
+  "b2Prefix": "Galleries/projects/141-riverview-ave-yardley",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2025",
+      "date": "2025-03-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2024091
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 16,
+          "name": "photo-03"
+        },
+        {
+          "n": 23,
+          "name": "photo-04"
+        },
+        {
+          "n": 31,
+          "name": "photo-05"
+        },
+        {
+          "n": 38,
+          "name": "photo-06"
+        },
+        {
+          "n": 46,
+          "name": "photo-07"
+        },
+        {
+          "n": 53,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

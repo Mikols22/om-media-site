@@ -1,0 +1,75 @@
+{
+  "slug": "18-holme-ct-newtown",
+  "title": "18 Holme Ct, Newtown",
+  "type": "Real Estate",
+  "address": "18 Holme Ct, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Mesina Rutstein",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "18 Holme Ct in Newtown — listing photography for Mesina Rutstein, January 2025.",
+  "intro": [
+    "Photographed for Mesina Rutstein's listing in January 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2025",
+      "date": "2025-01-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1951234
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "18 Holme Ct, Newtown — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "18 Holme Ct, Newtown — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "18 Holme Ct, Newtown — photo 3"
+        },
+        {
+          "n": 11,
+          "name": "photo-04",
+          "alt": "18 Holme Ct, Newtown — photo 4"
+        },
+        {
+          "n": 14,
+          "name": "photo-05",
+          "alt": "18 Holme Ct, Newtown — photo 5"
+        },
+        {
+          "n": 17,
+          "name": "photo-06",
+          "alt": "18 Holme Ct, Newtown — photo 6"
+        },
+        {
+          "n": 21,
+          "name": "photo-07",
+          "alt": "18 Holme Ct, Newtown — photo 7"
+        },
+        {
+          "n": 24,
+          "name": "photo-08",
+          "alt": "18 Holme Ct, Newtown — photo 8"
+        }
+      ]
+    }
+  ]
+}

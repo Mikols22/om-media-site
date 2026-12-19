@@ -1,0 +1,92 @@
+{
+  "slug": "1414-s-penn-square-philadelphia",
+  "b2Prefix": "Galleries/projects/1414-s-penn-square-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2023",
+      "date": "2023-01-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 830226
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 13,
+          "name": "photo-04"
+        },
+        {
+          "n": 17,
+          "name": "photo-05"
+        },
+        {
+          "n": 21,
+          "name": "photo-06"
+        },
+        {
+          "n": 25,
+          "name": "photo-07"
+        },
+        {
+          "n": 29,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s215047",
+      "label": "February 2021",
+      "date": "2021-02-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 215047
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 14,
+          "name": "photo-03"
+        },
+        {
+          "n": 20,
+          "name": "photo-04"
+        },
+        {
+          "n": 26,
+          "name": "photo-05"
+        },
+        {
+          "n": 32,
+          "name": "photo-06"
+        },
+        {
+          "n": 39,
+          "name": "photo-07"
+        },
+        {
+          "n": 45,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

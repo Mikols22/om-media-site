@@ -1,0 +1,75 @@
+{
+  "slug": "2012-frankford-ave-philadelphia",
+  "title": "2012 Frankford Ave, Philadelphia",
+  "type": "Real Estate",
+  "address": "2012 Frankford Ave, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "2012 Frankford Ave in Philadelphia — listing photography for Cary Simons, July 2023.",
+  "intro": [
+    "Photographed for Cary Simons's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2023",
+      "date": "2023-07-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1048141
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "2012 Frankford Ave, Philadelphia — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "2012 Frankford Ave, Philadelphia — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "2012 Frankford Ave, Philadelphia — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "2012 Frankford Ave, Philadelphia — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "2012 Frankford Ave, Philadelphia — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "2012 Frankford Ave, Philadelphia — photo 6"
+        },
+        {
+          "n": 17,
+          "name": "photo-07",
+          "alt": "2012 Frankford Ave, Philadelphia — photo 7"
+        },
+        {
+          "n": 20,
+          "name": "photo-08",
+          "alt": "2012 Frankford Ave, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

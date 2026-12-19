@@ -1,0 +1,33 @@
+{
+  "slug": "18-seagull-drive-avalon",
+  "b2Prefix": "Galleries/projects/18-seagull-drive-avalon",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2022",
+      "date": "2022-04-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 556786
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 4,
+          "name": "photo-03"
+        },
+        {
+          "n": 5,
+          "name": "photo-04"
+        }
+      ]
+    }
+  ]
+}

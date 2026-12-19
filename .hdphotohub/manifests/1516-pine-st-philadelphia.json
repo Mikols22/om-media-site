@@ -1,0 +1,92 @@
+{
+  "slug": "1516-pine-st-philadelphia",
+  "b2Prefix": "Galleries/projects/1516-pine-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2022",
+      "date": "2022-02-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 482507
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 16,
+          "name": "photo-02"
+        },
+        {
+          "n": 30,
+          "name": "photo-03"
+        },
+        {
+          "n": 45,
+          "name": "photo-04"
+        },
+        {
+          "n": 59,
+          "name": "photo-05"
+        },
+        {
+          "n": 74,
+          "name": "photo-06"
+        },
+        {
+          "n": 88,
+          "name": "photo-07"
+        },
+        {
+          "n": 103,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s480385",
+      "label": "February 2022",
+      "date": "2022-02-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 480385
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 4,
+          "name": "photo-03"
+        },
+        {
+          "n": 6,
+          "name": "photo-04"
+        },
+        {
+          "n": 7,
+          "name": "photo-05"
+        },
+        {
+          "n": 9,
+          "name": "photo-06"
+        },
+        {
+          "n": 10,
+          "name": "photo-07"
+        },
+        {
+          "n": 12,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "2004-sanbrook-dr-bethlehem",
+  "title": "2004 Sanbrook Dr., Bethlehem",
+  "type": "Real Estate",
+  "address": "2004 Sanbrook Dr., Bethlehem, PA",
+  "locality": "Bethlehem, PA",
+  "client": {
+    "name": "Katie Werner",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "2004 Sanbrook Dr. in Bethlehem — listing photography for Katie Werner, May 2021.",
+  "intro": [
+    "Photographed for Katie Werner's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2021",
+      "date": "2021-05-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 257771
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "2004 Sanbrook Dr., Bethlehem — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "2004 Sanbrook Dr., Bethlehem — photo 2"
+        },
+        {
+          "n": 15,
+          "name": "photo-03",
+          "alt": "2004 Sanbrook Dr., Bethlehem — photo 3"
+        },
+        {
+          "n": 22,
+          "name": "photo-04",
+          "alt": "2004 Sanbrook Dr., Bethlehem — photo 4"
+        },
+        {
+          "n": 30,
+          "name": "photo-05",
+          "alt": "2004 Sanbrook Dr., Bethlehem — photo 5"
+        },
+        {
+          "n": 37,
+          "name": "photo-06",
+          "alt": "2004 Sanbrook Dr., Bethlehem — photo 6"
+        },
+        {
+          "n": 44,
+          "name": "photo-07",
+          "alt": "2004 Sanbrook Dr., Bethlehem — photo 7"
+        },
+        {
+          "n": 51,
+          "name": "photo-08",
+          "alt": "2004 Sanbrook Dr., Bethlehem — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "1510-state-rd-phoenixville",
+  "b2Prefix": "Galleries/projects/1510-state-rd-phoenixville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2021",
+      "date": "2021-08-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 327527
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 4,
+          "name": "photo-03"
+        },
+        {
+          "n": 5,
+          "name": "photo-04"
+        },
+        {
+          "n": 7,
+          "name": "photo-05"
+        },
+        {
+          "n": 8,
+          "name": "photo-06"
+        },
+        {
+          "n": 10,
+          "name": "photo-07"
+        },
+        {
+          "n": 11,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

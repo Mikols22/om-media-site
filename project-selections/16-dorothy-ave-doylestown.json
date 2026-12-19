@@ -1,0 +1,75 @@
+{
+  "slug": "16-dorothy-ave-doylestown",
+  "title": "16 Dorothy Ave, Doylestown",
+  "type": "Real Estate",
+  "address": "16 Dorothy Ave, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Marissa Holmes",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "16 Dorothy Ave in Doylestown — listing photography for Marissa Holmes, April 2025.",
+  "intro": [
+    "Photographed for Marissa Holmes's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2025",
+      "date": "2025-04-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2114134
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "16 Dorothy Ave, Doylestown — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "16 Dorothy Ave, Doylestown — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "16 Dorothy Ave, Doylestown — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "16 Dorothy Ave, Doylestown — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "16 Dorothy Ave, Doylestown — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "16 Dorothy Ave, Doylestown — photo 6"
+        },
+        {
+          "n": 17,
+          "name": "photo-07",
+          "alt": "16 Dorothy Ave, Doylestown — photo 7"
+        },
+        {
+          "n": 20,
+          "name": "photo-08",
+          "alt": "16 Dorothy Ave, Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

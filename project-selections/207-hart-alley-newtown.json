@@ -1,0 +1,75 @@
+{
+  "slug": "207-hart-alley-newtown",
+  "title": "207 Hart Alley, Newtown",
+  "type": "Real Estate",
+  "address": "207 Hart Alley, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Dave Marcolla",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "207 Hart Alley in Newtown — listing photography for Dave Marcolla, April 2021.",
+  "intro": [
+    "Photographed for Dave Marcolla's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2021",
+      "date": "2021-04-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 256368
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "207 Hart Alley, Newtown — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "207 Hart Alley, Newtown — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "207 Hart Alley, Newtown — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "207 Hart Alley, Newtown — photo 4"
+        },
+        {
+          "n": 17,
+          "name": "photo-05",
+          "alt": "207 Hart Alley, Newtown — photo 5"
+        },
+        {
+          "n": 21,
+          "name": "photo-06",
+          "alt": "207 Hart Alley, Newtown — photo 6"
+        },
+        {
+          "n": 25,
+          "name": "photo-07",
+          "alt": "207 Hart Alley, Newtown — photo 7"
+        },
+        {
+          "n": 29,
+          "name": "photo-08",
+          "alt": "207 Hart Alley, Newtown — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "2026-green-st-philadelphia",
+  "title": "2026 green st, Philadelphia",
+  "type": "Real Estate",
+  "address": "2026 green st, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "2026 green st in Philadelphia — listing photography for Cary Simons, April 2023.",
+  "intro": [
+    "Photographed for Cary Simons's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2023",
+      "date": "2023-04-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 940527
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "2026 green st, Philadelphia — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "2026 green st, Philadelphia — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "2026 green st, Philadelphia — photo 3"
+        },
+        {
+          "n": 18,
+          "name": "photo-04",
+          "alt": "2026 green st, Philadelphia — photo 4"
+        },
+        {
+          "n": 24,
+          "name": "photo-05",
+          "alt": "2026 green st, Philadelphia — photo 5"
+        },
+        {
+          "n": 30,
+          "name": "photo-06",
+          "alt": "2026 green st, Philadelphia — photo 6"
+        },
+        {
+          "n": 35,
+          "name": "photo-07",
+          "alt": "2026 green st, Philadelphia — photo 7"
+        },
+        {
+          "n": 41,
+          "name": "photo-08",
+          "alt": "2026 green st, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

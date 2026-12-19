@@ -1,0 +1,75 @@
+{
+  "slug": "15-henley-dr-glen-mills",
+  "title": "15 Henley Dr, Glen Mills",
+  "type": "Real Estate",
+  "address": "15 Henley Dr, Glen Mills, PA",
+  "locality": "Glen Mills, PA",
+  "client": {
+    "name": "Jason Kravitz",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "15 Henley Dr in Glen Mills — listing photography for Jason Kravitz, June 2022.",
+  "intro": [
+    "Photographed for Jason Kravitz's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2022",
+      "date": "2022-06-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 628409
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "15 Henley Dr, Glen Mills — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "15 Henley Dr, Glen Mills — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "15 Henley Dr, Glen Mills — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "15 Henley Dr, Glen Mills — photo 4"
+        },
+        {
+          "n": 17,
+          "name": "photo-05",
+          "alt": "15 Henley Dr, Glen Mills — photo 5"
+        },
+        {
+          "n": 21,
+          "name": "photo-06",
+          "alt": "15 Henley Dr, Glen Mills — photo 6"
+        },
+        {
+          "n": 25,
+          "name": "photo-07",
+          "alt": "15 Henley Dr, Glen Mills — photo 7"
+        },
+        {
+          "n": 29,
+          "name": "photo-08",
+          "alt": "15 Henley Dr, Glen Mills — photo 8"
+        }
+      ]
+    }
+  ]
+}

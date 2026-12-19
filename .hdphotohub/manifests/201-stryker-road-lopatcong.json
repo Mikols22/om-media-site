@@ -1,0 +1,49 @@
+{
+  "slug": "201-stryker-road-lopatcong",
+  "b2Prefix": "Galleries/projects/201-stryker-road-lopatcong",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2022",
+      "date": "2022-11-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 773306
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 5,
+          "name": "photo-03"
+        },
+        {
+          "n": 7,
+          "name": "photo-04"
+        },
+        {
+          "n": 10,
+          "name": "photo-05"
+        },
+        {
+          "n": 12,
+          "name": "photo-06"
+        },
+        {
+          "n": 14,
+          "name": "photo-07"
+        },
+        {
+          "n": 16,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

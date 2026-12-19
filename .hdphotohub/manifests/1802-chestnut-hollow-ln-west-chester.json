@@ -1,0 +1,49 @@
+{
+  "slug": "1802-chestnut-hollow-ln-west-chester",
+  "b2Prefix": "Galleries/projects/1802-chestnut-hollow-ln-west-chester",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2023",
+      "date": "2023-10-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1155577
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 17,
+          "name": "photo-02"
+        },
+        {
+          "n": 33,
+          "name": "photo-03"
+        },
+        {
+          "n": 49,
+          "name": "photo-04"
+        },
+        {
+          "n": 64,
+          "name": "photo-05"
+        },
+        {
+          "n": 80,
+          "name": "photo-06"
+        },
+        {
+          "n": 96,
+          "name": "photo-07"
+        },
+        {
+          "n": 112,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

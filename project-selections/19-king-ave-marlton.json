@@ -1,0 +1,75 @@
+{
+  "slug": "19-king-ave-marlton",
+  "title": "19 King Ave, Marlton",
+  "type": "Real Estate",
+  "address": "19 King Ave, Marlton, NJ",
+  "locality": "Marlton, NJ",
+  "client": {
+    "name": "Juliana Martell",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "19 King Ave in Marlton — listing photography for Juliana Martell, May 2023.",
+  "intro": [
+    "Photographed for Juliana Martell's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 987371
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "19 King Ave, Marlton — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "19 King Ave, Marlton — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "19 King Ave, Marlton — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "19 King Ave, Marlton — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "19 King Ave, Marlton — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "19 King Ave, Marlton — photo 6"
+        },
+        {
+          "n": 18,
+          "name": "photo-07",
+          "alt": "19 King Ave, Marlton — photo 7"
+        },
+        {
+          "n": 21,
+          "name": "photo-08",
+          "alt": "19 King Ave, Marlton — photo 8"
+        }
+      ]
+    }
+  ]
+}

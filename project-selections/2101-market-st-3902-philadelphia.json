@@ -1,0 +1,75 @@
+{
+  "slug": "2101-market-st-3902-philadelphia",
+  "title": "2101 Market St #3902, Philadelphia",
+  "type": "Real Estate",
+  "address": "2101 Market St #3902, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Jason Kravitz",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "2101 Market St #3902 in Philadelphia — listing photography for Jason Kravitz, December 2023.",
+  "intro": [
+    "Photographed for Jason Kravitz's listing in December 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2023",
+      "date": "2023-12-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1232128
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "2101 Market St #3902, Philadelphia — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "2101 Market St #3902, Philadelphia — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "2101 Market St #3902, Philadelphia — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "2101 Market St #3902, Philadelphia — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "2101 Market St #3902, Philadelphia — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "2101 Market St #3902, Philadelphia — photo 6"
+        },
+        {
+          "n": 17,
+          "name": "photo-07",
+          "alt": "2101 Market St #3902, Philadelphia — photo 7"
+        },
+        {
+          "n": 20,
+          "name": "photo-08",
+          "alt": "2101 Market St #3902, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

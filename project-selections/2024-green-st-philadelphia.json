@@ -1,0 +1,126 @@
+{
+  "slug": "2024-green-st-philadelphia",
+  "title": "2024 Green St, Philadelphia",
+  "type": "Real Estate",
+  "address": "2024 Green St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "2024 Green St in Philadelphia — listing photography for Cary Simons, February 2025.",
+  "intro": [
+    "Photographed for Cary Simons's listing in February 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2025",
+      "date": "2025-02-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1985288
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "2024 Green St, Philadelphia — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "2024 Green St, Philadelphia — photo 2"
+        },
+        {
+          "n": 14,
+          "name": "photo-03",
+          "alt": "2024 Green St, Philadelphia — photo 3"
+        },
+        {
+          "n": 20,
+          "name": "photo-04",
+          "alt": "2024 Green St, Philadelphia — photo 4"
+        },
+        {
+          "n": 26,
+          "name": "photo-05",
+          "alt": "2024 Green St, Philadelphia — photo 5"
+        },
+        {
+          "n": 32,
+          "name": "photo-06",
+          "alt": "2024 Green St, Philadelphia — photo 6"
+        },
+        {
+          "n": 39,
+          "name": "photo-07",
+          "alt": "2024 Green St, Philadelphia — photo 7"
+        },
+        {
+          "n": 45,
+          "name": "photo-08",
+          "alt": "2024 Green St, Philadelphia — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s1678257",
+      "label": "August 2024",
+      "date": "2024-08-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1678257
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "2024 Green St, Philadelphia — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "2024 Green St, Philadelphia — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "2024 Green St, Philadelphia — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "2024 Green St, Philadelphia — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "2024 Green St, Philadelphia — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "2024 Green St, Philadelphia — photo 6"
+        },
+        {
+          "n": 18,
+          "name": "photo-07",
+          "alt": "2024 Green St, Philadelphia — photo 7"
+        },
+        {
+          "n": 21,
+          "name": "photo-08",
+          "alt": "2024 Green St, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}
