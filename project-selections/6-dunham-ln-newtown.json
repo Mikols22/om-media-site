@@ -1,0 +1,75 @@
+{
+  "slug": "6-dunham-ln-newtown",
+  "title": "6 Dunham Ln, Newtown",
+  "type": "Real Estate",
+  "address": "6 Dunham Ln, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Martin Millner",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "6 Dunham Ln in Newtown — listing photography for Martin Millner, April 2025.",
+  "intro": [
+    "Photographed for Martin Millner's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2025",
+      "date": "2025-04-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2120619
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "photo-01",
+          "alt": "6 Dunham Ln, Newtown — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "6 Dunham Ln, Newtown — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "6 Dunham Ln, Newtown — photo 3"
+        },
+        {
+          "n": 15,
+          "name": "photo-04",
+          "alt": "6 Dunham Ln, Newtown — photo 4"
+        },
+        {
+          "n": 19,
+          "name": "photo-05",
+          "alt": "6 Dunham Ln, Newtown — photo 5"
+        },
+        {
+          "n": 24,
+          "name": "photo-06",
+          "alt": "6 Dunham Ln, Newtown — photo 6"
+        },
+        {
+          "n": 28,
+          "name": "photo-07",
+          "alt": "6 Dunham Ln, Newtown — photo 7"
+        },
+        {
+          "n": 33,
+          "name": "photo-08",
+          "alt": "6 Dunham Ln, Newtown — photo 8"
+        }
+      ]
+    }
+  ]
+}

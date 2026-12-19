@@ -1,0 +1,75 @@
+{
+  "slug": "720-s-2nd-st-g-philadelphia",
+  "title": "720 S 2nd St #G, Philadelphia",
+  "type": "Real Estate",
+  "address": "720 S 2nd St #G, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Melanie Stecura",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "720 S 2nd St #G in Philadelphia — listing photography for Melanie Stecura, July 2023.",
+  "intro": [
+    "Photographed for Melanie Stecura's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2023",
+      "date": "2023-07-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1043557
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "720 S 2nd St #G, Philadelphia — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "720 S 2nd St #G, Philadelphia — photo 2"
+        },
+        {
+          "n": 15,
+          "name": "photo-03",
+          "alt": "720 S 2nd St #G, Philadelphia — photo 3"
+        },
+        {
+          "n": 22,
+          "name": "photo-04",
+          "alt": "720 S 2nd St #G, Philadelphia — photo 4"
+        },
+        {
+          "n": 29,
+          "name": "photo-05",
+          "alt": "720 S 2nd St #G, Philadelphia — photo 5"
+        },
+        {
+          "n": 36,
+          "name": "photo-06",
+          "alt": "720 S 2nd St #G, Philadelphia — photo 6"
+        },
+        {
+          "n": 43,
+          "name": "photo-07",
+          "alt": "720 S 2nd St #G, Philadelphia — photo 7"
+        },
+        {
+          "n": 50,
+          "name": "photo-08",
+          "alt": "720 S 2nd St #G, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

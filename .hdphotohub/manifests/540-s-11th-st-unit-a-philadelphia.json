@@ -1,0 +1,49 @@
+{
+  "slug": "540-s-11th-st-unit-a-philadelphia",
+  "b2Prefix": "Galleries/projects/540-s-11th-st-unit-a-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2022",
+      "date": "2022-11-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 802440
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 14,
+          "name": "photo-05"
+        },
+        {
+          "n": 17,
+          "name": "photo-06"
+        },
+        {
+          "n": 20,
+          "name": "photo-07"
+        },
+        {
+          "n": 23,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

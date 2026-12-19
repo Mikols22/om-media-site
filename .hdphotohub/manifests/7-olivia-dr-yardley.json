@@ -1,0 +1,49 @@
+{
+  "slug": "7-olivia-dr-yardley",
+  "b2Prefix": "Galleries/projects/7-olivia-dr-yardley",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2024",
+      "date": "2024-03-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1363664
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 12,
+          "name": "photo-03"
+        },
+        {
+          "n": 18,
+          "name": "photo-04"
+        },
+        {
+          "n": 24,
+          "name": "photo-05"
+        },
+        {
+          "n": 30,
+          "name": "photo-06"
+        },
+        {
+          "n": 35,
+          "name": "photo-07"
+        },
+        {
+          "n": 41,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

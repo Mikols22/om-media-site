@@ -1,0 +1,49 @@
+{
+  "slug": "7290-mill-spring-dr-ambler",
+  "b2Prefix": "Galleries/projects/7290-mill-spring-dr-ambler",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 956896
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 11,
+          "name": "photo-02"
+        },
+        {
+          "n": 22,
+          "name": "photo-03"
+        },
+        {
+          "n": 32,
+          "name": "photo-04"
+        },
+        {
+          "n": 43,
+          "name": "photo-05"
+        },
+        {
+          "n": 53,
+          "name": "photo-06"
+        },
+        {
+          "n": 64,
+          "name": "photo-07"
+        },
+        {
+          "n": 74,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

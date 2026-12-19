@@ -1,0 +1,49 @@
+{
+  "slug": "6548-cuttalossa-rd-new-hope",
+  "b2Prefix": "Galleries/projects/6548-cuttalossa-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2024",
+      "date": "2024-04-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1439041
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 11,
+          "name": "photo-02"
+        },
+        {
+          "n": 20,
+          "name": "photo-03"
+        },
+        {
+          "n": 30,
+          "name": "photo-04"
+        },
+        {
+          "n": 40,
+          "name": "photo-05"
+        },
+        {
+          "n": 50,
+          "name": "photo-06"
+        },
+        {
+          "n": 59,
+          "name": "photo-07"
+        },
+        {
+          "n": 69,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

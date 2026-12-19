@@ -1,0 +1,49 @@
+{
+  "slug": "5552-meetinghouse-rd-pipersville",
+  "b2Prefix": "Galleries/projects/5552-meetinghouse-rd-pipersville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2024",
+      "date": "2024-04-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1357519
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 12,
+          "name": "photo-02"
+        },
+        {
+          "n": 22,
+          "name": "photo-03"
+        },
+        {
+          "n": 33,
+          "name": "photo-04"
+        },
+        {
+          "n": 44,
+          "name": "photo-05"
+        },
+        {
+          "n": 55,
+          "name": "photo-06"
+        },
+        {
+          "n": 65,
+          "name": "photo-07"
+        },
+        {
+          "n": 76,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

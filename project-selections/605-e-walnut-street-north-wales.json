@@ -1,0 +1,75 @@
+{
+  "slug": "605-e-walnut-street-north-wales",
+  "title": "605 E Walnut Street, North Wales",
+  "type": "Real Estate",
+  "address": "605 E Walnut Street, North Wales, PA",
+  "locality": "North Wales, PA",
+  "client": {
+    "name": "Katy Keyes",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "605 E Walnut Street in North Wales — listing photography for Katy Keyes, April 2024.",
+  "intro": [
+    "Photographed for Katy Keyes's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2024",
+      "date": "2024-04-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1388700
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "605 E Walnut Street, North Wales — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "605 E Walnut Street, North Wales — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "605 E Walnut Street, North Wales — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "605 E Walnut Street, North Wales — photo 4"
+        },
+        {
+          "n": 11,
+          "name": "photo-05",
+          "alt": "605 E Walnut Street, North Wales — photo 5"
+        },
+        {
+          "n": 14,
+          "name": "photo-06",
+          "alt": "605 E Walnut Street, North Wales — photo 6"
+        },
+        {
+          "n": 16,
+          "name": "photo-07",
+          "alt": "605 E Walnut Street, North Wales — photo 7"
+        },
+        {
+          "n": 19,
+          "name": "photo-08",
+          "alt": "605 E Walnut Street, North Wales — photo 8"
+        }
+      ]
+    }
+  ]
+}

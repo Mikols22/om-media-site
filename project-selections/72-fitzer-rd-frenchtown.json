@@ -1,0 +1,75 @@
+{
+  "slug": "72-fitzer-rd-frenchtown",
+  "title": "72 Fitzer Rd, Frenchtown",
+  "type": "Real Estate",
+  "address": "72 Fitzer Rd, Frenchtown, NJ",
+  "locality": "Frenchtown, NJ",
+  "client": {
+    "name": "Devon LeCompte",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "72 Fitzer Rd in Frenchtown — listing photography for Devon LeCompte, August 2023.",
+  "intro": [
+    "Photographed for Devon LeCompte's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2023",
+      "date": "2023-08-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1093621
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "72 Fitzer Rd, Frenchtown — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "72 Fitzer Rd, Frenchtown — photo 2"
+        },
+        {
+          "n": 21,
+          "name": "photo-03",
+          "alt": "72 Fitzer Rd, Frenchtown — photo 3"
+        },
+        {
+          "n": 31,
+          "name": "photo-04",
+          "alt": "72 Fitzer Rd, Frenchtown — photo 4"
+        },
+        {
+          "n": 40,
+          "name": "photo-05",
+          "alt": "72 Fitzer Rd, Frenchtown — photo 5"
+        },
+        {
+          "n": 50,
+          "name": "photo-06",
+          "alt": "72 Fitzer Rd, Frenchtown — photo 6"
+        },
+        {
+          "n": 60,
+          "name": "photo-07",
+          "alt": "72 Fitzer Rd, Frenchtown — photo 7"
+        },
+        {
+          "n": 70,
+          "name": "photo-08",
+          "alt": "72 Fitzer Rd, Frenchtown — photo 8"
+        }
+      ]
+    }
+  ]
+}

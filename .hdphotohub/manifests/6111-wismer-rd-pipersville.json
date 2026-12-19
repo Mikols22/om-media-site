@@ -1,0 +1,49 @@
+{
+  "slug": "6111-wismer-rd-pipersville",
+  "b2Prefix": "Galleries/projects/6111-wismer-rd-pipersville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2024",
+      "date": "2024-05-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1470792
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 11,
+          "name": "photo-02"
+        },
+        {
+          "n": 22,
+          "name": "photo-03"
+        },
+        {
+          "n": 32,
+          "name": "photo-04"
+        },
+        {
+          "n": 43,
+          "name": "photo-05"
+        },
+        {
+          "n": 53,
+          "name": "photo-06"
+        },
+        {
+          "n": 64,
+          "name": "photo-07"
+        },
+        {
+          "n": 74,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

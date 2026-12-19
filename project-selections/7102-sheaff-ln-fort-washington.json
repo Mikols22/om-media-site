@@ -1,0 +1,75 @@
+{
+  "slug": "7102-sheaff-ln-fort-washington",
+  "title": "7102 Sheaff Ln, Fort Washington",
+  "type": "Real Estate",
+  "address": "7102 Sheaff Ln, Fort Washington, PA",
+  "locality": "Fort Washington, PA",
+  "client": {
+    "name": "Wendie Steffens",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "7102 Sheaff Ln in Fort Washington — listing photography for Wendie Steffens, September 2022.",
+  "intro": [
+    "Photographed for Wendie Steffens's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2022",
+      "date": "2022-09-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 745900
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "7102 Sheaff Ln, Fort Washington — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "7102 Sheaff Ln, Fort Washington — photo 2"
+        },
+        {
+          "n": 17,
+          "name": "photo-03",
+          "alt": "7102 Sheaff Ln, Fort Washington — photo 3"
+        },
+        {
+          "n": 25,
+          "name": "photo-04",
+          "alt": "7102 Sheaff Ln, Fort Washington — photo 4"
+        },
+        {
+          "n": 32,
+          "name": "photo-05",
+          "alt": "7102 Sheaff Ln, Fort Washington — photo 5"
+        },
+        {
+          "n": 40,
+          "name": "photo-06",
+          "alt": "7102 Sheaff Ln, Fort Washington — photo 6"
+        },
+        {
+          "n": 48,
+          "name": "photo-07",
+          "alt": "7102 Sheaff Ln, Fort Washington — photo 7"
+        },
+        {
+          "n": 56,
+          "name": "photo-08",
+          "alt": "7102 Sheaff Ln, Fort Washington — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "73-loretta-cir-richboro",
+  "title": "73 Loretta Cir, Richboro",
+  "type": "Real Estate",
+  "address": "73 Loretta Cir, Richboro, PA",
+  "locality": "Richboro, PA",
+  "client": {
+    "name": "Dave Marcolla",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "73 Loretta Cir in Richboro — listing photography for Dave Marcolla, October 2022.",
+  "intro": [
+    "Photographed for Dave Marcolla's listing in October 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2022",
+      "date": "2022-10-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 769201
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "73 Loretta Cir, Richboro — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "73 Loretta Cir, Richboro — photo 2"
+        },
+        {
+          "n": 18,
+          "name": "photo-03",
+          "alt": "73 Loretta Cir, Richboro — photo 3"
+        },
+        {
+          "n": 26,
+          "name": "photo-04",
+          "alt": "73 Loretta Cir, Richboro — photo 4"
+        },
+        {
+          "n": 35,
+          "name": "photo-05",
+          "alt": "73 Loretta Cir, Richboro — photo 5"
+        },
+        {
+          "n": 43,
+          "name": "photo-06",
+          "alt": "73 Loretta Cir, Richboro — photo 6"
+        },
+        {
+          "n": 52,
+          "name": "photo-07",
+          "alt": "73 Loretta Cir, Richboro — photo 7"
+        },
+        {
+          "n": 59,
+          "name": "photo-08",
+          "alt": "73 Loretta Cir, Richboro — photo 8"
+        }
+      ]
+    }
+  ]
+}

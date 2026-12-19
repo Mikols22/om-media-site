@@ -1,0 +1,75 @@
+{
+  "slug": "532-skunk-hollow-road-chalfont",
+  "title": "532 Skunk Hollow Road, Chalfont",
+  "type": "Real Estate",
+  "address": "532 Skunk Hollow Road, Chalfont, PA",
+  "locality": "Chalfont, PA",
+  "client": {
+    "name": "Martin Millner",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "532 Skunk Hollow Road in Chalfont — listing photography for Martin Millner, April 2021.",
+  "intro": [
+    "Photographed for Martin Millner's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2021",
+      "date": "2021-04-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 239723
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "532 Skunk Hollow Road, Chalfont — photo 1"
+        },
+        {
+          "n": 10,
+          "name": "photo-02",
+          "alt": "532 Skunk Hollow Road, Chalfont — photo 2"
+        },
+        {
+          "n": 19,
+          "name": "photo-03",
+          "alt": "532 Skunk Hollow Road, Chalfont — photo 3"
+        },
+        {
+          "n": 28,
+          "name": "photo-04",
+          "alt": "532 Skunk Hollow Road, Chalfont — photo 4"
+        },
+        {
+          "n": 37,
+          "name": "photo-05",
+          "alt": "532 Skunk Hollow Road, Chalfont — photo 5"
+        },
+        {
+          "n": 46,
+          "name": "photo-06",
+          "alt": "532 Skunk Hollow Road, Chalfont — photo 6"
+        },
+        {
+          "n": 55,
+          "name": "photo-07",
+          "alt": "532 Skunk Hollow Road, Chalfont — photo 7"
+        },
+        {
+          "n": 64,
+          "name": "photo-08",
+          "alt": "532 Skunk Hollow Road, Chalfont — photo 8"
+        }
+      ]
+    }
+  ]
+}

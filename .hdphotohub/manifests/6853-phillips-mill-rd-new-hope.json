@@ -1,0 +1,49 @@
+{
+  "slug": "6853-phillips-mill-rd-new-hope",
+  "b2Prefix": "Galleries/projects/6853-phillips-mill-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2025",
+      "date": "2025-07-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2420948
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 6,
+          "name": "photo-03"
+        },
+        {
+          "n": 9,
+          "name": "photo-04"
+        },
+        {
+          "n": 13,
+          "name": "photo-05"
+        },
+        {
+          "n": 15,
+          "name": "photo-06"
+        },
+        {
+          "n": 17,
+          "name": "photo-07"
+        },
+        {
+          "n": 20,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "73-hermitage-new-hope",
+  "b2Prefix": "Galleries/projects/73-hermitage-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2022",
+      "date": "2022-06-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 615531
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 12,
+          "name": "photo-04"
+        },
+        {
+          "n": 15,
+          "name": "photo-05"
+        },
+        {
+          "n": 19,
+          "name": "photo-06"
+        },
+        {
+          "n": 22,
+          "name": "photo-07"
+        },
+        {
+          "n": 26,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

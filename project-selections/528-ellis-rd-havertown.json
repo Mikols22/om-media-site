@@ -1,0 +1,75 @@
+{
+  "slug": "528-ellis-rd-havertown",
+  "title": "528 Ellis Rd, Havertown",
+  "type": "Real Estate",
+  "address": "528 Ellis Rd, Havertown, PA",
+  "locality": "Havertown, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "528 Ellis Rd in Havertown — listing photography for Cary Simons, October 2024.",
+  "intro": [
+    "Photographed for Cary Simons's listing in October 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2024",
+      "date": "2024-10-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1780288
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "528 Ellis Rd, Havertown — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "528 Ellis Rd, Havertown — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "528 Ellis Rd, Havertown — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "528 Ellis Rd, Havertown — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "528 Ellis Rd, Havertown — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "528 Ellis Rd, Havertown — photo 6"
+        },
+        {
+          "n": 26,
+          "name": "photo-07",
+          "alt": "528 Ellis Rd, Havertown — photo 7"
+        },
+        {
+          "n": 30,
+          "name": "photo-08",
+          "alt": "528 Ellis Rd, Havertown — photo 8"
+        }
+      ]
+    }
+  ]
+}

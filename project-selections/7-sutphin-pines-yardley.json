@@ -1,0 +1,75 @@
+{
+  "slug": "7-sutphin-pines-yardley",
+  "title": "7 Sutphin Pines, Yardley",
+  "type": "Real Estate",
+  "address": "7 Sutphin Pines, Yardley, PA",
+  "locality": "Yardley, PA",
+  "client": {
+    "name": "Martin Millner",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "7 Sutphin Pines in Yardley — listing photography for Martin Millner, February 2024.",
+  "intro": [
+    "Photographed for Martin Millner's listing in February 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2024",
+      "date": "2024-02-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1335731
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "7 Sutphin Pines, Yardley — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "7 Sutphin Pines, Yardley — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "7 Sutphin Pines, Yardley — photo 3"
+        },
+        {
+          "n": 12,
+          "name": "photo-04",
+          "alt": "7 Sutphin Pines, Yardley — photo 4"
+        },
+        {
+          "n": 16,
+          "name": "photo-05",
+          "alt": "7 Sutphin Pines, Yardley — photo 5"
+        },
+        {
+          "n": 20,
+          "name": "photo-06",
+          "alt": "7 Sutphin Pines, Yardley — photo 6"
+        },
+        {
+          "n": 23,
+          "name": "photo-07",
+          "alt": "7 Sutphin Pines, Yardley — photo 7"
+        },
+        {
+          "n": 27,
+          "name": "photo-08",
+          "alt": "7 Sutphin Pines, Yardley — photo 8"
+        }
+      ]
+    }
+  ]
+}

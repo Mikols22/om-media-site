@@ -1,0 +1,75 @@
+{
+  "slug": "631-cricket-ave-glenside",
+  "title": "631 Cricket Ave, Glenside",
+  "type": "Real Estate",
+  "address": "631 Cricket Ave, Glenside, PA",
+  "locality": "Glenside, PA",
+  "client": {
+    "name": "Katy Keyes",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "631 Cricket Ave in Glenside — listing photography for Katy Keyes, July 2023.",
+  "intro": [
+    "Photographed for Katy Keyes's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2023",
+      "date": "2023-07-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1051709
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "631 Cricket Ave, Glenside — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "631 Cricket Ave, Glenside — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "631 Cricket Ave, Glenside — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "631 Cricket Ave, Glenside — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "631 Cricket Ave, Glenside — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "631 Cricket Ave, Glenside — photo 6"
+        },
+        {
+          "n": 26,
+          "name": "photo-07",
+          "alt": "631 Cricket Ave, Glenside — photo 7"
+        },
+        {
+          "n": 30,
+          "name": "photo-08",
+          "alt": "631 Cricket Ave, Glenside — photo 8"
+        }
+      ]
+    }
+  ]
+}

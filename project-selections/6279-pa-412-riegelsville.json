@@ -1,0 +1,75 @@
+{
+  "slug": "6279-pa-412-riegelsville",
+  "title": "6279 PA-412, Riegelsville",
+  "type": "Real Estate",
+  "address": "6279 PA-412, Riegelsville, PA",
+  "locality": "Riegelsville, PA",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "6279 PA-412 in Riegelsville — listing photography for Ali Jankowski, February 2021.",
+  "intro": [
+    "Photographed for Ali Jankowski's listing in February 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2021",
+      "date": "2021-02-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 203439
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "6279 PA-412, Riegelsville — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "6279 PA-412, Riegelsville — photo 2"
+        },
+        {
+          "n": 11,
+          "name": "photo-03",
+          "alt": "6279 PA-412, Riegelsville — photo 3"
+        },
+        {
+          "n": 16,
+          "name": "photo-04",
+          "alt": "6279 PA-412, Riegelsville — photo 4"
+        },
+        {
+          "n": 22,
+          "name": "photo-05",
+          "alt": "6279 PA-412, Riegelsville — photo 5"
+        },
+        {
+          "n": 27,
+          "name": "photo-06",
+          "alt": "6279 PA-412, Riegelsville — photo 6"
+        },
+        {
+          "n": 32,
+          "name": "photo-07",
+          "alt": "6279 PA-412, Riegelsville — photo 7"
+        },
+        {
+          "n": 37,
+          "name": "photo-08",
+          "alt": "6279 PA-412, Riegelsville — photo 8"
+        }
+      ]
+    }
+  ]
+}

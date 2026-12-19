@@ -1,0 +1,70 @@
+{
+  "slug": "61-golfview-rd-doylestown",
+  "title": "61 Golfview Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "61 Golfview Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Dana Lansing",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "61 Golfview Rd in Doylestown — listing photography for Dana Lansing, August 2022.",
+  "intro": [
+    "Photographed for Dana Lansing's listing in August 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2022",
+      "date": "2022-08-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 492094
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "61 Golfview Rd, Doylestown — photo 1"
+        },
+        {
+          "n": 18,
+          "name": "photo-02",
+          "alt": "61 Golfview Rd, Doylestown — photo 2"
+        },
+        {
+          "n": 35,
+          "name": "photo-03",
+          "alt": "61 Golfview Rd, Doylestown — photo 3"
+        },
+        {
+          "n": 52,
+          "name": "photo-04",
+          "alt": "61 Golfview Rd, Doylestown — photo 4"
+        },
+        {
+          "n": 68,
+          "name": "photo-05",
+          "alt": "61 Golfview Rd, Doylestown — photo 5"
+        },
+        {
+          "n": 85,
+          "name": "photo-06",
+          "alt": "61 Golfview Rd, Doylestown — photo 6"
+        },
+        {
+          "n": 102,
+          "name": "photo-07",
+          "alt": "61 Golfview Rd, Doylestown — photo 7"
+        }
+      ]
+    }
+  ]
+}

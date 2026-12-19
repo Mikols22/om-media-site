@@ -1,0 +1,80 @@
+{
+  "slug": "560-s-bryn-mawr-ave-bryn-mawr",
+  "b2Prefix": "Galleries/projects/560-s-bryn-mawr-ave-bryn-mawr",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2024",
+      "date": "2024-02-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1297572
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        }
+      ]
+    },
+    {
+      "id": "s1271083",
+      "label": "January 2024",
+      "date": "2024-01-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1271083
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 13,
+          "name": "photo-04"
+        },
+        {
+          "n": 18,
+          "name": "photo-05"
+        },
+        {
+          "n": 22,
+          "name": "photo-06"
+        },
+        {
+          "n": 26,
+          "name": "photo-07"
+        },
+        {
+          "n": 30,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

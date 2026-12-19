@@ -1,0 +1,49 @@
+{
+  "slug": "711-lippincott-ave-moorestown",
+  "b2Prefix": "Galleries/projects/711-lippincott-ave-moorestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2024",
+      "date": "2024-07-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1634136
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 6,
+          "name": "photo-03"
+        },
+        {
+          "n": 8,
+          "name": "photo-04"
+        },
+        {
+          "n": 10,
+          "name": "photo-05"
+        },
+        {
+          "n": 12,
+          "name": "photo-06"
+        },
+        {
+          "n": 15,
+          "name": "photo-07"
+        },
+        {
+          "n": 17,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

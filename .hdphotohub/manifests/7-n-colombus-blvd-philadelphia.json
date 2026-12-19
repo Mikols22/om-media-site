@@ -1,0 +1,49 @@
+{
+  "slug": "7-n-colombus-blvd-philadelphia",
+  "b2Prefix": "Galleries/projects/7-n-colombus-blvd-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2021",
+      "date": "2021-02-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 212596
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 12,
+          "name": "photo-02"
+        },
+        {
+          "n": 24,
+          "name": "photo-03"
+        },
+        {
+          "n": 35,
+          "name": "photo-04"
+        },
+        {
+          "n": 46,
+          "name": "photo-05"
+        },
+        {
+          "n": 57,
+          "name": "photo-06"
+        },
+        {
+          "n": 69,
+          "name": "photo-07"
+        },
+        {
+          "n": 80,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

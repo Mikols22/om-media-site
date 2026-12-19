@@ -1,0 +1,75 @@
+{
+  "slug": "67-w-ferry-st-new-hope",
+  "title": "67 W Ferry St, New Hope",
+  "type": "Real Estate",
+  "address": "67 W Ferry St, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Revi Haviv",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "67 W Ferry St in New Hope — listing photography for Revi Haviv, June 2025.",
+  "intro": [
+    "Photographed for Revi Haviv's listing in June 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2025",
+      "date": "2025-06-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2325787
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "67 W Ferry St, New Hope — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "67 W Ferry St, New Hope — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "67 W Ferry St, New Hope — photo 3"
+        },
+        {
+          "n": 11,
+          "name": "photo-04",
+          "alt": "67 W Ferry St, New Hope — photo 4"
+        },
+        {
+          "n": 15,
+          "name": "photo-05",
+          "alt": "67 W Ferry St, New Hope — photo 5"
+        },
+        {
+          "n": 18,
+          "name": "photo-06",
+          "alt": "67 W Ferry St, New Hope — photo 6"
+        },
+        {
+          "n": 22,
+          "name": "photo-07",
+          "alt": "67 W Ferry St, New Hope — photo 7"
+        },
+        {
+          "n": 25,
+          "name": "photo-08",
+          "alt": "67 W Ferry St, New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}

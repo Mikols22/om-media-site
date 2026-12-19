@@ -1,0 +1,49 @@
+{
+  "slug": "6064-stoney-hill-rd-new-hope",
+  "b2Prefix": "Galleries/projects/6064-stoney-hill-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2021",
+      "date": "2021-11-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 415409
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 22,
+          "name": "photo-02"
+        },
+        {
+          "n": 44,
+          "name": "photo-03"
+        },
+        {
+          "n": 65,
+          "name": "photo-04"
+        },
+        {
+          "n": 87,
+          "name": "photo-05"
+        },
+        {
+          "n": 108,
+          "name": "photo-06"
+        },
+        {
+          "n": 130,
+          "name": "photo-07"
+        },
+        {
+          "n": 151,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "615-den-ln-new-hope",
+  "title": "615 Den Ln, New Hope",
+  "type": "Real Estate",
+  "address": "615 Den Ln, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Sarah Peters",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "615 Den Ln in New Hope — listing photography for Sarah Peters, October 2022.",
+  "intro": [
+    "Photographed for Sarah Peters's listing in October 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2022",
+      "date": "2022-10-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 776483
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "615 Den Ln, New Hope — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "615 Den Ln, New Hope — photo 2"
+        },
+        {
+          "n": 15,
+          "name": "photo-03",
+          "alt": "615 Den Ln, New Hope — photo 3"
+        },
+        {
+          "n": 22,
+          "name": "photo-04",
+          "alt": "615 Den Ln, New Hope — photo 4"
+        },
+        {
+          "n": 29,
+          "name": "photo-05",
+          "alt": "615 Den Ln, New Hope — photo 5"
+        },
+        {
+          "n": 36,
+          "name": "photo-06",
+          "alt": "615 Den Ln, New Hope — photo 6"
+        },
+        {
+          "n": 43,
+          "name": "photo-07",
+          "alt": "615 Den Ln, New Hope — photo 7"
+        },
+        {
+          "n": 50,
+          "name": "photo-08",
+          "alt": "615 Den Ln, New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}

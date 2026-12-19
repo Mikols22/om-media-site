@@ -1,0 +1,45 @@
+{
+  "slug": "61-golfview-rd-doylestown",
+  "b2Prefix": "Galleries/projects/61-golfview-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2022",
+      "date": "2022-08-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 492094
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 18,
+          "name": "photo-02"
+        },
+        {
+          "n": 35,
+          "name": "photo-03"
+        },
+        {
+          "n": 52,
+          "name": "photo-04"
+        },
+        {
+          "n": 68,
+          "name": "photo-05"
+        },
+        {
+          "n": 85,
+          "name": "photo-06"
+        },
+        {
+          "n": 102,
+          "name": "photo-07"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "569-conestoga-rd-villanova",
+  "b2Prefix": "Galleries/projects/569-conestoga-rd-villanova",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2021",
+      "date": "2021-10-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 394849
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 9,
+          "name": "photo-02"
+        },
+        {
+          "n": 17,
+          "name": "photo-03"
+        },
+        {
+          "n": 25,
+          "name": "photo-04"
+        },
+        {
+          "n": 34,
+          "name": "photo-05"
+        },
+        {
+          "n": 42,
+          "name": "photo-06"
+        },
+        {
+          "n": 50,
+          "name": "photo-07"
+        },
+        {
+          "n": 58,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

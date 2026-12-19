@@ -1,0 +1,75 @@
+{
+  "slug": "646-rose-hollow-dr-yardley",
+  "title": "646 Rose Hollow Dr, Yardley",
+  "type": "Real Estate",
+  "address": "646 Rose Hollow Dr, Yardley, PA",
+  "locality": "Yardley, PA",
+  "client": {
+    "name": "Mary Mazza",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "646 Rose Hollow Dr in Yardley — listing photography for Mary Mazza, January 2025.",
+  "intro": [
+    "Photographed for Mary Mazza's listing in January 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2025",
+      "date": "2025-01-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1927374
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "646 Rose Hollow Dr, Yardley — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "646 Rose Hollow Dr, Yardley — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "646 Rose Hollow Dr, Yardley — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "646 Rose Hollow Dr, Yardley — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "646 Rose Hollow Dr, Yardley — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "646 Rose Hollow Dr, Yardley — photo 6"
+        },
+        {
+          "n": 17,
+          "name": "photo-07",
+          "alt": "646 Rose Hollow Dr, Yardley — photo 7"
+        },
+        {
+          "n": 20,
+          "name": "photo-08",
+          "alt": "646 Rose Hollow Dr, Yardley — photo 8"
+        }
+      ]
+    }
+  ]
+}

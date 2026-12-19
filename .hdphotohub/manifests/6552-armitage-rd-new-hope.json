@@ -1,0 +1,49 @@
+{
+  "slug": "6552-armitage-rd-new-hope",
+  "b2Prefix": "Galleries/projects/6552-armitage-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2023",
+      "date": "2023-08-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1078980
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 12,
+          "name": "photo-02"
+        },
+        {
+          "n": 22,
+          "name": "photo-03"
+        },
+        {
+          "n": 33,
+          "name": "photo-04"
+        },
+        {
+          "n": 44,
+          "name": "photo-05"
+        },
+        {
+          "n": 55,
+          "name": "photo-06"
+        },
+        {
+          "n": 65,
+          "name": "photo-07"
+        },
+        {
+          "n": 76,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

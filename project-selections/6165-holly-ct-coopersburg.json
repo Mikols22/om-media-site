@@ -1,0 +1,75 @@
+{
+  "slug": "6165-holly-ct-coopersburg",
+  "title": "6165 Holly Ct, Coopersburg",
+  "type": "Real Estate",
+  "address": "6165 Holly Ct, Coopersburg, PA",
+  "locality": "Coopersburg, PA",
+  "client": {
+    "name": "Sky Kiziltug",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "6165 Holly Ct in Coopersburg — listing photography for Sky Kiziltug, August 2021.",
+  "intro": [
+    "Photographed for Sky Kiziltug's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2021",
+      "date": "2021-08-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 337145
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "6165 Holly Ct, Coopersburg — photo 1"
+        },
+        {
+          "n": 10,
+          "name": "photo-02",
+          "alt": "6165 Holly Ct, Coopersburg — photo 2"
+        },
+        {
+          "n": 18,
+          "name": "photo-03",
+          "alt": "6165 Holly Ct, Coopersburg — photo 3"
+        },
+        {
+          "n": 27,
+          "name": "photo-04",
+          "alt": "6165 Holly Ct, Coopersburg — photo 4"
+        },
+        {
+          "n": 35,
+          "name": "photo-05",
+          "alt": "6165 Holly Ct, Coopersburg — photo 5"
+        },
+        {
+          "n": 44,
+          "name": "photo-06",
+          "alt": "6165 Holly Ct, Coopersburg — photo 6"
+        },
+        {
+          "n": 52,
+          "name": "photo-07",
+          "alt": "6165 Holly Ct, Coopersburg — photo 7"
+        },
+        {
+          "n": 61,
+          "name": "photo-08",
+          "alt": "6165 Holly Ct, Coopersburg — photo 8"
+        }
+      ]
+    }
+  ]
+}

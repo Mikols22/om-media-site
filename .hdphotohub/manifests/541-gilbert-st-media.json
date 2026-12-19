@@ -1,0 +1,49 @@
+{
+  "slug": "541-gilbert-st-media",
+  "b2Prefix": "Galleries/projects/541-gilbert-st-media",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2022",
+      "date": "2022-04-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 527760
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 14,
+          "name": "photo-03"
+        },
+        {
+          "n": 21,
+          "name": "photo-04"
+        },
+        {
+          "n": 28,
+          "name": "photo-05"
+        },
+        {
+          "n": 35,
+          "name": "photo-06"
+        },
+        {
+          "n": 41,
+          "name": "photo-07"
+        },
+        {
+          "n": 48,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

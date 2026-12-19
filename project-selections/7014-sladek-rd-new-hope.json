@@ -1,0 +1,75 @@
+{
+  "slug": "7014-sladek-rd-new-hope",
+  "title": "7014 Sladek Rd, New Hope",
+  "type": "Real Estate",
+  "address": "7014 Sladek Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Valerie Patterson",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "7014 Sladek Rd in New Hope — listing photography for Valerie Patterson, September 2023.",
+  "intro": [
+    "Photographed for Valerie Patterson's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2023",
+      "date": "2023-09-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1140933
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "7014 Sladek Rd, New Hope — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "7014 Sladek Rd, New Hope — photo 2"
+        },
+        {
+          "n": 16,
+          "name": "photo-03",
+          "alt": "7014 Sladek Rd, New Hope — photo 3"
+        },
+        {
+          "n": 23,
+          "name": "photo-04",
+          "alt": "7014 Sladek Rd, New Hope — photo 4"
+        },
+        {
+          "n": 31,
+          "name": "photo-05",
+          "alt": "7014 Sladek Rd, New Hope — photo 5"
+        },
+        {
+          "n": 38,
+          "name": "photo-06",
+          "alt": "7014 Sladek Rd, New Hope — photo 6"
+        },
+        {
+          "n": 46,
+          "name": "photo-07",
+          "alt": "7014 Sladek Rd, New Hope — photo 7"
+        },
+        {
+          "n": 53,
+          "name": "photo-08",
+          "alt": "7014 Sladek Rd, New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}

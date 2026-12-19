@@ -1,0 +1,49 @@
+{
+  "slug": "724-st-andrews-rd-philadelphia",
+  "b2Prefix": "Galleries/projects/724-st-andrews-rd-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2021",
+      "date": "2021-05-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 282094
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 15,
+          "name": "photo-02"
+        },
+        {
+          "n": 30,
+          "name": "photo-03"
+        },
+        {
+          "n": 44,
+          "name": "photo-04"
+        },
+        {
+          "n": 58,
+          "name": "photo-05"
+        },
+        {
+          "n": 72,
+          "name": "photo-06"
+        },
+        {
+          "n": 87,
+          "name": "photo-07"
+        },
+        {
+          "n": 101,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

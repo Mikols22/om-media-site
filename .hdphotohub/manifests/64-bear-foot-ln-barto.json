@@ -1,0 +1,49 @@
+{
+  "slug": "64-bear-foot-ln-barto",
+  "b2Prefix": "Galleries/projects/64-bear-foot-ln-barto",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2021",
+      "date": "2021-05-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 260836
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 10,
+          "name": "photo-02"
+        },
+        {
+          "n": 19,
+          "name": "photo-03"
+        },
+        {
+          "n": 28,
+          "name": "photo-04"
+        },
+        {
+          "n": 37,
+          "name": "photo-05"
+        },
+        {
+          "n": 46,
+          "name": "photo-06"
+        },
+        {
+          "n": 55,
+          "name": "photo-07"
+        },
+        {
+          "n": 64,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "510-auburn-ave-wyndmoor",
+  "b2Prefix": "Galleries/projects/510-auburn-ave-wyndmoor",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2025",
+      "date": "2025-04-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2142114
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 9,
+          "name": "photo-02"
+        },
+        {
+          "n": 18,
+          "name": "photo-03"
+        },
+        {
+          "n": 26,
+          "name": "photo-04"
+        },
+        {
+          "n": 34,
+          "name": "photo-05"
+        },
+        {
+          "n": 42,
+          "name": "photo-06"
+        },
+        {
+          "n": 51,
+          "name": "photo-07"
+        },
+        {
+          "n": 59,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

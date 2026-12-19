@@ -1,0 +1,49 @@
+{
+  "slug": "6202-sheaff-ln-fort-washington",
+  "b2Prefix": "Galleries/projects/6202-sheaff-ln-fort-washington",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2022",
+      "date": "2022-02-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 478496
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 13,
+          "name": "photo-02"
+        },
+        {
+          "n": 25,
+          "name": "photo-03"
+        },
+        {
+          "n": 37,
+          "name": "photo-04"
+        },
+        {
+          "n": 50,
+          "name": "photo-05"
+        },
+        {
+          "n": 62,
+          "name": "photo-06"
+        },
+        {
+          "n": 74,
+          "name": "photo-07"
+        },
+        {
+          "n": 86,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

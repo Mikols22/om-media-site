@@ -1,0 +1,49 @@
+{
+  "slug": "57-rickert-dr-yardley",
+  "b2Prefix": "Galleries/projects/57-rickert-dr-yardley",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2021",
+      "date": "2021-11-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 408377
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 9,
+          "name": "photo-02"
+        },
+        {
+          "n": 17,
+          "name": "photo-03"
+        },
+        {
+          "n": 25,
+          "name": "photo-04"
+        },
+        {
+          "n": 33,
+          "name": "photo-05"
+        },
+        {
+          "n": 41,
+          "name": "photo-06"
+        },
+        {
+          "n": 49,
+          "name": "photo-07"
+        },
+        {
+          "n": 57,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

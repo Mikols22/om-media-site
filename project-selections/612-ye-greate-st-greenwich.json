@@ -1,0 +1,75 @@
+{
+  "slug": "612-ye-greate-st-greenwich",
+  "title": "612 Ye Greate St, Greenwich",
+  "type": "Real Estate",
+  "address": "612 Ye Greate St, Greenwich, NJ",
+  "locality": "Greenwich, NJ",
+  "client": {
+    "name": "Juliana Martell",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "612 Ye Greate St in Greenwich — listing photography for Juliana Martell, March 2024.",
+  "intro": [
+    "Photographed for Juliana Martell's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2024",
+      "date": "2024-03-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1371289
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "612 Ye Greate St, Greenwich — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "612 Ye Greate St, Greenwich — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "612 Ye Greate St, Greenwich — photo 3"
+        },
+        {
+          "n": 11,
+          "name": "photo-04",
+          "alt": "612 Ye Greate St, Greenwich — photo 4"
+        },
+        {
+          "n": 15,
+          "name": "photo-05",
+          "alt": "612 Ye Greate St, Greenwich — photo 5"
+        },
+        {
+          "n": 18,
+          "name": "photo-06",
+          "alt": "612 Ye Greate St, Greenwich — photo 6"
+        },
+        {
+          "n": 22,
+          "name": "photo-07",
+          "alt": "612 Ye Greate St, Greenwich — photo 7"
+        },
+        {
+          "n": 25,
+          "name": "photo-08",
+          "alt": "612 Ye Greate St, Greenwich — photo 8"
+        }
+      ]
+    }
+  ]
+}

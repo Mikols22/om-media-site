@@ -1,0 +1,49 @@
+{
+  "slug": "62-midwood-terrace-madison",
+  "b2Prefix": "Galleries/projects/62-midwood-terrace-madison",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2021",
+      "date": "2021-10-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 408040
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 21,
+          "name": "photo-02"
+        },
+        {
+          "n": 42,
+          "name": "photo-03"
+        },
+        {
+          "n": 62,
+          "name": "photo-04"
+        },
+        {
+          "n": 82,
+          "name": "photo-05"
+        },
+        {
+          "n": 102,
+          "name": "photo-06"
+        },
+        {
+          "n": 123,
+          "name": "photo-07"
+        },
+        {
+          "n": 143,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

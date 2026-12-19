@@ -1,0 +1,49 @@
+{
+  "slug": "542-queen-st-philadelphia",
+  "b2Prefix": "Galleries/projects/542-queen-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2023",
+      "date": "2023-03-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 916167
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 11,
+          "name": "photo-02"
+        },
+        {
+          "n": 20,
+          "name": "photo-03"
+        },
+        {
+          "n": 30,
+          "name": "photo-04"
+        },
+        {
+          "n": 40,
+          "name": "photo-05"
+        },
+        {
+          "n": 50,
+          "name": "photo-06"
+        },
+        {
+          "n": 59,
+          "name": "photo-07"
+        },
+        {
+          "n": 69,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

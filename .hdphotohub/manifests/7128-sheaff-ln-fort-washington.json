@@ -1,0 +1,49 @@
+{
+  "slug": "7128-sheaff-ln-fort-washington",
+  "b2Prefix": "Galleries/projects/7128-sheaff-ln-fort-washington",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2023",
+      "date": "2023-04-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 932092
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 15,
+          "name": "photo-03"
+        },
+        {
+          "n": 22,
+          "name": "photo-04"
+        },
+        {
+          "n": 29,
+          "name": "photo-05"
+        },
+        {
+          "n": 36,
+          "name": "photo-06"
+        },
+        {
+          "n": 43,
+          "name": "photo-07"
+        },
+        {
+          "n": 50,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

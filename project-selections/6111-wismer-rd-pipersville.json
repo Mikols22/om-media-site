@@ -1,0 +1,75 @@
+{
+  "slug": "6111-wismer-rd-pipersville",
+  "title": "6111 Wismer Rd, Pipersville",
+  "type": "Real Estate",
+  "address": "6111 Wismer Rd, Pipersville, PA",
+  "locality": "Pipersville, PA",
+  "client": {
+    "name": "Mary Ellen O'Brien",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "6111 Wismer Rd in Pipersville — listing photography for Mary Ellen O'Brien, May 2024.",
+  "intro": [
+    "Photographed for Mary Ellen O'Brien's listing in May 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2024",
+      "date": "2024-05-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1470792
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "6111 Wismer Rd, Pipersville — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "6111 Wismer Rd, Pipersville — photo 2"
+        },
+        {
+          "n": 22,
+          "name": "photo-03",
+          "alt": "6111 Wismer Rd, Pipersville — photo 3"
+        },
+        {
+          "n": 32,
+          "name": "photo-04",
+          "alt": "6111 Wismer Rd, Pipersville — photo 4"
+        },
+        {
+          "n": 43,
+          "name": "photo-05",
+          "alt": "6111 Wismer Rd, Pipersville — photo 5"
+        },
+        {
+          "n": 53,
+          "name": "photo-06",
+          "alt": "6111 Wismer Rd, Pipersville — photo 6"
+        },
+        {
+          "n": 64,
+          "name": "photo-07",
+          "alt": "6111 Wismer Rd, Pipersville — photo 7"
+        },
+        {
+          "n": 74,
+          "name": "photo-08",
+          "alt": "6111 Wismer Rd, Pipersville — photo 8"
+        }
+      ]
+    }
+  ]
+}

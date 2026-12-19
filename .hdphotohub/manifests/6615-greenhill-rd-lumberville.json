@@ -1,0 +1,49 @@
+{
+  "slug": "6615-greenhill-rd-lumberville",
+  "b2Prefix": "Galleries/projects/6615-greenhill-rd-lumberville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2021",
+      "date": "2021-09-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 359057
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 22,
+          "name": "photo-02"
+        },
+        {
+          "n": 42,
+          "name": "photo-03"
+        },
+        {
+          "n": 63,
+          "name": "photo-04"
+        },
+        {
+          "n": 83,
+          "name": "photo-05"
+        },
+        {
+          "n": 104,
+          "name": "photo-06"
+        },
+        {
+          "n": 124,
+          "name": "photo-07"
+        },
+        {
+          "n": 145,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

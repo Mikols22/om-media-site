@@ -1,0 +1,75 @@
+{
+  "slug": "6321-e-valley-green-rd-flourtown",
+  "title": "6321 E Valley Green Rd, Flourtown",
+  "type": "Real Estate",
+  "address": "6321 E Valley Green Rd, Flourtown, PA",
+  "locality": "Flourtown, PA",
+  "client": {
+    "name": "Team Whetzel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "6321 E Valley Green Rd in Flourtown — listing photography for Team Whetzel, March 2022.",
+  "intro": [
+    "Photographed for Team Whetzel's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2022",
+      "date": "2022-03-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 507044
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "6321 E Valley Green Rd, Flourtown — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "6321 E Valley Green Rd, Flourtown — photo 2"
+        },
+        {
+          "n": 16,
+          "name": "photo-03",
+          "alt": "6321 E Valley Green Rd, Flourtown — photo 3"
+        },
+        {
+          "n": 24,
+          "name": "photo-04",
+          "alt": "6321 E Valley Green Rd, Flourtown — photo 4"
+        },
+        {
+          "n": 31,
+          "name": "photo-05",
+          "alt": "6321 E Valley Green Rd, Flourtown — photo 5"
+        },
+        {
+          "n": 39,
+          "name": "photo-06",
+          "alt": "6321 E Valley Green Rd, Flourtown — photo 6"
+        },
+        {
+          "n": 46,
+          "name": "photo-07",
+          "alt": "6321 E Valley Green Rd, Flourtown — photo 7"
+        },
+        {
+          "n": 54,
+          "name": "photo-08",
+          "alt": "6321 E Valley Green Rd, Flourtown — photo 8"
+        }
+      ]
+    }
+  ]
+}

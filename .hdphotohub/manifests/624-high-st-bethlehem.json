@@ -1,0 +1,49 @@
+{
+  "slug": "624-high-st-bethlehem",
+  "b2Prefix": "Galleries/projects/624-high-st-bethlehem",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2021",
+      "date": "2021-07-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 302404
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 14,
+          "name": "photo-04"
+        },
+        {
+          "n": 18,
+          "name": "photo-05"
+        },
+        {
+          "n": 22,
+          "name": "photo-06"
+        },
+        {
+          "n": 27,
+          "name": "photo-07"
+        },
+        {
+          "n": 31,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

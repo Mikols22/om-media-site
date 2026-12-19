@@ -1,0 +1,49 @@
+{
+  "slug": "62-dogwood-hill-princeton",
+  "b2Prefix": "Galleries/projects/62-dogwood-hill-princeton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2022",
+      "date": "2022-04-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 530381
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 10,
+          "name": "photo-02"
+        },
+        {
+          "n": 20,
+          "name": "photo-03"
+        },
+        {
+          "n": 29,
+          "name": "photo-04"
+        },
+        {
+          "n": 38,
+          "name": "photo-05"
+        },
+        {
+          "n": 47,
+          "name": "photo-06"
+        },
+        {
+          "n": 57,
+          "name": "photo-07"
+        },
+        {
+          "n": 66,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

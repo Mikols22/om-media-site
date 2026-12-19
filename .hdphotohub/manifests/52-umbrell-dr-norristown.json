@@ -1,0 +1,49 @@
+{
+  "slug": "52-umbrell-dr-norristown",
+  "b2Prefix": "Galleries/projects/52-umbrell-dr-norristown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2024",
+      "date": "2024-04-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1419777
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 9,
+          "name": "photo-02"
+        },
+        {
+          "n": 17,
+          "name": "photo-03"
+        },
+        {
+          "n": 25,
+          "name": "photo-04"
+        },
+        {
+          "n": 34,
+          "name": "photo-05"
+        },
+        {
+          "n": 42,
+          "name": "photo-06"
+        },
+        {
+          "n": 50,
+          "name": "photo-07"
+        },
+        {
+          "n": 58,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

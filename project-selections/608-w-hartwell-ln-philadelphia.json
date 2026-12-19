@@ -1,0 +1,75 @@
+{
+  "slug": "608-w-hartwell-ln-philadelphia",
+  "title": "608 W Hartwell Ln, Philadelphia",
+  "type": "Real Estate",
+  "address": "608 W Hartwell Ln, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Kim Whetzel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "608 W Hartwell Ln in Philadelphia — listing photography for Kim Whetzel, June 2022.",
+  "intro": [
+    "Photographed for Kim Whetzel's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2022",
+      "date": "2022-06-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 606659
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "608 W Hartwell Ln, Philadelphia — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "608 W Hartwell Ln, Philadelphia — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "608 W Hartwell Ln, Philadelphia — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "608 W Hartwell Ln, Philadelphia — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "608 W Hartwell Ln, Philadelphia — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "608 W Hartwell Ln, Philadelphia — photo 6"
+        },
+        {
+          "n": 18,
+          "name": "photo-07",
+          "alt": "608 W Hartwell Ln, Philadelphia — photo 7"
+        },
+        {
+          "n": 21,
+          "name": "photo-08",
+          "alt": "608 W Hartwell Ln, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "735-brunswick-pike-lambertville",
+  "b2Prefix": "Galleries/projects/735-brunswick-pike-lambertville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2021",
+      "date": "2021-08-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 349006
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 5,
+          "name": "photo-03"
+        },
+        {
+          "n": 7,
+          "name": "photo-04"
+        },
+        {
+          "n": 8,
+          "name": "photo-05"
+        },
+        {
+          "n": 10,
+          "name": "photo-06"
+        },
+        {
+          "n": 12,
+          "name": "photo-07"
+        },
+        {
+          "n": 14,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

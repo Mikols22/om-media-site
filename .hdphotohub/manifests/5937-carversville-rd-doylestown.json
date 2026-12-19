@@ -1,0 +1,49 @@
+{
+  "slug": "5937-carversville-rd-doylestown",
+  "b2Prefix": "Galleries/projects/5937-carversville-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2021",
+      "date": "2021-03-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 224392
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 10,
+          "name": "photo-02"
+        },
+        {
+          "n": 18,
+          "name": "photo-03"
+        },
+        {
+          "n": 27,
+          "name": "photo-04"
+        },
+        {
+          "n": 36,
+          "name": "photo-05"
+        },
+        {
+          "n": 45,
+          "name": "photo-06"
+        },
+        {
+          "n": 53,
+          "name": "photo-07"
+        },
+        {
+          "n": 62,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

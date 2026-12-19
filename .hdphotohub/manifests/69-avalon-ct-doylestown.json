@@ -1,0 +1,49 @@
+{
+  "slug": "69-avalon-ct-doylestown",
+  "b2Prefix": "Galleries/projects/69-avalon-ct-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2022",
+      "date": "2022-11-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 780243
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 14,
+          "name": "photo-03"
+        },
+        {
+          "n": 20,
+          "name": "photo-04"
+        },
+        {
+          "n": 27,
+          "name": "photo-05"
+        },
+        {
+          "n": 33,
+          "name": "photo-06"
+        },
+        {
+          "n": 40,
+          "name": "photo-07"
+        },
+        {
+          "n": 46,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

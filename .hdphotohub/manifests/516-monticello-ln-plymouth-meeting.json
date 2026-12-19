@@ -1,0 +1,49 @@
+{
+  "slug": "516-monticello-ln-plymouth-meeting",
+  "b2Prefix": "Galleries/projects/516-monticello-ln-plymouth-meeting",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2023",
+      "date": "2023-04-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 932094
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 10,
+          "name": "photo-02"
+        },
+        {
+          "n": 20,
+          "name": "photo-03"
+        },
+        {
+          "n": 29,
+          "name": "photo-04"
+        },
+        {
+          "n": 39,
+          "name": "photo-05"
+        },
+        {
+          "n": 48,
+          "name": "photo-06"
+        },
+        {
+          "n": 58,
+          "name": "photo-07"
+        },
+        {
+          "n": 67,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

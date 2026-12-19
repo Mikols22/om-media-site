@@ -1,0 +1,75 @@
+{
+  "slug": "51-rittenhouse-rd-stockton",
+  "title": "51 Rittenhouse Rd, Stockton",
+  "type": "Real Estate",
+  "address": "51 Rittenhouse Rd, Stockton, NJ",
+  "locality": "Stockton, NJ",
+  "client": {
+    "name": "Stefan Dahlmark",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "51 Rittenhouse Rd in Stockton — listing photography for Stefan Dahlmark, January 2022.",
+  "intro": [
+    "Photographed for Stefan Dahlmark's listing in January 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2022",
+      "date": "2022-01-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 451742
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "51 Rittenhouse Rd, Stockton — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "51 Rittenhouse Rd, Stockton — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "51 Rittenhouse Rd, Stockton — photo 3"
+        },
+        {
+          "n": 15,
+          "name": "photo-04",
+          "alt": "51 Rittenhouse Rd, Stockton — photo 4"
+        },
+        {
+          "n": 19,
+          "name": "photo-05",
+          "alt": "51 Rittenhouse Rd, Stockton — photo 5"
+        },
+        {
+          "n": 24,
+          "name": "photo-06",
+          "alt": "51 Rittenhouse Rd, Stockton — photo 6"
+        },
+        {
+          "n": 28,
+          "name": "photo-07",
+          "alt": "51 Rittenhouse Rd, Stockton — photo 7"
+        },
+        {
+          "n": 33,
+          "name": "photo-08",
+          "alt": "51 Rittenhouse Rd, Stockton — photo 8"
+        }
+      ]
+    }
+  ]
+}

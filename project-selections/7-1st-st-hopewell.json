@@ -1,0 +1,75 @@
+{
+  "slug": "7-1st-st-hopewell",
+  "title": "7 1st St, Hopewell",
+  "type": "Real Estate",
+  "address": "7 1st St, Hopewell, NJ",
+  "locality": "Hopewell, NJ",
+  "client": {
+    "name": "Ally Steffens",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "7 1st St in Hopewell — listing photography for Ally Steffens, March 2024.",
+  "intro": [
+    "Photographed for Ally Steffens's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2024",
+      "date": "2024-03-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1327201
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "7 1st St, Hopewell — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "7 1st St, Hopewell — photo 2"
+        },
+        {
+          "n": 16,
+          "name": "photo-03",
+          "alt": "7 1st St, Hopewell — photo 3"
+        },
+        {
+          "n": 23,
+          "name": "photo-04",
+          "alt": "7 1st St, Hopewell — photo 4"
+        },
+        {
+          "n": 30,
+          "name": "photo-05",
+          "alt": "7 1st St, Hopewell — photo 5"
+        },
+        {
+          "n": 37,
+          "name": "photo-06",
+          "alt": "7 1st St, Hopewell — photo 6"
+        },
+        {
+          "n": 45,
+          "name": "photo-07",
+          "alt": "7 1st St, Hopewell — photo 7"
+        },
+        {
+          "n": 52,
+          "name": "photo-08",
+          "alt": "7 1st St, Hopewell — photo 8"
+        }
+      ]
+    }
+  ]
+}

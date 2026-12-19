@@ -1,0 +1,49 @@
+{
+  "slug": "720-s-2nd-st-g-philadelphia",
+  "b2Prefix": "Galleries/projects/720-s-2nd-st-g-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2023",
+      "date": "2023-07-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1043557
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 15,
+          "name": "photo-03"
+        },
+        {
+          "n": 22,
+          "name": "photo-04"
+        },
+        {
+          "n": 29,
+          "name": "photo-05"
+        },
+        {
+          "n": 36,
+          "name": "photo-06"
+        },
+        {
+          "n": 43,
+          "name": "photo-07"
+        },
+        {
+          "n": 50,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "519-waterview-pl-new-hope",
+  "title": "519 Waterview Pl, New Hope",
+  "type": "Real Estate",
+  "address": "519 Waterview Pl, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Louise Williamson",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "519 Waterview Pl in New Hope — listing photography for Louise Williamson, February 2022.",
+  "intro": [
+    "Photographed for Louise Williamson's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2022",
+      "date": "2022-02-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 463134
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "519 Waterview Pl, New Hope — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "519 Waterview Pl, New Hope — photo 2"
+        },
+        {
+          "n": 16,
+          "name": "photo-03",
+          "alt": "519 Waterview Pl, New Hope — photo 3"
+        },
+        {
+          "n": 23,
+          "name": "photo-04",
+          "alt": "519 Waterview Pl, New Hope — photo 4"
+        },
+        {
+          "n": 30,
+          "name": "photo-05",
+          "alt": "519 Waterview Pl, New Hope — photo 5"
+        },
+        {
+          "n": 37,
+          "name": "photo-06",
+          "alt": "519 Waterview Pl, New Hope — photo 6"
+        },
+        {
+          "n": 45,
+          "name": "photo-07",
+          "alt": "519 Waterview Pl, New Hope — photo 7"
+        },
+        {
+          "n": 52,
+          "name": "photo-08",
+          "alt": "519 Waterview Pl, New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}

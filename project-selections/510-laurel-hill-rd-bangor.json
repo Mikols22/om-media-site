@@ -1,0 +1,75 @@
+{
+  "slug": "510-laurel-hill-rd-bangor",
+  "title": "510 Laurel Hill Rd, Bangor",
+  "type": "Real Estate",
+  "address": "510 Laurel Hill Rd, Bangor, PA",
+  "locality": "Bangor, PA",
+  "client": {
+    "name": "Devon LeCompte",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "510 Laurel Hill Rd in Bangor — listing photography for Devon LeCompte, August 2023.",
+  "intro": [
+    "Photographed for Devon LeCompte's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2023",
+      "date": "2023-08-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1082429
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "510 Laurel Hill Rd, Bangor — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "510 Laurel Hill Rd, Bangor — photo 2"
+        },
+        {
+          "n": 16,
+          "name": "photo-03",
+          "alt": "510 Laurel Hill Rd, Bangor — photo 3"
+        },
+        {
+          "n": 24,
+          "name": "photo-04",
+          "alt": "510 Laurel Hill Rd, Bangor — photo 4"
+        },
+        {
+          "n": 31,
+          "name": "photo-05",
+          "alt": "510 Laurel Hill Rd, Bangor — photo 5"
+        },
+        {
+          "n": 39,
+          "name": "photo-06",
+          "alt": "510 Laurel Hill Rd, Bangor — photo 6"
+        },
+        {
+          "n": 46,
+          "name": "photo-07",
+          "alt": "510 Laurel Hill Rd, Bangor — photo 7"
+        },
+        {
+          "n": 54,
+          "name": "photo-08",
+          "alt": "510 Laurel Hill Rd, Bangor — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "6-candlewyck-ct-new-hope",
+  "b2Prefix": "Galleries/projects/6-candlewyck-ct-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2021",
+      "date": "2021-10-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 402795
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 11,
+          "name": "photo-02"
+        },
+        {
+          "n": 21,
+          "name": "photo-03"
+        },
+        {
+          "n": 31,
+          "name": "photo-04"
+        },
+        {
+          "n": 40,
+          "name": "photo-05"
+        },
+        {
+          "n": 50,
+          "name": "photo-06"
+        },
+        {
+          "n": 60,
+          "name": "photo-07"
+        },
+        {
+          "n": 70,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

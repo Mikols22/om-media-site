@@ -1,0 +1,49 @@
+{
+  "slug": "6165-holly-ct-coopersburg",
+  "b2Prefix": "Galleries/projects/6165-holly-ct-coopersburg",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2021",
+      "date": "2021-08-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 337145
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 10,
+          "name": "photo-02"
+        },
+        {
+          "n": 18,
+          "name": "photo-03"
+        },
+        {
+          "n": 27,
+          "name": "photo-04"
+        },
+        {
+          "n": 35,
+          "name": "photo-05"
+        },
+        {
+          "n": 44,
+          "name": "photo-06"
+        },
+        {
+          "n": 52,
+          "name": "photo-07"
+        },
+        {
+          "n": 61,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

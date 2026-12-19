@@ -1,0 +1,75 @@
+{
+  "slug": "525-s-13th-st-philadelphia",
+  "title": "525 S 13th St, Philadelphia",
+  "type": "Real Estate",
+  "address": "525 S 13th St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Juliana Martell",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "525 S 13th St in Philadelphia — listing photography for Juliana Martell, March 2024.",
+  "intro": [
+    "Photographed for Juliana Martell's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2024",
+      "date": "2024-03-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1348017
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "525 S 13th St, Philadelphia — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "525 S 13th St, Philadelphia — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "525 S 13th St, Philadelphia — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "525 S 13th St, Philadelphia — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "525 S 13th St, Philadelphia — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "525 S 13th St, Philadelphia — photo 6"
+        },
+        {
+          "n": 17,
+          "name": "photo-07",
+          "alt": "525 S 13th St, Philadelphia — photo 7"
+        },
+        {
+          "n": 20,
+          "name": "photo-08",
+          "alt": "525 S 13th St, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

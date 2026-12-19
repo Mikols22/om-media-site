@@ -1,0 +1,75 @@
+{
+  "slug": "724-st-andrews-rd-philadelphia",
+  "title": "724 St Andrews Rd, Philadelphia",
+  "type": "Real Estate",
+  "address": "724 St Andrews Rd, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Nina Furia",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "724 St Andrews Rd in Philadelphia — listing photography for Nina Furia, May 2021.",
+  "intro": [
+    "Photographed for Nina Furia's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2021",
+      "date": "2021-05-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 282094
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "724 St Andrews Rd, Philadelphia — photo 1"
+        },
+        {
+          "n": 15,
+          "name": "photo-02",
+          "alt": "724 St Andrews Rd, Philadelphia — photo 2"
+        },
+        {
+          "n": 30,
+          "name": "photo-03",
+          "alt": "724 St Andrews Rd, Philadelphia — photo 3"
+        },
+        {
+          "n": 44,
+          "name": "photo-04",
+          "alt": "724 St Andrews Rd, Philadelphia — photo 4"
+        },
+        {
+          "n": 58,
+          "name": "photo-05",
+          "alt": "724 St Andrews Rd, Philadelphia — photo 5"
+        },
+        {
+          "n": 72,
+          "name": "photo-06",
+          "alt": "724 St Andrews Rd, Philadelphia — photo 6"
+        },
+        {
+          "n": 87,
+          "name": "photo-07",
+          "alt": "724 St Andrews Rd, Philadelphia — photo 7"
+        },
+        {
+          "n": 101,
+          "name": "photo-08",
+          "alt": "724 St Andrews Rd, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "550-hoffman-dr-bryn-mawr",
+  "b2Prefix": "Galleries/projects/550-hoffman-dr-bryn-mawr",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2021",
+      "date": "2021-02-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 212841
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 10,
+          "name": "photo-02"
+        },
+        {
+          "n": 19,
+          "name": "photo-03"
+        },
+        {
+          "n": 28,
+          "name": "photo-04"
+        },
+        {
+          "n": 38,
+          "name": "photo-05"
+        },
+        {
+          "n": 47,
+          "name": "photo-06"
+        },
+        {
+          "n": 56,
+          "name": "photo-07"
+        },
+        {
+          "n": 65,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

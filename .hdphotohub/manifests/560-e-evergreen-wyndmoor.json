@@ -1,0 +1,49 @@
+{
+  "slug": "560-e-evergreen-wyndmoor",
+  "b2Prefix": "Galleries/projects/560-e-evergreen-wyndmoor",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2021",
+      "date": "2021-05-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 264316
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 9,
+          "name": "photo-02"
+        },
+        {
+          "n": 18,
+          "name": "photo-03"
+        },
+        {
+          "n": 26,
+          "name": "photo-04"
+        },
+        {
+          "n": 35,
+          "name": "photo-05"
+        },
+        {
+          "n": 43,
+          "name": "photo-06"
+        },
+        {
+          "n": 52,
+          "name": "photo-07"
+        },
+        {
+          "n": 60,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

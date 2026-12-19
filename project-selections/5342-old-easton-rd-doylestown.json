@@ -1,0 +1,111 @@
+{
+  "slug": "5342-old-easton-rd-doylestown",
+  "title": "5342 Old Easton Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "5342 Old Easton Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Marissa Holmes",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "5342 Old Easton Rd in Doylestown — listing photography for Marissa Holmes, October 2023.",
+  "intro": [
+    "Photographed for Marissa Holmes's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2023",
+      "date": "2023-10-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1180991
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "5342 Old Easton Rd, Doylestown — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "5342 Old Easton Rd, Doylestown — photo 2"
+        },
+        {
+          "n": 11,
+          "name": "photo-03",
+          "alt": "5342 Old Easton Rd, Doylestown — photo 3"
+        },
+        {
+          "n": 16,
+          "name": "photo-04",
+          "alt": "5342 Old Easton Rd, Doylestown — photo 4"
+        },
+        {
+          "n": 22,
+          "name": "photo-05",
+          "alt": "5342 Old Easton Rd, Doylestown — photo 5"
+        },
+        {
+          "n": 27,
+          "name": "photo-06",
+          "alt": "5342 Old Easton Rd, Doylestown — photo 6"
+        },
+        {
+          "n": 32,
+          "name": "photo-07",
+          "alt": "5342 Old Easton Rd, Doylestown — photo 7"
+        },
+        {
+          "n": 37,
+          "name": "photo-08",
+          "alt": "5342 Old Easton Rd, Doylestown — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s753282",
+      "label": "October 2022",
+      "date": "2022-10-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 753282
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "5342 Old Easton Rd, Doylestown — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "5342 Old Easton Rd, Doylestown — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "5342 Old Easton Rd, Doylestown — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "5342 Old Easton Rd, Doylestown — photo 4"
+        },
+        {
+          "n": 5,
+          "name": "photo-05",
+          "alt": "5342 Old Easton Rd, Doylestown — photo 5"
+        }
+      ]
+    }
+  ]
+}

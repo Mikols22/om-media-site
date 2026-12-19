@@ -1,0 +1,75 @@
+{
+  "slug": "520-s-2nd-st-philadelphia",
+  "title": "520 S 2nd St, Philadelphia",
+  "type": "Real Estate",
+  "address": "520 S 2nd St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Jason Kravitz",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "520 S 2nd St in Philadelphia — listing photography for Jason Kravitz, June 2023.",
+  "intro": [
+    "Photographed for Jason Kravitz's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2023",
+      "date": "2023-06-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1000033
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "520 S 2nd St, Philadelphia — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "520 S 2nd St, Philadelphia — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "520 S 2nd St, Philadelphia — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "520 S 2nd St, Philadelphia — photo 4"
+        },
+        {
+          "n": 14,
+          "name": "photo-05",
+          "alt": "520 S 2nd St, Philadelphia — photo 5"
+        },
+        {
+          "n": 17,
+          "name": "photo-06",
+          "alt": "520 S 2nd St, Philadelphia — photo 6"
+        },
+        {
+          "n": 20,
+          "name": "photo-07",
+          "alt": "520 S 2nd St, Philadelphia — photo 7"
+        },
+        {
+          "n": 23,
+          "name": "photo-08",
+          "alt": "520 S 2nd St, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

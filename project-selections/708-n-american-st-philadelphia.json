@@ -1,0 +1,60 @@
+{
+  "slug": "708-n-american-st-philadelphia",
+  "title": "708 N American St, Philadelphia",
+  "type": "Real Estate",
+  "address": "708 N American St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Alon Seltzer",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "708 N American St in Philadelphia — listing photography for Alon Seltzer, January 2022.",
+  "intro": [
+    "Photographed for Alon Seltzer's listing in January 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2022",
+      "date": "2022-01-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 451824
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "708 N American St, Philadelphia — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "708 N American St, Philadelphia — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "708 N American St, Philadelphia — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "708 N American St, Philadelphia — photo 4"
+        },
+        {
+          "n": 5,
+          "name": "photo-05",
+          "alt": "708 N American St, Philadelphia — photo 5"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "53-perry-st-lambertville",
+  "title": "53 Perry St, Lambertville",
+  "type": "Real Estate",
+  "address": "53 Perry St, Lambertville, NJ",
+  "locality": "Lambertville, NJ",
+  "client": {
+    "name": "Stefan Dahlmark",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "53 Perry St in Lambertville — listing photography for Stefan Dahlmark, March 2021.",
+  "intro": [
+    "Photographed for Stefan Dahlmark's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2021",
+      "date": "2021-03-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 218607
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "53 Perry St, Lambertville — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "53 Perry St, Lambertville — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "53 Perry St, Lambertville — photo 3"
+        },
+        {
+          "n": 14,
+          "name": "photo-04",
+          "alt": "53 Perry St, Lambertville — photo 4"
+        },
+        {
+          "n": 19,
+          "name": "photo-05",
+          "alt": "53 Perry St, Lambertville — photo 5"
+        },
+        {
+          "n": 23,
+          "name": "photo-06",
+          "alt": "53 Perry St, Lambertville — photo 6"
+        },
+        {
+          "n": 28,
+          "name": "photo-07",
+          "alt": "53 Perry St, Lambertville — photo 7"
+        },
+        {
+          "n": 32,
+          "name": "photo-08",
+          "alt": "53 Perry St, Lambertville — photo 8"
+        }
+      ]
+    }
+  ]
+}

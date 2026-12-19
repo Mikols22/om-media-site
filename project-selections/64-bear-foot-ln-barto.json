@@ -1,0 +1,75 @@
+{
+  "slug": "64-bear-foot-ln-barto",
+  "title": "64 Bear Foot Ln, Barto",
+  "type": "Real Estate",
+  "address": "64 Bear Foot Ln, Barto, PA",
+  "locality": "Barto, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "64 Bear Foot Ln in Barto — listing photography for Cary Simons, May 2021.",
+  "intro": [
+    "Photographed for Cary Simons's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2021",
+      "date": "2021-05-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 260836
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "64 Bear Foot Ln, Barto — photo 1"
+        },
+        {
+          "n": 10,
+          "name": "photo-02",
+          "alt": "64 Bear Foot Ln, Barto — photo 2"
+        },
+        {
+          "n": 19,
+          "name": "photo-03",
+          "alt": "64 Bear Foot Ln, Barto — photo 3"
+        },
+        {
+          "n": 28,
+          "name": "photo-04",
+          "alt": "64 Bear Foot Ln, Barto — photo 4"
+        },
+        {
+          "n": 37,
+          "name": "photo-05",
+          "alt": "64 Bear Foot Ln, Barto — photo 5"
+        },
+        {
+          "n": 46,
+          "name": "photo-06",
+          "alt": "64 Bear Foot Ln, Barto — photo 6"
+        },
+        {
+          "n": 55,
+          "name": "photo-07",
+          "alt": "64 Bear Foot Ln, Barto — photo 7"
+        },
+        {
+          "n": 64,
+          "name": "photo-08",
+          "alt": "64 Bear Foot Ln, Barto — photo 8"
+        }
+      ]
+    }
+  ]
+}

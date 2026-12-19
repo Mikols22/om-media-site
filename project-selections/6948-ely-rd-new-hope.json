@@ -1,0 +1,75 @@
+{
+  "slug": "6948-ely-rd-new-hope",
+  "title": "6948 Ely Rd, New Hope",
+  "type": "Real Estate",
+  "address": "6948 Ely Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Laurie Madaus",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "6948 Ely Rd in New Hope — listing photography for Laurie Madaus, November 2023.",
+  "intro": [
+    "Photographed for Laurie Madaus's listing in November 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2023",
+      "date": "2023-11-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1208188
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "6948 Ely Rd, New Hope — photo 1"
+        },
+        {
+          "n": 10,
+          "name": "photo-02",
+          "alt": "6948 Ely Rd, New Hope — photo 2"
+        },
+        {
+          "n": 19,
+          "name": "photo-03",
+          "alt": "6948 Ely Rd, New Hope — photo 3"
+        },
+        {
+          "n": 28,
+          "name": "photo-04",
+          "alt": "6948 Ely Rd, New Hope — photo 4"
+        },
+        {
+          "n": 37,
+          "name": "photo-05",
+          "alt": "6948 Ely Rd, New Hope — photo 5"
+        },
+        {
+          "n": 46,
+          "name": "photo-06",
+          "alt": "6948 Ely Rd, New Hope — photo 6"
+        },
+        {
+          "n": 55,
+          "name": "photo-07",
+          "alt": "6948 Ely Rd, New Hope — photo 7"
+        },
+        {
+          "n": 64,
+          "name": "photo-08",
+          "alt": "6948 Ely Rd, New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}

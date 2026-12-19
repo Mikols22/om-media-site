@@ -1,0 +1,75 @@
+{
+  "slug": "56-umbrell-dr-norristown",
+  "title": "56 Umbrell Dr, Norristown",
+  "type": "Real Estate",
+  "address": "56 Umbrell Dr, Norristown, PA",
+  "locality": "Norristown, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "56 Umbrell Dr in Norristown — listing photography for Cary Simons, May 2024.",
+  "intro": [
+    "Photographed for Cary Simons's listing in May 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2024",
+      "date": "2024-05-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1486835
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "56 Umbrell Dr, Norristown — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "56 Umbrell Dr, Norristown — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "56 Umbrell Dr, Norristown — photo 3"
+        },
+        {
+          "n": 14,
+          "name": "photo-04",
+          "alt": "56 Umbrell Dr, Norristown — photo 4"
+        },
+        {
+          "n": 19,
+          "name": "photo-05",
+          "alt": "56 Umbrell Dr, Norristown — photo 5"
+        },
+        {
+          "n": 23,
+          "name": "photo-06",
+          "alt": "56 Umbrell Dr, Norristown — photo 6"
+        },
+        {
+          "n": 28,
+          "name": "photo-07",
+          "alt": "56 Umbrell Dr, Norristown — photo 7"
+        },
+        {
+          "n": 32,
+          "name": "photo-08",
+          "alt": "56 Umbrell Dr, Norristown — photo 8"
+        }
+      ]
+    }
+  ]
+}

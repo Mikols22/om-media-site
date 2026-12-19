@@ -1,0 +1,75 @@
+{
+  "slug": "5074-upper-mountain-rd-holicong",
+  "title": "5074 Upper Mountain Rd, Holicong",
+  "type": "Real Estate",
+  "address": "5074 Upper Mountain Rd, Holicong, PA",
+  "locality": "Holicong, PA",
+  "client": {
+    "name": "Dana Lansing",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "5074 Upper Mountain Rd in Holicong — listing photography for Dana Lansing, October 2020.",
+  "intro": [
+    "Photographed for Dana Lansing's listing in October 2020: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2020",
+      "date": "2020-10-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 160705
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "5074 Upper Mountain Rd, Holicong — photo 1"
+        },
+        {
+          "n": 17,
+          "name": "photo-02",
+          "alt": "5074 Upper Mountain Rd, Holicong — photo 2"
+        },
+        {
+          "n": 34,
+          "name": "photo-03",
+          "alt": "5074 Upper Mountain Rd, Holicong — photo 3"
+        },
+        {
+          "n": 50,
+          "name": "photo-04",
+          "alt": "5074 Upper Mountain Rd, Holicong — photo 4"
+        },
+        {
+          "n": 66,
+          "name": "photo-05",
+          "alt": "5074 Upper Mountain Rd, Holicong — photo 5"
+        },
+        {
+          "n": 82,
+          "name": "photo-06",
+          "alt": "5074 Upper Mountain Rd, Holicong — photo 6"
+        },
+        {
+          "n": 99,
+          "name": "photo-07",
+          "alt": "5074 Upper Mountain Rd, Holicong — photo 7"
+        },
+        {
+          "n": 115,
+          "name": "photo-08",
+          "alt": "5074 Upper Mountain Rd, Holicong — photo 8"
+        }
+      ]
+    }
+  ]
+}

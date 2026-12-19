@@ -1,0 +1,75 @@
+{
+  "slug": "7-sprucefield-ct-new-hope",
+  "title": "7 Sprucefield Ct, New Hope",
+  "type": "Real Estate",
+  "address": "7 Sprucefield Ct, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Gina Spaziano",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "7 Sprucefield Ct in New Hope — listing photography for Gina Spaziano, April 2021.",
+  "intro": [
+    "Photographed for Gina Spaziano's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2021",
+      "date": "2021-04-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 246241
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "7 Sprucefield Ct, New Hope — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "7 Sprucefield Ct, New Hope — photo 2"
+        },
+        {
+          "n": 21,
+          "name": "photo-03",
+          "alt": "7 Sprucefield Ct, New Hope — photo 3"
+        },
+        {
+          "n": 31,
+          "name": "photo-04",
+          "alt": "7 Sprucefield Ct, New Hope — photo 4"
+        },
+        {
+          "n": 41,
+          "name": "photo-05",
+          "alt": "7 Sprucefield Ct, New Hope — photo 5"
+        },
+        {
+          "n": 51,
+          "name": "photo-06",
+          "alt": "7 Sprucefield Ct, New Hope — photo 6"
+        },
+        {
+          "n": 61,
+          "name": "photo-07",
+          "alt": "7 Sprucefield Ct, New Hope — photo 7"
+        },
+        {
+          "n": 71,
+          "name": "photo-08",
+          "alt": "7 Sprucefield Ct, New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}

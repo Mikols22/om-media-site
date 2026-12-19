@@ -1,0 +1,75 @@
+{
+  "slug": "6714-upper-york-rd-new-hope",
+  "title": "6714 Upper York Rd, New Hope",
+  "type": "Real Estate",
+  "address": "6714 Upper York Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Revi Haviv",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "6714 Upper York Rd in New Hope — listing photography for Revi Haviv, May 2023.",
+  "intro": [
+    "Photographed for Revi Haviv's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 957723
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "photo-01",
+          "alt": "6714 Upper York Rd, New Hope — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "6714 Upper York Rd, New Hope — photo 2"
+        },
+        {
+          "n": 15,
+          "name": "photo-03",
+          "alt": "6714 Upper York Rd, New Hope — photo 3"
+        },
+        {
+          "n": 22,
+          "name": "photo-04",
+          "alt": "6714 Upper York Rd, New Hope — photo 4"
+        },
+        {
+          "n": 29,
+          "name": "photo-05",
+          "alt": "6714 Upper York Rd, New Hope — photo 5"
+        },
+        {
+          "n": 36,
+          "name": "photo-06",
+          "alt": "6714 Upper York Rd, New Hope — photo 6"
+        },
+        {
+          "n": 43,
+          "name": "photo-07",
+          "alt": "6714 Upper York Rd, New Hope — photo 7"
+        },
+        {
+          "n": 50,
+          "name": "photo-08",
+          "alt": "6714 Upper York Rd, New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}

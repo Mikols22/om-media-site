@@ -1,0 +1,49 @@
+{
+  "slug": "5074-upper-mountain-rd-holicong",
+  "b2Prefix": "Galleries/projects/5074-upper-mountain-rd-holicong",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2020",
+      "date": "2020-10-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 160705
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 17,
+          "name": "photo-02"
+        },
+        {
+          "n": 34,
+          "name": "photo-03"
+        },
+        {
+          "n": 50,
+          "name": "photo-04"
+        },
+        {
+          "n": 66,
+          "name": "photo-05"
+        },
+        {
+          "n": 82,
+          "name": "photo-06"
+        },
+        {
+          "n": 99,
+          "name": "photo-07"
+        },
+        {
+          "n": 115,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "730-church-rd-st-davids",
+  "b2Prefix": "Galleries/projects/730-church-rd-st-davids",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2022",
+      "date": "2022-09-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 745866
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 15,
+          "name": "photo-03"
+        },
+        {
+          "n": 22,
+          "name": "photo-04"
+        },
+        {
+          "n": 28,
+          "name": "photo-05"
+        },
+        {
+          "n": 35,
+          "name": "photo-06"
+        },
+        {
+          "n": 42,
+          "name": "photo-07"
+        },
+        {
+          "n": 49,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

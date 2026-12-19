@@ -1,0 +1,75 @@
+{
+  "slug": "5941-high-ridge-cir-doylestown",
+  "title": "5941 High Ridge Cir, Doylestown",
+  "type": "Real Estate",
+  "address": "5941 High Ridge Cir, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Dana Lansing",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "5941 High Ridge Cir in Doylestown — listing photography for Dana Lansing, October 2021.",
+  "intro": [
+    "Photographed for Dana Lansing's listing in October 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2021",
+      "date": "2021-10-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 407119
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "5941 High Ridge Cir, Doylestown — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "5941 High Ridge Cir, Doylestown — photo 2"
+        },
+        {
+          "n": 18,
+          "name": "photo-03",
+          "alt": "5941 High Ridge Cir, Doylestown — photo 3"
+        },
+        {
+          "n": 26,
+          "name": "photo-04",
+          "alt": "5941 High Ridge Cir, Doylestown — photo 4"
+        },
+        {
+          "n": 35,
+          "name": "photo-05",
+          "alt": "5941 High Ridge Cir, Doylestown — photo 5"
+        },
+        {
+          "n": 43,
+          "name": "photo-06",
+          "alt": "5941 High Ridge Cir, Doylestown — photo 6"
+        },
+        {
+          "n": 52,
+          "name": "photo-07",
+          "alt": "5941 High Ridge Cir, Doylestown — photo 7"
+        },
+        {
+          "n": 60,
+          "name": "photo-08",
+          "alt": "5941 High Ridge Cir, Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

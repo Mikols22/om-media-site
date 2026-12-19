@@ -1,0 +1,75 @@
+{
+  "slug": "584-geigel-hill-rd-ottsville",
+  "title": "584 Geigel Hill Rd, Ottsville",
+  "type": "Real Estate",
+  "address": "584 Geigel Hill Rd, Ottsville, PA",
+  "locality": "Ottsville, PA",
+  "client": {
+    "name": "Nancy Bousum",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "584 Geigel Hill Rd in Ottsville — listing photography for Nancy Bousum, May 2022.",
+  "intro": [
+    "Photographed for Nancy Bousum's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2022",
+      "date": "2022-05-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 583540
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "584 Geigel Hill Rd, Ottsville — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "584 Geigel Hill Rd, Ottsville — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "584 Geigel Hill Rd, Ottsville — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "584 Geigel Hill Rd, Ottsville — photo 4"
+        },
+        {
+          "n": 24,
+          "name": "photo-05",
+          "alt": "584 Geigel Hill Rd, Ottsville — photo 5"
+        },
+        {
+          "n": 30,
+          "name": "photo-06",
+          "alt": "584 Geigel Hill Rd, Ottsville — photo 6"
+        },
+        {
+          "n": 36,
+          "name": "photo-07",
+          "alt": "584 Geigel Hill Rd, Ottsville — photo 7"
+        },
+        {
+          "n": 42,
+          "name": "photo-08",
+          "alt": "584 Geigel Hill Rd, Ottsville — photo 8"
+        }
+      ]
+    }
+  ]
+}

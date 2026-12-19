@@ -1,0 +1,49 @@
+{
+  "slug": "720-swedesford-rd-ambler",
+  "b2Prefix": "Galleries/projects/720-swedesford-rd-ambler",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2022",
+      "date": "2022-09-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746491
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 27,
+          "name": "photo-02"
+        },
+        {
+          "n": 54,
+          "name": "photo-03"
+        },
+        {
+          "n": 80,
+          "name": "photo-04"
+        },
+        {
+          "n": 107,
+          "name": "photo-05"
+        },
+        {
+          "n": 133,
+          "name": "photo-06"
+        },
+        {
+          "n": 160,
+          "name": "photo-07"
+        },
+        {
+          "n": 186,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

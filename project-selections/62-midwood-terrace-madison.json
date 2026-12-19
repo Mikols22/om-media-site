@@ -1,0 +1,75 @@
+{
+  "slug": "62-midwood-terrace-madison",
+  "title": "62 Midwood Terrace, Madison",
+  "type": "Real Estate",
+  "address": "62 Midwood Terrace, Madison, NJ",
+  "locality": "Madison, NJ",
+  "client": {
+    "name": "Kathleen Boyd",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "62 Midwood Terrace in Madison — listing photography for Kathleen Boyd, October 2021.",
+  "intro": [
+    "Photographed for Kathleen Boyd's listing in October 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2021",
+      "date": "2021-10-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 408040
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "62 Midwood Terrace, Madison — photo 1"
+        },
+        {
+          "n": 21,
+          "name": "photo-02",
+          "alt": "62 Midwood Terrace, Madison — photo 2"
+        },
+        {
+          "n": 42,
+          "name": "photo-03",
+          "alt": "62 Midwood Terrace, Madison — photo 3"
+        },
+        {
+          "n": 62,
+          "name": "photo-04",
+          "alt": "62 Midwood Terrace, Madison — photo 4"
+        },
+        {
+          "n": 82,
+          "name": "photo-05",
+          "alt": "62 Midwood Terrace, Madison — photo 5"
+        },
+        {
+          "n": 102,
+          "name": "photo-06",
+          "alt": "62 Midwood Terrace, Madison — photo 6"
+        },
+        {
+          "n": 123,
+          "name": "photo-07",
+          "alt": "62 Midwood Terrace, Madison — photo 7"
+        },
+        {
+          "n": 143,
+          "name": "photo-08",
+          "alt": "62 Midwood Terrace, Madison — photo 8"
+        }
+      ]
+    }
+  ]
+}

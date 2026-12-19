@@ -1,0 +1,75 @@
+{
+  "slug": "6859-phillips-mill-rd-new-hope",
+  "title": "6859 Phillips Mill Rd, New Hope",
+  "type": "Real Estate",
+  "address": "6859 Phillips Mill Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Jay Spaziano",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "6859 Phillips Mill Rd in New Hope — listing photography for Jay Spaziano, June 2025.",
+  "intro": [
+    "Photographed for Jay Spaziano's listing in June 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2025",
+      "date": "2025-06-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2321088
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "6859 Phillips Mill Rd, New Hope — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "6859 Phillips Mill Rd, New Hope — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "6859 Phillips Mill Rd, New Hope — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "6859 Phillips Mill Rd, New Hope — photo 4"
+        },
+        {
+          "n": 16,
+          "name": "photo-05",
+          "alt": "6859 Phillips Mill Rd, New Hope — photo 5"
+        },
+        {
+          "n": 20,
+          "name": "photo-06",
+          "alt": "6859 Phillips Mill Rd, New Hope — photo 6"
+        },
+        {
+          "n": 24,
+          "name": "photo-07",
+          "alt": "6859 Phillips Mill Rd, New Hope — photo 7"
+        },
+        {
+          "n": 28,
+          "name": "photo-08",
+          "alt": "6859 Phillips Mill Rd, New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}

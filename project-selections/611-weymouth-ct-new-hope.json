@@ -1,0 +1,75 @@
+{
+  "slug": "611-weymouth-ct-new-hope",
+  "title": "611 Weymouth Ct, New Hope",
+  "type": "Real Estate",
+  "address": "611 Weymouth Ct, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Stefan Dahlmark",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "611 Weymouth Ct in New Hope — listing photography for Stefan Dahlmark, May 2021.",
+  "intro": [
+    "Photographed for Stefan Dahlmark's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2021",
+      "date": "2021-05-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 261354
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "611 Weymouth Ct, New Hope — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "611 Weymouth Ct, New Hope — photo 2"
+        },
+        {
+          "n": 15,
+          "name": "photo-03",
+          "alt": "611 Weymouth Ct, New Hope — photo 3"
+        },
+        {
+          "n": 22,
+          "name": "photo-04",
+          "alt": "611 Weymouth Ct, New Hope — photo 4"
+        },
+        {
+          "n": 29,
+          "name": "photo-05",
+          "alt": "611 Weymouth Ct, New Hope — photo 5"
+        },
+        {
+          "n": 36,
+          "name": "photo-06",
+          "alt": "611 Weymouth Ct, New Hope — photo 6"
+        },
+        {
+          "n": 43,
+          "name": "photo-07",
+          "alt": "611 Weymouth Ct, New Hope — photo 7"
+        },
+        {
+          "n": 50,
+          "name": "photo-08",
+          "alt": "611 Weymouth Ct, New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}

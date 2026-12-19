@@ -1,0 +1,49 @@
+{
+  "slug": "511-portsmouth-ct-doylestown",
+  "b2Prefix": "Galleries/projects/511-portsmouth-ct-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2022",
+      "date": "2022-06-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 612582
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 11,
+          "name": "photo-04"
+        },
+        {
+          "n": 15,
+          "name": "photo-05"
+        },
+        {
+          "n": 18,
+          "name": "photo-06"
+        },
+        {
+          "n": 22,
+          "name": "photo-07"
+        },
+        {
+          "n": 25,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

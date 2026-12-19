@@ -1,0 +1,49 @@
+{
+  "slug": "525-lincoln-ave-willow-grove",
+  "b2Prefix": "Galleries/projects/525-lincoln-ave-willow-grove",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2023",
+      "date": "2023-09-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1150703
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 6,
+          "name": "photo-03"
+        },
+        {
+          "n": 9,
+          "name": "photo-04"
+        },
+        {
+          "n": 11,
+          "name": "photo-05"
+        },
+        {
+          "n": 14,
+          "name": "photo-06"
+        },
+        {
+          "n": 16,
+          "name": "photo-07"
+        },
+        {
+          "n": 19,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "51-coryell-st-lambertville",
+  "title": "51 Coryell St, Lambertville",
+  "type": "Real Estate",
+  "address": "51 Coryell St, Lambertville, NJ",
+  "locality": "Lambertville, NJ",
+  "client": {
+    "name": "Dana Lansing",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "51 Coryell St in Lambertville — listing photography for Dana Lansing, June 2023.",
+  "intro": [
+    "Photographed for Dana Lansing's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2023",
+      "date": "2023-06-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1021887
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "51 Coryell St, Lambertville — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "51 Coryell St, Lambertville — photo 2"
+        },
+        {
+          "n": 14,
+          "name": "photo-03",
+          "alt": "51 Coryell St, Lambertville — photo 3"
+        },
+        {
+          "n": 21,
+          "name": "photo-04",
+          "alt": "51 Coryell St, Lambertville — photo 4"
+        },
+        {
+          "n": 28,
+          "name": "photo-05",
+          "alt": "51 Coryell St, Lambertville — photo 5"
+        },
+        {
+          "n": 35,
+          "name": "photo-06",
+          "alt": "51 Coryell St, Lambertville — photo 6"
+        },
+        {
+          "n": 41,
+          "name": "photo-07",
+          "alt": "51 Coryell St, Lambertville — photo 7"
+        },
+        {
+          "n": 48,
+          "name": "photo-08",
+          "alt": "51 Coryell St, Lambertville — photo 8"
+        }
+      ]
+    }
+  ]
+}

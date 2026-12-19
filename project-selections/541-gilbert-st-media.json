@@ -1,0 +1,75 @@
+{
+  "slug": "541-gilbert-st-media",
+  "title": "541 Gilbert St, Media",
+  "type": "Real Estate",
+  "address": "541 Gilbert St, Media, PA",
+  "locality": "Media, PA",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "541 Gilbert St in Media — listing photography for Caryn Black, April 2022.",
+  "intro": [
+    "Photographed for Caryn Black's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2022",
+      "date": "2022-04-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 527760
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "541 Gilbert St, Media — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "541 Gilbert St, Media — photo 2"
+        },
+        {
+          "n": 14,
+          "name": "photo-03",
+          "alt": "541 Gilbert St, Media — photo 3"
+        },
+        {
+          "n": 21,
+          "name": "photo-04",
+          "alt": "541 Gilbert St, Media — photo 4"
+        },
+        {
+          "n": 28,
+          "name": "photo-05",
+          "alt": "541 Gilbert St, Media — photo 5"
+        },
+        {
+          "n": 35,
+          "name": "photo-06",
+          "alt": "541 Gilbert St, Media — photo 6"
+        },
+        {
+          "n": 41,
+          "name": "photo-07",
+          "alt": "541 Gilbert St, Media — photo 7"
+        },
+        {
+          "n": 48,
+          "name": "photo-08",
+          "alt": "541 Gilbert St, Media — photo 8"
+        }
+      ]
+    }
+  ]
+}

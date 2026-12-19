@@ -1,0 +1,49 @@
+{
+  "slug": "67-sunset-drive-richboro",
+  "b2Prefix": "Galleries/projects/67-sunset-drive-richboro",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2024",
+      "date": "2024-02-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1303052
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 6,
+          "name": "photo-03"
+        },
+        {
+          "n": 9,
+          "name": "photo-04"
+        },
+        {
+          "n": 11,
+          "name": "photo-05"
+        },
+        {
+          "n": 14,
+          "name": "photo-06"
+        },
+        {
+          "n": 16,
+          "name": "photo-07"
+        },
+        {
+          "n": 19,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

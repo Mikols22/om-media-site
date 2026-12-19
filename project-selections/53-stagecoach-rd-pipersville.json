@@ -1,0 +1,126 @@
+{
+  "slug": "53-stagecoach-rd-pipersville",
+  "title": "53 Stagecoach Rd, Pipersville",
+  "type": "Real Estate",
+  "address": "53 Stagecoach Rd, Pipersville, PA",
+  "locality": "Pipersville, PA",
+  "client": {
+    "name": "Linda Danese",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "53 Stagecoach Rd in Pipersville — listing photography for Linda Danese, May 2023.",
+  "intro": [
+    "Photographed for Linda Danese's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 975974
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "53 Stagecoach Rd, Pipersville — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "53 Stagecoach Rd, Pipersville — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "53 Stagecoach Rd, Pipersville — photo 3"
+        },
+        {
+          "n": 18,
+          "name": "photo-04",
+          "alt": "53 Stagecoach Rd, Pipersville — photo 4"
+        },
+        {
+          "n": 24,
+          "name": "photo-05",
+          "alt": "53 Stagecoach Rd, Pipersville — photo 5"
+        },
+        {
+          "n": 30,
+          "name": "photo-06",
+          "alt": "53 Stagecoach Rd, Pipersville — photo 6"
+        },
+        {
+          "n": 35,
+          "name": "photo-07",
+          "alt": "53 Stagecoach Rd, Pipersville — photo 7"
+        },
+        {
+          "n": 41,
+          "name": "photo-08",
+          "alt": "53 Stagecoach Rd, Pipersville — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s975968",
+      "label": "May 2023",
+      "date": "2023-05-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 975968
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "53 Stagecoach Rd, Pipersville — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "53 Stagecoach Rd, Pipersville — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "53 Stagecoach Rd, Pipersville — photo 3"
+        },
+        {
+          "n": 18,
+          "name": "photo-04",
+          "alt": "53 Stagecoach Rd, Pipersville — photo 4"
+        },
+        {
+          "n": 24,
+          "name": "photo-05",
+          "alt": "53 Stagecoach Rd, Pipersville — photo 5"
+        },
+        {
+          "n": 30,
+          "name": "photo-06",
+          "alt": "53 Stagecoach Rd, Pipersville — photo 6"
+        },
+        {
+          "n": 35,
+          "name": "photo-07",
+          "alt": "53 Stagecoach Rd, Pipersville — photo 7"
+        },
+        {
+          "n": 41,
+          "name": "photo-08",
+          "alt": "53 Stagecoach Rd, Pipersville — photo 8"
+        }
+      ]
+    }
+  ]
+}

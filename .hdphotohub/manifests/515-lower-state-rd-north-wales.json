@@ -1,0 +1,49 @@
+{
+  "slug": "515-lower-state-rd-north-wales",
+  "b2Prefix": "Galleries/projects/515-lower-state-rd-north-wales",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2022",
+      "date": "2022-07-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 658053
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 12,
+          "name": "photo-02"
+        },
+        {
+          "n": 23,
+          "name": "photo-03"
+        },
+        {
+          "n": 34,
+          "name": "photo-04"
+        },
+        {
+          "n": 46,
+          "name": "photo-05"
+        },
+        {
+          "n": 57,
+          "name": "photo-06"
+        },
+        {
+          "n": 68,
+          "name": "photo-07"
+        },
+        {
+          "n": 79,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}
