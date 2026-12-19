@@ -1,0 +1,49 @@
+{
+  "slug": "9-1-aspen-way-doylestown",
+  "b2Prefix": "Galleries/projects/9-1-aspen-way-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-10-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1807981
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "entrance"
+        },
+        {
+          "n": 9,
+          "name": "dining"
+        },
+        {
+          "n": 12,
+          "name": "kitchen"
+        },
+        {
+          "n": 34,
+          "name": "living-room"
+        },
+        {
+          "n": 21,
+          "name": "bath"
+        },
+        {
+          "n": 38,
+          "name": "patio"
+        },
+        {
+          "n": 1,
+          "name": "community"
+        }
+      ]
+    }
+  ]
+}

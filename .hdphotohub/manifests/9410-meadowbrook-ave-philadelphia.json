@@ -1,0 +1,49 @@
+{
+  "slug": "9410-meadowbrook-ave-philadelphia",
+  "b2Prefix": "Galleries/projects/9410-meadowbrook-ave-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-10-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1773957
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 3,
+          "name": "arches"
+        },
+        {
+          "n": 6,
+          "name": "garden"
+        },
+        {
+          "n": 7,
+          "name": "pool-garden"
+        },
+        {
+          "n": 12,
+          "name": "pool"
+        },
+        {
+          "n": 17,
+          "name": "aerial-spring"
+        },
+        {
+          "n": 23,
+          "name": "magnolia"
+        },
+        {
+          "n": 26,
+          "name": "overhead"
+        }
+      ]
+    }
+  ]
+}

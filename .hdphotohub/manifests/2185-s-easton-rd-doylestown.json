@@ -1,0 +1,57 @@
+{
+  "slug": "2185-s-easton-rd-doylestown",
+  "b2Prefix": "Galleries/projects/2185-s-easton-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-09-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1730293
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "aerial"
+        },
+        {
+          "n": 3,
+          "name": "overhead"
+        },
+        {
+          "n": 6,
+          "name": "pool"
+        },
+        {
+          "n": 24,
+          "name": "pool-house"
+        },
+        {
+          "n": 29,
+          "name": "tennis"
+        },
+        {
+          "n": 33,
+          "name": "front"
+        },
+        {
+          "n": 38,
+          "name": "garden"
+        },
+        {
+          "n": 40,
+          "name": "gazebo"
+        },
+        {
+          "n": 54,
+          "name": "mosaic"
+        },
+        {
+          "n": 55,
+          "name": "living-room"
+        }
+      ]
+    }
+  ]
+}

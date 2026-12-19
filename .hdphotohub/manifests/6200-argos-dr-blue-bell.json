@@ -1,0 +1,57 @@
+{
+  "slug": "6200-argos-dr-blue-bell",
+  "b2Prefix": "Galleries/projects/6200-argos-dr-blue-bell",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-01-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1910160
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "foyer"
+        },
+        {
+          "n": 4,
+          "name": "great-room"
+        },
+        {
+          "n": 7,
+          "name": "living-room"
+        },
+        {
+          "n": 5,
+          "name": "kitchen"
+        },
+        {
+          "n": 11,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 13,
+          "name": "primary-bath"
+        },
+        {
+          "n": 24,
+          "name": "lower-level"
+        },
+        {
+          "n": 26,
+          "name": "lower-lounge"
+        },
+        {
+          "n": 31,
+          "name": "wine-wall"
+        },
+        {
+          "n": 60,
+          "name": "deck"
+        }
+      ]
+    }
+  ]
+}

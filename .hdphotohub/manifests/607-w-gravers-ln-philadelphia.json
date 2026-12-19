@@ -1,0 +1,57 @@
+{
+  "slug": "607-w-gravers-ln-philadelphia",
+  "b2Prefix": "Galleries/projects/607-w-gravers-ln-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-10-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1773969
+      },
+      "select": [
+        {
+          "n": 14,
+          "name": "front"
+        },
+        {
+          "n": 19,
+          "name": "rear"
+        },
+        {
+          "n": 24,
+          "name": "aerial"
+        },
+        {
+          "n": 30,
+          "name": "breezeway"
+        },
+        {
+          "n": 31,
+          "name": "kitchen"
+        },
+        {
+          "n": 40,
+          "name": "stair"
+        },
+        {
+          "n": 44,
+          "name": "great-room"
+        },
+        {
+          "n": 49,
+          "name": "living-room"
+        },
+        {
+          "n": 1,
+          "name": "construction"
+        },
+        {
+          "n": 42,
+          "name": "detail"
+        }
+      ]
+    }
+  ]
+}

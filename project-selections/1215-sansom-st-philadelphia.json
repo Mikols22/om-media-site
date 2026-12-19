@@ -1,0 +1,75 @@
+{
+  "slug": "1215-sansom-st-philadelphia",
+  "title": "1215 Sansom St, Philadelphia",
+  "type": "Real Estate",
+  "address": "1215 Sansom St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Ido Zaken",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A loft apartment in Center City — exposed ductwork, black and white finishes, an open kitchen and marble baths.",
+  "intro": [
+    "A converted loft with an industrial ceiling left exposed and the rest finished in black, white and marble. The living space is one long room with the kitchen at the end, and each bedroom has its own marble bath."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-02-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2018381
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "living-room",
+          "alt": "The living room under exposed ductwork"
+        },
+        {
+          "n": 4,
+          "name": "lounge",
+          "alt": "The lounge and its art wall"
+        },
+        {
+          "n": 5,
+          "name": "dining",
+          "alt": "The dining table and patterned screen"
+        },
+        {
+          "n": 6,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 11,
+          "name": "bath",
+          "alt": "A marble bath"
+        },
+        {
+          "n": 16,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        },
+        {
+          "n": 20,
+          "name": "bedroom-dark",
+          "alt": "A bedroom in dark green and black"
+        },
+        {
+          "n": 26,
+          "name": "bath-2",
+          "alt": "A second marble bath"
+        }
+      ]
+    }
+  ]
+}

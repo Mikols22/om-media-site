@@ -1,0 +1,76 @@
+{
+  "slug": "9410-meadowbrook-ave-philadelphia",
+  "title": "9410 Meadowbrook Ave, Philadelphia",
+  "type": "Real Estate",
+  "address": "9410 Meadowbrook Ave, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Team Whetzel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A brick Dutch colonial in Chestnut Hill with an arched loggia, a pool, and formal boxwood gardens, shot in autumn and spring.",
+  "intro": [
+    "This one is all about the grounds — boxwood parterres, stone steps, a pool set into the garden and an arched brick loggia — shot first in autumn and again from the air when the magnolias bloomed."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-10-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1773957
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The brick house in autumn"
+        },
+        {
+          "n": 3,
+          "name": "arches",
+          "alt": "The arched loggia"
+        },
+        {
+          "n": 6,
+          "name": "garden",
+          "alt": "The formal gardens"
+        },
+        {
+          "n": 7,
+          "name": "pool-garden",
+          "alt": "The pool and the gardens"
+        },
+        {
+          "n": 12,
+          "name": "pool",
+          "alt": "The pool"
+        },
+        {
+          "n": 17,
+          "name": "aerial-spring",
+          "alt": "The house in spring from the air"
+        },
+        {
+          "n": 23,
+          "name": "magnolia",
+          "alt": "The house behind a magnolia in bloom"
+        },
+        {
+          "n": 26,
+          "name": "overhead",
+          "alt": "The pool and gardens from above"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "1515-sugar-bottom-rd-furlong",
+  "title": "1515 Sugar Bottom Rd, Furlong",
+  "type": "Real Estate",
+  "address": "1515 Sugar Bottom Rd, Furlong, PA",
+  "locality": "Furlong, PA",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone farmhouse on open land in Furlong — a kitchen with a stone arch, a pool and carriage house, and sunsets over the fields.",
+  "intro": [
+    "A historic stone farmhouse photographed twice in a day: in clean winter light for the rooms, and at sunset when the pool, the carriage house and the giant tree beside the house light up against the sky. Inside, stone walls, beams and a kitchen under a stone arch carry the age of the place."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-10-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1806315
+      },
+      "images": [
+        {
+          "n": 31,
+          "name": "front",
+          "alt": "The stone farmhouse"
+        },
+        {
+          "n": 48,
+          "name": "dusk",
+          "alt": "The pool and carriage house at dusk"
+        },
+        {
+          "n": 50,
+          "name": "treehouse",
+          "alt": "The house and its great tree at dusk"
+        },
+        {
+          "n": 3,
+          "name": "family-room",
+          "alt": "The family room and stone fireplace"
+        },
+        {
+          "n": 8,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 1,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 43,
+          "name": "kitchen",
+          "alt": "The kitchen and its stone arch"
+        },
+        {
+          "n": 36,
+          "name": "lower-level",
+          "alt": "The lower-level den"
+        },
+        {
+          "n": 13,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        },
+        {
+          "n": 56,
+          "name": "land",
+          "alt": "The house across its land at dusk"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "50-s-16th-st-philadelphia",
+  "b2Prefix": "Galleries/projects/50-s-16th-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-02-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1991321
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "living-room"
+        },
+        {
+          "n": 3,
+          "name": "living-wide"
+        },
+        {
+          "n": 7,
+          "name": "kitchen"
+        },
+        {
+          "n": 10,
+          "name": "view"
+        },
+        {
+          "n": 13,
+          "name": "kitchen-view"
+        },
+        {
+          "n": 18,
+          "name": "bedroom"
+        },
+        {
+          "n": 21,
+          "name": "bath"
+        },
+        {
+          "n": 29,
+          "name": "lobby"
+        },
+        {
+          "n": 31,
+          "name": "pool"
+        }
+      ]
+    }
+  ]
+}

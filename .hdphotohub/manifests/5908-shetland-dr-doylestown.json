@@ -1,0 +1,53 @@
+{
+  "slug": "5908-shetland-dr-doylestown",
+  "b2Prefix": "Galleries/projects/5908-shetland-dr-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-02-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1904812
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "front"
+        },
+        {
+          "n": 9,
+          "name": "dining"
+        },
+        {
+          "n": 11,
+          "name": "study"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 17,
+          "name": "family-room"
+        },
+        {
+          "n": 19,
+          "name": "porch"
+        },
+        {
+          "n": 24,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 41,
+          "name": "bonus-room"
+        },
+        {
+          "n": 44,
+          "name": "yard"
+        }
+      ]
+    }
+  ]
+}

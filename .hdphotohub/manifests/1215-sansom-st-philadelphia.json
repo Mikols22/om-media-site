@@ -1,0 +1,49 @@
+{
+  "slug": "1215-sansom-st-philadelphia",
+  "b2Prefix": "Galleries/projects/1215-sansom-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-02-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2018381
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "living-room"
+        },
+        {
+          "n": 4,
+          "name": "lounge"
+        },
+        {
+          "n": 5,
+          "name": "dining"
+        },
+        {
+          "n": 6,
+          "name": "kitchen"
+        },
+        {
+          "n": 11,
+          "name": "bath"
+        },
+        {
+          "n": 16,
+          "name": "bedroom"
+        },
+        {
+          "n": 20,
+          "name": "bedroom-dark"
+        },
+        {
+          "n": 26,
+          "name": "bath-2"
+        }
+      ]
+    }
+  ]
+}

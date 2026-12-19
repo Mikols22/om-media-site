@@ -1,0 +1,86 @@
+{
+  "slug": "607-w-gravers-ln-philadelphia",
+  "title": "607 W Gravers Ln, Philadelphia",
+  "type": "Real Estate",
+  "address": "607 W Gravers Ln, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Team Whetzel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A new modern house in Chestnut Hill — black board and batten with stone, a marble-island kitchen, a floating oak stair — shot during the build and finished.",
+  "intro": [
+    "This set follows the house from late in construction to finished. The finished frames show black board and batten against fieldstone in the woods, a marble-island kitchen, a floating stair in oak and steel, and a great room with a stone fireplace; a few frames from the build are kept to show how it was made."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-10-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1773969
+      },
+      "images": [
+        {
+          "n": 14,
+          "name": "front",
+          "alt": "The black and stone house in the trees"
+        },
+        {
+          "n": 19,
+          "name": "rear",
+          "alt": "The back of the house and terrace"
+        },
+        {
+          "n": 24,
+          "name": "aerial",
+          "alt": "The house from directly above"
+        },
+        {
+          "n": 30,
+          "name": "breezeway",
+          "alt": "The breezeway"
+        },
+        {
+          "n": 31,
+          "name": "kitchen",
+          "alt": "The kitchen and marble island"
+        },
+        {
+          "n": 40,
+          "name": "stair",
+          "alt": "The floating stair"
+        },
+        {
+          "n": 44,
+          "name": "great-room",
+          "alt": "The great room and stone fireplace"
+        },
+        {
+          "n": 49,
+          "name": "living-room",
+          "alt": "A room with a wall of glass"
+        },
+        {
+          "n": 1,
+          "name": "construction",
+          "alt": "The house during construction"
+        },
+        {
+          "n": 42,
+          "name": "detail",
+          "alt": "Polished nickel fittings"
+        }
+      ]
+    }
+  ]
+}

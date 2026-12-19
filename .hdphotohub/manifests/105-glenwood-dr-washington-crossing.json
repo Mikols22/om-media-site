@@ -1,0 +1,57 @@
+{
+  "slug": "105-glenwood-dr-washington-crossing",
+  "b2Prefix": "Galleries/projects/105-glenwood-dr-washington-crossing",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-01-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1934100
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 6,
+          "name": "foyer"
+        },
+        {
+          "n": 9,
+          "name": "billiards"
+        },
+        {
+          "n": 10,
+          "name": "living-room"
+        },
+        {
+          "n": 15,
+          "name": "sunroom"
+        },
+        {
+          "n": 17,
+          "name": "kitchen"
+        },
+        {
+          "n": 14,
+          "name": "family-room"
+        },
+        {
+          "n": 33,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 52,
+          "name": "deck"
+        },
+        {
+          "n": 58,
+          "name": "town"
+        }
+      ]
+    }
+  ]
+}

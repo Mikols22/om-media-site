@@ -1,0 +1,85 @@
+{
+  "slug": "6200-argos-dr-blue-bell",
+  "title": "6200 Argos Dr, Blue Bell",
+  "type": "Real Estate",
+  "address": "6200 Argos Dr, Blue Bell, PA",
+  "locality": "Blue Bell, PA",
+  "client": {
+    "name": "Melissa Klick",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A new house in Blue Bell — a two-storey living room, a white kitchen, and a lower level with a bar, lounge and wine wall.",
+  "intro": [
+    "A newly built and fully decorated house, photographed as finished: a two-storey living room with a wall of windows, a white kitchen with brass details, and a lower level in terracotta and black with a bar, lounge and a display wall of wine."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-01-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1910160
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 4,
+          "name": "great-room",
+          "alt": "The great room and kitchen"
+        },
+        {
+          "n": 7,
+          "name": "living-room",
+          "alt": "The two-storey living room"
+        },
+        {
+          "n": 5,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 11,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 13,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 24,
+          "name": "lower-level",
+          "alt": "The lower-level bar"
+        },
+        {
+          "n": 26,
+          "name": "lower-lounge",
+          "alt": "The lower-level lounge"
+        },
+        {
+          "n": 31,
+          "name": "wine-wall",
+          "alt": "The wine wall"
+        },
+        {
+          "n": 60,
+          "name": "deck",
+          "alt": "The deck and its pergola"
+        }
+      ]
+    }
+  ]
+}

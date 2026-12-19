@@ -1,0 +1,85 @@
+{
+  "slug": "1534-mt-pleasant-rd-villanova",
+  "title": "1534 Mt Pleasant Rd, Villanova",
+  "type": "Real Estate",
+  "address": "1534 Mt Pleasant Rd, Villanova, PA",
+  "locality": "Villanova, PA",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A large brick and shingle house in Villanova — a coffered family room, a skylit great room, a wine cellar, a sauna and a pool.",
+  "intro": [
+    "A family house with a lot of rooms for living: a coffered family room with built-ins, a great room under skylights, a kitchen with a blue island, and a lower level with a wine cellar, a cedar sauna and a screening room. The pool is shown from the balcony above it."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-02-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1985829
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "front",
+          "alt": "The brick and shingle house"
+        },
+        {
+          "n": 5,
+          "name": "foyer",
+          "alt": "The two-storey foyer"
+        },
+        {
+          "n": 8,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 13,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 18,
+          "name": "kitchen",
+          "alt": "The kitchen and blue island"
+        },
+        {
+          "n": 21,
+          "name": "family-room",
+          "alt": "The family room under coffers"
+        },
+        {
+          "n": 25,
+          "name": "great-room",
+          "alt": "The great room under skylights"
+        },
+        {
+          "n": 30,
+          "name": "sauna",
+          "alt": "The cedar sauna"
+        },
+        {
+          "n": 35,
+          "name": "wine-cellar",
+          "alt": "The wine cellar"
+        },
+        {
+          "n": 54,
+          "name": "pool",
+          "alt": "The pool from above"
+        }
+      ]
+    }
+  ]
+}

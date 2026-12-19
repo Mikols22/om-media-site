@@ -1,0 +1,57 @@
+{
+  "slug": "700-n-spring-mill-rd-villanova",
+  "b2Prefix": "Galleries/projects/700-n-spring-mill-rd-villanova",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-01-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1918751
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "hall"
+        },
+        {
+          "n": 3,
+          "name": "dining"
+        },
+        {
+          "n": 5,
+          "name": "living-room"
+        },
+        {
+          "n": 7,
+          "name": "library"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 20,
+          "name": "indoor-pool"
+        },
+        {
+          "n": 45,
+          "name": "bath"
+        },
+        {
+          "n": 49,
+          "name": "theater"
+        },
+        {
+          "n": 55,
+          "name": "billiards"
+        },
+        {
+          "n": 57,
+          "name": "wine-cellar"
+        }
+      ]
+    }
+  ]
+}

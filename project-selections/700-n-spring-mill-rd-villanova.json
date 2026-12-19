@@ -1,0 +1,85 @@
+{
+  "slug": "700-n-spring-mill-rd-villanova",
+  "title": "700 N Spring Mill Rd, Villanova",
+  "type": "Real Estate",
+  "address": "700 N Spring Mill Rd, Villanova, PA",
+  "locality": "Villanova, PA",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A Tudor mansion in Villanova with panelled rooms, decorative plaster ceilings, an indoor pool, a theatre, a billiards room and a wine cellar.",
+  "intro": [
+    "A house of real grandeur, photographed for its rooms: a marble hall with a carved stair, plaster ceilings in the living and dining rooms, a panelled library, an indoor pool, a green marble bath, and a lower level with a theatre, billiards and a wine cellar."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-01-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1918751
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "hall",
+          "alt": "The grand hall and stair"
+        },
+        {
+          "n": 3,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 5,
+          "name": "living-room",
+          "alt": "The living room under its ceiling"
+        },
+        {
+          "n": 7,
+          "name": "library",
+          "alt": "The library"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 20,
+          "name": "indoor-pool",
+          "alt": "The indoor pool"
+        },
+        {
+          "n": 45,
+          "name": "bath",
+          "alt": "The green marble bath"
+        },
+        {
+          "n": 49,
+          "name": "theater",
+          "alt": "The home theatre"
+        },
+        {
+          "n": 55,
+          "name": "billiards",
+          "alt": "The billiards room"
+        },
+        {
+          "n": 57,
+          "name": "wine-cellar",
+          "alt": "The wine cellar"
+        }
+      ]
+    }
+  ]
+}

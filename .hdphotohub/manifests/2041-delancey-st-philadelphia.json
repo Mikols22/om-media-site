@@ -1,0 +1,57 @@
+{
+  "slug": "2041-delancey-st-philadelphia",
+  "b2Prefix": "Galleries/projects/2041-delancey-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-12-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1870528
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "foyer"
+        },
+        {
+          "n": 8,
+          "name": "living-room"
+        },
+        {
+          "n": 9,
+          "name": "dining"
+        },
+        {
+          "n": 16,
+          "name": "kitchen"
+        },
+        {
+          "n": 21,
+          "name": "kitchen-wide"
+        },
+        {
+          "n": 27,
+          "name": "family-room"
+        },
+        {
+          "n": 32,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 37,
+          "name": "library"
+        },
+        {
+          "n": 49,
+          "name": "den"
+        },
+        {
+          "n": 46,
+          "name": "bedroom"
+        }
+      ]
+    }
+  ]
+}

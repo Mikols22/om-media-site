@@ -1,0 +1,80 @@
+{
+  "slug": "5908-shetland-dr-doylestown",
+  "title": "5908 Shetland Dr, Doylestown",
+  "type": "Real Estate",
+  "address": "5908 Shetland Dr, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A colonial in Doylestown on a big lot — a family room with a brick fireplace, a screened porch, and a bonus room over the garage.",
+  "intro": [
+    "Photographed in snow, which suits a traditional colonial. Inside, a big kitchen opens to a family room with a brick fireplace, a screened porch looks out over the yard, and there is a bonus room over the garage."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-02-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1904812
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "front",
+          "alt": "The house in the snow"
+        },
+        {
+          "n": 9,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 11,
+          "name": "study",
+          "alt": "The study in blue"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 17,
+          "name": "family-room",
+          "alt": "The family room and brick fireplace"
+        },
+        {
+          "n": 19,
+          "name": "porch",
+          "alt": "The screened porch"
+        },
+        {
+          "n": 24,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 41,
+          "name": "bonus-room",
+          "alt": "The bonus room over the garage"
+        },
+        {
+          "n": 44,
+          "name": "yard",
+          "alt": "The back yard in snow"
+        }
+      ]
+    }
+  ]
+}

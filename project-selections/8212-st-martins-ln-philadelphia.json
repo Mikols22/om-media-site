@@ -1,0 +1,108 @@
+{
+  "slug": "8212-st-martins-ln-philadelphia",
+  "title": "8212 St Martins Ln, Philadelphia",
+  "type": "Real Estate",
+  "address": "8212 St Martins Ln, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Kim Whetzel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A white-painted colonial estate in Chestnut Hill beside a golf course — formal rooms, a pool under columned porches, and gardens shot in two seasons.",
+  "intro": [
+    "The house sits beside a golf course, which the aerials make plain, and was shot twice: in winter for the interiors and the bones of the garden, and again in spring when the planting and the pool came to life.",
+    "Inside, the rooms are formal and bright — a curving stair, a dining room and living room with fireplaces, a big white kitchen and a library — and the colonnaded porch at the back runs the length of the pool terrace."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Spring",
+      "date": "2025-03-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2009263
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "aerial",
+          "alt": "The house and the golf course beyond"
+        },
+        {
+          "n": 12,
+          "name": "aerial-garden",
+          "alt": "The house and its gardens from the air"
+        },
+        {
+          "n": 17,
+          "name": "front",
+          "alt": "The white-painted front"
+        },
+        {
+          "n": 50,
+          "name": "spring",
+          "alt": "The house in spring"
+        },
+        {
+          "n": 57,
+          "name": "pool",
+          "alt": "The pool and the colonnade"
+        },
+        {
+          "n": 59,
+          "name": "pool-terrace",
+          "alt": "The pool terrace"
+        }
+      ]
+    },
+    {
+      "id": "shoot-2",
+      "label": "Winter",
+      "date": "2025-02-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1966827
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "stair",
+          "alt": "The curving stair"
+        },
+        {
+          "n": 4,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 10,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 14,
+          "name": "library",
+          "alt": "The library"
+        },
+        {
+          "n": 21,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 27,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        }
+      ]
+    }
+  ]
+}

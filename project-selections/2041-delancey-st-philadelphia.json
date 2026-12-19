@@ -1,0 +1,85 @@
+{
+  "slug": "2041-delancey-st-philadelphia",
+  "title": "2041 Delancey St, Philadelphia",
+  "type": "Real Estate",
+  "address": "2041 Delancey St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Lavinia Smerconish",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A restored Rittenhouse townhouse on Delancey Street — a marble foyer, a pale green dining room, a stone kitchen, a panelled library and an elevator.",
+  "intro": [
+    "A grand city townhouse restored floor by floor: a marble foyer and curving stair, tall rooms with original plasterwork, a kitchen in stone and timber with open shelves, a panelled library, and bedrooms with their own fireplaces. The styling is rich, and the photographs are lit to keep the colour and the shadows."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-12-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1870528
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "foyer",
+          "alt": "The marble foyer and stair"
+        },
+        {
+          "n": 8,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 9,
+          "name": "dining",
+          "alt": "The dining room in pale green"
+        },
+        {
+          "n": 16,
+          "name": "kitchen",
+          "alt": "The kitchen and its open shelves"
+        },
+        {
+          "n": 21,
+          "name": "kitchen-wide",
+          "alt": "The kitchen and its marble hood"
+        },
+        {
+          "n": 27,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 32,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom and fireplace"
+        },
+        {
+          "n": 37,
+          "name": "library",
+          "alt": "The panelled library"
+        },
+        {
+          "n": 49,
+          "name": "den",
+          "alt": "The den in teal velvet"
+        },
+        {
+          "n": 46,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        }
+      ]
+    }
+  ]
+}

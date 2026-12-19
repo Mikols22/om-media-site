@@ -1,0 +1,76 @@
+{
+  "slug": "8212-st-martins-ln-philadelphia",
+  "b2Prefix": "Galleries/projects/8212-st-martins-ln-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Spring",
+      "date": "2025-03-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2009263
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "aerial"
+        },
+        {
+          "n": 12,
+          "name": "aerial-garden"
+        },
+        {
+          "n": 17,
+          "name": "front"
+        },
+        {
+          "n": 50,
+          "name": "spring"
+        },
+        {
+          "n": 57,
+          "name": "pool"
+        },
+        {
+          "n": 59,
+          "name": "pool-terrace"
+        }
+      ]
+    },
+    {
+      "id": "shoot-2",
+      "label": "Winter",
+      "date": "2025-02-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1966827
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "stair"
+        },
+        {
+          "n": 4,
+          "name": "dining"
+        },
+        {
+          "n": 10,
+          "name": "living-room"
+        },
+        {
+          "n": 14,
+          "name": "library"
+        },
+        {
+          "n": 21,
+          "name": "kitchen"
+        },
+        {
+          "n": 27,
+          "name": "primary-bedroom"
+        }
+      ]
+    }
+  ]
+}

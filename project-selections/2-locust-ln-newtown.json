@@ -1,0 +1,75 @@
+{
+  "slug": "2-locust-ln-newtown",
+  "title": "2 Locust Ln, Newtown",
+  "type": "Real Estate",
+  "address": "2 Locust Ln, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Martin Millner",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A townhouse in Newtown with a vaulted living room, a cherry kitchen, and access to community courts and play areas.",
+  "intro": [
+    "An easy-living townhouse shown empty and bright: a vaulted living room with a fireplace, a cherry kitchen, a renovated bath, and the community's courts and open space behind."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-11-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1819099
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The townhouse in autumn"
+        },
+        {
+          "n": 4,
+          "name": "foyer",
+          "alt": "The foyer"
+        },
+        {
+          "n": 7,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 12,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 15,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 20,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 10,
+          "name": "bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 29,
+          "name": "community",
+          "alt": "The community grounds"
+        }
+      ]
+    }
+  ]
+}

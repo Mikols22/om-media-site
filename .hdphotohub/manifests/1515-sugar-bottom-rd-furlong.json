@@ -1,0 +1,57 @@
+{
+  "slug": "1515-sugar-bottom-rd-furlong",
+  "b2Prefix": "Galleries/projects/1515-sugar-bottom-rd-furlong",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-10-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1806315
+      },
+      "select": [
+        {
+          "n": 31,
+          "name": "front"
+        },
+        {
+          "n": 48,
+          "name": "dusk"
+        },
+        {
+          "n": 50,
+          "name": "treehouse"
+        },
+        {
+          "n": 3,
+          "name": "family-room"
+        },
+        {
+          "n": 8,
+          "name": "living-room"
+        },
+        {
+          "n": 1,
+          "name": "dining"
+        },
+        {
+          "n": 43,
+          "name": "kitchen"
+        },
+        {
+          "n": 36,
+          "name": "lower-level"
+        },
+        {
+          "n": 13,
+          "name": "bedroom"
+        },
+        {
+          "n": 56,
+          "name": "land"
+        }
+      ]
+    }
+  ]
+}

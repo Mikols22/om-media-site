@@ -1,0 +1,49 @@
+{
+  "slug": "2-locust-ln-newtown",
+  "b2Prefix": "Galleries/projects/2-locust-ln-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-11-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1819099
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "foyer"
+        },
+        {
+          "n": 7,
+          "name": "dining"
+        },
+        {
+          "n": 12,
+          "name": "living-room"
+        },
+        {
+          "n": 15,
+          "name": "kitchen"
+        },
+        {
+          "n": 20,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 10,
+          "name": "bath"
+        },
+        {
+          "n": 29,
+          "name": "community"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "2185-s-easton-rd-doylestown",
+  "title": "2185 S Easton Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "2185 S Easton Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Amy Emery",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A Mediterranean-style estate in Doylestown — a pool with a pool house, a tennis court, a fountain court and gardens with a gazebo.",
+  "intro": [
+    "The grounds are the reason to look: a fountain in front, a pool with an arched pool house, a tennis court, and gardens with a pergola and gazebo, all shown from the ground and the air. Inside, the details — a mosaic floor, carved fireplaces — show the age of the house."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-09-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1730293
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "aerial",
+          "alt": "The estate from the air"
+        },
+        {
+          "n": 3,
+          "name": "overhead",
+          "alt": "The house, pool and court from above"
+        },
+        {
+          "n": 6,
+          "name": "pool",
+          "alt": "The pool and its terrace"
+        },
+        {
+          "n": 24,
+          "name": "pool-house",
+          "alt": "The pool house"
+        },
+        {
+          "n": 29,
+          "name": "tennis",
+          "alt": "The tennis court"
+        },
+        {
+          "n": 33,
+          "name": "front",
+          "alt": "The house and its fountain"
+        },
+        {
+          "n": 38,
+          "name": "garden",
+          "alt": "The garden pergola"
+        },
+        {
+          "n": 40,
+          "name": "gazebo",
+          "alt": "The garden gazebo"
+        },
+        {
+          "n": 54,
+          "name": "mosaic",
+          "alt": "A mosaic tile floor"
+        },
+        {
+          "n": 55,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        }
+      ]
+    }
+  ]
+}

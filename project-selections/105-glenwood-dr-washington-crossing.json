@@ -1,0 +1,85 @@
+{
+  "slug": "105-glenwood-dr-washington-crossing",
+  "title": "105 Glenwood Dr, Washington Crossing",
+  "type": "Real Estate",
+  "address": "105 Glenwood Dr, Washington Crossing, PA",
+  "locality": "Washington Crossing, PA",
+  "client": {
+    "name": "Madeline Jones",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A colonial in Washington Crossing with a sunroom, a billiards room and a deck — near the river and the village.",
+  "intro": [
+    "Shot after a snowfall, at dusk and by day. Inside, a renovated white kitchen opens to a sunroom and a family room with a brick fireplace, and there is a billiards room off the foyer. The aerial at the end shows the village and the Delaware close by."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-01-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1934100
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The house at dusk in the snow"
+        },
+        {
+          "n": 6,
+          "name": "foyer",
+          "alt": "The foyer"
+        },
+        {
+          "n": 9,
+          "name": "billiards",
+          "alt": "The billiards room"
+        },
+        {
+          "n": 10,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 15,
+          "name": "sunroom",
+          "alt": "The sunroom"
+        },
+        {
+          "n": 17,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 14,
+          "name": "family-room",
+          "alt": "The family room and brick fireplace"
+        },
+        {
+          "n": 33,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 52,
+          "name": "deck",
+          "alt": "The deck"
+        },
+        {
+          "n": 58,
+          "name": "town",
+          "alt": "Washington Crossing and the river from the air"
+        }
+      ]
+    }
+  ]
+}

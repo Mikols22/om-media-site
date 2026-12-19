@@ -1,0 +1,75 @@
+{
+  "slug": "9-1-aspen-way-doylestown",
+  "title": "9-1 Aspen Way, Doylestown",
+  "type": "Real Estate",
+  "address": "9-1 Aspen Way, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Lorraine Eastman",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A renovated townhouse in Doylestown with a new kitchen and baths, a fireplace, and a private patio.",
+  "intro": [
+    "A townhouse freshly renovated top to bottom — new kitchen, new baths in marble-look tile, new floors — and a patio among the trees, shown empty so the new work is clear."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-10-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1807981
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "front",
+          "alt": "The townhouse"
+        },
+        {
+          "n": 5,
+          "name": "entrance",
+          "alt": "The front door"
+        },
+        {
+          "n": 9,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 12,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 34,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 21,
+          "name": "bath",
+          "alt": "A renovated bath"
+        },
+        {
+          "n": 38,
+          "name": "patio",
+          "alt": "The patio"
+        },
+        {
+          "n": 1,
+          "name": "community",
+          "alt": "The community entrance"
+        }
+      ]
+    }
+  ]
+}
