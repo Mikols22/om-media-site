@@ -1,0 +1,57 @@
+{
+  "slug": "260-41st-st-avalon",
+  "b2Prefix": "Galleries/projects/260-41st-st-avalon",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2611881
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "porch"
+        },
+        {
+          "n": 6,
+          "name": "stair"
+        },
+        {
+          "n": 9,
+          "name": "family-room"
+        },
+        {
+          "n": 10,
+          "name": "bar"
+        },
+        {
+          "n": 24,
+          "name": "great-room"
+        },
+        {
+          "n": 25,
+          "name": "kitchen"
+        },
+        {
+          "n": 16,
+          "name": "bunk-room"
+        },
+        {
+          "n": 32,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 38,
+          "name": "deck"
+        }
+      ]
+    }
+  ]
+}

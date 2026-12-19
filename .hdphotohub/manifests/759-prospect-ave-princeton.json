@@ -1,0 +1,57 @@
+{
+  "slug": "759-prospect-ave-princeton",
+  "b2Prefix": "Galleries/projects/759-prospect-ave-princeton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2591842
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 6,
+          "name": "porch"
+        },
+        {
+          "n": 8,
+          "name": "sunroom"
+        },
+        {
+          "n": 11,
+          "name": "kitchen"
+        },
+        {
+          "n": 14,
+          "name": "breakfast"
+        },
+        {
+          "n": 15,
+          "name": "dining"
+        },
+        {
+          "n": 27,
+          "name": "library"
+        },
+        {
+          "n": 35,
+          "name": "hot-tub"
+        },
+        {
+          "n": 42,
+          "name": "dock"
+        },
+        {
+          "n": 43,
+          "name": "lake"
+        }
+      ]
+    }
+  ]
+}

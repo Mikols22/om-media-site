@@ -1,0 +1,80 @@
+{
+  "slug": "3904-captain-molly-cir-doylestown",
+  "title": "3904 Captain Molly Cir, Doylestown",
+  "type": "Real Estate",
+  "address": "3904 Captain Molly Cir, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A brick-front townhouse in Doylestown with an open kitchen and dining area and a finished lower level.",
+  "intro": [
+    "A straightforward, well-kept townhouse, shot bright and level so the rooms read honestly: the living room, the kitchen opening onto the dining area and patio, the bedrooms, and a finished lower level set up as a home gym."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-01-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2742207
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The townhouse and its front steps"
+        },
+        {
+          "n": 8,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 18,
+          "name": "dining",
+          "alt": "The dining area by the patio doors"
+        },
+        {
+          "n": 22,
+          "name": "office",
+          "alt": "A home office"
+        },
+        {
+          "n": 25,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 32,
+          "name": "bath",
+          "alt": "A bath"
+        },
+        {
+          "n": 35,
+          "name": "lower-level",
+          "alt": "The finished lower level"
+        },
+        {
+          "n": 42,
+          "name": "rear",
+          "alt": "The back of the house"
+        }
+      ]
+    }
+  ]
+}

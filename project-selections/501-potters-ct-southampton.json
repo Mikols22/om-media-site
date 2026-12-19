@@ -1,0 +1,80 @@
+{
+  "slug": "501-potters-ct-southampton",
+  "title": "501 Potters Ct, Southampton",
+  "type": "Real Estate",
+  "address": "501 Potters Ct, Southampton, PA",
+  "locality": "Southampton, PA",
+  "client": {
+    "name": "Jay Spaziano",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A renovated carriage house in Southampton — a white kitchen under a timber beam, a primary suite on the main floor, and a loft upstairs.",
+  "intro": [
+    "The renovation is what this listing sells: a kitchen opened up under a reclaimed timber beam, barn doors, a primary bath in black and white, and bright neutral rooms throughout."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-11-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2653203
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house in autumn"
+        },
+        {
+          "n": 4,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 7,
+          "name": "kitchen",
+          "alt": "The kitchen under a timber beam"
+        },
+        {
+          "n": 9,
+          "name": "kitchen-wide",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 13,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 16,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 21,
+          "name": "family-room",
+          "alt": "The family room and stair"
+        },
+        {
+          "n": 23,
+          "name": "loft",
+          "alt": "The upstairs loft"
+        },
+        {
+          "n": 28,
+          "name": "deck",
+          "alt": "The deck off the back"
+        }
+      ]
+    }
+  ]
+}

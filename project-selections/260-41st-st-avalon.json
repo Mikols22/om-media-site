@@ -1,0 +1,85 @@
+{
+  "slug": "260-41st-st-avalon",
+  "title": "260 41st St, Avalon",
+  "type": "Real Estate",
+  "address": "260 41st St, Avalon, NJ",
+  "locality": "Avalon, NJ",
+  "client": {
+    "name": "Wendie Steffens",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A new shore house in Avalon — a floating stair, a vaulted great room upstairs, a navy bar, and covered porches on two levels.",
+  "intro": [
+    "Built for summers with a crowd: a family room and bar on the first floor, a vaulted great room and kitchen upstairs where the light is best, and covered porches on both levels. Shot bright and clean to match the house."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2611881
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house from the street"
+        },
+        {
+          "n": 4,
+          "name": "porch",
+          "alt": "The front porch"
+        },
+        {
+          "n": 6,
+          "name": "stair",
+          "alt": "The floating stair"
+        },
+        {
+          "n": 9,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 10,
+          "name": "bar",
+          "alt": "The bar in navy"
+        },
+        {
+          "n": 24,
+          "name": "great-room",
+          "alt": "The great room under a vaulted ceiling"
+        },
+        {
+          "n": 25,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 16,
+          "name": "bunk-room",
+          "alt": "A bedroom with twin beds"
+        },
+        {
+          "n": 32,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 38,
+          "name": "deck",
+          "alt": "The covered deck"
+        }
+      ]
+    }
+  ]
+}

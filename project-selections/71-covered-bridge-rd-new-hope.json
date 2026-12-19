@@ -1,0 +1,90 @@
+{
+  "slug": "71-covered-bridge-rd-new-hope",
+  "title": "71 Covered Bridge Rd, New Hope",
+  "type": "Real Estate",
+  "address": "71 Covered Bridge Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Revi Haviv",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A brick Georgian on a long estate drive in New Hope — formal rooms, a library, a walled garden with a fountain, and a barn.",
+  "intro": [
+    "Photographed at the height of autumn, which suits an old brick house set in its own parkland. The approach is part of the listing — brick gate posts, a long drive, the hills behind — and so is the walled garden at the back. Inside, the rooms are formal and full of daylight."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-11-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2637453
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The brick house across its lawn in autumn"
+        },
+        {
+          "n": 4,
+          "name": "gate",
+          "alt": "The brick gate posts"
+        },
+        {
+          "n": 7,
+          "name": "drive",
+          "alt": "The drive and the hills"
+        },
+        {
+          "n": 12,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 16,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 19,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 21,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 29,
+          "name": "library",
+          "alt": "The library"
+        },
+        {
+          "n": 30,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 44,
+          "name": "garden",
+          "alt": "The walled garden and fountain"
+        },
+        {
+          "n": 58,
+          "name": "barn",
+          "alt": "The barn and its cupola"
+        }
+      ]
+    }
+  ]
+}

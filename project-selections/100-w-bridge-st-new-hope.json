@@ -1,0 +1,80 @@
+{
+  "slug": "100-w-bridge-st-new-hope",
+  "title": "100 W Bridge St, New Hope",
+  "type": "Real Estate",
+  "address": "100 W Bridge St, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Denise Edelblut",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A renovated brick house in New Hope a few blocks from the river — a white kitchen with a black island, a sunroom, and sunset over the Delaware.",
+  "intro": [
+    "The location is a big part of the value, so the aerials at sunset show the town, the river and the bridge to Lambertville. The house itself is newly renovated — a bright kitchen with a black island, a sunroom, and white baths — and shot to match its fresh finish."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2586190
+      },
+      "images": [
+        {
+          "n": 38,
+          "name": "dusk",
+          "alt": "The house at dusk"
+        },
+        {
+          "n": 34,
+          "name": "front",
+          "alt": "The brick and shingle front"
+        },
+        {
+          "n": 46,
+          "name": "river",
+          "alt": "The Delaware and the bridge at sunset"
+        },
+        {
+          "n": 1,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 2,
+          "name": "sunroom",
+          "alt": "The sunroom"
+        },
+        {
+          "n": 6,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 15,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 18,
+          "name": "bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 43,
+          "name": "garage",
+          "alt": "The brick garage"
+        }
+      ]
+    }
+  ]
+}

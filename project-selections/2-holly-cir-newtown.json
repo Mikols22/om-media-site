@@ -1,0 +1,80 @@
+{
+  "slug": "2-holly-cir-newtown",
+  "title": "2 Holly Cir, Newtown",
+  "type": "Real Estate",
+  "address": "2 Holly Cir, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Martin Millner",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A townhouse in Newtown with a white kitchen, a fireplace in the living room, and a fenced patio.",
+  "intro": [
+    "A move-in-ready townhouse photographed empty and bright: hardwood floors through the main level, a white kitchen, a brick fireplace, and a private patio out the back."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-12-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2718290
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The townhouse and its garage"
+        },
+        {
+          "n": 6,
+          "name": "foyer",
+          "alt": "The entry and stair"
+        },
+        {
+          "n": 9,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 7,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 12,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 17,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 18,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 25,
+          "name": "bath",
+          "alt": "A bath in navy"
+        },
+        {
+          "n": 26,
+          "name": "patio",
+          "alt": "The patio and string lights"
+        }
+      ]
+    }
+  ]
+}

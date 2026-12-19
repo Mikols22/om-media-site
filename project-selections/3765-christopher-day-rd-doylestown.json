@@ -1,0 +1,80 @@
+{
+  "slug": "3765-christopher-day-rd-doylestown",
+  "title": "3765 Christopher Day Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "3765 Christopher Day Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Kurt Marhefka",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A newer house in Doylestown with a front porch, an open kitchen and family room, and a finished lower level with a billiards area.",
+  "intro": [
+    "A family house in a newer neighbourhood, shot simply: the porch, the open plan where the kitchen meets the family room, the bedrooms, and the finished lower level that adds a whole extra floor of living space."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-01-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2727731
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house and its front porch"
+        },
+        {
+          "n": 4,
+          "name": "foyer",
+          "alt": "The foyer"
+        },
+        {
+          "n": 6,
+          "name": "music-room",
+          "alt": "A room with a grand piano"
+        },
+        {
+          "n": 8,
+          "name": "family-room",
+          "alt": "The family room and fireplace"
+        },
+        {
+          "n": 9,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 12,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 14,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 13,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 24,
+          "name": "lower-level",
+          "alt": "The finished lower level and billiards"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "2062-silverwood-dr-newtown",
+  "title": "2062 Silverwood Dr, Newtown",
+  "type": "Real Estate",
+  "address": "2062 Silverwood Dr, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Kurt Marhefka",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A brick colonial on a large, landscaped lot in Newtown — a two-storey foyer, a billiards room and a deck and patio over the lawn.",
+  "intro": [
+    "The lot is the asset here — wide lawns and mature evergreens — so the exteriors are generous. Inside, the house is roomy and traditional, with a marble-floored foyer, a billiards room, a vaulted family room and a big primary suite."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-12-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2718689
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The brick colonial across its lawn"
+        },
+        {
+          "n": 4,
+          "name": "foyer",
+          "alt": "The two-storey foyer"
+        },
+        {
+          "n": 6,
+          "name": "billiards",
+          "alt": "The billiards room"
+        },
+        {
+          "n": 9,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 13,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 35,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 22,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 19,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 30,
+          "name": "patio",
+          "alt": "The patio"
+        },
+        {
+          "n": 40,
+          "name": "lawn",
+          "alt": "The lawn and the back of the house"
+        }
+      ]
+    }
+  ]
+}

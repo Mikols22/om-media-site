@@ -1,0 +1,49 @@
+{
+  "slug": "501-state-rd-princeton",
+  "b2Prefix": "Galleries/projects/501-state-rd-princeton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2586211
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "house"
+        },
+        {
+          "n": 3,
+          "name": "approach"
+        },
+        {
+          "n": 5,
+          "name": "living-room"
+        },
+        {
+          "n": 6,
+          "name": "glass-wall"
+        },
+        {
+          "n": 9,
+          "name": "fireplace"
+        },
+        {
+          "n": 12,
+          "name": "kitchen"
+        },
+        {
+          "n": 26,
+          "name": "patio"
+        },
+        {
+          "n": 28,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

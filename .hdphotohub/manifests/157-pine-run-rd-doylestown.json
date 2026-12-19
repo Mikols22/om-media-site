@@ -1,0 +1,49 @@
+{
+  "slug": "157-pine-run-rd-doylestown",
+  "b2Prefix": "Galleries/projects/157-pine-run-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-11-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2644698
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "great-room"
+        },
+        {
+          "n": 3,
+          "name": "wood-stove"
+        },
+        {
+          "n": 7,
+          "name": "kitchen"
+        },
+        {
+          "n": 10,
+          "name": "bath"
+        },
+        {
+          "n": 13,
+          "name": "bedroom"
+        },
+        {
+          "n": 21,
+          "name": "deck"
+        },
+        {
+          "n": 23,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

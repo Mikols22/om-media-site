@@ -1,0 +1,53 @@
+{
+  "slug": "501-potters-ct-southampton",
+  "b2Prefix": "Galleries/projects/501-potters-ct-southampton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-11-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2653203
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "dining"
+        },
+        {
+          "n": 7,
+          "name": "kitchen"
+        },
+        {
+          "n": 9,
+          "name": "kitchen-wide"
+        },
+        {
+          "n": 13,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 16,
+          "name": "primary-bath"
+        },
+        {
+          "n": 21,
+          "name": "family-room"
+        },
+        {
+          "n": 23,
+          "name": "loft"
+        },
+        {
+          "n": 28,
+          "name": "deck"
+        }
+      ]
+    }
+  ]
+}

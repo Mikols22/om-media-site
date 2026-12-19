@@ -1,0 +1,86 @@
+{
+  "slug": "466-deerwood-ln-quakertown",
+  "title": "466 Deerwood Ln, Quakertown",
+  "type": "Real Estate",
+  "address": "466 Deerwood Ln, Quakertown, PA",
+  "locality": "Quakertown, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A log home on 12 acres in Quakertown — a gambrel barn, a stable, a pond, and timber-beamed rooms with a stone fireplace.",
+  "intro": [
+    "A country property, so the land comes first: aerials in full autumn colour show the twelve acres, the pond, the stable and the barns. Inside, the log construction is the character — timber beams overhead, log walls and a big stone fireplace."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2561904
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The log house and its gambrel barn"
+        },
+        {
+          "n": 2,
+          "name": "aerial",
+          "alt": "The property from the air in autumn"
+        },
+        {
+          "n": 3,
+          "name": "pond",
+          "alt": "The pond"
+        },
+        {
+          "n": 9,
+          "name": "great-room",
+          "alt": "The great room under log beams"
+        },
+        {
+          "n": 11,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 19,
+          "name": "fireplace",
+          "alt": "The stone fireplace"
+        },
+        {
+          "n": 14,
+          "name": "porch",
+          "alt": "The covered porch"
+        },
+        {
+          "n": 37,
+          "name": "stable",
+          "alt": "The stable"
+        },
+        {
+          "n": 47,
+          "name": "barn",
+          "alt": "The equipment barn"
+        },
+        {
+          "n": 58,
+          "name": "acreage",
+          "alt": "The 12-acre lot from the air"
+        }
+      ]
+    }
+  ]
+}

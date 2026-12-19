@@ -1,0 +1,96 @@
+{
+  "slug": "21-merrick-dr-newtown",
+  "title": "21 Merrick Dr, Newtown",
+  "type": "Real Estate",
+  "address": "21 Merrick Dr, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone estate in Newtown with a converted barn — a coffered great room, a wine cellar, a golf simulator, and grounds lit at dusk.",
+  "intro": [
+    "Shot at twilight first, because a stone house with this many windows is at its best lit from within, and the converted barn alongside glows the same way. Inside, the house moves from formal rooms in panelling and plaster to a great room under coffered beams, and then down to a lower level with a stone wine cellar and a golf simulator."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-01-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2724066
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The stone house at dusk"
+        },
+        {
+          "n": 4,
+          "name": "barn-dusk",
+          "alt": "The barn at dusk"
+        },
+        {
+          "n": 6,
+          "name": "aerial",
+          "alt": "The estate from the air at dusk"
+        },
+        {
+          "n": 8,
+          "name": "front",
+          "alt": "The stone front"
+        },
+        {
+          "n": 14,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 15,
+          "name": "dining",
+          "alt": "The dining room under its ceiling medallion"
+        },
+        {
+          "n": 21,
+          "name": "music-room",
+          "alt": "The music room and fireplace"
+        },
+        {
+          "n": 26,
+          "name": "great-room",
+          "alt": "The great room under coffered beams"
+        },
+        {
+          "n": 37,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 46,
+          "name": "wine-cellar",
+          "alt": "The wine cellar"
+        },
+        {
+          "n": 50,
+          "name": "golf-simulator",
+          "alt": "The golf simulator room"
+        },
+        {
+          "n": 56,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        }
+      ]
+    }
+  ]
+}

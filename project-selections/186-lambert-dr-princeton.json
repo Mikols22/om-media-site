@@ -1,0 +1,86 @@
+{
+  "slug": "186-lambert-dr-princeton",
+  "title": "186 Lambert Dr, Princeton",
+  "type": "Real Estate",
+  "address": "186 Lambert Dr, Princeton, NJ",
+  "locality": "Princeton, NJ",
+  "client": {
+    "name": "Yael Zakut",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone-and-clapboard cape on a wooded lot in Princeton beside a golf course, with a sunroom and big windows onto the garden.",
+  "intro": [
+    "The setting is the surprise: from the air the house sits right against the fairways of a golf course. Inside, the rooms are open and full of daylight — a sunroom under skylights, a living room and family room each with a fireplace, and a red Dutch door at the stone entry that sets the tone."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-01-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2725906
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house across the lawn"
+        },
+        {
+          "n": 5,
+          "name": "front-door",
+          "alt": "The red Dutch door in the stone entry"
+        },
+        {
+          "n": 9,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 13,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 14,
+          "name": "sunroom",
+          "alt": "The sunroom under skylights"
+        },
+        {
+          "n": 17,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 22,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 25,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 29,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 45,
+          "name": "aerial",
+          "alt": "The house and the golf course beyond from the air"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "100-w-bridge-st-new-hope",
+  "b2Prefix": "Galleries/projects/100-w-bridge-st-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2586190
+      },
+      "select": [
+        {
+          "n": 38,
+          "name": "dusk"
+        },
+        {
+          "n": 34,
+          "name": "front"
+        },
+        {
+          "n": 46,
+          "name": "river"
+        },
+        {
+          "n": 1,
+          "name": "living-room"
+        },
+        {
+          "n": 2,
+          "name": "sunroom"
+        },
+        {
+          "n": 6,
+          "name": "kitchen"
+        },
+        {
+          "n": 15,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 18,
+          "name": "bath"
+        },
+        {
+          "n": 43,
+          "name": "garage"
+        }
+      ]
+    }
+  ]
+}

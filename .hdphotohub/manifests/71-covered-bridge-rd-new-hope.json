@@ -1,0 +1,61 @@
+{
+  "slug": "71-covered-bridge-rd-new-hope",
+  "b2Prefix": "Galleries/projects/71-covered-bridge-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-11-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2637453
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "gate"
+        },
+        {
+          "n": 7,
+          "name": "drive"
+        },
+        {
+          "n": 12,
+          "name": "dining"
+        },
+        {
+          "n": 16,
+          "name": "living-room"
+        },
+        {
+          "n": 19,
+          "name": "family-room"
+        },
+        {
+          "n": 21,
+          "name": "kitchen"
+        },
+        {
+          "n": 29,
+          "name": "library"
+        },
+        {
+          "n": 30,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 44,
+          "name": "garden"
+        },
+        {
+          "n": 58,
+          "name": "barn"
+        }
+      ]
+    }
+  ]
+}

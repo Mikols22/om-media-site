@@ -1,0 +1,57 @@
+{
+  "slug": "275-brookway-rd-merion-station",
+  "b2Prefix": "Galleries/projects/275-brookway-rd-merion-station",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2631176
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "foyer"
+        },
+        {
+          "n": 6,
+          "name": "dining"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 17,
+          "name": "range"
+        },
+        {
+          "n": 16,
+          "name": "family-room"
+        },
+        {
+          "n": 28,
+          "name": "primary-bath"
+        },
+        {
+          "n": 30,
+          "name": "tub"
+        },
+        {
+          "n": 20,
+          "name": "mudroom"
+        },
+        {
+          "n": 41,
+          "name": "fireplace"
+        }
+      ]
+    }
+  ]
+}

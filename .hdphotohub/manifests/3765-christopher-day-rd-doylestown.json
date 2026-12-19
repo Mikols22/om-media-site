@@ -1,0 +1,53 @@
+{
+  "slug": "3765-christopher-day-rd-doylestown",
+  "b2Prefix": "Galleries/projects/3765-christopher-day-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-01-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2727731
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "foyer"
+        },
+        {
+          "n": 6,
+          "name": "music-room"
+        },
+        {
+          "n": 8,
+          "name": "family-room"
+        },
+        {
+          "n": 9,
+          "name": "kitchen"
+        },
+        {
+          "n": 12,
+          "name": "dining"
+        },
+        {
+          "n": 14,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 13,
+          "name": "primary-bath"
+        },
+        {
+          "n": 24,
+          "name": "lower-level"
+        }
+      ]
+    }
+  ]
+}

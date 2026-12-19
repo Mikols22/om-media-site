@@ -1,0 +1,85 @@
+{
+  "slug": "759-prospect-ave-princeton",
+  "title": "759 Prospect Ave, Princeton",
+  "type": "Real Estate",
+  "address": "759 Prospect Ave, Princeton, NJ",
+  "locality": "Princeton, NJ",
+  "client": {
+    "name": "Yael Zakut",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A shingled Arts and Crafts house on Lake Carnegie in Princeton — a library with a wall of books, a sunroom, gardens, and its own dock.",
+  "intro": [
+    "The house backs onto Lake Carnegie, so the aerials and the dock frames come early: this is the rare Princeton house with water at the end of the garden. Inside, it is full of character — a library under skylights, a sunroom, colourful bedrooms — and the gardens around it are mature and private."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2591842
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house among its trees"
+        },
+        {
+          "n": 6,
+          "name": "porch",
+          "alt": "The covered entrance"
+        },
+        {
+          "n": 8,
+          "name": "sunroom",
+          "alt": "The sunroom"
+        },
+        {
+          "n": 11,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 14,
+          "name": "breakfast",
+          "alt": "The breakfast room"
+        },
+        {
+          "n": 15,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 27,
+          "name": "library",
+          "alt": "The library"
+        },
+        {
+          "n": 35,
+          "name": "hot-tub",
+          "alt": "The cedar hot tub"
+        },
+        {
+          "n": 42,
+          "name": "dock",
+          "alt": "The dock on Lake Carnegie"
+        },
+        {
+          "n": 43,
+          "name": "lake",
+          "alt": "The lake from the air"
+        }
+      ]
+    }
+  ]
+}

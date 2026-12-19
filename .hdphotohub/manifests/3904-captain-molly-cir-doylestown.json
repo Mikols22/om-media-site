@@ -1,0 +1,53 @@
+{
+  "slug": "3904-captain-molly-cir-doylestown",
+  "b2Prefix": "Galleries/projects/3904-captain-molly-cir-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-01-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2742207
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 8,
+          "name": "living-room"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 18,
+          "name": "dining"
+        },
+        {
+          "n": 22,
+          "name": "office"
+        },
+        {
+          "n": 25,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 32,
+          "name": "bath"
+        },
+        {
+          "n": 35,
+          "name": "lower-level"
+        },
+        {
+          "n": 42,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

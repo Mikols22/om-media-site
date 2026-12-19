@@ -1,0 +1,85 @@
+{
+  "slug": "275-brookway-rd-merion-station",
+  "title": "275 Brookway Rd, Merion Station",
+  "type": "Real Estate",
+  "address": "275 Brookway Rd, Merion Station, PA",
+  "locality": "Merion Station, PA",
+  "client": {
+    "name": "Lorna Isen",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A fully renovated house in Merion Station — a white oak kitchen with a big island, a curving stair, and baths in blue tile and brass.",
+  "intro": [
+    "A complete renovation photographed empty, so the finishes carry the set: white oak cabinetry with a professional range, a marble fireplace, a primary bath in blue tile with brass fittings and a freestanding tub. Every room is shot bright and square to show the quality of the work."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2631176
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The renovated house"
+        },
+        {
+          "n": 5,
+          "name": "foyer",
+          "alt": "The foyer and curving stair"
+        },
+        {
+          "n": 6,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 17,
+          "name": "range",
+          "alt": "The range wall in white oak"
+        },
+        {
+          "n": 16,
+          "name": "family-room",
+          "alt": "The family room and fireplace"
+        },
+        {
+          "n": 28,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 30,
+          "name": "tub",
+          "alt": "The freestanding tub"
+        },
+        {
+          "n": 20,
+          "name": "mudroom",
+          "alt": "The mudroom"
+        },
+        {
+          "n": 41,
+          "name": "fireplace",
+          "alt": "A marble fireplace"
+        }
+      ]
+    }
+  ]
+}

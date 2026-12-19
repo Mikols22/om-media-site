@@ -1,0 +1,57 @@
+{
+  "slug": "466-deerwood-ln-quakertown",
+  "b2Prefix": "Galleries/projects/466-deerwood-ln-quakertown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2561904
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 2,
+          "name": "aerial"
+        },
+        {
+          "n": 3,
+          "name": "pond"
+        },
+        {
+          "n": 9,
+          "name": "great-room"
+        },
+        {
+          "n": 11,
+          "name": "kitchen"
+        },
+        {
+          "n": 19,
+          "name": "fireplace"
+        },
+        {
+          "n": 14,
+          "name": "porch"
+        },
+        {
+          "n": 37,
+          "name": "stable"
+        },
+        {
+          "n": 47,
+          "name": "barn"
+        },
+        {
+          "n": 58,
+          "name": "acreage"
+        }
+      ]
+    }
+  ]
+}

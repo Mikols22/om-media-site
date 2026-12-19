@@ -1,0 +1,65 @@
+{
+  "slug": "21-merrick-dr-newtown",
+  "b2Prefix": "Galleries/projects/21-merrick-dr-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-01-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2724066
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 4,
+          "name": "barn-dusk"
+        },
+        {
+          "n": 6,
+          "name": "aerial"
+        },
+        {
+          "n": 8,
+          "name": "front"
+        },
+        {
+          "n": 14,
+          "name": "foyer"
+        },
+        {
+          "n": 15,
+          "name": "dining"
+        },
+        {
+          "n": 21,
+          "name": "music-room"
+        },
+        {
+          "n": 26,
+          "name": "great-room"
+        },
+        {
+          "n": 37,
+          "name": "kitchen"
+        },
+        {
+          "n": 46,
+          "name": "wine-cellar"
+        },
+        {
+          "n": 50,
+          "name": "golf-simulator"
+        },
+        {
+          "n": 56,
+          "name": "primary-bath"
+        }
+      ]
+    }
+  ]
+}

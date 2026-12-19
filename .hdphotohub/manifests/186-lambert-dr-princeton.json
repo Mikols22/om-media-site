@@ -1,0 +1,57 @@
+{
+  "slug": "186-lambert-dr-princeton",
+  "b2Prefix": "Galleries/projects/186-lambert-dr-princeton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-01-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2725906
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "front-door"
+        },
+        {
+          "n": 9,
+          "name": "living-room"
+        },
+        {
+          "n": 13,
+          "name": "dining"
+        },
+        {
+          "n": 14,
+          "name": "sunroom"
+        },
+        {
+          "n": 17,
+          "name": "kitchen"
+        },
+        {
+          "n": 22,
+          "name": "family-room"
+        },
+        {
+          "n": 25,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 29,
+          "name": "primary-bath"
+        },
+        {
+          "n": 45,
+          "name": "aerial"
+        }
+      ]
+    }
+  ]
+}

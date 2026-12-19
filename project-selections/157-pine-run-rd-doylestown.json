@@ -1,0 +1,75 @@
+{
+  "slug": "157-pine-run-rd-doylestown",
+  "title": "157 Pine Run Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "157 Pine Run Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Lorraine Eastman",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A white cottage on open land outside Doylestown — a vaulted great room with a wood stove, skylights over the kitchen, and fields out the back door.",
+  "intro": [
+    "A small house with a lot of light: the great room is vaulted with skylights and a wood stove, the kitchen runs under more skylights, and the back deck opens straight onto a field. Shot simply to show it for what it is — a cottage in the country."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-11-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2644698
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The cottage and its porch"
+        },
+        {
+          "n": 5,
+          "name": "great-room",
+          "alt": "The vaulted great room and piano"
+        },
+        {
+          "n": 3,
+          "name": "wood-stove",
+          "alt": "The wood stove and barn doors"
+        },
+        {
+          "n": 7,
+          "name": "kitchen",
+          "alt": "The kitchen under skylights"
+        },
+        {
+          "n": 10,
+          "name": "bath",
+          "alt": "A tiled bath"
+        },
+        {
+          "n": 13,
+          "name": "bedroom",
+          "alt": "A bedroom with sliding doors to the fields"
+        },
+        {
+          "n": 21,
+          "name": "deck",
+          "alt": "The deck over the field"
+        },
+        {
+          "n": 23,
+          "name": "rear",
+          "alt": "The cottage from the field"
+        }
+      ]
+    }
+  ]
+}

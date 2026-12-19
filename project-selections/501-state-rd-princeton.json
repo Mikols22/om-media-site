@@ -1,0 +1,75 @@
+{
+  "slug": "501-state-rd-princeton",
+  "title": "501 State Rd, Princeton",
+  "type": "Real Estate",
+  "address": "501 State Rd, Princeton, NJ",
+  "locality": "Princeton, NJ",
+  "client": {
+    "name": "Yael Zakut",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A dark-shingled mid-century house in the woods in Princeton — a timber ceiling, a wall of glass and a stone patio among the trees.",
+  "intro": [
+    "Mid-century houses like this are about the connection to the landscape, so the set leans on the living room's timber ceiling and its wall of glass onto the woods, and the patio among the trees. Shot in autumn with the leaves turning, which is when the setting is at its best."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2586211
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "house",
+          "alt": "The house in the autumn woods"
+        },
+        {
+          "n": 3,
+          "name": "approach",
+          "alt": "The approach through the trees"
+        },
+        {
+          "n": 5,
+          "name": "living-room",
+          "alt": "The living room under its timber ceiling"
+        },
+        {
+          "n": 6,
+          "name": "glass-wall",
+          "alt": "Sliding glass onto the woods"
+        },
+        {
+          "n": 9,
+          "name": "fireplace",
+          "alt": "A brick fireplace"
+        },
+        {
+          "n": 12,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 26,
+          "name": "patio",
+          "alt": "The stone patio"
+        },
+        {
+          "n": 28,
+          "name": "rear",
+          "alt": "The back of the house in the woods"
+        }
+      ]
+    }
+  ]
+}

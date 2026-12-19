@@ -1,0 +1,57 @@
+{
+  "slug": "2062-silverwood-dr-newtown",
+  "b2Prefix": "Galleries/projects/2062-silverwood-dr-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-12-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2718689
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "foyer"
+        },
+        {
+          "n": 6,
+          "name": "billiards"
+        },
+        {
+          "n": 9,
+          "name": "dining"
+        },
+        {
+          "n": 13,
+          "name": "family-room"
+        },
+        {
+          "n": 35,
+          "name": "kitchen"
+        },
+        {
+          "n": 22,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 19,
+          "name": "primary-bath"
+        },
+        {
+          "n": 30,
+          "name": "patio"
+        },
+        {
+          "n": 40,
+          "name": "lawn"
+        }
+      ]
+    }
+  ]
+}

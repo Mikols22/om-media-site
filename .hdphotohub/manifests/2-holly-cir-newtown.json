@@ -1,0 +1,53 @@
+{
+  "slug": "2-holly-cir-newtown",
+  "b2Prefix": "Galleries/projects/2-holly-cir-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-12-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2718290
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 6,
+          "name": "foyer"
+        },
+        {
+          "n": 9,
+          "name": "kitchen"
+        },
+        {
+          "n": 7,
+          "name": "dining"
+        },
+        {
+          "n": 12,
+          "name": "living-room"
+        },
+        {
+          "n": 17,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 18,
+          "name": "primary-bath"
+        },
+        {
+          "n": 25,
+          "name": "bath"
+        },
+        {
+          "n": 26,
+          "name": "patio"
+        }
+      ]
+    }
+  ]
+}
