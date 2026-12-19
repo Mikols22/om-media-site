@@ -3,6 +3,58 @@
   "b2Prefix": "Galleries/projects/2710-river-rd-new-hope",
   "shoots": [
     {
+      "id": "crm-2026-05",
+      "label": "May 2026",
+      "date": "2026-05-07",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnxec6yb0001kv04ws45vwt9",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnxec6yb0001kv04ws45vwt9.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 11,
+          "name": "photo-02"
+        },
+        {
+          "n": 21,
+          "name": "photo-03"
+        },
+        {
+          "n": 30,
+          "name": "photo-04"
+        },
+        {
+          "n": 40,
+          "name": "photo-05"
+        },
+        {
+          "n": 50,
+          "name": "photo-06"
+        },
+        {
+          "n": 60,
+          "name": "photo-07"
+        },
+        {
+          "n": 69,
+          "name": "photo-08"
+        },
+        {
+          "n": 79,
+          "name": "photo-09"
+        },
+        {
+          "n": 89,
+          "name": "photo-10"
+        }
+      ]
+    },
+    {
       "id": "main",
       "label": "February 2026",
       "date": "2026-02-09",

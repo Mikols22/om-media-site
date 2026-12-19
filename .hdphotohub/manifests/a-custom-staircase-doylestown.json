@@ -1,0 +1,58 @@
+{
+  "slug": "a-custom-staircase-doylestown",
+  "b2Prefix": "Galleries/projects/a-custom-staircase-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2026",
+      "date": "2026-05-03",
+      "source": {
+        "system": "crm",
+        "projectId": "cmoahw27b0001js04inqg9mrt",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmoahw27b0001js04inqg9mrt.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 14,
+          "name": "photo-04"
+        },
+        {
+          "n": 18,
+          "name": "photo-05"
+        },
+        {
+          "n": 23,
+          "name": "photo-06"
+        },
+        {
+          "n": 27,
+          "name": "photo-07"
+        },
+        {
+          "n": 31,
+          "name": "photo-08"
+        },
+        {
+          "n": 36,
+          "name": "photo-09"
+        },
+        {
+          "n": 40,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

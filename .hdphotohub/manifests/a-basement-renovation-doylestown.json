@@ -1,0 +1,58 @@
+{
+  "slug": "a-basement-renovation-doylestown",
+  "b2Prefix": "Galleries/projects/a-basement-renovation-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2026",
+      "date": "2026-05-04",
+      "source": {
+        "system": "crm",
+        "projectId": "cmolmelpf0001l704a8hplbtu",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmolmelpf0001l704a8hplbtu.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 11,
+          "name": "photo-03"
+        },
+        {
+          "n": 17,
+          "name": "photo-04"
+        },
+        {
+          "n": 22,
+          "name": "photo-05"
+        },
+        {
+          "n": 27,
+          "name": "photo-06"
+        },
+        {
+          "n": 32,
+          "name": "photo-07"
+        },
+        {
+          "n": 38,
+          "name": "photo-08"
+        },
+        {
+          "n": 43,
+          "name": "photo-09"
+        },
+        {
+          "n": 48,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "a-kitchen-remodel-doylestown-gemmi",
+  "b2Prefix": "Galleries/projects/a-kitchen-remodel-doylestown-gemmi",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2026",
+      "date": "2026-09-11",
+      "source": {
+        "system": "crm",
+        "projectId": "cms4myzqg000ljr0444hevssi",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cms4myzqg000ljr0444hevssi.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        }
+      ]
+    }
+  ]
+}

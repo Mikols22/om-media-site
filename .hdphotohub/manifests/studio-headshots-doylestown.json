@@ -3,6 +3,106 @@
   "b2Prefix": "Galleries/projects/studio-headshots-doylestown",
   "shoots": [
     {
+      "id": "crm-2026-11",
+      "label": "November 2026",
+      "date": "2026-11-23",
+      "source": {
+        "system": "crm",
+        "projectId": "cmw9hv20x0003l908ouhz1fs8",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmw9hv20x0003l908ouhz1fs8.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        },
+        {
+          "n": 6,
+          "name": "photo-06"
+        },
+        {
+          "n": 7,
+          "name": "photo-07"
+        },
+        {
+          "n": 8,
+          "name": "photo-08"
+        },
+        {
+          "n": 9,
+          "name": "photo-09"
+        }
+      ]
+    },
+    {
+      "id": "crm-2026-10",
+      "label": "October 2026",
+      "date": "2026-10-20",
+      "source": {
+        "system": "crm",
+        "projectId": "cmuy4iy4w0001js044lo3rp4a",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmuy4iy4w0001js044lo3rp4a.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 5,
+          "name": "photo-04"
+        },
+        {
+          "n": 6,
+          "name": "photo-05"
+        },
+        {
+          "n": 7,
+          "name": "photo-06"
+        },
+        {
+          "n": 8,
+          "name": "photo-07"
+        },
+        {
+          "n": 10,
+          "name": "photo-08"
+        },
+        {
+          "n": 11,
+          "name": "photo-09"
+        },
+        {
+          "n": 12,
+          "name": "photo-10"
+        }
+      ]
+    },
+    {
       "id": "main",
       "label": "First sitter",
       "date": "2026-09-02",
@@ -95,6 +195,54 @@
         {
           "n": 5,
           "name": "grey-shirt"
+        }
+      ]
+    },
+    {
+      "id": "crm-2026-06",
+      "label": "June 2026",
+      "date": "2026-06-01",
+      "source": {
+        "system": "crm",
+        "projectId": "cmppwgdkh0002ky04fhxhlb4t",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmppwgdkh0002ky04fhxhlb4t.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        },
+        {
+          "n": 6,
+          "name": "photo-06"
+        },
+        {
+          "n": 7,
+          "name": "photo-07"
+        },
+        {
+          "n": 8,
+          "name": "photo-08"
+        },
+        {
+          "n": 9,
+          "name": "photo-09"
         }
       ]
     }

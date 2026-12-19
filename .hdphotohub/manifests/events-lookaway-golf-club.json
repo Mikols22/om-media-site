@@ -3,6 +3,110 @@
   "b2Prefix": "Galleries/projects/events-lookaway-golf-club",
   "shoots": [
     {
+      "id": "crm-2026-12",
+      "label": "December 2026",
+      "date": "2026-12-06",
+      "source": {
+        "system": "crm",
+        "projectId": "cmwfeshow0001l207jj9ze7d2",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmwfeshow0001l207jj9ze7d2.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 11,
+          "name": "photo-02"
+        },
+        {
+          "n": 20,
+          "name": "photo-03"
+        },
+        {
+          "n": 30,
+          "name": "photo-04"
+        },
+        {
+          "n": 40,
+          "name": "photo-05"
+        },
+        {
+          "n": 49,
+          "name": "photo-06"
+        },
+        {
+          "n": 59,
+          "name": "photo-07"
+        },
+        {
+          "n": 69,
+          "name": "photo-08"
+        },
+        {
+          "n": 78,
+          "name": "photo-09"
+        },
+        {
+          "n": 88,
+          "name": "photo-10"
+        }
+      ]
+    },
+    {
+      "id": "crm-2026-05",
+      "label": "May 2026",
+      "date": "2026-05-10",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnxo21600004l20462kljb4w",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnxo21600004l20462kljb4w.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 13,
+          "name": "photo-03"
+        },
+        {
+          "n": 20,
+          "name": "photo-04"
+        },
+        {
+          "n": 26,
+          "name": "photo-05"
+        },
+        {
+          "n": 32,
+          "name": "photo-06"
+        },
+        {
+          "n": 38,
+          "name": "photo-07"
+        },
+        {
+          "n": 45,
+          "name": "photo-08"
+        },
+        {
+          "n": 51,
+          "name": "photo-09"
+        },
+        {
+          "n": 57,
+          "name": "photo-10"
+        }
+      ]
+    },
+    {
       "id": "main",
       "label": "December 2025",
       "date": "2025-12-07",

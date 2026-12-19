@@ -3,6 +3,58 @@
   "b2Prefix": "Galleries/projects/holiday-showroom-susan-taylor",
   "shoots": [
     {
+      "id": "crm-2026-11",
+      "label": "Holiday 2026",
+      "date": "2026-11-04",
+      "source": {
+        "system": "crm",
+        "projectId": "cmw18psz40001ju071sy2q0v9",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmw18psz40001ju071sy2q0v9.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 15,
+          "name": "photo-04"
+        },
+        {
+          "n": 19,
+          "name": "photo-05"
+        },
+        {
+          "n": 24,
+          "name": "photo-06"
+        },
+        {
+          "n": 28,
+          "name": "photo-07"
+        },
+        {
+          "n": 33,
+          "name": "photo-08"
+        },
+        {
+          "n": 37,
+          "name": "photo-09"
+        },
+        {
+          "n": 42,
+          "name": "photo-10"
+        }
+      ]
+    },
+    {
       "id": "main",
       "label": "Later season",
       "date": "2025-11-02",

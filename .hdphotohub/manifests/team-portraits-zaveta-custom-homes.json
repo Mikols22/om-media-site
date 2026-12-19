@@ -3,6 +3,58 @@
   "b2Prefix": "Galleries/projects/team-portraits-zaveta-custom-homes",
   "shoots": [
     {
+      "id": "crm-2026-05",
+      "label": "May 2026",
+      "date": "2026-05-26",
+      "source": {
+        "system": "crm",
+        "projectId": "cmphacq910001l804ijzxebi1",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmphacq910001l804ijzxebi1.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 12,
+          "name": "photo-02"
+        },
+        {
+          "n": 23,
+          "name": "photo-03"
+        },
+        {
+          "n": 33,
+          "name": "photo-04"
+        },
+        {
+          "n": 44,
+          "name": "photo-05"
+        },
+        {
+          "n": 55,
+          "name": "photo-06"
+        },
+        {
+          "n": 66,
+          "name": "photo-07"
+        },
+        {
+          "n": 76,
+          "name": "photo-08"
+        },
+        {
+          "n": 87,
+          "name": "photo-09"
+        },
+        {
+          "n": 98,
+          "name": "photo-10"
+        }
+      ]
+    },
+    {
       "id": "main",
       "label": "Shoot",
       "date": "2025-10-03",

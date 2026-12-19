@@ -1,0 +1,110 @@
+{
+  "slug": "shore-builds-ocean-city",
+  "b2Prefix": "Galleries/projects/shore-builds-ocean-city",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Framing",
+      "date": "2026-06-24",
+      "source": {
+        "system": "crm",
+        "projectId": "cmqv01971000bjp04sei73f5m",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmqv01971000bjp04sei73f5m.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 12,
+          "name": "photo-04"
+        },
+        {
+          "n": 15,
+          "name": "photo-05"
+        },
+        {
+          "n": 19,
+          "name": "photo-06"
+        },
+        {
+          "n": 22,
+          "name": "photo-07"
+        },
+        {
+          "n": 26,
+          "name": "photo-08"
+        },
+        {
+          "n": 29,
+          "name": "photo-09"
+        },
+        {
+          "n": 33,
+          "name": "photo-10"
+        }
+      ]
+    },
+    {
+      "id": "shoot-2",
+      "label": "Exterior",
+      "date": "2026-06-24",
+      "source": {
+        "system": "crm",
+        "projectId": "cmqv00p150001jp042jahdftf",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmqv00p150001jp042jahdftf.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 14,
+          "name": "photo-03"
+        },
+        {
+          "n": 21,
+          "name": "photo-04"
+        },
+        {
+          "n": 27,
+          "name": "photo-05"
+        },
+        {
+          "n": 34,
+          "name": "photo-06"
+        },
+        {
+          "n": 40,
+          "name": "photo-07"
+        },
+        {
+          "n": 47,
+          "name": "photo-08"
+        },
+        {
+          "n": 53,
+          "name": "photo-09"
+        },
+        {
+          "n": 60,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

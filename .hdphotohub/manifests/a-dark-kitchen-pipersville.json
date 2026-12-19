@@ -1,0 +1,58 @@
+{
+  "slug": "a-dark-kitchen-pipersville",
+  "b2Prefix": "Galleries/projects/a-dark-kitchen-pipersville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2026",
+      "date": "2026-05-29",
+      "source": {
+        "system": "crm",
+        "projectId": "cmocyey0x0001le04mmgw5j0y",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmocyey0x0001le04mmgw5j0y.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 15,
+          "name": "photo-03"
+        },
+        {
+          "n": 22,
+          "name": "photo-04"
+        },
+        {
+          "n": 29,
+          "name": "photo-05"
+        },
+        {
+          "n": 37,
+          "name": "photo-06"
+        },
+        {
+          "n": 44,
+          "name": "photo-07"
+        },
+        {
+          "n": 51,
+          "name": "photo-08"
+        },
+        {
+          "n": 58,
+          "name": "photo-09"
+        },
+        {
+          "n": 65,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

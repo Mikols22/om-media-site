@@ -1,0 +1,58 @@
+{
+  "slug": "a-beach-house-longport",
+  "b2Prefix": "Galleries/projects/a-beach-house-longport",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2026",
+      "date": "2026-04-14",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnx8fqtf0001jv04afqrg4ht",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnx8fqtf0001jv04afqrg4ht.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 15,
+          "name": "photo-03"
+        },
+        {
+          "n": 23,
+          "name": "photo-04"
+        },
+        {
+          "n": 30,
+          "name": "photo-05"
+        },
+        {
+          "n": 37,
+          "name": "photo-06"
+        },
+        {
+          "n": 44,
+          "name": "photo-07"
+        },
+        {
+          "n": 52,
+          "name": "photo-08"
+        },
+        {
+          "n": 59,
+          "name": "photo-09"
+        },
+        {
+          "n": 66,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

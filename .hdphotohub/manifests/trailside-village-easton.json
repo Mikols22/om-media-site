@@ -3,6 +3,58 @@
   "b2Prefix": "Galleries/projects/trailside-village-easton",
   "shoots": [
     {
+      "id": "crm-2026-07",
+      "label": "July 2026",
+      "date": "2026-07-24",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbtbai00m63mnpf2k703xz",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbtbai00m63mnpf2k703xz.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 16,
+          "name": "photo-03"
+        },
+        {
+          "n": 23,
+          "name": "photo-04"
+        },
+        {
+          "n": 31,
+          "name": "photo-05"
+        },
+        {
+          "n": 38,
+          "name": "photo-06"
+        },
+        {
+          "n": 46,
+          "name": "photo-07"
+        },
+        {
+          "n": 53,
+          "name": "photo-08"
+        },
+        {
+          "n": 61,
+          "name": "photo-09"
+        },
+        {
+          "n": 68,
+          "name": "photo-10"
+        }
+      ]
+    },
+    {
       "id": "main",
       "label": "Shoot",
       "date": "2026-03-30",

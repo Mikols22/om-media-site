@@ -1,0 +1,110 @@
+{
+  "slug": "a-village-house-newtown",
+  "b2Prefix": "Galleries/projects/a-village-house-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2026",
+      "date": "2026-06-09",
+      "source": {
+        "system": "crm",
+        "projectId": "cmq6s3vk10003l504pm8b3b2q",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmq6s3vk10003l504pm8b3b2q.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 5,
+          "name": "photo-03"
+        },
+        {
+          "n": 7,
+          "name": "photo-04"
+        },
+        {
+          "n": 9,
+          "name": "photo-05"
+        },
+        {
+          "n": 10,
+          "name": "photo-06"
+        },
+        {
+          "n": 12,
+          "name": "photo-07"
+        },
+        {
+          "n": 14,
+          "name": "photo-08"
+        },
+        {
+          "n": 16,
+          "name": "photo-09"
+        },
+        {
+          "n": 18,
+          "name": "photo-10"
+        }
+      ]
+    },
+    {
+      "id": "shoot-2",
+      "label": "March 2026",
+      "date": "2026-03-10",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbtavr00lh3mnp4u6l6gwd",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbtavr00lh3mnp4u6l6gwd.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 13,
+          "name": "photo-03"
+        },
+        {
+          "n": 19,
+          "name": "photo-04"
+        },
+        {
+          "n": 25,
+          "name": "photo-05"
+        },
+        {
+          "n": 32,
+          "name": "photo-06"
+        },
+        {
+          "n": 38,
+          "name": "photo-07"
+        },
+        {
+          "n": 44,
+          "name": "photo-08"
+        },
+        {
+          "n": 50,
+          "name": "photo-09"
+        },
+        {
+          "n": 56,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

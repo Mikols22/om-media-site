@@ -1,0 +1,58 @@
+{
+  "slug": "a-fall-day-on-the-farm-yardley",
+  "b2Prefix": "Galleries/projects/a-fall-day-on-the-farm-yardley",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2026",
+      "date": "2026-10-25",
+      "source": {
+        "system": "crm",
+        "projectId": "cmvjzhodt0001jh0766msv37p",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmvjzhodt0001jh0766msv37p.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 13,
+          "name": "photo-04"
+        },
+        {
+          "n": 17,
+          "name": "photo-05"
+        },
+        {
+          "n": 22,
+          "name": "photo-06"
+        },
+        {
+          "n": 26,
+          "name": "photo-07"
+        },
+        {
+          "n": 30,
+          "name": "photo-08"
+        },
+        {
+          "n": 34,
+          "name": "photo-09"
+        },
+        {
+          "n": 38,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

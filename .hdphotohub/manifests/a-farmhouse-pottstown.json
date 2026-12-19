@@ -1,0 +1,34 @@
+{
+  "slug": "a-farmhouse-pottstown",
+  "b2Prefix": "Galleries/projects/a-farmhouse-pottstown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2026",
+      "date": "2026-10-05",
+      "source": {
+        "system": "crm",
+        "projectId": "cmtxctdqa0001jh04j2ti715z",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmtxctdqa0001jh04j2ti715z.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        }
+      ]
+    }
+  ]
+}

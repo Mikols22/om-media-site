@@ -1,0 +1,58 @@
+{
+  "slug": "an-apartment-community-hillsborough",
+  "b2Prefix": "Galleries/projects/an-apartment-community-hillsborough",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2026",
+      "date": "2026-07-14",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbun1n02pp3mnpgnhjogcm",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbun1n02pp3mnpgnhjogcm.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 13,
+          "name": "photo-05"
+        },
+        {
+          "n": 17,
+          "name": "photo-06"
+        },
+        {
+          "n": 20,
+          "name": "photo-07"
+        },
+        {
+          "n": 23,
+          "name": "photo-08"
+        },
+        {
+          "n": 26,
+          "name": "photo-09"
+        },
+        {
+          "n": 29,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

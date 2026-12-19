@@ -1,0 +1,58 @@
+{
+  "slug": "a-black-farmhouse-hatfield",
+  "b2Prefix": "Galleries/projects/a-black-farmhouse-hatfield",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2026",
+      "date": "2026-08-28",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbtpfy01983mnpjvfb18zx",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbtpfy01983mnpjvfb18zx.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 11,
+          "name": "photo-04"
+        },
+        {
+          "n": 15,
+          "name": "photo-05"
+        },
+        {
+          "n": 18,
+          "name": "photo-06"
+        },
+        {
+          "n": 22,
+          "name": "photo-07"
+        },
+        {
+          "n": 25,
+          "name": "photo-08"
+        },
+        {
+          "n": 29,
+          "name": "photo-09"
+        },
+        {
+          "n": 32,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "company-picnic-larken-associates",
+  "b2Prefix": "Galleries/projects/company-picnic-larken-associates",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2026",
+      "date": "2026-07-16",
+      "source": {
+        "system": "crm",
+        "projectId": "cmr9qilf9000bl404gj1uoxj6",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmr9qilf9000bl404gj1uoxj6.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 18,
+          "name": "photo-02"
+        },
+        {
+          "n": 35,
+          "name": "photo-03"
+        },
+        {
+          "n": 51,
+          "name": "photo-04"
+        },
+        {
+          "n": 68,
+          "name": "photo-05"
+        },
+        {
+          "n": 85,
+          "name": "photo-06"
+        },
+        {
+          "n": 102,
+          "name": "photo-07"
+        },
+        {
+          "n": 118,
+          "name": "photo-08"
+        },
+        {
+          "n": 135,
+          "name": "photo-09"
+        },
+        {
+          "n": 152,
+          "name": "photo-10"
+        }
+      ]
+    },
+    {
+      "id": "shoot-2",
+      "label": "July 2025",
+      "date": "2025-07-21",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbtykf01ns3mnpdtpgc9ks",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbtykf01ns3mnpdtpgc9ks.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 18,
+          "name": "photo-02"
+        },
+        {
+          "n": 35,
+          "name": "photo-03"
+        },
+        {
+          "n": 51,
+          "name": "photo-04"
+        },
+        {
+          "n": 68,
+          "name": "photo-05"
+        },
+        {
+          "n": 85,
+          "name": "photo-06"
+        },
+        {
+          "n": 102,
+          "name": "photo-07"
+        },
+        {
+          "n": 118,
+          "name": "photo-08"
+        },
+        {
+          "n": 135,
+          "name": "photo-09"
+        },
+        {
+          "n": 152,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

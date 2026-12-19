@@ -1,0 +1,58 @@
+{
+  "slug": "new-siding-ivyland",
+  "b2Prefix": "Galleries/projects/new-siding-ivyland",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2026",
+      "date": "2026-04-24",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnxnw6zb0008jo04t5uqjurp",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnxnw6zb0008jo04t5uqjurp.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        },
+        {
+          "n": 6,
+          "name": "photo-06"
+        },
+        {
+          "n": 7,
+          "name": "photo-07"
+        },
+        {
+          "n": 8,
+          "name": "photo-08"
+        },
+        {
+          "n": 9,
+          "name": "photo-09"
+        },
+        {
+          "n": 10,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

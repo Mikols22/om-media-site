@@ -1,0 +1,58 @@
+{
+  "slug": "ccn-conference-huntington-beach",
+  "b2Prefix": "Galleries/projects/ccn-conference-huntington-beach",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2026",
+      "date": "2026-05-03",
+      "source": {
+        "system": "crm",
+        "projectId": "cmo797c0n0001lb04df6bfg8p",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmo797c0n0001lb04df6bfg8p.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 11,
+          "name": "photo-02"
+        },
+        {
+          "n": 20,
+          "name": "photo-03"
+        },
+        {
+          "n": 30,
+          "name": "photo-04"
+        },
+        {
+          "n": 40,
+          "name": "photo-05"
+        },
+        {
+          "n": 49,
+          "name": "photo-06"
+        },
+        {
+          "n": 59,
+          "name": "photo-07"
+        },
+        {
+          "n": 69,
+          "name": "photo-08"
+        },
+        {
+          "n": 78,
+          "name": "photo-09"
+        },
+        {
+          "n": 88,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

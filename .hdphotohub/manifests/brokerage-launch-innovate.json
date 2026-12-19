@@ -1,0 +1,58 @@
+{
+  "slug": "brokerage-launch-innovate",
+  "b2Prefix": "Galleries/projects/brokerage-launch-innovate",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2026",
+      "date": "2026-07-08",
+      "source": {
+        "system": "crm",
+        "projectId": "cmpe1xv2u0001la04qf71g5vl",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmpe1xv2u0001la04qf71g5vl.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 14,
+          "name": "photo-03"
+        },
+        {
+          "n": 20,
+          "name": "photo-04"
+        },
+        {
+          "n": 26,
+          "name": "photo-05"
+        },
+        {
+          "n": 33,
+          "name": "photo-06"
+        },
+        {
+          "n": 39,
+          "name": "photo-07"
+        },
+        {
+          "n": 45,
+          "name": "photo-08"
+        },
+        {
+          "n": 52,
+          "name": "photo-09"
+        },
+        {
+          "n": 58,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

@@ -53,6 +53,58 @@
           "name": "portrait-full-02"
         }
       ]
+    },
+    {
+      "id": "crm-2026-07",
+      "label": "July 2026",
+      "date": "2026-07-10",
+      "source": {
+        "system": "crm",
+        "projectId": "cmqpxerm10001l9048xvj8p19",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmqpxerm10001l9048xvj8p19.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 15,
+          "name": "photo-04"
+        },
+        {
+          "n": 19,
+          "name": "photo-05"
+        },
+        {
+          "n": 24,
+          "name": "photo-06"
+        },
+        {
+          "n": 28,
+          "name": "photo-07"
+        },
+        {
+          "n": 33,
+          "name": "photo-08"
+        },
+        {
+          "n": 37,
+          "name": "photo-09"
+        },
+        {
+          "n": 42,
+          "name": "photo-10"
+        }
+      ]
     }
   ]
 }

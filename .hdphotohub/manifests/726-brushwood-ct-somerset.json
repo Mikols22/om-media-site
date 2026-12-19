@@ -1,0 +1,58 @@
+{
+  "slug": "726-brushwood-ct-somerset",
+  "b2Prefix": "Galleries/projects/726-brushwood-ct-somerset",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2026",
+      "date": "2026-12-13",
+      "source": {
+        "system": "crm",
+        "projectId": "cmxdmnqej0003js08pt6ted8i",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmxdmnqej0003js08pt6ted8i.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 15,
+          "name": "photo-04"
+        },
+        {
+          "n": 19,
+          "name": "photo-05"
+        },
+        {
+          "n": 24,
+          "name": "photo-06"
+        },
+        {
+          "n": 28,
+          "name": "photo-07"
+        },
+        {
+          "n": 33,
+          "name": "photo-08"
+        },
+        {
+          "n": 37,
+          "name": "photo-09"
+        },
+        {
+          "n": 42,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "new-builds-newtown-zaveta",
+  "b2Prefix": "Galleries/projects/new-builds-newtown-zaveta",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Build one",
+      "date": "2026-07-07",
+      "source": {
+        "system": "crm",
+        "projectId": "cmr9pit1h000ajv04ptb9lyap",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmr9pit1h000ajv04ptb9lyap.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 14,
+          "name": "photo-04"
+        },
+        {
+          "n": 18,
+          "name": "photo-05"
+        },
+        {
+          "n": 22,
+          "name": "photo-06"
+        },
+        {
+          "n": 26,
+          "name": "photo-07"
+        },
+        {
+          "n": 31,
+          "name": "photo-08"
+        },
+        {
+          "n": 35,
+          "name": "photo-09"
+        },
+        {
+          "n": 39,
+          "name": "photo-10"
+        }
+      ]
+    },
+    {
+      "id": "shoot-2",
+      "label": "Build two",
+      "date": "2026-07-07",
+      "source": {
+        "system": "crm",
+        "projectId": "cmr9pfmls0006jv04c87ejvej",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmr9pfmls0006jv04c87ejvej.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 12,
+          "name": "photo-04"
+        },
+        {
+          "n": 16,
+          "name": "photo-05"
+        },
+        {
+          "n": 20,
+          "name": "photo-06"
+        },
+        {
+          "n": 24,
+          "name": "photo-07"
+        },
+        {
+          "n": 27,
+          "name": "photo-08"
+        },
+        {
+          "n": 31,
+          "name": "photo-09"
+        },
+        {
+          "n": 35,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "a-white-kitchen-jamison",
+  "b2Prefix": "Galleries/projects/a-white-kitchen-jamison",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2024",
+      "date": "2024-05-08",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbuzg503bk3mnplzo3ocel",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbuzg503bk3mnplzo3ocel.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 12,
+          "name": "photo-03"
+        },
+        {
+          "n": 18,
+          "name": "photo-04"
+        },
+        {
+          "n": 23,
+          "name": "photo-05"
+        },
+        {
+          "n": 29,
+          "name": "photo-06"
+        },
+        {
+          "n": 34,
+          "name": "photo-07"
+        },
+        {
+          "n": 40,
+          "name": "photo-08"
+        },
+        {
+          "n": 45,
+          "name": "photo-09"
+        },
+        {
+          "n": 51,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

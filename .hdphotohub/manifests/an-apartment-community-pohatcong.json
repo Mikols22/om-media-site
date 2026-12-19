@@ -1,0 +1,58 @@
+{
+  "slug": "an-apartment-community-pohatcong",
+  "b2Prefix": "Galleries/projects/an-apartment-community-pohatcong",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2026",
+      "date": "2026-07-08",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbuocc02rt3mnpl18sqrm5",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbuocc02rt3mnpl18sqrm5.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 11,
+          "name": "photo-04"
+        },
+        {
+          "n": 15,
+          "name": "photo-05"
+        },
+        {
+          "n": 18,
+          "name": "photo-06"
+        },
+        {
+          "n": 22,
+          "name": "photo-07"
+        },
+        {
+          "n": 25,
+          "name": "photo-08"
+        },
+        {
+          "n": 29,
+          "name": "photo-09"
+        },
+        {
+          "n": 32,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

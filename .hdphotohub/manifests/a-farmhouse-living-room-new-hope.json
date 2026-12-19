@@ -1,0 +1,54 @@
+{
+  "slug": "a-farmhouse-living-room-new-hope",
+  "b2Prefix": "Galleries/projects/a-farmhouse-living-room-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2026",
+      "date": "2026-02-26",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbtbvi00n53mnpj32qlfbf",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbtbvi00n53mnpj32qlfbf.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        },
+        {
+          "n": 6,
+          "name": "photo-06"
+        },
+        {
+          "n": 7,
+          "name": "photo-07"
+        },
+        {
+          "n": 8,
+          "name": "photo-08"
+        },
+        {
+          "n": 9,
+          "name": "photo-09"
+        }
+      ]
+    }
+  ]
+}

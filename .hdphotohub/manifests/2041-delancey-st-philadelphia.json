@@ -3,6 +3,46 @@
   "b2Prefix": "Galleries/projects/2041-delancey-st-philadelphia",
   "shoots": [
     {
+      "id": "crm-2026-05",
+      "label": "May 2026",
+      "date": "2026-05-07",
+      "source": {
+        "system": "crm",
+        "projectId": "cmo938k7o0005kv04n3a9huep",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmo938k7o0005kv04n3a9huep.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        },
+        {
+          "n": 6,
+          "name": "photo-06"
+        },
+        {
+          "n": 7,
+          "name": "photo-07"
+        }
+      ]
+    },
+    {
       "id": "main",
       "label": "Shoot",
       "date": "2024-12-09",

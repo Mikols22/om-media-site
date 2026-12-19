@@ -1,0 +1,58 @@
+{
+  "slug": "a-white-farmhouse-princeton",
+  "b2Prefix": "Galleries/projects/a-white-farmhouse-princeton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2026",
+      "date": "2026-07-14",
+      "source": {
+        "system": "crm",
+        "projectId": "cmq526mbq0001l8046d6ros1v",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmq526mbq0001l8046d6ros1v.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 13,
+          "name": "photo-05"
+        },
+        {
+          "n": 16,
+          "name": "photo-06"
+        },
+        {
+          "n": 19,
+          "name": "photo-07"
+        },
+        {
+          "n": 22,
+          "name": "photo-08"
+        },
+        {
+          "n": 25,
+          "name": "photo-09"
+        },
+        {
+          "n": 28,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

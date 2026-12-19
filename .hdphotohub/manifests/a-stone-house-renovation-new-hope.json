@@ -1,0 +1,58 @@
+{
+  "slug": "a-stone-house-renovation-new-hope",
+  "b2Prefix": "Galleries/projects/a-stone-house-renovation-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2026",
+      "date": "2026-03-27",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbt8zw00ij3mnpeu3rcd26",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbt8zw00ij3mnpeu3rcd26.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 13,
+          "name": "photo-04"
+        },
+        {
+          "n": 17,
+          "name": "photo-05"
+        },
+        {
+          "n": 20,
+          "name": "photo-06"
+        },
+        {
+          "n": 24,
+          "name": "photo-07"
+        },
+        {
+          "n": 28,
+          "name": "photo-08"
+        },
+        {
+          "n": 32,
+          "name": "photo-09"
+        },
+        {
+          "n": 36,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

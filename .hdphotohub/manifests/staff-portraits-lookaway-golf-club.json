@@ -3,6 +3,38 @@
   "b2Prefix": "Galleries/projects/staff-portraits-lookaway-golf-club",
   "shoots": [
     {
+      "id": "crm-2026-09",
+      "label": "September 2026",
+      "date": "2026-09-16",
+      "source": {
+        "system": "crm",
+        "projectId": "cmtlzepe80001li04hn6y7atk",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmtlzepe80001li04hn6y7atk.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        }
+      ]
+    },
+    {
       "id": "main",
       "label": "May 2026",
       "date": "2026-05-12",

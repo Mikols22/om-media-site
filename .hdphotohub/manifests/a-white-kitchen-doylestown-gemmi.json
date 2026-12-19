@@ -1,0 +1,58 @@
+{
+  "slug": "a-white-kitchen-doylestown-gemmi",
+  "b2Prefix": "Galleries/projects/a-white-kitchen-doylestown-gemmi",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2026",
+      "date": "2026-08-27",
+      "source": {
+        "system": "crm",
+        "projectId": "cms4myc3h000bjr04e97qvr5p",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cms4myc3h000bjr04e97qvr5p.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 14,
+          "name": "photo-04"
+        },
+        {
+          "n": 19,
+          "name": "photo-05"
+        },
+        {
+          "n": 23,
+          "name": "photo-06"
+        },
+        {
+          "n": 28,
+          "name": "photo-07"
+        },
+        {
+          "n": 32,
+          "name": "photo-08"
+        },
+        {
+          "n": 37,
+          "name": "photo-09"
+        },
+        {
+          "n": 41,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

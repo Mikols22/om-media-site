@@ -1,0 +1,58 @@
+{
+  "slug": "a-canal-side-house-new-hope",
+  "b2Prefix": "Galleries/projects/a-canal-side-house-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2026",
+      "date": "2026-09-11",
+      "source": {
+        "system": "crm",
+        "projectId": "cmtlx00mt0001ik0465zq1f7q",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmtlx00mt0001ik0465zq1f7q.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        },
+        {
+          "n": 7,
+          "name": "photo-06"
+        },
+        {
+          "n": 8,
+          "name": "photo-07"
+        },
+        {
+          "n": 9,
+          "name": "photo-08"
+        },
+        {
+          "n": 10,
+          "name": "photo-09"
+        },
+        {
+          "n": 11,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

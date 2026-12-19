@@ -1,0 +1,58 @@
+{
+  "slug": "an-outdoor-room-fountainville",
+  "b2Prefix": "Galleries/projects/an-outdoor-room-fountainville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2026",
+      "date": "2026-06-17",
+      "source": {
+        "system": "crm",
+        "projectId": "cmq16c2vm0001jv04n62j7alp",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmq16c2vm0001jv04n62j7alp.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 11,
+          "name": "photo-03"
+        },
+        {
+          "n": 16,
+          "name": "photo-04"
+        },
+        {
+          "n": 21,
+          "name": "photo-05"
+        },
+        {
+          "n": 27,
+          "name": "photo-06"
+        },
+        {
+          "n": 32,
+          "name": "photo-07"
+        },
+        {
+          "n": 37,
+          "name": "photo-08"
+        },
+        {
+          "n": 42,
+          "name": "photo-09"
+        },
+        {
+          "n": 47,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

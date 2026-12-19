@@ -1,0 +1,58 @@
+{
+  "slug": "raritan-commons-flemington",
+  "b2Prefix": "Galleries/projects/raritan-commons-flemington",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2026",
+      "date": "2026-05-28",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbtbdx00mb3mnps3da46k0",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbtbdx00mb3mnps3da46k0.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 12,
+          "name": "photo-03"
+        },
+        {
+          "n": 17,
+          "name": "photo-04"
+        },
+        {
+          "n": 23,
+          "name": "photo-05"
+        },
+        {
+          "n": 28,
+          "name": "photo-06"
+        },
+        {
+          "n": 34,
+          "name": "photo-07"
+        },
+        {
+          "n": 39,
+          "name": "photo-08"
+        },
+        {
+          "n": 45,
+          "name": "photo-09"
+        },
+        {
+          "n": 50,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "classic-cars-doylestown",
+  "b2Prefix": "Galleries/projects/classic-cars-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2026",
+      "date": "2026-04-11",
+      "source": {
+        "system": "crm",
+        "projectId": "cmo9y1xzg0001ju04va6vyszq",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmo9y1xzg0001ju04va6vyszq.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 11,
+          "name": "photo-04"
+        },
+        {
+          "n": 15,
+          "name": "photo-05"
+        },
+        {
+          "n": 18,
+          "name": "photo-06"
+        },
+        {
+          "n": 22,
+          "name": "photo-07"
+        },
+        {
+          "n": 25,
+          "name": "photo-08"
+        },
+        {
+          "n": 29,
+          "name": "photo-09"
+        },
+        {
+          "n": 32,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

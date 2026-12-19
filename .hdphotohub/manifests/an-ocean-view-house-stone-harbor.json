@@ -1,0 +1,58 @@
+{
+  "slug": "an-ocean-view-house-stone-harbor",
+  "b2Prefix": "Galleries/projects/an-ocean-view-house-stone-harbor",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2026",
+      "date": "2026-06-24",
+      "source": {
+        "system": "crm",
+        "projectId": "cmpr80bg30003kz04n67rl4e4",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmpr80bg30003kz04n67rl4e4.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 14,
+          "name": "photo-04"
+        },
+        {
+          "n": 18,
+          "name": "photo-05"
+        },
+        {
+          "n": 22,
+          "name": "photo-06"
+        },
+        {
+          "n": 26,
+          "name": "photo-07"
+        },
+        {
+          "n": 31,
+          "name": "photo-08"
+        },
+        {
+          "n": 35,
+          "name": "photo-09"
+        },
+        {
+          "n": 39,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

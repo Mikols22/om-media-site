@@ -1,0 +1,58 @@
+{
+  "slug": "a-glass-house-on-the-bay-avalon",
+  "b2Prefix": "Galleries/projects/a-glass-house-on-the-bay-avalon",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2026",
+      "date": "2026-06-09",
+      "source": {
+        "system": "crm",
+        "projectId": "cmox81aym0001jo04yihvp7lr",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmox81aym0001jo04yihvp7lr.json"
+      },
+      "select": [
+        {
+          "n": 4,
+          "name": "photo-01"
+        },
+        {
+          "n": 10,
+          "name": "photo-02"
+        },
+        {
+          "n": 19,
+          "name": "photo-03"
+        },
+        {
+          "n": 27,
+          "name": "photo-04"
+        },
+        {
+          "n": 36,
+          "name": "photo-05"
+        },
+        {
+          "n": 45,
+          "name": "photo-06"
+        },
+        {
+          "n": 54,
+          "name": "photo-07"
+        },
+        {
+          "n": 62,
+          "name": "photo-08"
+        },
+        {
+          "n": 71,
+          "name": "photo-09"
+        },
+        {
+          "n": 80,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

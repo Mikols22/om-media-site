@@ -69,6 +69,58 @@
           "name": "club-crest"
         }
       ]
+    },
+    {
+      "id": "crm-2026-03",
+      "label": "March 2026",
+      "date": "2026-03-25",
+      "source": {
+        "system": "crm",
+        "projectId": "cmnnbt97a00iy3mnpkasc7p7s",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmnnbt97a00iy3mnpkasc7p7s.json"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 13,
+          "name": "photo-03"
+        },
+        {
+          "n": 18,
+          "name": "photo-04"
+        },
+        {
+          "n": 24,
+          "name": "photo-05"
+        },
+        {
+          "n": 30,
+          "name": "photo-06"
+        },
+        {
+          "n": 36,
+          "name": "photo-07"
+        },
+        {
+          "n": 41,
+          "name": "photo-08"
+        },
+        {
+          "n": 47,
+          "name": "photo-09"
+        },
+        {
+          "n": 53,
+          "name": "photo-10"
+        }
+      ]
     }
   ]
 }
