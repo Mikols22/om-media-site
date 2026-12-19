@@ -21,6 +21,49 @@
   ],
   "shoots": [
     {
+      "id": "crm-2026-05",
+      "label": "May 2026",
+      "date": "2026-05-07",
+      "crmProjectId": "cmo938k7o0005kv04n3a9huep",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "2041 Delancey St, Philadelphia — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "2041 Delancey St, Philadelphia — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "2041 Delancey St, Philadelphia — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "2041 Delancey St, Philadelphia — photo 4"
+        },
+        {
+          "n": 5,
+          "name": "photo-05",
+          "alt": "2041 Delancey St, Philadelphia — photo 5"
+        },
+        {
+          "n": 6,
+          "name": "photo-06",
+          "alt": "2041 Delancey St, Philadelphia — photo 6"
+        },
+        {
+          "n": 7,
+          "name": "photo-07",
+          "alt": "2041 Delancey St, Philadelphia — photo 7"
+        }
+      ]
+    },
+    {
       "id": "main",
       "label": "Shoot",
       "date": "2024-12-09",

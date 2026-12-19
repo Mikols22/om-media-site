@@ -19,6 +19,117 @@
   ],
   "shoots": [
     {
+      "id": "crm-2026-11",
+      "label": "November 2026",
+      "date": "2026-11-23",
+      "crmProjectId": "cmw9hv20x0003l908ouhz1fs8",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Studio Headshots — Doylestown — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "Studio Headshots — Doylestown — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "Studio Headshots — Doylestown — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "Studio Headshots — Doylestown — photo 4"
+        },
+        {
+          "n": 5,
+          "name": "photo-05",
+          "alt": "Studio Headshots — Doylestown — photo 5"
+        },
+        {
+          "n": 6,
+          "name": "photo-06",
+          "alt": "Studio Headshots — Doylestown — photo 6"
+        },
+        {
+          "n": 7,
+          "name": "photo-07",
+          "alt": "Studio Headshots — Doylestown — photo 7"
+        },
+        {
+          "n": 8,
+          "name": "photo-08",
+          "alt": "Studio Headshots — Doylestown — photo 8"
+        },
+        {
+          "n": 9,
+          "name": "photo-09",
+          "alt": "Studio Headshots — Doylestown — photo 9"
+        }
+      ]
+    },
+    {
+      "id": "crm-2026-10",
+      "label": "October 2026",
+      "date": "2026-10-20",
+      "crmProjectId": "cmuy4iy4w0001js044lo3rp4a",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Studio Headshots — Doylestown — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "Studio Headshots — Doylestown — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "Studio Headshots — Doylestown — photo 3"
+        },
+        {
+          "n": 5,
+          "name": "photo-04",
+          "alt": "Studio Headshots — Doylestown — photo 4"
+        },
+        {
+          "n": 6,
+          "name": "photo-05",
+          "alt": "Studio Headshots — Doylestown — photo 5"
+        },
+        {
+          "n": 7,
+          "name": "photo-06",
+          "alt": "Studio Headshots — Doylestown — photo 6"
+        },
+        {
+          "n": 8,
+          "name": "photo-07",
+          "alt": "Studio Headshots — Doylestown — photo 7"
+        },
+        {
+          "n": 10,
+          "name": "photo-08",
+          "alt": "Studio Headshots — Doylestown — photo 8"
+        },
+        {
+          "n": 11,
+          "name": "photo-09",
+          "alt": "Studio Headshots — Doylestown — photo 9"
+        },
+        {
+          "n": 12,
+          "name": "photo-10",
+          "alt": "Studio Headshots — Doylestown — photo 10"
+        }
+      ]
+    },
+    {
       "id": "main",
       "label": "First sitter",
       "date": "2026-09-02",
@@ -121,6 +232,59 @@
           "n": 5,
           "name": "grey-shirt",
           "alt": "Shirt only, mid grey, head and shoulders"
+        }
+      ]
+    },
+    {
+      "id": "crm-2026-06",
+      "label": "June 2026",
+      "date": "2026-06-01",
+      "crmProjectId": "cmppwgdkh0002ky04fhxhlb4t",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Studio Headshots — Doylestown — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "Studio Headshots — Doylestown — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "Studio Headshots — Doylestown — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "Studio Headshots — Doylestown — photo 4"
+        },
+        {
+          "n": 5,
+          "name": "photo-05",
+          "alt": "Studio Headshots — Doylestown — photo 5"
+        },
+        {
+          "n": 6,
+          "name": "photo-06",
+          "alt": "Studio Headshots — Doylestown — photo 6"
+        },
+        {
+          "n": 7,
+          "name": "photo-07",
+          "alt": "Studio Headshots — Doylestown — photo 7"
+        },
+        {
+          "n": 8,
+          "name": "photo-08",
+          "alt": "Studio Headshots — Doylestown — photo 8"
+        },
+        {
+          "n": 9,
+          "name": "photo-09",
+          "alt": "Studio Headshots — Doylestown — photo 9"
         }
       ]
     }

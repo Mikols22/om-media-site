@@ -9,7 +9,8 @@
     "role": "Listing Agent"
   },
   "industries": [
-    "real-estate"
+    "real-estate",
+    "commercial"
   ],
   "services": [
     "Architectural photography",
@@ -20,6 +21,64 @@
     "A big stone house, shot at dusk and then room by room. The main floor has a mahogany library, a breakfast room in blue and a kitchen built around a stone fireplace; the lower level adds a bar, a barrel-vaulted wine room and a home theatre."
   ],
   "shoots": [
+    {
+      "id": "crm-2026-08",
+      "label": "August 2026",
+      "date": "2026-08-26",
+      "crmProjectId": "cmt8q61ly000fl504np0loo73",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "1343 Fording Brook Rd, Lower Gwynedd Township — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "1343 Fording Brook Rd, Lower Gwynedd Township — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "1343 Fording Brook Rd, Lower Gwynedd Township — photo 3"
+        },
+        {
+          "n": 12,
+          "name": "photo-04",
+          "alt": "1343 Fording Brook Rd, Lower Gwynedd Township — photo 4"
+        },
+        {
+          "n": 16,
+          "name": "photo-05",
+          "alt": "1343 Fording Brook Rd, Lower Gwynedd Township — photo 5"
+        },
+        {
+          "n": 19,
+          "name": "photo-06",
+          "alt": "1343 Fording Brook Rd, Lower Gwynedd Township — photo 6"
+        },
+        {
+          "n": 23,
+          "name": "photo-07",
+          "alt": "1343 Fording Brook Rd, Lower Gwynedd Township — photo 7"
+        },
+        {
+          "n": 27,
+          "name": "photo-08",
+          "alt": "1343 Fording Brook Rd, Lower Gwynedd Township — photo 8"
+        },
+        {
+          "n": 30,
+          "name": "photo-09",
+          "alt": "1343 Fording Brook Rd, Lower Gwynedd Township — photo 9"
+        },
+        {
+          "n": 34,
+          "name": "photo-10",
+          "alt": "1343 Fording Brook Rd, Lower Gwynedd Township — photo 10"
+        }
+      ]
+    },
     {
       "id": "main",
       "label": "Shoot",

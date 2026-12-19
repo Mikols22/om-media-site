@@ -1,0 +1,141 @@
+{
+  "slug": "a-village-house-newtown",
+  "crmProjectId": "cmq6s3vk10003l504pm8b3b2q",
+  "title": "A Village House — Newtown",
+  "type": "Commercial",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Nancy Gracia",
+    "role": "Interior Designer",
+    "company": "Bare Root Design"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Social media reels"
+  ],
+  "description": "An 1800 house in Newtown village, photographed twice — a green kitchen and the restored rooms around it.",
+  "intro": [
+    "Two shoots at the same old house, months apart, for the designer and the cabinetmaker who worked on it."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2026",
+      "date": "2026-06-09",
+      "crmProjectId": "cmq6s3vk10003l504pm8b3b2q",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Village House — Newtown — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "A Village House — Newtown — photo 2"
+        },
+        {
+          "n": 5,
+          "name": "photo-03",
+          "alt": "A Village House — Newtown — photo 3"
+        },
+        {
+          "n": 7,
+          "name": "photo-04",
+          "alt": "A Village House — Newtown — photo 4"
+        },
+        {
+          "n": 9,
+          "name": "photo-05",
+          "alt": "A Village House — Newtown — photo 5"
+        },
+        {
+          "n": 10,
+          "name": "photo-06",
+          "alt": "A Village House — Newtown — photo 6"
+        },
+        {
+          "n": 12,
+          "name": "photo-07",
+          "alt": "A Village House — Newtown — photo 7"
+        },
+        {
+          "n": 14,
+          "name": "photo-08",
+          "alt": "A Village House — Newtown — photo 8"
+        },
+        {
+          "n": 16,
+          "name": "photo-09",
+          "alt": "A Village House — Newtown — photo 9"
+        },
+        {
+          "n": 18,
+          "name": "photo-10",
+          "alt": "A Village House — Newtown — photo 10"
+        }
+      ]
+    },
+    {
+      "id": "shoot-2",
+      "label": "March 2026",
+      "date": "2026-03-10",
+      "crmProjectId": "cmnnbtavr00lh3mnp4u6l6gwd",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Village House — Newtown — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "A Village House — Newtown — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "A Village House — Newtown — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "A Village House — Newtown — photo 4"
+        },
+        {
+          "n": 25,
+          "name": "photo-05",
+          "alt": "A Village House — Newtown — photo 5"
+        },
+        {
+          "n": 32,
+          "name": "photo-06",
+          "alt": "A Village House — Newtown — photo 6"
+        },
+        {
+          "n": 38,
+          "name": "photo-07",
+          "alt": "A Village House — Newtown — photo 7"
+        },
+        {
+          "n": 44,
+          "name": "photo-08",
+          "alt": "A Village House — Newtown — photo 8"
+        },
+        {
+          "n": 50,
+          "name": "photo-09",
+          "alt": "A Village House — Newtown — photo 9"
+        },
+        {
+          "n": 56,
+          "name": "photo-10",
+          "alt": "A Village House — Newtown — photo 10"
+        }
+      ]
+    }
+  ]
+}

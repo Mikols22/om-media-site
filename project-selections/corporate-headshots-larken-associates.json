@@ -1,0 +1,78 @@
+{
+  "slug": "corporate-headshots-larken-associates",
+  "crmProjectId": "cms7m0n4r0001l204qlnjebol",
+  "title": "Corporate Headshots — Larken Associates",
+  "type": "Commercial",
+  "locality": "White House Station, NJ",
+  "industries": [
+    "headshots"
+  ],
+  "services": [
+    "Headshots",
+    "Group portraits"
+  ],
+  "description": "Executive and team headshots for Larken Associates.",
+  "intro": [
+    "A day of consistent dark-background portraits for the whole team, lit once and kept identical across every sitting."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2026",
+      "date": "2026-08-03",
+      "crmProjectId": "cms7m0n4r0001l204qlnjebol",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Corporate Headshots — Larken Associates — photo 1"
+        },
+        {
+          "n": 21,
+          "name": "photo-02",
+          "alt": "Corporate Headshots — Larken Associates — photo 2"
+        },
+        {
+          "n": 41,
+          "name": "photo-03",
+          "alt": "Corporate Headshots — Larken Associates — photo 3"
+        },
+        {
+          "n": 61,
+          "name": "photo-04",
+          "alt": "Corporate Headshots — Larken Associates — photo 4"
+        },
+        {
+          "n": 81,
+          "name": "photo-05",
+          "alt": "Corporate Headshots — Larken Associates — photo 5"
+        },
+        {
+          "n": 102,
+          "name": "photo-06",
+          "alt": "Corporate Headshots — Larken Associates — photo 6"
+        },
+        {
+          "n": 122,
+          "name": "photo-07",
+          "alt": "Corporate Headshots — Larken Associates — photo 7"
+        },
+        {
+          "n": 142,
+          "name": "photo-08",
+          "alt": "Corporate Headshots — Larken Associates — photo 8"
+        },
+        {
+          "n": 162,
+          "name": "photo-09",
+          "alt": "Corporate Headshots — Larken Associates — photo 9"
+        },
+        {
+          "n": 182,
+          "name": "photo-10",
+          "alt": "Corporate Headshots — Larken Associates — photo 10"
+        }
+      ]
+    }
+  ]
+}

@@ -22,6 +22,12 @@ export const project: Project = {
 
   shoots: [
     {
+      id: "crm-2026-11",
+      label: "Holiday 2026",
+      date: "2026-11-04",
+      source: { system: "crm", projectId: "cmw18psz40001ju071sy2q0v9" },
+    },
+    {
       id: "main",
       label: "Later season",
       date: "2025-11-02",
@@ -54,6 +60,16 @@ export const project: Project = {
   ],
 
   images: [
+    image("crm-2026-11", "01-photo-01.jpg", "Holiday Showroom — Two Seasons — photo 1"),
+    image("crm-2026-11", "02-photo-02.jpg", "Holiday Showroom — Two Seasons — photo 2"),
+    image("crm-2026-11", "03-photo-03.jpg", "Holiday Showroom — Two Seasons — photo 3"),
+    image("crm-2026-11", "04-photo-04.jpg", "Holiday Showroom — Two Seasons — photo 4"),
+    image("crm-2026-11", "05-photo-05.jpg", "Holiday Showroom — Two Seasons — photo 5"),
+    image("crm-2026-11", "06-photo-06.jpg", "Holiday Showroom — Two Seasons — photo 6"),
+    image("crm-2026-11", "07-photo-07.jpg", "Holiday Showroom — Two Seasons — photo 7"),
+    image("crm-2026-11", "08-photo-08.jpg", "Holiday Showroom — Two Seasons — photo 8"),
+    image("crm-2026-11", "09-photo-09.jpg", "Holiday Showroom — Two Seasons — photo 9"),
+    image("crm-2026-11", "10-photo-10.jpg", "Holiday Showroom — Two Seasons — photo 10"),
     image("main", "01-showroom-blue-ceiling.jpg", "The long showroom under a deep blue ceiling, flocked trees down its length"),
     image("main", "02-stone-room-beams.jpg", "Seating arranged in the stone-walled room beneath timber beams"),
     image("main", "03-flocked-tree.jpg", "A fully dressed flocked tree with pale ornaments and ribbon"),

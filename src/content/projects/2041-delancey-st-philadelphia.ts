@@ -22,6 +22,12 @@ export const project: Project = {
 
   shoots: [
     {
+      id: "crm-2026-05",
+      label: "May 2026",
+      date: "2026-05-07",
+      source: { system: "crm", projectId: "cmo938k7o0005kv04n3a9huep" },
+    },
+    {
       id: "main",
       date: "2024-12-09",
       source: { system: "hdphotohub", siteId: 1870528 },
@@ -46,6 +52,13 @@ export const project: Project = {
   ],
 
   images: [
+    image("crm-2026-05", "01-photo-01.jpg", "2041 Delancey St, Philadelphia — photo 1"),
+    image("crm-2026-05", "02-photo-02.jpg", "2041 Delancey St, Philadelphia — photo 2"),
+    image("crm-2026-05", "03-photo-03.jpg", "2041 Delancey St, Philadelphia — photo 3"),
+    image("crm-2026-05", "04-photo-04.jpg", "2041 Delancey St, Philadelphia — photo 4"),
+    image("crm-2026-05", "05-photo-05.jpg", "2041 Delancey St, Philadelphia — photo 5"),
+    image("crm-2026-05", "06-photo-06.jpg", "2041 Delancey St, Philadelphia — photo 6"),
+    image("crm-2026-05", "07-photo-07.jpg", "2041 Delancey St, Philadelphia — photo 7"),
     image("main", "01-foyer.jpg", "The marble foyer and stair"),
     image("main", "02-living-room.jpg", "The living room"),
     image("main", "03-dining.jpg", "The dining room in pale green"),

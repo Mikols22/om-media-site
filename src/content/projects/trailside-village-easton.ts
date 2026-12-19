@@ -22,6 +22,12 @@ export const project: Project = {
 
   shoots: [
     {
+      id: "crm-2026-07",
+      label: "July 2026",
+      date: "2026-07-24",
+      source: { system: "crm", projectId: "cmnnbtbai00m63mnpf2k703xz" },
+    },
+    {
       id: "main",
       date: "2026-03-30",
       source: { system: "hdphotohub", siteId: 2856278 },
@@ -46,6 +52,16 @@ export const project: Project = {
   ],
 
   images: [
+    image("crm-2026-07", "01-photo-01.jpg", "Trailside Village — Easton — photo 1"),
+    image("crm-2026-07", "02-photo-02.jpg", "Trailside Village — Easton — photo 2"),
+    image("crm-2026-07", "03-photo-03.jpg", "Trailside Village — Easton — photo 3"),
+    image("crm-2026-07", "04-photo-04.jpg", "Trailside Village — Easton — photo 4"),
+    image("crm-2026-07", "05-photo-05.jpg", "Trailside Village — Easton — photo 5"),
+    image("crm-2026-07", "06-photo-06.jpg", "Trailside Village — Easton — photo 6"),
+    image("crm-2026-07", "07-photo-07.jpg", "Trailside Village — Easton — photo 7"),
+    image("crm-2026-07", "08-photo-08.jpg", "Trailside Village — Easton — photo 8"),
+    image("crm-2026-07", "09-photo-09.jpg", "Trailside Village — Easton — photo 9"),
+    image("crm-2026-07", "10-photo-10.jpg", "Trailside Village — Easton — photo 10"),
     image("main", "01-clubhouse-lounge.jpg", "The clubhouse lounge under timber beams, a long bar along the far wall"),
     image("main", "02-game-room.jpg", "Game room with a pool table and screens under a slatted timber ceiling"),
     image("main", "03-arcade-and-bar.jpg", "Bar-height seating, a games shelf and an arcade cabinet"),

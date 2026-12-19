@@ -1,0 +1,77 @@
+{
+  "slug": "brokerage-launch-innovate",
+  "crmProjectId": "cmpe1xv2u0001la04qf71g5vl",
+  "title": "Brokerage Launch — Innovate Real Estate",
+  "type": "Commercial",
+  "locality": "Bucks County, PA",
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Branding photography"
+  ],
+  "description": "Launch campaign photography for a new real estate brokerage — the team at work in its new office.",
+  "intro": [
+    "Brand photography for a launch: candid meetings, the team and the new space."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2026",
+      "date": "2026-07-08",
+      "crmProjectId": "cmpe1xv2u0001la04qf71g5vl",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Brokerage Launch — Innovate Real Estate — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "Brokerage Launch — Innovate Real Estate — photo 2"
+        },
+        {
+          "n": 14,
+          "name": "photo-03",
+          "alt": "Brokerage Launch — Innovate Real Estate — photo 3"
+        },
+        {
+          "n": 20,
+          "name": "photo-04",
+          "alt": "Brokerage Launch — Innovate Real Estate — photo 4"
+        },
+        {
+          "n": 26,
+          "name": "photo-05",
+          "alt": "Brokerage Launch — Innovate Real Estate — photo 5"
+        },
+        {
+          "n": 33,
+          "name": "photo-06",
+          "alt": "Brokerage Launch — Innovate Real Estate — photo 6"
+        },
+        {
+          "n": 39,
+          "name": "photo-07",
+          "alt": "Brokerage Launch — Innovate Real Estate — photo 7"
+        },
+        {
+          "n": 45,
+          "name": "photo-08",
+          "alt": "Brokerage Launch — Innovate Real Estate — photo 8"
+        },
+        {
+          "n": 52,
+          "name": "photo-09",
+          "alt": "Brokerage Launch — Innovate Real Estate — photo 9"
+        },
+        {
+          "n": 58,
+          "name": "photo-10",
+          "alt": "Brokerage Launch — Innovate Real Estate — photo 10"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "a-white-kitchen-jamison",
+  "crmProjectId": "cmnnbuzg503bk3mnplzo3ocel",
+  "title": "A White Kitchen — Jamison",
+  "type": "Commercial",
+  "locality": "Jamison, PA",
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography"
+  ],
+  "description": "A white kitchen with brass pendants in Jamison.",
+  "intro": [
+    "A bright kitchen with arched openings and brass lights, photographed in soft daylight."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2024",
+      "date": "2024-05-08",
+      "crmProjectId": "cmnnbuzg503bk3mnplzo3ocel",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A White Kitchen — Jamison — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "A White Kitchen — Jamison — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "A White Kitchen — Jamison — photo 3"
+        },
+        {
+          "n": 18,
+          "name": "photo-04",
+          "alt": "A White Kitchen — Jamison — photo 4"
+        },
+        {
+          "n": 23,
+          "name": "photo-05",
+          "alt": "A White Kitchen — Jamison — photo 5"
+        },
+        {
+          "n": 29,
+          "name": "photo-06",
+          "alt": "A White Kitchen — Jamison — photo 6"
+        },
+        {
+          "n": 34,
+          "name": "photo-07",
+          "alt": "A White Kitchen — Jamison — photo 7"
+        },
+        {
+          "n": 40,
+          "name": "photo-08",
+          "alt": "A White Kitchen — Jamison — photo 8"
+        },
+        {
+          "n": 45,
+          "name": "photo-09",
+          "alt": "A White Kitchen — Jamison — photo 9"
+        },
+        {
+          "n": 51,
+          "name": "photo-10",
+          "alt": "A White Kitchen — Jamison — photo 10"
+        }
+      ]
+    }
+  ]
+}

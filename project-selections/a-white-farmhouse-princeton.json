@@ -1,0 +1,84 @@
+{
+  "slug": "a-white-farmhouse-princeton",
+  "crmProjectId": "cmq526mbq0001l8046d6ros1v",
+  "title": "A White Farmhouse — Princeton",
+  "type": "Commercial",
+  "locality": "Princeton, NJ",
+  "client": {
+    "name": "Tim Fair",
+    "role": "Builder",
+    "company": "Fairhaven Custom Homes"
+  },
+  "industries": [
+    "architecture",
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A new white farmhouse in Princeton by Fairhaven Custom Homes — vaulted timber kitchen and a long island.",
+  "intro": [
+    "Built new to look settled: white siding, a timber-vaulted kitchen and big glass to the yard."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2026",
+      "date": "2026-07-14",
+      "crmProjectId": "cmq526mbq0001l8046d6ros1v",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A White Farmhouse — Princeton — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "A White Farmhouse — Princeton — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "A White Farmhouse — Princeton — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "A White Farmhouse — Princeton — photo 4"
+        },
+        {
+          "n": 13,
+          "name": "photo-05",
+          "alt": "A White Farmhouse — Princeton — photo 5"
+        },
+        {
+          "n": 16,
+          "name": "photo-06",
+          "alt": "A White Farmhouse — Princeton — photo 6"
+        },
+        {
+          "n": 19,
+          "name": "photo-07",
+          "alt": "A White Farmhouse — Princeton — photo 7"
+        },
+        {
+          "n": 22,
+          "name": "photo-08",
+          "alt": "A White Farmhouse — Princeton — photo 8"
+        },
+        {
+          "n": 25,
+          "name": "photo-09",
+          "alt": "A White Farmhouse — Princeton — photo 9"
+        },
+        {
+          "n": 28,
+          "name": "photo-10",
+          "alt": "A White Farmhouse — Princeton — photo 10"
+        }
+      ]
+    }
+  ]
+}

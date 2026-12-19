@@ -4,9 +4,6 @@
   "title": "Fairmount Country Club",
   "type": "Commercial",
   "locality": "Chatham Township, NJ",
-  "date": "2026-04-20",
-  "shootId": "main",
-  "shootLabel": "Shoot",
   "client": {
     "name": "Fairmount Country Club",
     "role": "Client"
@@ -26,76 +23,142 @@
     "Inside, the renovation is blue and oak throughout, and the details are where it reads: brass taps at the bar, the glazed wine display, the crest on the timber wall, the blue carpet running the length of the corridor.",
     "The terrace is the frame that books weddings. It is photographed in the afternoon with the course open behind it and the tables already laid."
   ],
-  "images": [
+  "shoots": [
     {
-      "n": 6,
-      "name": "clubhouse-sunset",
-      "alt": "The clubhouse at sunset above the course"
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-04-20",
+      "crmProjectId": "cmnxnr7fy0001jo04gfv07vsh",
+      "images": [
+        {
+          "n": 6,
+          "name": "clubhouse-sunset",
+          "alt": "The clubhouse at sunset above the course"
+        },
+        {
+          "n": 14,
+          "name": "clubhouse-dusk",
+          "alt": "The clubhouse lit at dusk, seen across the green"
+        },
+        {
+          "n": 1,
+          "name": "green-bunkers",
+          "alt": "A green and its bunkers"
+        },
+        {
+          "n": 7,
+          "name": "green-sunset",
+          "alt": "The same green at sunset"
+        },
+        {
+          "n": 30,
+          "name": "blue-dining",
+          "alt": "The blue dining room under its timber ceiling"
+        },
+        {
+          "n": 26,
+          "name": "dining-window-wall",
+          "alt": "The dining room along the window wall"
+        },
+        {
+          "n": 46,
+          "name": "brass-taps",
+          "alt": "Brass beer taps at the bar"
+        },
+        {
+          "n": 51,
+          "name": "back-bar",
+          "alt": "The back bar and its bottles"
+        },
+        {
+          "n": 60,
+          "name": "wine-display",
+          "alt": "The glazed wine display"
+        },
+        {
+          "n": 33,
+          "name": "corridor",
+          "alt": "The corridor on its blue carpet"
+        },
+        {
+          "n": 21,
+          "name": "lounge-fireplace",
+          "alt": "The lounge with the fireplace"
+        },
+        {
+          "n": 83,
+          "name": "terrace-course",
+          "alt": "The terrace overlooking the course"
+        },
+        {
+          "n": 85,
+          "name": "terrace-tables",
+          "alt": "The covered terrace set with tables"
+        },
+        {
+          "n": 50,
+          "name": "club-crest",
+          "alt": "The club crest on the timber wall"
+        }
+      ]
     },
     {
-      "n": 14,
-      "name": "clubhouse-dusk",
-      "alt": "The clubhouse lit at dusk, seen across the green"
-    },
-    {
-      "n": 1,
-      "name": "green-bunkers",
-      "alt": "A green and its bunkers"
-    },
-    {
-      "n": 7,
-      "name": "green-sunset",
-      "alt": "The same green at sunset"
-    },
-    {
-      "n": 30,
-      "name": "blue-dining",
-      "alt": "The blue dining room under its timber ceiling"
-    },
-    {
-      "n": 26,
-      "name": "dining-window-wall",
-      "alt": "The dining room along the window wall"
-    },
-    {
-      "n": 46,
-      "name": "brass-taps",
-      "alt": "Brass beer taps at the bar"
-    },
-    {
-      "n": 51,
-      "name": "back-bar",
-      "alt": "The back bar and its bottles"
-    },
-    {
-      "n": 60,
-      "name": "wine-display",
-      "alt": "The glazed wine display"
-    },
-    {
-      "n": 33,
-      "name": "corridor",
-      "alt": "The corridor on its blue carpet"
-    },
-    {
-      "n": 21,
-      "name": "lounge-fireplace",
-      "alt": "The lounge with the fireplace"
-    },
-    {
-      "n": 83,
-      "name": "terrace-course",
-      "alt": "The terrace overlooking the course"
-    },
-    {
-      "n": 85,
-      "name": "terrace-tables",
-      "alt": "The covered terrace set with tables"
-    },
-    {
-      "n": 50,
-      "name": "club-crest",
-      "alt": "The club crest on the timber wall"
+      "id": "crm-2026-03",
+      "label": "March 2026",
+      "date": "2026-03-25",
+      "crmProjectId": "cmnnbt97a00iy3mnpkasc7p7s",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Fairmount Country Club — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "Fairmount Country Club — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "Fairmount Country Club — photo 3"
+        },
+        {
+          "n": 18,
+          "name": "photo-04",
+          "alt": "Fairmount Country Club — photo 4"
+        },
+        {
+          "n": 24,
+          "name": "photo-05",
+          "alt": "Fairmount Country Club — photo 5"
+        },
+        {
+          "n": 30,
+          "name": "photo-06",
+          "alt": "Fairmount Country Club — photo 6"
+        },
+        {
+          "n": 36,
+          "name": "photo-07",
+          "alt": "Fairmount Country Club — photo 7"
+        },
+        {
+          "n": 41,
+          "name": "photo-08",
+          "alt": "Fairmount Country Club — photo 8"
+        },
+        {
+          "n": 47,
+          "name": "photo-09",
+          "alt": "Fairmount Country Club — photo 9"
+        },
+        {
+          "n": 53,
+          "name": "photo-10",
+          "alt": "Fairmount Country Club — photo 10"
+        }
+      ]
     }
   ]
 }

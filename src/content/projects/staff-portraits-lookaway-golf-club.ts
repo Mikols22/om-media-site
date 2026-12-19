@@ -22,6 +22,12 @@ export const project: Project = {
 
   shoots: [
     {
+      id: "crm-2026-09",
+      label: "September 2026",
+      date: "2026-09-16",
+      source: { system: "crm", projectId: "cmtlzepe80001li04hn6y7atk" },
+    },
+    {
       id: "main",
       label: "May 2026",
       date: "2026-05-12",
@@ -64,6 +70,11 @@ export const project: Project = {
   ],
 
   images: [
+    image("crm-2026-09", "01-photo-01.jpg", "Staff Portraits — Lookaway Golf Club — photo 1"),
+    image("crm-2026-09", "02-photo-02.jpg", "Staff Portraits — Lookaway Golf Club — photo 2"),
+    image("crm-2026-09", "03-photo-03.jpg", "Staff Portraits — Lookaway Golf Club — photo 3"),
+    image("crm-2026-09", "04-photo-04.jpg", "Staff Portraits — Lookaway Golf Club — photo 4"),
+    image("crm-2026-09", "05-photo-05.jpg", "Staff Portraits — Lookaway Golf Club — photo 5"),
     image("main", "01-photo-01.jpg", "Staff Portraits — Lookaway Golf Club — photo 1"),
     image("main", "02-photo-02.jpg", "Staff Portraits — Lookaway Golf Club — photo 2"),
     image("main", "03-photo-03.jpg", "Staff Portraits — Lookaway Golf Club — photo 3"),

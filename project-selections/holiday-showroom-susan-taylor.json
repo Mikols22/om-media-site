@@ -6,6 +6,64 @@
   "locality": "New Hope, PA",
   "shoots": [
     {
+      "id": "crm-2026-11",
+      "label": "Holiday 2026",
+      "date": "2026-11-04",
+      "crmProjectId": "cmw18psz40001ju071sy2q0v9",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Holiday Showroom — Two Seasons — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "Holiday Showroom — Two Seasons — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "Holiday Showroom — Two Seasons — photo 3"
+        },
+        {
+          "n": 15,
+          "name": "photo-04",
+          "alt": "Holiday Showroom — Two Seasons — photo 4"
+        },
+        {
+          "n": 19,
+          "name": "photo-05",
+          "alt": "Holiday Showroom — Two Seasons — photo 5"
+        },
+        {
+          "n": 24,
+          "name": "photo-06",
+          "alt": "Holiday Showroom — Two Seasons — photo 6"
+        },
+        {
+          "n": 28,
+          "name": "photo-07",
+          "alt": "Holiday Showroom — Two Seasons — photo 7"
+        },
+        {
+          "n": 33,
+          "name": "photo-08",
+          "alt": "Holiday Showroom — Two Seasons — photo 8"
+        },
+        {
+          "n": 37,
+          "name": "photo-09",
+          "alt": "Holiday Showroom — Two Seasons — photo 9"
+        },
+        {
+          "n": 42,
+          "name": "photo-10",
+          "alt": "Holiday Showroom — Two Seasons — photo 10"
+        }
+      ]
+    },
+    {
       "id": "main",
       "label": "Later season",
       "date": "2025-11-02",

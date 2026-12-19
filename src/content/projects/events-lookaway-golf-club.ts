@@ -22,6 +22,18 @@ export const project: Project = {
 
   shoots: [
     {
+      id: "crm-2026-12",
+      label: "December 2026",
+      date: "2026-12-06",
+      source: { system: "crm", projectId: "cmwfeshow0001l207jj9ze7d2" },
+    },
+    {
+      id: "crm-2026-05",
+      label: "May 2026",
+      date: "2026-05-10",
+      source: { system: "crm", projectId: "cmnxo21600004l20462kljb4w" },
+    },
+    {
       id: "main",
       label: "December 2025",
       date: "2025-12-07",
@@ -94,6 +106,26 @@ export const project: Project = {
   ],
 
   images: [
+    image("crm-2026-12", "01-photo-01.jpg", "Events at Lookaway Golf Club — photo 1"),
+    image("crm-2026-12", "02-photo-02.jpg", "Events at Lookaway Golf Club — photo 2"),
+    image("crm-2026-12", "03-photo-03.jpg", "Events at Lookaway Golf Club — photo 3"),
+    image("crm-2026-12", "04-photo-04.jpg", "Events at Lookaway Golf Club — photo 4"),
+    image("crm-2026-12", "05-photo-05.jpg", "Events at Lookaway Golf Club — photo 5"),
+    image("crm-2026-12", "06-photo-06.jpg", "Events at Lookaway Golf Club — photo 6"),
+    image("crm-2026-12", "07-photo-07.jpg", "Events at Lookaway Golf Club — photo 7"),
+    image("crm-2026-12", "08-photo-08.jpg", "Events at Lookaway Golf Club — photo 8"),
+    image("crm-2026-12", "09-photo-09.jpg", "Events at Lookaway Golf Club — photo 9"),
+    image("crm-2026-12", "10-photo-10.jpg", "Events at Lookaway Golf Club — photo 10"),
+    image("crm-2026-05", "01-photo-01.jpg", "Events at Lookaway Golf Club — photo 1"),
+    image("crm-2026-05", "02-photo-02.jpg", "Events at Lookaway Golf Club — photo 2"),
+    image("crm-2026-05", "03-photo-03.jpg", "Events at Lookaway Golf Club — photo 3"),
+    image("crm-2026-05", "04-photo-04.jpg", "Events at Lookaway Golf Club — photo 4"),
+    image("crm-2026-05", "05-photo-05.jpg", "Events at Lookaway Golf Club — photo 5"),
+    image("crm-2026-05", "06-photo-06.jpg", "Events at Lookaway Golf Club — photo 6"),
+    image("crm-2026-05", "07-photo-07.jpg", "Events at Lookaway Golf Club — photo 7"),
+    image("crm-2026-05", "08-photo-08.jpg", "Events at Lookaway Golf Club — photo 8"),
+    image("crm-2026-05", "09-photo-09.jpg", "Events at Lookaway Golf Club — photo 9"),
+    image("crm-2026-05", "10-photo-10.jpg", "Events at Lookaway Golf Club — photo 10"),
     image("main", "01-photo-01.jpg", "Events at Lookaway Golf Club — photo 1"),
     image("main", "02-photo-02.jpg", "Events at Lookaway Golf Club — photo 2"),
     image("main", "03-photo-03.jpg", "Events at Lookaway Golf Club — photo 3"),

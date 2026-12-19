@@ -21,6 +21,39 @@
   ],
   "shoots": [
     {
+      "id": "crm-2026-09",
+      "label": "September 2026",
+      "date": "2026-09-16",
+      "crmProjectId": "cmtlzepe80001li04hn6y7atk",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 4"
+        },
+        {
+          "n": 5,
+          "name": "photo-05",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 5"
+        }
+      ]
+    },
+    {
       "id": "main",
       "label": "May 2026",
       "date": "2026-05-12",

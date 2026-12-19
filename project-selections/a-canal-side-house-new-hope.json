@@ -1,0 +1,83 @@
+{
+  "slug": "a-canal-side-house-new-hope",
+  "crmProjectId": "cmtlx00mt0001ik0465zq1f7q",
+  "title": "A Canal-Side House — New Hope",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Susan Taylor",
+    "role": "Interior Designer",
+    "company": "Be Susan Design"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Styling photography"
+  ],
+  "description": "A New Hope house by the canal, furnished and styled by its designer — purple, velvet and pattern.",
+  "intro": [
+    "A designer’s house with a point of view: saturated colour, layered pattern and rooms that photograph like sets."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2026",
+      "date": "2026-09-11",
+      "crmProjectId": "cmtlx00mt0001ik0465zq1f7q",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Canal-Side House — New Hope — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "A Canal-Side House — New Hope — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "A Canal-Side House — New Hope — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "A Canal-Side House — New Hope — photo 4"
+        },
+        {
+          "n": 5,
+          "name": "photo-05",
+          "alt": "A Canal-Side House — New Hope — photo 5"
+        },
+        {
+          "n": 7,
+          "name": "photo-06",
+          "alt": "A Canal-Side House — New Hope — photo 6"
+        },
+        {
+          "n": 8,
+          "name": "photo-07",
+          "alt": "A Canal-Side House — New Hope — photo 7"
+        },
+        {
+          "n": 9,
+          "name": "photo-08",
+          "alt": "A Canal-Side House — New Hope — photo 8"
+        },
+        {
+          "n": 10,
+          "name": "photo-09",
+          "alt": "A Canal-Side House — New Hope — photo 9"
+        },
+        {
+          "n": 11,
+          "name": "photo-10",
+          "alt": "A Canal-Side House — New Hope — photo 10"
+        }
+      ]
+    }
+  ]
+}

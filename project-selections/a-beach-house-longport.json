@@ -1,0 +1,82 @@
+{
+  "slug": "a-beach-house-longport",
+  "crmProjectId": "cmnx8fqtf0001jv04afqrg4ht",
+  "title": "A Beach House — Longport",
+  "type": "Commercial",
+  "locality": "Longport, NJ",
+  "client": {
+    "name": "Allison Morgan",
+    "role": "Interior Designer",
+    "company": "Outside Interiors"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography"
+  ],
+  "description": "A Longport beach house furnished by Outside Interiors — navy bar, white kitchen and a big family room.",
+  "intro": [
+    "A shoot split between the designer and the builder, covering every finished room."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2026",
+      "date": "2026-04-14",
+      "crmProjectId": "cmnx8fqtf0001jv04afqrg4ht",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Beach House — Longport — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "A Beach House — Longport — photo 2"
+        },
+        {
+          "n": 15,
+          "name": "photo-03",
+          "alt": "A Beach House — Longport — photo 3"
+        },
+        {
+          "n": 23,
+          "name": "photo-04",
+          "alt": "A Beach House — Longport — photo 4"
+        },
+        {
+          "n": 30,
+          "name": "photo-05",
+          "alt": "A Beach House — Longport — photo 5"
+        },
+        {
+          "n": 37,
+          "name": "photo-06",
+          "alt": "A Beach House — Longport — photo 6"
+        },
+        {
+          "n": 44,
+          "name": "photo-07",
+          "alt": "A Beach House — Longport — photo 7"
+        },
+        {
+          "n": 52,
+          "name": "photo-08",
+          "alt": "A Beach House — Longport — photo 8"
+        },
+        {
+          "n": 59,
+          "name": "photo-09",
+          "alt": "A Beach House — Longport — photo 9"
+        },
+        {
+          "n": 66,
+          "name": "photo-10",
+          "alt": "A Beach House — Longport — photo 10"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "slug": "new-builds-newtown-zaveta",
+  "crmProjectId": "cmr9pit1h000ajv04ptb9lyap",
+  "title": "New Builds — Newtown",
+  "type": "Commercial",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Zaveta Custom Homes",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Construction photography",
+    "Social media content"
+  ],
+  "description": "Two Zaveta custom homes in Newtown, photographed mid-build for the builder’s social channels.",
+  "intro": [
+    "Framing, site work and the crews — the part of a custom house nobody else photographs."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Build one",
+      "date": "2026-07-07",
+      "crmProjectId": "cmr9pit1h000ajv04ptb9lyap",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "New Builds — Newtown — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "New Builds — Newtown — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "New Builds — Newtown — photo 3"
+        },
+        {
+          "n": 14,
+          "name": "photo-04",
+          "alt": "New Builds — Newtown — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "New Builds — Newtown — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "New Builds — Newtown — photo 6"
+        },
+        {
+          "n": 26,
+          "name": "photo-07",
+          "alt": "New Builds — Newtown — photo 7"
+        },
+        {
+          "n": 31,
+          "name": "photo-08",
+          "alt": "New Builds — Newtown — photo 8"
+        },
+        {
+          "n": 35,
+          "name": "photo-09",
+          "alt": "New Builds — Newtown — photo 9"
+        },
+        {
+          "n": 39,
+          "name": "photo-10",
+          "alt": "New Builds — Newtown — photo 10"
+        }
+      ]
+    },
+    {
+      "id": "shoot-2",
+      "label": "Build two",
+      "date": "2026-07-07",
+      "crmProjectId": "cmr9pfmls0006jv04c87ejvej",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "New Builds — Newtown — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "New Builds — Newtown — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "New Builds — Newtown — photo 3"
+        },
+        {
+          "n": 12,
+          "name": "photo-04",
+          "alt": "New Builds — Newtown — photo 4"
+        },
+        {
+          "n": 16,
+          "name": "photo-05",
+          "alt": "New Builds — Newtown — photo 5"
+        },
+        {
+          "n": 20,
+          "name": "photo-06",
+          "alt": "New Builds — Newtown — photo 6"
+        },
+        {
+          "n": 24,
+          "name": "photo-07",
+          "alt": "New Builds — Newtown — photo 7"
+        },
+        {
+          "n": 27,
+          "name": "photo-08",
+          "alt": "New Builds — Newtown — photo 8"
+        },
+        {
+          "n": 31,
+          "name": "photo-09",
+          "alt": "New Builds — Newtown — photo 9"
+        },
+        {
+          "n": 35,
+          "name": "photo-10",
+          "alt": "New Builds — Newtown — photo 10"
+        }
+      ]
+    }
+  ]
+}

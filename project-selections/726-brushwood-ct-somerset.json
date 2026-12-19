@@ -1,0 +1,84 @@
+{
+  "slug": "726-brushwood-ct-somerset",
+  "crmProjectId": "cmxdmnqej0003js08pt6ted8i",
+  "title": "726 Brushwood Ct, Somerset",
+  "type": "Real Estate",
+  "address": "726 Brushwood Ct, Somerset, NJ",
+  "locality": "Somerset, NJ",
+  "client": {
+    "name": "Tara DiBianca",
+    "role": "Listing Agent",
+    "company": "Coldwell Banker Hearthside"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A bright townhouse in Somerset — open stairs, a white kitchen and light from both ends.",
+  "intro": [
+    "A straightforward listing done properly: level verticals, true whites and every room in the order a buyer walks it."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2026",
+      "date": "2026-12-13",
+      "crmProjectId": "cmxdmnqej0003js08pt6ted8i",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "726 Brushwood Ct, Somerset — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "726 Brushwood Ct, Somerset — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "726 Brushwood Ct, Somerset — photo 3"
+        },
+        {
+          "n": 15,
+          "name": "photo-04",
+          "alt": "726 Brushwood Ct, Somerset — photo 4"
+        },
+        {
+          "n": 19,
+          "name": "photo-05",
+          "alt": "726 Brushwood Ct, Somerset — photo 5"
+        },
+        {
+          "n": 24,
+          "name": "photo-06",
+          "alt": "726 Brushwood Ct, Somerset — photo 6"
+        },
+        {
+          "n": 28,
+          "name": "photo-07",
+          "alt": "726 Brushwood Ct, Somerset — photo 7"
+        },
+        {
+          "n": 33,
+          "name": "photo-08",
+          "alt": "726 Brushwood Ct, Somerset — photo 8"
+        },
+        {
+          "n": 37,
+          "name": "photo-09",
+          "alt": "726 Brushwood Ct, Somerset — photo 9"
+        },
+        {
+          "n": 42,
+          "name": "photo-10",
+          "alt": "726 Brushwood Ct, Somerset — photo 10"
+        }
+      ]
+    }
+  ]
+}

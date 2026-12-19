@@ -1,0 +1,81 @@
+{
+  "slug": "ccn-conference-huntington-beach",
+  "crmProjectId": "cmo797c0n0001lb04df6bfg8p",
+  "title": "CCN Conference — Huntington Beach",
+  "type": "Commercial",
+  "locality": "Huntington Beach, CA",
+  "client": {
+    "name": "Certified Contractors Network",
+    "role": "Client"
+  },
+  "industries": [
+    "events"
+  ],
+  "services": [
+    "Event photography"
+  ],
+  "description": "The Certified Contractors Network conference in Huntington Beach — keynotes, panels and the crowd.",
+  "intro": [
+    "Full event coverage for a contractors’ conference: stage, panels and the room between sessions."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2026",
+      "date": "2026-05-03",
+      "crmProjectId": "cmo797c0n0001lb04df6bfg8p",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "CCN Conference — Huntington Beach — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "CCN Conference — Huntington Beach — photo 2"
+        },
+        {
+          "n": 20,
+          "name": "photo-03",
+          "alt": "CCN Conference — Huntington Beach — photo 3"
+        },
+        {
+          "n": 30,
+          "name": "photo-04",
+          "alt": "CCN Conference — Huntington Beach — photo 4"
+        },
+        {
+          "n": 40,
+          "name": "photo-05",
+          "alt": "CCN Conference — Huntington Beach — photo 5"
+        },
+        {
+          "n": 49,
+          "name": "photo-06",
+          "alt": "CCN Conference — Huntington Beach — photo 6"
+        },
+        {
+          "n": 59,
+          "name": "photo-07",
+          "alt": "CCN Conference — Huntington Beach — photo 7"
+        },
+        {
+          "n": 69,
+          "name": "photo-08",
+          "alt": "CCN Conference — Huntington Beach — photo 8"
+        },
+        {
+          "n": 78,
+          "name": "photo-09",
+          "alt": "CCN Conference — Huntington Beach — photo 9"
+        },
+        {
+          "n": 88,
+          "name": "photo-10",
+          "alt": "CCN Conference — Huntington Beach — photo 10"
+        }
+      ]
+    }
+  ]
+}

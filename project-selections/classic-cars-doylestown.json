@@ -1,0 +1,77 @@
+{
+  "slug": "classic-cars-doylestown",
+  "crmProjectId": "cmo9y1xzg0001ju04va6vyszq",
+  "title": "Classic Cars — Doylestown",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "industries": [
+    "lifestyle"
+  ],
+  "services": [
+    "Automotive photography"
+  ],
+  "description": "A classic Camaro and its stablemates photographed in a field at sunset.",
+  "intro": [
+    "A car shoot done like a portrait session: low sun, a field and chrome details."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2026",
+      "date": "2026-04-11",
+      "crmProjectId": "cmo9y1xzg0001ju04va6vyszq",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Classic Cars — Doylestown — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "Classic Cars — Doylestown — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "Classic Cars — Doylestown — photo 3"
+        },
+        {
+          "n": 11,
+          "name": "photo-04",
+          "alt": "Classic Cars — Doylestown — photo 4"
+        },
+        {
+          "n": 15,
+          "name": "photo-05",
+          "alt": "Classic Cars — Doylestown — photo 5"
+        },
+        {
+          "n": 18,
+          "name": "photo-06",
+          "alt": "Classic Cars — Doylestown — photo 6"
+        },
+        {
+          "n": 22,
+          "name": "photo-07",
+          "alt": "Classic Cars — Doylestown — photo 7"
+        },
+        {
+          "n": 25,
+          "name": "photo-08",
+          "alt": "Classic Cars — Doylestown — photo 8"
+        },
+        {
+          "n": 29,
+          "name": "photo-09",
+          "alt": "Classic Cars — Doylestown — photo 9"
+        },
+        {
+          "n": 32,
+          "name": "photo-10",
+          "alt": "Classic Cars — Doylestown — photo 10"
+        }
+      ]
+    }
+  ]
+}

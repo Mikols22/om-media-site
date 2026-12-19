@@ -20,6 +20,122 @@
   ],
   "shoots": [
     {
+      "id": "crm-2026-12",
+      "label": "December 2026",
+      "date": "2026-12-06",
+      "crmProjectId": "cmwfeshow0001l207jj9ze7d2",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Events at Lookaway Golf Club — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "Events at Lookaway Golf Club — photo 2"
+        },
+        {
+          "n": 20,
+          "name": "photo-03",
+          "alt": "Events at Lookaway Golf Club — photo 3"
+        },
+        {
+          "n": 30,
+          "name": "photo-04",
+          "alt": "Events at Lookaway Golf Club — photo 4"
+        },
+        {
+          "n": 40,
+          "name": "photo-05",
+          "alt": "Events at Lookaway Golf Club — photo 5"
+        },
+        {
+          "n": 49,
+          "name": "photo-06",
+          "alt": "Events at Lookaway Golf Club — photo 6"
+        },
+        {
+          "n": 59,
+          "name": "photo-07",
+          "alt": "Events at Lookaway Golf Club — photo 7"
+        },
+        {
+          "n": 69,
+          "name": "photo-08",
+          "alt": "Events at Lookaway Golf Club — photo 8"
+        },
+        {
+          "n": 78,
+          "name": "photo-09",
+          "alt": "Events at Lookaway Golf Club — photo 9"
+        },
+        {
+          "n": 88,
+          "name": "photo-10",
+          "alt": "Events at Lookaway Golf Club — photo 10"
+        }
+      ]
+    },
+    {
+      "id": "crm-2026-05",
+      "label": "May 2026",
+      "date": "2026-05-10",
+      "crmProjectId": "cmnxo21600004l20462kljb4w",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Events at Lookaway Golf Club — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "Events at Lookaway Golf Club — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "Events at Lookaway Golf Club — photo 3"
+        },
+        {
+          "n": 20,
+          "name": "photo-04",
+          "alt": "Events at Lookaway Golf Club — photo 4"
+        },
+        {
+          "n": 26,
+          "name": "photo-05",
+          "alt": "Events at Lookaway Golf Club — photo 5"
+        },
+        {
+          "n": 32,
+          "name": "photo-06",
+          "alt": "Events at Lookaway Golf Club — photo 6"
+        },
+        {
+          "n": 38,
+          "name": "photo-07",
+          "alt": "Events at Lookaway Golf Club — photo 7"
+        },
+        {
+          "n": 45,
+          "name": "photo-08",
+          "alt": "Events at Lookaway Golf Club — photo 8"
+        },
+        {
+          "n": 51,
+          "name": "photo-09",
+          "alt": "Events at Lookaway Golf Club — photo 9"
+        },
+        {
+          "n": 57,
+          "name": "photo-10",
+          "alt": "Events at Lookaway Golf Club — photo 10"
+        }
+      ]
+    },
+    {
       "id": "main",
       "label": "December 2025",
       "date": "2025-12-07",

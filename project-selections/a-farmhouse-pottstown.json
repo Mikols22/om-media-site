@@ -1,0 +1,53 @@
+{
+  "slug": "a-farmhouse-pottstown",
+  "crmProjectId": "cmtxctdqa0001jh04j2ti715z",
+  "title": "A Farmhouse — Pottstown",
+  "type": "Commercial",
+  "locality": "Pottstown, PA",
+  "client": {
+    "name": "Nancy Gracia",
+    "role": "Interior Designer",
+    "company": "Bare Root Design"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "A farmhouse outside Pottstown, styled and photographed for its designer.",
+  "intro": [
+    "A short delivered set from a half-day shoot — the details the designer wanted to be known for."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2026",
+      "date": "2026-10-05",
+      "crmProjectId": "cmtxctdqa0001jh04j2ti715z",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Farmhouse — Pottstown — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "A Farmhouse — Pottstown — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "A Farmhouse — Pottstown — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "A Farmhouse — Pottstown — photo 4"
+        }
+      ]
+    }
+  ]
+}

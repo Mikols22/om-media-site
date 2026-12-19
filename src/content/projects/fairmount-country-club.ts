@@ -26,6 +26,12 @@ export const project: Project = {
       date: "2026-04-20",
       source: { system: "crm", projectId: "cmnxnr7fy0001jo04gfv07vsh" },
     },
+    {
+      id: "crm-2026-03",
+      label: "March 2026",
+      date: "2026-03-25",
+      source: { system: "crm", projectId: "cmnnbt97a00iy3mnpkasc7p7s" },
+    },
   ],
 
   locality: "Chatham Township, NJ",
@@ -62,5 +68,15 @@ export const project: Project = {
     image("main", "12-terrace-course.jpg", "The terrace overlooking the course"),
     image("main", "13-terrace-tables.jpg", "The covered terrace set with tables"),
     image("main", "14-club-crest.jpg", "The club crest on the timber wall"),
+    image("crm-2026-03", "01-photo-01.jpg", "Fairmount Country Club — photo 1"),
+    image("crm-2026-03", "02-photo-02.jpg", "Fairmount Country Club — photo 2"),
+    image("crm-2026-03", "03-photo-03.jpg", "Fairmount Country Club — photo 3"),
+    image("crm-2026-03", "04-photo-04.jpg", "Fairmount Country Club — photo 4"),
+    image("crm-2026-03", "05-photo-05.jpg", "Fairmount Country Club — photo 5"),
+    image("crm-2026-03", "06-photo-06.jpg", "Fairmount Country Club — photo 6"),
+    image("crm-2026-03", "07-photo-07.jpg", "Fairmount Country Club — photo 7"),
+    image("crm-2026-03", "08-photo-08.jpg", "Fairmount Country Club — photo 8"),
+    image("crm-2026-03", "09-photo-09.jpg", "Fairmount Country Club — photo 9"),
+    image("crm-2026-03", "10-photo-10.jpg", "Fairmount Country Club — photo 10"),
   ],
 };

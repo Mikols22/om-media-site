@@ -1,0 +1,77 @@
+{
+  "slug": "a-farmhouse-living-room-new-hope",
+  "crmProjectId": "cmnnbtbvi00n53mnpj32qlfbf",
+  "title": "A Farmhouse Living Room — New Hope",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Susan Taylor",
+    "role": "Interior Designer",
+    "company": "Be Susan Design"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography"
+  ],
+  "description": "A farmhouse great room and kitchen outside New Hope, furnished by Susan Taylor.",
+  "intro": [
+    "A vaulted timber ceiling, a stone fireplace and navy velvet chairs."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2026",
+      "date": "2026-02-26",
+      "crmProjectId": "cmnnbtbvi00n53mnpj32qlfbf",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Farmhouse Living Room — New Hope — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "A Farmhouse Living Room — New Hope — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "A Farmhouse Living Room — New Hope — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "A Farmhouse Living Room — New Hope — photo 4"
+        },
+        {
+          "n": 5,
+          "name": "photo-05",
+          "alt": "A Farmhouse Living Room — New Hope — photo 5"
+        },
+        {
+          "n": 6,
+          "name": "photo-06",
+          "alt": "A Farmhouse Living Room — New Hope — photo 6"
+        },
+        {
+          "n": 7,
+          "name": "photo-07",
+          "alt": "A Farmhouse Living Room — New Hope — photo 7"
+        },
+        {
+          "n": 8,
+          "name": "photo-08",
+          "alt": "A Farmhouse Living Room — New Hope — photo 8"
+        },
+        {
+          "n": 9,
+          "name": "photo-09",
+          "alt": "A Farmhouse Living Room — New Hope — photo 9"
+        }
+      ]
+    }
+  ]
+}

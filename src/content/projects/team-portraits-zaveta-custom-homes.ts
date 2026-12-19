@@ -22,6 +22,12 @@ export const project: Project = {
 
   shoots: [
     {
+      id: "crm-2026-05",
+      label: "May 2026",
+      date: "2026-05-26",
+      source: { system: "crm", projectId: "cmphacq910001l804ijzxebi1" },
+    },
+    {
       id: "main",
       date: "2025-10-03",
       source: { system: "hdphotohub", siteId: 2579672 },
@@ -47,6 +53,16 @@ export const project: Project = {
   ],
 
   images: [
+    image("crm-2026-05", "01-photo-01.jpg", "Team Portraits — Zaveta Custom Homes — photo 1"),
+    image("crm-2026-05", "02-photo-02.jpg", "Team Portraits — Zaveta Custom Homes — photo 2"),
+    image("crm-2026-05", "03-photo-03.jpg", "Team Portraits — Zaveta Custom Homes — photo 3"),
+    image("crm-2026-05", "04-photo-04.jpg", "Team Portraits — Zaveta Custom Homes — photo 4"),
+    image("crm-2026-05", "05-photo-05.jpg", "Team Portraits — Zaveta Custom Homes — photo 5"),
+    image("crm-2026-05", "06-photo-06.jpg", "Team Portraits — Zaveta Custom Homes — photo 6"),
+    image("crm-2026-05", "07-photo-07.jpg", "Team Portraits — Zaveta Custom Homes — photo 7"),
+    image("crm-2026-05", "08-photo-08.jpg", "Team Portraits — Zaveta Custom Homes — photo 8"),
+    image("crm-2026-05", "09-photo-09.jpg", "Team Portraits — Zaveta Custom Homes — photo 9"),
+    image("crm-2026-05", "10-photo-10.jpg", "Team Portraits — Zaveta Custom Homes — photo 10"),
     image("main", "01-portrait-1.jpg", "Portrait in front of a stone house and glass conservatory"),
     image("main", "02-portrait-1-full.jpg", "Full-length portrait in the garden"),
     image("main", "03-portrait-2.jpg", "Portrait in a company shirt"),

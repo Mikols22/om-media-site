@@ -1,0 +1,78 @@
+{
+  "slug": "a-glass-house-on-the-bay-avalon",
+  "crmProjectId": "cmox81aym0001jo04yihvp7lr",
+  "title": "A Glass House on the Bay — Avalon",
+  "type": "Commercial",
+  "locality": "Avalon, NJ",
+  "industries": [
+    "architecture"
+  ],
+  "services": [
+    "Architectural photography",
+    "Drone photography"
+  ],
+  "description": "A modern glass house in Avalon facing the bay, photographed from the stair to the marsh at sunset.",
+  "intro": [
+    "Floating stairs, glass on every side and the back-bay marshes going gold at the end of the day."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2026",
+      "date": "2026-06-09",
+      "crmProjectId": "cmox81aym0001jo04yihvp7lr",
+      "images": [
+        {
+          "n": 4,
+          "name": "photo-01",
+          "alt": "A Glass House on the Bay — Avalon — photo 1"
+        },
+        {
+          "n": 10,
+          "name": "photo-02",
+          "alt": "A Glass House on the Bay — Avalon — photo 2"
+        },
+        {
+          "n": 19,
+          "name": "photo-03",
+          "alt": "A Glass House on the Bay — Avalon — photo 3"
+        },
+        {
+          "n": 27,
+          "name": "photo-04",
+          "alt": "A Glass House on the Bay — Avalon — photo 4"
+        },
+        {
+          "n": 36,
+          "name": "photo-05",
+          "alt": "A Glass House on the Bay — Avalon — photo 5"
+        },
+        {
+          "n": 45,
+          "name": "photo-06",
+          "alt": "A Glass House on the Bay — Avalon — photo 6"
+        },
+        {
+          "n": 54,
+          "name": "photo-07",
+          "alt": "A Glass House on the Bay — Avalon — photo 7"
+        },
+        {
+          "n": 62,
+          "name": "photo-08",
+          "alt": "A Glass House on the Bay — Avalon — photo 8"
+        },
+        {
+          "n": 71,
+          "name": "photo-09",
+          "alt": "A Glass House on the Bay — Avalon — photo 9"
+        },
+        {
+          "n": 80,
+          "name": "photo-10",
+          "alt": "A Glass House on the Bay — Avalon — photo 10"
+        }
+      ]
+    }
+  ]
+}

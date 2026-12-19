@@ -1,0 +1,82 @@
+{
+  "slug": "a-new-build-yardley-zaveta",
+  "crmProjectId": "cmnnbtgi100v43mnpit1rhm2m",
+  "title": "A New Build — Yardley",
+  "type": "Commercial",
+  "locality": "Yardley, PA",
+  "client": {
+    "name": "Zaveta Custom Homes",
+    "role": "Builder"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Construction photography",
+    "Social media content"
+  ],
+  "description": "A Zaveta custom home in Yardley, photographed for the builder’s social channels.",
+  "intro": [
+    "Content-day coverage of a house nearing finish: the landscaping going in, the stair, and the rooms before furniture."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2026",
+      "date": "2026-09-28",
+      "crmProjectId": "cmnnbtgi100v43mnpit1rhm2m",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A New Build — Yardley — photo 1"
+        },
+        {
+          "n": 14,
+          "name": "photo-02",
+          "alt": "A New Build — Yardley — photo 2"
+        },
+        {
+          "n": 27,
+          "name": "photo-03",
+          "alt": "A New Build — Yardley — photo 3"
+        },
+        {
+          "n": 41,
+          "name": "photo-04",
+          "alt": "A New Build — Yardley — photo 4"
+        },
+        {
+          "n": 54,
+          "name": "photo-05",
+          "alt": "A New Build — Yardley — photo 5"
+        },
+        {
+          "n": 67,
+          "name": "photo-06",
+          "alt": "A New Build — Yardley — photo 6"
+        },
+        {
+          "n": 80,
+          "name": "photo-07",
+          "alt": "A New Build — Yardley — photo 7"
+        },
+        {
+          "n": 94,
+          "name": "photo-08",
+          "alt": "A New Build — Yardley — photo 8"
+        },
+        {
+          "n": 107,
+          "name": "photo-09",
+          "alt": "A New Build — Yardley — photo 9"
+        },
+        {
+          "n": 120,
+          "name": "photo-10",
+          "alt": "A New Build — Yardley — photo 10"
+        }
+      ]
+    }
+  ]
+}

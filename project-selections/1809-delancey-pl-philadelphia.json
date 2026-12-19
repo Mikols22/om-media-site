@@ -1,0 +1,85 @@
+{
+  "slug": "1809-delancey-pl-philadelphia",
+  "crmProjectId": "cmxnippom0003jv08nc5ywj5s",
+  "title": "1809 Delancey Pl, Philadelphia",
+  "type": "Real Estate",
+  "address": "1809 Delancey Pl, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Tom Dilsheimer",
+    "role": "Listing Agent",
+    "company": "Compass"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A Rittenhouse townhouse on Delancey Place — brick front, arched doorways and a formal dining room under a chandelier.",
+  "intro": [
+    "Delancey Place is one of the quietest, best-kept streets in Center City, and this house fits it: brick, black shutters, a deep front door.",
+    "Inside, the rooms are tall and formal, and the set follows them front to back."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2026",
+      "date": "2026-12-15",
+      "crmProjectId": "cmxnippom0003jv08nc5ywj5s",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "1809 Delancey Pl, Philadelphia — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "1809 Delancey Pl, Philadelphia — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "1809 Delancey Pl, Philadelphia — photo 3"
+        },
+        {
+          "n": 20,
+          "name": "photo-04",
+          "alt": "1809 Delancey Pl, Philadelphia — photo 4"
+        },
+        {
+          "n": 26,
+          "name": "photo-05",
+          "alt": "1809 Delancey Pl, Philadelphia — photo 5"
+        },
+        {
+          "n": 32,
+          "name": "photo-06",
+          "alt": "1809 Delancey Pl, Philadelphia — photo 6"
+        },
+        {
+          "n": 38,
+          "name": "photo-07",
+          "alt": "1809 Delancey Pl, Philadelphia — photo 7"
+        },
+        {
+          "n": 45,
+          "name": "photo-08",
+          "alt": "1809 Delancey Pl, Philadelphia — photo 8"
+        },
+        {
+          "n": 51,
+          "name": "photo-09",
+          "alt": "1809 Delancey Pl, Philadelphia — photo 9"
+        },
+        {
+          "n": 57,
+          "name": "photo-10",
+          "alt": "1809 Delancey Pl, Philadelphia — photo 10"
+        }
+      ]
+    }
+  ]
+}

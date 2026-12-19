@@ -1,0 +1,83 @@
+{
+  "slug": "an-outdoor-room-fountainville",
+  "crmProjectId": "cmq16c2vm0001jv04n62j7alp",
+  "title": "An Outdoor Room — Fountainville",
+  "type": "Commercial",
+  "locality": "Fountainville, PA",
+  "client": {
+    "name": "John Gemmi",
+    "role": "Builder",
+    "company": "Gemmi Construction"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Social media reels"
+  ],
+  "description": "A covered outdoor living room with a stone fireplace and a pool beyond, built by Gemmi Construction.",
+  "intro": [
+    "A porch built like a room: fireplace, television, kitchen, and a pool past the columns."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2026",
+      "date": "2026-06-17",
+      "crmProjectId": "cmq16c2vm0001jv04n62j7alp",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "An Outdoor Room — Fountainville — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "An Outdoor Room — Fountainville — photo 2"
+        },
+        {
+          "n": 11,
+          "name": "photo-03",
+          "alt": "An Outdoor Room — Fountainville — photo 3"
+        },
+        {
+          "n": 16,
+          "name": "photo-04",
+          "alt": "An Outdoor Room — Fountainville — photo 4"
+        },
+        {
+          "n": 21,
+          "name": "photo-05",
+          "alt": "An Outdoor Room — Fountainville — photo 5"
+        },
+        {
+          "n": 27,
+          "name": "photo-06",
+          "alt": "An Outdoor Room — Fountainville — photo 6"
+        },
+        {
+          "n": 32,
+          "name": "photo-07",
+          "alt": "An Outdoor Room — Fountainville — photo 7"
+        },
+        {
+          "n": 37,
+          "name": "photo-08",
+          "alt": "An Outdoor Room — Fountainville — photo 8"
+        },
+        {
+          "n": 42,
+          "name": "photo-09",
+          "alt": "An Outdoor Room — Fountainville — photo 9"
+        },
+        {
+          "n": 47,
+          "name": "photo-10",
+          "alt": "An Outdoor Room — Fountainville — photo 10"
+        }
+      ]
+    }
+  ]
+}

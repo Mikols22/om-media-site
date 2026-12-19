@@ -1,0 +1,78 @@
+{
+  "slug": "a-fall-day-on-the-farm-yardley",
+  "crmProjectId": "cmvjzhodt0001jh0766msv37p",
+  "title": "A Fall Day on the Farm — Yardley",
+  "type": "Commercial",
+  "locality": "Yardley, PA",
+  "industries": [
+    "lifestyle"
+  ],
+  "services": [
+    "Lifestyle photography",
+    "Social media content"
+  ],
+  "description": "An autumn afternoon at a Yardley farm — pumpkins, hay slides and families under the tent.",
+  "intro": [
+    "Shot as social content: the farm at its busiest weekend of the year, with the light low and everyone outside."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2026",
+      "date": "2026-10-25",
+      "crmProjectId": "cmvjzhodt0001jh0766msv37p",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Fall Day on the Farm — Yardley — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "A Fall Day on the Farm — Yardley — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "A Fall Day on the Farm — Yardley — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "A Fall Day on the Farm — Yardley — photo 4"
+        },
+        {
+          "n": 17,
+          "name": "photo-05",
+          "alt": "A Fall Day on the Farm — Yardley — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "A Fall Day on the Farm — Yardley — photo 6"
+        },
+        {
+          "n": 26,
+          "name": "photo-07",
+          "alt": "A Fall Day on the Farm — Yardley — photo 7"
+        },
+        {
+          "n": 30,
+          "name": "photo-08",
+          "alt": "A Fall Day on the Farm — Yardley — photo 8"
+        },
+        {
+          "n": 34,
+          "name": "photo-09",
+          "alt": "A Fall Day on the Farm — Yardley — photo 9"
+        },
+        {
+          "n": 38,
+          "name": "photo-10",
+          "alt": "A Fall Day on the Farm — Yardley — photo 10"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "an-apartment-community-hillsborough",
+  "crmProjectId": "cmnnbun1n02pp3mnpgnhjogcm",
+  "title": "An Apartment Community at Twilight — Hillsborough",
+  "type": "Commercial",
+  "locality": "Hillsborough Township, NJ",
+  "industries": [
+    "commercial",
+    "architecture"
+  ],
+  "services": [
+    "Twilight photography",
+    "Drone photography"
+  ],
+  "description": "A residential community in Hillsborough photographed from the air at dusk, pool lit and windows on.",
+  "intro": [
+    "A twilight shoot timed to the ten minutes when the sky and the buildings balance."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2026",
+      "date": "2026-07-14",
+      "crmProjectId": "cmnnbun1n02pp3mnpgnhjogcm",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "An Apartment Community at Twilight — Hillsborough — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "An Apartment Community at Twilight — Hillsborough — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "An Apartment Community at Twilight — Hillsborough — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "An Apartment Community at Twilight — Hillsborough — photo 4"
+        },
+        {
+          "n": 13,
+          "name": "photo-05",
+          "alt": "An Apartment Community at Twilight — Hillsborough — photo 5"
+        },
+        {
+          "n": 17,
+          "name": "photo-06",
+          "alt": "An Apartment Community at Twilight — Hillsborough — photo 6"
+        },
+        {
+          "n": 20,
+          "name": "photo-07",
+          "alt": "An Apartment Community at Twilight — Hillsborough — photo 7"
+        },
+        {
+          "n": 23,
+          "name": "photo-08",
+          "alt": "An Apartment Community at Twilight — Hillsborough — photo 8"
+        },
+        {
+          "n": 26,
+          "name": "photo-09",
+          "alt": "An Apartment Community at Twilight — Hillsborough — photo 9"
+        },
+        {
+          "n": 29,
+          "name": "photo-10",
+          "alt": "An Apartment Community at Twilight — Hillsborough — photo 10"
+        }
+      ]
+    }
+  ]
+}

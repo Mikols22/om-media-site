@@ -1,0 +1,53 @@
+{
+  "slug": "a-custom-kitchen-ambler",
+  "crmProjectId": "cmsovvzae0001l4040f51t3fb",
+  "title": "A Custom Kitchen — Ambler",
+  "type": "Commercial",
+  "locality": "Ambler, PA",
+  "client": {
+    "name": "Morgan Long",
+    "role": "Builder",
+    "company": "Long Custom Building"
+  },
+  "industries": [
+    "interior-design",
+    "commercial"
+  ],
+  "services": [
+    "Interior photography"
+  ],
+  "description": "A white-oak and marble kitchen in Ambler for the builder who made it.",
+  "intro": [
+    "Rift oak, a marble slab backsplash and a range wall — photographed for the builder’s portfolio."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2026",
+      "date": "2026-09-16",
+      "crmProjectId": "cmsovvzae0001l4040f51t3fb",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Custom Kitchen — Ambler — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "A Custom Kitchen — Ambler — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "A Custom Kitchen — Ambler — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "A Custom Kitchen — Ambler — photo 4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "a-kitchen-remodel-doylestown-gemmi",
+  "crmProjectId": "cms4myzqg000ljr0444hevssi",
+  "title": "A Colonial Refresh — Doylestown",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "John Gemmi",
+    "role": "Builder",
+    "company": "Gemmi Construction"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Social media reels"
+  ],
+  "description": "A Doylestown colonial with a new portico, front door and landscaping, photographed for Gemmi Construction.",
+  "intro": [
+    "The exterior after the work: a new entry portico, a painted front door and the planting around it."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2026",
+      "date": "2026-09-11",
+      "crmProjectId": "cms4myzqg000ljr0444hevssi",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Colonial Refresh — Doylestown — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "A Colonial Refresh — Doylestown — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "A Colonial Refresh — Doylestown — photo 3"
+        }
+      ]
+    }
+  ]
+}

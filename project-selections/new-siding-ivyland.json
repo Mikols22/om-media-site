@@ -1,0 +1,82 @@
+{
+  "slug": "new-siding-ivyland",
+  "crmProjectId": "cmnxnw6zb0008jo04t5uqjurp",
+  "title": "New Siding — Ivyland",
+  "type": "Commercial",
+  "locality": "Ivyland, PA",
+  "client": {
+    "name": "North Point Exteriors",
+    "role": "Contractor"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Drone photography"
+  ],
+  "description": "A Victorian house in Ivyland in new siding, from the ground and the air.",
+  "intro": [
+    "Exterior coverage for North Point Exteriors of a full siding job."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2026",
+      "date": "2026-04-24",
+      "crmProjectId": "cmnxnw6zb0008jo04t5uqjurp",
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "New Siding — Ivyland — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "New Siding — Ivyland — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "New Siding — Ivyland — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "New Siding — Ivyland — photo 4"
+        },
+        {
+          "n": 5,
+          "name": "photo-05",
+          "alt": "New Siding — Ivyland — photo 5"
+        },
+        {
+          "n": 6,
+          "name": "photo-06",
+          "alt": "New Siding — Ivyland — photo 6"
+        },
+        {
+          "n": 7,
+          "name": "photo-07",
+          "alt": "New Siding — Ivyland — photo 7"
+        },
+        {
+          "n": 8,
+          "name": "photo-08",
+          "alt": "New Siding — Ivyland — photo 8"
+        },
+        {
+          "n": 9,
+          "name": "photo-09",
+          "alt": "New Siding — Ivyland — photo 9"
+        },
+        {
+          "n": 10,
+          "name": "photo-10",
+          "alt": "New Siding — Ivyland — photo 10"
+        }
+      ]
+    }
+  ]
+}
