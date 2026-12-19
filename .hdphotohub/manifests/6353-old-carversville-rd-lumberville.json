@@ -1,0 +1,57 @@
+{
+  "slug": "6353-old-carversville-rd-lumberville",
+  "b2Prefix": "Galleries/projects/6353-old-carversville-rd-lumberville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 293056
+      },
+      "select": [
+        {
+          "n": 51,
+          "name": "front"
+        },
+        {
+          "n": 2,
+          "name": "gate"
+        },
+        {
+          "n": 13,
+          "name": "great-room"
+        },
+        {
+          "n": 16,
+          "name": "dining"
+        },
+        {
+          "n": 18,
+          "name": "kitchen"
+        },
+        {
+          "n": 9,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 20,
+          "name": "deck"
+        },
+        {
+          "n": 27,
+          "name": "study"
+        },
+        {
+          "n": 45,
+          "name": "creek"
+        },
+        {
+          "n": 49,
+          "name": "grounds"
+        }
+      ]
+    }
+  ]
+}

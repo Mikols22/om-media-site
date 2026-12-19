@@ -1,0 +1,86 @@
+{
+  "slug": "711-harvest-hill-dr-chalfont",
+  "title": "711 Harvest Hill Dr, Chalfont",
+  "type": "Real Estate",
+  "address": "711 Harvest Hill Dr, Chalfont, PA",
+  "locality": "Chalfont, PA",
+  "client": {
+    "name": "Linda Danese",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A sprawling house in Chalfont on a large lot near Lake Galena — a checkerboard foyer, a white kitchen, a pergola patio and long views over fields.",
+  "intro": [
+    "A big, light-filled house on open acreage, shot empty and from the air: a black-and-white tiled foyer, a long living room with a fireplace, a white kitchen with a dark island, and a pergola patio looking over lawns toward the lake."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 290310
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "front",
+          "alt": "The house and its gardens"
+        },
+        {
+          "n": 7,
+          "name": "aerial",
+          "alt": "The house and fields from the air"
+        },
+        {
+          "n": 10,
+          "name": "view",
+          "alt": "The view toward the lake"
+        },
+        {
+          "n": 11,
+          "name": "foyer",
+          "alt": "The checkerboard foyer"
+        },
+        {
+          "n": 14,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 19,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 24,
+          "name": "great-room",
+          "alt": "The great room"
+        },
+        {
+          "n": 28,
+          "name": "pergola",
+          "alt": "The pergola and patio"
+        },
+        {
+          "n": 46,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 59,
+          "name": "lower-level",
+          "alt": "The walk-out side"
+        }
+      ]
+    }
+  ]
+}

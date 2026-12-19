@@ -1,0 +1,57 @@
+{
+  "slug": "298-hilltop-rd-coopersburg",
+  "b2Prefix": "Galleries/projects/298-hilltop-rd-coopersburg",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 289365
+      },
+      "select": [
+        {
+          "n": 58,
+          "name": "front"
+        },
+        {
+          "n": 3,
+          "name": "barn"
+        },
+        {
+          "n": 21,
+          "name": "pasture"
+        },
+        {
+          "n": 6,
+          "name": "kitchen"
+        },
+        {
+          "n": 14,
+          "name": "stair"
+        },
+        {
+          "n": 23,
+          "name": "fireplace"
+        },
+        {
+          "n": 18,
+          "name": "dining"
+        },
+        {
+          "n": 45,
+          "name": "stable"
+        },
+        {
+          "n": 49,
+          "name": "barn-apartment"
+        },
+        {
+          "n": 1,
+          "name": "deck"
+        }
+      ]
+    }
+  ]
+}

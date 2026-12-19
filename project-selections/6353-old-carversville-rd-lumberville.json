@@ -1,0 +1,85 @@
+{
+  "slug": "6353-old-carversville-rd-lumberville",
+  "title": "6353 Old Carversville Rd, Lumberville",
+  "type": "Real Estate",
+  "address": "6353 Old Carversville Rd, Lumberville, PA",
+  "locality": "Lumberville, PA",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A craftsman-style house in Lumberville on wooded grounds with a creek — a vaulted great room, a white kitchen and a deck in the trees.",
+  "intro": [
+    "A shingled house behind an iron gate, set in woodland running down to a stream. Inside, a vaulted great room and white kitchen wrapped in windows; outside, a big deck, stone paths and the creek at the bottom of the garden."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 293056
+      },
+      "images": [
+        {
+          "n": 51,
+          "name": "front",
+          "alt": "The house in its garden"
+        },
+        {
+          "n": 2,
+          "name": "gate",
+          "alt": "The iron gate and front door"
+        },
+        {
+          "n": 13,
+          "name": "great-room",
+          "alt": "The great room"
+        },
+        {
+          "n": 16,
+          "name": "dining",
+          "alt": "The dining table"
+        },
+        {
+          "n": 18,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 9,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 20,
+          "name": "deck",
+          "alt": "The deck in the trees"
+        },
+        {
+          "n": 27,
+          "name": "study",
+          "alt": "The study and stone fireplace"
+        },
+        {
+          "n": 45,
+          "name": "creek",
+          "alt": "The creek"
+        },
+        {
+          "n": 49,
+          "name": "grounds",
+          "alt": "The house above the creek"
+        }
+      ]
+    }
+  ]
+}

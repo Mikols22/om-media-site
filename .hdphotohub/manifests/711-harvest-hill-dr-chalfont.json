@@ -1,0 +1,57 @@
+{
+  "slug": "711-harvest-hill-dr-chalfont",
+  "b2Prefix": "Galleries/projects/711-harvest-hill-dr-chalfont",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 290310
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "front"
+        },
+        {
+          "n": 7,
+          "name": "aerial"
+        },
+        {
+          "n": 10,
+          "name": "view"
+        },
+        {
+          "n": 11,
+          "name": "foyer"
+        },
+        {
+          "n": 14,
+          "name": "living-room"
+        },
+        {
+          "n": 19,
+          "name": "kitchen"
+        },
+        {
+          "n": 24,
+          "name": "great-room"
+        },
+        {
+          "n": 28,
+          "name": "pergola"
+        },
+        {
+          "n": 46,
+          "name": "primary-bath"
+        },
+        {
+          "n": 59,
+          "name": "lower-level"
+        }
+      ]
+    }
+  ]
+}

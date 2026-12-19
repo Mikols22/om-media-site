@@ -1,0 +1,85 @@
+{
+  "slug": "298-hilltop-rd-coopersburg",
+  "title": "298 Hilltop Rd, Coopersburg",
+  "type": "Real Estate",
+  "address": "298 Hilltop Rd, Coopersburg, PA",
+  "locality": "Coopersburg, PA",
+  "client": {
+    "name": "Petrina Unger",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone farmhouse in Coopersburg with a red bank barn, stables, fenced pastures and an apartment under the barn's timber roof.",
+  "intro": [
+    "A farm property with real character: a stone house with a curving stair against an exposed stone wall, a carved-wood fireplace and a red-walled kitchen; a bank barn with horse stalls and a timber-roofed apartment; and fenced pastures under big trees."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 289365
+      },
+      "images": [
+        {
+          "n": 58,
+          "name": "front",
+          "alt": "The stone farmhouse"
+        },
+        {
+          "n": 3,
+          "name": "barn",
+          "alt": "The red bank barn"
+        },
+        {
+          "n": 21,
+          "name": "pasture",
+          "alt": "The fenced pastures"
+        },
+        {
+          "n": 6,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 14,
+          "name": "stair",
+          "alt": "The stone wall and stair"
+        },
+        {
+          "n": 23,
+          "name": "fireplace",
+          "alt": "The carved fireplace"
+        },
+        {
+          "n": 18,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 45,
+          "name": "stable",
+          "alt": "The stable aisle"
+        },
+        {
+          "n": 49,
+          "name": "barn-apartment",
+          "alt": "The barn apartment"
+        },
+        {
+          "n": 1,
+          "name": "deck",
+          "alt": "The back deck"
+        }
+      ]
+    }
+  ]
+}

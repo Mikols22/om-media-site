@@ -1,0 +1,49 @@
+{
+  "slug": "1674-coolidge-way-yardley",
+  "b2Prefix": "Galleries/projects/1674-coolidge-way-yardley",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 287739
+      },
+      "select": [
+        {
+          "n": 4,
+          "name": "front"
+        },
+        {
+          "n": 1,
+          "name": "community"
+        },
+        {
+          "n": 6,
+          "name": "foyer"
+        },
+        {
+          "n": 8,
+          "name": "dining"
+        },
+        {
+          "n": 10,
+          "name": "kitchen"
+        },
+        {
+          "n": 14,
+          "name": "living-room"
+        },
+        {
+          "n": 20,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 24,
+          "name": "patio"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "2134-e-firth-st-philadelphia",
+  "b2Prefix": "Galleries/projects/2134-e-firth-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 285015
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "street"
+        },
+        {
+          "n": 3,
+          "name": "door"
+        },
+        {
+          "n": 7,
+          "name": "living-room"
+        },
+        {
+          "n": 13,
+          "name": "stair"
+        },
+        {
+          "n": 17,
+          "name": "kitchen"
+        },
+        {
+          "n": 19,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 35,
+          "name": "primary-bath"
+        },
+        {
+          "n": 32,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 39,
+          "name": "roof-deck"
+        },
+        {
+          "n": 42,
+          "name": "library"
+        }
+      ]
+    }
+  ]
+}

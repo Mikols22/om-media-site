@@ -1,0 +1,86 @@
+{
+  "slug": "3135-geryville-pike-pennsburg",
+  "title": "3135 Geryville Pike, Pennsburg",
+  "type": "Real Estate",
+  "address": "3135 Geryville Pike, Pennsburg, PA",
+  "locality": "Pennsburg, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "An 18th-century stone farmhouse in Pennsburg — beamed rooms, a walk-in hearth, a bake oven and open land around it.",
+  "intro": [
+    "A stone farmhouse with its history intact: summer beams, wide boards, a cooking hearth with its iron crane and a bake oven, set on open lawns with a log outbuilding and a barn."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-07-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 309388
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The stone farmhouse"
+        },
+        {
+          "n": 3,
+          "name": "stone",
+          "alt": "The stone walls and garden"
+        },
+        {
+          "n": 33,
+          "name": "aerial",
+          "alt": "The house and outbuildings from above"
+        },
+        {
+          "n": 17,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 19,
+          "name": "hearth",
+          "alt": "The walk-in hearth"
+        },
+        {
+          "n": 20,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 32,
+          "name": "sitting-room",
+          "alt": "The keeping room"
+        },
+        {
+          "n": 35,
+          "name": "hall",
+          "alt": "The stone hall"
+        },
+        {
+          "n": 38,
+          "name": "bake-oven",
+          "alt": "The bake oven"
+        },
+        {
+          "n": 27,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        }
+      ]
+    }
+  ]
+}

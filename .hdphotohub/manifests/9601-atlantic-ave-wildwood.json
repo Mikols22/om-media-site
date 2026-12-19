@@ -1,0 +1,57 @@
+{
+  "slug": "9601-atlantic-ave-wildwood",
+  "b2Prefix": "Galleries/projects/9601-atlantic-ave-wildwood",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 280216
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "building"
+        },
+        {
+          "n": 4,
+          "name": "aerial"
+        },
+        {
+          "n": 9,
+          "name": "dusk"
+        },
+        {
+          "n": 15,
+          "name": "lobby"
+        },
+        {
+          "n": 24,
+          "name": "living-room"
+        },
+        {
+          "n": 28,
+          "name": "balcony"
+        },
+        {
+          "n": 30,
+          "name": "kitchen"
+        },
+        {
+          "n": 34,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 47,
+          "name": "rooftop-spa"
+        },
+        {
+          "n": 56,
+          "name": "pool"
+        }
+      ]
+    }
+  ]
+}

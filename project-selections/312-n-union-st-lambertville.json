@@ -1,0 +1,85 @@
+{
+  "slug": "312-n-union-st-lambertville",
+  "title": "312 N Union St, Lambertville",
+  "type": "Real Estate",
+  "address": "312 N Union St, Lambertville, NJ",
+  "locality": "Lambertville, NJ",
+  "client": {
+    "name": "Stefan Dahlmark",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A newer house in Lambertville built in the town's traditional style — a deep front porch, a white kitchen and a family room opening to the garden.",
+  "intro": [
+    "A house that fits right into Lambertville's streets: dormers, a big front porch over a planted garden, warm cherry floors, a white kitchen with a dark island and a bright family room."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-07-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 320224
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house and its porch"
+        },
+        {
+          "n": 4,
+          "name": "porch-steps",
+          "alt": "The porch steps and garden"
+        },
+        {
+          "n": 6,
+          "name": "porch",
+          "alt": "The front porch"
+        },
+        {
+          "n": 8,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 15,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 24,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 30,
+          "name": "bath",
+          "alt": "A bath"
+        },
+        {
+          "n": 19,
+          "name": "rear",
+          "alt": "The back of the house"
+        },
+        {
+          "n": 37,
+          "name": "side",
+          "alt": "The house from the side garden"
+        }
+      ]
+    }
+  ]
+}

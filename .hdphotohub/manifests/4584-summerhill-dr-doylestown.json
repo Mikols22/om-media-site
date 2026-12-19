@@ -1,0 +1,53 @@
+{
+  "slug": "4584-summerhill-dr-doylestown",
+  "b2Prefix": "Galleries/projects/4584-summerhill-dr-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 290226
+      },
+      "select": [
+        {
+          "n": 16,
+          "name": "front"
+        },
+        {
+          "n": 20,
+          "name": "living-room"
+        },
+        {
+          "n": 23,
+          "name": "dining"
+        },
+        {
+          "n": 26,
+          "name": "kitchen"
+        },
+        {
+          "n": 28,
+          "name": "sunroom"
+        },
+        {
+          "n": 31,
+          "name": "family-room"
+        },
+        {
+          "n": 4,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 9,
+          "name": "patio"
+        },
+        {
+          "n": 13,
+          "name": "yard"
+        }
+      ]
+    }
+  ]
+}

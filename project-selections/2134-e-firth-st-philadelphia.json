@@ -1,0 +1,85 @@
+{
+  "slug": "2134-e-firth-st-philadelphia",
+  "title": "2134 E Firth St, Philadelphia",
+  "type": "Real Estate",
+  "address": "2134 E Firth St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Doug Pearson",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A converted brick building in Kensington — a double-height living room, a steel stair, reclaimed-wood kitchen, a library level and a roof garden.",
+  "intro": [
+    "A one-off home made from an old brick building: a double-height living room with a gallery wall, a steel-and-timber stair, a kitchen in reclaimed wood and concrete, a lower-level library lined with books, and a planted roof garden."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 285015
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "street",
+          "alt": "The house on Firth Street"
+        },
+        {
+          "n": 3,
+          "name": "door",
+          "alt": "The front door"
+        },
+        {
+          "n": 7,
+          "name": "living-room",
+          "alt": "The double-height living room"
+        },
+        {
+          "n": 13,
+          "name": "stair",
+          "alt": "The steel stair"
+        },
+        {
+          "n": 17,
+          "name": "kitchen",
+          "alt": "The kitchen and reclaimed wood"
+        },
+        {
+          "n": 19,
+          "name": "kitchen-island",
+          "alt": "The kitchen island"
+        },
+        {
+          "n": 35,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 32,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 39,
+          "name": "roof-deck",
+          "alt": "The roof garden"
+        },
+        {
+          "n": 42,
+          "name": "library",
+          "alt": "The library"
+        }
+      ]
+    }
+  ]
+}

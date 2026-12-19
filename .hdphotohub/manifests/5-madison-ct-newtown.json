@@ -1,0 +1,57 @@
+{
+  "slug": "5-madison-ct-newtown",
+  "b2Prefix": "Galleries/projects/5-madison-ct-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 290238
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "aerial"
+        },
+        {
+          "n": 26,
+          "name": "foyer"
+        },
+        {
+          "n": 28,
+          "name": "dining"
+        },
+        {
+          "n": 33,
+          "name": "kitchen"
+        },
+        {
+          "n": 37,
+          "name": "breakfast"
+        },
+        {
+          "n": 39,
+          "name": "family-room"
+        },
+        {
+          "n": 48,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 24,
+          "name": "deck"
+        },
+        {
+          "n": 21,
+          "name": "fire-pit"
+        }
+      ]
+    }
+  ]
+}

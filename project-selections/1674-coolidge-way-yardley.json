@@ -1,0 +1,75 @@
+{
+  "slug": "1674-coolidge-way-yardley",
+  "title": "1674 coolidge way, yardley",
+  "type": "Real Estate",
+  "address": "1674 coolidge way, yardley, PA",
+  "locality": "yardley, PA",
+  "client": {
+    "name": "Mary Mazza",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A single-level home in a Yardley community — a white kitchen, a great room with a fireplace and a covered patio.",
+  "intro": [
+    "An easy, single-floor house: an open kitchen and great room with a fireplace, a dining room with a big cherry hutch, a primary suite with a tray ceiling, and a covered patio with seating walls."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 287739
+      },
+      "images": [
+        {
+          "n": 4,
+          "name": "front",
+          "alt": "The house and its gables"
+        },
+        {
+          "n": 1,
+          "name": "community",
+          "alt": "The community entrance"
+        },
+        {
+          "n": 6,
+          "name": "foyer",
+          "alt": "The foyer"
+        },
+        {
+          "n": 8,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 10,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 14,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 20,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 24,
+          "name": "patio",
+          "alt": "The covered patio"
+        }
+      ]
+    }
+  ]
+}

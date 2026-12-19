@@ -1,0 +1,49 @@
+{
+  "slug": "25-elfreths-ct-newtown",
+  "b2Prefix": "Galleries/projects/25-elfreths-ct-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 297737
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 2,
+          "name": "living-room"
+        },
+        {
+          "n": 5,
+          "name": "dining"
+        },
+        {
+          "n": 6,
+          "name": "kitchen"
+        },
+        {
+          "n": 9,
+          "name": "great-room"
+        },
+        {
+          "n": 14,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 18,
+          "name": "closet"
+        },
+        {
+          "n": 22,
+          "name": "patio"
+        }
+      ]
+    }
+  ]
+}

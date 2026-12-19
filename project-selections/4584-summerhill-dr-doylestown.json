@@ -1,0 +1,80 @@
+{
+  "slug": "4584-summerhill-dr-doylestown",
+  "title": "4584 Summerhill Dr, Doylestown",
+  "type": "Real Estate",
+  "address": "4584 Summerhill Dr, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Gina Spaziano",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A colonial in Doylestown with an open kitchen and garden room, a family room with a fireplace and a big yard backing onto open space.",
+  "intro": [
+    "A bright family house: a kitchen with a breakfast table under arched windows, a garden room, a family room with a fireplace, and a paver patio and yard that back onto a tree line."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 290226
+      },
+      "images": [
+        {
+          "n": 16,
+          "name": "front",
+          "alt": "The colonial on its street"
+        },
+        {
+          "n": 20,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 23,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 26,
+          "name": "kitchen",
+          "alt": "The kitchen and breakfast table"
+        },
+        {
+          "n": 28,
+          "name": "sunroom",
+          "alt": "The garden room"
+        },
+        {
+          "n": 31,
+          "name": "family-room",
+          "alt": "The family room and fireplace"
+        },
+        {
+          "n": 4,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 9,
+          "name": "patio",
+          "alt": "The patio"
+        },
+        {
+          "n": 13,
+          "name": "yard",
+          "alt": "The back yard"
+        }
+      ]
+    }
+  ]
+}

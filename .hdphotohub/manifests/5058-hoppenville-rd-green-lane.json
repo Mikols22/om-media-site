@@ -1,0 +1,53 @@
+{
+  "slug": "5058-hoppenville-rd-green-lane",
+  "b2Prefix": "Galleries/projects/5058-hoppenville-rd-green-lane",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-07-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 316108
+      },
+      "select": [
+        {
+          "n": 10,
+          "name": "barn"
+        },
+        {
+          "n": 1,
+          "name": "aerial"
+        },
+        {
+          "n": 5,
+          "name": "fields"
+        },
+        {
+          "n": 17,
+          "name": "valley"
+        },
+        {
+          "n": 11,
+          "name": "farmhouse"
+        },
+        {
+          "n": 42,
+          "name": "house"
+        },
+        {
+          "n": 24,
+          "name": "timber-frame"
+        },
+        {
+          "n": 35,
+          "name": "bank-barn"
+        },
+        {
+          "n": 39,
+          "name": "outbuildings"
+        }
+      ]
+    }
+  ]
+}

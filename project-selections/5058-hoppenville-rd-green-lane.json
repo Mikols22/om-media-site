@@ -1,0 +1,81 @@
+{
+  "slug": "5058-hoppenville-rd-green-lane",
+  "title": "5058 Hoppenville Rd, Green Lane",
+  "type": "Real Estate",
+  "address": "5058 Hoppenville Rd, Green Lane, PA",
+  "locality": "Green Lane, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A working farm in Green Lane — a farmhouse, a big red bank barn with its timber frame, and rolling fields photographed from the air.",
+  "intro": [
+    "A farm sold on its land: open fields stitched together by hedgerows, a white farmhouse, and a red bank barn whose hand-hewn timber frame is still sound inside."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-07-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 316108
+      },
+      "images": [
+        {
+          "n": 10,
+          "name": "barn",
+          "alt": "The red barn and fields"
+        },
+        {
+          "n": 1,
+          "name": "aerial",
+          "alt": "The farm from the air"
+        },
+        {
+          "n": 5,
+          "name": "fields",
+          "alt": "The fields and hedgerows"
+        },
+        {
+          "n": 17,
+          "name": "valley",
+          "alt": "The valley from the air"
+        },
+        {
+          "n": 11,
+          "name": "farmhouse",
+          "alt": "The farmhouse"
+        },
+        {
+          "n": 42,
+          "name": "house",
+          "alt": "The house across the lawn"
+        },
+        {
+          "n": 24,
+          "name": "timber-frame",
+          "alt": "The barn's timber frame"
+        },
+        {
+          "n": 35,
+          "name": "bank-barn",
+          "alt": "The bank barn"
+        },
+        {
+          "n": 39,
+          "name": "outbuildings",
+          "alt": "The outbuildings"
+        }
+      ]
+    }
+  ]
+}

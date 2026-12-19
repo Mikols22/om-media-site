@@ -1,0 +1,57 @@
+{
+  "slug": "450-garden-ln-bryn-mawr",
+  "b2Prefix": "Galleries/projects/450-garden-ln-bryn-mawr",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 294839
+      },
+      "select": [
+        {
+          "n": 43,
+          "name": "front"
+        },
+        {
+          "n": 3,
+          "name": "stair"
+        },
+        {
+          "n": 2,
+          "name": "living-room"
+        },
+        {
+          "n": 7,
+          "name": "study"
+        },
+        {
+          "n": 11,
+          "name": "dining"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 15,
+          "name": "family-room"
+        },
+        {
+          "n": 47,
+          "name": "pool"
+        },
+        {
+          "n": 53,
+          "name": "loggia"
+        },
+        {
+          "n": 55,
+          "name": "parterre"
+        }
+      ]
+    }
+  ]
+}

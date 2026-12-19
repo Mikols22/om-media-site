@@ -1,0 +1,57 @@
+{
+  "slug": "2551-trenton-ave-philadelphia",
+  "b2Prefix": "Galleries/projects/2551-trenton-ave-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-07-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 315254
+      },
+      "select": [
+        {
+          "n": 4,
+          "name": "building"
+        },
+        {
+          "n": 1,
+          "name": "aerial"
+        },
+        {
+          "n": 6,
+          "name": "open-plan"
+        },
+        {
+          "n": 7,
+          "name": "kitchen"
+        },
+        {
+          "n": 11,
+          "name": "living-room"
+        },
+        {
+          "n": 15,
+          "name": "balcony"
+        },
+        {
+          "n": 19,
+          "name": "loft"
+        },
+        {
+          "n": 26,
+          "name": "stair"
+        },
+        {
+          "n": 29,
+          "name": "living-stair"
+        },
+        {
+          "n": 33,
+          "name": "street"
+        }
+      ]
+    }
+  ]
+}

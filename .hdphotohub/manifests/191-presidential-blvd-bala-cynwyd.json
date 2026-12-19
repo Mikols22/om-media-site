@@ -1,0 +1,57 @@
+{
+  "slug": "191-presidential-blvd-bala-cynwyd",
+  "b2Prefix": "Galleries/projects/191-presidential-blvd-bala-cynwyd",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-07-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 307135
+      },
+      "select": [
+        {
+          "n": 45,
+          "name": "building"
+        },
+        {
+          "n": 43,
+          "name": "pool"
+        },
+        {
+          "n": 44,
+          "name": "lobby"
+        },
+        {
+          "n": 19,
+          "name": "living-room"
+        },
+        {
+          "n": 21,
+          "name": "living-dining"
+        },
+        {
+          "n": 25,
+          "name": "bar"
+        },
+        {
+          "n": 34,
+          "name": "kitchen"
+        },
+        {
+          "n": 13,
+          "name": "balcony"
+        },
+        {
+          "n": 29,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 41,
+          "name": "fitness"
+        }
+      ]
+    }
+  ]
+}

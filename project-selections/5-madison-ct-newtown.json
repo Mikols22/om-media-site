@@ -1,0 +1,86 @@
+{
+  "slug": "5-madison-ct-newtown",
+  "title": "5 Madison Ct, Newtown",
+  "type": "Real Estate",
+  "address": "5 Madison Ct, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Gina Spaziano",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A brick-front colonial in Newtown with a two-storey foyer, a big kitchen and family room, and a deck and fire pit over a deep fenced yard.",
+  "intro": [
+    "A family house in a newer neighbourhood: a two-storey foyer, a long kitchen with a granite island open to the breakfast room and family room, and outdoors a wide deck, a fire pit and a fenced yard."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 290238
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The brick-front colonial"
+        },
+        {
+          "n": 5,
+          "name": "aerial",
+          "alt": "The house, deck and yard from the air"
+        },
+        {
+          "n": 26,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 28,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 33,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 37,
+          "name": "breakfast",
+          "alt": "The breakfast area"
+        },
+        {
+          "n": 39,
+          "name": "family-room",
+          "alt": "The family room and fireplace"
+        },
+        {
+          "n": 48,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 24,
+          "name": "deck",
+          "alt": "The deck"
+        },
+        {
+          "n": 21,
+          "name": "fire-pit",
+          "alt": "The fire pit"
+        }
+      ]
+    }
+  ]
+}

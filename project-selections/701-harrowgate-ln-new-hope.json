@@ -1,0 +1,75 @@
+{
+  "slug": "701-harrowgate-ln-new-hope",
+  "title": "701 Harrowgate Ln, New Hope",
+  "type": "Real Estate",
+  "address": "701 Harrowgate Ln, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Stefan Dahlmark",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A townhouse in New Hope with a white kitchen, a family room with a corner fireplace and a private paver patio.",
+  "intro": [
+    "A bright end-unit townhouse: warm wood floors, a white kitchen with dark counters opening to a family room and fireplace, bedrooms with window seats, and a fenced patio garden."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 290609
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The townhouse and its lawn"
+        },
+        {
+          "n": 3,
+          "name": "door",
+          "alt": "The front door"
+        },
+        {
+          "n": 5,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 8,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 11,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 13,
+          "name": "family-room",
+          "alt": "The family room and fireplace"
+        },
+        {
+          "n": 26,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 17,
+          "name": "patio",
+          "alt": "The patio"
+        }
+      ]
+    }
+  ]
+}

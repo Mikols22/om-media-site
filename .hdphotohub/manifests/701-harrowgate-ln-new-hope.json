@@ -1,0 +1,49 @@
+{
+  "slug": "701-harrowgate-ln-new-hope",
+  "b2Prefix": "Galleries/projects/701-harrowgate-ln-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 290609
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 3,
+          "name": "door"
+        },
+        {
+          "n": 5,
+          "name": "living-room"
+        },
+        {
+          "n": 8,
+          "name": "dining"
+        },
+        {
+          "n": 11,
+          "name": "kitchen"
+        },
+        {
+          "n": 13,
+          "name": "family-room"
+        },
+        {
+          "n": 26,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 17,
+          "name": "patio"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "450-garden-ln-bryn-mawr",
+  "title": "450 Garden Ln, Bryn Mawr",
+  "type": "Real Estate",
+  "address": "450 Garden Ln, Bryn Mawr, PA",
+  "locality": "Bryn Mawr, PA",
+  "client": {
+    "name": "Franz Rabauer",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A classic colonial in Bryn Mawr on landscaped grounds — a curving stair, a skylit family room, a pool garden, a loggia and a formal parterre.",
+  "intro": [
+    "A gracious yellow colonial set among old trees and serious gardens: box parterres with a fountain, a brick-floored loggia, a pool in a stone garden. Inside, a sweeping stair, a study with a fireplace and a kitchen opening to a skylit family room."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 294839
+      },
+      "images": [
+        {
+          "n": 43,
+          "name": "front",
+          "alt": "The house across its gardens"
+        },
+        {
+          "n": 3,
+          "name": "stair",
+          "alt": "The curving stair"
+        },
+        {
+          "n": 2,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 7,
+          "name": "study",
+          "alt": "The study and fireplace"
+        },
+        {
+          "n": 11,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 15,
+          "name": "family-room",
+          "alt": "The family room under skylights"
+        },
+        {
+          "n": 47,
+          "name": "pool",
+          "alt": "The pool garden"
+        },
+        {
+          "n": 53,
+          "name": "loggia",
+          "alt": "The loggia"
+        },
+        {
+          "n": 55,
+          "name": "parterre",
+          "alt": "The parterre garden"
+        }
+      ]
+    }
+  ]
+}

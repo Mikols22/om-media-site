@@ -1,0 +1,57 @@
+{
+  "slug": "3135-geryville-pike-pennsburg",
+  "b2Prefix": "Galleries/projects/3135-geryville-pike-pennsburg",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-07-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 309388
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 3,
+          "name": "stone"
+        },
+        {
+          "n": 33,
+          "name": "aerial"
+        },
+        {
+          "n": 17,
+          "name": "kitchen"
+        },
+        {
+          "n": 19,
+          "name": "hearth"
+        },
+        {
+          "n": 20,
+          "name": "dining"
+        },
+        {
+          "n": 32,
+          "name": "sitting-room"
+        },
+        {
+          "n": 35,
+          "name": "hall"
+        },
+        {
+          "n": 38,
+          "name": "bake-oven"
+        },
+        {
+          "n": 27,
+          "name": "bedroom"
+        }
+      ]
+    }
+  ]
+}

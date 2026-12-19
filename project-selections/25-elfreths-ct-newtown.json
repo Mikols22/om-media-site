@@ -1,0 +1,75 @@
+{
+  "slug": "25-elfreths-ct-newtown",
+  "title": "25 Elfreths Ct, Newtown",
+  "type": "Real Estate",
+  "address": "25 Elfreths Ct, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A brick townhouse in Newtown with a two-storey family room, a kitchen with a big island, a dressing room and a patio on open lawn.",
+  "intro": [
+    "A carriage-style brick townhouse with formal rooms in deep plum, an open kitchen with a long island, a two-storey family room full of light, and a patio looking over the common lawn."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 297737
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The brick townhouse"
+        },
+        {
+          "n": 2,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 5,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 6,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 9,
+          "name": "great-room",
+          "alt": "The two-storey family room"
+        },
+        {
+          "n": 14,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 18,
+          "name": "closet",
+          "alt": "The dressing room"
+        },
+        {
+          "n": 22,
+          "name": "patio",
+          "alt": "The patio"
+        }
+      ]
+    }
+  ]
+}

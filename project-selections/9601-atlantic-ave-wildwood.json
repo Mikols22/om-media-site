@@ -1,0 +1,86 @@
+{
+  "slug": "9601-atlantic-ave-wildwood",
+  "title": "9601 Atlantic Ave, Wildwood",
+  "type": "Real Estate",
+  "address": "9601 Atlantic Ave, Wildwood, NJ",
+  "locality": "Wildwood, NJ",
+  "client": {
+    "name": "Juliana Martell",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "An oceanfront condominium in Wildwood Crest — balconies over the beach, a pool deck with an infinity edge, a rooftop spa and a grand lobby.",
+  "intro": [
+    "A residence in one of the Wildwoods' newest beachfront towers, shot from the drone and the balcony: ocean views from the living room and bedrooms, and a building with an infinity-edge pool, a rooftop spa, a fitness centre and a chandeliered lobby."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 280216
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "building",
+          "alt": "The tower and its pool"
+        },
+        {
+          "n": 4,
+          "name": "aerial",
+          "alt": "The building on the beach from the air"
+        },
+        {
+          "n": 9,
+          "name": "dusk",
+          "alt": "The building at dusk"
+        },
+        {
+          "n": 15,
+          "name": "lobby",
+          "alt": "The lobby"
+        },
+        {
+          "n": 24,
+          "name": "living-room",
+          "alt": "The living room and ocean view"
+        },
+        {
+          "n": 28,
+          "name": "balcony",
+          "alt": "The balcony over the beach"
+        },
+        {
+          "n": 30,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 34,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 47,
+          "name": "rooftop-spa",
+          "alt": "The rooftop spa"
+        },
+        {
+          "n": 56,
+          "name": "pool",
+          "alt": "The pool and the ocean"
+        }
+      ]
+    }
+  ]
+}

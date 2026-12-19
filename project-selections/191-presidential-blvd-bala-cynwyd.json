@@ -1,0 +1,85 @@
+{
+  "slug": "191-presidential-blvd-bala-cynwyd",
+  "title": "191 Presidential Blvd, Bala Cynwyd",
+  "type": "Real Estate",
+  "address": "191 Presidential Blvd, Bala Cynwyd, PA",
+  "locality": "Bala Cynwyd, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A condominium on City Avenue in Bala Cynwyd — a long living room with a bar, a galley kitchen, a balcony in the treetops, and a building with a pool and tennis.",
+  "intro": [
+    "A large apartment in a full-service building: an open living and dining room with a built-in bar, an orange-lit galley kitchen, a wide balcony looking into the trees, and the building's pool, courts, lobby and gym."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-07-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 307135
+      },
+      "images": [
+        {
+          "n": 45,
+          "name": "building",
+          "alt": "The building and its tennis court"
+        },
+        {
+          "n": 43,
+          "name": "pool",
+          "alt": "The pool"
+        },
+        {
+          "n": 44,
+          "name": "lobby",
+          "alt": "The lobby"
+        },
+        {
+          "n": 19,
+          "name": "living-room",
+          "alt": "The living room and bar"
+        },
+        {
+          "n": 21,
+          "name": "living-dining",
+          "alt": "The living and dining room"
+        },
+        {
+          "n": 25,
+          "name": "bar",
+          "alt": "The bar"
+        },
+        {
+          "n": 34,
+          "name": "kitchen",
+          "alt": "The galley kitchen"
+        },
+        {
+          "n": 13,
+          "name": "balcony",
+          "alt": "The balcony over the trees"
+        },
+        {
+          "n": 29,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 41,
+          "name": "fitness",
+          "alt": "The fitness centre"
+        }
+      ]
+    }
+  ]
+}

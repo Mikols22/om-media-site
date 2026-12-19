@@ -1,0 +1,57 @@
+{
+  "slug": "312-n-union-st-lambertville",
+  "b2Prefix": "Galleries/projects/312-n-union-st-lambertville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-07-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 320224
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "porch-steps"
+        },
+        {
+          "n": 6,
+          "name": "porch"
+        },
+        {
+          "n": 8,
+          "name": "living-room"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 15,
+          "name": "family-room"
+        },
+        {
+          "n": 24,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 30,
+          "name": "bath"
+        },
+        {
+          "n": 19,
+          "name": "rear"
+        },
+        {
+          "n": 37,
+          "name": "side"
+        }
+      ]
+    }
+  ]
+}
