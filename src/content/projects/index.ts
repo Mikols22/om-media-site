@@ -42,6 +42,7 @@ import { project as p203WecksPondRdNewHope } from "@/content/projects/203-wecks-
 import { project as p212RumfordCtNewtown } from "@/content/projects/212-rumford-ct-newtown";
 import { project as p2125CountyLineRdVillanova } from "@/content/projects/2125-county-line-rd-villanova";
 import { project as p2203AtlanticAveLongport } from "@/content/projects/2203-atlantic-ave-longport";
+import { project as p228ChurchRdElkinsPark } from "@/content/projects/228-church-rd-elkins-park";
 import { project as p229UnionStDoylestown } from "@/content/projects/229-union-st-doylestown";
 import { project as p250RiverRdNewHope } from "@/content/projects/250-river-rd-new-hope";
 import { project as p261S22ndStPhiladelphia } from "@/content/projects/261-s-22nd-st-philadelphia";
@@ -62,11 +63,13 @@ import { project as p42HarbourtonWoodsvilleRdPennington } from "@/content/projec
 import { project as p43ElmStQuakertown } from "@/content/projects/43-elm-st-quakertown";
 import { project as p43VanSantRdNewHope } from "@/content/projects/43-van-sant-rd-new-hope";
 import { project as p435BellaCircleDoylestown } from "@/content/projects/435-bella-circle-doylestown";
+import { project as p452WChestnutHillAvePhiladelphia } from "@/content/projects/452-w-chestnut-hill-ave-philadelphia";
 import { project as p465EStateStDoylestown } from "@/content/projects/465-e-state-st-doylestown";
 import { project as p480WhiteOakRdBlueBell } from "@/content/projects/480-white-oak-rd-blue-bell";
 import { project as p5PembertonLnDoylestown } from "@/content/projects/5-pemberton-ln-doylestown";
 import { project as p501GlenArborDrPennWynne } from "@/content/projects/501-glen-arbor-dr-penn-wynne";
 import { project as p51ClemensRdDoylestown } from "@/content/projects/51-clemens-rd-doylestown";
+import { project as p51LawrencevillePenningtonRdPennington } from "@/content/projects/51-lawrenceville-pennington-rd-pennington";
 import { project as p5220LoveringDrDoylestown } from "@/content/projects/5220-lovering-dr-doylestown";
 import { project as p562BrownsvilleRdSinkingSpring } from "@/content/projects/562-brownsville-rd-sinking-spring";
 import { project as p5828StoneyHillRdNewHope } from "@/content/projects/5828-stoney-hill-rd-new-hope";
@@ -94,6 +97,7 @@ import { project as apartmentRittenhouseSquare } from "@/content/projects/apartm
 import { project as baciRistoranteDoylestown } from "@/content/projects/baci-ristorante-doylestown";
 import { project as basementBuildWarrington } from "@/content/projects/basement-build-warrington";
 import { project as basementCinemaBuildWarminster } from "@/content/projects/basement-cinema-build-warminster";
+import { project as basementFinishNorthWales } from "@/content/projects/basement-finish-north-wales";
 import { project as bathAndKitchenAllentown } from "@/content/projects/bath-and-kitchen-allentown";
 import { project as beachHouseOceanCity } from "@/content/projects/beach-house-ocean-city";
 import { project as beachHouseStrathmereMclaughlin } from "@/content/projects/beach-house-strathmere-mclaughlin";
@@ -102,6 +106,7 @@ import { project as brandShootNewtownFrostLn } from "@/content/projects/brand-sh
 import { project as cabinetryNewHopeGlenEagles } from "@/content/projects/cabinetry-new-hope-glen-eagles";
 import { project as capeHouseWestHarwich } from "@/content/projects/cape-house-west-harwich";
 import { project as cedarAndMahoganyNewHope } from "@/content/projects/cedar-and-mahogany-new-hope";
+import { project as clientEveningLincolnFinancialField } from "@/content/projects/client-evening-lincoln-financial-field";
 import { project as communityBrandShootDoylestown } from "@/content/projects/community-brand-shoot-doylestown";
 import { project as corporateHeadshotsCranford } from "@/content/projects/corporate-headshots-cranford";
 import { project as courtyardPoolHouseAvalon } from "@/content/projects/courtyard-pool-house-avalon";
@@ -109,16 +114,19 @@ import { project as darkKitchenNewHopeRiverRd } from "@/content/projects/dark-ki
 import { project as doylestownCountryClub } from "@/content/projects/doylestown-country-club";
 import { project as duneHouseAvalon } from "@/content/projects/dune-house-avalon";
 import { project as fairmountCountryClub } from "@/content/projects/fairmount-country-club";
+import { project as fallFestivalWarwickFarmBrewing } from "@/content/projects/fall-festival-warwick-farm-brewing";
 import { project as flourtownKitchenTotalPro } from "@/content/projects/flourtown-kitchen-total-pro";
 import { project as gemmiDeckAndPorchYardley } from "@/content/projects/gemmi-deck-and-porch-yardley";
 import { project as holidayShowroomSusanTaylor } from "@/content/projects/holiday-showroom-susan-taylor";
 import { project as homeCinemaAvMedford } from "@/content/projects/home-cinema-av-medford";
 import { project as houseDoylestownThisal } from "@/content/projects/house-doylestown-thisal";
+import { project as houseInFrameYardley } from "@/content/projects/house-in-frame-yardley";
 import { project as kitchenAndBathsDoylestownRidings } from "@/content/projects/kitchen-and-baths-doylestown-ridings";
 import { project as kitchenNewtownPrivet } from "@/content/projects/kitchen-newtown-privet";
 import { project as kitchenRenovationWarrington } from "@/content/projects/kitchen-renovation-warrington";
 import { project as lightingTrainingDayConshohocken } from "@/content/projects/lighting-training-day-conshohocken";
 import { project as lookawayGolfClub } from "@/content/projects/lookaway-golf-club";
+import { project as mansfieldMeadowsClubhouse } from "@/content/projects/mansfield-meadows-clubhouse";
 import { project as millLoftWilmington } from "@/content/projects/mill-loft-wilmington";
 import { project as millworkPrinceton } from "@/content/projects/millwork-princeton";
 import { project as modernAgrarianHouseAmbler } from "@/content/projects/modern-agrarian-house-ambler";
@@ -211,6 +219,7 @@ export const projects: Project[] = [
   p212RumfordCtNewtown,
   p2125CountyLineRdVillanova,
   p2203AtlanticAveLongport,
+  p228ChurchRdElkinsPark,
   p229UnionStDoylestown,
   p250RiverRdNewHope,
   p261S22ndStPhiladelphia,
@@ -231,11 +240,13 @@ export const projects: Project[] = [
   p43ElmStQuakertown,
   p43VanSantRdNewHope,
   p435BellaCircleDoylestown,
+  p452WChestnutHillAvePhiladelphia,
   p465EStateStDoylestown,
   p480WhiteOakRdBlueBell,
   p5PembertonLnDoylestown,
   p501GlenArborDrPennWynne,
   p51ClemensRdDoylestown,
+  p51LawrencevillePenningtonRdPennington,
   p5220LoveringDrDoylestown,
   p562BrownsvilleRdSinkingSpring,
   p5828StoneyHillRdNewHope,
@@ -263,6 +274,7 @@ export const projects: Project[] = [
   baciRistoranteDoylestown,
   basementBuildWarrington,
   basementCinemaBuildWarminster,
+  basementFinishNorthWales,
   bathAndKitchenAllentown,
   beachHouseOceanCity,
   beachHouseStrathmereMclaughlin,
@@ -271,6 +283,7 @@ export const projects: Project[] = [
   cabinetryNewHopeGlenEagles,
   capeHouseWestHarwich,
   cedarAndMahoganyNewHope,
+  clientEveningLincolnFinancialField,
   communityBrandShootDoylestown,
   corporateHeadshotsCranford,
   courtyardPoolHouseAvalon,
@@ -278,16 +291,19 @@ export const projects: Project[] = [
   doylestownCountryClub,
   duneHouseAvalon,
   fairmountCountryClub,
+  fallFestivalWarwickFarmBrewing,
   flourtownKitchenTotalPro,
   gemmiDeckAndPorchYardley,
   holidayShowroomSusanTaylor,
   homeCinemaAvMedford,
   houseDoylestownThisal,
+  houseInFrameYardley,
   kitchenAndBathsDoylestownRidings,
   kitchenNewtownPrivet,
   kitchenRenovationWarrington,
   lightingTrainingDayConshohocken,
   lookawayGolfClub,
+  mansfieldMeadowsClubhouse,
   millLoftWilmington,
   millworkPrinceton,
   modernAgrarianHouseAmbler,

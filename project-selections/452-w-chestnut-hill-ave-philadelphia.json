@@ -1,0 +1,97 @@
+{
+  "slug": "452-w-chestnut-hill-ave-philadelphia",
+  "title": "452 W Chestnut Hill Ave, Philadelphia",
+  "type": "Real Estate",
+  "address": "452 W Chestnut Hill Ave, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Rob Lamb and Associates",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Twilight photography",
+    "Interior photography"
+  ],
+  "description": "A stone house in Chestnut Hill shot at dusk — a glass conservatory, a sunken pool and a curving stair under old timber beams.",
+  "intro": [
+    "Chestnut Hill stone at twilight is about as good as house photography gets, so the exteriors are taken in that window with the lamps on inside: the front with its dormers, the courtyard and garage, and the back where a terrace opens out of the house under a glass-roofed conservatory.",
+    "Inside, the rooms are bright and mostly empty, so the frames lean on what the house was built with — the curved stair seen straight up the well, the beams in the hall, the fireplaces, and a panelled lower level with its own bar."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2568736
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "front-twilight",
+          "alt": "The stone front at twilight, every window lit"
+        },
+        {
+          "n": 1,
+          "name": "courtyard",
+          "alt": "The courtyard and garage at dusk"
+        },
+        {
+          "n": 5,
+          "name": "terrace",
+          "alt": "A dining terrace at dusk beside the open door"
+        },
+        {
+          "n": 3,
+          "name": "conservatory",
+          "alt": "The glass conservatory against the stone"
+        },
+        {
+          "n": 10,
+          "name": "pool",
+          "alt": "The pool and pool house in the garden"
+        },
+        {
+          "n": 19,
+          "name": "gable",
+          "alt": "The stone gable and chimney"
+        },
+        {
+          "n": 24,
+          "name": "living-room",
+          "alt": "Living room with a fireplace and French doors"
+        },
+        {
+          "n": 49,
+          "name": "family-room",
+          "alt": "A family room around the fireplace"
+        },
+        {
+          "n": 54,
+          "name": "hall",
+          "alt": "The hall under timber beams beside the stair"
+        },
+        {
+          "n": 31,
+          "name": "stair-well",
+          "alt": "Looking up the curving stair"
+        },
+        {
+          "n": 44,
+          "name": "kitchen",
+          "alt": "The kitchen and breakfast bar"
+        },
+        {
+          "n": 77,
+          "name": "lower-level",
+          "alt": "The panelled lower level and its bar"
+        }
+      ]
+    }
+  ]
+}

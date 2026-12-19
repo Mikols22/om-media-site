@@ -1,0 +1,57 @@
+{
+  "slug": "fall-festival-warwick-farm-brewing",
+  "b2Prefix": "Galleries/projects/fall-festival-warwick-farm-brewing",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2554276
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "main-stage"
+        },
+        {
+          "n": 7,
+          "name": "band"
+        },
+        {
+          "n": 9,
+          "name": "guitarist"
+        },
+        {
+          "n": 13,
+          "name": "horn-section"
+        },
+        {
+          "n": 3,
+          "name": "crowd"
+        },
+        {
+          "n": 21,
+          "name": "lawn"
+        },
+        {
+          "n": 28,
+          "name": "brewery-tent"
+        },
+        {
+          "n": 43,
+          "name": "taproom"
+        },
+        {
+          "n": 47,
+          "name": "taproom-crowd"
+        },
+        {
+          "n": 102,
+          "name": "night-stage"
+        }
+      ]
+    }
+  ]
+}

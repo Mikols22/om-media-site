@@ -1,0 +1,91 @@
+{
+  "slug": "mansfield-meadows-clubhouse",
+  "title": "Mansfield Meadows Clubhouse — Port Murray",
+  "type": "Commercial",
+  "locality": "Port Murray, NJ",
+  "client": {
+    "name": "Christine Leigh",
+    "role": "Developer"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Aerial photography",
+    "Amenity photography"
+  ],
+  "description": "The clubhouse at a new community in Port Murray, photographed from the air and inside for the developer's marketing.",
+  "intro": [
+    "New-community marketing leans on the clubhouse long before the streets around it are finished, so the set makes the building and its setting the story: a cupola-topped clubhouse with a pool deck, a valley of farmland behind it, and the homes going up around the edge.",
+    "The aerials are flown low enough to keep the building as the subject and high enough to show the hills. Inside, the lounges, the games room and the café are shot bright and level — the rooms are new and empty, so the light and the view through the big windows have to do the furnishing."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-06-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 639138
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "clubhouse-aerial",
+          "alt": "The clubhouse and pool from the air, farmland behind"
+        },
+        {
+          "n": 2,
+          "name": "pool-aerial",
+          "alt": "The back of the clubhouse over the pool"
+        },
+        {
+          "n": 5,
+          "name": "overhead",
+          "alt": "The clubhouse and pool from directly above"
+        },
+        {
+          "n": 56,
+          "name": "pool-deck",
+          "alt": "The pool deck and the clubhouse"
+        },
+        {
+          "n": 50,
+          "name": "cupola",
+          "alt": "The clubhouse cupola and stone chimney"
+        },
+        {
+          "n": 13,
+          "name": "lobby",
+          "alt": "The entrance lobby around a round table"
+        },
+        {
+          "n": 20,
+          "name": "lounge",
+          "alt": "Lounge with a fireplace between two sofas"
+        },
+        {
+          "n": 22,
+          "name": "lounge-view",
+          "alt": "A lounge with windows over the valley"
+        },
+        {
+          "n": 30,
+          "name": "games-room",
+          "alt": "Games room with a pool table and card tables"
+        },
+        {
+          "n": 36,
+          "name": "cafe",
+          "alt": "Café seating and a kitchen counter"
+        },
+        {
+          "n": 64,
+          "name": "entrance-sign",
+          "alt": "The community sign on a white rail fence"
+        }
+      ]
+    }
+  ]
+}

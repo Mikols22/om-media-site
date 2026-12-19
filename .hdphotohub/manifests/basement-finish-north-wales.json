@@ -1,0 +1,57 @@
+{
+  "slug": "basement-finish-north-wales",
+  "b2Prefix": "Galleries/projects/basement-finish-north-wales",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-11-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2666259
+      },
+      "select": [
+        {
+          "n": 3,
+          "name": "shower-board"
+        },
+        {
+          "n": 4,
+          "name": "in-progress"
+        },
+        {
+          "n": 21,
+          "name": "cutting"
+        },
+        {
+          "n": 26,
+          "name": "stair-treads"
+        },
+        {
+          "n": 29,
+          "name": "trim"
+        },
+        {
+          "n": 14,
+          "name": "new-stair"
+        },
+        {
+          "n": 12,
+          "name": "stair-from-side"
+        },
+        {
+          "n": 38,
+          "name": "lit-stair"
+        },
+        {
+          "n": 34,
+          "name": "family-room"
+        },
+        {
+          "n": 39,
+          "name": "spare-room"
+        }
+      ]
+    }
+  ]
+}

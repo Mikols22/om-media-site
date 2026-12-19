@@ -1,0 +1,86 @@
+{
+  "slug": "house-in-frame-yardley",
+  "title": "A House in Frame — Yardley",
+  "type": "Commercial",
+  "locality": "Yardley, PA",
+  "client": {
+    "name": "Travis Hutchison",
+    "role": "Builder",
+    "company": "Zaveta Custom Homes"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Construction progress photography",
+    "Architectural photography"
+  ],
+  "description": "A Zaveta Custom Homes build in Yardley photographed in January, framed and sheathed with the trades inside.",
+  "intro": [
+    "Builders are hired on how they build, and the finished house hides almost all of it. This set was taken mid-build, in snow, with the frame up and the windows in: the floor system, the stair carriage, the attic trusses and the ductwork going in, while the house can still be read as a structure.",
+    "It is shot the way a finished house would be — level, wide and lit — because a framing photo that looks like a snapshot reads as a job site, and one that looks deliberate reads as a builder who is proud of what is behind the drywall."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-01-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2735723
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "exterior",
+          "alt": "The sheathed house in the snow, windows in"
+        },
+        {
+          "n": 67,
+          "name": "exterior-side",
+          "alt": "The side of the house and its run of glass doors"
+        },
+        {
+          "n": 70,
+          "name": "site",
+          "alt": "The house from the drive, a skid steer in the snow"
+        },
+        {
+          "n": 3,
+          "name": "great-room",
+          "alt": "The great room in frame, glass doors along one wall"
+        },
+        {
+          "n": 44,
+          "name": "room-in-frame",
+          "alt": "A framed room looking out through tall windows"
+        },
+        {
+          "n": 38,
+          "name": "open-frame",
+          "alt": "The ground floor in frame beside the stair"
+        },
+        {
+          "n": 56,
+          "name": "stair",
+          "alt": "Looking up the framed stair"
+        },
+        {
+          "n": 62,
+          "name": "attic",
+          "alt": "The attic under its trusses"
+        },
+        {
+          "n": 14,
+          "name": "ductwork",
+          "alt": "Ductwork going in under the rafters"
+        },
+        {
+          "n": 34,
+          "name": "crew",
+          "alt": "The HVAC crew at work in the attic"
+        }
+      ]
+    }
+  ]
+}

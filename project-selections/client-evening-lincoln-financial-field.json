@@ -1,0 +1,91 @@
+{
+  "slug": "client-evening-lincoln-financial-field",
+  "title": "A Client Evening at Lincoln Financial Field",
+  "type": "Commercial",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Gormley Furlong Wealth Advisory Group",
+    "role": "Client"
+  },
+  "industries": [
+    "events"
+  ],
+  "services": [
+    "Event photography",
+    "Portraits",
+    "Food photography"
+  ],
+  "description": "A client evening for Gormley Furlong Wealth Advisory Group of Janney, held in the Tunnel Club at Lincoln Financial Field.",
+  "intro": [
+    "Corporate events are photographed for the people who were not there. The firm wants to show prospective clients what an evening with them is like, so the set has to carry the room — the dinner, the speakers, the guests listening — and not just the handshakes.",
+    "The venue does a lot of the work. The team portrait was taken on the field at dusk before the doors opened, with the stadium lit and the sky still coloured, and the trophies and the ring gave guests something to stand beside all evening. Inside, the Tunnel Club is dark and lit from the screens, so the presentation frames are exposed for the speaker and the slide together."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2605810
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "team-on-field",
+          "alt": "The advisory team on the field at dusk"
+        },
+        {
+          "n": 1,
+          "name": "stadium-dusk",
+          "alt": "The stadium at dusk before the event"
+        },
+        {
+          "n": 7,
+          "name": "tunnel-club",
+          "alt": "Hosts at the entrance to the Tunnel Club"
+        },
+        {
+          "n": 16,
+          "name": "dinner",
+          "alt": "Guests at dinner in the Tunnel Club"
+        },
+        {
+          "n": 19,
+          "name": "plated-dinner",
+          "alt": "Plated salmon on the pass"
+        },
+        {
+          "n": 38,
+          "name": "coffee-station",
+          "alt": "The coffee and dessert station"
+        },
+        {
+          "n": 33,
+          "name": "speaker",
+          "alt": "A speaker at the podium"
+        },
+        {
+          "n": 47,
+          "name": "presentation",
+          "alt": "Guests watching the presentation"
+        },
+        {
+          "n": 60,
+          "name": "trophies",
+          "alt": "The trophies on display"
+        },
+        {
+          "n": 56,
+          "name": "championship-ring",
+          "alt": "A guest showing the championship ring"
+        },
+        {
+          "n": 80,
+          "name": "team-with-trophies",
+          "alt": "The team with the trophies"
+        }
+      ]
+    }
+  ]
+}

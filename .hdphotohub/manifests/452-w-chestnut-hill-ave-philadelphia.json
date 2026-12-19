@@ -1,0 +1,65 @@
+{
+  "slug": "452-w-chestnut-hill-ave-philadelphia",
+  "b2Prefix": "Galleries/projects/452-w-chestnut-hill-ave-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2568736
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "front-twilight"
+        },
+        {
+          "n": 1,
+          "name": "courtyard"
+        },
+        {
+          "n": 5,
+          "name": "terrace"
+        },
+        {
+          "n": 3,
+          "name": "conservatory"
+        },
+        {
+          "n": 10,
+          "name": "pool"
+        },
+        {
+          "n": 19,
+          "name": "gable"
+        },
+        {
+          "n": 24,
+          "name": "living-room"
+        },
+        {
+          "n": 49,
+          "name": "family-room"
+        },
+        {
+          "n": 54,
+          "name": "hall"
+        },
+        {
+          "n": 31,
+          "name": "stair-well"
+        },
+        {
+          "n": 44,
+          "name": "kitchen"
+        },
+        {
+          "n": 77,
+          "name": "lower-level"
+        }
+      ]
+    }
+  ]
+}

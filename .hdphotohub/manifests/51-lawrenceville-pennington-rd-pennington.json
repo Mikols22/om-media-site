@@ -1,0 +1,61 @@
+{
+  "slug": "51-lawrenceville-pennington-rd-pennington",
+  "b2Prefix": "Galleries/projects/51-lawrenceville-pennington-rd-pennington",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-03-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2009629
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "front-door"
+        },
+        {
+          "n": 6,
+          "name": "living-room"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 14,
+          "name": "dining"
+        },
+        {
+          "n": 16,
+          "name": "dining-to-deck"
+        },
+        {
+          "n": 28,
+          "name": "bedroom"
+        },
+        {
+          "n": 44,
+          "name": "guest-bedroom"
+        },
+        {
+          "n": 24,
+          "name": "bath"
+        },
+        {
+          "n": 22,
+          "name": "deck"
+        },
+        {
+          "n": 53,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

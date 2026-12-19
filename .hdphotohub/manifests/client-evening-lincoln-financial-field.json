@@ -1,0 +1,61 @@
+{
+  "slug": "client-evening-lincoln-financial-field",
+  "b2Prefix": "Galleries/projects/client-evening-lincoln-financial-field",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2605810
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "team-on-field"
+        },
+        {
+          "n": 1,
+          "name": "stadium-dusk"
+        },
+        {
+          "n": 7,
+          "name": "tunnel-club"
+        },
+        {
+          "n": 16,
+          "name": "dinner"
+        },
+        {
+          "n": 19,
+          "name": "plated-dinner"
+        },
+        {
+          "n": 38,
+          "name": "coffee-station"
+        },
+        {
+          "n": 33,
+          "name": "speaker"
+        },
+        {
+          "n": 47,
+          "name": "presentation"
+        },
+        {
+          "n": 60,
+          "name": "trophies"
+        },
+        {
+          "n": 56,
+          "name": "championship-ring"
+        },
+        {
+          "n": 80,
+          "name": "team-with-trophies"
+        }
+      ]
+    }
+  ]
+}

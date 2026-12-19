@@ -1,0 +1,61 @@
+{
+  "slug": "228-church-rd-elkins-park",
+  "b2Prefix": "Galleries/projects/228-church-rd-elkins-park",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2183259
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 11,
+          "name": "entrance"
+        },
+        {
+          "n": 12,
+          "name": "foyer"
+        },
+        {
+          "n": 14,
+          "name": "living-room"
+        },
+        {
+          "n": 16,
+          "name": "kitchen"
+        },
+        {
+          "n": 18,
+          "name": "dining"
+        },
+        {
+          "n": 27,
+          "name": "bedroom"
+        },
+        {
+          "n": 38,
+          "name": "gallery"
+        },
+        {
+          "n": 44,
+          "name": "studio"
+        },
+        {
+          "n": 47,
+          "name": "patio"
+        },
+        {
+          "n": 7,
+          "name": "skyline"
+        }
+      ]
+    }
+  ]
+}

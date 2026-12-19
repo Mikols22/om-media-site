@@ -1,0 +1,91 @@
+{
+  "slug": "51-lawrenceville-pennington-rd-pennington",
+  "title": "51 Lawrenceville-Pennington Rd, Pennington",
+  "type": "Real Estate",
+  "address": "51 Lawrenceville-Pennington Rd, Pennington, NJ",
+  "locality": "Pennington, NJ",
+  "client": {
+    "name": "Ally Steffens",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A ranch house in Pennington in early spring — a brick fireplace, a vaulted dining room, and a deck over a big back lawn.",
+  "intro": [
+    "A ranch house lives on its lot and its main room, so the set opens with the house behind its clipped shrubs and finishes in the back garden, where the size of the lawn is the selling point.",
+    "Inside it is bright and recently done, so the rooms are shot plainly from the corners: the living room around the fireplace, the vaulted dining room under its iron chandelier, the kitchen with its island, and the bedrooms kept simple."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-03-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2009629
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house behind clipped shrubs in early spring"
+        },
+        {
+          "n": 4,
+          "name": "front-door",
+          "alt": "The front door and stone steps"
+        },
+        {
+          "n": 6,
+          "name": "living-room",
+          "alt": "Living room around a white brick fireplace"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen island and the dining room beyond"
+        },
+        {
+          "n": 14,
+          "name": "dining",
+          "alt": "Dining room under an iron chandelier"
+        },
+        {
+          "n": 16,
+          "name": "dining-to-deck",
+          "alt": "The dining room opening to the deck"
+        },
+        {
+          "n": 28,
+          "name": "bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 44,
+          "name": "guest-bedroom",
+          "alt": "A guest bedroom"
+        },
+        {
+          "n": 24,
+          "name": "bath",
+          "alt": "Bathroom with a marble vanity"
+        },
+        {
+          "n": 22,
+          "name": "deck",
+          "alt": "The deck over the back garden"
+        },
+        {
+          "n": 53,
+          "name": "rear",
+          "alt": "The back of the house across the lawn"
+        }
+      ]
+    }
+  ]
+}

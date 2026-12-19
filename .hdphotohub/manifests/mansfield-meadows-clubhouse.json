@@ -1,0 +1,61 @@
+{
+  "slug": "mansfield-meadows-clubhouse",
+  "b2Prefix": "Galleries/projects/mansfield-meadows-clubhouse",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-06-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 639138
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "clubhouse-aerial"
+        },
+        {
+          "n": 2,
+          "name": "pool-aerial"
+        },
+        {
+          "n": 5,
+          "name": "overhead"
+        },
+        {
+          "n": 56,
+          "name": "pool-deck"
+        },
+        {
+          "n": 50,
+          "name": "cupola"
+        },
+        {
+          "n": 13,
+          "name": "lobby"
+        },
+        {
+          "n": 20,
+          "name": "lounge"
+        },
+        {
+          "n": 22,
+          "name": "lounge-view"
+        },
+        {
+          "n": 30,
+          "name": "games-room"
+        },
+        {
+          "n": 36,
+          "name": "cafe"
+        },
+        {
+          "n": 64,
+          "name": "entrance-sign"
+        }
+      ]
+    }
+  ]
+}

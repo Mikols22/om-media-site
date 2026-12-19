@@ -1,0 +1,92 @@
+{
+  "slug": "228-church-rd-elkins-park",
+  "title": "228 Church Rd, Elkins Park",
+  "type": "Real Estate",
+  "address": "228 Church Rd, Elkins Park, PA",
+  "locality": "Elkins Park, PA",
+  "client": {
+    "name": "Rob Lamb and Associates",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A modern house on a hill in Elkins Park, with a recording studio, a gallery room, and the Philadelphia skyline from the roof.",
+  "intro": [
+    "This house is unusual and the listing should say so up front: bold colour, a stair that floats through a double-height living room, a gallery room hung like a show, and a fully treated recording studio. The set leads with those rather than trying to make it look like every other house on the market.",
+    "The aerial earns its place too. From above the hill the whole of the city's skyline sits on the horizon, which is not something a buyer would guess from the street."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-05-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2183259
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house from the drive, yellow front doors"
+        },
+        {
+          "n": 11,
+          "name": "entrance",
+          "alt": "The entrance and its yellow double doors"
+        },
+        {
+          "n": 12,
+          "name": "foyer",
+          "alt": "The foyer, a yellow sofa and a colour-block door"
+        },
+        {
+          "n": 14,
+          "name": "living-room",
+          "alt": "Double-height living room under the open stair"
+        },
+        {
+          "n": 16,
+          "name": "kitchen",
+          "alt": "The long stainless kitchen"
+        },
+        {
+          "n": 18,
+          "name": "dining",
+          "alt": "Dining table in the open plan"
+        },
+        {
+          "n": 27,
+          "name": "bedroom",
+          "alt": "A bedroom with lounge chairs by the window"
+        },
+        {
+          "n": 38,
+          "name": "gallery",
+          "alt": "A gallery room hung with paintings"
+        },
+        {
+          "n": 44,
+          "name": "studio",
+          "alt": "The recording studio"
+        },
+        {
+          "n": 47,
+          "name": "patio",
+          "alt": "The patio under umbrellas"
+        },
+        {
+          "n": 7,
+          "name": "skyline",
+          "alt": "The Philadelphia skyline from above the house"
+        }
+      ]
+    }
+  ]
+}

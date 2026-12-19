@@ -1,0 +1,86 @@
+{
+  "slug": "fall-festival-warwick-farm-brewing",
+  "title": "Fall Festival — Warwick Farm Brewing",
+  "type": "Commercial",
+  "locality": "Jamison, PA",
+  "client": {
+    "name": "Warwick Farm Brewing",
+    "role": "Client"
+  },
+  "industries": [
+    "events",
+    "food-and-bev"
+  ],
+  "services": [
+    "Event photography",
+    "Live music photography"
+  ],
+  "description": "An autumn festival at Warwick Farm Brewing in Jamison — live music on the hill, a full taproom, and a few thousand people in flannel.",
+  "intro": [
+    "A brewery festival is shot for next year's ticket sales, so the set is built around the two things people come for: the band and the crowd. The stage sits on the hill with the farm and the autumn trees behind it, which is the view the brewery is known for, so it is framed in from both the front and the side.",
+    "Between sets the job moves into the crowd and the taproom — the tents, the food trucks, the long tables inside — looking for the moments that make the day look worth driving to. The last frame is after dark, when the stage lights take over."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-10-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2554276
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "main-stage",
+          "alt": "The band on the main stage, the farm behind"
+        },
+        {
+          "n": 7,
+          "name": "band",
+          "alt": "The band from the side of the stage"
+        },
+        {
+          "n": 9,
+          "name": "guitarist",
+          "alt": "The guitarist mid-song"
+        },
+        {
+          "n": 13,
+          "name": "horn-section",
+          "alt": "Trumpet and sax on stage"
+        },
+        {
+          "n": 3,
+          "name": "crowd",
+          "alt": "The crowd under red umbrellas on the hill"
+        },
+        {
+          "n": 21,
+          "name": "lawn",
+          "alt": "The lawn full of chairs in front of the farm buildings"
+        },
+        {
+          "n": 28,
+          "name": "brewery-tent",
+          "alt": "The Warwick Farm tent and the beer truck"
+        },
+        {
+          "n": 43,
+          "name": "taproom",
+          "alt": "Guests at the taproom bar"
+        },
+        {
+          "n": 47,
+          "name": "taproom-crowd",
+          "alt": "The taproom full in the afternoon"
+        },
+        {
+          "n": 102,
+          "name": "night-stage",
+          "alt": "The stage after dark under purple light"
+        }
+      ]
+    }
+  ]
+}

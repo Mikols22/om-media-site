@@ -1,0 +1,86 @@
+{
+  "slug": "basement-finish-north-wales",
+  "title": "A Basement Finish — North Wales",
+  "type": "Commercial",
+  "locality": "North Wales, PA",
+  "client": {
+    "name": "Luke Kleiger",
+    "role": "General Contractor",
+    "company": "Total Pro Contracting"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Construction progress photography",
+    "Interior photography"
+  ],
+  "description": "A Total Pro Contracting basement finish in North Wales, shot from bare drywall to the lit stair.",
+  "intro": [
+    "A basement finish is a hard thing to sell in pictures: the finished room is a carpeted box, and everything that makes it good — the waterproof board behind the shower, the stair rebuilt with new treads, the trim cut in by hand — is covered up by the end.",
+    "So this set follows the job. The early frames show the shower board and the work in progress with the crew in them; the later ones show the stair finished with lit treads and the rooms in use, which is the point a homeowner is paying for."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2025-11-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2666259
+      },
+      "images": [
+        {
+          "n": 3,
+          "name": "shower-board",
+          "alt": "Waterproof board on the shower walls"
+        },
+        {
+          "n": 4,
+          "name": "in-progress",
+          "alt": "The basement mid-finish, tools on the floor"
+        },
+        {
+          "n": 21,
+          "name": "cutting",
+          "alt": "The saw set up in the finished room"
+        },
+        {
+          "n": 26,
+          "name": "stair-treads",
+          "alt": "Fitting new treads on the stair"
+        },
+        {
+          "n": 29,
+          "name": "trim",
+          "alt": "Nailing trim at a doorway"
+        },
+        {
+          "n": 14,
+          "name": "new-stair",
+          "alt": "The rebuilt stair before the rail went on"
+        },
+        {
+          "n": 12,
+          "name": "stair-from-side",
+          "alt": "The new stair from the side"
+        },
+        {
+          "n": 38,
+          "name": "lit-stair",
+          "alt": "The finished stair with lit treads"
+        },
+        {
+          "n": 34,
+          "name": "family-room",
+          "alt": "The finished family room"
+        },
+        {
+          "n": 39,
+          "name": "spare-room",
+          "alt": "A finished room under two wall lights"
+        }
+      ]
+    }
+  ]
+}

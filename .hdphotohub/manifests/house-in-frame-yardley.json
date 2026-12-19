@@ -1,0 +1,57 @@
+{
+  "slug": "house-in-frame-yardley",
+  "b2Prefix": "Galleries/projects/house-in-frame-yardley",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2026-01-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2735723
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "exterior"
+        },
+        {
+          "n": 67,
+          "name": "exterior-side"
+        },
+        {
+          "n": 70,
+          "name": "site"
+        },
+        {
+          "n": 3,
+          "name": "great-room"
+        },
+        {
+          "n": 44,
+          "name": "room-in-frame"
+        },
+        {
+          "n": 38,
+          "name": "open-frame"
+        },
+        {
+          "n": 56,
+          "name": "stair"
+        },
+        {
+          "n": 62,
+          "name": "attic"
+        },
+        {
+          "n": 14,
+          "name": "ductwork"
+        },
+        {
+          "n": 34,
+          "name": "crew"
+        }
+      ]
+    }
+  ]
+}
