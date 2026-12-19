@@ -1,0 +1,86 @@
+{
+  "slug": "580-prospect-st-easton",
+  "title": "580 Prospect St, Easton",
+  "type": "Real Estate",
+  "address": "580 Prospect St, Easton, PA",
+  "locality": "Easton, PA",
+  "client": {
+    "name": "Bernadette Rabel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A newer colonial in Easton with a two-storey family room, an open kitchen, a home office and a big lot.",
+  "intro": [
+    "A recent build in a new neighbourhood, staged bright: a two-storey family room open to the kitchen and dining area, a home office, and a primary suite. The aerials show the street and the open land around it."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-05-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1507808
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The new colonial"
+        },
+        {
+          "n": 13,
+          "name": "aerial",
+          "alt": "The house and lot from above"
+        },
+        {
+          "n": 19,
+          "name": "family-room",
+          "alt": "The two-storey family room"
+        },
+        {
+          "n": 20,
+          "name": "kitchen",
+          "alt": "The kitchen and dining area"
+        },
+        {
+          "n": 25,
+          "name": "office",
+          "alt": "The home office"
+        },
+        {
+          "n": 29,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 31,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 34,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 47,
+          "name": "neighbourhood",
+          "alt": "The neighbourhood from the air"
+        },
+        {
+          "n": 50,
+          "name": "rear",
+          "alt": "The back of the house"
+        }
+      ]
+    }
+  ]
+}

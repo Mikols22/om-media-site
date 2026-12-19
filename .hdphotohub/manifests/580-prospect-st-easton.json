@@ -1,0 +1,57 @@
+{
+  "slug": "580-prospect-st-easton",
+  "b2Prefix": "Galleries/projects/580-prospect-st-easton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-05-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1507808
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 13,
+          "name": "aerial"
+        },
+        {
+          "n": 19,
+          "name": "family-room"
+        },
+        {
+          "n": 20,
+          "name": "kitchen"
+        },
+        {
+          "n": 25,
+          "name": "office"
+        },
+        {
+          "n": 29,
+          "name": "dining"
+        },
+        {
+          "n": 31,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 34,
+          "name": "primary-bath"
+        },
+        {
+          "n": 47,
+          "name": "neighbourhood"
+        },
+        {
+          "n": 50,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

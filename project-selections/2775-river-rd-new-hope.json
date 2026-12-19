@@ -1,0 +1,86 @@
+{
+  "slug": "2775-river-rd-new-hope",
+  "title": "2775 River Rd, New Hope",
+  "type": "Real Estate",
+  "address": "2775 River Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A modern farmhouse in New Hope with a glass atrium, a floating stair, a stone cottage and acres of lawn.",
+  "intro": [
+    "A crisp modern farmhouse — white stucco, black metal roofs and a glass atrium at its centre — photographed at dusk with the atrium lit. Inside, a floating stair and a loft, and outside an old stone cottage on the property and lawns running to the trees."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-05-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1495427
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The modern farmhouse at dusk"
+        },
+        {
+          "n": 7,
+          "name": "aerial",
+          "alt": "The house on its land from the air"
+        },
+        {
+          "n": 10,
+          "name": "stair",
+          "alt": "The floating stair"
+        },
+        {
+          "n": 13,
+          "name": "loft",
+          "alt": "The loft over the stair"
+        },
+        {
+          "n": 19,
+          "name": "family-room",
+          "alt": "The family room under the eaves"
+        },
+        {
+          "n": 21,
+          "name": "glass-atrium",
+          "alt": "The glass atrium"
+        },
+        {
+          "n": 26,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 44,
+          "name": "stone-cottage",
+          "alt": "The stone cottage on the property"
+        },
+        {
+          "n": 39,
+          "name": "rear",
+          "alt": "The back of the house over the lawn"
+        },
+        {
+          "n": 56,
+          "name": "bath",
+          "alt": "The primary bath"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "50-dunkard-church-rd-stockton",
+  "b2Prefix": "Galleries/projects/50-dunkard-church-rd-stockton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-08-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1619962
+      },
+      "select": [
+        {
+          "n": 41,
+          "name": "aerial"
+        },
+        {
+          "n": 56,
+          "name": "rear"
+        },
+        {
+          "n": 1,
+          "name": "foyer"
+        },
+        {
+          "n": 2,
+          "name": "dining"
+        },
+        {
+          "n": 5,
+          "name": "library"
+        },
+        {
+          "n": 6,
+          "name": "great-room"
+        },
+        {
+          "n": 11,
+          "name": "kitchen"
+        },
+        {
+          "n": 9,
+          "name": "games-room"
+        },
+        {
+          "n": 16,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 57,
+          "name": "riding-ring"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "16-hibbs-ln-new-hope",
+  "b2Prefix": "Galleries/projects/16-hibbs-ln-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-05-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1446025
+      },
+      "select": [
+        {
+          "n": 4,
+          "name": "dusk"
+        },
+        {
+          "n": 1,
+          "name": "drive"
+        },
+        {
+          "n": 6,
+          "name": "stair"
+        },
+        {
+          "n": 7,
+          "name": "living-room"
+        },
+        {
+          "n": 11,
+          "name": "kitchen"
+        },
+        {
+          "n": 19,
+          "name": "family-room"
+        },
+        {
+          "n": 23,
+          "name": "porch"
+        },
+        {
+          "n": 26,
+          "name": "outdoor-fireplace"
+        },
+        {
+          "n": 27,
+          "name": "pool"
+        },
+        {
+          "n": 43,
+          "name": "lower-level"
+        }
+      ]
+    }
+  ]
+}

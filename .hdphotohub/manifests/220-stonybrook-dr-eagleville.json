@@ -1,0 +1,49 @@
+{
+  "slug": "220-stonybrook-dr-eagleville",
+  "b2Prefix": "Galleries/projects/220-stonybrook-dr-eagleville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-09-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1698920
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "exterior"
+        },
+        {
+          "n": 13,
+          "name": "living-room"
+        },
+        {
+          "n": 16,
+          "name": "stair"
+        },
+        {
+          "n": 18,
+          "name": "kitchen"
+        },
+        {
+          "n": 5,
+          "name": "bedroom"
+        },
+        {
+          "n": 7,
+          "name": "bath"
+        },
+        {
+          "n": 23,
+          "name": "balcony"
+        },
+        {
+          "n": 30,
+          "name": "pool"
+        }
+      ]
+    }
+  ]
+}

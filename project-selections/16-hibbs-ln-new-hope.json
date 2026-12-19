@@ -1,0 +1,85 @@
+{
+  "slug": "16-hibbs-ln-new-hope",
+  "title": "16 Hibbs Ln, New Hope",
+  "type": "Real Estate",
+  "address": "16 Hibbs Ln, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A brick colonial in New Hope with a resort back yard — a freeform pool with a diving rock, an outdoor fireplace and kitchen, and a covered deck.",
+  "intro": [
+    "Shot by day and at dusk, when the pool, the outdoor fireplace and the brick front all light up. Inside, a white kitchen with brass and blue accents, a family room with a stone fireplace, and a finished lower level."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-05-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1446025
+      },
+      "images": [
+        {
+          "n": 4,
+          "name": "dusk",
+          "alt": "The brick house at dusk"
+        },
+        {
+          "n": 1,
+          "name": "drive",
+          "alt": "The house from the drive"
+        },
+        {
+          "n": 6,
+          "name": "stair",
+          "alt": "The curving stair"
+        },
+        {
+          "n": 7,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 11,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 19,
+          "name": "family-room",
+          "alt": "The family room and stone fireplace"
+        },
+        {
+          "n": 23,
+          "name": "porch",
+          "alt": "The covered deck"
+        },
+        {
+          "n": 26,
+          "name": "outdoor-fireplace",
+          "alt": "The outdoor fireplace"
+        },
+        {
+          "n": 27,
+          "name": "pool",
+          "alt": "The pool at dusk"
+        },
+        {
+          "n": 43,
+          "name": "lower-level",
+          "alt": "The finished lower level"
+        }
+      ]
+    }
+  ]
+}

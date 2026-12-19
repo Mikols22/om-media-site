@@ -1,0 +1,86 @@
+{
+  "slug": "611-creek-ln-flourtown",
+  "title": "611 Creek Ln, Flourtown",
+  "type": "Real Estate",
+  "address": "611 Creek Ln, Flourtown, PA",
+  "locality": "Flourtown, PA",
+  "client": {
+    "name": "Melissa Klick",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A white modernist house in Flourtown — a curved atrium stair, a sunken living room, a glass conservatory and a pool.",
+  "intro": [
+    "A truly unusual house: all white curves and glass, built in the 1980s and kept that way. The set leans on the architecture — the curved stair in a skylit atrium, a sunken conversation pit, a glass-roofed conservatory — and finishes at the pool from the balcony."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-09-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1656502
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "aerial",
+          "alt": "The modern house from the air"
+        },
+        {
+          "n": 4,
+          "name": "front",
+          "alt": "The white modern house"
+        },
+        {
+          "n": 7,
+          "name": "atrium",
+          "alt": "The atrium and curving stair"
+        },
+        {
+          "n": 10,
+          "name": "living-room",
+          "alt": "The sunken living room"
+        },
+        {
+          "n": 16,
+          "name": "family-room",
+          "alt": "The family room in black and white"
+        },
+        {
+          "n": 20,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 26,
+          "name": "conservatory",
+          "alt": "The glass conservatory"
+        },
+        {
+          "n": 44,
+          "name": "overhead",
+          "alt": "The sunken seating from above"
+        },
+        {
+          "n": 45,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 57,
+          "name": "pool",
+          "alt": "The pool"
+        }
+      ]
+    }
+  ]
+}

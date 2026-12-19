@@ -1,0 +1,86 @@
+{
+  "slug": "7811-pine-rd-wyndmoor",
+  "title": "7811 Pine Rd, Wyndmoor",
+  "type": "Real Estate",
+  "address": "7811 Pine Rd, Wyndmoor, PA",
+  "locality": "Wyndmoor, PA",
+  "client": {
+    "name": "Melissa Klick",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone Tudor in Wyndmoor with a glass conservatory, a gazebo, a checkerboard kitchen and a lush cottage garden.",
+  "intro": [
+    "A storybook house in a storybook garden. The interior is eclectic and personal — a carved stone mantel, a checkerboard kitchen floor, a conservatory full of plants — and the garden, with its gazebo and dining area, is as much a room as any inside."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-07-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1612647
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The stone Tudor in summer"
+        },
+        {
+          "n": 3,
+          "name": "gazebo",
+          "alt": "The garden gazebo"
+        },
+        {
+          "n": 4,
+          "name": "family-room",
+          "alt": "The family room and its carved stone mantel"
+        },
+        {
+          "n": 7,
+          "name": "kitchen",
+          "alt": "The kitchen on a checkerboard floor"
+        },
+        {
+          "n": 8,
+          "name": "conservatory",
+          "alt": "The glass conservatory"
+        },
+        {
+          "n": 12,
+          "name": "garden",
+          "alt": "The garden dining area"
+        },
+        {
+          "n": 18,
+          "name": "fireplace",
+          "alt": "The living room fireplace"
+        },
+        {
+          "n": 27,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        },
+        {
+          "n": 38,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 47,
+          "name": "aerial",
+          "alt": "The house in its gardens from the air"
+        }
+      ]
+    }
+  ]
+}

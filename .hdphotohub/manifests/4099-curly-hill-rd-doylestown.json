@@ -1,0 +1,57 @@
+{
+  "slug": "4099-curly-hill-rd-doylestown",
+  "b2Prefix": "Galleries/projects/4099-curly-hill-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-08-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1668059
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "farm"
+        },
+        {
+          "n": 6,
+          "name": "aerial"
+        },
+        {
+          "n": 9,
+          "name": "acreage"
+        },
+        {
+          "n": 12,
+          "name": "barn"
+        },
+        {
+          "n": 16,
+          "name": "house"
+        },
+        {
+          "n": 42,
+          "name": "fields"
+        },
+        {
+          "n": 46,
+          "name": "great-room"
+        },
+        {
+          "n": 49,
+          "name": "fireplace"
+        },
+        {
+          "n": 51,
+          "name": "beams"
+        },
+        {
+          "n": 60,
+          "name": "view"
+        }
+      ]
+    }
+  ]
+}

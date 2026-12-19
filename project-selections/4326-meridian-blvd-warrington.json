@@ -1,0 +1,80 @@
+{
+  "slug": "4326-meridian-blvd-warrington",
+  "title": "4326 Meridian Blvd, Warrington",
+  "type": "Real Estate",
+  "address": "4326 Meridian Blvd, Warrington, PA",
+  "locality": "Warrington, PA",
+  "client": {
+    "name": "Gwen Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A condo in a Warrington community with a fireplace, a renovated kitchen and a balcony, plus a clubhouse, pool and fitness centre.",
+  "intro": [
+    "An easy, single-level condo with a renovated white kitchen, a fireplace, and a balcony over the green. The community's clubhouse, pool and fitness centre, and the gazebo by the pond, are part of what's on offer."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-05-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1438650
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "building",
+          "alt": "The building and its gardens"
+        },
+        {
+          "n": 2,
+          "name": "gazebo",
+          "alt": "The gazebo by the pond"
+        },
+        {
+          "n": 9,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 11,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 18,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 23,
+          "name": "balcony",
+          "alt": "The balcony"
+        },
+        {
+          "n": 26,
+          "name": "clubhouse",
+          "alt": "The clubhouse"
+        },
+        {
+          "n": 28,
+          "name": "pool",
+          "alt": "The community pool"
+        }
+      ]
+    }
+  ]
+}

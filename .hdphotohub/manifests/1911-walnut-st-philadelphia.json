@@ -1,0 +1,53 @@
+{
+  "slug": "1911-walnut-st-philadelphia",
+  "b2Prefix": "Galleries/projects/1911-walnut-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-05-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1454134
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "living-room"
+        },
+        {
+          "n": 6,
+          "name": "dining"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 9,
+          "name": "open-plan"
+        },
+        {
+          "n": 21,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 24,
+          "name": "primary-bath"
+        },
+        {
+          "n": 31,
+          "name": "view"
+        },
+        {
+          "n": 36,
+          "name": "lounge"
+        },
+        {
+          "n": 53,
+          "name": "balcony"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "611-creek-ln-flourtown",
+  "b2Prefix": "Galleries/projects/611-creek-ln-flourtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-09-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1656502
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "aerial"
+        },
+        {
+          "n": 4,
+          "name": "front"
+        },
+        {
+          "n": 7,
+          "name": "atrium"
+        },
+        {
+          "n": 10,
+          "name": "living-room"
+        },
+        {
+          "n": 16,
+          "name": "family-room"
+        },
+        {
+          "n": 20,
+          "name": "kitchen"
+        },
+        {
+          "n": 26,
+          "name": "conservatory"
+        },
+        {
+          "n": 44,
+          "name": "overhead"
+        },
+        {
+          "n": 45,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 57,
+          "name": "pool"
+        }
+      ]
+    }
+  ]
+}

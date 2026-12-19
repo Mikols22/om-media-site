@@ -1,0 +1,57 @@
+{
+  "slug": "4582-riverside-way-philadelphia",
+  "b2Prefix": "Galleries/projects/4582-riverside-way-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-05-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1455383
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 9,
+          "name": "row"
+        },
+        {
+          "n": 13,
+          "name": "river"
+        },
+        {
+          "n": 18,
+          "name": "roof-deck"
+        },
+        {
+          "n": 32,
+          "name": "terrace"
+        },
+        {
+          "n": 38,
+          "name": "bedroom"
+        },
+        {
+          "n": 42,
+          "name": "bath"
+        },
+        {
+          "n": 47,
+          "name": "living-room"
+        },
+        {
+          "n": 50,
+          "name": "view"
+        },
+        {
+          "n": 54,
+          "name": "river-view"
+        }
+      ]
+    }
+  ]
+}

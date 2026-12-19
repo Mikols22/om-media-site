@@ -1,0 +1,49 @@
+{
+  "slug": "20-e-court-st-doylestown",
+  "b2Prefix": "Galleries/projects/20-e-court-st-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-09-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1716398
+      },
+      "select": [
+        {
+          "n": 26,
+          "name": "front"
+        },
+        {
+          "n": 1,
+          "name": "living-room"
+        },
+        {
+          "n": 3,
+          "name": "dining"
+        },
+        {
+          "n": 9,
+          "name": "kitchen"
+        },
+        {
+          "n": 13,
+          "name": "den"
+        },
+        {
+          "n": 18,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 21,
+          "name": "primary-bath"
+        },
+        {
+          "n": 28,
+          "name": "entrance"
+        }
+      ]
+    }
+  ]
+}

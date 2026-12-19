@@ -1,0 +1,86 @@
+{
+  "slug": "50-dunkard-church-rd-stockton",
+  "title": "50 Dunkard Church Rd, Stockton",
+  "type": "Real Estate",
+  "address": "50 Dunkard Church Rd, Stockton, NJ",
+  "locality": "Stockton, NJ",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A shingle-style estate in Stockton on open land — a two-storey library, a big white kitchen, a games room and a riding ring.",
+  "intro": [
+    "Set in farmland with a riding ring and open fields, the house is grand but bright: a two-storey library with a ladder, a white kitchen with a big island, a great room with a stone fireplace, and a games room. The aerials show the land around it."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-08-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1619962
+      },
+      "images": [
+        {
+          "n": 41,
+          "name": "aerial",
+          "alt": "The estate from the air"
+        },
+        {
+          "n": 56,
+          "name": "rear",
+          "alt": "The back of the house over its fields"
+        },
+        {
+          "n": 1,
+          "name": "foyer",
+          "alt": "The foyer"
+        },
+        {
+          "n": 2,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 5,
+          "name": "library",
+          "alt": "The two-storey library"
+        },
+        {
+          "n": 6,
+          "name": "great-room",
+          "alt": "The great room"
+        },
+        {
+          "n": 11,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 9,
+          "name": "games-room",
+          "alt": "The games room"
+        },
+        {
+          "n": 16,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 57,
+          "name": "riding-ring",
+          "alt": "The riding ring"
+        }
+      ]
+    }
+  ]
+}

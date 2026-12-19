@@ -1,0 +1,75 @@
+{
+  "slug": "220-stonybrook-dr-eagleville",
+  "title": "220 Stonybrook Dr, Eagleville",
+  "type": "Real Estate",
+  "address": "220 Stonybrook Dr, Eagleville, PA",
+  "locality": "Eagleville, PA",
+  "client": {
+    "name": "Katy Keyes",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A renovated condo in Eagleville with new floors and kitchen, a fireplace and a balcony over the trees, plus a community pool.",
+  "intro": [
+    "A fully refreshed condo photographed empty: new oak floors, a white kitchen, a fireplace in the living room, a balcony into the trees, and the community pool nearby."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-09-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1698920
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "exterior",
+          "alt": "The condo building among the trees"
+        },
+        {
+          "n": 13,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 16,
+          "name": "stair",
+          "alt": "The open stair"
+        },
+        {
+          "n": 18,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 5,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        },
+        {
+          "n": 7,
+          "name": "bath",
+          "alt": "The bath"
+        },
+        {
+          "n": 23,
+          "name": "balcony",
+          "alt": "The balcony"
+        },
+        {
+          "n": 30,
+          "name": "pool",
+          "alt": "The community pool"
+        }
+      ]
+    }
+  ]
+}

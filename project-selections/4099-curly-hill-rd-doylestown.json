@@ -1,0 +1,86 @@
+{
+  "slug": "4099-curly-hill-rd-doylestown",
+  "title": "4099 Curly Hill Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "4099 Curly Hill Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Kurt Marhefka",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A farmhouse and red barn on 22 acres outside Doylestown, with beamed rooms, a walk-in fireplace and open farmland on every side.",
+  "intro": [
+    "This is a land listing at heart: twenty-two acres of rolling fields with a farmhouse and a red bank barn, best seen from the air. Inside, the old house has beamed ceilings and a walk-in fireplace, and is ready for someone to bring it back."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-08-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1668059
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "farm",
+          "alt": "The farmhouse and barn"
+        },
+        {
+          "n": 6,
+          "name": "aerial",
+          "alt": "The farm and its fields from the air"
+        },
+        {
+          "n": 9,
+          "name": "acreage",
+          "alt": "The 22 acres from above"
+        },
+        {
+          "n": 12,
+          "name": "barn",
+          "alt": "The red barn"
+        },
+        {
+          "n": 16,
+          "name": "house",
+          "alt": "The house in the fields"
+        },
+        {
+          "n": 42,
+          "name": "fields",
+          "alt": "The fields and the hills"
+        },
+        {
+          "n": 46,
+          "name": "great-room",
+          "alt": "The great room under timber beams"
+        },
+        {
+          "n": 49,
+          "name": "fireplace",
+          "alt": "The stone fireplace"
+        },
+        {
+          "n": 51,
+          "name": "beams",
+          "alt": "The beamed main room"
+        },
+        {
+          "n": 60,
+          "name": "view",
+          "alt": "The view across the farmland"
+        }
+      ]
+    }
+  ]
+}

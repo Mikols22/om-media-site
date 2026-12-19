@@ -1,0 +1,57 @@
+{
+  "slug": "909-n-penn-oak-rd-lower-gwynedd-township",
+  "b2Prefix": "Galleries/projects/909-n-penn-oak-rd-lower-gwynedd-township",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-05-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1477209
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 2,
+          "name": "pool-aerial"
+        },
+        {
+          "n": 3,
+          "name": "pool"
+        },
+        {
+          "n": 4,
+          "name": "patio"
+        },
+        {
+          "n": 9,
+          "name": "foyer"
+        },
+        {
+          "n": 12,
+          "name": "dining"
+        },
+        {
+          "n": 16,
+          "name": "study"
+        },
+        {
+          "n": 22,
+          "name": "kitchen"
+        },
+        {
+          "n": 33,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 56,
+          "name": "wine-cellar"
+        }
+      ]
+    }
+  ]
+}

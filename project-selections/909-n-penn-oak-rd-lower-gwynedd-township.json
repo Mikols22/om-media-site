@@ -1,0 +1,86 @@
+{
+  "slug": "909-n-penn-oak-rd-lower-gwynedd-township",
+  "title": "909 N Penn Oak Rd, Lower Gwynedd Township",
+  "type": "Real Estate",
+  "address": "909 N Penn Oak Rd, Lower Gwynedd Township, PA",
+  "locality": "Lower Gwynedd Township, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone house in Lower Gwynedd with a freeform pool and spa in lush gardens, a panelled study and a wine cellar.",
+  "intro": [
+    "The back garden is the star: a freeform pool and spa set in planting, with terraces and a fire pit, shot in high summer. Inside, a two-storey foyer, a panelled study, a big kitchen and a lower level with a wine cellar."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-05-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1477209
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The stone house among its gardens"
+        },
+        {
+          "n": 2,
+          "name": "pool-aerial",
+          "alt": "The pool and spa from above"
+        },
+        {
+          "n": 3,
+          "name": "pool",
+          "alt": "The pool and its terrace"
+        },
+        {
+          "n": 4,
+          "name": "patio",
+          "alt": "The patio and fire pit"
+        },
+        {
+          "n": 9,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 12,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 16,
+          "name": "study",
+          "alt": "The panelled study"
+        },
+        {
+          "n": 22,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 33,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 56,
+          "name": "wine-cellar",
+          "alt": "The wine cellar"
+        }
+      ]
+    }
+  ]
+}

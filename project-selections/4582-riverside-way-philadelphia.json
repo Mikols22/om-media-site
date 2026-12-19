@@ -1,0 +1,85 @@
+{
+  "slug": "4582-riverside-way-philadelphia",
+  "title": "4582 Riverside Way, Philadelphia",
+  "type": "Real Estate",
+  "address": "4582 Riverside Way, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Melissa Klick",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A new townhouse on the Schuylkill in Philadelphia — industrial brick, walls of black-framed windows, and a roof terrace over the river.",
+  "intro": [
+    "The setting makes this one: a row of new brick townhouses on the river trail, each with a roof terrace over the water. The aerials at dusk and by day place it; inside, black-framed windows fill the rooms with green and water."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-05-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1455383
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The riverside townhouses at dusk"
+        },
+        {
+          "n": 9,
+          "name": "row",
+          "alt": "The row along the river"
+        },
+        {
+          "n": 13,
+          "name": "river",
+          "alt": "The river beside the homes"
+        },
+        {
+          "n": 18,
+          "name": "roof-deck",
+          "alt": "A roof deck from above"
+        },
+        {
+          "n": 32,
+          "name": "terrace",
+          "alt": "The roof terrace"
+        },
+        {
+          "n": 38,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        },
+        {
+          "n": 42,
+          "name": "bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 47,
+          "name": "living-room",
+          "alt": "The living room with a wall of windows"
+        },
+        {
+          "n": 50,
+          "name": "view",
+          "alt": "The view through the living room windows"
+        },
+        {
+          "n": 54,
+          "name": "river-view",
+          "alt": "The river from the house"
+        }
+      ]
+    }
+  ]
+}

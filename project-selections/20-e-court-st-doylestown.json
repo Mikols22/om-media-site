@@ -1,0 +1,75 @@
+{
+  "slug": "20-e-court-st-doylestown",
+  "title": "20 E Court St, Doylestown",
+  "type": "Real Estate",
+  "address": "20 E Court St, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Michael Cosdon",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A condo in a restored brownstone in Doylestown borough — an open kitchen with an island, a den and a marble primary bath.",
+  "intro": [
+    "A historic brownstone converted into homes, with this one finished in grey and white: an open kitchen with a marble-topped island, a living room, a den, and a marble primary bath. Walkable to everything in town."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-09-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1716398
+      },
+      "images": [
+        {
+          "n": 26,
+          "name": "front",
+          "alt": "The brownstone on Court Street"
+        },
+        {
+          "n": 1,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 3,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 9,
+          "name": "kitchen",
+          "alt": "The kitchen and its island"
+        },
+        {
+          "n": 13,
+          "name": "den",
+          "alt": "The den"
+        },
+        {
+          "n": 18,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 21,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 28,
+          "name": "entrance",
+          "alt": "The entrance hall"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "agent-awards-topgolf-coldwell-banker-hearthside",
+  "title": "Agent Awards at Topgolf — Coldwell Banker Hearthside",
+  "type": "Commercial",
+  "locality": "King of Prussia, PA",
+  "client": {
+    "name": "Coldwell Banker Hearthside",
+    "role": "Client"
+  },
+  "industries": [
+    "events"
+  ],
+  "services": [
+    "Event photography"
+  ],
+  "description": "An agent awards afternoon for Coldwell Banker Hearthside at Topgolf in King of Prussia — the room, the speeches and every award winner.",
+  "intro": [
+    "Awards events produce one photograph that matters to each agent: themselves with their award. So every winner was photographed the same way in front of the brokerage's branding, ready to post, alongside the room, the speeches and the venue itself."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-05-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1478228
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "venue",
+          "alt": "Topgolf King of Prussia from the air"
+        },
+        {
+          "n": 3,
+          "name": "range",
+          "alt": "The range"
+        },
+        {
+          "n": 4,
+          "name": "welcome",
+          "alt": "The welcome on stage"
+        },
+        {
+          "n": 7,
+          "name": "room",
+          "alt": "The room during the awards"
+        },
+        {
+          "n": 16,
+          "name": "audience",
+          "alt": "The full room"
+        },
+        {
+          "n": 20,
+          "name": "award",
+          "alt": "An award presentation"
+        },
+        {
+          "n": 22,
+          "name": "winner",
+          "alt": "An award winner"
+        },
+        {
+          "n": 25,
+          "name": "winner-2",
+          "alt": "An award winner"
+        }
+      ]
+    }
+  ]
+}

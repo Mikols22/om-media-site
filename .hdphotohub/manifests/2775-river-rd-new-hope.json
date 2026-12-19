@@ -1,0 +1,57 @@
+{
+  "slug": "2775-river-rd-new-hope",
+  "b2Prefix": "Galleries/projects/2775-river-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-05-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1495427
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 7,
+          "name": "aerial"
+        },
+        {
+          "n": 10,
+          "name": "stair"
+        },
+        {
+          "n": 13,
+          "name": "loft"
+        },
+        {
+          "n": 19,
+          "name": "family-room"
+        },
+        {
+          "n": 21,
+          "name": "glass-atrium"
+        },
+        {
+          "n": 26,
+          "name": "living-room"
+        },
+        {
+          "n": 44,
+          "name": "stone-cottage"
+        },
+        {
+          "n": 39,
+          "name": "rear"
+        },
+        {
+          "n": 56,
+          "name": "bath"
+        }
+      ]
+    }
+  ]
+}

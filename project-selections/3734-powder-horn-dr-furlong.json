@@ -1,0 +1,75 @@
+{
+  "slug": "3734-powder-horn-dr-furlong",
+  "title": "3734 Powder Horn Dr, Furlong",
+  "type": "Real Estate",
+  "address": "3734 Powder Horn Dr, Furlong, PA",
+  "locality": "Furlong, PA",
+  "client": {
+    "name": "Stacy Hilman",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A brick-front colonial in Furlong with a curving stair, a two-storey family room and a cherry kitchen.",
+  "intro": [
+    "A traditional family house with a big, bright core: a curving stair, a cherry kitchen open to the breakfast room, and a two-storey family room with a wall of windows."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-07-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1602001
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The brick-front house"
+        },
+        {
+          "n": 6,
+          "name": "stair",
+          "alt": "The curving stair"
+        },
+        {
+          "n": 7,
+          "name": "music-room",
+          "alt": "The music room"
+        },
+        {
+          "n": 10,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 12,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 18,
+          "name": "family-room",
+          "alt": "The two-storey family room"
+        },
+        {
+          "n": 25,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 4,
+          "name": "rear",
+          "alt": "The back of the house"
+        }
+      ]
+    }
+  ]
+}

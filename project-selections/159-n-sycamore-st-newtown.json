@@ -1,0 +1,81 @@
+{
+  "slug": "159-n-sycamore-st-newtown",
+  "title": "159 N Sycamore St, Newtown",
+  "type": "Real Estate",
+  "address": "159 N Sycamore St, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Madeline Jones",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A historic building on a corner in Newtown borough — beamed rooms, brick chimneys, built-ins and a sunroom.",
+  "intro": [
+    "A historic building in the middle of town, marked by its plaque out front, with exposed beams, brick chimneys and a lot of original woodwork. The aerials show its corner position in the borough."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-06-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1530603
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "corner",
+          "alt": "The building on its corner"
+        },
+        {
+          "n": 5,
+          "name": "plaque",
+          "alt": "The historic marker"
+        },
+        {
+          "n": 12,
+          "name": "main-room",
+          "alt": "The main room under its beams"
+        },
+        {
+          "n": 14,
+          "name": "upper-room",
+          "alt": "The upper room and brick chimney"
+        },
+        {
+          "n": 27,
+          "name": "fireplace-room",
+          "alt": "The room with built-ins and a fireplace"
+        },
+        {
+          "n": 31,
+          "name": "sunroom",
+          "alt": "The sunroom"
+        },
+        {
+          "n": 36,
+          "name": "built-ins",
+          "alt": "Built-in shelving around the fireplace"
+        },
+        {
+          "n": 41,
+          "name": "rear",
+          "alt": "The back of the building"
+        },
+        {
+          "n": 53,
+          "name": "aerial",
+          "alt": "The building in town from the air"
+        }
+      ]
+    }
+  ]
+}

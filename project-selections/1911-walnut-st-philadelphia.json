@@ -1,0 +1,80 @@
+{
+  "slug": "1911-walnut-st-philadelphia",
+  "title": "1911 Walnut St, Philadelphia",
+  "type": "Real Estate",
+  "address": "1911 Walnut St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Diane Bryant",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A high-floor condo on Walnut Street with floor-to-ceiling glass, a dark modern kitchen and a balcony over Rittenhouse.",
+  "intro": [
+    "The windows are the selling point: floor-to-ceiling glass on two sides with the city in every frame. Inside, a dark lacquered kitchen and a marble primary bath; outside, a balcony looking over the Rittenhouse skyline."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-05-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1454134
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "living-room",
+          "alt": "The living room and its wall of glass"
+        },
+        {
+          "n": 6,
+          "name": "dining",
+          "alt": "The dining area over the city"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 9,
+          "name": "open-plan",
+          "alt": "The open living and kitchen"
+        },
+        {
+          "n": 21,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 24,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 31,
+          "name": "view",
+          "alt": "The view from the bedroom"
+        },
+        {
+          "n": 36,
+          "name": "lounge",
+          "alt": "The residents' lounge"
+        },
+        {
+          "n": 53,
+          "name": "balcony",
+          "alt": "The balcony over Rittenhouse"
+        }
+      ]
+    }
+  ]
+}

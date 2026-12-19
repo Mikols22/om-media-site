@@ -1,0 +1,53 @@
+{
+  "slug": "4326-meridian-blvd-warrington",
+  "b2Prefix": "Galleries/projects/4326-meridian-blvd-warrington",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-05-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1438650
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "building"
+        },
+        {
+          "n": 2,
+          "name": "gazebo"
+        },
+        {
+          "n": 9,
+          "name": "living-room"
+        },
+        {
+          "n": 11,
+          "name": "dining"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 18,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 23,
+          "name": "balcony"
+        },
+        {
+          "n": 26,
+          "name": "clubhouse"
+        },
+        {
+          "n": 28,
+          "name": "pool"
+        }
+      ]
+    }
+  ]
+}

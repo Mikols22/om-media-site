@@ -1,0 +1,57 @@
+{
+  "slug": "7811-pine-rd-wyndmoor",
+  "b2Prefix": "Galleries/projects/7811-pine-rd-wyndmoor",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-07-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1612647
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 3,
+          "name": "gazebo"
+        },
+        {
+          "n": 4,
+          "name": "family-room"
+        },
+        {
+          "n": 7,
+          "name": "kitchen"
+        },
+        {
+          "n": 8,
+          "name": "conservatory"
+        },
+        {
+          "n": 12,
+          "name": "garden"
+        },
+        {
+          "n": 18,
+          "name": "fireplace"
+        },
+        {
+          "n": 27,
+          "name": "bedroom"
+        },
+        {
+          "n": 38,
+          "name": "living-room"
+        },
+        {
+          "n": 47,
+          "name": "aerial"
+        }
+      ]
+    }
+  ]
+}

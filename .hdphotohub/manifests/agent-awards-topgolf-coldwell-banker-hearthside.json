@@ -1,0 +1,49 @@
+{
+  "slug": "agent-awards-topgolf-coldwell-banker-hearthside",
+  "b2Prefix": "Galleries/projects/agent-awards-topgolf-coldwell-banker-hearthside",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-05-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1478228
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "venue"
+        },
+        {
+          "n": 3,
+          "name": "range"
+        },
+        {
+          "n": 4,
+          "name": "welcome"
+        },
+        {
+          "n": 7,
+          "name": "room"
+        },
+        {
+          "n": 16,
+          "name": "audience"
+        },
+        {
+          "n": 20,
+          "name": "award"
+        },
+        {
+          "n": 22,
+          "name": "winner"
+        },
+        {
+          "n": 25,
+          "name": "winner-2"
+        }
+      ]
+    }
+  ]
+}

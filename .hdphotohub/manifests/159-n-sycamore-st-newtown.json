@@ -1,0 +1,53 @@
+{
+  "slug": "159-n-sycamore-st-newtown",
+  "b2Prefix": "Galleries/projects/159-n-sycamore-st-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2024-06-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1530603
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "corner"
+        },
+        {
+          "n": 5,
+          "name": "plaque"
+        },
+        {
+          "n": 12,
+          "name": "main-room"
+        },
+        {
+          "n": 14,
+          "name": "upper-room"
+        },
+        {
+          "n": 27,
+          "name": "fireplace-room"
+        },
+        {
+          "n": 31,
+          "name": "sunroom"
+        },
+        {
+          "n": 36,
+          "name": "built-ins"
+        },
+        {
+          "n": 41,
+          "name": "rear"
+        },
+        {
+          "n": 53,
+          "name": "aerial"
+        }
+      ]
+    }
+  ]
+}
