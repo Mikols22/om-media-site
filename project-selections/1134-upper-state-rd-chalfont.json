@@ -1,0 +1,86 @@
+{
+  "slug": "1134-upper-state-rd-chalfont",
+  "title": "1134 Upper State Rd, Chalfont",
+  "type": "Real Estate",
+  "address": "1134 Upper State Rd, Chalfont, PA",
+  "locality": "Chalfont, PA",
+  "client": {
+    "name": "Georgi Sensing",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A contemporary in the woods at Chalfont, beside a stream — a glass-gabled great room under skylights, a big kitchen and decks among the trees.",
+  "intro": [
+    "A modern house hidden in spring woodland at the end of a long drive, with a creek running past. Inside, a skylit great room with walls of glass, a chef's kitchen with two islands, and decks that step out into the canopy. Shot at dusk and through the day."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-05-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 251485
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The house in the woods at dusk"
+        },
+        {
+          "n": 11,
+          "name": "aerial",
+          "alt": "The house in the trees from above"
+        },
+        {
+          "n": 14,
+          "name": "glass-gable",
+          "alt": "The glass gable"
+        },
+        {
+          "n": 9,
+          "name": "creek",
+          "alt": "The creek"
+        },
+        {
+          "n": 40,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 44,
+          "name": "great-room",
+          "alt": "The great room"
+        },
+        {
+          "n": 48,
+          "name": "living-room",
+          "alt": "The living room and its windows"
+        },
+        {
+          "n": 37,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 51,
+          "name": "deck",
+          "alt": "The deck in the trees"
+        },
+        {
+          "n": 20,
+          "name": "house-creek",
+          "alt": "The house above the stream"
+        }
+      ]
+    }
+  ]
+}

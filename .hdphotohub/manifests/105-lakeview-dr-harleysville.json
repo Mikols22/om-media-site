@@ -1,0 +1,57 @@
+{
+  "slug": "105-lakeview-dr-harleysville",
+  "b2Prefix": "Galleries/projects/105-lakeview-dr-harleysville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-05-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 267219
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "aerial"
+        },
+        {
+          "n": 7,
+          "name": "front"
+        },
+        {
+          "n": 2,
+          "name": "pool"
+        },
+        {
+          "n": 9,
+          "name": "great-room"
+        },
+        {
+          "n": 12,
+          "name": "kitchen"
+        },
+        {
+          "n": 15,
+          "name": "family-room"
+        },
+        {
+          "n": 16,
+          "name": "deck"
+        },
+        {
+          "n": 21,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 35,
+          "name": "spa"
+        },
+        {
+          "n": 45,
+          "name": "pond"
+        }
+      ]
+    }
+  ]
+}

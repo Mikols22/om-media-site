@@ -1,0 +1,85 @@
+{
+  "slug": "5629-kingfisher-ln-doylestown",
+  "title": "5629 Kingfisher Ln, Doylestown",
+  "type": "Real Estate",
+  "address": "5629 Kingfisher Ln, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "John Grdinich",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone-and-stucco manor in Doylestown with a turret, a lap pool, a loggia and a lower level built for entertaining.",
+  "intro": [
+    "A big European-style house on open land: an arched oak door under a stone turret, stone fireplaces in the dining and family rooms, a library with built-ins, and outside a long pool, a loggia and a deck. The lower level has a carved bar and a stone wine nook."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-04-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 246681
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The stone-and-stucco house"
+        },
+        {
+          "n": 5,
+          "name": "door",
+          "alt": "The arched front door"
+        },
+        {
+          "n": 8,
+          "name": "pool",
+          "alt": "The pool and terraces"
+        },
+        {
+          "n": 14,
+          "name": "loggia",
+          "alt": "The covered loggia"
+        },
+        {
+          "n": 27,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 35,
+          "name": "dining",
+          "alt": "The dining room and stone fireplace"
+        },
+        {
+          "n": 41,
+          "name": "family-room",
+          "alt": "The family room and stone fireplace"
+        },
+        {
+          "n": 43,
+          "name": "library",
+          "alt": "The library"
+        },
+        {
+          "n": 49,
+          "name": "bar",
+          "alt": "The lower-level bar"
+        },
+        {
+          "n": 36,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        }
+      ]
+    }
+  ]
+}

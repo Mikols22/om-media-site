@@ -1,0 +1,57 @@
+{
+  "slug": "2353-lower-barness-rd-warrington",
+  "b2Prefix": "Galleries/projects/2353-lower-barness-rd-warrington",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 287592
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "front"
+        },
+        {
+          "n": 58,
+          "name": "aerial"
+        },
+        {
+          "n": 53,
+          "name": "living-room"
+        },
+        {
+          "n": 52,
+          "name": "dining"
+        },
+        {
+          "n": 51,
+          "name": "kitchen"
+        },
+        {
+          "n": 41,
+          "name": "family-room"
+        },
+        {
+          "n": 37,
+          "name": "loft"
+        },
+        {
+          "n": 31,
+          "name": "primary-bath"
+        },
+        {
+          "n": 10,
+          "name": "deck"
+        },
+        {
+          "n": 8,
+          "name": "pool"
+        }
+      ]
+    }
+  ]
+}

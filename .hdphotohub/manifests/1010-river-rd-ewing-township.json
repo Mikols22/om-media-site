@@ -1,0 +1,49 @@
+{
+  "slug": "1010-river-rd-ewing-township",
+  "b2Prefix": "Galleries/projects/1010-river-rd-ewing-township",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-05-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 261890
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "living-room"
+        },
+        {
+          "n": 8,
+          "name": "great-room"
+        },
+        {
+          "n": 9,
+          "name": "fireplace"
+        },
+        {
+          "n": 11,
+          "name": "dining"
+        },
+        {
+          "n": 14,
+          "name": "kitchen"
+        },
+        {
+          "n": 19,
+          "name": "bedroom"
+        },
+        {
+          "n": 31,
+          "name": "woods"
+        }
+      ]
+    }
+  ]
+}

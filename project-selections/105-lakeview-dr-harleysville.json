@@ -1,0 +1,86 @@
+{
+  "slug": "105-lakeview-dr-harleysville",
+  "title": "105 Lakeview Dr, Harleysville",
+  "type": "Real Estate",
+  "address": "105 Lakeview Dr, Harleysville, PA",
+  "locality": "Harleysville, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A house on a private pond in Harleysville — a stone great room, a skylit family room, decks over the water and a pool with a spa.",
+  "intro": [
+    "A large house built to face its pond: a stone fireplace rising through the great room, a skylit family room and kitchen, a wide deck over the water, and a pool and spa at the water's edge. Shot from the drone and the terraces."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-05-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 267219
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "aerial",
+          "alt": "The house, pool and pond from the air"
+        },
+        {
+          "n": 7,
+          "name": "front",
+          "alt": "The stone entrance"
+        },
+        {
+          "n": 2,
+          "name": "pool",
+          "alt": "The pool and the pond"
+        },
+        {
+          "n": 9,
+          "name": "great-room",
+          "alt": "The great room and stone fireplace"
+        },
+        {
+          "n": 12,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 15,
+          "name": "family-room",
+          "alt": "The skylit family room"
+        },
+        {
+          "n": 16,
+          "name": "deck",
+          "alt": "The deck over the water"
+        },
+        {
+          "n": 21,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 35,
+          "name": "spa",
+          "alt": "The pool and spa"
+        },
+        {
+          "n": 45,
+          "name": "pond",
+          "alt": "The pond and its fountain"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "1414-s-penn-sq-philadelphia",
+  "b2Prefix": "Galleries/projects/1414-s-penn-sq-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-05-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 262480
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "view"
+        },
+        {
+          "n": 1,
+          "name": "living-room"
+        },
+        {
+          "n": 4,
+          "name": "kitchen"
+        },
+        {
+          "n": 7,
+          "name": "dining"
+        },
+        {
+          "n": 12,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 19,
+          "name": "bedroom"
+        },
+        {
+          "n": 22,
+          "name": "primary-bath"
+        },
+        {
+          "n": 29,
+          "name": "terrace"
+        },
+        {
+          "n": 26,
+          "name": "fitness"
+        },
+        {
+          "n": 33,
+          "name": "lounge"
+        }
+      ]
+    }
+  ]
+}

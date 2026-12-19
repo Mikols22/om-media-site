@@ -1,0 +1,57 @@
+{
+  "slug": "5629-kingfisher-ln-doylestown",
+  "b2Prefix": "Galleries/projects/5629-kingfisher-ln-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-04-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 246681
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "door"
+        },
+        {
+          "n": 8,
+          "name": "pool"
+        },
+        {
+          "n": 14,
+          "name": "loggia"
+        },
+        {
+          "n": 27,
+          "name": "kitchen"
+        },
+        {
+          "n": 35,
+          "name": "dining"
+        },
+        {
+          "n": 41,
+          "name": "family-room"
+        },
+        {
+          "n": 43,
+          "name": "library"
+        },
+        {
+          "n": 49,
+          "name": "bar"
+        },
+        {
+          "n": 36,
+          "name": "primary-bedroom"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "465-cafferty-road-pipersville",
+  "title": "465 Cafferty Road, Pipersville",
+  "type": "Real Estate",
+  "address": "465 Cafferty Road, Pipersville, PA",
+  "locality": "Pipersville, PA",
+  "client": {
+    "name": "Nancy Bousum",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A Tuscan-style villa in Pipersville — reclaimed beams, herringbone brick floors, arched passages and stone terraces around a cobbled court.",
+  "intro": [
+    "A house built to feel centuries old: plaster walls, reclaimed timber ceilings, herringbone brick floors and arched doorways, a kitchen built around a brick hearth, and broad stone terraces with a pavilion, all around a cobbled motor court."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-04-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 253094
+      },
+      "images": [
+        {
+          "n": 3,
+          "name": "front",
+          "alt": "The villa and its cobbled court"
+        },
+        {
+          "n": 6,
+          "name": "entrance",
+          "alt": "The arched entrance"
+        },
+        {
+          "n": 11,
+          "name": "living-room",
+          "alt": "The beamed living room"
+        },
+        {
+          "n": 17,
+          "name": "kitchen",
+          "alt": "The kitchen and its brick hearth"
+        },
+        {
+          "n": 21,
+          "name": "kitchen-island",
+          "alt": "The kitchen island"
+        },
+        {
+          "n": 56,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 36,
+          "name": "library",
+          "alt": "The library"
+        },
+        {
+          "n": 37,
+          "name": "hall",
+          "alt": "The brick-floored hall"
+        },
+        {
+          "n": 24,
+          "name": "pavilion",
+          "alt": "The terrace pavilion"
+        },
+        {
+          "n": 19,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        }
+      ]
+    }
+  ]
+}

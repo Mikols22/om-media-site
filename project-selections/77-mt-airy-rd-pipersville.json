@@ -1,0 +1,86 @@
+{
+  "slug": "77-mt-airy-rd-pipersville",
+  "title": "77 Mt Airy Rd, Pipersville",
+  "type": "Real Estate",
+  "address": "77 Mt Airy Rd, Pipersville, PA",
+  "locality": "Pipersville, PA",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A craftsman-style house on the bluffs above the Delaware near Pipersville — timber-framed rooms, a stone fireplace, a spiral stair, a pool and river views.",
+  "intro": [
+    "A big house in the Arts and Crafts spirit, set on wooded land high above the river. Timber beams and fir trim throughout, a great room for a long table, a stone fireplace, a spiral stair to a study, and a pool and stone terrace looking out over the valley."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-05-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 261916
+      },
+      "images": [
+        {
+          "n": 54,
+          "name": "front",
+          "alt": "The craftsman house and its court"
+        },
+        {
+          "n": 20,
+          "name": "river",
+          "alt": "The Delaware from above the house"
+        },
+        {
+          "n": 26,
+          "name": "aerial",
+          "alt": "The house in the woods"
+        },
+        {
+          "n": 51,
+          "name": "great-room",
+          "alt": "The great room"
+        },
+        {
+          "n": 52,
+          "name": "living-room",
+          "alt": "The living room and stone fireplace"
+        },
+        {
+          "n": 55,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 16,
+          "name": "study",
+          "alt": "The study"
+        },
+        {
+          "n": 17,
+          "name": "spiral",
+          "alt": "The spiral stair from above"
+        },
+        {
+          "n": 32,
+          "name": "pool",
+          "alt": "The pool and the view"
+        },
+        {
+          "n": 8,
+          "name": "outdoor-fireplace",
+          "alt": "The outdoor fireplace"
+        }
+      ]
+    }
+  ]
+}

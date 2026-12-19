@@ -1,0 +1,53 @@
+{
+  "slug": "4355-annandale-dr-schwenksville",
+  "b2Prefix": "Galleries/projects/4355-annandale-dr-schwenksville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-05-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 261846
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "foyer"
+        },
+        {
+          "n": 8,
+          "name": "dining"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 10,
+          "name": "breakfast"
+        },
+        {
+          "n": 18,
+          "name": "family-room"
+        },
+        {
+          "n": 23,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 15,
+          "name": "gazebo"
+        },
+        {
+          "n": 42,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

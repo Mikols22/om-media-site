@@ -1,0 +1,75 @@
+{
+  "slug": "1010-river-rd-ewing-township",
+  "title": "1010 River Rd, Ewing Township",
+  "type": "Real Estate",
+  "address": "1010 River Rd, Ewing Township, NJ",
+  "locality": "Ewing Township, NJ",
+  "client": {
+    "name": "Dave Marcolla",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A Cape Cod in Ewing on a wooded lot — a living room with a fireplace and a beamed great room with a stone hearth.",
+  "intro": [
+    "A classic Cape on a deep, wooded lot near the river, with a cosy living room, a sunny dining room and a big timber-ceilinged room with a stone fireplace off the back."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-05-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 261890
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The Cape on its lawn"
+        },
+        {
+          "n": 5,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 8,
+          "name": "great-room",
+          "alt": "The beamed music room"
+        },
+        {
+          "n": 9,
+          "name": "fireplace",
+          "alt": "The music room's stone fireplace"
+        },
+        {
+          "n": 11,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 14,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 19,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        },
+        {
+          "n": 31,
+          "name": "woods",
+          "alt": "The woods behind the house"
+        }
+      ]
+    }
+  ]
+}

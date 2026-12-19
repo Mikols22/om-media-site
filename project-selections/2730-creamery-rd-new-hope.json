@@ -1,0 +1,85 @@
+{
+  "slug": "2730-creamery-rd-new-hope",
+  "title": "2730 Creamery Rd, New Hope",
+  "type": "Real Estate",
+  "address": "2730 Creamery Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A renovated stone house in New Hope — beamed rooms, exposed stone walls, a blue-grey kitchen and a deck over a stream, with farmland beyond.",
+  "intro": [
+    "An old stone house carefully renovated: original beams and stone walls alongside a new blue-grey kitchen with a big range, fireplaces on every level, and a deck looking down onto a stream in the woods."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-04-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 257859
+      },
+      "images": [
+        {
+          "n": 4,
+          "name": "front",
+          "alt": "The stone house and its red door"
+        },
+        {
+          "n": 1,
+          "name": "approach",
+          "alt": "The house from the drive"
+        },
+        {
+          "n": 13,
+          "name": "fields",
+          "alt": "The fields beyond"
+        },
+        {
+          "n": 10,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 14,
+          "name": "living-room",
+          "alt": "The living room and stone wall"
+        },
+        {
+          "n": 23,
+          "name": "dining",
+          "alt": "The beamed dining room"
+        },
+        {
+          "n": 24,
+          "name": "sitting-room",
+          "alt": "The sitting room"
+        },
+        {
+          "n": 34,
+          "name": "family-room",
+          "alt": "The lower-level family room"
+        },
+        {
+          "n": 40,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 42,
+          "name": "deck",
+          "alt": "The deck over the stream"
+        }
+      ]
+    }
+  ]
+}

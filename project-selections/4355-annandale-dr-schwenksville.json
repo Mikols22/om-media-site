@@ -1,0 +1,80 @@
+{
+  "slug": "4355-annandale-dr-schwenksville",
+  "title": "4355 Annandale Dr, Schwenksville",
+  "type": "Real Estate",
+  "address": "4355 Annandale Dr, Schwenksville, PA",
+  "locality": "Schwenksville, PA",
+  "client": {
+    "name": "Susan Langenstein",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A brick-front colonial in Schwenksville with a two-storey foyer and family room, a white kitchen and a deck with a covered gazebo.",
+  "intro": [
+    "A big family house on an open lot: a dramatic two-storey foyer and family room, a white kitchen with a breakfast room in navy, and a long deck with a covered dining gazebo."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-05-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 261846
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The brick-front colonial"
+        },
+        {
+          "n": 5,
+          "name": "foyer",
+          "alt": "The two-storey foyer"
+        },
+        {
+          "n": 8,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 10,
+          "name": "breakfast",
+          "alt": "The breakfast room"
+        },
+        {
+          "n": 18,
+          "name": "family-room",
+          "alt": "The family room and fireplace"
+        },
+        {
+          "n": 23,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 15,
+          "name": "gazebo",
+          "alt": "The covered deck"
+        },
+        {
+          "n": 42,
+          "name": "rear",
+          "alt": "The back of the house"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "1176-river-rd-ewing-township",
+  "b2Prefix": "Galleries/projects/1176-river-rd-ewing-township",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-04-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 245427
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "aerial"
+        },
+        {
+          "n": 4,
+          "name": "river"
+        },
+        {
+          "n": 7,
+          "name": "front"
+        },
+        {
+          "n": 9,
+          "name": "foyer"
+        },
+        {
+          "n": 19,
+          "name": "family-room"
+        },
+        {
+          "n": 22,
+          "name": "kitchen"
+        },
+        {
+          "n": 24,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 12,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 15,
+          "name": "primary-bath"
+        },
+        {
+          "n": 27,
+          "name": "theater"
+        }
+      ]
+    }
+  ]
+}

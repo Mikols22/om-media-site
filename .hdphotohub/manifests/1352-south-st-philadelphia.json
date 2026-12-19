@@ -1,0 +1,53 @@
+{
+  "slug": "1352-south-st-philadelphia",
+  "b2Prefix": "Galleries/projects/1352-south-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-04-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 249749
+      },
+      "select": [
+        {
+          "n": 44,
+          "name": "building"
+        },
+        {
+          "n": 19,
+          "name": "loft"
+        },
+        {
+          "n": 15,
+          "name": "kitchen"
+        },
+        {
+          "n": 18,
+          "name": "stair"
+        },
+        {
+          "n": 27,
+          "name": "bath"
+        },
+        {
+          "n": 30,
+          "name": "mezzanine"
+        },
+        {
+          "n": 5,
+          "name": "terrace"
+        },
+        {
+          "n": 6,
+          "name": "terrace-glass"
+        },
+        {
+          "n": 31,
+          "name": "lobby"
+        }
+      ]
+    }
+  ]
+}

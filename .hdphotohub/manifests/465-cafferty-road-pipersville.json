@@ -1,0 +1,57 @@
+{
+  "slug": "465-cafferty-road-pipersville",
+  "b2Prefix": "Galleries/projects/465-cafferty-road-pipersville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-04-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 253094
+      },
+      "select": [
+        {
+          "n": 3,
+          "name": "front"
+        },
+        {
+          "n": 6,
+          "name": "entrance"
+        },
+        {
+          "n": 11,
+          "name": "living-room"
+        },
+        {
+          "n": 17,
+          "name": "kitchen"
+        },
+        {
+          "n": 21,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 56,
+          "name": "dining"
+        },
+        {
+          "n": 36,
+          "name": "library"
+        },
+        {
+          "n": 37,
+          "name": "hall"
+        },
+        {
+          "n": 24,
+          "name": "pavilion"
+        },
+        {
+          "n": 19,
+          "name": "primary-bedroom"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "365-ridge-ave-newtown",
+  "title": "365 Ridge Ave, Newtown",
+  "type": "Real Estate",
+  "address": "365 Ridge Ave, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A brick colonial in Newtown with a pool and pavilion, a conservatory, a panelled library and a lower level with a bar and wine room.",
+  "intro": [
+    "A large house on landscaped grounds, shot inside and from the air: a curving stair, a white kitchen with a long island, a glass-roofed conservatory, a wood-panelled library, and a finished lower level with a full bar and wine cellar. Outside, a pool with a pavilion."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-05-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 265106
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "front",
+          "alt": "The brick house and its gardens"
+        },
+        {
+          "n": 1,
+          "name": "aerial",
+          "alt": "The house and pool from the air"
+        },
+        {
+          "n": 5,
+          "name": "pool",
+          "alt": "The pool and pavilion"
+        },
+        {
+          "n": 9,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 12,
+          "name": "family-room",
+          "alt": "The family room and stone fireplace"
+        },
+        {
+          "n": 15,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 18,
+          "name": "sunroom",
+          "alt": "The conservatory"
+        },
+        {
+          "n": 23,
+          "name": "library",
+          "alt": "The panelled library"
+        },
+        {
+          "n": 30,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 40,
+          "name": "bar",
+          "alt": "The lower-level bar"
+        }
+      ]
+    }
+  ]
+}

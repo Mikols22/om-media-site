@@ -1,0 +1,57 @@
+{
+  "slug": "365-ridge-ave-newtown",
+  "b2Prefix": "Galleries/projects/365-ridge-ave-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-05-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 265106
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "front"
+        },
+        {
+          "n": 1,
+          "name": "aerial"
+        },
+        {
+          "n": 5,
+          "name": "pool"
+        },
+        {
+          "n": 9,
+          "name": "foyer"
+        },
+        {
+          "n": 12,
+          "name": "family-room"
+        },
+        {
+          "n": 15,
+          "name": "kitchen"
+        },
+        {
+          "n": 18,
+          "name": "sunroom"
+        },
+        {
+          "n": 23,
+          "name": "library"
+        },
+        {
+          "n": 30,
+          "name": "primary-bath"
+        },
+        {
+          "n": 40,
+          "name": "bar"
+        }
+      ]
+    }
+  ]
+}

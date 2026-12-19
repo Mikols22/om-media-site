@@ -1,0 +1,80 @@
+{
+  "slug": "1352-south-st-philadelphia",
+  "title": "1352 South St, Philadelphia",
+  "type": "Real Estate",
+  "address": "1352 South St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Allen Kravitz",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A two-level loft on South Street — a double-height wall of glass, a floating stair against exposed brick and a terrace with skyline views.",
+  "intro": [
+    "A loft in a modern South Street building: double-height glass, a steel stair climbing past a wall of exposed brick, a granite kitchen, and a long private terrace looking across to the Center City towers."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-04-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 249749
+      },
+      "images": [
+        {
+          "n": 44,
+          "name": "building",
+          "alt": "The 1352 Lofts building"
+        },
+        {
+          "n": 19,
+          "name": "loft",
+          "alt": "The double-height living room"
+        },
+        {
+          "n": 15,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 18,
+          "name": "stair",
+          "alt": "The stair and brick wall"
+        },
+        {
+          "n": 27,
+          "name": "bath",
+          "alt": "The bath"
+        },
+        {
+          "n": 30,
+          "name": "mezzanine",
+          "alt": "The mezzanine"
+        },
+        {
+          "n": 5,
+          "name": "terrace",
+          "alt": "The terrace and skyline"
+        },
+        {
+          "n": 6,
+          "name": "terrace-glass",
+          "alt": "The terrace along the glass"
+        },
+        {
+          "n": 31,
+          "name": "lobby",
+          "alt": "The lobby"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "1134-upper-state-rd-chalfont",
+  "b2Prefix": "Galleries/projects/1134-upper-state-rd-chalfont",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-05-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 251485
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 11,
+          "name": "aerial"
+        },
+        {
+          "n": 14,
+          "name": "glass-gable"
+        },
+        {
+          "n": 9,
+          "name": "creek"
+        },
+        {
+          "n": 40,
+          "name": "kitchen"
+        },
+        {
+          "n": 44,
+          "name": "great-room"
+        },
+        {
+          "n": 48,
+          "name": "living-room"
+        },
+        {
+          "n": 37,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 51,
+          "name": "deck"
+        },
+        {
+          "n": 20,
+          "name": "house-creek"
+        }
+      ]
+    }
+  ]
+}

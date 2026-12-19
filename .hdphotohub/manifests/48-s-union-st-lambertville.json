@@ -1,0 +1,57 @@
+{
+  "slug": "48-s-union-st-lambertville",
+  "b2Prefix": "Galleries/projects/48-s-union-st-lambertville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-05-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 261343
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 7,
+          "name": "living-room"
+        },
+        {
+          "n": 10,
+          "name": "dining"
+        },
+        {
+          "n": 12,
+          "name": "kitchen"
+        },
+        {
+          "n": 15,
+          "name": "bedroom"
+        },
+        {
+          "n": 24,
+          "name": "bath"
+        },
+        {
+          "n": 26,
+          "name": "studio"
+        },
+        {
+          "n": 32,
+          "name": "studio-living"
+        },
+        {
+          "n": 40,
+          "name": "garden"
+        },
+        {
+          "n": 41,
+          "name": "garden-house"
+        }
+      ]
+    }
+  ]
+}

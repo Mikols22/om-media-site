@@ -1,0 +1,86 @@
+{
+  "slug": "1176-river-rd-ewing-township",
+  "title": "1176 River Rd, Ewing Township",
+  "type": "Real Estate",
+  "address": "1176 River Rd, Ewing Township, NJ",
+  "locality": "Ewing Township, NJ",
+  "client": {
+    "name": "Maryanne Gallagher",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone-and-stucco house in Ewing above the Delaware — a cherry kitchen with two islands, a family room and primary suite with stone fireplaces, and a home theatre.",
+  "intro": [
+    "A large house above the river road with the Delaware just below, shot in spring. Inside: a two-storey foyer with an inlaid floor, a big cherry kitchen, stone fireplaces in the family room and primary suite, and a lower level with a theatre and gym."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-04-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 245427
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "aerial",
+          "alt": "The house above the river road"
+        },
+        {
+          "n": 4,
+          "name": "river",
+          "alt": "The Delaware from above"
+        },
+        {
+          "n": 7,
+          "name": "front",
+          "alt": "The house and its terraced lawn"
+        },
+        {
+          "n": 9,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 19,
+          "name": "family-room",
+          "alt": "The family room and stone fireplace"
+        },
+        {
+          "n": 22,
+          "name": "kitchen",
+          "alt": "The kitchen and dining area"
+        },
+        {
+          "n": 24,
+          "name": "kitchen-island",
+          "alt": "The kitchen islands"
+        },
+        {
+          "n": 12,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom and fireplace"
+        },
+        {
+          "n": 15,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 27,
+          "name": "theater",
+          "alt": "The home theatre"
+        }
+      ]
+    }
+  ]
+}

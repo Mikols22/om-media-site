@@ -1,0 +1,57 @@
+{
+  "slug": "2730-creamery-rd-new-hope",
+  "b2Prefix": "Galleries/projects/2730-creamery-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-04-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 257859
+      },
+      "select": [
+        {
+          "n": 4,
+          "name": "front"
+        },
+        {
+          "n": 1,
+          "name": "approach"
+        },
+        {
+          "n": 13,
+          "name": "fields"
+        },
+        {
+          "n": 10,
+          "name": "kitchen"
+        },
+        {
+          "n": 14,
+          "name": "living-room"
+        },
+        {
+          "n": 23,
+          "name": "dining"
+        },
+        {
+          "n": 24,
+          "name": "sitting-room"
+        },
+        {
+          "n": 34,
+          "name": "family-room"
+        },
+        {
+          "n": 40,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 42,
+          "name": "deck"
+        }
+      ]
+    }
+  ]
+}

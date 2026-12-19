@@ -1,0 +1,75 @@
+{
+  "slug": "1812-jazz-dr-phoenixville",
+  "title": "1812 Jazz Dr, Phoenixville",
+  "type": "Real Estate",
+  "address": "1812 Jazz Dr, Phoenixville, PA",
+  "locality": "Phoenixville, PA",
+  "client": {
+    "name": "Mark Hildebrand",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "An end-unit townhouse in Phoenixville with arched windows, a billiards room, a cherry kitchen and a deck over the green.",
+  "intro": [
+    "A big end-unit townhouse on a corner: a light-filled main level with arched windows, a family room and billiards area, a cherry kitchen opening onto a deck, and a primary suite with a soaking tub."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-04-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 247679
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The townhouse on its corner"
+        },
+        {
+          "n": 6,
+          "name": "great-room",
+          "alt": "The arched windows and billiards room"
+        },
+        {
+          "n": 10,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 17,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 18,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 23,
+          "name": "deck",
+          "alt": "The deck"
+        },
+        {
+          "n": 32,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 34,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        }
+      ]
+    }
+  ]
+}

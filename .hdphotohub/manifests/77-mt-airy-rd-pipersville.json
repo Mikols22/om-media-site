@@ -1,0 +1,57 @@
+{
+  "slug": "77-mt-airy-rd-pipersville",
+  "b2Prefix": "Galleries/projects/77-mt-airy-rd-pipersville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-05-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 261916
+      },
+      "select": [
+        {
+          "n": 54,
+          "name": "front"
+        },
+        {
+          "n": 20,
+          "name": "river"
+        },
+        {
+          "n": 26,
+          "name": "aerial"
+        },
+        {
+          "n": 51,
+          "name": "great-room"
+        },
+        {
+          "n": 52,
+          "name": "living-room"
+        },
+        {
+          "n": 55,
+          "name": "kitchen"
+        },
+        {
+          "n": 16,
+          "name": "study"
+        },
+        {
+          "n": 17,
+          "name": "spiral"
+        },
+        {
+          "n": 32,
+          "name": "pool"
+        },
+        {
+          "n": 8,
+          "name": "outdoor-fireplace"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "1812-jazz-dr-phoenixville",
+  "b2Prefix": "Galleries/projects/1812-jazz-dr-phoenixville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-04-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 247679
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 6,
+          "name": "great-room"
+        },
+        {
+          "n": 10,
+          "name": "family-room"
+        },
+        {
+          "n": 17,
+          "name": "dining"
+        },
+        {
+          "n": 18,
+          "name": "kitchen"
+        },
+        {
+          "n": 23,
+          "name": "deck"
+        },
+        {
+          "n": 32,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 34,
+          "name": "primary-bath"
+        }
+      ]
+    }
+  ]
+}

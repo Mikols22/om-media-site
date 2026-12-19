@@ -1,0 +1,85 @@
+{
+  "slug": "1414-s-penn-sq-philadelphia",
+  "title": "1414 S. Penn Sq, Philadelphia",
+  "type": "Real Estate",
+  "address": "1414 S. Penn Sq, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Katerina Dimitriadis",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A condominium at Penn Square facing City Hall — floor-to-ceiling glass, a dark-wood kitchen, marble baths and a residents' terrace beside City Hall's tower.",
+  "intro": [
+    "A high-floor residence right on City Hall, shot through dusk: glass walls over Center City, a dark-wood and granite kitchen, a marble bath, and the building's terrace, lounge and gym looking straight at the tower."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-05-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 262480
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "view",
+          "alt": "The view at dusk"
+        },
+        {
+          "n": 1,
+          "name": "living-room",
+          "alt": "The living room and its windows"
+        },
+        {
+          "n": 4,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 7,
+          "name": "dining",
+          "alt": "The living room at dusk"
+        },
+        {
+          "n": 12,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 19,
+          "name": "bedroom",
+          "alt": "A bedroom and City Hall"
+        },
+        {
+          "n": 22,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 29,
+          "name": "terrace",
+          "alt": "The terrace and City Hall"
+        },
+        {
+          "n": 26,
+          "name": "fitness",
+          "alt": "The fitness centre"
+        },
+        {
+          "n": 33,
+          "name": "lounge",
+          "alt": "The residents' lounge"
+        }
+      ]
+    }
+  ]
+}

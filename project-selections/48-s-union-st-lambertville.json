@@ -1,0 +1,85 @@
+{
+  "slug": "48-s-union-st-lambertville",
+  "title": "48 S Union St, Lambertville",
+  "type": "Real Estate",
+  "address": "48 S Union St, Lambertville, NJ",
+  "locality": "Lambertville, NJ",
+  "client": {
+    "name": "Stefan Dahlmark",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A cottage and studio in Lambertville — a vaulted living room with a white plaster fireplace, a studio under steel trusses and a walled garden with a fountain.",
+  "intro": [
+    "Two buildings around a garden: a steep-gabled cottage with a vaulted living room and a sculptural white fireplace, and behind it a converted studio with exposed trusses and skylights. Between them, a walled garden with paths and a fountain."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-05-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 261343
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The cottage on South Union Street"
+        },
+        {
+          "n": 7,
+          "name": "living-room",
+          "alt": "The vaulted living room and fireplace"
+        },
+        {
+          "n": 10,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 12,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 15,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        },
+        {
+          "n": 24,
+          "name": "bath",
+          "alt": "The bath and its tub"
+        },
+        {
+          "n": 26,
+          "name": "studio",
+          "alt": "The studio under the trusses"
+        },
+        {
+          "n": 32,
+          "name": "studio-living",
+          "alt": "The studio living space"
+        },
+        {
+          "n": 40,
+          "name": "garden",
+          "alt": "The garden and fountain"
+        },
+        {
+          "n": 41,
+          "name": "garden-house",
+          "alt": "The studio from the garden"
+        }
+      ]
+    }
+  ]
+}

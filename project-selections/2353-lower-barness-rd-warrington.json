@@ -1,0 +1,86 @@
+{
+  "slug": "2353-lower-barness-rd-warrington",
+  "title": "2353 Lower Barness Rd, Warrington",
+  "type": "Real Estate",
+  "address": "2353 Lower Barness Rd, Warrington, PA",
+  "locality": "Warrington, PA",
+  "client": {
+    "name": "Clinton Polchan",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A brick colonial in Warrington with deep gardens, a pool, a wraparound deck and a primary bath in white marble.",
+  "intro": [
+    "A classic center-hall house with gardens all the way round: brick paths, a big deck, a fire-pit terrace and a pool among the trees. Inside, a living room with a fireplace, a cherry kitchen open to the family room, and a newly done marble bath."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-06-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 287592
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "front",
+          "alt": "The brick colonial and its gardens"
+        },
+        {
+          "n": 58,
+          "name": "aerial",
+          "alt": "The pool and garden from above"
+        },
+        {
+          "n": 53,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 52,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 51,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 41,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 37,
+          "name": "loft",
+          "alt": "The beamed loft room"
+        },
+        {
+          "n": 31,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 10,
+          "name": "deck",
+          "alt": "The deck"
+        },
+        {
+          "n": 8,
+          "name": "pool",
+          "alt": "The pool"
+        }
+      ]
+    }
+  ]
+}
