@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-riegelsville-april-2021",
+  "title": "A Home in Riegelsville — April 2021",
+  "type": "Commercial",
+  "locality": "Riegelsville, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Riegelsville, photographed in April 2021.",
+  "intro": [
+    "Residential photography in Riegelsville: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2021",
+      "date": "2021-04-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 225931
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Riegelsville — photo 1"
+        },
+        {
+          "n": 16,
+          "name": "photo-02",
+          "alt": "A home in Riegelsville — photo 2"
+        },
+        {
+          "n": 30,
+          "name": "photo-03",
+          "alt": "A home in Riegelsville — photo 3"
+        },
+        {
+          "n": 45,
+          "name": "photo-04",
+          "alt": "A home in Riegelsville — photo 4"
+        },
+        {
+          "n": 60,
+          "name": "photo-05",
+          "alt": "A home in Riegelsville — photo 5"
+        },
+        {
+          "n": 75,
+          "name": "photo-06",
+          "alt": "A home in Riegelsville — photo 6"
+        },
+        {
+          "n": 89,
+          "name": "photo-07",
+          "alt": "A home in Riegelsville — photo 7"
+        },
+        {
+          "n": 104,
+          "name": "photo-08",
+          "alt": "A home in Riegelsville — photo 8"
+        }
+      ]
+    }
+  ]
+}

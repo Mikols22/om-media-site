@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-schwenksville-january-2023",
+  "b2Prefix": "Galleries/projects/a-home-in-schwenksville-january-2023",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2023",
+      "date": "2023-01-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 835670
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 13,
+          "name": "photo-02"
+        },
+        {
+          "n": 24,
+          "name": "photo-03"
+        },
+        {
+          "n": 36,
+          "name": "photo-04"
+        },
+        {
+          "n": 48,
+          "name": "photo-05"
+        },
+        {
+          "n": 60,
+          "name": "photo-06"
+        },
+        {
+          "n": 71,
+          "name": "photo-07"
+        },
+        {
+          "n": 83,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

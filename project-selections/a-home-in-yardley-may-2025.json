@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-yardley-may-2025",
+  "title": "A Home in Yardley — May 2025",
+  "type": "Commercial",
+  "locality": "Yardley, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Yardley, photographed in May 2025.",
+  "intro": [
+    "Residential photography in Yardley: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2025",
+      "date": "2025-05-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2208171
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "photo-01",
+          "alt": "A home in Yardley — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "A home in Yardley — photo 2"
+        },
+        {
+          "n": 20,
+          "name": "photo-03",
+          "alt": "A home in Yardley — photo 3"
+        },
+        {
+          "n": 30,
+          "name": "photo-04",
+          "alt": "A home in Yardley — photo 4"
+        },
+        {
+          "n": 40,
+          "name": "photo-05",
+          "alt": "A home in Yardley — photo 5"
+        },
+        {
+          "n": 50,
+          "name": "photo-06",
+          "alt": "A home in Yardley — photo 6"
+        },
+        {
+          "n": 59,
+          "name": "photo-07",
+          "alt": "A home in Yardley — photo 7"
+        },
+        {
+          "n": 69,
+          "name": "photo-08",
+          "alt": "A home in Yardley — photo 8"
+        }
+      ]
+    }
+  ]
+}

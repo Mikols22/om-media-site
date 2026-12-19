@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-telford-february-2024",
+  "title": "A Home in Telford — February 2024",
+  "type": "Commercial",
+  "locality": "Telford, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Telford, photographed in February 2024.",
+  "intro": [
+    "Residential photography in Telford: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2024",
+      "date": "2024-02-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1318453
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Telford — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "A home in Telford — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "A home in Telford — photo 3"
+        },
+        {
+          "n": 15,
+          "name": "photo-04",
+          "alt": "A home in Telford — photo 4"
+        },
+        {
+          "n": 19,
+          "name": "photo-05",
+          "alt": "A home in Telford — photo 5"
+        },
+        {
+          "n": 24,
+          "name": "photo-06",
+          "alt": "A home in Telford — photo 6"
+        },
+        {
+          "n": 28,
+          "name": "photo-07",
+          "alt": "A home in Telford — photo 7"
+        },
+        {
+          "n": 33,
+          "name": "photo-08",
+          "alt": "A home in Telford — photo 8"
+        }
+      ]
+    }
+  ]
+}

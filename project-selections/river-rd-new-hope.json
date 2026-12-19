@@ -1,0 +1,75 @@
+{
+  "slug": "river-rd-new-hope",
+  "title": "River Rd, New Hope",
+  "type": "Real Estate",
+  "address": "River Rd, New Hope, Penn",
+  "locality": "New Hope, Penn",
+  "client": {
+    "name": "Louise Williamson",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "River Rd in New Hope — listing photography for Louise Williamson, July 2021.",
+  "intro": [
+    "Photographed for Louise Williamson's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2021",
+      "date": "2021-07-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 308212
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "River Rd, New Hope — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "River Rd, New Hope — photo 2"
+        },
+        {
+          "n": 15,
+          "name": "photo-03",
+          "alt": "River Rd, New Hope — photo 3"
+        },
+        {
+          "n": 22,
+          "name": "photo-04",
+          "alt": "River Rd, New Hope — photo 4"
+        },
+        {
+          "n": 28,
+          "name": "photo-05",
+          "alt": "River Rd, New Hope — photo 5"
+        },
+        {
+          "n": 35,
+          "name": "photo-06",
+          "alt": "River Rd, New Hope — photo 6"
+        },
+        {
+          "n": 42,
+          "name": "photo-07",
+          "alt": "River Rd, New Hope — photo 7"
+        },
+        {
+          "n": 49,
+          "name": "photo-08",
+          "alt": "River Rd, New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}

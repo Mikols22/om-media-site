@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-ringoes-august-2021",
+  "title": "A Home in Ringoes — August 2021",
+  "type": "Commercial",
+  "locality": "Ringoes, NJ",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Ringoes, photographed in August 2021.",
+  "intro": [
+    "Residential photography in Ringoes: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2021",
+      "date": "2021-08-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 338359
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Ringoes — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "A home in Ringoes — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "A home in Ringoes — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "A home in Ringoes — photo 4"
+        },
+        {
+          "n": 17,
+          "name": "photo-05",
+          "alt": "A home in Ringoes — photo 5"
+        },
+        {
+          "n": 21,
+          "name": "photo-06",
+          "alt": "A home in Ringoes — photo 6"
+        },
+        {
+          "n": 25,
+          "name": "photo-07",
+          "alt": "A home in Ringoes — photo 7"
+        },
+        {
+          "n": 29,
+          "name": "photo-08",
+          "alt": "A home in Ringoes — photo 8"
+        }
+      ]
+    }
+  ]
+}

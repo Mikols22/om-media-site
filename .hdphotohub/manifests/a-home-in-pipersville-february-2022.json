@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-pipersville-february-2022",
+  "b2Prefix": "Galleries/projects/a-home-in-pipersville-february-2022",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2022",
+      "date": "2022-02-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 480370
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 11,
+          "name": "photo-04"
+        },
+        {
+          "n": 14,
+          "name": "photo-05"
+        },
+        {
+          "n": 17,
+          "name": "photo-06"
+        },
+        {
+          "n": 21,
+          "name": "photo-07"
+        },
+        {
+          "n": 24,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

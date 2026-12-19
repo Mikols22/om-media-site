@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-pocono-pines-june-2022",
+  "title": "A Home in Pocono Pines — June 2022",
+  "type": "Commercial",
+  "locality": "Pocono Pines, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Pocono Pines, photographed in June 2022.",
+  "intro": [
+    "Residential photography in Pocono Pines: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2022",
+      "date": "2022-06-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 586802
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Pocono Pines — photo 1"
+        },
+        {
+          "n": 15,
+          "name": "photo-02",
+          "alt": "A home in Pocono Pines — photo 2"
+        },
+        {
+          "n": 30,
+          "name": "photo-03",
+          "alt": "A home in Pocono Pines — photo 3"
+        },
+        {
+          "n": 44,
+          "name": "photo-04",
+          "alt": "A home in Pocono Pines — photo 4"
+        },
+        {
+          "n": 58,
+          "name": "photo-05",
+          "alt": "A home in Pocono Pines — photo 5"
+        },
+        {
+          "n": 72,
+          "name": "photo-06",
+          "alt": "A home in Pocono Pines — photo 6"
+        },
+        {
+          "n": 87,
+          "name": "photo-07",
+          "alt": "A home in Pocono Pines — photo 7"
+        },
+        {
+          "n": 101,
+          "name": "photo-08",
+          "alt": "A home in Pocono Pines — photo 8"
+        }
+      ]
+    }
+  ]
+}

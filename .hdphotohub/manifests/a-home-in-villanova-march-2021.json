@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-villanova-march-2021",
+  "b2Prefix": "Galleries/projects/a-home-in-villanova-march-2021",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2021",
+      "date": "2021-03-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 225577
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 10,
+          "name": "photo-02"
+        },
+        {
+          "n": 20,
+          "name": "photo-03"
+        },
+        {
+          "n": 29,
+          "name": "photo-04"
+        },
+        {
+          "n": 38,
+          "name": "photo-05"
+        },
+        {
+          "n": 47,
+          "name": "photo-06"
+        },
+        {
+          "n": 57,
+          "name": "photo-07"
+        },
+        {
+          "n": 66,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

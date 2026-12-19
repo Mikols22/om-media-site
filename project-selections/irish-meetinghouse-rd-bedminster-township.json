@@ -1,0 +1,75 @@
+{
+  "slug": "irish-meetinghouse-rd-bedminster-township",
+  "title": "Irish Meetinghouse Rd, Bedminster Township",
+  "type": "Real Estate",
+  "address": "Irish Meetinghouse Rd, Bedminster Township, PA",
+  "locality": "Bedminster Township, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "Irish Meetinghouse Rd in Bedminster Township — listing photography for Cary Simons, August 2021.",
+  "intro": [
+    "Photographed for Cary Simons's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2021",
+      "date": "2021-08-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 335938
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Irish Meetinghouse Rd, Bedminster Township — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "Irish Meetinghouse Rd, Bedminster Township — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "Irish Meetinghouse Rd, Bedminster Township — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "Irish Meetinghouse Rd, Bedminster Township — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "Irish Meetinghouse Rd, Bedminster Township — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "Irish Meetinghouse Rd, Bedminster Township — photo 6"
+        },
+        {
+          "n": 17,
+          "name": "photo-07",
+          "alt": "Irish Meetinghouse Rd, Bedminster Township — photo 7"
+        },
+        {
+          "n": 20,
+          "name": "photo-08",
+          "alt": "Irish Meetinghouse Rd, Bedminster Township — photo 8"
+        }
+      ]
+    }
+  ]
+}

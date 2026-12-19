@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-rocky-hill-september-2024",
+  "title": "A Home in Rocky Hill — September 2024",
+  "type": "Commercial",
+  "locality": "Rocky Hill, NJ",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Rocky Hill, photographed in September 2024.",
+  "intro": [
+    "Residential photography in Rocky Hill: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2024",
+      "date": "2024-09-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1738212
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Rocky Hill — photo 1"
+        },
+        {
+          "n": 13,
+          "name": "photo-02",
+          "alt": "A home in Rocky Hill — photo 2"
+        },
+        {
+          "n": 25,
+          "name": "photo-03",
+          "alt": "A home in Rocky Hill — photo 3"
+        },
+        {
+          "n": 37,
+          "name": "photo-04",
+          "alt": "A home in Rocky Hill — photo 4"
+        },
+        {
+          "n": 49,
+          "name": "photo-05",
+          "alt": "A home in Rocky Hill — photo 5"
+        },
+        {
+          "n": 61,
+          "name": "photo-06",
+          "alt": "A home in Rocky Hill — photo 6"
+        },
+        {
+          "n": 73,
+          "name": "photo-07",
+          "alt": "A home in Rocky Hill — photo 7"
+        },
+        {
+          "n": 85,
+          "name": "photo-08",
+          "alt": "A home in Rocky Hill — photo 8"
+        }
+      ]
+    }
+  ]
+}

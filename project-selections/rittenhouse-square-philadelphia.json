@@ -1,0 +1,126 @@
+{
+  "slug": "rittenhouse-square-philadelphia",
+  "title": "Rittenhouse Square, Philadelphia",
+  "type": "Real Estate",
+  "address": "Rittenhouse Square, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Alon Seltzer",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "Rittenhouse Square in Philadelphia — listing photography for Alon Seltzer, April 2024.",
+  "intro": [
+    "Photographed for Alon Seltzer's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2024",
+      "date": "2024-04-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1436015
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Rittenhouse Square, Philadelphia — photo 1"
+        },
+        {
+          "n": 13,
+          "name": "photo-02",
+          "alt": "Rittenhouse Square, Philadelphia — photo 2"
+        },
+        {
+          "n": 26,
+          "name": "photo-03",
+          "alt": "Rittenhouse Square, Philadelphia — photo 3"
+        },
+        {
+          "n": 38,
+          "name": "photo-04",
+          "alt": "Rittenhouse Square, Philadelphia — photo 4"
+        },
+        {
+          "n": 51,
+          "name": "photo-05",
+          "alt": "Rittenhouse Square, Philadelphia — photo 5"
+        },
+        {
+          "n": 63,
+          "name": "photo-06",
+          "alt": "Rittenhouse Square, Philadelphia — photo 6"
+        },
+        {
+          "n": 76,
+          "name": "photo-07",
+          "alt": "Rittenhouse Square, Philadelphia — photo 7"
+        },
+        {
+          "n": 88,
+          "name": "photo-08",
+          "alt": "Rittenhouse Square, Philadelphia — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s767572",
+      "label": "October 2022",
+      "date": "2022-10-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 767572
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Rittenhouse Square, Philadelphia — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "Rittenhouse Square, Philadelphia — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "Rittenhouse Square, Philadelphia — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "Rittenhouse Square, Philadelphia — photo 4"
+        },
+        {
+          "n": 14,
+          "name": "photo-05",
+          "alt": "Rittenhouse Square, Philadelphia — photo 5"
+        },
+        {
+          "n": 17,
+          "name": "photo-06",
+          "alt": "Rittenhouse Square, Philadelphia — photo 6"
+        },
+        {
+          "n": 20,
+          "name": "photo-07",
+          "alt": "Rittenhouse Square, Philadelphia — photo 7"
+        },
+        {
+          "n": 23,
+          "name": "photo-08",
+          "alt": "Rittenhouse Square, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

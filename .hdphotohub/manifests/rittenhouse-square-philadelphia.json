@@ -1,0 +1,92 @@
+{
+  "slug": "rittenhouse-square-philadelphia",
+  "b2Prefix": "Galleries/projects/rittenhouse-square-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2024",
+      "date": "2024-04-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1436015
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 13,
+          "name": "photo-02"
+        },
+        {
+          "n": 26,
+          "name": "photo-03"
+        },
+        {
+          "n": 38,
+          "name": "photo-04"
+        },
+        {
+          "n": 51,
+          "name": "photo-05"
+        },
+        {
+          "n": 63,
+          "name": "photo-06"
+        },
+        {
+          "n": 76,
+          "name": "photo-07"
+        },
+        {
+          "n": 88,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s767572",
+      "label": "October 2022",
+      "date": "2022-10-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 767572
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 14,
+          "name": "photo-05"
+        },
+        {
+          "n": 17,
+          "name": "photo-06"
+        },
+        {
+          "n": 20,
+          "name": "photo-07"
+        },
+        {
+          "n": 23,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

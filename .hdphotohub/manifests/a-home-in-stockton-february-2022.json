@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-stockton-february-2022",
+  "b2Prefix": "Galleries/projects/a-home-in-stockton-february-2022",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2022",
+      "date": "2022-02-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 477911
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 15,
+          "name": "photo-03"
+        },
+        {
+          "n": 22,
+          "name": "photo-04"
+        },
+        {
+          "n": 30,
+          "name": "photo-05"
+        },
+        {
+          "n": 37,
+          "name": "photo-06"
+        },
+        {
+          "n": 44,
+          "name": "photo-07"
+        },
+        {
+          "n": 51,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

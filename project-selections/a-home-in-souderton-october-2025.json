@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-souderton-october-2025",
+  "title": "A Home in Souderton — October 2025",
+  "type": "Commercial",
+  "locality": "Souderton, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Souderton, photographed in October 2025.",
+  "intro": [
+    "Residential photography in Souderton: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2025",
+      "date": "2025-10-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2613202
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Souderton — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "A home in Souderton — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "A home in Souderton — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "A home in Souderton — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "A home in Souderton — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "A home in Souderton — photo 6"
+        },
+        {
+          "n": 18,
+          "name": "photo-07",
+          "alt": "A home in Souderton — photo 7"
+        },
+        {
+          "n": 21,
+          "name": "photo-08",
+          "alt": "A home in Souderton — photo 8"
+        }
+      ]
+    }
+  ]
+}

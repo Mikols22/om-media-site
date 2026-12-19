@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-pipersville-august-2024",
+  "b2Prefix": "Galleries/projects/a-home-in-pipersville-august-2024",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2024",
+      "date": "2024-08-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1655634
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 11,
+          "name": "photo-02"
+        },
+        {
+          "n": 20,
+          "name": "photo-03"
+        },
+        {
+          "n": 30,
+          "name": "photo-04"
+        },
+        {
+          "n": 40,
+          "name": "photo-05"
+        },
+        {
+          "n": 50,
+          "name": "photo-06"
+        },
+        {
+          "n": 59,
+          "name": "photo-07"
+        },
+        {
+          "n": 69,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

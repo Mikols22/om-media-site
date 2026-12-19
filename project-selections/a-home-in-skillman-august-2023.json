@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-skillman-august-2023",
+  "title": "A Home in Skillman — August 2023",
+  "type": "Commercial",
+  "locality": "Skillman, NJ",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Skillman, photographed in August 2023.",
+  "intro": [
+    "Residential photography in Skillman: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2023",
+      "date": "2023-08-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1105632
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Skillman — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "A home in Skillman — photo 2"
+        },
+        {
+          "n": 16,
+          "name": "photo-03",
+          "alt": "A home in Skillman — photo 3"
+        },
+        {
+          "n": 23,
+          "name": "photo-04",
+          "alt": "A home in Skillman — photo 4"
+        },
+        {
+          "n": 30,
+          "name": "photo-05",
+          "alt": "A home in Skillman — photo 5"
+        },
+        {
+          "n": 37,
+          "name": "photo-06",
+          "alt": "A home in Skillman — photo 6"
+        },
+        {
+          "n": 45,
+          "name": "photo-07",
+          "alt": "A home in Skillman — photo 7"
+        },
+        {
+          "n": 52,
+          "name": "photo-08",
+          "alt": "A home in Skillman — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "wismer-rd-bedminster-township",
+  "title": "Wismer Rd, Bedminster Township",
+  "type": "Real Estate",
+  "address": "Wismer Rd, Bedminster Township, PA",
+  "locality": "Bedminster Township, PA",
+  "client": {
+    "name": "Lisa Povlow",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "Wismer Rd in Bedminster Township — listing photography for Lisa Povlow, September 2021.",
+  "intro": [
+    "Photographed for Lisa Povlow's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2021",
+      "date": "2021-09-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 363757
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Wismer Rd, Bedminster Township — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "Wismer Rd, Bedminster Township — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "Wismer Rd, Bedminster Township — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "Wismer Rd, Bedminster Township — photo 4"
+        },
+        {
+          "n": 14,
+          "name": "photo-05",
+          "alt": "Wismer Rd, Bedminster Township — photo 5"
+        },
+        {
+          "n": 17,
+          "name": "photo-06",
+          "alt": "Wismer Rd, Bedminster Township — photo 6"
+        },
+        {
+          "n": 20,
+          "name": "photo-07",
+          "alt": "Wismer Rd, Bedminster Township — photo 7"
+        },
+        {
+          "n": 23,
+          "name": "photo-08",
+          "alt": "Wismer Rd, Bedminster Township — photo 8"
+        }
+      ]
+    }
+  ]
+}

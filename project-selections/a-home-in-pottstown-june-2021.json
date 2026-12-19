@@ -1,0 +1,65 @@
+{
+  "slug": "a-home-in-pottstown-june-2021",
+  "title": "A Home in Pottstown — June 2021",
+  "type": "Commercial",
+  "locality": "Pottstown, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Pottstown, photographed in June 2021.",
+  "intro": [
+    "Residential photography in Pottstown: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2021",
+      "date": "2021-06-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 285394
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Pottstown — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "A home in Pottstown — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "A home in Pottstown — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "A home in Pottstown — photo 4"
+        },
+        {
+          "n": 5,
+          "name": "photo-05",
+          "alt": "A home in Pottstown — photo 5"
+        },
+        {
+          "n": 6,
+          "name": "photo-06",
+          "alt": "A home in Pottstown — photo 6"
+        },
+        {
+          "n": 7,
+          "name": "photo-07",
+          "alt": "A home in Pottstown — photo 7"
+        }
+      ]
+    }
+  ]
+}

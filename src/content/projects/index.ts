@@ -1389,7 +1389,77 @@ import { project as aHomeInPhiladelphiaMarch2022 } from "@/content/projects/a-ho
 import { project as aHomeInPhiladelphiaMay20212 } from "@/content/projects/a-home-in-philadelphia-may-2021-2";
 import { project as aHomeInPhiladelphiaMay2021 } from "@/content/projects/a-home-in-philadelphia-may-2021";
 import { project as aHomeInPhiladelphiaNovember2021 } from "@/content/projects/a-home-in-philadelphia-november-2021";
+import { project as aHomeInPhiladelphiaOctober2022 } from "@/content/projects/a-home-in-philadelphia-october-2022";
+import { project as aHomeInPhiladelphiaOctober2023 } from "@/content/projects/a-home-in-philadelphia-october-2023";
+import { project as aHomeInPhiladelphiaOctober2024 } from "@/content/projects/a-home-in-philadelphia-october-2024";
+import { project as aHomeInPhiladelphiaSeptember2022 } from "@/content/projects/a-home-in-philadelphia-september-2022";
+import { project as aHomeInPhiladelphiaSeptember20232 } from "@/content/projects/a-home-in-philadelphia-september-2023-2";
+import { project as aHomeInPhiladelphiaSeptember2023 } from "@/content/projects/a-home-in-philadelphia-september-2023";
+import { project as aHomeInPhiladelphiaSeptember20242 } from "@/content/projects/a-home-in-philadelphia-september-2024-2";
+import { project as aHomeInPhiladelphiaSeptember2024 } from "@/content/projects/a-home-in-philadelphia-september-2024";
+import { project as aHomeInPipersvilleApril20222 } from "@/content/projects/a-home-in-pipersville-april-2022-2";
+import { project as aHomeInPipersvilleApril2022 } from "@/content/projects/a-home-in-pipersville-april-2022";
+import { project as aHomeInPipersvilleAugust2021 } from "@/content/projects/a-home-in-pipersville-august-2021";
+import { project as aHomeInPipersvilleAugust2024 } from "@/content/projects/a-home-in-pipersville-august-2024";
+import { project as aHomeInPipersvilleFebruary2022 } from "@/content/projects/a-home-in-pipersville-february-2022";
+import { project as aHomeInPipersvilleJune2022 } from "@/content/projects/a-home-in-pipersville-june-2022";
+import { project as aHomeInPipersvilleNovember2023 } from "@/content/projects/a-home-in-pipersville-november-2023";
+import { project as aHomeInPitmanDecember2021 } from "@/content/projects/a-home-in-pitman-december-2021";
+import { project as aHomeInPoconoPinesJune2022 } from "@/content/projects/a-home-in-pocono-pines-june-2022";
+import { project as aHomeInPointPleasantOctober2022 } from "@/content/projects/a-home-in-point-pleasant-october-2022";
+import { project as aHomeInPottstownJune2021 } from "@/content/projects/a-home-in-pottstown-june-2021";
+import { project as aHomeInPottstownOctober2021 } from "@/content/projects/a-home-in-pottstown-october-2021";
+import { project as aHomeInQuakertownOctober2023 } from "@/content/projects/a-home-in-quakertown-october-2023";
+import { project as aHomeInQuarryvilleMay2025 } from "@/content/projects/a-home-in-quarryville-may-2025";
+import { project as aHomeInReadingMay2022 } from "@/content/projects/a-home-in-reading-may-2022";
+import { project as aHomeInRiegelsvilleApril2021 } from "@/content/projects/a-home-in-riegelsville-april-2021";
+import { project as aHomeInRingoesAugust2021 } from "@/content/projects/a-home-in-ringoes-august-2021";
+import { project as aHomeInRockyHillSeptember2024 } from "@/content/projects/a-home-in-rocky-hill-september-2024";
+import { project as aHomeInRoyersfordJune2022 } from "@/content/projects/a-home-in-royersford-june-2022";
+import { project as aHomeInSchwenksvilleJanuary2023 } from "@/content/projects/a-home-in-schwenksville-january-2023";
+import { project as aHomeInSchwenksvilleSeptember2023 } from "@/content/projects/a-home-in-schwenksville-september-2023";
+import { project as aHomeInSellersvilleAugust2025 } from "@/content/projects/a-home-in-sellersville-august-2025";
+import { project as aHomeInSellersvilleJune2023 } from "@/content/projects/a-home-in-sellersville-june-2023";
+import { project as aHomeInSellersvilleMarch2023 } from "@/content/projects/a-home-in-sellersville-march-2023";
+import { project as aHomeInSellersvilleMarch2025 } from "@/content/projects/a-home-in-sellersville-march-2025";
+import { project as aHomeInSellersvilleMay2021 } from "@/content/projects/a-home-in-sellersville-may-2021";
+import { project as aHomeInSellersvilleMay2023 } from "@/content/projects/a-home-in-sellersville-may-2023";
+import { project as aHomeInSkillmanAugust2023 } from "@/content/projects/a-home-in-skillman-august-2023";
+import { project as aHomeInSkillmanSeptember2024 } from "@/content/projects/a-home-in-skillman-september-2024";
+import { project as aHomeInSoudertonNovember2021 } from "@/content/projects/a-home-in-souderton-november-2021";
+import { project as aHomeInSoudertonOctober2025 } from "@/content/projects/a-home-in-souderton-october-2025";
+import { project as aHomeInSpringCityMay2021 } from "@/content/projects/a-home-in-spring-city-may-2021";
+import { project as aHomeInStocktonFebruary2022 } from "@/content/projects/a-home-in-stockton-february-2022";
+import { project as aHomeInStocktonFebruary2023 } from "@/content/projects/a-home-in-stockton-february-2023";
+import { project as aHomeInStocktonJune20222 } from "@/content/projects/a-home-in-stockton-june-2022-2";
+import { project as aHomeInStocktonJune2022 } from "@/content/projects/a-home-in-stockton-june-2022";
+import { project as aHomeInStocktonMay20222 } from "@/content/projects/a-home-in-stockton-may-2022-2";
+import { project as aHomeInStocktonMay2022 } from "@/content/projects/a-home-in-stockton-may-2022";
+import { project as aHomeInStocktonOctober2023 } from "@/content/projects/a-home-in-stockton-october-2023";
+import { project as aHomeInStocktonSeptember20222 } from "@/content/projects/a-home-in-stockton-september-2022-2";
+import { project as aHomeInStocktonSeptember2022 } from "@/content/projects/a-home-in-stockton-september-2022";
+import { project as aHomeInSwarthmoreJanuary2023 } from "@/content/projects/a-home-in-swarthmore-january-2023";
+import { project as aHomeInTelfordFebruary2024 } from "@/content/projects/a-home-in-telford-february-2024";
+import { project as aHomeInTrentonApril2022 } from "@/content/projects/a-home-in-trenton-april-2022";
+import { project as aHomeInUpperBlackEddyAugust2021 } from "@/content/projects/a-home-in-upper-black-eddy-august-2021";
+import { project as aHomeInUpperBlackEddyJune2023 } from "@/content/projects/a-home-in-upper-black-eddy-june-2023";
+import { project as aHomeInUpperMakefieldTownshipApril2021 } from "@/content/projects/a-home-in-upper-makefield-township-april-2021";
+import { project as aHomeInVillanovaMarch2021 } from "@/content/projects/a-home-in-villanova-march-2021";
+import { project as aHomeInWarringtonJune2021 } from "@/content/projects/a-home-in-warrington-june-2021";
+import { project as aHomeInWarwickSeptember2023 } from "@/content/projects/a-home-in-warwick-september-2023";
+import { project as aHomeInWashingtonCrossingAugust2021 } from "@/content/projects/a-home-in-washington-crossing-august-2021";
+import { project as aHomeInWashingtonCrossingAugust2024 } from "@/content/projects/a-home-in-washington-crossing-august-2024";
+import { project as aHomeInWashingtonCrossingSeptember2023 } from "@/content/projects/a-home-in-washington-crossing-september-2023";
+import { project as aHomeInWayneMarch2022 } from "@/content/projects/a-home-in-wayne-march-2022";
+import { project as aHomeInWeissportJuly2022 } from "@/content/projects/a-home-in-weissport-july-2022";
+import { project as aHomeInWillowGroveSeptember2025 } from "@/content/projects/a-home-in-willow-grove-september-2025";
+import { project as aHomeInWynnewoodSeptember2021 } from "@/content/projects/a-home-in-wynnewood-september-2021";
+import { project as aHomeInYardleyMarch2021 } from "@/content/projects/a-home-in-yardley-march-2021";
+import { project as aHomeInYardleyMay20252 } from "@/content/projects/a-home-in-yardley-may-2025-2";
+import { project as aHomeInYardleyMay2025 } from "@/content/projects/a-home-in-yardley-may-2025";
 import { project as aHouseFromTeardownToTrimNewHope } from "@/content/projects/a-house-from-teardown-to-trim-new-hope";
+import { project as academyCirPhiladelphia } from "@/content/projects/academy-cir-philadelphia";
+import { project as academyHousePhiladelphia } from "@/content/projects/academy-house-philadelphia";
 import { project as additionInProgressNewHopeGemmi } from "@/content/projects/addition-in-progress-new-hope-gemmi";
 import { project as agentAwardsTopgolfColdwellBankerHearthside } from "@/content/projects/agent-awards-topgolf-coldwell-banker-hearthside";
 import { project as agentBrandingCompass } from "@/content/projects/agent-branding-compass";
@@ -1445,6 +1515,8 @@ import { project as boydsPhiladelphia } from "@/content/projects/boyds-philadelp
 import { project as brandShootNewtownFrostLn } from "@/content/projects/brand-shoot-newtown-frost-ln";
 import { project as brokerageAwardsDinnerCapitalGrille } from "@/content/projects/brokerage-awards-dinner-capital-grille";
 import { project as brokerageEventColdwellBankerHearthside } from "@/content/projects/brokerage-event-coldwell-banker-hearthside";
+import { project as bucksRdBedminsterTownship } from "@/content/projects/bucks-rd-bedminster-township";
+import { project as c1ZoningJamison } from "@/content/projects/c1-zoning-jamison";
 import { project as cabinetryNewHopeGlenEagles } from "@/content/projects/cabinetry-new-hope-glen-eagles";
 import { project as campusBuildingPhiladelphiaLutter } from "@/content/projects/campus-building-philadelphia-lutter";
 import { project as capeHouseWestHarwich } from "@/content/projects/cape-house-west-harwich";
@@ -1492,6 +1564,7 @@ import { project as gardenRoomNewtownArmitage } from "@/content/projects/garden-
 import { project as gemmiDeckAndPorchYardley } from "@/content/projects/gemmi-deck-and-porch-yardley";
 import { project as goldenPloughInnPeddlersVillage } from "@/content/projects/golden-plough-inn-peddlers-village";
 import { project as greenKitchenOttsvilleGemmi } from "@/content/projects/green-kitchen-ottsville-gemmi";
+import { project as hanoverPlWinslowTownship } from "@/content/projects/hanover-pl-winslow-township";
 import { project as headshotsAssociatedDesignStudio } from "@/content/projects/headshots-associated-design-studio";
 import { project as headshotsGreenhauseDesigns } from "@/content/projects/headshots-greenhause-designs";
 import { project as headshotsLaurieDauTeam } from "@/content/projects/headshots-laurie-dau-team";
@@ -1518,6 +1591,7 @@ import { project as houseNewHopeIdhDesigns } from "@/content/projects/house-new-
 import { project as houseNewtownKateLee } from "@/content/projects/house-newtown-kate-lee";
 import { project as hyattCentricTimesSquare } from "@/content/projects/hyatt-centric-times-square";
 import { project as industrialParkFlemingtonLarken } from "@/content/projects/industrial-park-flemington-larken";
+import { project as irishMeetinghouseRdBedminsterTownship } from "@/content/projects/irish-meetinghouse-rd-bedminster-township";
 import { project as kitchenAndBathFurlongGemmi } from "@/content/projects/kitchen-and-bath-furlong-gemmi";
 import { project as kitchenAndBathsDoylestownRidings } from "@/content/projects/kitchen-and-baths-doylestown-ridings";
 import { project as kitchenAndPoolNewtownGemmi } from "@/content/projects/kitchen-and-pool-newtown-gemmi";
@@ -1541,6 +1615,7 @@ import { project as lightingTrainingDayConshohocken } from "@/content/projects/l
 import { project as livingRoomBathJamison } from "@/content/projects/living-room-bath-jamison";
 import { project as livingRoomNewHopeKateLee } from "@/content/projects/living-room-new-hope-kate-lee";
 import { project as loftsBethlehemLarken } from "@/content/projects/lofts-bethlehem-larken";
+import { project as longLnDoylestown } from "@/content/projects/long-ln-doylestown";
 import { project as lookawayGolfClub } from "@/content/projects/lookaway-golf-club";
 import { project as lowerLevelBuildDoylestown } from "@/content/projects/lower-level-build-doylestown";
 import { project as lowerLevelFlemingtonKateLee } from "@/content/projects/lower-level-flemington-kate-lee";
@@ -1549,6 +1624,7 @@ import { project as mansfieldMeadowsClubhouse } from "@/content/projects/mansfie
 import { project as marbleBathNewtownGemmi } from "@/content/projects/marble-bath-newtown-gemmi";
 import { project as marbleKitchenYardleyColorCrown } from "@/content/projects/marble-kitchen-yardley-color-crown";
 import { project as masonCottageCapeMay } from "@/content/projects/mason-cottage-cape-may";
+import { project as meadowRdWestWindsorTownship } from "@/content/projects/meadow-rd-west-windsor-township";
 import { project as memorabiliaRoomNewtownVillage } from "@/content/projects/memorabilia-room-newtown-village";
 import { project as millLoftWilmington } from "@/content/projects/mill-loft-wilmington";
 import { project as millworkPrinceton } from "@/content/projects/millwork-princeton";
@@ -1592,6 +1668,7 @@ import { project as officeCelebrationWolstenholmeAssociates } from "@/content/pr
 import { project as officeNewBrunswickFord3 } from "@/content/projects/office-new-brunswick-ford-3";
 import { project as officeParkLawrencevilleLarken } from "@/content/projects/office-park-lawrenceville-larken";
 import { project as officeRenovationDoylestownGemmi } from "@/content/projects/office-renovation-doylestown-gemmi";
+import { project as officesAtNorthPointChalfont } from "@/content/projects/offices-at-north-point-chalfont";
 import { project as officesCherryHillRyanHomes } from "@/content/projects/offices-cherry-hill-ryan-homes";
 import { project as officesPhiladelphiaFord3 } from "@/content/projects/offices-philadelphia-ford-3";
 import { project as openPlanRenovationYardleyGemmi } from "@/content/projects/open-plan-renovation-yardley-gemmi";
@@ -1629,9 +1706,12 @@ import { project as restaurantFountainville } from "@/content/projects/restauran
 import { project as restaurantNewtown } from "@/content/projects/restaurant-newtown";
 import { project as restaurantPlainsboro } from "@/content/projects/restaurant-plainsboro";
 import { project as restaurantStateStreetDoylestown } from "@/content/projects/restaurant-state-street-doylestown";
+import { project as rittenhouseSquarePhiladelphia } from "@/content/projects/rittenhouse-square-philadelphia";
 import { project as riverHouseNewHopeZaveta } from "@/content/projects/river-house-new-hope-zaveta";
+import { project as riverRdNewHope } from "@/content/projects/river-rd-new-hope";
 import { project as roofingProjects } from "@/content/projects/roofing-projects";
 import { project as sageKitchenNewtownWexford } from "@/content/projects/sage-kitchen-newtown-wexford";
+import { project as santeeMillRdBethlehem } from "@/content/projects/santee-mill-rd-bethlehem";
 import { project as schoolGymnasiumPrincetonFord3 } from "@/content/projects/school-gymnasium-princeton-ford-3";
 import { project as screenedPorchWashingtonCrossingGemmi } from "@/content/projects/screened-porch-washington-crossing-gemmi";
 import { project as shingleHouseMoorestownCvl } from "@/content/projects/shingle-house-moorestown-cvl";
@@ -1698,6 +1778,7 @@ import { project as whiteBathYardleyGemmi } from "@/content/projects/white-bath-
 import { project as whiteKitchenWashingtonCrossingGemmi } from "@/content/projects/white-kitchen-washington-crossing-gemmi";
 import { project as whiteManorPoolNewtownZaveta } from "@/content/projects/white-manor-pool-newtown-zaveta";
 import { project as whiteWalnutKitchenPerkasieGemmi } from "@/content/projects/white-walnut-kitchen-perkasie-gemmi";
+import { project as wismerRdBedminsterTownship } from "@/content/projects/wismer-rd-bedminster-township";
 import { project as woodworkingShopWashingtonCrossing } from "@/content/projects/woodworking-shop-washington-crossing";
 import { project as workshopPhiladelphiaFord3 } from "@/content/projects/workshop-philadelphia-ford-3";
 import { project as wyndmoorBathroomsRolfSchroeder } from "@/content/projects/wyndmoor-bathrooms-rolf-schroeder";
@@ -3102,7 +3183,77 @@ export const projects: Project[] = [
   aHomeInPhiladelphiaMay20212,
   aHomeInPhiladelphiaMay2021,
   aHomeInPhiladelphiaNovember2021,
+  aHomeInPhiladelphiaOctober2022,
+  aHomeInPhiladelphiaOctober2023,
+  aHomeInPhiladelphiaOctober2024,
+  aHomeInPhiladelphiaSeptember2022,
+  aHomeInPhiladelphiaSeptember20232,
+  aHomeInPhiladelphiaSeptember2023,
+  aHomeInPhiladelphiaSeptember20242,
+  aHomeInPhiladelphiaSeptember2024,
+  aHomeInPipersvilleApril20222,
+  aHomeInPipersvilleApril2022,
+  aHomeInPipersvilleAugust2021,
+  aHomeInPipersvilleAugust2024,
+  aHomeInPipersvilleFebruary2022,
+  aHomeInPipersvilleJune2022,
+  aHomeInPipersvilleNovember2023,
+  aHomeInPitmanDecember2021,
+  aHomeInPoconoPinesJune2022,
+  aHomeInPointPleasantOctober2022,
+  aHomeInPottstownJune2021,
+  aHomeInPottstownOctober2021,
+  aHomeInQuakertownOctober2023,
+  aHomeInQuarryvilleMay2025,
+  aHomeInReadingMay2022,
+  aHomeInRiegelsvilleApril2021,
+  aHomeInRingoesAugust2021,
+  aHomeInRockyHillSeptember2024,
+  aHomeInRoyersfordJune2022,
+  aHomeInSchwenksvilleJanuary2023,
+  aHomeInSchwenksvilleSeptember2023,
+  aHomeInSellersvilleAugust2025,
+  aHomeInSellersvilleJune2023,
+  aHomeInSellersvilleMarch2023,
+  aHomeInSellersvilleMarch2025,
+  aHomeInSellersvilleMay2021,
+  aHomeInSellersvilleMay2023,
+  aHomeInSkillmanAugust2023,
+  aHomeInSkillmanSeptember2024,
+  aHomeInSoudertonNovember2021,
+  aHomeInSoudertonOctober2025,
+  aHomeInSpringCityMay2021,
+  aHomeInStocktonFebruary2022,
+  aHomeInStocktonFebruary2023,
+  aHomeInStocktonJune20222,
+  aHomeInStocktonJune2022,
+  aHomeInStocktonMay20222,
+  aHomeInStocktonMay2022,
+  aHomeInStocktonOctober2023,
+  aHomeInStocktonSeptember20222,
+  aHomeInStocktonSeptember2022,
+  aHomeInSwarthmoreJanuary2023,
+  aHomeInTelfordFebruary2024,
+  aHomeInTrentonApril2022,
+  aHomeInUpperBlackEddyAugust2021,
+  aHomeInUpperBlackEddyJune2023,
+  aHomeInUpperMakefieldTownshipApril2021,
+  aHomeInVillanovaMarch2021,
+  aHomeInWarringtonJune2021,
+  aHomeInWarwickSeptember2023,
+  aHomeInWashingtonCrossingAugust2021,
+  aHomeInWashingtonCrossingAugust2024,
+  aHomeInWashingtonCrossingSeptember2023,
+  aHomeInWayneMarch2022,
+  aHomeInWeissportJuly2022,
+  aHomeInWillowGroveSeptember2025,
+  aHomeInWynnewoodSeptember2021,
+  aHomeInYardleyMarch2021,
+  aHomeInYardleyMay20252,
+  aHomeInYardleyMay2025,
   aHouseFromTeardownToTrimNewHope,
+  academyCirPhiladelphia,
+  academyHousePhiladelphia,
   additionInProgressNewHopeGemmi,
   agentAwardsTopgolfColdwellBankerHearthside,
   agentBrandingCompass,
@@ -3158,6 +3309,8 @@ export const projects: Project[] = [
   brandShootNewtownFrostLn,
   brokerageAwardsDinnerCapitalGrille,
   brokerageEventColdwellBankerHearthside,
+  bucksRdBedminsterTownship,
+  c1ZoningJamison,
   cabinetryNewHopeGlenEagles,
   campusBuildingPhiladelphiaLutter,
   capeHouseWestHarwich,
@@ -3205,6 +3358,7 @@ export const projects: Project[] = [
   gemmiDeckAndPorchYardley,
   goldenPloughInnPeddlersVillage,
   greenKitchenOttsvilleGemmi,
+  hanoverPlWinslowTownship,
   headshotsAssociatedDesignStudio,
   headshotsGreenhauseDesigns,
   headshotsLaurieDauTeam,
@@ -3231,6 +3385,7 @@ export const projects: Project[] = [
   houseNewtownKateLee,
   hyattCentricTimesSquare,
   industrialParkFlemingtonLarken,
+  irishMeetinghouseRdBedminsterTownship,
   kitchenAndBathFurlongGemmi,
   kitchenAndBathsDoylestownRidings,
   kitchenAndPoolNewtownGemmi,
@@ -3254,6 +3409,7 @@ export const projects: Project[] = [
   livingRoomBathJamison,
   livingRoomNewHopeKateLee,
   loftsBethlehemLarken,
+  longLnDoylestown,
   lookawayGolfClub,
   lowerLevelBuildDoylestown,
   lowerLevelFlemingtonKateLee,
@@ -3262,6 +3418,7 @@ export const projects: Project[] = [
   marbleBathNewtownGemmi,
   marbleKitchenYardleyColorCrown,
   masonCottageCapeMay,
+  meadowRdWestWindsorTownship,
   memorabiliaRoomNewtownVillage,
   millLoftWilmington,
   millworkPrinceton,
@@ -3305,6 +3462,7 @@ export const projects: Project[] = [
   officeNewBrunswickFord3,
   officeParkLawrencevilleLarken,
   officeRenovationDoylestownGemmi,
+  officesAtNorthPointChalfont,
   officesCherryHillRyanHomes,
   officesPhiladelphiaFord3,
   openPlanRenovationYardleyGemmi,
@@ -3342,9 +3500,12 @@ export const projects: Project[] = [
   restaurantNewtown,
   restaurantPlainsboro,
   restaurantStateStreetDoylestown,
+  rittenhouseSquarePhiladelphia,
   riverHouseNewHopeZaveta,
+  riverRdNewHope,
   roofingProjects,
   sageKitchenNewtownWexford,
+  santeeMillRdBethlehem,
   schoolGymnasiumPrincetonFord3,
   screenedPorchWashingtonCrossingGemmi,
   shingleHouseMoorestownCvl,
@@ -3411,6 +3572,7 @@ export const projects: Project[] = [
   whiteKitchenWashingtonCrossingGemmi,
   whiteManorPoolNewtownZaveta,
   whiteWalnutKitchenPerkasieGemmi,
+  wismerRdBedminsterTownship,
   woodworkingShopWashingtonCrossing,
   workshopPhiladelphiaFord3,
   wyndmoorBathroomsRolfSchroeder,

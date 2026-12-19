@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-upper-makefield-township-april-2021",
+  "title": "A Home in Upper Makefield Township — April 2021",
+  "type": "Commercial",
+  "locality": "Upper Makefield Township, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Upper Makefield Township, photographed in April 2021.",
+  "intro": [
+    "Residential photography in Upper Makefield Township: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2021",
+      "date": "2021-04-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 245416
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Upper Makefield Township — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "A home in Upper Makefield Township — photo 2"
+        },
+        {
+          "n": 22,
+          "name": "photo-03",
+          "alt": "A home in Upper Makefield Township — photo 3"
+        },
+        {
+          "n": 32,
+          "name": "photo-04",
+          "alt": "A home in Upper Makefield Township — photo 4"
+        },
+        {
+          "n": 42,
+          "name": "photo-05",
+          "alt": "A home in Upper Makefield Township — photo 5"
+        },
+        {
+          "n": 52,
+          "name": "photo-06",
+          "alt": "A home in Upper Makefield Township — photo 6"
+        },
+        {
+          "n": 63,
+          "name": "photo-07",
+          "alt": "A home in Upper Makefield Township — photo 7"
+        },
+        {
+          "n": 73,
+          "name": "photo-08",
+          "alt": "A home in Upper Makefield Township — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "hanover-pl-winslow-township",
+  "b2Prefix": "Galleries/projects/hanover-pl-winslow-township",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2022",
+      "date": "2022-10-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 768457
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 12,
+          "name": "photo-05"
+        },
+        {
+          "n": 15,
+          "name": "photo-06"
+        },
+        {
+          "n": 18,
+          "name": "photo-07"
+        },
+        {
+          "n": 21,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

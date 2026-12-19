@@ -1,0 +1,49 @@
+{
+  "slug": "meadow-rd-west-windsor-township",
+  "b2Prefix": "Galleries/projects/meadow-rd-west-windsor-township",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2024",
+      "date": "2024-03-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1332622
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 5,
+          "name": "photo-03"
+        },
+        {
+          "n": 7,
+          "name": "photo-04"
+        },
+        {
+          "n": 9,
+          "name": "photo-05"
+        },
+        {
+          "n": 11,
+          "name": "photo-06"
+        },
+        {
+          "n": 13,
+          "name": "photo-07"
+        },
+        {
+          "n": 15,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

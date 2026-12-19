@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-upper-black-eddy-august-2021",
+  "title": "A Home in Upper Black Eddy — August 2021",
+  "type": "Commercial",
+  "locality": "Upper Black Eddy, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Upper Black Eddy, photographed in August 2021.",
+  "intro": [
+    "Residential photography in Upper Black Eddy: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2021",
+      "date": "2021-08-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 339078
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Upper Black Eddy — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "A home in Upper Black Eddy — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "A home in Upper Black Eddy — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "A home in Upper Black Eddy — photo 4"
+        },
+        {
+          "n": 16,
+          "name": "photo-05",
+          "alt": "A home in Upper Black Eddy — photo 5"
+        },
+        {
+          "n": 20,
+          "name": "photo-06",
+          "alt": "A home in Upper Black Eddy — photo 6"
+        },
+        {
+          "n": 24,
+          "name": "photo-07",
+          "alt": "A home in Upper Black Eddy — photo 7"
+        },
+        {
+          "n": 28,
+          "name": "photo-08",
+          "alt": "A home in Upper Black Eddy — photo 8"
+        }
+      ]
+    }
+  ]
+}

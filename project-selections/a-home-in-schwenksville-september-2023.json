@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-schwenksville-september-2023",
+  "title": "A Home in Schwenksville — September 2023",
+  "type": "Commercial",
+  "locality": "Schwenksville, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Schwenksville, photographed in September 2023.",
+  "intro": [
+    "Residential photography in Schwenksville: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2023",
+      "date": "2023-09-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1136934
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Schwenksville — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "A home in Schwenksville — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "A home in Schwenksville — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "A home in Schwenksville — photo 4"
+        },
+        {
+          "n": 5,
+          "name": "photo-05",
+          "alt": "A home in Schwenksville — photo 5"
+        },
+        {
+          "n": 6,
+          "name": "photo-06",
+          "alt": "A home in Schwenksville — photo 6"
+        },
+        {
+          "n": 7,
+          "name": "photo-07",
+          "alt": "A home in Schwenksville — photo 7"
+        },
+        {
+          "n": 8,
+          "name": "photo-08",
+          "alt": "A home in Schwenksville — photo 8"
+        }
+      ]
+    }
+  ]
+}

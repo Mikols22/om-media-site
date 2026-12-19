@@ -1,0 +1,75 @@
+{
+  "slug": "bucks-rd-bedminster-township",
+  "title": "Bucks Rd, Bedminster Township",
+  "type": "Real Estate",
+  "address": "Bucks Rd, Bedminster Township, PA",
+  "locality": "Bedminster Township, PA",
+  "client": {
+    "name": "Lisa Povlow",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "Bucks Rd in Bedminster Township — listing photography for Lisa Povlow, March 2021.",
+  "intro": [
+    "Photographed for Lisa Povlow's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2021",
+      "date": "2021-03-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 231712
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Bucks Rd, Bedminster Township — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "Bucks Rd, Bedminster Township — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "Bucks Rd, Bedminster Township — photo 3"
+        },
+        {
+          "n": 12,
+          "name": "photo-04",
+          "alt": "Bucks Rd, Bedminster Township — photo 4"
+        },
+        {
+          "n": 16,
+          "name": "photo-05",
+          "alt": "Bucks Rd, Bedminster Township — photo 5"
+        },
+        {
+          "n": 20,
+          "name": "photo-06",
+          "alt": "Bucks Rd, Bedminster Township — photo 6"
+        },
+        {
+          "n": 23,
+          "name": "photo-07",
+          "alt": "Bucks Rd, Bedminster Township — photo 7"
+        },
+        {
+          "n": 27,
+          "name": "photo-08",
+          "alt": "Bucks Rd, Bedminster Township — photo 8"
+        }
+      ]
+    }
+  ]
+}

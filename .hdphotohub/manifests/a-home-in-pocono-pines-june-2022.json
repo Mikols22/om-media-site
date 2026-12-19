@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-pocono-pines-june-2022",
+  "b2Prefix": "Galleries/projects/a-home-in-pocono-pines-june-2022",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2022",
+      "date": "2022-06-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 586802
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 15,
+          "name": "photo-02"
+        },
+        {
+          "n": 30,
+          "name": "photo-03"
+        },
+        {
+          "n": 44,
+          "name": "photo-04"
+        },
+        {
+          "n": 58,
+          "name": "photo-05"
+        },
+        {
+          "n": 72,
+          "name": "photo-06"
+        },
+        {
+          "n": 87,
+          "name": "photo-07"
+        },
+        {
+          "n": 101,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

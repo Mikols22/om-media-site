@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-telford-february-2024",
+  "b2Prefix": "Galleries/projects/a-home-in-telford-february-2024",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2024",
+      "date": "2024-02-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1318453
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 15,
+          "name": "photo-04"
+        },
+        {
+          "n": 19,
+          "name": "photo-05"
+        },
+        {
+          "n": 24,
+          "name": "photo-06"
+        },
+        {
+          "n": 28,
+          "name": "photo-07"
+        },
+        {
+          "n": 33,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

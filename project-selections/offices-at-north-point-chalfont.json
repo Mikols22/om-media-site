@@ -1,0 +1,75 @@
+{
+  "slug": "offices-at-north-point-chalfont",
+  "title": "Offices at North Point, Chalfont",
+  "type": "Real Estate",
+  "address": "Offices at North Point, Chalfont, PA",
+  "locality": "Chalfont, PA",
+  "client": {
+    "name": "Clinton Polchan",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "Offices at North Point in Chalfont — listing photography for Clinton Polchan, May 2025.",
+  "intro": [
+    "Photographed for Clinton Polchan's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2025",
+      "date": "2025-05-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2222310
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Offices at North Point, Chalfont — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "Offices at North Point, Chalfont — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "Offices at North Point, Chalfont — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "Offices at North Point, Chalfont — photo 4"
+        },
+        {
+          "n": 14,
+          "name": "photo-05",
+          "alt": "Offices at North Point, Chalfont — photo 5"
+        },
+        {
+          "n": 17,
+          "name": "photo-06",
+          "alt": "Offices at North Point, Chalfont — photo 6"
+        },
+        {
+          "n": 20,
+          "name": "photo-07",
+          "alt": "Offices at North Point, Chalfont — photo 7"
+        },
+        {
+          "n": 23,
+          "name": "photo-08",
+          "alt": "Offices at North Point, Chalfont — photo 8"
+        }
+      ]
+    }
+  ]
+}

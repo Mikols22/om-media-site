@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-sellersville-august-2025",
+  "b2Prefix": "Galleries/projects/a-home-in-sellersville-august-2025",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2025",
+      "date": "2025-08-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2465950
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 4,
+          "name": "photo-03"
+        },
+        {
+          "n": 6,
+          "name": "photo-04"
+        },
+        {
+          "n": 8,
+          "name": "photo-05"
+        },
+        {
+          "n": 10,
+          "name": "photo-06"
+        },
+        {
+          "n": 11,
+          "name": "photo-07"
+        },
+        {
+          "n": 13,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-washington-crossing-august-2021",
+  "title": "A Home in Washington Crossing — August 2021",
+  "type": "Commercial",
+  "locality": "Washington Crossing, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Washington Crossing, photographed in August 2021.",
+  "intro": [
+    "Residential photography in Washington Crossing: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2021",
+      "date": "2021-08-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 356329
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Washington Crossing — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "A home in Washington Crossing — photo 2"
+        },
+        {
+          "n": 18,
+          "name": "photo-03",
+          "alt": "A home in Washington Crossing — photo 3"
+        },
+        {
+          "n": 26,
+          "name": "photo-04",
+          "alt": "A home in Washington Crossing — photo 4"
+        },
+        {
+          "n": 35,
+          "name": "photo-05",
+          "alt": "A home in Washington Crossing — photo 5"
+        },
+        {
+          "n": 43,
+          "name": "photo-06",
+          "alt": "A home in Washington Crossing — photo 6"
+        },
+        {
+          "n": 52,
+          "name": "photo-07",
+          "alt": "A home in Washington Crossing — photo 7"
+        },
+        {
+          "n": 60,
+          "name": "photo-08",
+          "alt": "A home in Washington Crossing — photo 8"
+        }
+      ]
+    }
+  ]
+}

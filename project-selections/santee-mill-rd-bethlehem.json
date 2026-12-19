@@ -1,0 +1,75 @@
+{
+  "slug": "santee-mill-rd-bethlehem",
+  "title": "Santee Mill Rd, Bethlehem",
+  "type": "Real Estate",
+  "address": "Santee Mill Rd, Bethlehem, PA",
+  "locality": "Bethlehem, PA",
+  "client": {
+    "name": "Petrina Unger",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "Santee Mill Rd in Bethlehem — listing photography for Petrina Unger, July 2021.",
+  "intro": [
+    "Photographed for Petrina Unger's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2021",
+      "date": "2021-07-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 304415
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Santee Mill Rd, Bethlehem — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "Santee Mill Rd, Bethlehem — photo 2"
+        },
+        {
+          "n": 4,
+          "name": "photo-03",
+          "alt": "Santee Mill Rd, Bethlehem — photo 3"
+        },
+        {
+          "n": 6,
+          "name": "photo-04",
+          "alt": "Santee Mill Rd, Bethlehem — photo 4"
+        },
+        {
+          "n": 8,
+          "name": "photo-05",
+          "alt": "Santee Mill Rd, Bethlehem — photo 5"
+        },
+        {
+          "n": 10,
+          "name": "photo-06",
+          "alt": "Santee Mill Rd, Bethlehem — photo 6"
+        },
+        {
+          "n": 11,
+          "name": "photo-07",
+          "alt": "Santee Mill Rd, Bethlehem — photo 7"
+        },
+        {
+          "n": 13,
+          "name": "photo-08",
+          "alt": "Santee Mill Rd, Bethlehem — photo 8"
+        }
+      ]
+    }
+  ]
+}

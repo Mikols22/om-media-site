@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-stockton-september-2022-2",
+  "title": "A Home in Stockton — September 2022 (2)",
+  "type": "Commercial",
+  "locality": "Stockton, NJ",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Stockton, photographed in September 2022.",
+  "intro": [
+    "Residential photography in Stockton: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2022",
+      "date": "2022-09-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 744346
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Stockton — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "A home in Stockton — photo 2"
+        },
+        {
+          "n": 14,
+          "name": "photo-03",
+          "alt": "A home in Stockton — photo 3"
+        },
+        {
+          "n": 20,
+          "name": "photo-04",
+          "alt": "A home in Stockton — photo 4"
+        },
+        {
+          "n": 26,
+          "name": "photo-05",
+          "alt": "A home in Stockton — photo 5"
+        },
+        {
+          "n": 32,
+          "name": "photo-06",
+          "alt": "A home in Stockton — photo 6"
+        },
+        {
+          "n": 39,
+          "name": "photo-07",
+          "alt": "A home in Stockton — photo 7"
+        },
+        {
+          "n": 45,
+          "name": "photo-08",
+          "alt": "A home in Stockton — photo 8"
+        }
+      ]
+    }
+  ]
+}

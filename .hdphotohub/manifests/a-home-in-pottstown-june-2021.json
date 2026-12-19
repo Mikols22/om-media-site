@@ -1,0 +1,45 @@
+{
+  "slug": "a-home-in-pottstown-june-2021",
+  "b2Prefix": "Galleries/projects/a-home-in-pottstown-june-2021",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2021",
+      "date": "2021-06-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 285394
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        },
+        {
+          "n": 6,
+          "name": "photo-06"
+        },
+        {
+          "n": 7,
+          "name": "photo-07"
+        }
+      ]
+    }
+  ]
+}
