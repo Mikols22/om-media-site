@@ -1,0 +1,57 @@
+{
+  "slug": "1420-locust-st-philadelphia",
+  "b2Prefix": "Galleries/projects/1420-locust-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-07-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 334961
+      },
+      "select": [
+        {
+          "n": 28,
+          "name": "tower"
+        },
+        {
+          "n": 29,
+          "name": "street"
+        },
+        {
+          "n": 1,
+          "name": "living-room"
+        },
+        {
+          "n": 5,
+          "name": "dining"
+        },
+        {
+          "n": 8,
+          "name": "kitchen"
+        },
+        {
+          "n": 15,
+          "name": "bedroom"
+        },
+        {
+          "n": 13,
+          "name": "view"
+        },
+        {
+          "n": 36,
+          "name": "courtyard"
+        },
+        {
+          "n": 37,
+          "name": "fitness"
+        },
+        {
+          "n": 14,
+          "name": "terrace"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "1345-gypsy-hill-rd-lower-gwynedd-township",
+  "b2Prefix": "Galleries/projects/1345-gypsy-hill-rd-lower-gwynedd-township",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-08-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 359266
+      },
+      "select": [
+        {
+          "n": 51,
+          "name": "front"
+        },
+        {
+          "n": 50,
+          "name": "aerial"
+        },
+        {
+          "n": 3,
+          "name": "entrance"
+        },
+        {
+          "n": 2,
+          "name": "living-room"
+        },
+        {
+          "n": 23,
+          "name": "kitchen"
+        },
+        {
+          "n": 31,
+          "name": "range-mosaic"
+        },
+        {
+          "n": 25,
+          "name": "family-room"
+        },
+        {
+          "n": 36,
+          "name": "terrace"
+        },
+        {
+          "n": 44,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 29,
+          "name": "sport-court"
+        }
+      ]
+    }
+  ]
+}

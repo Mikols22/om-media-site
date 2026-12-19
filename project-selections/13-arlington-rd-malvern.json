@@ -1,0 +1,86 @@
+{
+  "slug": "13-arlington-rd-malvern",
+  "title": "13 Arlington Rd, Malvern",
+  "type": "Real Estate",
+  "address": "13 Arlington Rd, Malvern, PA",
+  "locality": "Malvern, PA",
+  "client": {
+    "name": "Sky Kiziltug",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A Victorian in Malvern with a wraparound porch, a carved oak stair, original fireplaces and tile, and a sunporch.",
+  "intro": [
+    "An old house with its bones intact: a deep wraparound porch, a carved oak stair, heavy panelled doors, marble and tiled fireplaces and a white-boarded sunporch, set in a garden with an old outbuilding."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-08-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 348986
+      },
+      "images": [
+        {
+          "n": 11,
+          "name": "front",
+          "alt": "The Victorian among its gardens"
+        },
+        {
+          "n": 3,
+          "name": "porch",
+          "alt": "The wraparound porch"
+        },
+        {
+          "n": 51,
+          "name": "aerial",
+          "alt": "The house in the trees from above"
+        },
+        {
+          "n": 19,
+          "name": "stair",
+          "alt": "The carved stair"
+        },
+        {
+          "n": 14,
+          "name": "parlour",
+          "alt": "The parlour"
+        },
+        {
+          "n": 33,
+          "name": "fireplace",
+          "alt": "The black marble fireplace"
+        },
+        {
+          "n": 16,
+          "name": "tile",
+          "alt": "The original fireplace tile"
+        },
+        {
+          "n": 10,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 32,
+          "name": "sunporch",
+          "alt": "The sunporch"
+        },
+        {
+          "n": 9,
+          "name": "outbuilding",
+          "alt": "The garden outbuilding"
+        }
+      ]
+    }
+  ]
+}

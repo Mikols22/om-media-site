@@ -1,0 +1,53 @@
+{
+  "slug": "1010-addison-st-philadelphia",
+  "b2Prefix": "Galleries/projects/1010-addison-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-08-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 340522
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "street"
+        },
+        {
+          "n": 4,
+          "name": "front"
+        },
+        {
+          "n": 7,
+          "name": "living-room"
+        },
+        {
+          "n": 14,
+          "name": "skylights"
+        },
+        {
+          "n": 17,
+          "name": "kitchen"
+        },
+        {
+          "n": 22,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 24,
+          "name": "bath"
+        },
+        {
+          "n": 29,
+          "name": "patio"
+        },
+        {
+          "n": 32,
+          "name": "skyline"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "5987-shetland-dr-doylestown",
+  "b2Prefix": "Galleries/projects/5987-shetland-dr-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-07-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 329238
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "gardens"
+        },
+        {
+          "n": 7,
+          "name": "arbor"
+        },
+        {
+          "n": 10,
+          "name": "foyer"
+        },
+        {
+          "n": 17,
+          "name": "living-room"
+        },
+        {
+          "n": 21,
+          "name": "kitchen"
+        },
+        {
+          "n": 26,
+          "name": "dining"
+        },
+        {
+          "n": 36,
+          "name": "garden-room"
+        },
+        {
+          "n": 42,
+          "name": "pool"
+        },
+        {
+          "n": 54,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 44,
+          "name": "pool-house"
+        }
+      ]
+    }
+  ]
+}

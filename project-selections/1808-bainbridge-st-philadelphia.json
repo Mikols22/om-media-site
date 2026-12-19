@@ -1,0 +1,85 @@
+{
+  "slug": "1808-bainbridge-st-philadelphia",
+  "title": "1808 Bainbridge St, Philadelphia",
+  "type": "Real Estate",
+  "address": "1808 Bainbridge St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Jason Kravitz",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A newer townhouse in Graduate Hospital with an open main floor, a white kitchen and a roof deck facing the skyline.",
+  "intro": [
+    "A modern row house: dark wood floors and a steel-railed stair, a white kitchen with an island, a primary suite with a soaking tub, and a furnished roof deck with the full Center City skyline in view."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-08-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 337001
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "street",
+          "alt": "The house on Bainbridge Street"
+        },
+        {
+          "n": 5,
+          "name": "living",
+          "alt": "The open main floor"
+        },
+        {
+          "n": 7,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 9,
+          "name": "kitchen-island",
+          "alt": "The island"
+        },
+        {
+          "n": 12,
+          "name": "room",
+          "alt": "A front room"
+        },
+        {
+          "n": 22,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 25,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 29,
+          "name": "roof-deck",
+          "alt": "The roof deck and skyline"
+        },
+        {
+          "n": 32,
+          "name": "roof",
+          "alt": "The roof deck"
+        },
+        {
+          "n": 40,
+          "name": "patio",
+          "alt": "The rear patio"
+        }
+      ]
+    }
+  ]
+}

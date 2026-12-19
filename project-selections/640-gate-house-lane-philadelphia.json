@@ -1,0 +1,85 @@
+{
+  "slug": "640-gate-house-lane-philadelphia",
+  "title": "640 Gate House Lane, Philadelphia",
+  "type": "Real Estate",
+  "address": "640 Gate House Lane, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Team Whetzel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A contemporary in Chestnut Hill set into a wooded slope — timber, stone and glass, a long dining room, a stone fireplace and a roof terrace in the trees.",
+  "intro": [
+    "A modern house that steps down a wooded hillside, clad in mahogany and stacked stone with a glass tower at its centre. Shot at dusk and by day: the double-height entry, the long dining and living room, a white kitchen, and terraces high in the canopy."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-10-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 379803
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house in the trees at dusk"
+        },
+        {
+          "n": 6,
+          "name": "tower",
+          "alt": "The glass tower at night"
+        },
+        {
+          "n": 16,
+          "name": "woods",
+          "alt": "The house in the woods"
+        },
+        {
+          "n": 13,
+          "name": "door",
+          "alt": "The front door"
+        },
+        {
+          "n": 24,
+          "name": "stair",
+          "alt": "The stone stair wall"
+        },
+        {
+          "n": 26,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 36,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 25,
+          "name": "dining",
+          "alt": "The long dining room"
+        },
+        {
+          "n": 44,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 49,
+          "name": "terrace",
+          "alt": "The roof terrace"
+        }
+      ]
+    }
+  ]
+}

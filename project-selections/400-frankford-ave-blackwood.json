@@ -1,0 +1,75 @@
+{
+  "slug": "400-frankford-ave-blackwood",
+  "title": "400 Frankford Ave, Blackwood",
+  "type": "Real Estate",
+  "address": "400 Frankford Ave, Blackwood, NJ",
+  "locality": "Blackwood, NJ",
+  "client": {
+    "name": "Juliana Martell",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A split-level in Blackwood on a corner lot — an updated kitchen, hardwood floors and a big back yard.",
+  "intro": [
+    "A straightforward family house in a quiet South Jersey neighbourhood, shot bright and clean: an updated kitchen, hardwood floors, a lower-level family room and a deep, open yard."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-08-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 350051
+      },
+      "images": [
+        {
+          "n": 37,
+          "name": "front",
+          "alt": "The split-level and its lawn"
+        },
+        {
+          "n": 33,
+          "name": "door",
+          "alt": "The front door"
+        },
+        {
+          "n": 4,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 10,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 9,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 18,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        },
+        {
+          "n": 17,
+          "name": "bath",
+          "alt": "The bath"
+        },
+        {
+          "n": 27,
+          "name": "yard",
+          "alt": "The back yard"
+        }
+      ]
+    }
+  ]
+}

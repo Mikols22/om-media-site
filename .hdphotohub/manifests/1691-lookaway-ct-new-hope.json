@@ -1,0 +1,57 @@
+{
+  "slug": "1691-lookaway-ct-new-hope",
+  "b2Prefix": "Galleries/projects/1691-lookaway-ct-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-08-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 337952
+      },
+      "select": [
+        {
+          "n": 43,
+          "name": "dusk"
+        },
+        {
+          "n": 48,
+          "name": "lights"
+        },
+        {
+          "n": 1,
+          "name": "foyer"
+        },
+        {
+          "n": 3,
+          "name": "family-room"
+        },
+        {
+          "n": 7,
+          "name": "great-room"
+        },
+        {
+          "n": 12,
+          "name": "kitchen"
+        },
+        {
+          "n": 9,
+          "name": "study"
+        },
+        {
+          "n": 36,
+          "name": "lower-level"
+        },
+        {
+          "n": 22,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 21,
+          "name": "view"
+        }
+      ]
+    }
+  ]
+}

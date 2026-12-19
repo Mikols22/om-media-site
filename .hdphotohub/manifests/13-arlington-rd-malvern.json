@@ -1,0 +1,57 @@
+{
+  "slug": "13-arlington-rd-malvern",
+  "b2Prefix": "Galleries/projects/13-arlington-rd-malvern",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-08-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 348986
+      },
+      "select": [
+        {
+          "n": 11,
+          "name": "front"
+        },
+        {
+          "n": 3,
+          "name": "porch"
+        },
+        {
+          "n": 51,
+          "name": "aerial"
+        },
+        {
+          "n": 19,
+          "name": "stair"
+        },
+        {
+          "n": 14,
+          "name": "parlour"
+        },
+        {
+          "n": 33,
+          "name": "fireplace"
+        },
+        {
+          "n": 16,
+          "name": "tile"
+        },
+        {
+          "n": 10,
+          "name": "kitchen"
+        },
+        {
+          "n": 32,
+          "name": "sunporch"
+        },
+        {
+          "n": 9,
+          "name": "outbuilding"
+        }
+      ]
+    }
+  ]
+}

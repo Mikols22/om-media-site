@@ -1,0 +1,57 @@
+{
+  "slug": "8535-ardmore-ave-wyndmoor",
+  "b2Prefix": "Galleries/projects/8535-ardmore-ave-wyndmoor",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-08-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 344376
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "aerial"
+        },
+        {
+          "n": 3,
+          "name": "garden-front"
+        },
+        {
+          "n": 32,
+          "name": "stone"
+        },
+        {
+          "n": 6,
+          "name": "kitchen"
+        },
+        {
+          "n": 8,
+          "name": "family-room"
+        },
+        {
+          "n": 14,
+          "name": "dining"
+        },
+        {
+          "n": 18,
+          "name": "living-room"
+        },
+        {
+          "n": 20,
+          "name": "bath"
+        },
+        {
+          "n": 27,
+          "name": "terrace"
+        },
+        {
+          "n": 49,
+          "name": "courtyard"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "8535-ardmore-ave-wyndmoor",
+  "title": "8535 Ardmore Ave, Wyndmoor",
+  "type": "Real Estate",
+  "address": "8535 Ardmore Ave, Wyndmoor, PA",
+  "locality": "Wyndmoor, PA",
+  "client": {
+    "name": "Team Whetzel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone house in Wyndmoor on a wooded hillside — a farmhouse kitchen, a sunny dining room, a bath with a freestanding tub and terraced gardens.",
+  "intro": [
+    "An old stone house with clapboard wings, set into a garden that drops away down the hillside. A farmhouse kitchen, a dining room with walls of windows, a classic living room with a fireplace, and a flagstone terrace under big trees."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-08-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 344376
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "aerial",
+          "alt": "The house on its hillside"
+        },
+        {
+          "n": 3,
+          "name": "garden-front",
+          "alt": "The garden front"
+        },
+        {
+          "n": 32,
+          "name": "stone",
+          "alt": "The stone house and its shutters"
+        },
+        {
+          "n": 6,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 8,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 14,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 18,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 20,
+          "name": "bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 27,
+          "name": "terrace",
+          "alt": "The terrace"
+        },
+        {
+          "n": 49,
+          "name": "courtyard",
+          "alt": "The courtyard and garage"
+        }
+      ]
+    }
+  ]
+}

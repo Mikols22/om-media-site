@@ -1,0 +1,86 @@
+{
+  "slug": "3054-ash-mill-rd-doylestown",
+  "title": "3054 Ash Mill Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "3054 Ash Mill Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Valerie Patterson",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A historic stone house on a Doylestown estate — ponds, old trees, a barn, a pool garden and terraces, shot entirely outdoors.",
+  "intro": [
+    "A property sold on its grounds: an old stone house and barns in a landscape of ponds, great trees, walled gardens and a stone-edged pool, photographed from the gate to the terraces and from the air."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-08-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 357985
+      },
+      "images": [
+        {
+          "n": 13,
+          "name": "front",
+          "alt": "The stone house and its drive"
+        },
+        {
+          "n": 12,
+          "name": "aerial",
+          "alt": "The property from the air"
+        },
+        {
+          "n": 2,
+          "name": "pond",
+          "alt": "The pond"
+        },
+        {
+          "n": 3,
+          "name": "lane",
+          "alt": "The lane under the old trees"
+        },
+        {
+          "n": 27,
+          "name": "pool",
+          "alt": "The pool"
+        },
+        {
+          "n": 10,
+          "name": "porch",
+          "alt": "The covered porch"
+        },
+        {
+          "n": 16,
+          "name": "gate",
+          "alt": "The garden gate"
+        },
+        {
+          "n": 22,
+          "name": "house",
+          "alt": "The house from the garden"
+        },
+        {
+          "n": 38,
+          "name": "terrace",
+          "alt": "The terrace"
+        },
+        {
+          "n": 44,
+          "name": "pool-garden",
+          "alt": "The pool garden"
+        }
+      ]
+    }
+  ]
+}

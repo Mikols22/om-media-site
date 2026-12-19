@@ -1,0 +1,57 @@
+{
+  "slug": "3054-ash-mill-rd-doylestown",
+  "b2Prefix": "Galleries/projects/3054-ash-mill-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-08-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 357985
+      },
+      "select": [
+        {
+          "n": 13,
+          "name": "front"
+        },
+        {
+          "n": 12,
+          "name": "aerial"
+        },
+        {
+          "n": 2,
+          "name": "pond"
+        },
+        {
+          "n": 3,
+          "name": "lane"
+        },
+        {
+          "n": 27,
+          "name": "pool"
+        },
+        {
+          "n": 10,
+          "name": "porch"
+        },
+        {
+          "n": 16,
+          "name": "gate"
+        },
+        {
+          "n": 22,
+          "name": "house"
+        },
+        {
+          "n": 38,
+          "name": "terrace"
+        },
+        {
+          "n": 44,
+          "name": "pool-garden"
+        }
+      ]
+    }
+  ]
+}

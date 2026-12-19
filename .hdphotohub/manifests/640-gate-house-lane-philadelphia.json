@@ -1,0 +1,57 @@
+{
+  "slug": "640-gate-house-lane-philadelphia",
+  "b2Prefix": "Galleries/projects/640-gate-house-lane-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-10-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 379803
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 6,
+          "name": "tower"
+        },
+        {
+          "n": 16,
+          "name": "woods"
+        },
+        {
+          "n": 13,
+          "name": "door"
+        },
+        {
+          "n": 24,
+          "name": "stair"
+        },
+        {
+          "n": 26,
+          "name": "living-room"
+        },
+        {
+          "n": 36,
+          "name": "kitchen"
+        },
+        {
+          "n": 25,
+          "name": "dining"
+        },
+        {
+          "n": 44,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 49,
+          "name": "terrace"
+        }
+      ]
+    }
+  ]
+}

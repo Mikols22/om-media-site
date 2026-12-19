@@ -1,0 +1,57 @@
+{
+  "slug": "476-leverington-ave-philadelphia",
+  "b2Prefix": "Galleries/projects/476-leverington-ave-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-08-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 343684
+      },
+      "select": [
+        {
+          "n": 6,
+          "name": "front"
+        },
+        {
+          "n": 7,
+          "name": "porch"
+        },
+        {
+          "n": 9,
+          "name": "living-room"
+        },
+        {
+          "n": 11,
+          "name": "dining"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 20,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 19,
+          "name": "lower-level"
+        },
+        {
+          "n": 31,
+          "name": "roof-deck"
+        },
+        {
+          "n": 2,
+          "name": "rear"
+        },
+        {
+          "n": 1,
+          "name": "yard"
+        }
+      ]
+    }
+  ]
+}

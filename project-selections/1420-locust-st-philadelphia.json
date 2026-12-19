@@ -1,0 +1,85 @@
+{
+  "slug": "1420-locust-st-philadelphia",
+  "title": "1420 Locust St, Philadelphia",
+  "type": "Real Estate",
+  "address": "1420 Locust St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A condominium in Academy House on Locust Street — parquet floors, a granite kitchen, rooftop views and a building with gardens and a gym.",
+  "intro": [
+    "An apartment high in one of Center City's best-known towers: parquet floors, a granite kitchen and views across the old rooftops, along with the building's planted courtyard, terraces and fitness centre."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-07-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 334961
+      },
+      "images": [
+        {
+          "n": 28,
+          "name": "tower",
+          "alt": "The tower from below"
+        },
+        {
+          "n": 29,
+          "name": "street",
+          "alt": "The building on Locust Street"
+        },
+        {
+          "n": 1,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 5,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 8,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 15,
+          "name": "bedroom",
+          "alt": "The bedroom"
+        },
+        {
+          "n": 13,
+          "name": "view",
+          "alt": "The view over the rooftops"
+        },
+        {
+          "n": 36,
+          "name": "courtyard",
+          "alt": "The courtyard garden"
+        },
+        {
+          "n": 37,
+          "name": "fitness",
+          "alt": "The fitness centre"
+        },
+        {
+          "n": 14,
+          "name": "terrace",
+          "alt": "The landscaped terrace"
+        }
+      ]
+    }
+  ]
+}

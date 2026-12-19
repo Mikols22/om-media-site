@@ -1,0 +1,57 @@
+{
+  "slug": "1808-bainbridge-st-philadelphia",
+  "b2Prefix": "Galleries/projects/1808-bainbridge-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-08-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 337001
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "street"
+        },
+        {
+          "n": 5,
+          "name": "living"
+        },
+        {
+          "n": 7,
+          "name": "kitchen"
+        },
+        {
+          "n": 9,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 12,
+          "name": "room"
+        },
+        {
+          "n": 22,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 25,
+          "name": "primary-bath"
+        },
+        {
+          "n": 29,
+          "name": "roof-deck"
+        },
+        {
+          "n": 32,
+          "name": "roof"
+        },
+        {
+          "n": 40,
+          "name": "patio"
+        }
+      ]
+    }
+  ]
+}

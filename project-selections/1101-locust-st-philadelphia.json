@@ -1,0 +1,75 @@
+{
+  "slug": "1101-locust-st-philadelphia",
+  "title": "1101 Locust St, Philadelphia",
+  "type": "Real Estate",
+  "address": "1101 Locust St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Ryan Cortez",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A loft condominium on Locust Street in Washington Square West — dark wood floors, a raised living area, a balcony and a full-service building.",
+  "intro": [
+    "A condo in a converted industrial building: tall windows, cherry floors and a split-level living space, a small balcony over the rooftops, and the building's lobby, gym and garage."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-10-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 387211
+      },
+      "images": [
+        {
+          "n": 28,
+          "name": "building",
+          "alt": "The converted building"
+        },
+        {
+          "n": 1,
+          "name": "street",
+          "alt": "The building on Locust Street"
+        },
+        {
+          "n": 6,
+          "name": "living",
+          "alt": "The open living space"
+        },
+        {
+          "n": 10,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 4,
+          "name": "steps",
+          "alt": "The raised living area"
+        },
+        {
+          "n": 15,
+          "name": "balcony",
+          "alt": "The balcony"
+        },
+        {
+          "n": 26,
+          "name": "lobby",
+          "alt": "The lobby"
+        },
+        {
+          "n": 20,
+          "name": "fitness",
+          "alt": "The fitness room"
+        }
+      ]
+    }
+  ]
+}

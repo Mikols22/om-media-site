@@ -1,0 +1,85 @@
+{
+  "slug": "1691-lookaway-ct-new-hope",
+  "title": "1691 Lookaway Ct, New Hope",
+  "type": "Real Estate",
+  "address": "1691 Lookaway Ct, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone-and-stucco house in the Lookaway community in New Hope — a vaulted great room with a stone fireplace, a big kitchen and views over the golf course.",
+  "intro": [
+    "A large house on the edge of the Lookaway golf course, shot through the day and finished at twilight. A great room under beams with a stone fireplace, a panelled study, a kitchen built for a family, and a lower level with a bar."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-08-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 337952
+      },
+      "images": [
+        {
+          "n": 43,
+          "name": "dusk",
+          "alt": "The house at dusk"
+        },
+        {
+          "n": 48,
+          "name": "lights",
+          "alt": "The house and its lawn at twilight"
+        },
+        {
+          "n": 1,
+          "name": "foyer",
+          "alt": "The foyer"
+        },
+        {
+          "n": 3,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 7,
+          "name": "great-room",
+          "alt": "The great room and stone fireplace"
+        },
+        {
+          "n": 12,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 9,
+          "name": "study",
+          "alt": "The study"
+        },
+        {
+          "n": 36,
+          "name": "lower-level",
+          "alt": "The lower-level family room"
+        },
+        {
+          "n": 22,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 21,
+          "name": "view",
+          "alt": "The view over the fairways"
+        }
+      ]
+    }
+  ]
+}

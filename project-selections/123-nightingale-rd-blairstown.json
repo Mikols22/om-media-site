@@ -1,0 +1,86 @@
+{
+  "slug": "123-nightingale-rd-blairstown",
+  "title": "123 Nightingale Rd, Blairstown",
+  "type": "Real Estate",
+  "address": "123 Nightingale Rd, Blairstown, NJ",
+  "locality": "Blairstown, NJ",
+  "client": {
+    "name": "Evelyn Tilney",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A new farmhouse-style home in Blairstown on a wooded hilltop — a vaulted great room with walls of glass, a long farm table and a beamed studio.",
+  "intro": [
+    "A big new house high in the Kittatinny foothills, shot at sunset and through the day. A vaulted great room with a wall of glass and a dramatic chandelier, a kitchen with two islands, and a timber-ceilinged studio."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-09-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 369870
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The house and its circular drive at dusk"
+        },
+        {
+          "n": 5,
+          "name": "aerial",
+          "alt": "The house in the hills from the air"
+        },
+        {
+          "n": 17,
+          "name": "rear",
+          "alt": "The back terrace"
+        },
+        {
+          "n": 21,
+          "name": "great-room",
+          "alt": "The great room and its windows"
+        },
+        {
+          "n": 24,
+          "name": "chandelier",
+          "alt": "The great room chandelier"
+        },
+        {
+          "n": 32,
+          "name": "dining",
+          "alt": "The dining table"
+        },
+        {
+          "n": 36,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 41,
+          "name": "kitchen-island",
+          "alt": "The long island"
+        },
+        {
+          "n": 57,
+          "name": "studio",
+          "alt": "The beamed studio"
+        },
+        {
+          "n": 18,
+          "name": "entry",
+          "alt": "The entry"
+        }
+      ]
+    }
+  ]
+}

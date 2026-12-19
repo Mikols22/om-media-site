@@ -1,0 +1,85 @@
+{
+  "slug": "476-leverington-ave-philadelphia",
+  "title": "476 Leverington Ave, Philadelphia",
+  "type": "Real Estate",
+  "address": "476 Leverington Ave, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Juliana Martell",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A newer house in Roxborough with a front porch, an open kitchen and dining floor, a roof deck and a deep back yard.",
+  "intro": [
+    "A newly built house on a tree-lined street: a covered front porch, an open plan with a big white kitchen island, bedrooms upstairs, a finished lower level, a roof deck and a rare deep yard."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-08-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 343684
+      },
+      "images": [
+        {
+          "n": 6,
+          "name": "front",
+          "alt": "The house and its porch"
+        },
+        {
+          "n": 7,
+          "name": "porch",
+          "alt": "The front porch"
+        },
+        {
+          "n": 9,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 11,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 20,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 19,
+          "name": "lower-level",
+          "alt": "The lower-level family room"
+        },
+        {
+          "n": 31,
+          "name": "roof-deck",
+          "alt": "The roof deck"
+        },
+        {
+          "n": 2,
+          "name": "rear",
+          "alt": "The house from the yard"
+        },
+        {
+          "n": 1,
+          "name": "yard",
+          "alt": "The yard"
+        }
+      ]
+    }
+  ]
+}

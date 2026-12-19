@@ -1,0 +1,80 @@
+{
+  "slug": "1010-addison-st-philadelphia",
+  "title": "1010 Addison St, Philadelphia",
+  "type": "Real Estate",
+  "address": "1010 Addison St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A brick townhouse on Addison Street in Washington Square West — a brick fireplace, a skylit landing, a patio, and the skyline close by.",
+  "intro": [
+    "A trinity-style brick house on one of the city's prettiest small streets: a living room with an exposed-brick fireplace, a kitchen with an island, a skylit stair, a private patio, and the Center City skyline just blocks away."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-08-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 340522
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "street",
+          "alt": "The house on its tree-lined lane"
+        },
+        {
+          "n": 4,
+          "name": "front",
+          "alt": "The front door"
+        },
+        {
+          "n": 7,
+          "name": "living-room",
+          "alt": "The living room and brick fireplace"
+        },
+        {
+          "n": 14,
+          "name": "skylights",
+          "alt": "The skylit landing"
+        },
+        {
+          "n": 17,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 22,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 24,
+          "name": "bath",
+          "alt": "The bath"
+        },
+        {
+          "n": 29,
+          "name": "patio",
+          "alt": "The patio"
+        },
+        {
+          "n": 32,
+          "name": "skyline",
+          "alt": "The skyline from above"
+        }
+      ]
+    }
+  ]
+}

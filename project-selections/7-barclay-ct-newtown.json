@@ -1,0 +1,85 @@
+{
+  "slug": "7-barclay-ct-newtown",
+  "title": "7 Barclay Ct, Newtown",
+  "type": "Real Estate",
+  "address": "7 Barclay Ct, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Linda Danese",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A brick Georgian townhouse in Newtown — a long living room with a fireplace, a white kitchen and a walled garden terrace under the trees.",
+  "intro": [
+    "A townhouse in a handsome brick row, decorated in fresh greens and creams: a long living room with a marble fireplace, a white kitchen opening to a leafy walled garden, and a finished lower level with its own brick fireplace."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-08-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 334281
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The brick townhouse"
+        },
+        {
+          "n": 5,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 9,
+          "name": "living-long",
+          "alt": "The long living room"
+        },
+        {
+          "n": 11,
+          "name": "dining",
+          "alt": "The breakfast area"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 14,
+          "name": "garden",
+          "alt": "The walled garden"
+        },
+        {
+          "n": 17,
+          "name": "terrace",
+          "alt": "The garden terrace"
+        },
+        {
+          "n": 25,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 27,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 19,
+          "name": "lower-level",
+          "alt": "The lower level and brick fireplace"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "5987-shetland-dr-doylestown",
+  "title": "5987 Shetland Dr, Doylestown",
+  "type": "Real Estate",
+  "address": "5987 Shetland Dr, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Georgi Sensing",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A large colonial on a Doylestown estate with formal box gardens, a crystal-lit living room, a garden room and a pool with a pool house.",
+  "intro": [
+    "A grand, traditionally decorated house approached through clipped box parterres and an iron arbour. Inside, columned rooms under crystal chandeliers, a cherry kitchen and an octagonal garden room; outside, a pool, pergola and pool house in mature gardens."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-07-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 329238
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "gardens",
+          "alt": "The formal gardens and drive"
+        },
+        {
+          "n": 7,
+          "name": "arbor",
+          "alt": "The arbour and front door"
+        },
+        {
+          "n": 10,
+          "name": "foyer",
+          "alt": "The foyer"
+        },
+        {
+          "n": 17,
+          "name": "living-room",
+          "alt": "The living room and its columns"
+        },
+        {
+          "n": 21,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 26,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 36,
+          "name": "garden-room",
+          "alt": "The garden room"
+        },
+        {
+          "n": 42,
+          "name": "pool",
+          "alt": "The pool and pergola"
+        },
+        {
+          "n": 54,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 44,
+          "name": "pool-house",
+          "alt": "The pool house"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "1101-locust-st-philadelphia",
+  "b2Prefix": "Galleries/projects/1101-locust-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-10-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 387211
+      },
+      "select": [
+        {
+          "n": 28,
+          "name": "building"
+        },
+        {
+          "n": 1,
+          "name": "street"
+        },
+        {
+          "n": 6,
+          "name": "living"
+        },
+        {
+          "n": 10,
+          "name": "kitchen"
+        },
+        {
+          "n": 4,
+          "name": "steps"
+        },
+        {
+          "n": 15,
+          "name": "balcony"
+        },
+        {
+          "n": 26,
+          "name": "lobby"
+        },
+        {
+          "n": 20,
+          "name": "fitness"
+        }
+      ]
+    }
+  ]
+}

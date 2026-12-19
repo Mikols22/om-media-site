@@ -1,0 +1,57 @@
+{
+  "slug": "999-randolph-dr-yardley",
+  "b2Prefix": "Galleries/projects/999-randolph-dr-yardley",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-08-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 345666
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 7,
+          "name": "aerial"
+        },
+        {
+          "n": 11,
+          "name": "living-room"
+        },
+        {
+          "n": 12,
+          "name": "dining"
+        },
+        {
+          "n": 15,
+          "name": "kitchen"
+        },
+        {
+          "n": 21,
+          "name": "family-room"
+        },
+        {
+          "n": 20,
+          "name": "sunroom"
+        },
+        {
+          "n": 27,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 41,
+          "name": "patio-dusk"
+        },
+        {
+          "n": 43,
+          "name": "garden"
+        }
+      ]
+    }
+  ]
+}

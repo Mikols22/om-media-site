@@ -1,0 +1,57 @@
+{
+  "slug": "123-nightingale-rd-blairstown",
+  "b2Prefix": "Galleries/projects/123-nightingale-rd-blairstown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-09-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 369870
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 5,
+          "name": "aerial"
+        },
+        {
+          "n": 17,
+          "name": "rear"
+        },
+        {
+          "n": 21,
+          "name": "great-room"
+        },
+        {
+          "n": 24,
+          "name": "chandelier"
+        },
+        {
+          "n": 32,
+          "name": "dining"
+        },
+        {
+          "n": 36,
+          "name": "kitchen"
+        },
+        {
+          "n": 41,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 57,
+          "name": "studio"
+        },
+        {
+          "n": 18,
+          "name": "entry"
+        }
+      ]
+    }
+  ]
+}

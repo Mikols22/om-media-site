@@ -1,0 +1,86 @@
+{
+  "slug": "1345-gypsy-hill-rd-lower-gwynedd-township",
+  "title": "1345 Gypsy Hill Rd, Lower Gwynedd Township",
+  "type": "Real Estate",
+  "address": "1345 Gypsy Hill Rd, Lower Gwynedd Township, PA",
+  "locality": "Lower Gwynedd Township, PA",
+  "client": {
+    "name": "Valerie Patterson",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A French-inspired stone house in Lower Gwynedd — an arched entry, a carved-wood kitchen with a mosaic range wall, stone terraces and a sport court.",
+  "intro": [
+    "A large stone house with steep slate roofs and a circular drive. Inside: a kitchen in carved wood with a mosaic over the range, a family room full of light, generous bedrooms; outside, broad stone terraces and a court in the woods."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-08-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 359266
+      },
+      "images": [
+        {
+          "n": 51,
+          "name": "front",
+          "alt": "The stone house across its lawn"
+        },
+        {
+          "n": 50,
+          "name": "aerial",
+          "alt": "The roofs from above"
+        },
+        {
+          "n": 3,
+          "name": "entrance",
+          "alt": "The arched entrance"
+        },
+        {
+          "n": 2,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 23,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 31,
+          "name": "range-mosaic",
+          "alt": "The range and its mosaic"
+        },
+        {
+          "n": 25,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 36,
+          "name": "terrace",
+          "alt": "The terrace"
+        },
+        {
+          "n": 44,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 29,
+          "name": "sport-court",
+          "alt": "The sport court"
+        }
+      ]
+    }
+  ]
+}

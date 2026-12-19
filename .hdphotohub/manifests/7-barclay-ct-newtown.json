@@ -1,0 +1,57 @@
+{
+  "slug": "7-barclay-ct-newtown",
+  "b2Prefix": "Galleries/projects/7-barclay-ct-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-08-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 334281
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "living-room"
+        },
+        {
+          "n": 9,
+          "name": "living-long"
+        },
+        {
+          "n": 11,
+          "name": "dining"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 14,
+          "name": "garden"
+        },
+        {
+          "n": 17,
+          "name": "terrace"
+        },
+        {
+          "n": 25,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 27,
+          "name": "primary-bath"
+        },
+        {
+          "n": 19,
+          "name": "lower-level"
+        }
+      ]
+    }
+  ]
+}

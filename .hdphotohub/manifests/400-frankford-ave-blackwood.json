@@ -1,0 +1,49 @@
+{
+  "slug": "400-frankford-ave-blackwood",
+  "b2Prefix": "Galleries/projects/400-frankford-ave-blackwood",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-08-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 350051
+      },
+      "select": [
+        {
+          "n": 37,
+          "name": "front"
+        },
+        {
+          "n": 33,
+          "name": "door"
+        },
+        {
+          "n": 4,
+          "name": "family-room"
+        },
+        {
+          "n": 10,
+          "name": "kitchen"
+        },
+        {
+          "n": 9,
+          "name": "dining"
+        },
+        {
+          "n": 18,
+          "name": "bedroom"
+        },
+        {
+          "n": 17,
+          "name": "bath"
+        },
+        {
+          "n": 27,
+          "name": "yard"
+        }
+      ]
+    }
+  ]
+}
