@@ -1,0 +1,49 @@
+{
+  "slug": "3805-kozy-korner-rd-center-valley",
+  "b2Prefix": "Galleries/projects/3805-kozy-korner-rd-center-valley",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2022",
+      "date": "2022-09-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746498
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 11,
+          "name": "photo-02"
+        },
+        {
+          "n": 21,
+          "name": "photo-03"
+        },
+        {
+          "n": 31,
+          "name": "photo-04"
+        },
+        {
+          "n": 41,
+          "name": "photo-05"
+        },
+        {
+          "n": 51,
+          "name": "photo-06"
+        },
+        {
+          "n": 61,
+          "name": "photo-07"
+        },
+        {
+          "n": 71,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

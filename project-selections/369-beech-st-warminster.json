@@ -1,0 +1,75 @@
+{
+  "slug": "369-beech-st-warminster",
+  "title": "369 Beech St, Warminster",
+  "type": "Real Estate",
+  "address": "369 Beech St, Warminster, PA",
+  "locality": "Warminster, PA",
+  "client": {
+    "name": "Clinton Polchan",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "369 Beech St in Warminster — listing photography for Clinton Polchan, March 2024.",
+  "intro": [
+    "Photographed for Clinton Polchan's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2024",
+      "date": "2024-03-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1379938
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "369 Beech St, Warminster — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "369 Beech St, Warminster — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "369 Beech St, Warminster — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "369 Beech St, Warminster — photo 4"
+        },
+        {
+          "n": 16,
+          "name": "photo-05",
+          "alt": "369 Beech St, Warminster — photo 5"
+        },
+        {
+          "n": 20,
+          "name": "photo-06",
+          "alt": "369 Beech St, Warminster — photo 6"
+        },
+        {
+          "n": 24,
+          "name": "photo-07",
+          "alt": "369 Beech St, Warminster — photo 7"
+        },
+        {
+          "n": 28,
+          "name": "photo-08",
+          "alt": "369 Beech St, Warminster — photo 8"
+        }
+      ]
+    }
+  ]
+}

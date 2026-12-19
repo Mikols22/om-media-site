@@ -1,0 +1,49 @@
+{
+  "slug": "5-hillyer-ln-newtown",
+  "b2Prefix": "Galleries/projects/5-hillyer-ln-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2023",
+      "date": "2023-09-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1100997
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 9,
+          "name": "photo-02"
+        },
+        {
+          "n": 16,
+          "name": "photo-03"
+        },
+        {
+          "n": 24,
+          "name": "photo-04"
+        },
+        {
+          "n": 32,
+          "name": "photo-05"
+        },
+        {
+          "n": 40,
+          "name": "photo-06"
+        },
+        {
+          "n": 47,
+          "name": "photo-07"
+        },
+        {
+          "n": 55,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

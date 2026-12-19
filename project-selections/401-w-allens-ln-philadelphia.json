@@ -1,0 +1,75 @@
+{
+  "slug": "401-w-allens-ln-philadelphia",
+  "title": "401 W Allens Ln, Philadelphia",
+  "type": "Real Estate",
+  "address": "401 W Allens Ln, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Rob Lamb and Associates",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "401 W Allens Ln in Philadelphia — listing photography for Rob Lamb and Associates, May 2025.",
+  "intro": [
+    "Photographed for Rob Lamb and Associates's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2025",
+      "date": "2025-05-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2187554
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "401 W Allens Ln, Philadelphia — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "401 W Allens Ln, Philadelphia — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "401 W Allens Ln, Philadelphia — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "401 W Allens Ln, Philadelphia — photo 4"
+        },
+        {
+          "n": 25,
+          "name": "photo-05",
+          "alt": "401 W Allens Ln, Philadelphia — photo 5"
+        },
+        {
+          "n": 31,
+          "name": "photo-06",
+          "alt": "401 W Allens Ln, Philadelphia — photo 6"
+        },
+        {
+          "n": 37,
+          "name": "photo-07",
+          "alt": "401 W Allens Ln, Philadelphia — photo 7"
+        },
+        {
+          "n": 43,
+          "name": "photo-08",
+          "alt": "401 W Allens Ln, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

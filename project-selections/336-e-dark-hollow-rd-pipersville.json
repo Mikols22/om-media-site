@@ -1,0 +1,121 @@
+{
+  "slug": "336-e-dark-hollow-rd-pipersville",
+  "title": "336 E Dark Hollow Rd, Pipersville",
+  "type": "Real Estate",
+  "address": "336 E Dark Hollow Rd, Pipersville, PA",
+  "locality": "Pipersville, PA",
+  "client": {
+    "name": "Lisa Povlow",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "336 E Dark Hollow Rd in Pipersville — listing photography for Lisa Povlow, April 2023.",
+  "intro": [
+    "Photographed for Lisa Povlow's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2023",
+      "date": "2023-04-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 880391
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "336 E Dark Hollow Rd, Pipersville — photo 1"
+        },
+        {
+          "n": 15,
+          "name": "photo-02",
+          "alt": "336 E Dark Hollow Rd, Pipersville — photo 2"
+        },
+        {
+          "n": 29,
+          "name": "photo-03",
+          "alt": "336 E Dark Hollow Rd, Pipersville — photo 3"
+        },
+        {
+          "n": 43,
+          "name": "photo-04",
+          "alt": "336 E Dark Hollow Rd, Pipersville — photo 4"
+        },
+        {
+          "n": 58,
+          "name": "photo-05",
+          "alt": "336 E Dark Hollow Rd, Pipersville — photo 5"
+        },
+        {
+          "n": 72,
+          "name": "photo-06",
+          "alt": "336 E Dark Hollow Rd, Pipersville — photo 6"
+        },
+        {
+          "n": 86,
+          "name": "photo-07",
+          "alt": "336 E Dark Hollow Rd, Pipersville — photo 7"
+        },
+        {
+          "n": 100,
+          "name": "photo-08",
+          "alt": "336 E Dark Hollow Rd, Pipersville — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s800073",
+      "label": "December 2022",
+      "date": "2022-12-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 800073
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "336 E Dark Hollow Rd, Pipersville — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "336 E Dark Hollow Rd, Pipersville — photo 2"
+        },
+        {
+          "n": 15,
+          "name": "photo-03",
+          "alt": "336 E Dark Hollow Rd, Pipersville — photo 3"
+        },
+        {
+          "n": 22,
+          "name": "photo-04",
+          "alt": "336 E Dark Hollow Rd, Pipersville — photo 4"
+        },
+        {
+          "n": 29,
+          "name": "photo-05",
+          "alt": "336 E Dark Hollow Rd, Pipersville — photo 5"
+        },
+        {
+          "n": 36,
+          "name": "photo-06",
+          "alt": "336 E Dark Hollow Rd, Pipersville — photo 6"
+        },
+        {
+          "n": 40,
+          "name": "photo-07",
+          "alt": "336 E Dark Hollow Rd, Pipersville — photo 7"
+        }
+      ]
+    }
+  ]
+}

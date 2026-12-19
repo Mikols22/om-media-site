@@ -1,0 +1,75 @@
+{
+  "slug": "3468-holicong-rd-doylestown",
+  "title": "3468 Holicong Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "3468 Holicong Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Revi Haviv",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "3468 Holicong Rd in Doylestown — listing photography for Revi Haviv, May 2024.",
+  "intro": [
+    "Photographed for Revi Haviv's listing in May 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2024",
+      "date": "2024-05-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1490173
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "3468 Holicong Rd, Doylestown — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "3468 Holicong Rd, Doylestown — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "3468 Holicong Rd, Doylestown — photo 3"
+        },
+        {
+          "n": 17,
+          "name": "photo-04",
+          "alt": "3468 Holicong Rd, Doylestown — photo 4"
+        },
+        {
+          "n": 23,
+          "name": "photo-05",
+          "alt": "3468 Holicong Rd, Doylestown — photo 5"
+        },
+        {
+          "n": 28,
+          "name": "photo-06",
+          "alt": "3468 Holicong Rd, Doylestown — photo 6"
+        },
+        {
+          "n": 34,
+          "name": "photo-07",
+          "alt": "3468 Holicong Rd, Doylestown — photo 7"
+        },
+        {
+          "n": 39,
+          "name": "photo-08",
+          "alt": "3468 Holicong Rd, Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

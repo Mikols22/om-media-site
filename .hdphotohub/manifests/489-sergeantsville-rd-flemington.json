@@ -1,0 +1,49 @@
+{
+  "slug": "489-sergeantsville-rd-flemington",
+  "b2Prefix": "Galleries/projects/489-sergeantsville-rd-flemington",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2023",
+      "date": "2023-03-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 883283
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 4,
+          "name": "photo-03"
+        },
+        {
+          "n": 6,
+          "name": "photo-04"
+        },
+        {
+          "n": 8,
+          "name": "photo-05"
+        },
+        {
+          "n": 10,
+          "name": "photo-06"
+        },
+        {
+          "n": 11,
+          "name": "photo-07"
+        },
+        {
+          "n": 13,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

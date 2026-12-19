@@ -1,0 +1,49 @@
+{
+  "slug": "4175-spalding-dr-perkasie",
+  "b2Prefix": "Galleries/projects/4175-spalding-dr-perkasie",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2023",
+      "date": "2023-06-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1016675
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 11,
+          "name": "photo-03"
+        },
+        {
+          "n": 16,
+          "name": "photo-04"
+        },
+        {
+          "n": 20,
+          "name": "photo-05"
+        },
+        {
+          "n": 25,
+          "name": "photo-06"
+        },
+        {
+          "n": 30,
+          "name": "photo-07"
+        },
+        {
+          "n": 35,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

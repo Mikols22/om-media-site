@@ -1,0 +1,75 @@
+{
+  "slug": "462-logan-ave-burlington",
+  "title": "462 Logan Ave, Burlington",
+  "type": "Real Estate",
+  "address": "462 Logan Ave, Burlington, NJ",
+  "locality": "Burlington, NJ",
+  "client": {
+    "name": "Charlie Rushing",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "462 Logan Ave in Burlington — listing photography for Charlie Rushing, August 2025.",
+  "intro": [
+    "Photographed for Charlie Rushing's listing in August 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2025",
+      "date": "2025-08-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2424474
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "462 Logan Ave, Burlington — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "462 Logan Ave, Burlington — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "462 Logan Ave, Burlington — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "462 Logan Ave, Burlington — photo 4"
+        },
+        {
+          "n": 13,
+          "name": "photo-05",
+          "alt": "462 Logan Ave, Burlington — photo 5"
+        },
+        {
+          "n": 16,
+          "name": "photo-06",
+          "alt": "462 Logan Ave, Burlington — photo 6"
+        },
+        {
+          "n": 19,
+          "name": "photo-07",
+          "alt": "462 Logan Ave, Burlington — photo 7"
+        },
+        {
+          "n": 22,
+          "name": "photo-08",
+          "alt": "462 Logan Ave, Burlington — photo 8"
+        }
+      ]
+    }
+  ]
+}

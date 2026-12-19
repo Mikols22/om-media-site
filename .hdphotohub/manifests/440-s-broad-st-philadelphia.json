@@ -1,0 +1,49 @@
+{
+  "slug": "440-s-broad-st-philadelphia",
+  "b2Prefix": "Galleries/projects/440-s-broad-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2022",
+      "date": "2022-10-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746503
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 12,
+          "name": "photo-02"
+        },
+        {
+          "n": 24,
+          "name": "photo-03"
+        },
+        {
+          "n": 35,
+          "name": "photo-04"
+        },
+        {
+          "n": 47,
+          "name": "photo-05"
+        },
+        {
+          "n": 58,
+          "name": "photo-06"
+        },
+        {
+          "n": 70,
+          "name": "photo-07"
+        },
+        {
+          "n": 81,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

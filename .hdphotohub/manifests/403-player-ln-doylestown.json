@@ -1,0 +1,49 @@
+{
+  "slug": "403-player-ln-doylestown",
+  "b2Prefix": "Galleries/projects/403-player-ln-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2024",
+      "date": "2024-02-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1296893
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 14,
+          "name": "photo-03"
+        },
+        {
+          "n": 20,
+          "name": "photo-04"
+        },
+        {
+          "n": 26,
+          "name": "photo-05"
+        },
+        {
+          "n": 32,
+          "name": "photo-06"
+        },
+        {
+          "n": 39,
+          "name": "photo-07"
+        },
+        {
+          "n": 45,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

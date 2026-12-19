@@ -1,0 +1,49 @@
+{
+  "slug": "4285-applebutter-rd-perkasie",
+  "b2Prefix": "Galleries/projects/4285-applebutter-rd-perkasie",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2025",
+      "date": "2025-05-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2213230
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 19,
+          "name": "photo-02"
+        },
+        {
+          "n": 36,
+          "name": "photo-03"
+        },
+        {
+          "n": 54,
+          "name": "photo-04"
+        },
+        {
+          "n": 71,
+          "name": "photo-05"
+        },
+        {
+          "n": 89,
+          "name": "photo-06"
+        },
+        {
+          "n": 106,
+          "name": "photo-07"
+        },
+        {
+          "n": 124,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

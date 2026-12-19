@@ -1,0 +1,70 @@
+{
+  "slug": "400-ballytore-cir-wynnewood",
+  "title": "400 Ballytore Cir, Wynnewood",
+  "type": "Real Estate",
+  "address": "400 Ballytore Cir, Wynnewood, PA",
+  "locality": "Wynnewood, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "400 Ballytore Cir in Wynnewood — listing photography for Cary Simons, January 2023.",
+  "intro": [
+    "Photographed for Cary Simons's listing in January 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2023",
+      "date": "2023-01-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 835864
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "400 Ballytore Cir, Wynnewood — photo 1"
+        },
+        {
+          "n": 10,
+          "name": "photo-02",
+          "alt": "400 Ballytore Cir, Wynnewood — photo 2"
+        },
+        {
+          "n": 18,
+          "name": "photo-03",
+          "alt": "400 Ballytore Cir, Wynnewood — photo 3"
+        },
+        {
+          "n": 27,
+          "name": "photo-04",
+          "alt": "400 Ballytore Cir, Wynnewood — photo 4"
+        },
+        {
+          "n": 35,
+          "name": "photo-05",
+          "alt": "400 Ballytore Cir, Wynnewood — photo 5"
+        },
+        {
+          "n": 44,
+          "name": "photo-06",
+          "alt": "400 Ballytore Cir, Wynnewood — photo 6"
+        },
+        {
+          "n": 52,
+          "name": "photo-07",
+          "alt": "400 Ballytore Cir, Wynnewood — photo 7"
+        }
+      ]
+    }
+  ]
+}

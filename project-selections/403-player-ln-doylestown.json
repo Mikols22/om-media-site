@@ -1,0 +1,75 @@
+{
+  "slug": "403-player-ln-doylestown",
+  "title": "403 Player Ln, Doylestown",
+  "type": "Real Estate",
+  "address": "403 Player Ln, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Stacy Hilman",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "403 Player Ln in Doylestown — listing photography for Stacy Hilman, February 2024.",
+  "intro": [
+    "Photographed for Stacy Hilman's listing in February 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2024",
+      "date": "2024-02-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1296893
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "403 Player Ln, Doylestown — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "403 Player Ln, Doylestown — photo 2"
+        },
+        {
+          "n": 14,
+          "name": "photo-03",
+          "alt": "403 Player Ln, Doylestown — photo 3"
+        },
+        {
+          "n": 20,
+          "name": "photo-04",
+          "alt": "403 Player Ln, Doylestown — photo 4"
+        },
+        {
+          "n": 26,
+          "name": "photo-05",
+          "alt": "403 Player Ln, Doylestown — photo 5"
+        },
+        {
+          "n": 32,
+          "name": "photo-06",
+          "alt": "403 Player Ln, Doylestown — photo 6"
+        },
+        {
+          "n": 39,
+          "name": "photo-07",
+          "alt": "403 Player Ln, Doylestown — photo 7"
+        },
+        {
+          "n": 45,
+          "name": "photo-08",
+          "alt": "403 Player Ln, Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

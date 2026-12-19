@@ -1,0 +1,49 @@
+{
+  "slug": "3291-church-school-rd-doylestown",
+  "b2Prefix": "Galleries/projects/3291-church-school-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2021",
+      "date": "2021-09-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 363773
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 13,
+          "name": "photo-03"
+        },
+        {
+          "n": 19,
+          "name": "photo-04"
+        },
+        {
+          "n": 26,
+          "name": "photo-05"
+        },
+        {
+          "n": 32,
+          "name": "photo-06"
+        },
+        {
+          "n": 38,
+          "name": "photo-07"
+        },
+        {
+          "n": 44,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

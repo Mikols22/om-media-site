@@ -1,0 +1,75 @@
+{
+  "slug": "4934-walton-ave-philadelphia",
+  "title": "4934 Walton Ave, Philadelphia",
+  "type": "Real Estate",
+  "address": "4934 Walton Ave, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Melanie Stecura",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "4934 Walton Ave in Philadelphia — listing photography for Melanie Stecura, February 2022.",
+  "intro": [
+    "Photographed for Melanie Stecura's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2022",
+      "date": "2022-02-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 465123
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "4934 Walton Ave, Philadelphia — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "4934 Walton Ave, Philadelphia — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "4934 Walton Ave, Philadelphia — photo 3"
+        },
+        {
+          "n": 14,
+          "name": "photo-04",
+          "alt": "4934 Walton Ave, Philadelphia — photo 4"
+        },
+        {
+          "n": 19,
+          "name": "photo-05",
+          "alt": "4934 Walton Ave, Philadelphia — photo 5"
+        },
+        {
+          "n": 23,
+          "name": "photo-06",
+          "alt": "4934 Walton Ave, Philadelphia — photo 6"
+        },
+        {
+          "n": 28,
+          "name": "photo-07",
+          "alt": "4934 Walton Ave, Philadelphia — photo 7"
+        },
+        {
+          "n": 32,
+          "name": "photo-08",
+          "alt": "4934 Walton Ave, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

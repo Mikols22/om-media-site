@@ -1,0 +1,49 @@
+{
+  "slug": "4525-everview-dr-doylestown",
+  "b2Prefix": "Galleries/projects/4525-everview-dr-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2023",
+      "date": "2023-02-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 861238
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 10,
+          "name": "photo-02"
+        },
+        {
+          "n": 20,
+          "name": "photo-03"
+        },
+        {
+          "n": 29,
+          "name": "photo-04"
+        },
+        {
+          "n": 38,
+          "name": "photo-05"
+        },
+        {
+          "n": 47,
+          "name": "photo-06"
+        },
+        {
+          "n": 57,
+          "name": "photo-07"
+        },
+        {
+          "n": 66,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

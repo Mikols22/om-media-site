@@ -1,0 +1,75 @@
+{
+  "slug": "338-cedar-ave-holmes",
+  "title": "338 Cedar Ave, Holmes",
+  "type": "Real Estate",
+  "address": "338 Cedar Ave, Holmes, PA",
+  "locality": "Holmes, PA",
+  "client": {
+    "name": "Juliana Martell",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "338 Cedar Ave in Holmes — listing photography for Juliana Martell, September 2022.",
+  "intro": [
+    "Photographed for Juliana Martell's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2022",
+      "date": "2022-09-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 745861
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "338 Cedar Ave, Holmes — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "338 Cedar Ave, Holmes — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "338 Cedar Ave, Holmes — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "338 Cedar Ave, Holmes — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "338 Cedar Ave, Holmes — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "338 Cedar Ave, Holmes — photo 6"
+        },
+        {
+          "n": 17,
+          "name": "photo-07",
+          "alt": "338 Cedar Ave, Holmes — photo 7"
+        },
+        {
+          "n": 20,
+          "name": "photo-08",
+          "alt": "338 Cedar Ave, Holmes — photo 8"
+        }
+      ]
+    }
+  ]
+}

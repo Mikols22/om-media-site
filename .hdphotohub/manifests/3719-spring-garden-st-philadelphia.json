@@ -1,0 +1,49 @@
+{
+  "slug": "3719-spring-garden-st-philadelphia",
+  "b2Prefix": "Galleries/projects/3719-spring-garden-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2021",
+      "date": "2021-04-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 242332
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 14,
+          "name": "photo-03"
+        },
+        {
+          "n": 20,
+          "name": "photo-04"
+        },
+        {
+          "n": 27,
+          "name": "photo-05"
+        },
+        {
+          "n": 33,
+          "name": "photo-06"
+        },
+        {
+          "n": 40,
+          "name": "photo-07"
+        },
+        {
+          "n": 46,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

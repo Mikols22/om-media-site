@@ -1,0 +1,75 @@
+{
+  "slug": "3425-limekiln-pike-chalfont",
+  "title": "3425 Limekiln Pike, Chalfont",
+  "type": "Real Estate",
+  "address": "3425 Limekiln Pike, Chalfont, PA",
+  "locality": "Chalfont, PA",
+  "client": {
+    "name": "Clinton Polchan",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "3425 Limekiln Pike in Chalfont — listing photography for Clinton Polchan, May 2025.",
+  "intro": [
+    "Photographed for Clinton Polchan's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2025",
+      "date": "2025-05-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2222320
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "3425 Limekiln Pike, Chalfont — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "3425 Limekiln Pike, Chalfont — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "3425 Limekiln Pike, Chalfont — photo 3"
+        },
+        {
+          "n": 8,
+          "name": "photo-04",
+          "alt": "3425 Limekiln Pike, Chalfont — photo 4"
+        },
+        {
+          "n": 10,
+          "name": "photo-05",
+          "alt": "3425 Limekiln Pike, Chalfont — photo 5"
+        },
+        {
+          "n": 12,
+          "name": "photo-06",
+          "alt": "3425 Limekiln Pike, Chalfont — photo 6"
+        },
+        {
+          "n": 16,
+          "name": "photo-07",
+          "alt": "3425 Limekiln Pike, Chalfont — photo 7"
+        },
+        {
+          "n": 17,
+          "name": "photo-08",
+          "alt": "3425 Limekiln Pike, Chalfont — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "36-w-mechanic-st-new-hope",
+  "b2Prefix": "Galleries/projects/36-w-mechanic-st-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2025",
+      "date": "2025-12-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2696548
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 14,
+          "name": "photo-05"
+        },
+        {
+          "n": 17,
+          "name": "photo-06"
+        },
+        {
+          "n": 20,
+          "name": "photo-07"
+        },
+        {
+          "n": 23,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

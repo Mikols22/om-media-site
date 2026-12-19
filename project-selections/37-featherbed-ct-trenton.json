@@ -1,0 +1,75 @@
+{
+  "slug": "37-featherbed-ct-trenton",
+  "title": "37 Featherbed Ct, Trenton",
+  "type": "Real Estate",
+  "address": "37 Featherbed Ct, Trenton, NJ",
+  "locality": "Trenton, NJ",
+  "client": {
+    "name": "Amanda Botwood",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "37 Featherbed Ct in Trenton — listing photography for Amanda Botwood, June 2023.",
+  "intro": [
+    "Photographed for Amanda Botwood's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2023",
+      "date": "2023-06-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1022644
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "37 Featherbed Ct, Trenton — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "37 Featherbed Ct, Trenton — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "37 Featherbed Ct, Trenton — photo 3"
+        },
+        {
+          "n": 14,
+          "name": "photo-04",
+          "alt": "37 Featherbed Ct, Trenton — photo 4"
+        },
+        {
+          "n": 19,
+          "name": "photo-05",
+          "alt": "37 Featherbed Ct, Trenton — photo 5"
+        },
+        {
+          "n": 23,
+          "name": "photo-06",
+          "alt": "37 Featherbed Ct, Trenton — photo 6"
+        },
+        {
+          "n": 28,
+          "name": "photo-07",
+          "alt": "37 Featherbed Ct, Trenton — photo 7"
+        },
+        {
+          "n": 32,
+          "name": "photo-08",
+          "alt": "37 Featherbed Ct, Trenton — photo 8"
+        }
+      ]
+    }
+  ]
+}

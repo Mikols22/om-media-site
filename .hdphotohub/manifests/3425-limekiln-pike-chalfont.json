@@ -1,0 +1,49 @@
+{
+  "slug": "3425-limekiln-pike-chalfont",
+  "b2Prefix": "Galleries/projects/3425-limekiln-pike-chalfont",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2025",
+      "date": "2025-05-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2222320
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 6,
+          "name": "photo-03"
+        },
+        {
+          "n": 8,
+          "name": "photo-04"
+        },
+        {
+          "n": 10,
+          "name": "photo-05"
+        },
+        {
+          "n": 12,
+          "name": "photo-06"
+        },
+        {
+          "n": 16,
+          "name": "photo-07"
+        },
+        {
+          "n": 17,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

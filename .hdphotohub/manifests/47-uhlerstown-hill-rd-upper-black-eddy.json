@@ -1,0 +1,49 @@
+{
+  "slug": "47-uhlerstown-hill-rd-upper-black-eddy",
+  "b2Prefix": "Galleries/projects/47-uhlerstown-hill-rd-upper-black-eddy",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2023",
+      "date": "2023-01-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 840177
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 12,
+          "name": "photo-02"
+        },
+        {
+          "n": 23,
+          "name": "photo-03"
+        },
+        {
+          "n": 34,
+          "name": "photo-04"
+        },
+        {
+          "n": 44,
+          "name": "photo-05"
+        },
+        {
+          "n": 55,
+          "name": "photo-06"
+        },
+        {
+          "n": 66,
+          "name": "photo-07"
+        },
+        {
+          "n": 77,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

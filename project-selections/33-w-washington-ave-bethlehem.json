@@ -1,0 +1,75 @@
+{
+  "slug": "33-w-washington-ave-bethlehem",
+  "title": "33 W Washington Ave, Bethlehem",
+  "type": "Real Estate",
+  "address": "33 W Washington Ave, Bethlehem, PA",
+  "locality": "Bethlehem, PA",
+  "client": {
+    "name": "Jenna Busik",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "33 W Washington Ave in Bethlehem — listing photography for Jenna Busik, July 2022.",
+  "intro": [
+    "Photographed for Jenna Busik's listing in July 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2022",
+      "date": "2022-07-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 644157
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "33 W Washington Ave, Bethlehem — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "33 W Washington Ave, Bethlehem — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "33 W Washington Ave, Bethlehem — photo 3"
+        },
+        {
+          "n": 14,
+          "name": "photo-04",
+          "alt": "33 W Washington Ave, Bethlehem — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "33 W Washington Ave, Bethlehem — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "33 W Washington Ave, Bethlehem — photo 6"
+        },
+        {
+          "n": 27,
+          "name": "photo-07",
+          "alt": "33 W Washington Ave, Bethlehem — photo 7"
+        },
+        {
+          "n": 31,
+          "name": "photo-08",
+          "alt": "33 W Washington Ave, Bethlehem — photo 8"
+        }
+      ]
+    }
+  ]
+}

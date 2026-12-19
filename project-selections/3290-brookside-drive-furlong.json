@@ -1,0 +1,75 @@
+{
+  "slug": "3290-brookside-drive-furlong",
+  "title": "3290 Brookside Drive, Furlong",
+  "type": "Real Estate",
+  "address": "3290 Brookside Drive, Furlong, PA",
+  "locality": "Furlong, PA",
+  "client": {
+    "name": "Beth Danese",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "3290 Brookside Drive in Furlong — listing photography for Beth Danese, February 2023.",
+  "intro": [
+    "Photographed for Beth Danese's listing in February 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2023",
+      "date": "2023-02-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 873835
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "3290 Brookside Drive, Furlong — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "3290 Brookside Drive, Furlong — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "3290 Brookside Drive, Furlong — photo 3"
+        },
+        {
+          "n": 14,
+          "name": "photo-04",
+          "alt": "3290 Brookside Drive, Furlong — photo 4"
+        },
+        {
+          "n": 19,
+          "name": "photo-05",
+          "alt": "3290 Brookside Drive, Furlong — photo 5"
+        },
+        {
+          "n": 23,
+          "name": "photo-06",
+          "alt": "3290 Brookside Drive, Furlong — photo 6"
+        },
+        {
+          "n": 28,
+          "name": "photo-07",
+          "alt": "3290 Brookside Drive, Furlong — photo 7"
+        },
+        {
+          "n": 32,
+          "name": "photo-08",
+          "alt": "3290 Brookside Drive, Furlong — photo 8"
+        }
+      ]
+    }
+  ]
+}

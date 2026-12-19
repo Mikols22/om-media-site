@@ -1,0 +1,75 @@
+{
+  "slug": "3740-creamery-rd-furlong",
+  "title": "3740 Creamery Rd, Furlong",
+  "type": "Real Estate",
+  "address": "3740 Creamery Rd, Furlong, PA",
+  "locality": "Furlong, PA",
+  "client": {
+    "name": "Lorraine Eastman",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "3740 Creamery Rd in Furlong — listing photography for Lorraine Eastman, July 2025.",
+  "intro": [
+    "Photographed for Lorraine Eastman's listing in July 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2025",
+      "date": "2025-07-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2423314
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "3740 Creamery Rd, Furlong — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "3740 Creamery Rd, Furlong — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "3740 Creamery Rd, Furlong — photo 3"
+        },
+        {
+          "n": 4,
+          "name": "photo-04",
+          "alt": "3740 Creamery Rd, Furlong — photo 4"
+        },
+        {
+          "n": 5,
+          "name": "photo-05",
+          "alt": "3740 Creamery Rd, Furlong — photo 5"
+        },
+        {
+          "n": 6,
+          "name": "photo-06",
+          "alt": "3740 Creamery Rd, Furlong — photo 6"
+        },
+        {
+          "n": 7,
+          "name": "photo-07",
+          "alt": "3740 Creamery Rd, Furlong — photo 7"
+        },
+        {
+          "n": 8,
+          "name": "photo-08",
+          "alt": "3740 Creamery Rd, Furlong — photo 8"
+        }
+      ]
+    }
+  ]
+}

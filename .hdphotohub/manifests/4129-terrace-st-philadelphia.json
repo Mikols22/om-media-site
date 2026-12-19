@@ -1,0 +1,49 @@
+{
+  "slug": "4129-terrace-st-philadelphia",
+  "b2Prefix": "Galleries/projects/4129-terrace-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2022",
+      "date": "2022-07-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 659777
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 14,
+          "name": "photo-03"
+        },
+        {
+          "n": 20,
+          "name": "photo-04"
+        },
+        {
+          "n": 27,
+          "name": "photo-05"
+        },
+        {
+          "n": 36,
+          "name": "photo-06"
+        },
+        {
+          "n": 40,
+          "name": "photo-07"
+        },
+        {
+          "n": 46,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

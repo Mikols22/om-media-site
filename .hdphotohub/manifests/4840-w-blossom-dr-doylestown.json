@@ -1,0 +1,49 @@
+{
+  "slug": "4840-w-blossom-dr-doylestown",
+  "b2Prefix": "Galleries/projects/4840-w-blossom-dr-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2025",
+      "date": "2025-07-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2382998
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 5,
+          "name": "photo-03"
+        },
+        {
+          "n": 7,
+          "name": "photo-04"
+        },
+        {
+          "n": 10,
+          "name": "photo-05"
+        },
+        {
+          "n": 12,
+          "name": "photo-06"
+        },
+        {
+          "n": 14,
+          "name": "photo-07"
+        },
+        {
+          "n": 16,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

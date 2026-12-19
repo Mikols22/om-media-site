@@ -1,0 +1,75 @@
+{
+  "slug": "434-deerwood-ln-quakertown",
+  "title": "434 Deerwood Ln, Quakertown",
+  "type": "Real Estate",
+  "address": "434 Deerwood Ln, Quakertown, PA",
+  "locality": "Quakertown, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "434 Deerwood Ln in Quakertown — listing photography for Cary Simons, May 2023.",
+  "intro": [
+    "Photographed for Cary Simons's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 971155
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "434 Deerwood Ln, Quakertown — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "434 Deerwood Ln, Quakertown — photo 2"
+        },
+        {
+          "n": 21,
+          "name": "photo-03",
+          "alt": "434 Deerwood Ln, Quakertown — photo 3"
+        },
+        {
+          "n": 31,
+          "name": "photo-04",
+          "alt": "434 Deerwood Ln, Quakertown — photo 4"
+        },
+        {
+          "n": 40,
+          "name": "photo-05",
+          "alt": "434 Deerwood Ln, Quakertown — photo 5"
+        },
+        {
+          "n": 50,
+          "name": "photo-06",
+          "alt": "434 Deerwood Ln, Quakertown — photo 6"
+        },
+        {
+          "n": 60,
+          "name": "photo-07",
+          "alt": "434 Deerwood Ln, Quakertown — photo 7"
+        },
+        {
+          "n": 70,
+          "name": "photo-08",
+          "alt": "434 Deerwood Ln, Quakertown — photo 8"
+        }
+      ]
+    }
+  ]
+}

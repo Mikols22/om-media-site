@@ -1,0 +1,49 @@
+{
+  "slug": "3468-holicong-rd-doylestown",
+  "b2Prefix": "Galleries/projects/3468-holicong-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2024",
+      "date": "2024-05-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1490173
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 12,
+          "name": "photo-03"
+        },
+        {
+          "n": 17,
+          "name": "photo-04"
+        },
+        {
+          "n": 23,
+          "name": "photo-05"
+        },
+        {
+          "n": 28,
+          "name": "photo-06"
+        },
+        {
+          "n": 34,
+          "name": "photo-07"
+        },
+        {
+          "n": 39,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

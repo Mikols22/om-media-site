@@ -1,0 +1,49 @@
+{
+  "slug": "411-s-18th-st-philadelphia",
+  "b2Prefix": "Galleries/projects/411-s-18th-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2021",
+      "date": "2021-09-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 357955
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 15,
+          "name": "photo-04"
+        },
+        {
+          "n": 19,
+          "name": "photo-05"
+        },
+        {
+          "n": 24,
+          "name": "photo-06"
+        },
+        {
+          "n": 28,
+          "name": "photo-07"
+        },
+        {
+          "n": 33,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

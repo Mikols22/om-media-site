@@ -1,0 +1,70 @@
+{
+  "slug": "42-meade-rd-ambler",
+  "title": "42 Meade Rd, Ambler",
+  "type": "Real Estate",
+  "address": "42 Meade Rd, Ambler, PA",
+  "locality": "Ambler, PA",
+  "client": {
+    "name": "Rachel Crowl-McGrath",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "42 Meade Rd in Ambler — listing photography for Rachel Crowl-McGrath, June 2022.",
+  "intro": [
+    "Photographed for Rachel Crowl-McGrath's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2022",
+      "date": "2022-06-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 627917
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "42 Meade Rd, Ambler — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "42 Meade Rd, Ambler — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "42 Meade Rd, Ambler — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "42 Meade Rd, Ambler — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "42 Meade Rd, Ambler — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "42 Meade Rd, Ambler — photo 6"
+        },
+        {
+          "n": 26,
+          "name": "photo-07",
+          "alt": "42 Meade Rd, Ambler — photo 7"
+        }
+      ]
+    }
+  ]
+}

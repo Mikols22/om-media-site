@@ -1,0 +1,75 @@
+{
+  "slug": "5-hillyer-ln-newtown",
+  "title": "5 Hillyer Ln, Newtown",
+  "type": "Real Estate",
+  "address": "5 Hillyer Ln, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Louise Williamson",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "5 Hillyer Ln in Newtown — listing photography for Louise Williamson, September 2023.",
+  "intro": [
+    "Photographed for Louise Williamson's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2023",
+      "date": "2023-09-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1100997
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "5 Hillyer Ln, Newtown — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "5 Hillyer Ln, Newtown — photo 2"
+        },
+        {
+          "n": 16,
+          "name": "photo-03",
+          "alt": "5 Hillyer Ln, Newtown — photo 3"
+        },
+        {
+          "n": 24,
+          "name": "photo-04",
+          "alt": "5 Hillyer Ln, Newtown — photo 4"
+        },
+        {
+          "n": 32,
+          "name": "photo-05",
+          "alt": "5 Hillyer Ln, Newtown — photo 5"
+        },
+        {
+          "n": 40,
+          "name": "photo-06",
+          "alt": "5 Hillyer Ln, Newtown — photo 6"
+        },
+        {
+          "n": 47,
+          "name": "photo-07",
+          "alt": "5 Hillyer Ln, Newtown — photo 7"
+        },
+        {
+          "n": 55,
+          "name": "photo-08",
+          "alt": "5 Hillyer Ln, Newtown — photo 8"
+        }
+      ]
+    }
+  ]
+}

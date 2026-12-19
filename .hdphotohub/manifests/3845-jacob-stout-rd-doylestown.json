@@ -1,0 +1,49 @@
+{
+  "slug": "3845-jacob-stout-rd-doylestown",
+  "b2Prefix": "Galleries/projects/3845-jacob-stout-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2022",
+      "date": "2022-11-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 791445
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 11,
+          "name": "photo-03"
+        },
+        {
+          "n": 16,
+          "name": "photo-04"
+        },
+        {
+          "n": 20,
+          "name": "photo-05"
+        },
+        {
+          "n": 25,
+          "name": "photo-06"
+        },
+        {
+          "n": 30,
+          "name": "photo-07"
+        },
+        {
+          "n": 35,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

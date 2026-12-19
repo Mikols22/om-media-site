@@ -1,0 +1,75 @@
+{
+  "slug": "417-henley-ct-doylestown",
+  "title": "417 Henley Ct, Doylestown",
+  "type": "Real Estate",
+  "address": "417 Henley Ct, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Jeff Lavine",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "417 Henley Ct in Doylestown — listing photography for Jeff Lavine, April 2025.",
+  "intro": [
+    "Photographed for Jeff Lavine's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2025",
+      "date": "2025-04-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2170254
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "417 Henley Ct, Doylestown — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "417 Henley Ct, Doylestown — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "417 Henley Ct, Doylestown — photo 3"
+        },
+        {
+          "n": 12,
+          "name": "photo-04",
+          "alt": "417 Henley Ct, Doylestown — photo 4"
+        },
+        {
+          "n": 16,
+          "name": "photo-05",
+          "alt": "417 Henley Ct, Doylestown — photo 5"
+        },
+        {
+          "n": 20,
+          "name": "photo-06",
+          "alt": "417 Henley Ct, Doylestown — photo 6"
+        },
+        {
+          "n": 23,
+          "name": "photo-07",
+          "alt": "417 Henley Ct, Doylestown — photo 7"
+        },
+        {
+          "n": 27,
+          "name": "photo-08",
+          "alt": "417 Henley Ct, Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

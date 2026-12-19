@@ -1,0 +1,75 @@
+{
+  "slug": "3623-station-ave-center-valley",
+  "title": "3623 Station Ave, Center Valley",
+  "type": "Real Estate",
+  "address": "3623 Station Ave, Center Valley, PA",
+  "locality": "Center Valley, PA",
+  "client": {
+    "name": "Katie Werner",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "3623 Station Ave in Center Valley — listing photography for Katie Werner, September 2023.",
+  "intro": [
+    "Photographed for Katie Werner's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2023",
+      "date": "2023-09-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1152382
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "3623 Station Ave, Center Valley — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "3623 Station Ave, Center Valley — photo 2"
+        },
+        {
+          "n": 15,
+          "name": "photo-03",
+          "alt": "3623 Station Ave, Center Valley — photo 3"
+        },
+        {
+          "n": 22,
+          "name": "photo-04",
+          "alt": "3623 Station Ave, Center Valley — photo 4"
+        },
+        {
+          "n": 28,
+          "name": "photo-05",
+          "alt": "3623 Station Ave, Center Valley — photo 5"
+        },
+        {
+          "n": 35,
+          "name": "photo-06",
+          "alt": "3623 Station Ave, Center Valley — photo 6"
+        },
+        {
+          "n": 42,
+          "name": "photo-07",
+          "alt": "3623 Station Ave, Center Valley — photo 7"
+        },
+        {
+          "n": 49,
+          "name": "photo-08",
+          "alt": "3623 Station Ave, Center Valley — photo 8"
+        }
+      ]
+    }
+  ]
+}

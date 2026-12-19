@@ -1,0 +1,75 @@
+{
+  "slug": "500-e-court-st-doylestown",
+  "title": "500 E Court St, Doylestown",
+  "type": "Real Estate",
+  "address": "500 E Court St, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "500 E Court St in Doylestown — listing photography for Cary Simons, August 2023.",
+  "intro": [
+    "Photographed for Cary Simons's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2023",
+      "date": "2023-08-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1082923
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "500 E Court St, Doylestown — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "500 E Court St, Doylestown — photo 2"
+        },
+        {
+          "n": 21,
+          "name": "photo-03",
+          "alt": "500 E Court St, Doylestown — photo 3"
+        },
+        {
+          "n": 31,
+          "name": "photo-04",
+          "alt": "500 E Court St, Doylestown — photo 4"
+        },
+        {
+          "n": 40,
+          "name": "photo-05",
+          "alt": "500 E Court St, Doylestown — photo 5"
+        },
+        {
+          "n": 50,
+          "name": "photo-06",
+          "alt": "500 E Court St, Doylestown — photo 6"
+        },
+        {
+          "n": 60,
+          "name": "photo-07",
+          "alt": "500 E Court St, Doylestown — photo 7"
+        },
+        {
+          "n": 70,
+          "name": "photo-08",
+          "alt": "500 E Court St, Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "3780-aquetong-rd-carversville",
+  "title": "3780 Aquetong Rd, Carversville",
+  "type": "Real Estate",
+  "address": "3780 Aquetong Rd, Carversville, PA",
+  "locality": "Carversville, PA",
+  "client": {
+    "name": "Doug Pearson",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "3780 Aquetong Rd in Carversville — listing photography for Doug Pearson, February 2021.",
+  "intro": [
+    "Photographed for Doug Pearson's listing in February 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2021",
+      "date": "2021-02-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 207928
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "3780 Aquetong Rd, Carversville — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "3780 Aquetong Rd, Carversville — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "3780 Aquetong Rd, Carversville — photo 3"
+        },
+        {
+          "n": 17,
+          "name": "photo-04",
+          "alt": "3780 Aquetong Rd, Carversville — photo 4"
+        },
+        {
+          "n": 22,
+          "name": "photo-05",
+          "alt": "3780 Aquetong Rd, Carversville — photo 5"
+        },
+        {
+          "n": 27,
+          "name": "photo-06",
+          "alt": "3780 Aquetong Rd, Carversville — photo 6"
+        },
+        {
+          "n": 33,
+          "name": "photo-07",
+          "alt": "3780 Aquetong Rd, Carversville — photo 7"
+        },
+        {
+          "n": 38,
+          "name": "photo-08",
+          "alt": "3780 Aquetong Rd, Carversville — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "3832-william-daves-rd-doylestown",
+  "b2Prefix": "Galleries/projects/3832-william-daves-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2022",
+      "date": "2022-03-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 503681
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 13,
+          "name": "photo-04"
+        },
+        {
+          "n": 18,
+          "name": "photo-05"
+        },
+        {
+          "n": 22,
+          "name": "photo-06"
+        },
+        {
+          "n": 26,
+          "name": "photo-07"
+        },
+        {
+          "n": 30,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

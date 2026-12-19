@@ -1,0 +1,49 @@
+{
+  "slug": "3579-wellsford-ln-doylestown",
+  "b2Prefix": "Galleries/projects/3579-wellsford-ln-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2021",
+      "date": "2021-07-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 308825
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 14,
+          "name": "photo-02"
+        },
+        {
+          "n": 27,
+          "name": "photo-03"
+        },
+        {
+          "n": 40,
+          "name": "photo-04"
+        },
+        {
+          "n": 53,
+          "name": "photo-05"
+        },
+        {
+          "n": 66,
+          "name": "photo-06"
+        },
+        {
+          "n": 79,
+          "name": "photo-07"
+        },
+        {
+          "n": 92,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

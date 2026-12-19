@@ -1,0 +1,75 @@
+{
+  "slug": "405-w-stafford-st-philadelphia",
+  "title": "405 W Stafford St, Philadelphia",
+  "type": "Real Estate",
+  "address": "405 W Stafford St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Juliana Martell",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "405 W Stafford St in Philadelphia — listing photography for Juliana Martell, December 2023.",
+  "intro": [
+    "Photographed for Juliana Martell's listing in December 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2023",
+      "date": "2023-12-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1229140
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "405 W Stafford St, Philadelphia — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "405 W Stafford St, Philadelphia — photo 2"
+        },
+        {
+          "n": 5,
+          "name": "photo-03",
+          "alt": "405 W Stafford St, Philadelphia — photo 3"
+        },
+        {
+          "n": 7,
+          "name": "photo-04",
+          "alt": "405 W Stafford St, Philadelphia — photo 4"
+        },
+        {
+          "n": 9,
+          "name": "photo-05",
+          "alt": "405 W Stafford St, Philadelphia — photo 5"
+        },
+        {
+          "n": 11,
+          "name": "photo-06",
+          "alt": "405 W Stafford St, Philadelphia — photo 6"
+        },
+        {
+          "n": 13,
+          "name": "photo-07",
+          "alt": "405 W Stafford St, Philadelphia — photo 7"
+        },
+        {
+          "n": 15,
+          "name": "photo-08",
+          "alt": "405 W Stafford St, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

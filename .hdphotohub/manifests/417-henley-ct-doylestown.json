@@ -1,0 +1,49 @@
+{
+  "slug": "417-henley-ct-doylestown",
+  "b2Prefix": "Galleries/projects/417-henley-ct-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2025",
+      "date": "2025-04-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2170254
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 12,
+          "name": "photo-04"
+        },
+        {
+          "n": 16,
+          "name": "photo-05"
+        },
+        {
+          "n": 20,
+          "name": "photo-06"
+        },
+        {
+          "n": 23,
+          "name": "photo-07"
+        },
+        {
+          "n": 27,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

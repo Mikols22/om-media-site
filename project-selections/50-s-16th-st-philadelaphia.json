@@ -1,0 +1,75 @@
+{
+  "slug": "50-s-16th-st-philadelaphia",
+  "title": "50 S. 16th St., Philadelaphia",
+  "type": "Real Estate",
+  "address": "50 S. 16th St., Philadelaphia, PA",
+  "locality": "Philadelaphia, PA",
+  "client": {
+    "name": "Reda Akbil-Compass",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "50 S. 16th St. in Philadelaphia — listing photography for Reda Akbil-Compass, March 2024.",
+  "intro": [
+    "Photographed for Reda Akbil-Compass's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2024",
+      "date": "2024-03-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1345358
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "50 S. 16th St., Philadelaphia — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "50 S. 16th St., Philadelaphia — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "50 S. 16th St., Philadelaphia — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "50 S. 16th St., Philadelaphia — photo 4"
+        },
+        {
+          "n": 25,
+          "name": "photo-05",
+          "alt": "50 S. 16th St., Philadelaphia — photo 5"
+        },
+        {
+          "n": 31,
+          "name": "photo-06",
+          "alt": "50 S. 16th St., Philadelaphia — photo 6"
+        },
+        {
+          "n": 37,
+          "name": "photo-07",
+          "alt": "50 S. 16th St., Philadelaphia — photo 7"
+        },
+        {
+          "n": 43,
+          "name": "photo-08",
+          "alt": "50 S. 16th St., Philadelaphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

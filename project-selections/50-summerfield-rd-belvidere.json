@@ -1,0 +1,75 @@
+{
+  "slug": "50-summerfield-rd-belvidere",
+  "title": "50 Summerfield Rd, Belvidere",
+  "type": "Real Estate",
+  "address": "50 Summerfield Rd, Belvidere, NJ",
+  "locality": "Belvidere, NJ",
+  "client": {
+    "name": "Devon LeCompte",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "50 Summerfield Rd in Belvidere — listing photography for Devon LeCompte, April 2022.",
+  "intro": [
+    "Photographed for Devon LeCompte's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2022",
+      "date": "2022-04-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 533900
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "50 Summerfield Rd, Belvidere — photo 1"
+        },
+        {
+          "n": 10,
+          "name": "photo-02",
+          "alt": "50 Summerfield Rd, Belvidere — photo 2"
+        },
+        {
+          "n": 20,
+          "name": "photo-03",
+          "alt": "50 Summerfield Rd, Belvidere — photo 3"
+        },
+        {
+          "n": 29,
+          "name": "photo-04",
+          "alt": "50 Summerfield Rd, Belvidere — photo 4"
+        },
+        {
+          "n": 38,
+          "name": "photo-05",
+          "alt": "50 Summerfield Rd, Belvidere — photo 5"
+        },
+        {
+          "n": 47,
+          "name": "photo-06",
+          "alt": "50 Summerfield Rd, Belvidere — photo 6"
+        },
+        {
+          "n": 57,
+          "name": "photo-07",
+          "alt": "50 Summerfield Rd, Belvidere — photo 7"
+        },
+        {
+          "n": 66,
+          "name": "photo-08",
+          "alt": "50 Summerfield Rd, Belvidere — photo 8"
+        }
+      ]
+    }
+  ]
+}

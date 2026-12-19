@@ -1,0 +1,75 @@
+{
+  "slug": "440-s-broad-st-philadelphia",
+  "title": "440 S Broad St, Philadelphia",
+  "type": "Real Estate",
+  "address": "440 S Broad St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Valerie Patterson",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "440 S Broad St in Philadelphia — listing photography for Valerie Patterson, October 2022.",
+  "intro": [
+    "Photographed for Valerie Patterson's listing in October 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2022",
+      "date": "2022-10-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746503
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "440 S Broad St, Philadelphia — photo 1"
+        },
+        {
+          "n": 12,
+          "name": "photo-02",
+          "alt": "440 S Broad St, Philadelphia — photo 2"
+        },
+        {
+          "n": 24,
+          "name": "photo-03",
+          "alt": "440 S Broad St, Philadelphia — photo 3"
+        },
+        {
+          "n": 35,
+          "name": "photo-04",
+          "alt": "440 S Broad St, Philadelphia — photo 4"
+        },
+        {
+          "n": 47,
+          "name": "photo-05",
+          "alt": "440 S Broad St, Philadelphia — photo 5"
+        },
+        {
+          "n": 58,
+          "name": "photo-06",
+          "alt": "440 S Broad St, Philadelphia — photo 6"
+        },
+        {
+          "n": 70,
+          "name": "photo-07",
+          "alt": "440 S Broad St, Philadelphia — photo 7"
+        },
+        {
+          "n": 81,
+          "name": "photo-08",
+          "alt": "440 S Broad St, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

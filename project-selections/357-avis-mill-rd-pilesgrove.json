@@ -1,0 +1,75 @@
+{
+  "slug": "357-avis-mill-rd-pilesgrove",
+  "title": "357 Avis Mill Rd, Pilesgrove",
+  "type": "Real Estate",
+  "address": "357 Avis Mill Rd, Pilesgrove, NJ",
+  "locality": "Pilesgrove, NJ",
+  "client": {
+    "name": "Juliana Martell",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "357 Avis Mill Rd in Pilesgrove — listing photography for Juliana Martell, July 2021.",
+  "intro": [
+    "Photographed for Juliana Martell's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2021",
+      "date": "2021-07-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 321079
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "357 Avis Mill Rd, Pilesgrove — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "357 Avis Mill Rd, Pilesgrove — photo 2"
+        },
+        {
+          "n": 15,
+          "name": "photo-03",
+          "alt": "357 Avis Mill Rd, Pilesgrove — photo 3"
+        },
+        {
+          "n": 22,
+          "name": "photo-04",
+          "alt": "357 Avis Mill Rd, Pilesgrove — photo 4"
+        },
+        {
+          "n": 30,
+          "name": "photo-05",
+          "alt": "357 Avis Mill Rd, Pilesgrove — photo 5"
+        },
+        {
+          "n": 37,
+          "name": "photo-06",
+          "alt": "357 Avis Mill Rd, Pilesgrove — photo 6"
+        },
+        {
+          "n": 44,
+          "name": "photo-07",
+          "alt": "357 Avis Mill Rd, Pilesgrove — photo 7"
+        },
+        {
+          "n": 51,
+          "name": "photo-08",
+          "alt": "357 Avis Mill Rd, Pilesgrove — photo 8"
+        }
+      ]
+    }
+  ]
+}

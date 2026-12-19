@@ -1,0 +1,75 @@
+{
+  "slug": "440-s-state-st-newtown",
+  "title": "440 S State St, Newtown",
+  "type": "Real Estate",
+  "address": "440 S State St, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Dave Marcolla",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "440 S State St in Newtown — listing photography for Dave Marcolla, May 2022.",
+  "intro": [
+    "Photographed for Dave Marcolla's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2022",
+      "date": "2022-05-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 589901
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "440 S State St, Newtown — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "440 S State St, Newtown — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "440 S State St, Newtown — photo 3"
+        },
+        {
+          "n": 14,
+          "name": "photo-04",
+          "alt": "440 S State St, Newtown — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "440 S State St, Newtown — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "440 S State St, Newtown — photo 6"
+        },
+        {
+          "n": 27,
+          "name": "photo-07",
+          "alt": "440 S State St, Newtown — photo 7"
+        },
+        {
+          "n": 31,
+          "name": "photo-08",
+          "alt": "440 S State St, Newtown — photo 8"
+        }
+      ]
+    }
+  ]
+}

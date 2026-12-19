@@ -1,0 +1,75 @@
+{
+  "slug": "480-morris-rd-blue-bell",
+  "title": "480 Morris Rd, Blue Bell",
+  "type": "Real Estate",
+  "address": "480 Morris Rd, Blue Bell, PA",
+  "locality": "Blue Bell, PA",
+  "client": {
+    "name": "Wendie Steffens",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "480 Morris Rd in Blue Bell — listing photography for Wendie Steffens, May 2023.",
+  "intro": [
+    "Photographed for Wendie Steffens's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 921391
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "480 Morris Rd, Blue Bell — photo 1"
+        },
+        {
+          "n": 12,
+          "name": "photo-02",
+          "alt": "480 Morris Rd, Blue Bell — photo 2"
+        },
+        {
+          "n": 23,
+          "name": "photo-03",
+          "alt": "480 Morris Rd, Blue Bell — photo 3"
+        },
+        {
+          "n": 34,
+          "name": "photo-04",
+          "alt": "480 Morris Rd, Blue Bell — photo 4"
+        },
+        {
+          "n": 44,
+          "name": "photo-05",
+          "alt": "480 Morris Rd, Blue Bell — photo 5"
+        },
+        {
+          "n": 55,
+          "name": "photo-06",
+          "alt": "480 Morris Rd, Blue Bell — photo 6"
+        },
+        {
+          "n": 66,
+          "name": "photo-07",
+          "alt": "480 Morris Rd, Blue Bell — photo 7"
+        },
+        {
+          "n": 77,
+          "name": "photo-08",
+          "alt": "480 Morris Rd, Blue Bell — photo 8"
+        }
+      ]
+    }
+  ]
+}

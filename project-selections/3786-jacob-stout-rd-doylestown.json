@@ -1,0 +1,75 @@
+{
+  "slug": "3786-jacob-stout-rd-doylestown",
+  "title": "3786 Jacob Stout Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "3786 Jacob Stout Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Robyn O'Hara",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "3786 Jacob Stout Rd in Doylestown — listing photography for Robyn O'Hara, March 2022.",
+  "intro": [
+    "Photographed for Robyn O'Hara's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2022",
+      "date": "2022-03-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 515204
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "3786 Jacob Stout Rd, Doylestown — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "3786 Jacob Stout Rd, Doylestown — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "3786 Jacob Stout Rd, Doylestown — photo 3"
+        },
+        {
+          "n": 15,
+          "name": "photo-04",
+          "alt": "3786 Jacob Stout Rd, Doylestown — photo 4"
+        },
+        {
+          "n": 19,
+          "name": "photo-05",
+          "alt": "3786 Jacob Stout Rd, Doylestown — photo 5"
+        },
+        {
+          "n": 24,
+          "name": "photo-06",
+          "alt": "3786 Jacob Stout Rd, Doylestown — photo 6"
+        },
+        {
+          "n": 28,
+          "name": "photo-07",
+          "alt": "3786 Jacob Stout Rd, Doylestown — photo 7"
+        },
+        {
+          "n": 33,
+          "name": "photo-08",
+          "alt": "3786 Jacob Stout Rd, Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

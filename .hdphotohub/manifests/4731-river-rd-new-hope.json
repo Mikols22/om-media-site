@@ -1,0 +1,49 @@
+{
+  "slug": "4731-river-rd-new-hope",
+  "b2Prefix": "Galleries/projects/4731-river-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2023",
+      "date": "2023-10-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1145212
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 11,
+          "name": "photo-03"
+        },
+        {
+          "n": 16,
+          "name": "photo-04"
+        },
+        {
+          "n": 21,
+          "name": "photo-05"
+        },
+        {
+          "n": 26,
+          "name": "photo-06"
+        },
+        {
+          "n": 31,
+          "name": "photo-07"
+        },
+        {
+          "n": 36,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

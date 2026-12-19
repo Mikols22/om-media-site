@@ -1,0 +1,75 @@
+{
+  "slug": "3291-church-school-rd-doylestown",
+  "title": "3291 Church School Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "3291 Church School Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Lisa Povlow",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "3291 Church School Rd in Doylestown — listing photography for Lisa Povlow, September 2021.",
+  "intro": [
+    "Photographed for Lisa Povlow's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2021",
+      "date": "2021-09-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 363773
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "3291 Church School Rd, Doylestown — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "3291 Church School Rd, Doylestown — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "3291 Church School Rd, Doylestown — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "3291 Church School Rd, Doylestown — photo 4"
+        },
+        {
+          "n": 26,
+          "name": "photo-05",
+          "alt": "3291 Church School Rd, Doylestown — photo 5"
+        },
+        {
+          "n": 32,
+          "name": "photo-06",
+          "alt": "3291 Church School Rd, Doylestown — photo 6"
+        },
+        {
+          "n": 38,
+          "name": "photo-07",
+          "alt": "3291 Church School Rd, Doylestown — photo 7"
+        },
+        {
+          "n": 44,
+          "name": "photo-08",
+          "alt": "3291 Church School Rd, Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

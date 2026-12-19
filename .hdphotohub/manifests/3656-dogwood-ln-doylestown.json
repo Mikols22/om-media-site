@@ -1,0 +1,49 @@
+{
+  "slug": "3656-dogwood-ln-doylestown",
+  "b2Prefix": "Galleries/projects/3656-dogwood-ln-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2023",
+      "date": "2023-03-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 907845
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 14,
+          "name": "photo-03"
+        },
+        {
+          "n": 21,
+          "name": "photo-04"
+        },
+        {
+          "n": 28,
+          "name": "photo-05"
+        },
+        {
+          "n": 35,
+          "name": "photo-06"
+        },
+        {
+          "n": 41,
+          "name": "photo-07"
+        },
+        {
+          "n": 48,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

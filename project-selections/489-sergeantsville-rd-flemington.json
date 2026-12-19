@@ -1,0 +1,75 @@
+{
+  "slug": "489-sergeantsville-rd-flemington",
+  "title": "489 Sergeantsville Rd, Flemington",
+  "type": "Real Estate",
+  "address": "489 Sergeantsville Rd, Flemington, NJ",
+  "locality": "Flemington, NJ",
+  "client": {
+    "name": "Stefan Dahlmark",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "489 Sergeantsville Rd in Flemington — listing photography for Stefan Dahlmark, March 2023.",
+  "intro": [
+    "Photographed for Stefan Dahlmark's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2023",
+      "date": "2023-03-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 883283
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "489 Sergeantsville Rd, Flemington — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "489 Sergeantsville Rd, Flemington — photo 2"
+        },
+        {
+          "n": 4,
+          "name": "photo-03",
+          "alt": "489 Sergeantsville Rd, Flemington — photo 3"
+        },
+        {
+          "n": 6,
+          "name": "photo-04",
+          "alt": "489 Sergeantsville Rd, Flemington — photo 4"
+        },
+        {
+          "n": 8,
+          "name": "photo-05",
+          "alt": "489 Sergeantsville Rd, Flemington — photo 5"
+        },
+        {
+          "n": 10,
+          "name": "photo-06",
+          "alt": "489 Sergeantsville Rd, Flemington — photo 6"
+        },
+        {
+          "n": 11,
+          "name": "photo-07",
+          "alt": "489 Sergeantsville Rd, Flemington — photo 7"
+        },
+        {
+          "n": 13,
+          "name": "photo-08",
+          "alt": "489 Sergeantsville Rd, Flemington — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "400-ballytore-cir-wynnewood",
+  "b2Prefix": "Galleries/projects/400-ballytore-cir-wynnewood",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2023",
+      "date": "2023-01-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 835864
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 10,
+          "name": "photo-02"
+        },
+        {
+          "n": 18,
+          "name": "photo-03"
+        },
+        {
+          "n": 27,
+          "name": "photo-04"
+        },
+        {
+          "n": 35,
+          "name": "photo-05"
+        },
+        {
+          "n": 44,
+          "name": "photo-06"
+        },
+        {
+          "n": 52,
+          "name": "photo-07"
+        }
+      ]
+    }
+  ]
+}

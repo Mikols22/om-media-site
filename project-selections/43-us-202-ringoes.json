@@ -1,0 +1,75 @@
+{
+  "slug": "43-us-202-ringoes",
+  "title": "43 US-202, Ringoes",
+  "type": "Real Estate",
+  "address": "43 US-202, Ringoes, NJ",
+  "locality": "Ringoes, NJ",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "43 US-202 in Ringoes — listing photography for Caryn Black, July 2021.",
+  "intro": [
+    "Photographed for Caryn Black's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2021",
+      "date": "2021-07-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 315739
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "43 US-202, Ringoes — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "43 US-202, Ringoes — photo 2"
+        },
+        {
+          "n": 4,
+          "name": "photo-03",
+          "alt": "43 US-202, Ringoes — photo 3"
+        },
+        {
+          "n": 5,
+          "name": "photo-04",
+          "alt": "43 US-202, Ringoes — photo 4"
+        },
+        {
+          "n": 7,
+          "name": "photo-05",
+          "alt": "43 US-202, Ringoes — photo 5"
+        },
+        {
+          "n": 9,
+          "name": "photo-06",
+          "alt": "43 US-202, Ringoes — photo 6"
+        },
+        {
+          "n": 10,
+          "name": "photo-07",
+          "alt": "43 US-202, Ringoes — photo 7"
+        },
+        {
+          "n": 11,
+          "name": "photo-08",
+          "alt": "43 US-202, Ringoes — photo 8"
+        }
+      ]
+    }
+  ]
+}

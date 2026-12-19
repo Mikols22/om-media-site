@@ -1,0 +1,75 @@
+{
+  "slug": "4834-w-blossom-dr-doylestown",
+  "title": "4834 W Blossom Dr, Doylestown",
+  "type": "Real Estate",
+  "address": "4834 W Blossom Dr, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Sarah Peters",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "4834 W Blossom Dr in Doylestown — listing photography for Sarah Peters, March 2023.",
+  "intro": [
+    "Photographed for Sarah Peters's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2023",
+      "date": "2023-03-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 883649
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "4834 W Blossom Dr, Doylestown — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "4834 W Blossom Dr, Doylestown — photo 2"
+        },
+        {
+          "n": 16,
+          "name": "photo-03",
+          "alt": "4834 W Blossom Dr, Doylestown — photo 3"
+        },
+        {
+          "n": 24,
+          "name": "photo-04",
+          "alt": "4834 W Blossom Dr, Doylestown — photo 4"
+        },
+        {
+          "n": 31,
+          "name": "photo-05",
+          "alt": "4834 W Blossom Dr, Doylestown — photo 5"
+        },
+        {
+          "n": 39,
+          "name": "photo-06",
+          "alt": "4834 W Blossom Dr, Doylestown — photo 6"
+        },
+        {
+          "n": 46,
+          "name": "photo-07",
+          "alt": "4834 W Blossom Dr, Doylestown — photo 7"
+        },
+        {
+          "n": 54,
+          "name": "photo-08",
+          "alt": "4834 W Blossom Dr, Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

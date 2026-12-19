@@ -1,0 +1,49 @@
+{
+  "slug": "4863-w-blossom-dr-doylestown",
+  "b2Prefix": "Galleries/projects/4863-w-blossom-dr-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2024",
+      "date": "2024-12-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1878656
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 12,
+          "name": "photo-02"
+        },
+        {
+          "n": 24,
+          "name": "photo-03"
+        },
+        {
+          "n": 35,
+          "name": "photo-04"
+        },
+        {
+          "n": 46,
+          "name": "photo-05"
+        },
+        {
+          "n": 57,
+          "name": "photo-06"
+        },
+        {
+          "n": 69,
+          "name": "photo-07"
+        },
+        {
+          "n": 80,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

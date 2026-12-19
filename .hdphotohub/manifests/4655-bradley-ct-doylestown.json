@@ -1,0 +1,49 @@
+{
+  "slug": "4655-bradley-ct-doylestown",
+  "b2Prefix": "Galleries/projects/4655-bradley-ct-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2022",
+      "date": "2022-01-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 446845
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 11,
+          "name": "photo-03"
+        },
+        {
+          "n": 16,
+          "name": "photo-04"
+        },
+        {
+          "n": 22,
+          "name": "photo-05"
+        },
+        {
+          "n": 27,
+          "name": "photo-06"
+        },
+        {
+          "n": 32,
+          "name": "photo-07"
+        },
+        {
+          "n": 37,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

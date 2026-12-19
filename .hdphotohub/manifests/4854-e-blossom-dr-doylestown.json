@@ -1,0 +1,45 @@
+{
+  "slug": "4854-e-blossom-dr-doylestown",
+  "b2Prefix": "Galleries/projects/4854-e-blossom-dr-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2022",
+      "date": "2022-06-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 634192
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 16,
+          "name": "photo-03"
+        },
+        {
+          "n": 23,
+          "name": "photo-04"
+        },
+        {
+          "n": 31,
+          "name": "photo-05"
+        },
+        {
+          "n": 38,
+          "name": "photo-06"
+        },
+        {
+          "n": 46,
+          "name": "photo-07"
+        }
+      ]
+    }
+  ]
+}

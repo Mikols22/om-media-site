@@ -1,0 +1,49 @@
+{
+  "slug": "49-frankenfield-rd-ottsville",
+  "b2Prefix": "Galleries/projects/49-frankenfield-rd-ottsville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2021",
+      "date": "2021-06-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 282996
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 15,
+          "name": "photo-02"
+        },
+        {
+          "n": 28,
+          "name": "photo-03"
+        },
+        {
+          "n": 42,
+          "name": "photo-04"
+        },
+        {
+          "n": 55,
+          "name": "photo-05"
+        },
+        {
+          "n": 69,
+          "name": "photo-06"
+        },
+        {
+          "n": 82,
+          "name": "photo-07"
+        },
+        {
+          "n": 96,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "435-dreshertown-rd-fort-washington",
+  "b2Prefix": "Galleries/projects/435-dreshertown-rd-fort-washington",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2021",
+      "date": "2021-07-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 316906
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 10,
+          "name": "photo-02"
+        },
+        {
+          "n": 20,
+          "name": "photo-03"
+        },
+        {
+          "n": 29,
+          "name": "photo-04"
+        },
+        {
+          "n": 38,
+          "name": "photo-05"
+        },
+        {
+          "n": 47,
+          "name": "photo-06"
+        },
+        {
+          "n": 57,
+          "name": "photo-07"
+        },
+        {
+          "n": 66,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

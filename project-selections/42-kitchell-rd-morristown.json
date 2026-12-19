@@ -1,0 +1,75 @@
+{
+  "slug": "42-kitchell-rd-morristown",
+  "title": "42 Kitchell Rd, Morristown",
+  "type": "Real Estate",
+  "address": "42 Kitchell Rd, Morristown, NJ",
+  "locality": "Morristown, NJ",
+  "client": {
+    "name": "Jon Buryk",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "42 Kitchell Rd in Morristown — listing photography for Jon Buryk, June 2021.",
+  "intro": [
+    "Photographed for Jon Buryk's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2021",
+      "date": "2021-06-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 303598
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "photo-01",
+          "alt": "42 Kitchell Rd, Morristown — photo 1"
+        },
+        {
+          "n": 13,
+          "name": "photo-02",
+          "alt": "42 Kitchell Rd, Morristown — photo 2"
+        },
+        {
+          "n": 26,
+          "name": "photo-03",
+          "alt": "42 Kitchell Rd, Morristown — photo 3"
+        },
+        {
+          "n": 38,
+          "name": "photo-04",
+          "alt": "42 Kitchell Rd, Morristown — photo 4"
+        },
+        {
+          "n": 50,
+          "name": "photo-05",
+          "alt": "42 Kitchell Rd, Morristown — photo 5"
+        },
+        {
+          "n": 62,
+          "name": "photo-06",
+          "alt": "42 Kitchell Rd, Morristown — photo 6"
+        },
+        {
+          "n": 75,
+          "name": "photo-07",
+          "alt": "42 Kitchell Rd, Morristown — photo 7"
+        },
+        {
+          "n": 87,
+          "name": "photo-08",
+          "alt": "42 Kitchell Rd, Morristown — photo 8"
+        }
+      ]
+    }
+  ]
+}

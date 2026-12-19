@@ -1,0 +1,49 @@
+{
+  "slug": "3938-miriam-dr-doylestown",
+  "b2Prefix": "Galleries/projects/3938-miriam-dr-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2025",
+      "date": "2025-05-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2170385
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 9,
+          "name": "photo-02"
+        },
+        {
+          "n": 17,
+          "name": "photo-03"
+        },
+        {
+          "n": 25,
+          "name": "photo-04"
+        },
+        {
+          "n": 32,
+          "name": "photo-05"
+        },
+        {
+          "n": 40,
+          "name": "photo-06"
+        },
+        {
+          "n": 48,
+          "name": "photo-07"
+        },
+        {
+          "n": 56,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

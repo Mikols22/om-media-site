@@ -1,0 +1,75 @@
+{
+  "slug": "3589-aquetong-rd-carversville",
+  "title": "3589 Aquetong Rd, Carversville",
+  "type": "Real Estate",
+  "address": "3589 Aquetong Rd, Carversville, PA",
+  "locality": "Carversville, PA",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "3589 Aquetong Rd in Carversville — listing photography for Ali Jankowski, April 2022.",
+  "intro": [
+    "Photographed for Ali Jankowski's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2022",
+      "date": "2022-04-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 542203
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "3589 Aquetong Rd, Carversville — photo 1"
+        },
+        {
+          "n": 17,
+          "name": "photo-02",
+          "alt": "3589 Aquetong Rd, Carversville — photo 2"
+        },
+        {
+          "n": 33,
+          "name": "photo-03",
+          "alt": "3589 Aquetong Rd, Carversville — photo 3"
+        },
+        {
+          "n": 49,
+          "name": "photo-04",
+          "alt": "3589 Aquetong Rd, Carversville — photo 4"
+        },
+        {
+          "n": 66,
+          "name": "photo-05",
+          "alt": "3589 Aquetong Rd, Carversville — photo 5"
+        },
+        {
+          "n": 82,
+          "name": "photo-06",
+          "alt": "3589 Aquetong Rd, Carversville — photo 6"
+        },
+        {
+          "n": 98,
+          "name": "photo-07",
+          "alt": "3589 Aquetong Rd, Carversville — photo 7"
+        },
+        {
+          "n": 114,
+          "name": "photo-08",
+          "alt": "3589 Aquetong Rd, Carversville — photo 8"
+        }
+      ]
+    }
+  ]
+}

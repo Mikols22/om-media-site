@@ -1,0 +1,49 @@
+{
+  "slug": "440-s-state-st-newtown",
+  "b2Prefix": "Galleries/projects/440-s-state-st-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2022",
+      "date": "2022-05-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 589901
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 14,
+          "name": "photo-04"
+        },
+        {
+          "n": 18,
+          "name": "photo-05"
+        },
+        {
+          "n": 22,
+          "name": "photo-06"
+        },
+        {
+          "n": 27,
+          "name": "photo-07"
+        },
+        {
+          "n": 31,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

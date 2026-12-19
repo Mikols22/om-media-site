@@ -1,0 +1,75 @@
+{
+  "slug": "3799-christopher-day-rd-doylestown",
+  "title": "3799 Christopher Day Rd., Doylestown",
+  "type": "Real Estate",
+  "address": "3799 Christopher Day Rd., Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Robyn O'Hara",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "3799 Christopher Day Rd. in Doylestown — listing photography for Robyn O'Hara, March 2022.",
+  "intro": [
+    "Photographed for Robyn O'Hara's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2022",
+      "date": "2022-03-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 511057
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "3799 Christopher Day Rd., Doylestown — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "3799 Christopher Day Rd., Doylestown — photo 2"
+        },
+        {
+          "n": 14,
+          "name": "photo-03",
+          "alt": "3799 Christopher Day Rd., Doylestown — photo 3"
+        },
+        {
+          "n": 21,
+          "name": "photo-04",
+          "alt": "3799 Christopher Day Rd., Doylestown — photo 4"
+        },
+        {
+          "n": 28,
+          "name": "photo-05",
+          "alt": "3799 Christopher Day Rd., Doylestown — photo 5"
+        },
+        {
+          "n": 35,
+          "name": "photo-06",
+          "alt": "3799 Christopher Day Rd., Doylestown — photo 6"
+        },
+        {
+          "n": 41,
+          "name": "photo-07",
+          "alt": "3799 Christopher Day Rd., Doylestown — photo 7"
+        },
+        {
+          "n": 48,
+          "name": "photo-08",
+          "alt": "3799 Christopher Day Rd., Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

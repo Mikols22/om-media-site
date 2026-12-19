@@ -1,0 +1,49 @@
+{
+  "slug": "4186-applebutter-rd-perkasie",
+  "b2Prefix": "Galleries/projects/4186-applebutter-rd-perkasie",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2023",
+      "date": "2023-07-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1041470
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 12,
+          "name": "photo-02"
+        },
+        {
+          "n": 22,
+          "name": "photo-03"
+        },
+        {
+          "n": 33,
+          "name": "photo-04"
+        },
+        {
+          "n": 43,
+          "name": "photo-05"
+        },
+        {
+          "n": 54,
+          "name": "photo-06"
+        },
+        {
+          "n": 64,
+          "name": "photo-07"
+        },
+        {
+          "n": 75,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "4503-willis-ave-pennsauken-township",
+  "title": "4503 Willis Ave, Pennsauken Township",
+  "type": "Real Estate",
+  "address": "4503 Willis Ave, Pennsauken Township, NJ",
+  "locality": "Pennsauken Township, NJ",
+  "client": {
+    "name": "Charlie Rushing",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "4503 Willis Ave in Pennsauken Township — listing photography for Charlie Rushing, February 2025.",
+  "intro": [
+    "Photographed for Charlie Rushing's listing in February 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2025",
+      "date": "2025-02-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1980206
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "4503 Willis Ave, Pennsauken Township — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "4503 Willis Ave, Pennsauken Township — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "4503 Willis Ave, Pennsauken Township — photo 3"
+        },
+        {
+          "n": 11,
+          "name": "photo-04",
+          "alt": "4503 Willis Ave, Pennsauken Township — photo 4"
+        },
+        {
+          "n": 15,
+          "name": "photo-05",
+          "alt": "4503 Willis Ave, Pennsauken Township — photo 5"
+        },
+        {
+          "n": 18,
+          "name": "photo-06",
+          "alt": "4503 Willis Ave, Pennsauken Township — photo 6"
+        },
+        {
+          "n": 22,
+          "name": "photo-07",
+          "alt": "4503 Willis Ave, Pennsauken Township — photo 7"
+        },
+        {
+          "n": 25,
+          "name": "photo-08",
+          "alt": "4503 Willis Ave, Pennsauken Township — photo 8"
+        }
+      ]
+    }
+  ]
+}

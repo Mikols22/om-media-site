@@ -1,0 +1,75 @@
+{
+  "slug": "402-washington-crossing-pennington-rd-titusville",
+  "title": "402 Washington Crossing Pennington Rd, Titusville",
+  "type": "Real Estate",
+  "address": "402 Washington Crossing Pennington Rd, Titusville, NJ",
+  "locality": "Titusville, NJ",
+  "client": {
+    "name": "Gina Spaziano",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "402 Washington Crossing Pennington Rd in Titusville — listing photography for Gina Spaziano, July 2021.",
+  "intro": [
+    "Photographed for Gina Spaziano's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2021",
+      "date": "2021-07-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 324924
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "402 Washington Crossing Pennington Rd, Titusville — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "402 Washington Crossing Pennington Rd, Titusville — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "402 Washington Crossing Pennington Rd, Titusville — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "402 Washington Crossing Pennington Rd, Titusville — photo 4"
+        },
+        {
+          "n": 17,
+          "name": "photo-05",
+          "alt": "402 Washington Crossing Pennington Rd, Titusville — photo 5"
+        },
+        {
+          "n": 21,
+          "name": "photo-06",
+          "alt": "402 Washington Crossing Pennington Rd, Titusville — photo 6"
+        },
+        {
+          "n": 25,
+          "name": "photo-07",
+          "alt": "402 Washington Crossing Pennington Rd, Titusville — photo 7"
+        },
+        {
+          "n": 29,
+          "name": "photo-08",
+          "alt": "402 Washington Crossing Pennington Rd, Titusville — photo 8"
+        }
+      ]
+    }
+  ]
+}

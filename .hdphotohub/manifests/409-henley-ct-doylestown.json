@@ -1,0 +1,49 @@
+{
+  "slug": "409-henley-ct-doylestown",
+  "b2Prefix": "Galleries/projects/409-henley-ct-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2023",
+      "date": "2023-06-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1020162
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 13,
+          "name": "photo-04"
+        },
+        {
+          "n": 17,
+          "name": "photo-05"
+        },
+        {
+          "n": 21,
+          "name": "photo-06"
+        },
+        {
+          "n": 25,
+          "name": "photo-07"
+        },
+        {
+          "n": 29,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

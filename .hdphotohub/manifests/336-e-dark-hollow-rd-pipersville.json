@@ -1,0 +1,88 @@
+{
+  "slug": "336-e-dark-hollow-rd-pipersville",
+  "b2Prefix": "Galleries/projects/336-e-dark-hollow-rd-pipersville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2023",
+      "date": "2023-04-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 880391
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 15,
+          "name": "photo-02"
+        },
+        {
+          "n": 29,
+          "name": "photo-03"
+        },
+        {
+          "n": 43,
+          "name": "photo-04"
+        },
+        {
+          "n": 58,
+          "name": "photo-05"
+        },
+        {
+          "n": 72,
+          "name": "photo-06"
+        },
+        {
+          "n": 86,
+          "name": "photo-07"
+        },
+        {
+          "n": 100,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s800073",
+      "label": "December 2022",
+      "date": "2022-12-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 800073
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 15,
+          "name": "photo-03"
+        },
+        {
+          "n": 22,
+          "name": "photo-04"
+        },
+        {
+          "n": 29,
+          "name": "photo-05"
+        },
+        {
+          "n": 36,
+          "name": "photo-06"
+        },
+        {
+          "n": 40,
+          "name": "photo-07"
+        }
+      ]
+    }
+  ]
+}

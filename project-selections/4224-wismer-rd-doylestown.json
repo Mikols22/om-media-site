@@ -1,0 +1,75 @@
+{
+  "slug": "4224-wismer-rd-doylestown",
+  "title": "4224 Wismer Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "4224 Wismer Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Valerie Patterson",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "4224 Wismer Rd in Doylestown — listing photography for Valerie Patterson, May 2022.",
+  "intro": [
+    "Photographed for Valerie Patterson's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2022",
+      "date": "2022-05-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 579940
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "4224 Wismer Rd, Doylestown — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "4224 Wismer Rd, Doylestown — photo 2"
+        },
+        {
+          "n": 17,
+          "name": "photo-03",
+          "alt": "4224 Wismer Rd, Doylestown — photo 3"
+        },
+        {
+          "n": 25,
+          "name": "photo-04",
+          "alt": "4224 Wismer Rd, Doylestown — photo 4"
+        },
+        {
+          "n": 33,
+          "name": "photo-05",
+          "alt": "4224 Wismer Rd, Doylestown — photo 5"
+        },
+        {
+          "n": 41,
+          "name": "photo-06",
+          "alt": "4224 Wismer Rd, Doylestown — photo 6"
+        },
+        {
+          "n": 49,
+          "name": "photo-07",
+          "alt": "4224 Wismer Rd, Doylestown — photo 7"
+        },
+        {
+          "n": 57,
+          "name": "photo-08",
+          "alt": "4224 Wismer Rd, Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

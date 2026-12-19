@@ -1,0 +1,75 @@
+{
+  "slug": "328-becker-st-highland-park",
+  "title": "328 Becker St, Highland Park",
+  "type": "Real Estate",
+  "address": "328 Becker St, Highland Park, NJ",
+  "locality": "Highland Park, NJ",
+  "client": {
+    "name": "Tara DiBianca-Coldwell Banker Hearthside",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "328 Becker St in Highland Park — listing photography for Tara DiBianca-Coldwell Banker Hearthside, June 2024.",
+  "intro": [
+    "Photographed for Tara DiBianca-Coldwell Banker Hearthside's listing in June 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2024",
+      "date": "2024-06-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1522426
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "328 Becker St, Highland Park — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "328 Becker St, Highland Park — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "328 Becker St, Highland Park — photo 3"
+        },
+        {
+          "n": 15,
+          "name": "photo-04",
+          "alt": "328 Becker St, Highland Park — photo 4"
+        },
+        {
+          "n": 19,
+          "name": "photo-05",
+          "alt": "328 Becker St, Highland Park — photo 5"
+        },
+        {
+          "n": 24,
+          "name": "photo-06",
+          "alt": "328 Becker St, Highland Park — photo 6"
+        },
+        {
+          "n": 28,
+          "name": "photo-07",
+          "alt": "328 Becker St, Highland Park — photo 7"
+        },
+        {
+          "n": 33,
+          "name": "photo-08",
+          "alt": "328 Becker St, Highland Park — photo 8"
+        }
+      ]
+    }
+  ]
+}

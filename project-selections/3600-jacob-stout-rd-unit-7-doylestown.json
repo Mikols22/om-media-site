@@ -1,0 +1,75 @@
+{
+  "slug": "3600-jacob-stout-rd-unit-7-doylestown",
+  "title": "3600 Jacob Stout Rd. Unit 7, Doylestown",
+  "type": "Real Estate",
+  "address": "3600 Jacob Stout Rd. Unit 7, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Robyn O'Hara",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "3600 Jacob Stout Rd. Unit 7 in Doylestown — listing photography for Robyn O'Hara, May 2021.",
+  "intro": [
+    "Photographed for Robyn O'Hara's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2021",
+      "date": "2021-05-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 260841
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 2"
+        },
+        {
+          "n": 11,
+          "name": "photo-03",
+          "alt": "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 3"
+        },
+        {
+          "n": 16,
+          "name": "photo-04",
+          "alt": "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 4"
+        },
+        {
+          "n": 20,
+          "name": "photo-05",
+          "alt": "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 5"
+        },
+        {
+          "n": 25,
+          "name": "photo-06",
+          "alt": "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 6"
+        },
+        {
+          "n": 30,
+          "name": "photo-07",
+          "alt": "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 7"
+        },
+        {
+          "n": 35,
+          "name": "photo-08",
+          "alt": "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

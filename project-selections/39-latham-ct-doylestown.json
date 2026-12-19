@@ -1,0 +1,75 @@
+{
+  "slug": "39-latham-ct-doylestown",
+  "title": "39 Latham Ct, Doylestown",
+  "type": "Real Estate",
+  "address": "39 Latham Ct, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Clinton Polchan",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "39 Latham Ct in Doylestown — listing photography for Clinton Polchan, July 2021.",
+  "intro": [
+    "Photographed for Clinton Polchan's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2021",
+      "date": "2021-07-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 311413
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "39 Latham Ct, Doylestown — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "39 Latham Ct, Doylestown — photo 2"
+        },
+        {
+          "n": 21,
+          "name": "photo-03",
+          "alt": "39 Latham Ct, Doylestown — photo 3"
+        },
+        {
+          "n": 31,
+          "name": "photo-04",
+          "alt": "39 Latham Ct, Doylestown — photo 4"
+        },
+        {
+          "n": 41,
+          "name": "photo-05",
+          "alt": "39 Latham Ct, Doylestown — photo 5"
+        },
+        {
+          "n": 51,
+          "name": "photo-06",
+          "alt": "39 Latham Ct, Doylestown — photo 6"
+        },
+        {
+          "n": 61,
+          "name": "photo-07",
+          "alt": "39 Latham Ct, Doylestown — photo 7"
+        },
+        {
+          "n": 71,
+          "name": "photo-08",
+          "alt": "39 Latham Ct, Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

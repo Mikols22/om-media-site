@@ -1,0 +1,75 @@
+{
+  "slug": "4731-river-rd-new-hope",
+  "title": "4731 River Rd, New Hope",
+  "type": "Real Estate",
+  "address": "4731 River Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "4731 River Rd in New Hope — listing photography for Ali Jankowski, October 2023.",
+  "intro": [
+    "Photographed for Ali Jankowski's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2023",
+      "date": "2023-10-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1145212
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "photo-01",
+          "alt": "4731 River Rd, New Hope — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "4731 River Rd, New Hope — photo 2"
+        },
+        {
+          "n": 11,
+          "name": "photo-03",
+          "alt": "4731 River Rd, New Hope — photo 3"
+        },
+        {
+          "n": 16,
+          "name": "photo-04",
+          "alt": "4731 River Rd, New Hope — photo 4"
+        },
+        {
+          "n": 21,
+          "name": "photo-05",
+          "alt": "4731 River Rd, New Hope — photo 5"
+        },
+        {
+          "n": 26,
+          "name": "photo-06",
+          "alt": "4731 River Rd, New Hope — photo 6"
+        },
+        {
+          "n": 31,
+          "name": "photo-07",
+          "alt": "4731 River Rd, New Hope — photo 7"
+        },
+        {
+          "n": 36,
+          "name": "photo-08",
+          "alt": "4731 River Rd, New Hope — photo 8"
+        }
+      ]
+    }
+  ]
+}

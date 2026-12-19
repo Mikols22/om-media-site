@@ -1,0 +1,49 @@
+{
+  "slug": "45-david-dr-newtown",
+  "b2Prefix": "Galleries/projects/45-david-dr-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2021",
+      "date": "2021-12-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 437086
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 9,
+          "name": "photo-02"
+        },
+        {
+          "n": 18,
+          "name": "photo-03"
+        },
+        {
+          "n": 26,
+          "name": "photo-04"
+        },
+        {
+          "n": 35,
+          "name": "photo-05"
+        },
+        {
+          "n": 43,
+          "name": "photo-06"
+        },
+        {
+          "n": 52,
+          "name": "photo-07"
+        },
+        {
+          "n": 60,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}
