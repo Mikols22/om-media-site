@@ -1,0 +1,57 @@
+{
+  "slug": "12-old-cabin-rd-newtown",
+  "b2Prefix": "Galleries/projects/12-old-cabin-rd-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2020-12-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 186008
+      },
+      "select": [
+        {
+          "n": 3,
+          "name": "front"
+        },
+        {
+          "n": 1,
+          "name": "aerial"
+        },
+        {
+          "n": 7,
+          "name": "foyer"
+        },
+        {
+          "n": 8,
+          "name": "dining"
+        },
+        {
+          "n": 14,
+          "name": "kitchen"
+        },
+        {
+          "n": 22,
+          "name": "great-room"
+        },
+        {
+          "n": 25,
+          "name": "study"
+        },
+        {
+          "n": 26,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 29,
+          "name": "primary-bath"
+        },
+        {
+          "n": 43,
+          "name": "wine-cellar"
+        }
+      ]
+    }
+  ]
+}

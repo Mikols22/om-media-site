@@ -1,0 +1,80 @@
+{
+  "slug": "1425-locust-st-31-a-philadelphia",
+  "title": "1425 Locust St-31 A, Philadelphia",
+  "type": "Real Estate",
+  "address": "1425 Locust St-31 A, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A high-floor condominium on Locust Street — rooms full of colour and art, a cherry kitchen and views across Center City to Liberty Place.",
+  "intro": [
+    "An apartment painted in bold colours and hung with big pop-art canvases, high above Center City: a living room with long windows, a cherry kitchen, and views across the old towers to Liberty Place."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2020-11-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 175051
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "building",
+          "alt": "The building on Locust Street"
+        },
+        {
+          "n": 2,
+          "name": "lobby",
+          "alt": "The lobby"
+        },
+        {
+          "n": 6,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 7,
+          "name": "view",
+          "alt": "The view over the rooftops"
+        },
+        {
+          "n": 13,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 15,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 19,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 24,
+          "name": "towers",
+          "alt": "Liberty Place from the window"
+        },
+        {
+          "n": 28,
+          "name": "bath",
+          "alt": "The bath"
+        }
+      ]
+    }
+  ]
+}

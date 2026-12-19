@@ -1,0 +1,53 @@
+{
+  "slug": "1425-locust-st-31-a-philadelphia",
+  "b2Prefix": "Galleries/projects/1425-locust-st-31-a-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2020-11-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 175051
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "building"
+        },
+        {
+          "n": 2,
+          "name": "lobby"
+        },
+        {
+          "n": 6,
+          "name": "living-room"
+        },
+        {
+          "n": 7,
+          "name": "view"
+        },
+        {
+          "n": 13,
+          "name": "dining"
+        },
+        {
+          "n": 15,
+          "name": "kitchen"
+        },
+        {
+          "n": 19,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 24,
+          "name": "towers"
+        },
+        {
+          "n": 28,
+          "name": "bath"
+        }
+      ]
+    }
+  ]
+}

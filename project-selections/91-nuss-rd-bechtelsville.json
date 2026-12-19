@@ -1,0 +1,85 @@
+{
+  "slug": "91-nuss-rd-bechtelsville",
+  "title": "91 Nuss Rd, Bechtelsville",
+  "type": "Real Estate",
+  "address": "91 Nuss Rd, Bechtelsville, PA",
+  "locality": "Bechtelsville, PA",
+  "client": {
+    "name": "Ali Ogelsby",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home with its own small winery in Bechtelsville — a stone-fireplace great room, a big kitchen, a tasting room under timber trusses and a barrel room.",
+  "intro": [
+    "An unusual property shot in winter: a large house with a two-storey great room, a library and a kitchen with a long island, plus a separate building with a timber-trussed tasting room, a glass-doored event space and a working barrel and tank room."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2020-12-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 190852
+      },
+      "images": [
+        {
+          "n": 32,
+          "name": "front",
+          "alt": "The house and its stone entrance"
+        },
+        {
+          "n": 17,
+          "name": "great-room",
+          "alt": "The great room and stone fireplace"
+        },
+        {
+          "n": 22,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 21,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 18,
+          "name": "library",
+          "alt": "The library"
+        },
+        {
+          "n": 2,
+          "name": "tasting-room",
+          "alt": "The tasting room under the trusses"
+        },
+        {
+          "n": 35,
+          "name": "event-room",
+          "alt": "The event room and glass doors"
+        },
+        {
+          "n": 52,
+          "name": "winery",
+          "alt": "The winery and its barrels"
+        },
+        {
+          "n": 40,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 59,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        }
+      ]
+    }
+  ]
+}

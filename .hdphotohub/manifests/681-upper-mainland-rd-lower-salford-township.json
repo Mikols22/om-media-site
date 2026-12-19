@@ -1,0 +1,57 @@
+{
+  "slug": "681-upper-mainland-rd-lower-salford-township",
+  "b2Prefix": "Galleries/projects/681-upper-mainland-rd-lower-salford-township",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2020-10-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 159697
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "aerial"
+        },
+        {
+          "n": 9,
+          "name": "front"
+        },
+        {
+          "n": 11,
+          "name": "door"
+        },
+        {
+          "n": 17,
+          "name": "sunroom"
+        },
+        {
+          "n": 19,
+          "name": "great-room"
+        },
+        {
+          "n": 23,
+          "name": "kitchen"
+        },
+        {
+          "n": 31,
+          "name": "pond"
+        },
+        {
+          "n": 34,
+          "name": "pool"
+        },
+        {
+          "n": 37,
+          "name": "courtyard"
+        },
+        {
+          "n": 43,
+          "name": "primary-bath"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "386-byram-kingwood-road-stockton",
+  "b2Prefix": "Galleries/projects/386-byram-kingwood-road-stockton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2020-10-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 166471
+      },
+      "select": [
+        {
+          "n": 3,
+          "name": "front"
+        },
+        {
+          "n": 1,
+          "name": "lane"
+        },
+        {
+          "n": 16,
+          "name": "aerial"
+        },
+        {
+          "n": 24,
+          "name": "pool"
+        },
+        {
+          "n": 29,
+          "name": "paddocks"
+        },
+        {
+          "n": 39,
+          "name": "stable"
+        },
+        {
+          "n": 44,
+          "name": "stair"
+        },
+        {
+          "n": 46,
+          "name": "living-room"
+        },
+        {
+          "n": 51,
+          "name": "kitchen"
+        },
+        {
+          "n": 49,
+          "name": "dining"
+        }
+      ]
+    }
+  ]
+}

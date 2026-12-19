@@ -1,0 +1,80 @@
+{
+  "slug": "1961-nottingham-rd-allentown",
+  "title": "1961 Nottingham Rd, Allentown",
+  "type": "Real Estate",
+  "address": "1961 Nottingham Rd, Allentown, PA",
+  "locality": "Allentown, PA",
+  "client": {
+    "name": "Katie Werner",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A renovated house in Allentown with a white kitchen, a family room with a brick fireplace, a tiled primary bath and a gazebo garden.",
+  "intro": [
+    "A comfortable house brought up to date: a long white kitchen with a big island, warm wood floors, a family room around a brick fireplace, and a subway-tiled primary bath. Shot after a light snowfall."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2020-12-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 187971
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house in the snow"
+        },
+        {
+          "n": 4,
+          "name": "porch",
+          "alt": "The front porch"
+        },
+        {
+          "n": 6,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 9,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 16,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 18,
+          "name": "fireplace",
+          "alt": "The brick fireplace"
+        },
+        {
+          "n": 20,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 11,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 43,
+          "name": "gazebo",
+          "alt": "The garden gazebo"
+        }
+      ]
+    }
+  ]
+}

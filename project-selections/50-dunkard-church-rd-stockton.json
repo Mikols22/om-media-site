@@ -23,7 +23,7 @@
   "shoots": [
     {
       "id": "main",
-      "label": "Shoot",
+      "label": "August 2024",
       "date": "2024-08-01",
       "source": {
         "system": "hdphotohub",
@@ -79,6 +79,57 @@
           "n": 57,
           "name": "riding-ring",
           "alt": "The riding ring"
+        }
+      ]
+    },
+    {
+      "id": "dec-2020",
+      "label": "December 2020",
+      "date": "2020-12-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 190222
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "winter",
+          "alt": "The house in winter"
+        },
+        {
+          "n": 2,
+          "name": "stables",
+          "alt": "The stables in snow"
+        },
+        {
+          "n": 8,
+          "name": "library",
+          "alt": "The library"
+        },
+        {
+          "n": 10,
+          "name": "great-room",
+          "alt": "The great room and stone fireplace"
+        },
+        {
+          "n": 19,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 43,
+          "name": "barn-aisle",
+          "alt": "The barn aisle"
+        },
+        {
+          "n": 44,
+          "name": "barn",
+          "alt": "The timber barn"
+        },
+        {
+          "n": 50,
+          "name": "horse",
+          "alt": "A horse in the paddock"
         }
       ]
     }

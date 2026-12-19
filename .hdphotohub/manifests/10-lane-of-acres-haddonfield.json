@@ -1,0 +1,49 @@
+{
+  "slug": "10-lane-of-acres-haddonfield",
+  "b2Prefix": "Galleries/projects/10-lane-of-acres-haddonfield",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2020-11-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 166689
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "aerial"
+        },
+        {
+          "n": 5,
+          "name": "town"
+        },
+        {
+          "n": 12,
+          "name": "lane"
+        },
+        {
+          "n": 19,
+          "name": "golf"
+        },
+        {
+          "n": 22,
+          "name": "site"
+        },
+        {
+          "n": 30,
+          "name": "framing"
+        },
+        {
+          "n": 35,
+          "name": "framing-2"
+        },
+        {
+          "n": 39,
+          "name": "framing-3"
+        }
+      ]
+    }
+  ]
+}

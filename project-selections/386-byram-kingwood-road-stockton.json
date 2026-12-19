@@ -1,0 +1,86 @@
+{
+  "slug": "386-byram-kingwood-road-stockton",
+  "title": "386 Byram Kingwood Road, Stockton",
+  "type": "Real Estate",
+  "address": "386 Byram Kingwood Road, Stockton, NJ",
+  "locality": "Stockton, NJ",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A historic farmhouse in Stockton on acreage — stone and clapboard, a pool, stables and paddocks, photographed in full autumn colour.",
+  "intro": [
+    "A long stone-and-clapboard farmhouse reached by a tree-lined lane, shot at the peak of autumn. Outside: a pool, stone terraces, paddocks and a stable with timber stalls. Inside: fireplaces, a white kitchen under a beadboard ceiling, and rooms full of antiques."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2020-10-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 166471
+      },
+      "images": [
+        {
+          "n": 3,
+          "name": "front",
+          "alt": "The farmhouse"
+        },
+        {
+          "n": 1,
+          "name": "lane",
+          "alt": "The tree-lined lane"
+        },
+        {
+          "n": 16,
+          "name": "aerial",
+          "alt": "The farm in autumn from the air"
+        },
+        {
+          "n": 24,
+          "name": "pool",
+          "alt": "The pool and terraces"
+        },
+        {
+          "n": 29,
+          "name": "paddocks",
+          "alt": "The fields and fences"
+        },
+        {
+          "n": 39,
+          "name": "stable",
+          "alt": "The stable aisle"
+        },
+        {
+          "n": 44,
+          "name": "stair",
+          "alt": "The hall and stair"
+        },
+        {
+          "n": 46,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 51,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 49,
+          "name": "dining",
+          "alt": "The dining room"
+        }
+      ]
+    }
+  ]
+}

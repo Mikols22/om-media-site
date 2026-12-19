@@ -23,6 +23,7 @@ export const project: Project = {
   shoots: [
     {
       id: "main",
+      label: "February 2025",
       date: "2025-02-21",
       source: { system: "hdphotohub", siteId: 1991321 },
     },

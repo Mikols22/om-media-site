@@ -4,7 +4,7 @@
   "shoots": [
     {
       "id": "main",
-      "label": "Shoot",
+      "label": "August 2024",
       "date": "2024-08-01",
       "source": {
         "system": "hdphotohub",
@@ -50,6 +50,49 @@
         {
           "n": 57,
           "name": "riding-ring"
+        }
+      ]
+    },
+    {
+      "id": "dec-2020",
+      "label": "December 2020",
+      "date": "2020-12-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 190222
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "winter"
+        },
+        {
+          "n": 2,
+          "name": "stables"
+        },
+        {
+          "n": 8,
+          "name": "library"
+        },
+        {
+          "n": 10,
+          "name": "great-room"
+        },
+        {
+          "n": 19,
+          "name": "kitchen"
+        },
+        {
+          "n": 43,
+          "name": "barn-aisle"
+        },
+        {
+          "n": 44,
+          "name": "barn"
+        },
+        {
+          "n": 50,
+          "name": "horse"
         }
       ]
     }

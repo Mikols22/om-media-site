@@ -1,0 +1,86 @@
+{
+  "slug": "532-pineville-rd-newtown",
+  "title": "532 Pineville Rd, Newtown",
+  "type": "Real Estate",
+  "address": "532 Pineville Rd, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A Federal-style brick colonial in Newtown on rolling land — a knotty-cherry kitchen, a family room full of windows and terraces over a meadow.",
+  "intro": [
+    "A handsome brick house set back on a long drive, surrounded by gardens and open meadow. Inside, a living room with a fireplace, a dining room for a crowd, a big cherry kitchen, and a family room opening onto a deck."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2020-12-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 191940
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "front",
+          "alt": "The brick colonial and its gardens"
+        },
+        {
+          "n": 39,
+          "name": "aerial",
+          "alt": "The house in its grounds from the air"
+        },
+        {
+          "n": 6,
+          "name": "foyer",
+          "alt": "The foyer"
+        },
+        {
+          "n": 7,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 8,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 11,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 16,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 17,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 19,
+          "name": "deck",
+          "alt": "The deck over the meadow"
+        },
+        {
+          "n": 46,
+          "name": "terrace",
+          "alt": "The garden terrace"
+        }
+      ]
+    }
+  ]
+}

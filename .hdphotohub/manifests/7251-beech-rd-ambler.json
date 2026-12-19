@@ -1,0 +1,53 @@
+{
+  "slug": "7251-beech-rd-ambler",
+  "b2Prefix": "Galleries/projects/7251-beech-rd-ambler",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2020-12-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 188859
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "porch"
+        },
+        {
+          "n": 6,
+          "name": "kitchen"
+        },
+        {
+          "n": 9,
+          "name": "breakfast"
+        },
+        {
+          "n": 11,
+          "name": "family-room"
+        },
+        {
+          "n": 12,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 20,
+          "name": "window-seat"
+        },
+        {
+          "n": 21,
+          "name": "fire-pit"
+        },
+        {
+          "n": 23,
+          "name": "creek"
+        }
+      ]
+    }
+  ]
+}

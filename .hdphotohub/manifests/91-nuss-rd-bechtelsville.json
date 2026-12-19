@@ -1,0 +1,57 @@
+{
+  "slug": "91-nuss-rd-bechtelsville",
+  "b2Prefix": "Galleries/projects/91-nuss-rd-bechtelsville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2020-12-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 190852
+      },
+      "select": [
+        {
+          "n": 32,
+          "name": "front"
+        },
+        {
+          "n": 17,
+          "name": "great-room"
+        },
+        {
+          "n": 22,
+          "name": "kitchen"
+        },
+        {
+          "n": 21,
+          "name": "dining"
+        },
+        {
+          "n": 18,
+          "name": "library"
+        },
+        {
+          "n": 2,
+          "name": "tasting-room"
+        },
+        {
+          "n": 35,
+          "name": "event-room"
+        },
+        {
+          "n": 52,
+          "name": "winery"
+        },
+        {
+          "n": 40,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 59,
+          "name": "primary-bath"
+        }
+      ]
+    }
+  ]
+}

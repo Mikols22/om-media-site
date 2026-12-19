@@ -1,0 +1,53 @@
+{
+  "slug": "1961-nottingham-rd-allentown",
+  "b2Prefix": "Galleries/projects/1961-nottingham-rd-allentown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2020-12-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 187971
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "porch"
+        },
+        {
+          "n": 6,
+          "name": "dining"
+        },
+        {
+          "n": 9,
+          "name": "kitchen"
+        },
+        {
+          "n": 16,
+          "name": "family-room"
+        },
+        {
+          "n": 18,
+          "name": "fireplace"
+        },
+        {
+          "n": 20,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 11,
+          "name": "primary-bath"
+        },
+        {
+          "n": 43,
+          "name": "gazebo"
+        }
+      ]
+    }
+  ]
+}

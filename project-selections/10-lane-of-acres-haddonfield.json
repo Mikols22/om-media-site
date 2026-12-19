@@ -1,0 +1,76 @@
+{
+  "slug": "10-lane-of-acres-haddonfield",
+  "title": "10 Lane of Acres, Haddonfield",
+  "type": "Real Estate",
+  "address": "10 Lane of Acres, Haddonfield, NJ",
+  "locality": "Haddonfield, NJ",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A new house rising on Lane of Acres in Haddonfield — the wooded lot, the frame going up, and the town and golf course around it from the air.",
+  "intro": [
+    "A listing for a house still under construction: the drone shows the lot among old trees beside the golf course and the town beyond, and the ground shots follow the frame as it goes up."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2020-11-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 166689
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "aerial",
+          "alt": "The lot among the trees and fairways"
+        },
+        {
+          "n": 5,
+          "name": "town",
+          "alt": "Haddonfield from above"
+        },
+        {
+          "n": 12,
+          "name": "lane",
+          "alt": "The lane in autumn"
+        },
+        {
+          "n": 19,
+          "name": "golf",
+          "alt": "The golf course next door"
+        },
+        {
+          "n": 22,
+          "name": "site",
+          "alt": "The site from the air"
+        },
+        {
+          "n": 30,
+          "name": "framing",
+          "alt": "The house in frame"
+        },
+        {
+          "n": 35,
+          "name": "framing-2",
+          "alt": "The framing from the yard"
+        },
+        {
+          "n": 39,
+          "name": "framing-3",
+          "alt": "The frame against the trees"
+        }
+      ]
+    }
+  ]
+}

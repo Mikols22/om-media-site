@@ -23,8 +23,15 @@ export const project: Project = {
   shoots: [
     {
       id: "main",
+      label: "August 2024",
       date: "2024-08-01",
       source: { system: "hdphotohub", siteId: 1619962 },
+    },
+    {
+      id: "dec-2020",
+      label: "December 2020",
+      date: "2020-12-18",
+      source: { system: "hdphotohub", siteId: 190222 },
     },
   ],
 
@@ -56,5 +63,13 @@ export const project: Project = {
     image("main", "08-games-room.jpg", "The games room"),
     image("main", "09-primary-bedroom.jpg", "The primary bedroom"),
     image("main", "10-riding-ring.jpg", "The riding ring"),
+    image("dec-2020", "01-winter.jpg", "The house in winter"),
+    image("dec-2020", "02-stables.jpg", "The stables in snow"),
+    image("dec-2020", "03-library.jpg", "The library"),
+    image("dec-2020", "04-great-room.jpg", "The great room and stone fireplace"),
+    image("dec-2020", "05-kitchen.jpg", "The kitchen"),
+    image("dec-2020", "06-barn-aisle.jpg", "The barn aisle"),
+    image("dec-2020", "07-barn.jpg", "The timber barn"),
+    image("dec-2020", "08-horse.jpg", "A horse in the paddock"),
   ],
 };

@@ -1,0 +1,57 @@
+{
+  "slug": "532-pineville-rd-newtown",
+  "b2Prefix": "Galleries/projects/532-pineville-rd-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2020-12-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 191940
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "front"
+        },
+        {
+          "n": 39,
+          "name": "aerial"
+        },
+        {
+          "n": 6,
+          "name": "foyer"
+        },
+        {
+          "n": 7,
+          "name": "living-room"
+        },
+        {
+          "n": 8,
+          "name": "dining"
+        },
+        {
+          "n": 11,
+          "name": "kitchen"
+        },
+        {
+          "n": 16,
+          "name": "family-room"
+        },
+        {
+          "n": 17,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 19,
+          "name": "deck"
+        },
+        {
+          "n": 46,
+          "name": "terrace"
+        }
+      ]
+    }
+  ]
+}

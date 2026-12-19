@@ -1,0 +1,80 @@
+{
+  "slug": "7251-beech-rd-ambler",
+  "title": "7251 Beech Rd, Ambler",
+  "type": "Real Estate",
+  "address": "7251 Beech Rd, Ambler, PA",
+  "locality": "Ambler, PA",
+  "client": {
+    "name": "Wendie Steffens",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone-and-shingle house in Ambler on a wooded lot with a creek — a white kitchen with a red range, a screened porch and a fire pit in the trees.",
+  "intro": [
+    "A big family house on a wooded lot with a stream and footbridges at the bottom of the garden. A white kitchen with a red range, a breakfast room with a stone wall, a screened porch with a stone fireplace, and a fire pit in the woods."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2020-12-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 188859
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The stone house and its drive"
+        },
+        {
+          "n": 4,
+          "name": "porch",
+          "alt": "The screened porch"
+        },
+        {
+          "n": 6,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 9,
+          "name": "breakfast",
+          "alt": "The breakfast room and stone wall"
+        },
+        {
+          "n": 11,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 12,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 20,
+          "name": "window-seat",
+          "alt": "The window seat"
+        },
+        {
+          "n": 21,
+          "name": "fire-pit",
+          "alt": "The fire pit"
+        },
+        {
+          "n": 23,
+          "name": "creek",
+          "alt": "The house above the creek"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "12-old-cabin-rd-newtown",
+  "title": "12 Old Cabin Rd, Newtown",
+  "type": "Real Estate",
+  "address": "12 Old Cabin Rd, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Gina Spaziano",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A shingle-style house in Newtown on a wooded lot — a timber-trussed great room, a big kitchen, a mahogany study and a wine cellar.",
+  "intro": [
+    "A large family house backing onto woods and lawn: a vaulted great room with timber trusses and a fireplace, a kitchen with two islands, a cherry-panelled study, a primary suite under a cathedral ceiling, and a lower level with a wine cellar and gym."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2020-12-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 186008
+      },
+      "images": [
+        {
+          "n": 3,
+          "name": "front",
+          "alt": "The house and its drive"
+        },
+        {
+          "n": 1,
+          "name": "aerial",
+          "alt": "The house in the woods from the air"
+        },
+        {
+          "n": 7,
+          "name": "foyer",
+          "alt": "The foyer"
+        },
+        {
+          "n": 8,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 14,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 22,
+          "name": "great-room",
+          "alt": "The vaulted great room"
+        },
+        {
+          "n": 25,
+          "name": "study",
+          "alt": "The study"
+        },
+        {
+          "n": 26,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 29,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 43,
+          "name": "wine-cellar",
+          "alt": "The wine cellar"
+        }
+      ]
+    }
+  ]
+}
