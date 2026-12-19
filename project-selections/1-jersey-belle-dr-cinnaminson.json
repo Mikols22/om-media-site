@@ -1,0 +1,86 @@
+{
+  "slug": "1-jersey-belle-dr-cinnaminson",
+  "title": "1 Jersey Belle Dr, Cinnaminson",
+  "type": "Real Estate",
+  "address": "1 Jersey Belle Dr, Cinnaminson, NJ",
+  "locality": "Cinnaminson, NJ",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A brick-front house in Cinnaminson with a resort back yard — a long pool and spa, a pergola room, an outdoor kitchen and bar.",
+  "intro": [
+    "The back garden is a destination: a long pool and spa, a brick patio under a pergola set up as an outdoor living room, an outdoor kitchen and bar, all hedged in privacy. The aerials and the overhead frame show the layout."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1152343
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "front",
+          "alt": "The brick-front house behind its willows"
+        },
+        {
+          "n": 7,
+          "name": "pool",
+          "alt": "The pool and spa"
+        },
+        {
+          "n": 9,
+          "name": "pool-overhead",
+          "alt": "The pool from directly above"
+        },
+        {
+          "n": 10,
+          "name": "pergola",
+          "alt": "The pergola and outdoor room"
+        },
+        {
+          "n": 12,
+          "name": "outdoor-room",
+          "alt": "The outdoor room by the pool"
+        },
+        {
+          "n": 16,
+          "name": "outdoor-kitchen",
+          "alt": "The outdoor kitchen"
+        },
+        {
+          "n": 18,
+          "name": "bath",
+          "alt": "The renovated bath"
+        },
+        {
+          "n": 20,
+          "name": "bar",
+          "alt": "The outdoor bar and grill"
+        },
+        {
+          "n": 23,
+          "name": "terrace",
+          "alt": "The terrace and lawn"
+        },
+        {
+          "n": 29,
+          "name": "aerial",
+          "alt": "The house and pool from the air"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "548-560-s-bryn-mawr-ave-bryn-mawr",
+  "title": "548 & 560 S Bryn Mawr Ave, Bryn Mawr",
+  "type": "Real Estate",
+  "address": "548 & 560 S Bryn Mawr Ave, Bryn Mawr, PA",
+  "locality": "Bryn Mawr, PA",
+  "client": {
+    "name": "Melanie Stecura",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "Two historic stone houses on one Bryn Mawr estate — a turret, a red-tiled roof, a fountain courtyard, a stone cottage and gardens.",
+  "intro": [
+    "An unusual listing: two adjoining 19th-century properties sold together, with turrets, red tile roofs, a stone cottage and a fountain courtyard set in mature gardens. The aerials show how the buildings and grounds fit together."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1152316
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "fountain",
+          "alt": "The fountain in the courtyard"
+        },
+        {
+          "n": 2,
+          "name": "turret",
+          "alt": "The stone turret and its copper roof"
+        },
+        {
+          "n": 4,
+          "name": "entrance",
+          "alt": "The entrance under its porch"
+        },
+        {
+          "n": 5,
+          "name": "front",
+          "alt": "The houses across the drive"
+        },
+        {
+          "n": 8,
+          "name": "shingle-house",
+          "alt": "The shingle house"
+        },
+        {
+          "n": 11,
+          "name": "garden-gate",
+          "alt": "The garden gate"
+        },
+        {
+          "n": 13,
+          "name": "cottage",
+          "alt": "The stone cottage"
+        },
+        {
+          "n": 24,
+          "name": "aerial",
+          "alt": "The houses from the air"
+        },
+        {
+          "n": 30,
+          "name": "rooftops",
+          "alt": "The tiled rooftops from above"
+        },
+        {
+          "n": 34,
+          "name": "cottage-detail",
+          "alt": "The cottage gable"
+        }
+      ]
+    }
+  ]
+}

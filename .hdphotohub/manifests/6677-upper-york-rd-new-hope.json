@@ -1,0 +1,57 @@
+{
+  "slug": "6677-upper-york-rd-new-hope",
+  "b2Prefix": "Galleries/projects/6677-upper-york-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-09-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1140910
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "farm"
+        },
+        {
+          "n": 5,
+          "name": "house"
+        },
+        {
+          "n": 6,
+          "name": "entrance"
+        },
+        {
+          "n": 8,
+          "name": "tennis"
+        },
+        {
+          "n": 9,
+          "name": "aerial"
+        },
+        {
+          "n": 15,
+          "name": "pool"
+        },
+        {
+          "n": 26,
+          "name": "barn"
+        },
+        {
+          "n": 19,
+          "name": "llama"
+        },
+        {
+          "n": 33,
+          "name": "riding-ring"
+        },
+        {
+          "n": 43,
+          "name": "paddocks"
+        }
+      ]
+    }
+  ]
+}

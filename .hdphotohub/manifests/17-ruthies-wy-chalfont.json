@@ -1,0 +1,57 @@
+{
+  "slug": "17-ruthies-wy-chalfont",
+  "b2Prefix": "Galleries/projects/17-ruthies-wy-chalfont",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1173862
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 17,
+          "name": "family-room"
+        },
+        {
+          "n": 19,
+          "name": "kitchen"
+        },
+        {
+          "n": 21,
+          "name": "dining"
+        },
+        {
+          "n": 26,
+          "name": "lower-level"
+        },
+        {
+          "n": 8,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 9,
+          "name": "primary-bath"
+        },
+        {
+          "n": 51,
+          "name": "deck"
+        },
+        {
+          "n": 33,
+          "name": "front"
+        },
+        {
+          "n": 30,
+          "name": "aerial"
+        }
+      ]
+    }
+  ]
+}

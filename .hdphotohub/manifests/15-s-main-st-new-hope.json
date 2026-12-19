@@ -1,0 +1,57 @@
+{
+  "slug": "15-s-main-st-new-hope",
+  "b2Prefix": "Galleries/projects/15-s-main-st-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-09-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1130258
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "church"
+        },
+        {
+          "n": 2,
+          "name": "entrance"
+        },
+        {
+          "n": 8,
+          "name": "bar"
+        },
+        {
+          "n": 13,
+          "name": "dining"
+        },
+        {
+          "n": 18,
+          "name": "mosaic"
+        },
+        {
+          "n": 23,
+          "name": "sanctuary"
+        },
+        {
+          "n": 29,
+          "name": "stair"
+        },
+        {
+          "n": 33,
+          "name": "stained-glass"
+        },
+        {
+          "n": 35,
+          "name": "gallery-view"
+        },
+        {
+          "n": 39,
+          "name": "back-bar"
+        }
+      ]
+    }
+  ]
+}

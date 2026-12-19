@@ -1,0 +1,85 @@
+{
+  "slug": "5-pavilica-rd-stockton",
+  "title": "5 Pavilica Rd, Stockton",
+  "type": "Real Estate",
+  "address": "5 Pavilica Rd, Stockton, NJ",
+  "locality": "Stockton, NJ",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A mid-century modern house on a hilltop in Stockton — glass walls, warm wood, a long pool and a pergola over the view.",
+  "intro": [
+    "A classic mid-century house set on a hill with views over the Hunterdon countryside. Inside, wood ceilings, glass on every side and a wood stove; outside, a long pool and a pergola with an outdoor kitchen. Shot at dusk and by day."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1133408
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The mid-century house and pool at dusk"
+        },
+        {
+          "n": 8,
+          "name": "pool-dusk",
+          "alt": "The pool and the house at dusk"
+        },
+        {
+          "n": 16,
+          "name": "countryside",
+          "alt": "The countryside around the house"
+        },
+        {
+          "n": 20,
+          "name": "pool-overhead",
+          "alt": "The pool from directly above"
+        },
+        {
+          "n": 36,
+          "name": "pergola",
+          "alt": "The pergola and outdoor kitchen"
+        },
+        {
+          "n": 37,
+          "name": "dining",
+          "alt": "The outdoor dining table"
+        },
+        {
+          "n": 47,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 49,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 53,
+          "name": "wood-stove",
+          "alt": "The wood stove and window wall"
+        },
+        {
+          "n": 60,
+          "name": "bedroom",
+          "alt": "A bedroom over the fields"
+        }
+      ]
+    }
+  ]
+}

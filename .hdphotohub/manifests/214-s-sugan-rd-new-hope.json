@@ -4,7 +4,7 @@
   "shoots": [
     {
       "id": "main",
-      "label": "Shoot",
+      "label": "Interiors",
       "date": "2023-10-20",
       "source": {
         "system": "hdphotohub",
@@ -50,6 +50,29 @@
         {
           "n": 60,
           "name": "rear"
+        }
+      ]
+    },
+    {
+      "id": "shoot-2",
+      "label": "Exteriors",
+      "date": "2023-10-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1176770
+      },
+      "select": [
+        {
+          "n": 10,
+          "name": "aerial"
+        },
+        {
+          "n": 11,
+          "name": "pool"
+        },
+        {
+          "n": 13,
+          "name": "patio"
         }
       ]
     }

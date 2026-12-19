@@ -1,0 +1,57 @@
+{
+  "slug": "1075-rock-creek-rd-gladwyne",
+  "b2Prefix": "Galleries/projects/1075-rock-creek-rd-gladwyne",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-08-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1068168
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "aerial-dusk"
+        },
+        {
+          "n": 2,
+          "name": "dusk"
+        },
+        {
+          "n": 4,
+          "name": "front"
+        },
+        {
+          "n": 23,
+          "name": "foyer"
+        },
+        {
+          "n": 27,
+          "name": "living-room"
+        },
+        {
+          "n": 29,
+          "name": "dining"
+        },
+        {
+          "n": 32,
+          "name": "kitchen"
+        },
+        {
+          "n": 35,
+          "name": "dining-crystal"
+        },
+        {
+          "n": 44,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 57,
+          "name": "games-room"
+        }
+      ]
+    }
+  ]
+}

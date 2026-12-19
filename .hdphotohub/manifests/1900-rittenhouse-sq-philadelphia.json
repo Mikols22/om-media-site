@@ -1,0 +1,53 @@
+{
+  "slug": "1900-rittenhouse-sq-philadelphia",
+  "b2Prefix": "Galleries/projects/1900-rittenhouse-sq-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-07-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1047527
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "building"
+        },
+        {
+          "n": 4,
+          "name": "square"
+        },
+        {
+          "n": 6,
+          "name": "lobby"
+        },
+        {
+          "n": 11,
+          "name": "living-room"
+        },
+        {
+          "n": 16,
+          "name": "library"
+        },
+        {
+          "n": 18,
+          "name": "kitchen"
+        },
+        {
+          "n": 26,
+          "name": "dining"
+        },
+        {
+          "n": 29,
+          "name": "bedroom"
+        },
+        {
+          "n": 38,
+          "name": "view"
+        }
+      ]
+    }
+  ]
+}

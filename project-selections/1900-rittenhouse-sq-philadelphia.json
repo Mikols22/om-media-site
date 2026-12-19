@@ -1,0 +1,80 @@
+{
+  "slug": "1900-rittenhouse-sq-philadelphia",
+  "title": "1900 Rittenhouse Sq, Philadelphia",
+  "type": "Real Estate",
+  "address": "1900 Rittenhouse Sq, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Patricia Royston",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A pre-war apartment on Rittenhouse Square — beamed ceilings, a library, a grand dining room, and the square below every window.",
+  "intro": [
+    "A classic pre-war apartment in one of the city's best buildings, with Rittenhouse Square across the street. Inside: tall beamed ceilings, a living room full of light, a library and a dining room big enough for a dinner party."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-07-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1047527
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "building",
+          "alt": "The building on Rittenhouse Square"
+        },
+        {
+          "n": 4,
+          "name": "square",
+          "alt": "Rittenhouse Square across the street"
+        },
+        {
+          "n": 6,
+          "name": "lobby",
+          "alt": "The lobby"
+        },
+        {
+          "n": 11,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 16,
+          "name": "library",
+          "alt": "The library"
+        },
+        {
+          "n": 18,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 26,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 29,
+          "name": "bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 38,
+          "name": "view",
+          "alt": "The view over the square"
+        }
+      ]
+    }
+  ]
+}

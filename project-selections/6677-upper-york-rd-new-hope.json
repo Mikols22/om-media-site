@@ -1,0 +1,86 @@
+{
+  "slug": "6677-upper-york-rd-new-hope",
+  "title": "6677 Upper York Rd, New Hope",
+  "type": "Real Estate",
+  "address": "6677 Upper York Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone farm in New Hope with a barn, stables, paddocks, a riding ring, a tennis court, a pool — and llamas.",
+  "intro": [
+    "A working gentleman's farm photographed in full autumn colour: a stone farmhouse, stone and board barns, paddocks, a riding ring, a tennis court and a pool. The llamas and goats were part of the property, so they're in the set too."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-09-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1140910
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "farm",
+          "alt": "The farm and its buildings"
+        },
+        {
+          "n": 5,
+          "name": "house",
+          "alt": "The stone farmhouse"
+        },
+        {
+          "n": 6,
+          "name": "entrance",
+          "alt": "The arched entrance"
+        },
+        {
+          "n": 8,
+          "name": "tennis",
+          "alt": "The tennis court from above"
+        },
+        {
+          "n": 9,
+          "name": "aerial",
+          "alt": "The farm in autumn from the air"
+        },
+        {
+          "n": 15,
+          "name": "pool",
+          "alt": "The pool"
+        },
+        {
+          "n": 26,
+          "name": "barn",
+          "alt": "The stone and board barn"
+        },
+        {
+          "n": 19,
+          "name": "llama",
+          "alt": "A llama in the paddock"
+        },
+        {
+          "n": 33,
+          "name": "riding-ring",
+          "alt": "The riding ring"
+        },
+        {
+          "n": 43,
+          "name": "paddocks",
+          "alt": "The paddocks in autumn"
+        }
+      ]
+    }
+  ]
+}

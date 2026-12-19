@@ -1,0 +1,57 @@
+{
+  "slug": "752-brighton-way-new-hope",
+  "b2Prefix": "Galleries/projects/752-brighton-way-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-09-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1134127
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 3,
+          "name": "pool"
+        },
+        {
+          "n": 7,
+          "name": "waterfall"
+        },
+        {
+          "n": 8,
+          "name": "office"
+        },
+        {
+          "n": 12,
+          "name": "living-room"
+        },
+        {
+          "n": 19,
+          "name": "kitchen"
+        },
+        {
+          "n": 24,
+          "name": "family-room"
+        },
+        {
+          "n": 29,
+          "name": "games-room"
+        },
+        {
+          "n": 31,
+          "name": "theater"
+        },
+        {
+          "n": 49,
+          "name": "aerial"
+        }
+      ]
+    }
+  ]
+}

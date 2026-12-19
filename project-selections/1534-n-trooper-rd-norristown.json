@@ -1,0 +1,96 @@
+{
+  "slug": "1534-n-trooper-rd-norristown",
+  "title": "1534 N Trooper Rd, Norristown",
+  "type": "Real Estate",
+  "address": "1534 N Trooper Rd, Norristown, PA",
+  "locality": "Norristown, PA",
+  "client": {
+    "name": "Wendie Steffens",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A brick estate in Norristown on rolling grounds — a fountain court, ponds with swans, a red barn, and formal rooms full of detail.",
+  "intro": [
+    "An estate with a landscape to match: gated entry, a fountain court, ponds with fountains and swans, sports courts and a red barn, best understood from the air. Inside, painted ceilings, a mural in the dining room, two kitchens and a billiards room, all richly finished."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-09-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1118153
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "gates",
+          "alt": "The estate gates"
+        },
+        {
+          "n": 2,
+          "name": "fountain",
+          "alt": "The fountain court"
+        },
+        {
+          "n": 4,
+          "name": "aerial",
+          "alt": "The house and its lawns from the air"
+        },
+        {
+          "n": 5,
+          "name": "ponds",
+          "alt": "The ponds from above"
+        },
+        {
+          "n": 9,
+          "name": "foyer",
+          "alt": "The marble foyer"
+        },
+        {
+          "n": 11,
+          "name": "dining",
+          "alt": "The dining room and its mural"
+        },
+        {
+          "n": 15,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 18,
+          "name": "kitchen",
+          "alt": "The kitchen in blue"
+        },
+        {
+          "n": 21,
+          "name": "billiards",
+          "alt": "The billiards room"
+        },
+        {
+          "n": 26,
+          "name": "second-kitchen",
+          "alt": "The cream kitchen and red range"
+        },
+        {
+          "n": 49,
+          "name": "pond",
+          "alt": "A pond and its fountain"
+        },
+        {
+          "n": 56,
+          "name": "barn",
+          "alt": "The red barn"
+        }
+      ]
+    }
+  ]
+}

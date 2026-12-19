@@ -1,0 +1,85 @@
+{
+  "slug": "15-s-main-st-new-hope",
+  "title": "15 S Main St, New Hope",
+  "type": "Real Estate",
+  "address": "15 S Main St, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Revi Haviv",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A converted stone church in the middle of New Hope, sold as a restaurant — stained glass, a gilded stair and a dining room in the old sanctuary.",
+  "intro": [
+    "A commercial listing of an extraordinary building: a 19th-century stone church on Main Street turned into a restaurant, with the sanctuary as the main dining room, the stained glass intact, a gilded stair to the gallery and two bars. The photographs are lit to keep the colour of the glass and the gold."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-09-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1130258
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "church",
+          "alt": "The converted stone church"
+        },
+        {
+          "n": 2,
+          "name": "entrance",
+          "alt": "The entrance and its awning"
+        },
+        {
+          "n": 8,
+          "name": "bar",
+          "alt": "The bar"
+        },
+        {
+          "n": 13,
+          "name": "dining",
+          "alt": "The dining room under stained glass"
+        },
+        {
+          "n": 18,
+          "name": "mosaic",
+          "alt": "The mosaic floor"
+        },
+        {
+          "n": 23,
+          "name": "sanctuary",
+          "alt": "The main dining room in the old sanctuary"
+        },
+        {
+          "n": 29,
+          "name": "stair",
+          "alt": "The gilded stair rail"
+        },
+        {
+          "n": 33,
+          "name": "stained-glass",
+          "alt": "Stained glass along the gallery"
+        },
+        {
+          "n": 35,
+          "name": "gallery-view",
+          "alt": "The sanctuary from the gallery"
+        },
+        {
+          "n": 39,
+          "name": "back-bar",
+          "alt": "The carved back bar"
+        }
+      ]
+    }
+  ]
+}

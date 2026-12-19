@@ -1,0 +1,57 @@
+{
+  "slug": "1020-north-ln-gladwyne",
+  "b2Prefix": "Galleries/projects/1020-north-ln-gladwyne",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1157667
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "house"
+        },
+        {
+          "n": 3,
+          "name": "pond"
+        },
+        {
+          "n": 8,
+          "name": "pool-overhead"
+        },
+        {
+          "n": 10,
+          "name": "facade"
+        },
+        {
+          "n": 13,
+          "name": "sculpture"
+        },
+        {
+          "n": 14,
+          "name": "living-room"
+        },
+        {
+          "n": 17,
+          "name": "dining"
+        },
+        {
+          "n": 19,
+          "name": "terrace"
+        },
+        {
+          "n": 22,
+          "name": "lawn-sculptures"
+        },
+        {
+          "n": 23,
+          "name": "pool"
+        }
+      ]
+    }
+  ]
+}

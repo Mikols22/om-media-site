@@ -1,0 +1,85 @@
+{
+  "slug": "26-solebury-mountain-rd-new-hope",
+  "title": "26 Solebury Mountain Rd, New Hope",
+  "type": "Real Estate",
+  "address": "26 Solebury Mountain Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Dana Lansing",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A contemporary house in the woods on Solebury Mountain — a two-storey living room, a kitchen with a fireplace, and decks in the trees.",
+  "intro": [
+    "The house is set deep in woodland, and every room looks into the trees: a two-storey living room, a kitchen and dining room with a fireplace, a family room opening onto the deck."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-06-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1021890
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house in the woods"
+        },
+        {
+          "n": 4,
+          "name": "house",
+          "alt": "The house among the trees"
+        },
+        {
+          "n": 10,
+          "name": "rear",
+          "alt": "The back of the house"
+        },
+        {
+          "n": 18,
+          "name": "front-door",
+          "alt": "The red front door"
+        },
+        {
+          "n": 21,
+          "name": "living-room",
+          "alt": "The two-storey living room"
+        },
+        {
+          "n": 24,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 28,
+          "name": "dining",
+          "alt": "The dining area and fireplace"
+        },
+        {
+          "n": 35,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 40,
+          "name": "bath",
+          "alt": "The bath and its glass panel"
+        },
+        {
+          "n": 53,
+          "name": "deck",
+          "alt": "The deck in the trees"
+        }
+      ]
+    }
+  ]
+}

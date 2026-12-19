@@ -1,0 +1,65 @@
+{
+  "slug": "1534-n-trooper-rd-norristown",
+  "b2Prefix": "Galleries/projects/1534-n-trooper-rd-norristown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-09-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1118153
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "gates"
+        },
+        {
+          "n": 2,
+          "name": "fountain"
+        },
+        {
+          "n": 4,
+          "name": "aerial"
+        },
+        {
+          "n": 5,
+          "name": "ponds"
+        },
+        {
+          "n": 9,
+          "name": "foyer"
+        },
+        {
+          "n": 11,
+          "name": "dining"
+        },
+        {
+          "n": 15,
+          "name": "living-room"
+        },
+        {
+          "n": 18,
+          "name": "kitchen"
+        },
+        {
+          "n": 21,
+          "name": "billiards"
+        },
+        {
+          "n": 26,
+          "name": "second-kitchen"
+        },
+        {
+          "n": 49,
+          "name": "pond"
+        },
+        {
+          "n": 56,
+          "name": "barn"
+        }
+      ]
+    }
+  ]
+}

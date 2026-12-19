@@ -1,0 +1,86 @@
+{
+  "slug": "752-brighton-way-new-hope",
+  "title": "752 Brighton Way, New Hope",
+  "type": "Real Estate",
+  "address": "752 Brighton Way, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A colonial in New Hope with a freeform pool and waterfall, a cherry kitchen, and a lower level with a games room and home theatre.",
+  "intro": [
+    "A family house with a resort-style back yard — a freeform pool with a stone waterfall, a patio and umbrellas — and a lower level built for fun, with a billiards room and a home theatre."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-09-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1134127
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The colonial"
+        },
+        {
+          "n": 3,
+          "name": "pool",
+          "alt": "The pool and patio"
+        },
+        {
+          "n": 7,
+          "name": "waterfall",
+          "alt": "The pool and its waterfall"
+        },
+        {
+          "n": 8,
+          "name": "office",
+          "alt": "The home office"
+        },
+        {
+          "n": 12,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 19,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 24,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 29,
+          "name": "games-room",
+          "alt": "The lower-level games room"
+        },
+        {
+          "n": 31,
+          "name": "theater",
+          "alt": "The home theater"
+        },
+        {
+          "n": 49,
+          "name": "aerial",
+          "alt": "The house and pool from the air"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "26-solebury-mountain-rd-new-hope",
+  "b2Prefix": "Galleries/projects/26-solebury-mountain-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-06-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1021890
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "house"
+        },
+        {
+          "n": 10,
+          "name": "rear"
+        },
+        {
+          "n": 18,
+          "name": "front-door"
+        },
+        {
+          "n": 21,
+          "name": "living-room"
+        },
+        {
+          "n": 24,
+          "name": "kitchen"
+        },
+        {
+          "n": 28,
+          "name": "dining"
+        },
+        {
+          "n": 35,
+          "name": "family-room"
+        },
+        {
+          "n": 40,
+          "name": "bath"
+        },
+        {
+          "n": 53,
+          "name": "deck"
+        }
+      ]
+    }
+  ]
+}

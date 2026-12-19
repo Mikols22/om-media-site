@@ -1,0 +1,57 @@
+{
+  "slug": "5188-mountain-top-rd-e-new-hope",
+  "b2Prefix": "Galleries/projects/5188-mountain-top-rd-e-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-07-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1033022
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "aerial"
+        },
+        {
+          "n": 12,
+          "name": "pool"
+        },
+        {
+          "n": 10,
+          "name": "sculpture"
+        },
+        {
+          "n": 21,
+          "name": "living-room"
+        },
+        {
+          "n": 23,
+          "name": "spiral-stair"
+        },
+        {
+          "n": 29,
+          "name": "kitchen"
+        },
+        {
+          "n": 35,
+          "name": "family-room"
+        },
+        {
+          "n": 55,
+          "name": "library-bar"
+        },
+        {
+          "n": 60,
+          "name": "terrace"
+        }
+      ]
+    }
+  ]
+}

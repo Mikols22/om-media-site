@@ -1,0 +1,57 @@
+{
+  "slug": "548-560-s-bryn-mawr-ave-bryn-mawr",
+  "b2Prefix": "Galleries/projects/548-560-s-bryn-mawr-ave-bryn-mawr",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1152316
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "fountain"
+        },
+        {
+          "n": 2,
+          "name": "turret"
+        },
+        {
+          "n": 4,
+          "name": "entrance"
+        },
+        {
+          "n": 5,
+          "name": "front"
+        },
+        {
+          "n": 8,
+          "name": "shingle-house"
+        },
+        {
+          "n": 11,
+          "name": "garden-gate"
+        },
+        {
+          "n": 13,
+          "name": "cottage"
+        },
+        {
+          "n": 24,
+          "name": "aerial"
+        },
+        {
+          "n": 30,
+          "name": "rooftops"
+        },
+        {
+          "n": 34,
+          "name": "cottage-detail"
+        }
+      ]
+    }
+  ]
+}

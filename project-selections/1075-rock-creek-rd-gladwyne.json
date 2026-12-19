@@ -1,0 +1,86 @@
+{
+  "slug": "1075-rock-creek-rd-gladwyne",
+  "title": "1075 Rock Creek Rd, Gladwyne",
+  "type": "Real Estate",
+  "address": "1075 Rock Creek Rd, Gladwyne, PA",
+  "locality": "Gladwyne, PA",
+  "client": {
+    "name": "Jordan Wiener",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A gated stone manor in Gladwyne — formal rooms, a big white kitchen under a crystal chandelier, and a lower level with a games room.",
+  "intro": [
+    "A newer stone house behind iron gates, photographed at dusk and by day. Inside, everything is large and bright: a two-storey foyer, a kitchen with a huge island and a chandelier of crystal rods over the breakfast table, and a lower level with shuffleboard and a bar."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-08-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1068168
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "aerial-dusk",
+          "alt": "The estate at dusk from the air"
+        },
+        {
+          "n": 2,
+          "name": "dusk",
+          "alt": "The stone house at dusk"
+        },
+        {
+          "n": 4,
+          "name": "front",
+          "alt": "The stone front behind its gates"
+        },
+        {
+          "n": 23,
+          "name": "foyer",
+          "alt": "The two-storey foyer"
+        },
+        {
+          "n": 27,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 29,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 32,
+          "name": "kitchen",
+          "alt": "The kitchen and its island"
+        },
+        {
+          "n": 35,
+          "name": "dining-crystal",
+          "alt": "The breakfast room under a crystal chandelier"
+        },
+        {
+          "n": 44,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 57,
+          "name": "games-room",
+          "alt": "The lower-level games room"
+        }
+      ]
+    }
+  ]
+}

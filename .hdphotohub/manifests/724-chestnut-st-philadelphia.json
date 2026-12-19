@@ -1,0 +1,53 @@
+{
+  "slug": "724-chestnut-st-philadelphia",
+  "b2Prefix": "Galleries/projects/724-chestnut-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-07-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1027729
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "building"
+        },
+        {
+          "n": 4,
+          "name": "hall"
+        },
+        {
+          "n": 10,
+          "name": "living-room"
+        },
+        {
+          "n": 12,
+          "name": "terrace"
+        },
+        {
+          "n": 17,
+          "name": "kitchen"
+        },
+        {
+          "n": 26,
+          "name": "coffee"
+        },
+        {
+          "n": 34,
+          "name": "closet"
+        },
+        {
+          "n": 38,
+          "name": "bath"
+        },
+        {
+          "n": 46,
+          "name": "shower"
+        }
+      ]
+    }
+  ]
+}

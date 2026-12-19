@@ -1,0 +1,57 @@
+{
+  "slug": "5-pavilica-rd-stockton",
+  "b2Prefix": "Galleries/projects/5-pavilica-rd-stockton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1133408
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 8,
+          "name": "pool-dusk"
+        },
+        {
+          "n": 16,
+          "name": "countryside"
+        },
+        {
+          "n": 20,
+          "name": "pool-overhead"
+        },
+        {
+          "n": 36,
+          "name": "pergola"
+        },
+        {
+          "n": 37,
+          "name": "dining"
+        },
+        {
+          "n": 47,
+          "name": "kitchen"
+        },
+        {
+          "n": 49,
+          "name": "living-room"
+        },
+        {
+          "n": 53,
+          "name": "wood-stove"
+        },
+        {
+          "n": 60,
+          "name": "bedroom"
+        }
+      ]
+    }
+  ]
+}

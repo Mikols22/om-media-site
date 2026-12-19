@@ -1,0 +1,57 @@
+{
+  "slug": "254-cafferty-rd-pipersville",
+  "b2Prefix": "Galleries/projects/254-cafferty-rd-pipersville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-08-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1047378
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "aerial"
+        },
+        {
+          "n": 3,
+          "name": "river"
+        },
+        {
+          "n": 8,
+          "name": "pool"
+        },
+        {
+          "n": 19,
+          "name": "front"
+        },
+        {
+          "n": 25,
+          "name": "hall"
+        },
+        {
+          "n": 34,
+          "name": "great-room"
+        },
+        {
+          "n": 37,
+          "name": "billiards"
+        },
+        {
+          "n": 40,
+          "name": "bar"
+        },
+        {
+          "n": 49,
+          "name": "dining"
+        },
+        {
+          "n": 54,
+          "name": "terrace"
+        }
+      ]
+    }
+  ]
+}

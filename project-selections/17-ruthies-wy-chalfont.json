@@ -1,0 +1,86 @@
+{
+  "slug": "17-ruthies-wy-chalfont",
+  "title": "17 Ruthies Wy, Chalfont",
+  "type": "Real Estate",
+  "address": "17 Ruthies Wy, Chalfont, PA",
+  "locality": "Chalfont, PA",
+  "client": {
+    "name": "Caitlin Deppeler",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A newer colonial in Chalfont with a family room fireplace, a white kitchen, a finished lower level and a deck over a fenced yard.",
+  "intro": [
+    "A newer house in a new neighbourhood, opened with sunset aerials that show the community and the hills beyond. Inside: a bright family room with a fireplace, a white kitchen, a finished lower level and a deck over a fenced yard."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1173862
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The house at sunset from the air"
+        },
+        {
+          "n": 17,
+          "name": "family-room",
+          "alt": "The family room and fireplace"
+        },
+        {
+          "n": 19,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 21,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 26,
+          "name": "lower-level",
+          "alt": "The finished lower level"
+        },
+        {
+          "n": 8,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 9,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 51,
+          "name": "deck",
+          "alt": "The deck"
+        },
+        {
+          "n": 33,
+          "name": "front",
+          "alt": "The front of the house"
+        },
+        {
+          "n": 30,
+          "name": "aerial",
+          "alt": "The neighbourhood from the air"
+        }
+      ]
+    }
+  ]
+}

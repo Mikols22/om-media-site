@@ -23,8 +23,15 @@ export const project: Project = {
   shoots: [
     {
       id: "main",
+      label: "Interiors",
       date: "2023-10-20",
       source: { system: "hdphotohub", siteId: 1178183 },
+    },
+    {
+      id: "shoot-2",
+      label: "Exteriors",
+      date: "2023-10-13",
+      source: { system: "hdphotohub", siteId: 1176770 },
     },
   ],
 
@@ -56,5 +63,8 @@ export const project: Project = {
     image("main", "08-lower-level.jpg", "The lower-level bar and library"),
     image("main", "09-garden.jpg", "The garden"),
     image("main", "10-rear.jpg", "The back of the house"),
+    image("shoot-2", "01-aerial.jpg", "The house, pool and gardens from the air in autumn"),
+    image("shoot-2", "02-pool.jpg", "The pool and its terrace"),
+    image("shoot-2", "03-patio.jpg", "The patio and awning at the back of the house"),
   ],
 };

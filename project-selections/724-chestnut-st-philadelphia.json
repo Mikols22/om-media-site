@@ -1,0 +1,80 @@
+{
+  "slug": "724-chestnut-st-philadelphia",
+  "title": "724 Chestnut St, Philadelphia",
+  "type": "Real Estate",
+  "address": "724 Chestnut St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Allen Kravitz",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A new penthouse on Chestnut Street in Old City — a private terrace, a dark and white kitchen, a walnut dressing room and a marble bath.",
+  "intro": [
+    "A newly built penthouse photographed before move-in: glass walls onto a big private terrace, a kitchen in black and white stone with built-in appliances, a walnut dressing room and a stone primary bath with a freestanding tub."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-07-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1027729
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "building",
+          "alt": "The building on Chestnut Street"
+        },
+        {
+          "n": 4,
+          "name": "hall",
+          "alt": "The entrance hall"
+        },
+        {
+          "n": 10,
+          "name": "living-room",
+          "alt": "The living room and its glass wall"
+        },
+        {
+          "n": 12,
+          "name": "terrace",
+          "alt": "The private terrace"
+        },
+        {
+          "n": 17,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 26,
+          "name": "coffee",
+          "alt": "The built-in coffee machine"
+        },
+        {
+          "n": 34,
+          "name": "closet",
+          "alt": "The walk-in closet"
+        },
+        {
+          "n": 38,
+          "name": "bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 46,
+          "name": "shower",
+          "alt": "The guest shower in dark tile"
+        }
+      ]
+    }
+  ]
+}

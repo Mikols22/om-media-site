@@ -1,0 +1,57 @@
+{
+  "slug": "1-jersey-belle-dr-cinnaminson",
+  "b2Prefix": "Galleries/projects/1-jersey-belle-dr-cinnaminson",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1152343
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "front"
+        },
+        {
+          "n": 7,
+          "name": "pool"
+        },
+        {
+          "n": 9,
+          "name": "pool-overhead"
+        },
+        {
+          "n": 10,
+          "name": "pergola"
+        },
+        {
+          "n": 12,
+          "name": "outdoor-room"
+        },
+        {
+          "n": 16,
+          "name": "outdoor-kitchen"
+        },
+        {
+          "n": 18,
+          "name": "bath"
+        },
+        {
+          "n": 20,
+          "name": "bar"
+        },
+        {
+          "n": 23,
+          "name": "terrace"
+        },
+        {
+          "n": 29,
+          "name": "aerial"
+        }
+      ]
+    }
+  ]
+}

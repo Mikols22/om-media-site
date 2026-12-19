@@ -1,0 +1,86 @@
+{
+  "slug": "5188-mountain-top-rd-e-new-hope",
+  "title": "5188 Mountain Top Rd E, New Hope",
+  "type": "Real Estate",
+  "address": "5188 Mountain Top Rd E, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Lisa Frushone",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A contemporary house in a woodland garden in New Hope — a spiral stair, a glass-walled family room, a library bar and a pool among the trees.",
+  "intro": [
+    "A house and garden designed together: the pool, terraces, sculptures and planting wrap around the house, and the rooms open onto them through walls of glass. The spiral stair and the library bar are the interior moments worth a frame."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-07-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1033022
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The contemporary house in its garden"
+        },
+        {
+          "n": 4,
+          "name": "aerial",
+          "alt": "The house and pool from the air"
+        },
+        {
+          "n": 12,
+          "name": "pool",
+          "alt": "The pool among the gardens"
+        },
+        {
+          "n": 10,
+          "name": "sculpture",
+          "alt": "Sculptures in the garden"
+        },
+        {
+          "n": 21,
+          "name": "living-room",
+          "alt": "The living room and spiral stair"
+        },
+        {
+          "n": 23,
+          "name": "spiral-stair",
+          "alt": "The spiral stair"
+        },
+        {
+          "n": 29,
+          "name": "kitchen",
+          "alt": "The kitchen under a skylight"
+        },
+        {
+          "n": 35,
+          "name": "family-room",
+          "alt": "The family room and its glass wall"
+        },
+        {
+          "n": 55,
+          "name": "library-bar",
+          "alt": "The library and bar"
+        },
+        {
+          "n": 60,
+          "name": "terrace",
+          "alt": "The pool terrace"
+        }
+      ]
+    }
+  ]
+}

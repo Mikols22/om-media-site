@@ -1,0 +1,85 @@
+{
+  "slug": "1020-north-ln-gladwyne",
+  "title": "1020 North Ln, Gladwyne",
+  "type": "Real Estate",
+  "address": "1020 North Ln, Gladwyne, PA",
+  "locality": "Gladwyne, PA",
+  "client": {
+    "name": "Bob Kravitz",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A mid-century modernist house in Gladwyne with a long glass facade, a pond of glass sculptures, a pool, and art across the lawns.",
+  "intro": [
+    "A collector's house: a long, low modernist building in glass and stone, with a pond full of blown-glass sculptures at the entrance and large pieces placed around the lawns. The interiors are full of colour and art, and the pool sits at the end of the garden."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-10-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1157667
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "house",
+          "alt": "The modernist house over its lawn"
+        },
+        {
+          "n": 3,
+          "name": "pond",
+          "alt": "The pond and its glass sculptures"
+        },
+        {
+          "n": 8,
+          "name": "pool-overhead",
+          "alt": "The pool from directly above"
+        },
+        {
+          "n": 10,
+          "name": "facade",
+          "alt": "The long glass facade"
+        },
+        {
+          "n": 13,
+          "name": "sculpture",
+          "alt": "A sculpture on the lawn"
+        },
+        {
+          "n": 14,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 17,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 19,
+          "name": "terrace",
+          "alt": "The terrace"
+        },
+        {
+          "n": 22,
+          "name": "lawn-sculptures",
+          "alt": "Sculptures on the lawn"
+        },
+        {
+          "n": 23,
+          "name": "pool",
+          "alt": "The pool"
+        }
+      ]
+    }
+  ]
+}
