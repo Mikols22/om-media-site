@@ -1,0 +1,86 @@
+{
+  "slug": "277-jane-chapman-dr-e-newtown",
+  "title": "277 Jane Chapman Dr E, Newtown",
+  "type": "Real Estate",
+  "address": "277 Jane Chapman Dr E, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Gina Spaziano",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone-front colonial in Newtown with a double staircase, a two-storey family room with a stone fireplace and open fields behind.",
+  "intro": [
+    "A big new-construction colonial on an open lot: twin curving stairs in the foyer, a two-storey family room with a stone fireplace, a cherry kitchen and breakfast room, and a panelled study."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-01-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 194162
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The stone-front colonial"
+        },
+        {
+          "n": 5,
+          "name": "aerial",
+          "alt": "The house and its lot from the air"
+        },
+        {
+          "n": 44,
+          "name": "foyer",
+          "alt": "The double stair"
+        },
+        {
+          "n": 35,
+          "name": "family-room",
+          "alt": "The two-storey family room"
+        },
+        {
+          "n": 30,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 32,
+          "name": "breakfast",
+          "alt": "The breakfast room"
+        },
+        {
+          "n": 33,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 41,
+          "name": "study",
+          "alt": "The study"
+        },
+        {
+          "n": 26,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 16,
+          "name": "rear",
+          "alt": "The back of the house"
+        }
+      ]
+    }
+  ]
+}

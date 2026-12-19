@@ -1,0 +1,85 @@
+{
+  "slug": "20-lake-shore-dr-glassboro",
+  "title": "20 Lake Shore Dr, Glassboro",
+  "type": "Real Estate",
+  "address": "20 Lake Shore Dr, Glassboro, NJ",
+  "locality": "Glassboro, NJ",
+  "client": {
+    "name": "Joe Eubanks",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A lakefront colonial in Glassboro with a two-storey foyer, a pool, and a stone patio with an outdoor fireplace pavilion over the water.",
+  "intro": [
+    "A big family house backing onto a lake: a two-storey foyer and family room, a maple kitchen, a primary suite with a soaking tub, and out back a pool, stone terraces and a pavilion with an outdoor fireplace."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-03-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 222507
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house on its corner lot"
+        },
+        {
+          "n": 4,
+          "name": "foyer",
+          "alt": "The two-storey foyer"
+        },
+        {
+          "n": 6,
+          "name": "family-room",
+          "alt": "The family room and fireplace"
+        },
+        {
+          "n": 11,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 17,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 19,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 35,
+          "name": "pavilion",
+          "alt": "The outdoor fireplace pavilion"
+        },
+        {
+          "n": 34,
+          "name": "patio",
+          "alt": "The patio and fire pit"
+        },
+        {
+          "n": 38,
+          "name": "lake",
+          "alt": "The lake behind the house"
+        },
+        {
+          "n": 39,
+          "name": "rear",
+          "alt": "The house and pool from the garden"
+        }
+      ]
+    }
+  ]
+}

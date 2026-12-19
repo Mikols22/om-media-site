@@ -1,0 +1,86 @@
+{
+  "slug": "1726-river-rd-new-hope",
+  "title": "1726 River Rd, New Hope",
+  "type": "Real Estate",
+  "address": "1726 River Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone manor above the Delaware near New Hope — gated, with a mahogany library, a two-storey great room, river terraces and a home theatre, shot in winter.",
+  "intro": [
+    "A gated stone house on the bluffs over the river, photographed at a snowy dusk and from the drone. Inside, an arched oak door, a mahogany-panelled library, a soaring great room with a curved iron stair, a breakfast room in a glass bay and a blue-walled theatre."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-02-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 207803
+      },
+      "images": [
+        {
+          "n": 3,
+          "name": "dusk",
+          "alt": "The stone manor at dusk"
+        },
+        {
+          "n": 2,
+          "name": "gate",
+          "alt": "The gates"
+        },
+        {
+          "n": 19,
+          "name": "river",
+          "alt": "The Delaware from above"
+        },
+        {
+          "n": 9,
+          "name": "aerial",
+          "alt": "The house above the river in snow"
+        },
+        {
+          "n": 28,
+          "name": "door",
+          "alt": "The front door"
+        },
+        {
+          "n": 36,
+          "name": "library",
+          "alt": "The panelled library"
+        },
+        {
+          "n": 41,
+          "name": "great-room",
+          "alt": "The great room and its stair"
+        },
+        {
+          "n": 43,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 56,
+          "name": "breakfast",
+          "alt": "The breakfast room"
+        },
+        {
+          "n": 59,
+          "name": "theater",
+          "alt": "The home theatre"
+        }
+      ]
+    }
+  ]
+}

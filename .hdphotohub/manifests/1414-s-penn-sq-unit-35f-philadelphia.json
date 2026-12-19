@@ -1,0 +1,49 @@
+{
+  "slug": "1414-s-penn-sq-unit-35f-philadelphia",
+  "b2Prefix": "Galleries/projects/1414-s-penn-sq-unit-35f-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-01-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 192134
+      },
+      "select": [
+        {
+          "n": 5,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 21,
+          "name": "living-room"
+        },
+        {
+          "n": 16,
+          "name": "kitchen"
+        },
+        {
+          "n": 18,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 19,
+          "name": "dining"
+        },
+        {
+          "n": 22,
+          "name": "tower"
+        },
+        {
+          "n": 10,
+          "name": "primary-bath"
+        },
+        {
+          "n": 8,
+          "name": "city-hall"
+        }
+      ]
+    }
+  ]
+}

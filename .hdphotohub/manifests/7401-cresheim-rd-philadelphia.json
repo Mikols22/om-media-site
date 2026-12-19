@@ -1,0 +1,57 @@
+{
+  "slug": "7401-cresheim-rd-philadelphia",
+  "b2Prefix": "Galleries/projects/7401-cresheim-rd-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-03-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 213094
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 4,
+          "name": "courtyard"
+        },
+        {
+          "n": 17,
+          "name": "aerial"
+        },
+        {
+          "n": 14,
+          "name": "view"
+        },
+        {
+          "n": 20,
+          "name": "dining"
+        },
+        {
+          "n": 22,
+          "name": "sunroom"
+        },
+        {
+          "n": 24,
+          "name": "living-room"
+        },
+        {
+          "n": 28,
+          "name": "kitchen"
+        },
+        {
+          "n": 41,
+          "name": "family-room"
+        },
+        {
+          "n": 52,
+          "name": "primary-bedroom"
+        }
+      ]
+    }
+  ]
+}

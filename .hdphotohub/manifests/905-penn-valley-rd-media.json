@@ -1,0 +1,57 @@
+{
+  "slug": "905-penn-valley-rd-media",
+  "b2Prefix": "Galleries/projects/905-penn-valley-rd-media",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-02-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 208931
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "dusk"
+        },
+        {
+          "n": 10,
+          "name": "living-room"
+        },
+        {
+          "n": 13,
+          "name": "lap-pool"
+        },
+        {
+          "n": 21,
+          "name": "kitchen"
+        },
+        {
+          "n": 18,
+          "name": "breakfast"
+        },
+        {
+          "n": 24,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 25,
+          "name": "primary-bath"
+        },
+        {
+          "n": 48,
+          "name": "aerial"
+        },
+        {
+          "n": 58,
+          "name": "garden"
+        },
+        {
+          "n": 54,
+          "name": "spring"
+        }
+      ]
+    }
+  ]
+}

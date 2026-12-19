@@ -1,0 +1,57 @@
+{
+  "slug": "4300-n-sugan-rd-new-hope",
+  "b2Prefix": "Galleries/projects/4300-n-sugan-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-03-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 232159
+      },
+      "select": [
+        {
+          "n": 3,
+          "name": "front"
+        },
+        {
+          "n": 1,
+          "name": "approach"
+        },
+        {
+          "n": 4,
+          "name": "aerial"
+        },
+        {
+          "n": 11,
+          "name": "living-room"
+        },
+        {
+          "n": 15,
+          "name": "library"
+        },
+        {
+          "n": 16,
+          "name": "dining"
+        },
+        {
+          "n": 18,
+          "name": "kitchen"
+        },
+        {
+          "n": 25,
+          "name": "porch"
+        },
+        {
+          "n": 34,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 41,
+          "name": "carriage-house"
+        }
+      ]
+    }
+  ]
+}

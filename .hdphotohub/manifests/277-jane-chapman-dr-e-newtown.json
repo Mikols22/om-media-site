@@ -1,0 +1,57 @@
+{
+  "slug": "277-jane-chapman-dr-e-newtown",
+  "b2Prefix": "Galleries/projects/277-jane-chapman-dr-e-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-01-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 194162
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "aerial"
+        },
+        {
+          "n": 44,
+          "name": "foyer"
+        },
+        {
+          "n": 35,
+          "name": "family-room"
+        },
+        {
+          "n": 30,
+          "name": "dining"
+        },
+        {
+          "n": 32,
+          "name": "breakfast"
+        },
+        {
+          "n": 33,
+          "name": "kitchen"
+        },
+        {
+          "n": 41,
+          "name": "study"
+        },
+        {
+          "n": 26,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 16,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

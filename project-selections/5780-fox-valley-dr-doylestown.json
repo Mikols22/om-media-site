@@ -1,0 +1,86 @@
+{
+  "slug": "5780-fox-valley-dr-doylestown",
+  "title": "5780 Fox Valley Dr, Doylestown",
+  "type": "Real Estate",
+  "address": "5780 Fox Valley Dr, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Gina Spaziano",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A large brick-and-stone colonial in Doylestown with a fountain court, a two-storey great room, a curving iron stair and a lower level with theatre and bar.",
+  "intro": [
+    "A grand family house approached around a fountain: a sweeping iron-railed stair, a two-storey great room with a stone fireplace, a cherry kitchen with a big island, and a finished lower level with a home theatre, gym and bar."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-03-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 221818
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house and its fountain court"
+        },
+        {
+          "n": 11,
+          "name": "aerial",
+          "alt": "The house and grounds from the air"
+        },
+        {
+          "n": 14,
+          "name": "foyer",
+          "alt": "The curving stair"
+        },
+        {
+          "n": 20,
+          "name": "study",
+          "alt": "The study"
+        },
+        {
+          "n": 24,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 27,
+          "name": "great-room",
+          "alt": "The two-storey great room"
+        },
+        {
+          "n": 33,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 49,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 55,
+          "name": "theater",
+          "alt": "The home theatre"
+        },
+        {
+          "n": 59,
+          "name": "bar",
+          "alt": "The lower-level bar"
+        }
+      ]
+    }
+  ]
+}

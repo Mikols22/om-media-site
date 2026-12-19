@@ -1,0 +1,45 @@
+{
+  "slug": "3669-jacob-stout-unit-17-doylestown",
+  "b2Prefix": "Galleries/projects/3669-jacob-stout-unit-17-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-03-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 223680
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "street"
+        },
+        {
+          "n": 6,
+          "name": "living-room"
+        },
+        {
+          "n": 7,
+          "name": "fireplace"
+        },
+        {
+          "n": 10,
+          "name": "kitchen"
+        },
+        {
+          "n": 15,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 24,
+          "name": "lower-level"
+        },
+        {
+          "n": 29,
+          "name": "patio"
+        }
+      ]
+    }
+  ]
+}

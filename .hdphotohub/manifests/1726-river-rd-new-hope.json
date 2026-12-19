@@ -1,0 +1,57 @@
+{
+  "slug": "1726-river-rd-new-hope",
+  "b2Prefix": "Galleries/projects/1726-river-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-02-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 207803
+      },
+      "select": [
+        {
+          "n": 3,
+          "name": "dusk"
+        },
+        {
+          "n": 2,
+          "name": "gate"
+        },
+        {
+          "n": 19,
+          "name": "river"
+        },
+        {
+          "n": 9,
+          "name": "aerial"
+        },
+        {
+          "n": 28,
+          "name": "door"
+        },
+        {
+          "n": 36,
+          "name": "library"
+        },
+        {
+          "n": 41,
+          "name": "great-room"
+        },
+        {
+          "n": 43,
+          "name": "living-room"
+        },
+        {
+          "n": 56,
+          "name": "breakfast"
+        },
+        {
+          "n": 59,
+          "name": "theater"
+        }
+      ]
+    }
+  ]
+}

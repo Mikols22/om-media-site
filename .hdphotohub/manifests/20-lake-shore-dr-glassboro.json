@@ -1,0 +1,57 @@
+{
+  "slug": "20-lake-shore-dr-glassboro",
+  "b2Prefix": "Galleries/projects/20-lake-shore-dr-glassboro",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-03-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 222507
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "foyer"
+        },
+        {
+          "n": 6,
+          "name": "family-room"
+        },
+        {
+          "n": 11,
+          "name": "kitchen"
+        },
+        {
+          "n": 17,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 19,
+          "name": "primary-bath"
+        },
+        {
+          "n": 35,
+          "name": "pavilion"
+        },
+        {
+          "n": 34,
+          "name": "patio"
+        },
+        {
+          "n": 38,
+          "name": "lake"
+        },
+        {
+          "n": 39,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

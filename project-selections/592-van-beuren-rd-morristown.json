@@ -1,0 +1,86 @@
+{
+  "slug": "592-van-beuren-rd-morristown",
+  "title": "592 Van Beuren Rd, Morristown",
+  "type": "Real Estate",
+  "address": "592 Van Beuren Rd, Morristown, NJ",
+  "locality": "Morristown, NJ",
+  "client": {
+    "name": "Jon Buryk",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A shingle-style house in Morristown on rolling grounds — oak-panelled rooms, a library, a white kitchen, and a pool with a pergola shot at twilight.",
+  "intro": [
+    "A big shingle-style house with warm oak panelling and built-ins throughout: a library with a stair, a coffered family room, a white kitchen and breakfast room, and a primary bath with a nickel tub in a bay of windows. Outside, a pool and pergola on wide lawns."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-04-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 241991
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The house and pool at dusk"
+        },
+        {
+          "n": 3,
+          "name": "pool",
+          "alt": "The pool and pergola at twilight"
+        },
+        {
+          "n": 5,
+          "name": "hall",
+          "alt": "The entrance hall"
+        },
+        {
+          "n": 8,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 12,
+          "name": "library",
+          "alt": "The library"
+        },
+        {
+          "n": 14,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 21,
+          "name": "kitchen",
+          "alt": "The kitchen and breakfast room"
+        },
+        {
+          "n": 38,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 42,
+          "name": "primary-bath",
+          "alt": "The primary bath and its tub"
+        },
+        {
+          "n": 58,
+          "name": "aerial",
+          "alt": "The estate from the air"
+        }
+      ]
+    }
+  ]
+}

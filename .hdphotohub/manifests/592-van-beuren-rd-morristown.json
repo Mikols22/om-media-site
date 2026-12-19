@@ -1,0 +1,57 @@
+{
+  "slug": "592-van-beuren-rd-morristown",
+  "b2Prefix": "Galleries/projects/592-van-beuren-rd-morristown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-04-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 241991
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 3,
+          "name": "pool"
+        },
+        {
+          "n": 5,
+          "name": "hall"
+        },
+        {
+          "n": 8,
+          "name": "living-room"
+        },
+        {
+          "n": 12,
+          "name": "library"
+        },
+        {
+          "n": 14,
+          "name": "family-room"
+        },
+        {
+          "n": 21,
+          "name": "kitchen"
+        },
+        {
+          "n": 38,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 42,
+          "name": "primary-bath"
+        },
+        {
+          "n": 58,
+          "name": "aerial"
+        }
+      ]
+    }
+  ]
+}

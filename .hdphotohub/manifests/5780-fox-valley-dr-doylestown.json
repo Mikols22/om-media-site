@@ -1,0 +1,57 @@
+{
+  "slug": "5780-fox-valley-dr-doylestown",
+  "b2Prefix": "Galleries/projects/5780-fox-valley-dr-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-03-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 221818
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 11,
+          "name": "aerial"
+        },
+        {
+          "n": 14,
+          "name": "foyer"
+        },
+        {
+          "n": 20,
+          "name": "study"
+        },
+        {
+          "n": 24,
+          "name": "dining"
+        },
+        {
+          "n": 27,
+          "name": "great-room"
+        },
+        {
+          "n": 33,
+          "name": "kitchen"
+        },
+        {
+          "n": 49,
+          "name": "primary-bath"
+        },
+        {
+          "n": 55,
+          "name": "theater"
+        },
+        {
+          "n": 59,
+          "name": "bar"
+        }
+      ]
+    }
+  ]
+}

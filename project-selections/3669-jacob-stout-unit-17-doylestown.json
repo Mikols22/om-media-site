@@ -1,0 +1,70 @@
+{
+  "slug": "3669-jacob-stout-unit-17-doylestown",
+  "title": "3669 Jacob Stout, Unit 17, Doylestown",
+  "type": "Real Estate",
+  "address": "3669 Jacob Stout, Unit 17, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Robyn O'Hara",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A townhouse in Doylestown with an open kitchen, a living room with a fireplace, a lower-level bar and a private patio.",
+  "intro": [
+    "A well-kept townhouse in a newer community: a living room with a gas fireplace, a dark-wood kitchen with a granite island, and a finished lower level with its own bar."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-03-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 223680
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "street",
+          "alt": "The townhouses on the street"
+        },
+        {
+          "n": 6,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 7,
+          "name": "fireplace",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 10,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 15,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 24,
+          "name": "lower-level",
+          "alt": "The lower-level bar"
+        },
+        {
+          "n": 29,
+          "name": "patio",
+          "alt": "The patio"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "1414-s-penn-sq-unit-35f-philadelphia",
+  "title": "1414 S. Penn Sq., Unit 35F, Philadelphia",
+  "type": "Real Estate",
+  "address": "1414 S. Penn Sq., Unit 35F, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Curt Bosson",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A high-floor condominium at Penn Square — a mahogany kitchen, walls of glass and City Hall's tower right outside the window.",
+  "intro": [
+    "An apartment thirty-odd floors up across from City Hall: an open kitchen in dark wood and stainless steel, a living room wrapped in glass, a marble primary bath, and a view straight onto the tower."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-01-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 192134
+      },
+      "images": [
+        {
+          "n": 5,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom and view"
+        },
+        {
+          "n": 21,
+          "name": "living-room",
+          "alt": "The living room and its windows"
+        },
+        {
+          "n": 16,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 18,
+          "name": "kitchen-island",
+          "alt": "The island"
+        },
+        {
+          "n": 19,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 22,
+          "name": "tower",
+          "alt": "City Hall's tower from the window"
+        },
+        {
+          "n": 10,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 8,
+          "name": "city-hall",
+          "alt": "City Hall across the square"
+        }
+      ]
+    }
+  ]
+}

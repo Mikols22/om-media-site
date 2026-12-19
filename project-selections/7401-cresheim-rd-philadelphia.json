@@ -1,0 +1,86 @@
+{
+  "slug": "7401-cresheim-rd-philadelphia",
+  "title": "7401 Cresheim Rd, Philadelphia",
+  "type": "Real Estate",
+  "address": "7401 Cresheim Rd, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Team Whetzel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A white-stucco Tudor-revival house in Mount Airy, shot at winter dusk — a sunroom, a living room with a fireplace, a vaulted family room, and woods to the skyline.",
+  "intro": [
+    "A steep-roofed stucco house among old trees, photographed in snow at twilight and from the air with the Center City skyline in the distance. Inside, a glass-walled sunroom, a living room with a fireplace, a white kitchen and a vaulted family room with a gallery."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-03-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 213094
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The house at dusk in the snow"
+        },
+        {
+          "n": 4,
+          "name": "courtyard",
+          "alt": "The stone-stepped entrance"
+        },
+        {
+          "n": 17,
+          "name": "aerial",
+          "alt": "The house in the woods from above"
+        },
+        {
+          "n": 14,
+          "name": "view",
+          "alt": "The view to the skyline"
+        },
+        {
+          "n": 20,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 22,
+          "name": "sunroom",
+          "alt": "The sunroom"
+        },
+        {
+          "n": 24,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 28,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 41,
+          "name": "family-room",
+          "alt": "The vaulted family room"
+        },
+        {
+          "n": 52,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        }
+      ]
+    }
+  ]
+}

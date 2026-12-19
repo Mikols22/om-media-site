@@ -1,0 +1,86 @@
+{
+  "slug": "905-penn-valley-rd-media",
+  "title": "905 Penn Valley Rd, Media",
+  "type": "Real Estate",
+  "address": "905 Penn Valley Rd, Media, PA",
+  "locality": "Media, PA",
+  "client": {
+    "name": "Carol Ogelsby",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone-front colonial in Media with an indoor lap pool and formal gardens — shot twice, in winter snow and again in spring.",
+  "intro": [
+    "A house photographed across two seasons: at sunset in the snow, then again when the gardens came into flower. Inside, an indoor lap pool under arched windows, a granite kitchen and breakfast room, and a big primary suite; outside, brick-walled formal gardens."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-02-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 208931
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "dusk",
+          "alt": "The house at sunset in the snow"
+        },
+        {
+          "n": 10,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 13,
+          "name": "lap-pool",
+          "alt": "The indoor lap pool"
+        },
+        {
+          "n": 21,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 18,
+          "name": "breakfast",
+          "alt": "The breakfast area"
+        },
+        {
+          "n": 24,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 25,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 48,
+          "name": "aerial",
+          "alt": "The house in spring from the air"
+        },
+        {
+          "n": 58,
+          "name": "garden",
+          "alt": "The walled garden"
+        },
+        {
+          "n": 54,
+          "name": "spring",
+          "alt": "The house and gardens in spring"
+        }
+      ]
+    }
+  ]
+}
