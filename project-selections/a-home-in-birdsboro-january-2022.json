@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-birdsboro-january-2022",
+  "title": "A Home in Birdsboro — January 2022",
+  "type": "Commercial",
+  "locality": "Birdsboro, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Birdsboro, photographed in January 2022.",
+  "intro": [
+    "Residential photography in Birdsboro: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2022",
+      "date": "2022-01-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 458748
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Birdsboro — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "A home in Birdsboro — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "A home in Birdsboro — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "A home in Birdsboro — photo 4"
+        },
+        {
+          "n": 24,
+          "name": "photo-05",
+          "alt": "A home in Birdsboro — photo 5"
+        },
+        {
+          "n": 30,
+          "name": "photo-06",
+          "alt": "A home in Birdsboro — photo 6"
+        },
+        {
+          "n": 36,
+          "name": "photo-07",
+          "alt": "A home in Birdsboro — photo 7"
+        },
+        {
+          "n": 42,
+          "name": "photo-08",
+          "alt": "A home in Birdsboro — photo 8"
+        }
+      ]
+    }
+  ]
+}

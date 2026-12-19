@@ -1,0 +1,75 @@
+{
+  "slug": "944-nj-94-blairstown",
+  "title": "944 NJ-94, Blairstown",
+  "type": "Real Estate",
+  "address": "944 NJ-94, Blairstown, NJ",
+  "locality": "Blairstown, NJ",
+  "client": {
+    "name": "Evelyn Tilney",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "944 NJ-94 in Blairstown — listing photography for Evelyn Tilney, May 2022.",
+  "intro": [
+    "Photographed for Evelyn Tilney's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2022",
+      "date": "2022-05-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 589548
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "944 NJ-94, Blairstown — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "944 NJ-94, Blairstown — photo 2"
+        },
+        {
+          "n": 17,
+          "name": "photo-03",
+          "alt": "944 NJ-94, Blairstown — photo 3"
+        },
+        {
+          "n": 25,
+          "name": "photo-04",
+          "alt": "944 NJ-94, Blairstown — photo 4"
+        },
+        {
+          "n": 32,
+          "name": "photo-05",
+          "alt": "944 NJ-94, Blairstown — photo 5"
+        },
+        {
+          "n": 40,
+          "name": "photo-06",
+          "alt": "944 NJ-94, Blairstown — photo 6"
+        },
+        {
+          "n": 48,
+          "name": "photo-07",
+          "alt": "944 NJ-94, Blairstown — photo 7"
+        },
+        {
+          "n": 56,
+          "name": "photo-08",
+          "alt": "944 NJ-94, Blairstown — photo 8"
+        }
+      ]
+    }
+  ]
+}

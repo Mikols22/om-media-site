@@ -1,0 +1,49 @@
+{
+  "slug": "8011-stenton-avenue-wyndmoor",
+  "b2Prefix": "Galleries/projects/8011-stenton-avenue-wyndmoor",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2021",
+      "date": "2021-02-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 206135
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 20,
+          "name": "photo-02"
+        },
+        {
+          "n": 38,
+          "name": "photo-03"
+        },
+        {
+          "n": 57,
+          "name": "photo-04"
+        },
+        {
+          "n": 76,
+          "name": "photo-05"
+        },
+        {
+          "n": 95,
+          "name": "photo-06"
+        },
+        {
+          "n": 113,
+          "name": "photo-07"
+        },
+        {
+          "n": 132,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

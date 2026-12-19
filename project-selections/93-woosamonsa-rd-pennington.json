@@ -1,0 +1,75 @@
+{
+  "slug": "93-woosamonsa-rd-pennington",
+  "title": "93 Woosamonsa Rd, Pennington",
+  "type": "Real Estate",
+  "address": "93 Woosamonsa Rd, Pennington, NJ",
+  "locality": "Pennington, NJ",
+  "client": {
+    "name": "Dave Marcolla",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "93 Woosamonsa Rd in Pennington — listing photography for Dave Marcolla, June 2021.",
+  "intro": [
+    "Photographed for Dave Marcolla's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2021",
+      "date": "2021-06-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 283312
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "93 Woosamonsa Rd, Pennington — photo 1"
+        },
+        {
+          "n": 12,
+          "name": "photo-02",
+          "alt": "93 Woosamonsa Rd, Pennington — photo 2"
+        },
+        {
+          "n": 23,
+          "name": "photo-03",
+          "alt": "93 Woosamonsa Rd, Pennington — photo 3"
+        },
+        {
+          "n": 34,
+          "name": "photo-04",
+          "alt": "93 Woosamonsa Rd, Pennington — photo 4"
+        },
+        {
+          "n": 44,
+          "name": "photo-05",
+          "alt": "93 Woosamonsa Rd, Pennington — photo 5"
+        },
+        {
+          "n": 55,
+          "name": "photo-06",
+          "alt": "93 Woosamonsa Rd, Pennington — photo 6"
+        },
+        {
+          "n": 66,
+          "name": "photo-07",
+          "alt": "93 Woosamonsa Rd, Pennington — photo 7"
+        },
+        {
+          "n": 77,
+          "name": "photo-08",
+          "alt": "93 Woosamonsa Rd, Pennington — photo 8"
+        }
+      ]
+    }
+  ]
+}

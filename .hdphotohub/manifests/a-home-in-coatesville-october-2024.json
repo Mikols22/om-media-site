@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-coatesville-october-2024",
+  "b2Prefix": "Galleries/projects/a-home-in-coatesville-october-2024",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2024",
+      "date": "2024-10-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1775703
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 11,
+          "name": "photo-04"
+        },
+        {
+          "n": 15,
+          "name": "photo-05"
+        },
+        {
+          "n": 18,
+          "name": "photo-06"
+        },
+        {
+          "n": 22,
+          "name": "photo-07"
+        },
+        {
+          "n": 25,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

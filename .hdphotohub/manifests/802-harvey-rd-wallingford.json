@@ -1,0 +1,49 @@
+{
+  "slug": "802-harvey-rd-wallingford",
+  "b2Prefix": "Galleries/projects/802-harvey-rd-wallingford",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2021",
+      "date": "2021-07-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 293063
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 10,
+          "name": "photo-02"
+        },
+        {
+          "n": 18,
+          "name": "photo-03"
+        },
+        {
+          "n": 27,
+          "name": "photo-04"
+        },
+        {
+          "n": 35,
+          "name": "photo-05"
+        },
+        {
+          "n": 44,
+          "name": "photo-06"
+        },
+        {
+          "n": 52,
+          "name": "photo-07"
+        },
+        {
+          "n": 61,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

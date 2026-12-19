@@ -1,0 +1,75 @@
+{
+  "slug": "8011-stenton-avenue-wyndmoor",
+  "title": "8011 Stenton Avenue, Wyndmoor",
+  "type": "Real Estate",
+  "address": "8011 Stenton Avenue, Wyndmoor, PA",
+  "locality": "Wyndmoor, PA",
+  "client": {
+    "name": "Team Whetzel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "8011 Stenton Avenue in Wyndmoor — listing photography for Team Whetzel, February 2021.",
+  "intro": [
+    "Photographed for Team Whetzel's listing in February 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2021",
+      "date": "2021-02-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 206135
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "8011 Stenton Avenue, Wyndmoor — photo 1"
+        },
+        {
+          "n": 20,
+          "name": "photo-02",
+          "alt": "8011 Stenton Avenue, Wyndmoor — photo 2"
+        },
+        {
+          "n": 38,
+          "name": "photo-03",
+          "alt": "8011 Stenton Avenue, Wyndmoor — photo 3"
+        },
+        {
+          "n": 57,
+          "name": "photo-04",
+          "alt": "8011 Stenton Avenue, Wyndmoor — photo 4"
+        },
+        {
+          "n": 76,
+          "name": "photo-05",
+          "alt": "8011 Stenton Avenue, Wyndmoor — photo 5"
+        },
+        {
+          "n": 95,
+          "name": "photo-06",
+          "alt": "8011 Stenton Avenue, Wyndmoor — photo 6"
+        },
+        {
+          "n": 113,
+          "name": "photo-07",
+          "alt": "8011 Stenton Avenue, Wyndmoor — photo 7"
+        },
+        {
+          "n": 132,
+          "name": "photo-08",
+          "alt": "8011 Stenton Avenue, Wyndmoor — photo 8"
+        }
+      ]
+    }
+  ]
+}

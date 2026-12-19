@@ -1,0 +1,75 @@
+{
+  "slug": "911-old-gulph-rd-bryn-mawr",
+  "title": "911 Old Gulph Rd, Bryn Mawr",
+  "type": "Real Estate",
+  "address": "911 Old Gulph Rd, Bryn Mawr, PA",
+  "locality": "Bryn Mawr, PA",
+  "client": {
+    "name": "Carol Ogelsby",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "911 Old Gulph Rd in Bryn Mawr — listing photography for Carol Ogelsby, June 2021.",
+  "intro": [
+    "Photographed for Carol Ogelsby's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2021",
+      "date": "2021-06-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 279766
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "911 Old Gulph Rd, Bryn Mawr — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "911 Old Gulph Rd, Bryn Mawr — photo 2"
+        },
+        {
+          "n": 11,
+          "name": "photo-03",
+          "alt": "911 Old Gulph Rd, Bryn Mawr — photo 3"
+        },
+        {
+          "n": 16,
+          "name": "photo-04",
+          "alt": "911 Old Gulph Rd, Bryn Mawr — photo 4"
+        },
+        {
+          "n": 22,
+          "name": "photo-05",
+          "alt": "911 Old Gulph Rd, Bryn Mawr — photo 5"
+        },
+        {
+          "n": 27,
+          "name": "photo-06",
+          "alt": "911 Old Gulph Rd, Bryn Mawr — photo 6"
+        },
+        {
+          "n": 32,
+          "name": "photo-07",
+          "alt": "911 Old Gulph Rd, Bryn Mawr — photo 7"
+        },
+        {
+          "n": 37,
+          "name": "photo-08",
+          "alt": "911 Old Gulph Rd, Bryn Mawr — photo 8"
+        }
+      ]
+    }
+  ]
+}

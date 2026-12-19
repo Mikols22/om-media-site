@@ -1,0 +1,75 @@
+{
+  "slug": "775-allison-ct-moorestown",
+  "title": "775 Allison Ct, Moorestown",
+  "type": "Real Estate",
+  "address": "775 Allison Ct, Moorestown, NJ",
+  "locality": "Moorestown, NJ",
+  "client": {
+    "name": "JoEllen Musselman",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "775 Allison Ct in Moorestown — listing photography for JoEllen Musselman, September 2022.",
+  "intro": [
+    "Photographed for JoEllen Musselman's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2022",
+      "date": "2022-09-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 745844
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "775 Allison Ct, Moorestown — photo 1"
+        },
+        {
+          "n": 10,
+          "name": "photo-02",
+          "alt": "775 Allison Ct, Moorestown — photo 2"
+        },
+        {
+          "n": 19,
+          "name": "photo-03",
+          "alt": "775 Allison Ct, Moorestown — photo 3"
+        },
+        {
+          "n": 28,
+          "name": "photo-04",
+          "alt": "775 Allison Ct, Moorestown — photo 4"
+        },
+        {
+          "n": 36,
+          "name": "photo-05",
+          "alt": "775 Allison Ct, Moorestown — photo 5"
+        },
+        {
+          "n": 45,
+          "name": "photo-06",
+          "alt": "775 Allison Ct, Moorestown — photo 6"
+        },
+        {
+          "n": 54,
+          "name": "photo-07",
+          "alt": "775 Allison Ct, Moorestown — photo 7"
+        },
+        {
+          "n": 63,
+          "name": "photo-08",
+          "alt": "775 Allison Ct, Moorestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "8750-montgomery-ave-wyndmoor",
+  "b2Prefix": "Galleries/projects/8750-montgomery-ave-wyndmoor",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2021",
+      "date": "2021-12-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 434554
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 16,
+          "name": "photo-02"
+        },
+        {
+          "n": 32,
+          "name": "photo-03"
+        },
+        {
+          "n": 47,
+          "name": "photo-04"
+        },
+        {
+          "n": 62,
+          "name": "photo-05"
+        },
+        {
+          "n": 77,
+          "name": "photo-06"
+        },
+        {
+          "n": 93,
+          "name": "photo-07"
+        },
+        {
+          "n": 108,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s264427",
+      "label": "May 2021",
+      "date": "2021-05-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 264427
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 22,
+          "name": "photo-02"
+        },
+        {
+          "n": 42,
+          "name": "photo-03"
+        },
+        {
+          "n": 63,
+          "name": "photo-04"
+        },
+        {
+          "n": 84,
+          "name": "photo-05"
+        },
+        {
+          "n": 105,
+          "name": "photo-06"
+        },
+        {
+          "n": 125,
+          "name": "photo-07"
+        },
+        {
+          "n": 146,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

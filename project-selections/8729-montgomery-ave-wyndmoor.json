@@ -1,0 +1,75 @@
+{
+  "slug": "8729-montgomery-ave-wyndmoor",
+  "title": "8729 Montgomery Ave, Wyndmoor",
+  "type": "Real Estate",
+  "address": "8729 Montgomery Ave, Wyndmoor, PA",
+  "locality": "Wyndmoor, PA",
+  "client": {
+    "name": "Kim Whetzel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "8729 Montgomery Ave in Wyndmoor — listing photography for Kim Whetzel, April 2022.",
+  "intro": [
+    "Photographed for Kim Whetzel's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2022",
+      "date": "2022-04-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 532614
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "8729 Montgomery Ave, Wyndmoor — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "8729 Montgomery Ave, Wyndmoor — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "8729 Montgomery Ave, Wyndmoor — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "8729 Montgomery Ave, Wyndmoor — photo 4"
+        },
+        {
+          "n": 24,
+          "name": "photo-05",
+          "alt": "8729 Montgomery Ave, Wyndmoor — photo 5"
+        },
+        {
+          "n": 30,
+          "name": "photo-06",
+          "alt": "8729 Montgomery Ave, Wyndmoor — photo 6"
+        },
+        {
+          "n": 36,
+          "name": "photo-07",
+          "alt": "8729 Montgomery Ave, Wyndmoor — photo 7"
+        },
+        {
+          "n": 42,
+          "name": "photo-08",
+          "alt": "8729 Montgomery Ave, Wyndmoor — photo 8"
+        }
+      ]
+    }
+  ]
+}

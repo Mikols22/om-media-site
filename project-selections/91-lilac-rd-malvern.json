@@ -1,0 +1,75 @@
+{
+  "slug": "91-lilac-rd-malvern",
+  "title": "91 Lilac Rd, Malvern",
+  "type": "Real Estate",
+  "address": "91 Lilac Rd, Malvern, PA",
+  "locality": "Malvern, PA",
+  "client": {
+    "name": "Mark Hildebrand",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "91 Lilac Rd in Malvern — listing photography for Mark Hildebrand, September 2024.",
+  "intro": [
+    "Photographed for Mark Hildebrand's listing in September 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2024",
+      "date": "2024-09-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1720652
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "91 Lilac Rd, Malvern — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "91 Lilac Rd, Malvern — photo 2"
+        },
+        {
+          "n": 11,
+          "name": "photo-03",
+          "alt": "91 Lilac Rd, Malvern — photo 3"
+        },
+        {
+          "n": 16,
+          "name": "photo-04",
+          "alt": "91 Lilac Rd, Malvern — photo 4"
+        },
+        {
+          "n": 20,
+          "name": "photo-05",
+          "alt": "91 Lilac Rd, Malvern — photo 5"
+        },
+        {
+          "n": 25,
+          "name": "photo-06",
+          "alt": "91 Lilac Rd, Malvern — photo 6"
+        },
+        {
+          "n": 30,
+          "name": "photo-07",
+          "alt": "91 Lilac Rd, Malvern — photo 7"
+        },
+        {
+          "n": 35,
+          "name": "photo-08",
+          "alt": "91 Lilac Rd, Malvern — photo 8"
+        }
+      ]
+    }
+  ]
+}

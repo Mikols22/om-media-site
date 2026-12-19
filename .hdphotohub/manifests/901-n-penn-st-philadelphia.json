@@ -1,0 +1,49 @@
+{
+  "slug": "901-n-penn-st-philadelphia",
+  "b2Prefix": "Galleries/projects/901-n-penn-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2025",
+      "date": "2025-05-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2201126
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 13,
+          "name": "photo-03"
+        },
+        {
+          "n": 19,
+          "name": "photo-04"
+        },
+        {
+          "n": 25,
+          "name": "photo-05"
+        },
+        {
+          "n": 31,
+          "name": "photo-06"
+        },
+        {
+          "n": 37,
+          "name": "photo-07"
+        },
+        {
+          "n": 43,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-abington-may-2021",
+  "b2Prefix": "Galleries/projects/a-home-in-abington-may-2021",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2021",
+      "date": "2021-05-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 260786
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 12,
+          "name": "photo-04"
+        },
+        {
+          "n": 16,
+          "name": "photo-05"
+        },
+        {
+          "n": 20,
+          "name": "photo-06"
+        },
+        {
+          "n": 23,
+          "name": "photo-07"
+        },
+        {
+          "n": 27,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

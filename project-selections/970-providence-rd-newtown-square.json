@@ -1,0 +1,75 @@
+{
+  "slug": "970-providence-rd-newtown-square",
+  "title": "970 Providence Rd, Newtown Square",
+  "type": "Real Estate",
+  "address": "970 Providence Rd, Newtown Square, PA",
+  "locality": "Newtown Square, PA",
+  "client": {
+    "name": "Team Whetzel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "970 Providence Rd in Newtown Square — listing photography for Team Whetzel, March 2023.",
+  "intro": [
+    "Photographed for Team Whetzel's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2023",
+      "date": "2023-03-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 903805
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "970 Providence Rd, Newtown Square — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "970 Providence Rd, Newtown Square — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "970 Providence Rd, Newtown Square — photo 3"
+        },
+        {
+          "n": 17,
+          "name": "photo-04",
+          "alt": "970 Providence Rd, Newtown Square — photo 4"
+        },
+        {
+          "n": 23,
+          "name": "photo-05",
+          "alt": "970 Providence Rd, Newtown Square — photo 5"
+        },
+        {
+          "n": 28,
+          "name": "photo-06",
+          "alt": "970 Providence Rd, Newtown Square — photo 6"
+        },
+        {
+          "n": 34,
+          "name": "photo-07",
+          "alt": "970 Providence Rd, Newtown Square — photo 7"
+        },
+        {
+          "n": 39,
+          "name": "photo-08",
+          "alt": "970 Providence Rd, Newtown Square — photo 8"
+        }
+      ]
+    }
+  ]
+}

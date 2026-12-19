@@ -1,0 +1,92 @@
+{
+  "slug": "9012-crefeld-st-philadelphia",
+  "b2Prefix": "Galleries/projects/9012-crefeld-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2024",
+      "date": "2024-10-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1773964
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 13,
+          "name": "photo-05"
+        },
+        {
+          "n": 16,
+          "name": "photo-06"
+        },
+        {
+          "n": 19,
+          "name": "photo-07"
+        },
+        {
+          "n": 22,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s966664",
+      "label": "May 2023",
+      "date": "2023-05-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 966664
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 14,
+          "name": "photo-02"
+        },
+        {
+          "n": 28,
+          "name": "photo-03"
+        },
+        {
+          "n": 41,
+          "name": "photo-04"
+        },
+        {
+          "n": 54,
+          "name": "photo-05"
+        },
+        {
+          "n": 67,
+          "name": "photo-06"
+        },
+        {
+          "n": 81,
+          "name": "photo-07"
+        },
+        {
+          "n": 94,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

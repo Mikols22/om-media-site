@@ -1,0 +1,75 @@
+{
+  "slug": "805-evans-rd-lower-gwynedd-township",
+  "title": "805 Evans Rd, Lower Gwynedd Township",
+  "type": "Real Estate",
+  "address": "805 Evans Rd, Lower Gwynedd Township, PA",
+  "locality": "Lower Gwynedd Township, PA",
+  "client": {
+    "name": "Melissa Klick",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "805 Evans Rd in Lower Gwynedd Township — listing photography for Melissa Klick, April 2025.",
+  "intro": [
+    "Photographed for Melissa Klick's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2025",
+      "date": "2025-04-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2040276
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "805 Evans Rd, Lower Gwynedd Township — photo 1"
+        },
+        {
+          "n": 20,
+          "name": "photo-02",
+          "alt": "805 Evans Rd, Lower Gwynedd Township — photo 2"
+        },
+        {
+          "n": 39,
+          "name": "photo-03",
+          "alt": "805 Evans Rd, Lower Gwynedd Township — photo 3"
+        },
+        {
+          "n": 58,
+          "name": "photo-04",
+          "alt": "805 Evans Rd, Lower Gwynedd Township — photo 4"
+        },
+        {
+          "n": 77,
+          "name": "photo-05",
+          "alt": "805 Evans Rd, Lower Gwynedd Township — photo 5"
+        },
+        {
+          "n": 96,
+          "name": "photo-06",
+          "alt": "805 Evans Rd, Lower Gwynedd Township — photo 6"
+        },
+        {
+          "n": 115,
+          "name": "photo-07",
+          "alt": "805 Evans Rd, Lower Gwynedd Township — photo 7"
+        },
+        {
+          "n": 134,
+          "name": "photo-08",
+          "alt": "805 Evans Rd, Lower Gwynedd Township — photo 8"
+        }
+      ]
+    }
+  ]
+}

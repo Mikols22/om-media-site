@@ -1,0 +1,75 @@
+{
+  "slug": "8501-flourtown-ave-glenside",
+  "title": "8501 Flourtown Ave, Glenside",
+  "type": "Real Estate",
+  "address": "8501 Flourtown Ave, Glenside, PA",
+  "locality": "Glenside, PA",
+  "client": {
+    "name": "Team Whetzel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "8501 Flourtown Ave in Glenside — listing photography for Team Whetzel, March 2021.",
+  "intro": [
+    "Photographed for Team Whetzel's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2021",
+      "date": "2021-03-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 227035
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "8501 Flourtown Ave, Glenside — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "8501 Flourtown Ave, Glenside — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "8501 Flourtown Ave, Glenside — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "8501 Flourtown Ave, Glenside — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "8501 Flourtown Ave, Glenside — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "8501 Flourtown Ave, Glenside — photo 6"
+        },
+        {
+          "n": 17,
+          "name": "photo-07",
+          "alt": "8501 Flourtown Ave, Glenside — photo 7"
+        },
+        {
+          "n": 20,
+          "name": "photo-08",
+          "alt": "8501 Flourtown Ave, Glenside — photo 8"
+        }
+      ]
+    }
+  ]
+}

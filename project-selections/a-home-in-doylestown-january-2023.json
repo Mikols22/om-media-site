@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-doylestown-january-2023",
+  "title": "A Home in Doylestown — January 2023",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Doylestown, photographed in January 2023.",
+  "intro": [
+    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2023",
+      "date": "2023-01-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 839872
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Doylestown — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "A home in Doylestown — photo 2"
+        },
+        {
+          "n": 21,
+          "name": "photo-03",
+          "alt": "A home in Doylestown — photo 3"
+        },
+        {
+          "n": 31,
+          "name": "photo-04",
+          "alt": "A home in Doylestown — photo 4"
+        },
+        {
+          "n": 40,
+          "name": "photo-05",
+          "alt": "A home in Doylestown — photo 5"
+        },
+        {
+          "n": 50,
+          "name": "photo-06",
+          "alt": "A home in Doylestown — photo 6"
+        },
+        {
+          "n": 60,
+          "name": "photo-07",
+          "alt": "A home in Doylestown — photo 7"
+        },
+        {
+          "n": 70,
+          "name": "photo-08",
+          "alt": "A home in Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

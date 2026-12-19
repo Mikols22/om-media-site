@@ -1,0 +1,75 @@
+{
+  "slug": "917-acadia-dr-turnersville",
+  "title": "917 Acadia Dr, Turnersville",
+  "type": "Real Estate",
+  "address": "917 Acadia Dr, Turnersville, NJ",
+  "locality": "Turnersville, NJ",
+  "client": {
+    "name": "Juliana Martell",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "917 Acadia Dr in Turnersville — listing photography for Juliana Martell, October 2023.",
+  "intro": [
+    "Photographed for Juliana Martell's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2023",
+      "date": "2023-10-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1152973
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "917 Acadia Dr, Turnersville — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "917 Acadia Dr, Turnersville — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "917 Acadia Dr, Turnersville — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "917 Acadia Dr, Turnersville — photo 4"
+        },
+        {
+          "n": 13,
+          "name": "photo-05",
+          "alt": "917 Acadia Dr, Turnersville — photo 5"
+        },
+        {
+          "n": 16,
+          "name": "photo-06",
+          "alt": "917 Acadia Dr, Turnersville — photo 6"
+        },
+        {
+          "n": 19,
+          "name": "photo-07",
+          "alt": "917 Acadia Dr, Turnersville — photo 7"
+        },
+        {
+          "n": 22,
+          "name": "photo-08",
+          "alt": "917 Acadia Dr, Turnersville — photo 8"
+        }
+      ]
+    }
+  ]
+}

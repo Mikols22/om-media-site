@@ -1,0 +1,75 @@
+{
+  "slug": "8870-towanda-st-philadelphia",
+  "title": "8870 Towanda St, Philadelphia",
+  "type": "Real Estate",
+  "address": "8870 Towanda St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Team Whetzel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "8870 Towanda St in Philadelphia — listing photography for Team Whetzel, April 2023.",
+  "intro": [
+    "Photographed for Team Whetzel's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2023",
+      "date": "2023-04-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 939700
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "8870 Towanda St, Philadelphia — photo 1"
+        },
+        {
+          "n": 23,
+          "name": "photo-02",
+          "alt": "8870 Towanda St, Philadelphia — photo 2"
+        },
+        {
+          "n": 45,
+          "name": "photo-03",
+          "alt": "8870 Towanda St, Philadelphia — photo 3"
+        },
+        {
+          "n": 67,
+          "name": "photo-04",
+          "alt": "8870 Towanda St, Philadelphia — photo 4"
+        },
+        {
+          "n": 89,
+          "name": "photo-05",
+          "alt": "8870 Towanda St, Philadelphia — photo 5"
+        },
+        {
+          "n": 111,
+          "name": "photo-06",
+          "alt": "8870 Towanda St, Philadelphia — photo 6"
+        },
+        {
+          "n": 133,
+          "name": "photo-07",
+          "alt": "8870 Towanda St, Philadelphia — photo 7"
+        },
+        {
+          "n": 155,
+          "name": "photo-08",
+          "alt": "8870 Towanda St, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

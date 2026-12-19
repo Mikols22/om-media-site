@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-delran-february-2024",
+  "title": "A Home in Delran — February 2024",
+  "type": "Commercial",
+  "locality": "Delran, NJ",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Delran, photographed in February 2024.",
+  "intro": [
+    "Residential photography in Delran: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2024",
+      "date": "2024-02-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1314046
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Delran — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "A home in Delran — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "A home in Delran — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "A home in Delran — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "A home in Delran — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "A home in Delran — photo 6"
+        },
+        {
+          "n": 17,
+          "name": "photo-07",
+          "alt": "A home in Delran — photo 7"
+        },
+        {
+          "n": 20,
+          "name": "photo-08",
+          "alt": "A home in Delran — photo 8"
+        }
+      ]
+    }
+  ]
+}

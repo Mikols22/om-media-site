@@ -1,0 +1,75 @@
+{
+  "slug": "7640-tohickon-hill-rd-point-pleasant",
+  "title": "7640 Tohickon Hill Rd, Point Pleasant",
+  "type": "Real Estate",
+  "address": "7640 Tohickon Hill Rd, Point Pleasant, PA",
+  "locality": "Point Pleasant, PA",
+  "client": {
+    "name": "Dana Lansing",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "7640 Tohickon Hill Rd in Point Pleasant — listing photography for Dana Lansing, September 2021.",
+  "intro": [
+    "Photographed for Dana Lansing's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2021",
+      "date": "2021-09-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 380802
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "7640 Tohickon Hill Rd, Point Pleasant — photo 1"
+        },
+        {
+          "n": 10,
+          "name": "photo-02",
+          "alt": "7640 Tohickon Hill Rd, Point Pleasant — photo 2"
+        },
+        {
+          "n": 19,
+          "name": "photo-03",
+          "alt": "7640 Tohickon Hill Rd, Point Pleasant — photo 3"
+        },
+        {
+          "n": 28,
+          "name": "photo-04",
+          "alt": "7640 Tohickon Hill Rd, Point Pleasant — photo 4"
+        },
+        {
+          "n": 38,
+          "name": "photo-05",
+          "alt": "7640 Tohickon Hill Rd, Point Pleasant — photo 5"
+        },
+        {
+          "n": 47,
+          "name": "photo-06",
+          "alt": "7640 Tohickon Hill Rd, Point Pleasant — photo 6"
+        },
+        {
+          "n": 56,
+          "name": "photo-07",
+          "alt": "7640 Tohickon Hill Rd, Point Pleasant — photo 7"
+        },
+        {
+          "n": 65,
+          "name": "photo-08",
+          "alt": "7640 Tohickon Hill Rd, Point Pleasant — photo 8"
+        }
+      ]
+    }
+  ]
+}

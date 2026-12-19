@@ -1,0 +1,49 @@
+{
+  "slug": "7933-park-ave-elkins-park",
+  "b2Prefix": "Galleries/projects/7933-park-ave-elkins-park",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2022",
+      "date": "2022-10-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 766426
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 15,
+          "name": "photo-04"
+        },
+        {
+          "n": 20,
+          "name": "photo-05"
+        },
+        {
+          "n": 25,
+          "name": "photo-06"
+        },
+        {
+          "n": 29,
+          "name": "photo-07"
+        },
+        {
+          "n": 34,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

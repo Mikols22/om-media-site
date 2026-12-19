@@ -1,0 +1,49 @@
+{
+  "slug": "935-moore-st-philadelphia",
+  "b2Prefix": "Galleries/projects/935-moore-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2023",
+      "date": "2023-08-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1073456
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 12,
+          "name": "photo-04"
+        },
+        {
+          "n": 15,
+          "name": "photo-05"
+        },
+        {
+          "n": 19,
+          "name": "photo-06"
+        },
+        {
+          "n": 22,
+          "name": "photo-07"
+        },
+        {
+          "n": 26,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

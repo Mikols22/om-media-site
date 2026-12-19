@@ -1,0 +1,49 @@
+{
+  "slug": "76-turkey-ln-furlong",
+  "b2Prefix": "Galleries/projects/76-turkey-ln-furlong",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2025",
+      "date": "2025-07-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2347325
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 14,
+          "name": "photo-03"
+        },
+        {
+          "n": 21,
+          "name": "photo-04"
+        },
+        {
+          "n": 27,
+          "name": "photo-05"
+        },
+        {
+          "n": 34,
+          "name": "photo-06"
+        },
+        {
+          "n": 40,
+          "name": "photo-07"
+        },
+        {
+          "n": 47,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

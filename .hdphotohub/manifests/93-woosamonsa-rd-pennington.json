@@ -1,0 +1,49 @@
+{
+  "slug": "93-woosamonsa-rd-pennington",
+  "b2Prefix": "Galleries/projects/93-woosamonsa-rd-pennington",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2021",
+      "date": "2021-06-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 283312
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 12,
+          "name": "photo-02"
+        },
+        {
+          "n": 23,
+          "name": "photo-03"
+        },
+        {
+          "n": 34,
+          "name": "photo-04"
+        },
+        {
+          "n": 44,
+          "name": "photo-05"
+        },
+        {
+          "n": 55,
+          "name": "photo-06"
+        },
+        {
+          "n": 66,
+          "name": "photo-07"
+        },
+        {
+          "n": 77,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "slug": "8501-flourtown-ave-wyndmoor",
+  "b2Prefix": "Galleries/projects/8501-flourtown-ave-wyndmoor",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2024",
+      "date": "2024-10-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1773943
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 12,
+          "name": "photo-04"
+        },
+        {
+          "n": 15,
+          "name": "photo-05"
+        },
+        {
+          "n": 19,
+          "name": "photo-06"
+        },
+        {
+          "n": 22,
+          "name": "photo-07"
+        },
+        {
+          "n": 26,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s1654493",
+      "label": "August 2024",
+      "date": "2024-08-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1654493
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 19,
+          "name": "photo-02"
+        },
+        {
+          "n": 36,
+          "name": "photo-03"
+        },
+        {
+          "n": 54,
+          "name": "photo-04"
+        },
+        {
+          "n": 72,
+          "name": "photo-05"
+        },
+        {
+          "n": 90,
+          "name": "photo-06"
+        },
+        {
+          "n": 107,
+          "name": "photo-07"
+        },
+        {
+          "n": 125,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s250251",
+      "label": "April 2021",
+      "date": "2021-04-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 250251
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 12,
+          "name": "photo-02"
+        },
+        {
+          "n": 24,
+          "name": "photo-03"
+        },
+        {
+          "n": 35,
+          "name": "photo-04"
+        },
+        {
+          "n": 47,
+          "name": "photo-05"
+        },
+        {
+          "n": 58,
+          "name": "photo-06"
+        },
+        {
+          "n": 70,
+          "name": "photo-07"
+        },
+        {
+          "n": 81,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

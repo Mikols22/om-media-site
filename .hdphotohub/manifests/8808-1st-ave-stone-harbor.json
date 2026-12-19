@@ -1,0 +1,49 @@
+{
+  "slug": "8808-1st-ave-stone-harbor",
+  "b2Prefix": "Galleries/projects/8808-1st-ave-stone-harbor",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2022",
+      "date": "2022-05-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 578058
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 19,
+          "name": "photo-02"
+        },
+        {
+          "n": 37,
+          "name": "photo-03"
+        },
+        {
+          "n": 55,
+          "name": "photo-04"
+        },
+        {
+          "n": 74,
+          "name": "photo-05"
+        },
+        {
+          "n": 92,
+          "name": "photo-06"
+        },
+        {
+          "n": 110,
+          "name": "photo-07"
+        },
+        {
+          "n": 128,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

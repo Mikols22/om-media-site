@@ -1,0 +1,49 @@
+{
+  "slug": "7700-east-ln-wyndmoor",
+  "b2Prefix": "Galleries/projects/7700-east-ln-wyndmoor",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2025",
+      "date": "2025-03-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2065236
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 11,
+          "name": "photo-02"
+        },
+        {
+          "n": 20,
+          "name": "photo-03"
+        },
+        {
+          "n": 30,
+          "name": "photo-04"
+        },
+        {
+          "n": 39,
+          "name": "photo-05"
+        },
+        {
+          "n": 49,
+          "name": "photo-06"
+        },
+        {
+          "n": 58,
+          "name": "photo-07"
+        },
+        {
+          "n": 68,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

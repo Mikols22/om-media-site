@@ -1,0 +1,75 @@
+{
+  "slug": "75-s-main-street-lambertville",
+  "title": "75 S. Main Street, Lambertville",
+  "type": "Real Estate",
+  "address": "75 S. Main Street, Lambertville, NJ",
+  "locality": "Lambertville, NJ",
+  "client": {
+    "name": "Stefan Dahlmark",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "75 S. Main Street in Lambertville — listing photography for Stefan Dahlmark, June 2023.",
+  "intro": [
+    "Photographed for Stefan Dahlmark's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2023",
+      "date": "2023-06-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1002800
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "75 S. Main Street, Lambertville — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "75 S. Main Street, Lambertville — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "75 S. Main Street, Lambertville — photo 3"
+        },
+        {
+          "n": 15,
+          "name": "photo-04",
+          "alt": "75 S. Main Street, Lambertville — photo 4"
+        },
+        {
+          "n": 19,
+          "name": "photo-05",
+          "alt": "75 S. Main Street, Lambertville — photo 5"
+        },
+        {
+          "n": 24,
+          "name": "photo-06",
+          "alt": "75 S. Main Street, Lambertville — photo 6"
+        },
+        {
+          "n": 28,
+          "name": "photo-07",
+          "alt": "75 S. Main Street, Lambertville — photo 7"
+        },
+        {
+          "n": 33,
+          "name": "photo-08",
+          "alt": "75 S. Main Street, Lambertville — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-blue-bell-march-2021",
+  "b2Prefix": "Galleries/projects/a-home-in-blue-bell-march-2021",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2021",
+      "date": "2021-03-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 231941
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 13,
+          "name": "photo-03"
+        },
+        {
+          "n": 19,
+          "name": "photo-04"
+        },
+        {
+          "n": 25,
+          "name": "photo-05"
+        },
+        {
+          "n": 31,
+          "name": "photo-06"
+        },
+        {
+          "n": 37,
+          "name": "photo-07"
+        },
+        {
+          "n": 43,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

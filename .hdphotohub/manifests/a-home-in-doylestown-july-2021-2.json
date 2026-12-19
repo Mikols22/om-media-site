@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-doylestown-july-2021-2",
+  "b2Prefix": "Galleries/projects/a-home-in-doylestown-july-2021-2",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2021",
+      "date": "2021-07-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 312265
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 9,
+          "name": "photo-02"
+        },
+        {
+          "n": 18,
+          "name": "photo-03"
+        },
+        {
+          "n": 26,
+          "name": "photo-04"
+        },
+        {
+          "n": 35,
+          "name": "photo-05"
+        },
+        {
+          "n": 43,
+          "name": "photo-06"
+        },
+        {
+          "n": 52,
+          "name": "photo-07"
+        },
+        {
+          "n": 60,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

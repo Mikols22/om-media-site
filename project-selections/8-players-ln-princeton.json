@@ -1,0 +1,75 @@
+{
+  "slug": "8-players-ln-princeton",
+  "title": "8 Players Ln, Princeton",
+  "type": "Real Estate",
+  "address": "8 Players Ln, Princeton, NJ",
+  "locality": "Princeton, NJ",
+  "client": {
+    "name": "Yael Zakut",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "8 Players Ln in Princeton — listing photography for Yael Zakut, May 2023.",
+  "intro": [
+    "Photographed for Yael Zakut's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 967800
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "photo-01",
+          "alt": "8 Players Ln, Princeton — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "8 Players Ln, Princeton — photo 2"
+        },
+        {
+          "n": 21,
+          "name": "photo-03",
+          "alt": "8 Players Ln, Princeton — photo 3"
+        },
+        {
+          "n": 31,
+          "name": "photo-04",
+          "alt": "8 Players Ln, Princeton — photo 4"
+        },
+        {
+          "n": 41,
+          "name": "photo-05",
+          "alt": "8 Players Ln, Princeton — photo 5"
+        },
+        {
+          "n": 51,
+          "name": "photo-06",
+          "alt": "8 Players Ln, Princeton — photo 6"
+        },
+        {
+          "n": 61,
+          "name": "photo-07",
+          "alt": "8 Players Ln, Princeton — photo 7"
+        },
+        {
+          "n": 71,
+          "name": "photo-08",
+          "alt": "8 Players Ln, Princeton — photo 8"
+        }
+      ]
+    }
+  ]
+}

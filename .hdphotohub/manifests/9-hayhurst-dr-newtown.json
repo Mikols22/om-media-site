@@ -1,0 +1,49 @@
+{
+  "slug": "9-hayhurst-dr-newtown",
+  "b2Prefix": "Galleries/projects/9-hayhurst-dr-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2024",
+      "date": "2024-10-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1695015
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 25,
+          "name": "photo-02"
+        },
+        {
+          "n": 49,
+          "name": "photo-03"
+        },
+        {
+          "n": 73,
+          "name": "photo-04"
+        },
+        {
+          "n": 96,
+          "name": "photo-05"
+        },
+        {
+          "n": 120,
+          "name": "photo-06"
+        },
+        {
+          "n": 144,
+          "name": "photo-07"
+        },
+        {
+          "n": 168,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

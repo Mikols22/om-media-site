@@ -1,0 +1,49 @@
+{
+  "slug": "8870-towanda-st-philadelphia",
+  "b2Prefix": "Galleries/projects/8870-towanda-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2023",
+      "date": "2023-04-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 939700
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 23,
+          "name": "photo-02"
+        },
+        {
+          "n": 45,
+          "name": "photo-03"
+        },
+        {
+          "n": 67,
+          "name": "photo-04"
+        },
+        {
+          "n": 89,
+          "name": "photo-05"
+        },
+        {
+          "n": 111,
+          "name": "photo-06"
+        },
+        {
+          "n": 133,
+          "name": "photo-07"
+        },
+        {
+          "n": 155,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

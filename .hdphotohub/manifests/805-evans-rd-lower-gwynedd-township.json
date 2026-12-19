@@ -1,0 +1,49 @@
+{
+  "slug": "805-evans-rd-lower-gwynedd-township",
+  "b2Prefix": "Galleries/projects/805-evans-rd-lower-gwynedd-township",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2025",
+      "date": "2025-04-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2040276
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 20,
+          "name": "photo-02"
+        },
+        {
+          "n": 39,
+          "name": "photo-03"
+        },
+        {
+          "n": 58,
+          "name": "photo-04"
+        },
+        {
+          "n": 77,
+          "name": "photo-05"
+        },
+        {
+          "n": 96,
+          "name": "photo-06"
+        },
+        {
+          "n": 115,
+          "name": "photo-07"
+        },
+        {
+          "n": 134,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

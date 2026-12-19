@@ -1,0 +1,75 @@
+{
+  "slug": "9-whitemarsh-ave-erdenheim",
+  "title": "9 Whitemarsh Ave, Erdenheim",
+  "type": "Real Estate",
+  "address": "9 Whitemarsh Ave, Erdenheim, PA",
+  "locality": "Erdenheim, PA",
+  "client": {
+    "name": "Team Whetzel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "9 Whitemarsh Ave in Erdenheim — listing photography for Team Whetzel, April 2023.",
+  "intro": [
+    "Photographed for Team Whetzel's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2023",
+      "date": "2023-04-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 905481
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "9 Whitemarsh Ave, Erdenheim — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "9 Whitemarsh Ave, Erdenheim — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "9 Whitemarsh Ave, Erdenheim — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "9 Whitemarsh Ave, Erdenheim — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "9 Whitemarsh Ave, Erdenheim — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "9 Whitemarsh Ave, Erdenheim — photo 6"
+        },
+        {
+          "n": 17,
+          "name": "photo-07",
+          "alt": "9 Whitemarsh Ave, Erdenheim — photo 7"
+        },
+        {
+          "n": 20,
+          "name": "photo-08",
+          "alt": "9 Whitemarsh Ave, Erdenheim — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-coatesville-may-2025",
+  "title": "A Home in Coatesville — May 2025",
+  "type": "Commercial",
+  "locality": "Coatesville, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Coatesville, photographed in May 2025.",
+  "intro": [
+    "Residential photography in Coatesville: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2025",
+      "date": "2025-05-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2191655
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Coatesville — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "A home in Coatesville — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "A home in Coatesville — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "A home in Coatesville — photo 4"
+        },
+        {
+          "n": 11,
+          "name": "photo-05",
+          "alt": "A home in Coatesville — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "A home in Coatesville — photo 6"
+        },
+        {
+          "n": 16,
+          "name": "photo-07",
+          "alt": "A home in Coatesville — photo 7"
+        },
+        {
+          "n": 19,
+          "name": "photo-08",
+          "alt": "A home in Coatesville — photo 8"
+        }
+      ]
+    }
+  ]
+}

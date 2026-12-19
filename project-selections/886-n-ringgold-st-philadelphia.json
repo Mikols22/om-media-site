@@ -1,0 +1,75 @@
+{
+  "slug": "886-n-ringgold-st-philadelphia",
+  "title": "886 N Ringgold St, Philadelphia",
+  "type": "Real Estate",
+  "address": "886 N Ringgold St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Team Whetzel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "886 N Ringgold St in Philadelphia — listing photography for Team Whetzel, September 2022.",
+  "intro": [
+    "Photographed for Team Whetzel's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2022",
+      "date": "2022-09-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746853
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "886 N Ringgold St, Philadelphia — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "886 N Ringgold St, Philadelphia — photo 2"
+        },
+        {
+          "n": 15,
+          "name": "photo-03",
+          "alt": "886 N Ringgold St, Philadelphia — photo 3"
+        },
+        {
+          "n": 22,
+          "name": "photo-04",
+          "alt": "886 N Ringgold St, Philadelphia — photo 4"
+        },
+        {
+          "n": 28,
+          "name": "photo-05",
+          "alt": "886 N Ringgold St, Philadelphia — photo 5"
+        },
+        {
+          "n": 35,
+          "name": "photo-06",
+          "alt": "886 N Ringgold St, Philadelphia — photo 6"
+        },
+        {
+          "n": 42,
+          "name": "photo-07",
+          "alt": "886 N Ringgold St, Philadelphia — photo 7"
+        },
+        {
+          "n": 49,
+          "name": "photo-08",
+          "alt": "886 N Ringgold St, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

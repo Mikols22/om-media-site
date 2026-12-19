@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-carversville-july-2023",
+  "title": "A Home in Carversville — July 2023",
+  "type": "Commercial",
+  "locality": "Carversville, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Carversville, photographed in July 2023.",
+  "intro": [
+    "Residential photography in Carversville: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2023",
+      "date": "2023-07-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1041709
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Carversville — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "A home in Carversville — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "A home in Carversville — photo 3"
+        },
+        {
+          "n": 14,
+          "name": "photo-04",
+          "alt": "A home in Carversville — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "A home in Carversville — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "A home in Carversville — photo 6"
+        },
+        {
+          "n": 27,
+          "name": "photo-07",
+          "alt": "A home in Carversville — photo 7"
+        },
+        {
+          "n": 31,
+          "name": "photo-08",
+          "alt": "A home in Carversville — photo 8"
+        }
+      ]
+    }
+  ]
+}

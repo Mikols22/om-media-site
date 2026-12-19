@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-ambler-march-2021",
+  "title": "A Home in Ambler — March 2021",
+  "type": "Commercial",
+  "locality": "Ambler, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Ambler, photographed in March 2021.",
+  "intro": [
+    "Residential photography in Ambler: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2021",
+      "date": "2021-03-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 230427
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Ambler — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "A home in Ambler — photo 2"
+        },
+        {
+          "n": 16,
+          "name": "photo-03",
+          "alt": "A home in Ambler — photo 3"
+        },
+        {
+          "n": 24,
+          "name": "photo-04",
+          "alt": "A home in Ambler — photo 4"
+        },
+        {
+          "n": 31,
+          "name": "photo-05",
+          "alt": "A home in Ambler — photo 5"
+        },
+        {
+          "n": 39,
+          "name": "photo-06",
+          "alt": "A home in Ambler — photo 6"
+        },
+        {
+          "n": 46,
+          "name": "photo-07",
+          "alt": "A home in Ambler — photo 7"
+        },
+        {
+          "n": 54,
+          "name": "photo-08",
+          "alt": "A home in Ambler — photo 8"
+        }
+      ]
+    }
+  ]
+}

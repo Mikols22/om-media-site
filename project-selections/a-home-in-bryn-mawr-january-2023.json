@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-bryn-mawr-january-2023",
+  "title": "A Home in Bryn Mawr — January 2023",
+  "type": "Commercial",
+  "locality": "Bryn Mawr, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Bryn Mawr, photographed in January 2023.",
+  "intro": [
+    "Residential photography in Bryn Mawr: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2023",
+      "date": "2023-01-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 846256
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Bryn Mawr — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "A home in Bryn Mawr — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "A home in Bryn Mawr — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "A home in Bryn Mawr — photo 4"
+        },
+        {
+          "n": 11,
+          "name": "photo-05",
+          "alt": "A home in Bryn Mawr — photo 5"
+        },
+        {
+          "n": 14,
+          "name": "photo-06",
+          "alt": "A home in Bryn Mawr — photo 6"
+        },
+        {
+          "n": 16,
+          "name": "photo-07",
+          "alt": "A home in Bryn Mawr — photo 7"
+        },
+        {
+          "n": 19,
+          "name": "photo-08",
+          "alt": "A home in Bryn Mawr — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "848-s-glenwood-st-allentown",
+  "title": "848 S Glenwood St, Allentown",
+  "type": "Real Estate",
+  "address": "848 S Glenwood St, Allentown, PA",
+  "locality": "Allentown, PA",
+  "client": {
+    "name": "Bernadette Rabel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "848 S Glenwood St in Allentown — listing photography for Bernadette Rabel, April 2024.",
+  "intro": [
+    "Photographed for Bernadette Rabel's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2024",
+      "date": "2024-04-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1399826
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "848 S Glenwood St, Allentown — photo 1"
+        },
+        {
+          "n": 10,
+          "name": "photo-02",
+          "alt": "848 S Glenwood St, Allentown — photo 2"
+        },
+        {
+          "n": 19,
+          "name": "photo-03",
+          "alt": "848 S Glenwood St, Allentown — photo 3"
+        },
+        {
+          "n": 28,
+          "name": "photo-04",
+          "alt": "848 S Glenwood St, Allentown — photo 4"
+        },
+        {
+          "n": 36,
+          "name": "photo-05",
+          "alt": "848 S Glenwood St, Allentown — photo 5"
+        },
+        {
+          "n": 45,
+          "name": "photo-06",
+          "alt": "848 S Glenwood St, Allentown — photo 6"
+        },
+        {
+          "n": 54,
+          "name": "photo-07",
+          "alt": "848 S Glenwood St, Allentown — photo 7"
+        },
+        {
+          "n": 63,
+          "name": "photo-08",
+          "alt": "848 S Glenwood St, Allentown — photo 8"
+        }
+      ]
+    }
+  ]
+}

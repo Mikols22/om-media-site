@@ -1,0 +1,75 @@
+{
+  "slug": "8-cedar-hill-rd-bordentown",
+  "title": "8 Cedar Hill Rd, Bordentown",
+  "type": "Real Estate",
+  "address": "8 Cedar Hill Rd, Bordentown, NJ",
+  "locality": "Bordentown, NJ",
+  "client": {
+    "name": "Yael Zakut",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "8 Cedar Hill Rd in Bordentown — listing photography for Yael Zakut, March 2024.",
+  "intro": [
+    "Photographed for Yael Zakut's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2024",
+      "date": "2024-03-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1383183
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "8 Cedar Hill Rd, Bordentown — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "8 Cedar Hill Rd, Bordentown — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "8 Cedar Hill Rd, Bordentown — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "8 Cedar Hill Rd, Bordentown — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "8 Cedar Hill Rd, Bordentown — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "8 Cedar Hill Rd, Bordentown — photo 6"
+        },
+        {
+          "n": 26,
+          "name": "photo-07",
+          "alt": "8 Cedar Hill Rd, Bordentown — photo 7"
+        },
+        {
+          "n": 30,
+          "name": "photo-08",
+          "alt": "8 Cedar Hill Rd, Bordentown — photo 8"
+        }
+      ]
+    }
+  ]
+}

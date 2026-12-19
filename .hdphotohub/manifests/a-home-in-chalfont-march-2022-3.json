@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-chalfont-march-2022-3",
+  "b2Prefix": "Galleries/projects/a-home-in-chalfont-march-2022-3",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2022",
+      "date": "2022-03-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 509358
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 16,
+          "name": "photo-03"
+        },
+        {
+          "n": 23,
+          "name": "photo-04"
+        },
+        {
+          "n": 31,
+          "name": "photo-05"
+        },
+        {
+          "n": 38,
+          "name": "photo-06"
+        },
+        {
+          "n": 46,
+          "name": "photo-07"
+        },
+        {
+          "n": 53,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

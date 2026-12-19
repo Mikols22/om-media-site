@@ -1,0 +1,49 @@
+{
+  "slug": "805-hoopes-ln-media",
+  "b2Prefix": "Galleries/projects/805-hoopes-ln-media",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2025",
+      "date": "2025-04-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2164407
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 13,
+          "name": "photo-03"
+        },
+        {
+          "n": 19,
+          "name": "photo-04"
+        },
+        {
+          "n": 24,
+          "name": "photo-05"
+        },
+        {
+          "n": 30,
+          "name": "photo-06"
+        },
+        {
+          "n": 36,
+          "name": "photo-07"
+        },
+        {
+          "n": 42,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "9-hayhurst-dr-newtown",
+  "title": "9 Hayhurst Dr, Newtown",
+  "type": "Real Estate",
+  "address": "9 Hayhurst Dr, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Lorraine Eastman",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "9 Hayhurst Dr in Newtown — listing photography for Lorraine Eastman, October 2024.",
+  "intro": [
+    "Photographed for Lorraine Eastman's listing in October 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2024",
+      "date": "2024-10-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1695015
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "9 Hayhurst Dr, Newtown — photo 1"
+        },
+        {
+          "n": 25,
+          "name": "photo-02",
+          "alt": "9 Hayhurst Dr, Newtown — photo 2"
+        },
+        {
+          "n": 49,
+          "name": "photo-03",
+          "alt": "9 Hayhurst Dr, Newtown — photo 3"
+        },
+        {
+          "n": 73,
+          "name": "photo-04",
+          "alt": "9 Hayhurst Dr, Newtown — photo 4"
+        },
+        {
+          "n": 96,
+          "name": "photo-05",
+          "alt": "9 Hayhurst Dr, Newtown — photo 5"
+        },
+        {
+          "n": 120,
+          "name": "photo-06",
+          "alt": "9 Hayhurst Dr, Newtown — photo 6"
+        },
+        {
+          "n": 144,
+          "name": "photo-07",
+          "alt": "9 Hayhurst Dr, Newtown — photo 7"
+        },
+        {
+          "n": 168,
+          "name": "photo-08",
+          "alt": "9 Hayhurst Dr, Newtown — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-collegeville-july-2025",
+  "title": "A Home in Collegeville — July 2025",
+  "type": "Commercial",
+  "locality": "Collegeville, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Collegeville, photographed in July 2025.",
+  "intro": [
+    "Residential photography in Collegeville: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2025",
+      "date": "2025-07-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2396995
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Collegeville — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "A home in Collegeville — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "A home in Collegeville — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "A home in Collegeville — photo 4"
+        },
+        {
+          "n": 26,
+          "name": "photo-05",
+          "alt": "A home in Collegeville — photo 5"
+        },
+        {
+          "n": 32,
+          "name": "photo-06",
+          "alt": "A home in Collegeville — photo 6"
+        },
+        {
+          "n": 38,
+          "name": "photo-07",
+          "alt": "A home in Collegeville — photo 7"
+        },
+        {
+          "n": 44,
+          "name": "photo-08",
+          "alt": "A home in Collegeville — photo 8"
+        }
+      ]
+    }
+  ]
+}

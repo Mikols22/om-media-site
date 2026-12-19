@@ -1,0 +1,75 @@
+{
+  "slug": "93-swan-st-lambertville",
+  "title": "93 Swan St, Lambertville",
+  "type": "Real Estate",
+  "address": "93 Swan St, Lambertville, NJ",
+  "locality": "Lambertville, NJ",
+  "client": {
+    "name": "Stefan Dahlmark",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "93 Swan St in Lambertville — listing photography for Stefan Dahlmark, April 2022.",
+  "intro": [
+    "Photographed for Stefan Dahlmark's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2022",
+      "date": "2022-04-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 538249
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "93 Swan St, Lambertville — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "93 Swan St, Lambertville — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "93 Swan St, Lambertville — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "93 Swan St, Lambertville — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "93 Swan St, Lambertville — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "93 Swan St, Lambertville — photo 6"
+        },
+        {
+          "n": 26,
+          "name": "photo-07",
+          "alt": "93 Swan St, Lambertville — photo 7"
+        },
+        {
+          "n": 27,
+          "name": "photo-08",
+          "alt": "93 Swan St, Lambertville — photo 8"
+        }
+      ]
+    }
+  ]
+}

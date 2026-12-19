@@ -1,0 +1,126 @@
+{
+  "slug": "8750-montgomery-ave-wyndmoor",
+  "title": "8750 Montgomery Ave, Wyndmoor",
+  "type": "Real Estate",
+  "address": "8750 Montgomery Ave, Wyndmoor, PA",
+  "locality": "Wyndmoor, PA",
+  "client": {
+    "name": "Team Whetzel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "8750 Montgomery Ave in Wyndmoor — listing photography for Team Whetzel, December 2021.",
+  "intro": [
+    "Photographed for Team Whetzel's listing in December 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2021",
+      "date": "2021-12-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 434554
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "8750 Montgomery Ave, Wyndmoor — photo 1"
+        },
+        {
+          "n": 16,
+          "name": "photo-02",
+          "alt": "8750 Montgomery Ave, Wyndmoor — photo 2"
+        },
+        {
+          "n": 32,
+          "name": "photo-03",
+          "alt": "8750 Montgomery Ave, Wyndmoor — photo 3"
+        },
+        {
+          "n": 47,
+          "name": "photo-04",
+          "alt": "8750 Montgomery Ave, Wyndmoor — photo 4"
+        },
+        {
+          "n": 62,
+          "name": "photo-05",
+          "alt": "8750 Montgomery Ave, Wyndmoor — photo 5"
+        },
+        {
+          "n": 77,
+          "name": "photo-06",
+          "alt": "8750 Montgomery Ave, Wyndmoor — photo 6"
+        },
+        {
+          "n": 93,
+          "name": "photo-07",
+          "alt": "8750 Montgomery Ave, Wyndmoor — photo 7"
+        },
+        {
+          "n": 108,
+          "name": "photo-08",
+          "alt": "8750 Montgomery Ave, Wyndmoor — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s264427",
+      "label": "May 2021",
+      "date": "2021-05-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 264427
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "8750 Montgomery Ave, Wyndmoor — photo 1"
+        },
+        {
+          "n": 22,
+          "name": "photo-02",
+          "alt": "8750 Montgomery Ave, Wyndmoor — photo 2"
+        },
+        {
+          "n": 42,
+          "name": "photo-03",
+          "alt": "8750 Montgomery Ave, Wyndmoor — photo 3"
+        },
+        {
+          "n": 63,
+          "name": "photo-04",
+          "alt": "8750 Montgomery Ave, Wyndmoor — photo 4"
+        },
+        {
+          "n": 84,
+          "name": "photo-05",
+          "alt": "8750 Montgomery Ave, Wyndmoor — photo 5"
+        },
+        {
+          "n": 105,
+          "name": "photo-06",
+          "alt": "8750 Montgomery Ave, Wyndmoor — photo 6"
+        },
+        {
+          "n": 125,
+          "name": "photo-07",
+          "alt": "8750 Montgomery Ave, Wyndmoor — photo 7"
+        },
+        {
+          "n": 146,
+          "name": "photo-08",
+          "alt": "8750 Montgomery Ave, Wyndmoor — photo 8"
+        }
+      ]
+    }
+  ]
+}

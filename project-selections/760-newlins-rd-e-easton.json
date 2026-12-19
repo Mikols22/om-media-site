@@ -1,0 +1,75 @@
+{
+  "slug": "760-newlins-rd-e-easton",
+  "title": "760 Newlins Rd E, Easton",
+  "type": "Real Estate",
+  "address": "760 Newlins Rd E, Easton, PA",
+  "locality": "Easton, PA",
+  "client": {
+    "name": "Katie Werner",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "760 Newlins Rd E in Easton — listing photography for Katie Werner, March 2022.",
+  "intro": [
+    "Photographed for Katie Werner's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2022",
+      "date": "2022-03-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 496637
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "760 Newlins Rd E, Easton — photo 1"
+        },
+        {
+          "n": 13,
+          "name": "photo-02",
+          "alt": "760 Newlins Rd E, Easton — photo 2"
+        },
+        {
+          "n": 26,
+          "name": "photo-03",
+          "alt": "760 Newlins Rd E, Easton — photo 3"
+        },
+        {
+          "n": 38,
+          "name": "photo-04",
+          "alt": "760 Newlins Rd E, Easton — photo 4"
+        },
+        {
+          "n": 51,
+          "name": "photo-05",
+          "alt": "760 Newlins Rd E, Easton — photo 5"
+        },
+        {
+          "n": 63,
+          "name": "photo-06",
+          "alt": "760 Newlins Rd E, Easton — photo 6"
+        },
+        {
+          "n": 76,
+          "name": "photo-07",
+          "alt": "760 Newlins Rd E, Easton — photo 7"
+        },
+        {
+          "n": 88,
+          "name": "photo-08",
+          "alt": "760 Newlins Rd E, Easton — photo 8"
+        }
+      ]
+    }
+  ]
+}

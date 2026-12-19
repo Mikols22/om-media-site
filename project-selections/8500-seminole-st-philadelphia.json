@@ -1,0 +1,75 @@
+{
+  "slug": "8500-seminole-st-philadelphia",
+  "title": "8500 Seminole St, Philadelphia",
+  "type": "Real Estate",
+  "address": "8500 Seminole St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Nina Furia",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "8500 Seminole St in Philadelphia — listing photography for Nina Furia, July 2021.",
+  "intro": [
+    "Photographed for Nina Furia's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2021",
+      "date": "2021-07-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 310635
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "8500 Seminole St, Philadelphia — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "8500 Seminole St, Philadelphia — photo 2"
+        },
+        {
+          "n": 14,
+          "name": "photo-03",
+          "alt": "8500 Seminole St, Philadelphia — photo 3"
+        },
+        {
+          "n": 21,
+          "name": "photo-04",
+          "alt": "8500 Seminole St, Philadelphia — photo 4"
+        },
+        {
+          "n": 28,
+          "name": "photo-05",
+          "alt": "8500 Seminole St, Philadelphia — photo 5"
+        },
+        {
+          "n": 35,
+          "name": "photo-06",
+          "alt": "8500 Seminole St, Philadelphia — photo 6"
+        },
+        {
+          "n": 41,
+          "name": "photo-07",
+          "alt": "8500 Seminole St, Philadelphia — photo 7"
+        },
+        {
+          "n": 48,
+          "name": "photo-08",
+          "alt": "8500 Seminole St, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

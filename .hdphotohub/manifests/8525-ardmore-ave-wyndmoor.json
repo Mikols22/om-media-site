@@ -1,0 +1,135 @@
+{
+  "slug": "8525-ardmore-ave-wyndmoor",
+  "b2Prefix": "Galleries/projects/8525-ardmore-ave-wyndmoor",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2021",
+      "date": "2021-05-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 260991
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 13,
+          "name": "photo-03"
+        },
+        {
+          "n": 19,
+          "name": "photo-04"
+        },
+        {
+          "n": 24,
+          "name": "photo-05"
+        },
+        {
+          "n": 30,
+          "name": "photo-06"
+        },
+        {
+          "n": 36,
+          "name": "photo-07"
+        },
+        {
+          "n": 42,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s232680",
+      "label": "March 2021",
+      "date": "2021-03-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 232680
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 12,
+          "name": "photo-03"
+        },
+        {
+          "n": 17,
+          "name": "photo-04"
+        },
+        {
+          "n": 23,
+          "name": "photo-05"
+        },
+        {
+          "n": 28,
+          "name": "photo-06"
+        },
+        {
+          "n": 34,
+          "name": "photo-07"
+        },
+        {
+          "n": 39,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s206477",
+      "label": "February 2021",
+      "date": "2021-02-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 206477
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 14,
+          "name": "photo-02"
+        },
+        {
+          "n": 26,
+          "name": "photo-03"
+        },
+        {
+          "n": 39,
+          "name": "photo-04"
+        },
+        {
+          "n": 51,
+          "name": "photo-05"
+        },
+        {
+          "n": 64,
+          "name": "photo-06"
+        },
+        {
+          "n": 76,
+          "name": "photo-07"
+        },
+        {
+          "n": 89,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

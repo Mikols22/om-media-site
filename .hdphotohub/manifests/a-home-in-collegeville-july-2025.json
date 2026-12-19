@@ -1,0 +1,49 @@
+{
+  "slug": "a-home-in-collegeville-july-2025",
+  "b2Prefix": "Galleries/projects/a-home-in-collegeville-july-2025",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2025",
+      "date": "2025-07-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2396995
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 13,
+          "name": "photo-03"
+        },
+        {
+          "n": 19,
+          "name": "photo-04"
+        },
+        {
+          "n": 26,
+          "name": "photo-05"
+        },
+        {
+          "n": 32,
+          "name": "photo-06"
+        },
+        {
+          "n": 38,
+          "name": "photo-07"
+        },
+        {
+          "n": 44,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

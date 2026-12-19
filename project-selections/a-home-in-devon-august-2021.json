@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-devon-august-2021",
+  "title": "A Home in Devon — August 2021",
+  "type": "Commercial",
+  "locality": "Devon, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Devon, photographed in August 2021.",
+  "intro": [
+    "Residential photography in Devon: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2021",
+      "date": "2021-08-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 355161
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Devon — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "A home in Devon — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "A home in Devon — photo 3"
+        },
+        {
+          "n": 12,
+          "name": "photo-04",
+          "alt": "A home in Devon — photo 4"
+        },
+        {
+          "n": 16,
+          "name": "photo-05",
+          "alt": "A home in Devon — photo 5"
+        },
+        {
+          "n": 20,
+          "name": "photo-06",
+          "alt": "A home in Devon — photo 6"
+        },
+        {
+          "n": 23,
+          "name": "photo-07",
+          "alt": "A home in Devon — photo 7"
+        },
+        {
+          "n": 27,
+          "name": "photo-08",
+          "alt": "A home in Devon — photo 8"
+        }
+      ]
+    }
+  ]
+}

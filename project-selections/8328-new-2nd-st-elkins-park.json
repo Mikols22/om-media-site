@@ -1,0 +1,75 @@
+{
+  "slug": "8328-new-2nd-st-elkins-park",
+  "title": "8328 New 2nd St, Elkins Park",
+  "type": "Real Estate",
+  "address": "8328 New 2nd St, Elkins Park, PA",
+  "locality": "Elkins Park, PA",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "8328 New 2nd St in Elkins Park — listing photography for Caryn Black, November 2021.",
+  "intro": [
+    "Photographed for Caryn Black's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2021",
+      "date": "2021-11-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 418590
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "8328 New 2nd St, Elkins Park — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "8328 New 2nd St, Elkins Park — photo 2"
+        },
+        {
+          "n": 16,
+          "name": "photo-03",
+          "alt": "8328 New 2nd St, Elkins Park — photo 3"
+        },
+        {
+          "n": 24,
+          "name": "photo-04",
+          "alt": "8328 New 2nd St, Elkins Park — photo 4"
+        },
+        {
+          "n": 32,
+          "name": "photo-05",
+          "alt": "8328 New 2nd St, Elkins Park — photo 5"
+        },
+        {
+          "n": 40,
+          "name": "photo-06",
+          "alt": "8328 New 2nd St, Elkins Park — photo 6"
+        },
+        {
+          "n": 47,
+          "name": "photo-07",
+          "alt": "8328 New 2nd St, Elkins Park — photo 7"
+        },
+        {
+          "n": 55,
+          "name": "photo-08",
+          "alt": "8328 New 2nd St, Elkins Park — photo 8"
+        }
+      ]
+    }
+  ]
+}

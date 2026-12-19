@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-bucks-county-june-2023",
+  "title": "A Home in Bucks County — June 2023",
+  "type": "Commercial",
+  "locality": "Bucks County, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Bucks County, photographed in June 2023.",
+  "intro": [
+    "Residential photography in Bucks County: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2023",
+      "date": "2023-06-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 987383
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Bucks County — photo 1"
+        },
+        {
+          "n": 23,
+          "name": "photo-02",
+          "alt": "A home in Bucks County — photo 2"
+        },
+        {
+          "n": 45,
+          "name": "photo-03",
+          "alt": "A home in Bucks County — photo 3"
+        },
+        {
+          "n": 67,
+          "name": "photo-04",
+          "alt": "A home in Bucks County — photo 4"
+        },
+        {
+          "n": 90,
+          "name": "photo-05",
+          "alt": "A home in Bucks County — photo 5"
+        },
+        {
+          "n": 112,
+          "name": "photo-06",
+          "alt": "A home in Bucks County — photo 6"
+        },
+        {
+          "n": 134,
+          "name": "photo-07",
+          "alt": "A home in Bucks County — photo 7"
+        },
+        {
+          "n": 156,
+          "name": "photo-08",
+          "alt": "A home in Bucks County — photo 8"
+        }
+      ]
+    }
+  ]
+}

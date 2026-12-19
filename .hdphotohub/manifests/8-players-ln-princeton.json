@@ -1,0 +1,49 @@
+{
+  "slug": "8-players-ln-princeton",
+  "b2Prefix": "Galleries/projects/8-players-ln-princeton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 967800
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "photo-01"
+        },
+        {
+          "n": 11,
+          "name": "photo-02"
+        },
+        {
+          "n": 21,
+          "name": "photo-03"
+        },
+        {
+          "n": 31,
+          "name": "photo-04"
+        },
+        {
+          "n": 41,
+          "name": "photo-05"
+        },
+        {
+          "n": 51,
+          "name": "photo-06"
+        },
+        {
+          "n": 61,
+          "name": "photo-07"
+        },
+        {
+          "n": 71,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

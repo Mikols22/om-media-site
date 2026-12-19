@@ -1,0 +1,75 @@
+{
+  "slug": "904-fairview-ave-trevose-feasterville",
+  "title": "904 Fairview Ave, Trevose-Feasterville",
+  "type": "Real Estate",
+  "address": "904 Fairview Ave, Trevose-Feasterville, PA",
+  "locality": "Trevose-Feasterville, PA",
+  "client": {
+    "name": "Martin Millner",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "904 Fairview Ave in Trevose-Feasterville — listing photography for Martin Millner, April 2021.",
+  "intro": [
+    "Photographed for Martin Millner's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2021",
+      "date": "2021-04-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 250620
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "904 Fairview Ave, Trevose-Feasterville — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "904 Fairview Ave, Trevose-Feasterville — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "904 Fairview Ave, Trevose-Feasterville — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "904 Fairview Ave, Trevose-Feasterville — photo 4"
+        },
+        {
+          "n": 25,
+          "name": "photo-05",
+          "alt": "904 Fairview Ave, Trevose-Feasterville — photo 5"
+        },
+        {
+          "n": 31,
+          "name": "photo-06",
+          "alt": "904 Fairview Ave, Trevose-Feasterville — photo 6"
+        },
+        {
+          "n": 37,
+          "name": "photo-07",
+          "alt": "904 Fairview Ave, Trevose-Feasterville — photo 7"
+        },
+        {
+          "n": 43,
+          "name": "photo-08",
+          "alt": "904 Fairview Ave, Trevose-Feasterville — photo 8"
+        }
+      ]
+    }
+  ]
+}

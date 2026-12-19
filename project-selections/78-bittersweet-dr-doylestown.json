@@ -1,0 +1,75 @@
+{
+  "slug": "78-bittersweet-dr-doylestown",
+  "title": "78 Bittersweet Dr, Doylestown",
+  "type": "Real Estate",
+  "address": "78 Bittersweet Dr, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Sarah Peters",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "78 Bittersweet Dr in Doylestown — listing photography for Sarah Peters, May 2023.",
+  "intro": [
+    "Photographed for Sarah Peters's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 944561
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "78 Bittersweet Dr, Doylestown — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "78 Bittersweet Dr, Doylestown — photo 2"
+        },
+        {
+          "n": 20,
+          "name": "photo-03",
+          "alt": "78 Bittersweet Dr, Doylestown — photo 3"
+        },
+        {
+          "n": 30,
+          "name": "photo-04",
+          "alt": "78 Bittersweet Dr, Doylestown — photo 4"
+        },
+        {
+          "n": 40,
+          "name": "photo-05",
+          "alt": "78 Bittersweet Dr, Doylestown — photo 5"
+        },
+        {
+          "n": 50,
+          "name": "photo-06",
+          "alt": "78 Bittersweet Dr, Doylestown — photo 6"
+        },
+        {
+          "n": 59,
+          "name": "photo-07",
+          "alt": "78 Bittersweet Dr, Doylestown — photo 7"
+        },
+        {
+          "n": 69,
+          "name": "photo-08",
+          "alt": "78 Bittersweet Dr, Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

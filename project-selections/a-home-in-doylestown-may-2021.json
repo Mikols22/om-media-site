@@ -1,0 +1,70 @@
+{
+  "slug": "a-home-in-doylestown-may-2021",
+  "title": "A Home in Doylestown — May 2021",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Doylestown, photographed in May 2021.",
+  "intro": [
+    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2021",
+      "date": "2021-05-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 257533
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Doylestown — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "A home in Doylestown — photo 2"
+        },
+        {
+          "n": 14,
+          "name": "photo-03",
+          "alt": "A home in Doylestown — photo 3"
+        },
+        {
+          "n": 20,
+          "name": "photo-04",
+          "alt": "A home in Doylestown — photo 4"
+        },
+        {
+          "n": 27,
+          "name": "photo-05",
+          "alt": "A home in Doylestown — photo 5"
+        },
+        {
+          "n": 33,
+          "name": "photo-06",
+          "alt": "A home in Doylestown — photo 6"
+        },
+        {
+          "n": 40,
+          "name": "photo-07",
+          "alt": "A home in Doylestown — photo 7"
+        },
+        {
+          "n": 46,
+          "name": "photo-08",
+          "alt": "A home in Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "a-home-in-doylestown-february-2022-3",
+  "b2Prefix": "Galleries/projects/a-home-in-doylestown-february-2022-3",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2022",
+      "date": "2022-02-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 477696
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        },
+        {
+          "n": 6,
+          "name": "photo-06"
+        },
+        {
+          "n": 7,
+          "name": "photo-07"
+        }
+      ]
+    }
+  ]
+}

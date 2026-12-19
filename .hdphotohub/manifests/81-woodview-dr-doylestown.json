@@ -1,0 +1,49 @@
+{
+  "slug": "81-woodview-dr-doylestown",
+  "b2Prefix": "Galleries/projects/81-woodview-dr-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 946215
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 15,
+          "name": "photo-02"
+        },
+        {
+          "n": 30,
+          "name": "photo-03"
+        },
+        {
+          "n": 44,
+          "name": "photo-04"
+        },
+        {
+          "n": 59,
+          "name": "photo-05"
+        },
+        {
+          "n": 73,
+          "name": "photo-06"
+        },
+        {
+          "n": 88,
+          "name": "photo-07"
+        },
+        {
+          "n": 102,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

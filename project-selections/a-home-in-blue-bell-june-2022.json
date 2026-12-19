@@ -1,0 +1,65 @@
+{
+  "slug": "a-home-in-blue-bell-june-2022",
+  "title": "A Home in Blue Bell — June 2022",
+  "type": "Commercial",
+  "locality": "Blue Bell, PA",
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A home in Blue Bell, photographed in June 2022.",
+  "intro": [
+    "Residential photography in Blue Bell: the house from outside, the main rooms and the finishes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2022",
+      "date": "2022-06-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 638641
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A home in Blue Bell — photo 1"
+        },
+        {
+          "n": 10,
+          "name": "photo-02",
+          "alt": "A home in Blue Bell — photo 2"
+        },
+        {
+          "n": 18,
+          "name": "photo-03",
+          "alt": "A home in Blue Bell — photo 3"
+        },
+        {
+          "n": 27,
+          "name": "photo-04",
+          "alt": "A home in Blue Bell — photo 4"
+        },
+        {
+          "n": 35,
+          "name": "photo-05",
+          "alt": "A home in Blue Bell — photo 5"
+        },
+        {
+          "n": 44,
+          "name": "photo-06",
+          "alt": "A home in Blue Bell — photo 6"
+        },
+        {
+          "n": 52,
+          "name": "photo-07",
+          "alt": "A home in Blue Bell — photo 7"
+        }
+      ]
+    }
+  ]
+}
