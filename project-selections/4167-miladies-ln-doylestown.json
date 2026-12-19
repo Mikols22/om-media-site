@@ -1,0 +1,86 @@
+{
+  "slug": "4167-miladies-ln-doylestown",
+  "title": "4167 Miladies Ln, Doylestown",
+  "type": "Real Estate",
+  "address": "4167 Miladies Ln, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Valerie Patterson",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A colonial in Doylestown with a two-storey family room and stone fireplace, a white kitchen and a stone patio garden.",
+  "intro": [
+    "A comfortable family house: a family room that rises two storeys to a stone fireplace and arched windows, a bright white kitchen, and a stone patio with planters in the back garden."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-08-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 743605
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house from the street"
+        },
+        {
+          "n": 4,
+          "name": "patio",
+          "alt": "The patio garden"
+        },
+        {
+          "n": 22,
+          "name": "great-room",
+          "alt": "The two-storey family room"
+        },
+        {
+          "n": 25,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 30,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 31,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 8,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 18,
+          "name": "office",
+          "alt": "The office"
+        },
+        {
+          "n": 43,
+          "name": "rear",
+          "alt": "The back of the house"
+        },
+        {
+          "n": 38,
+          "name": "aerial",
+          "alt": "The street from the air"
+        }
+      ]
+    }
+  ]
+}

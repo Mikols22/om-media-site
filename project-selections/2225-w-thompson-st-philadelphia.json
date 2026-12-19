@@ -1,0 +1,85 @@
+{
+  "slug": "2225-w-thompson-st-philadelphia",
+  "title": "2225 W Thompson St, Philadelphia",
+  "type": "Real Estate",
+  "address": "2225 W Thompson St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Juliana Martell",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A renovated rowhouse in North Philadelphia — two units, each with a new kitchen, subway-tiled baths and dark wood floors.",
+  "intro": [
+    "A rowhouse brought back as two apartments: new white kitchens with sea-glass tile, dark-stained floors throughout, tiled baths and a private yard behind."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-08-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 743532
+      },
+      "images": [
+        {
+          "n": 4,
+          "name": "front",
+          "alt": "The rowhouse on Thompson Street"
+        },
+        {
+          "n": 3,
+          "name": "entrance",
+          "alt": "The front steps"
+        },
+        {
+          "n": 14,
+          "name": "living",
+          "alt": "The open main floor"
+        },
+        {
+          "n": 16,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 17,
+          "name": "sink",
+          "alt": "The sink and tile"
+        },
+        {
+          "n": 25,
+          "name": "second-kitchen",
+          "alt": "The upstairs kitchen"
+        },
+        {
+          "n": 29,
+          "name": "living-2",
+          "alt": "The upper unit's living room"
+        },
+        {
+          "n": 36,
+          "name": "bath",
+          "alt": "A bath with subway tile"
+        },
+        {
+          "n": 41,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        },
+        {
+          "n": 7,
+          "name": "yard",
+          "alt": "The yard"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "2101-chestnut-st-philadelphia",
+  "b2Prefix": "Galleries/projects/2101-chestnut-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-08-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 708265
+      },
+      "select": [
+        {
+          "n": 25,
+          "name": "building"
+        },
+        {
+          "n": 24,
+          "name": "entrance"
+        },
+        {
+          "n": 4,
+          "name": "lobby"
+        },
+        {
+          "n": 7,
+          "name": "lounge"
+        },
+        {
+          "n": 10,
+          "name": "fitness"
+        },
+        {
+          "n": 1,
+          "name": "apartment"
+        },
+        {
+          "n": 2,
+          "name": "bedroom"
+        },
+        {
+          "n": 19,
+          "name": "kitchen"
+        },
+        {
+          "n": 14,
+          "name": "view"
+        },
+        {
+          "n": 3,
+          "name": "street"
+        }
+      ]
+    }
+  ]
+}

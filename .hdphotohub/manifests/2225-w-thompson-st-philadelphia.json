@@ -1,0 +1,57 @@
+{
+  "slug": "2225-w-thompson-st-philadelphia",
+  "b2Prefix": "Galleries/projects/2225-w-thompson-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-08-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 743532
+      },
+      "select": [
+        {
+          "n": 4,
+          "name": "front"
+        },
+        {
+          "n": 3,
+          "name": "entrance"
+        },
+        {
+          "n": 14,
+          "name": "living"
+        },
+        {
+          "n": 16,
+          "name": "kitchen"
+        },
+        {
+          "n": 17,
+          "name": "sink"
+        },
+        {
+          "n": 25,
+          "name": "second-kitchen"
+        },
+        {
+          "n": 29,
+          "name": "living-2"
+        },
+        {
+          "n": 36,
+          "name": "bath"
+        },
+        {
+          "n": 41,
+          "name": "bedroom"
+        },
+        {
+          "n": 7,
+          "name": "yard"
+        }
+      ]
+    }
+  ]
+}

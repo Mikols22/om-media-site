@@ -1,0 +1,86 @@
+{
+  "slug": "1010-lorien-dr-lower-gwynedd-township",
+  "title": "1010 Lorien Dr, Lower Gwynedd Township",
+  "type": "Real Estate",
+  "address": "1010 Lorien Dr, Lower Gwynedd Township, PA",
+  "locality": "Lower Gwynedd Township, PA",
+  "client": {
+    "name": "Wendie Steffens",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A large colonial in Lower Gwynedd on landscaped grounds — a two-storey great room with a stone fireplace, a kitchen with a brick hearth, and a pool terrace.",
+  "intro": [
+    "A big family house on mature grounds, with a pool and a broad terrace out back. Inside, the two-storey great room with its arched windows and stone fireplace opens onto a kitchen built around an old brick hearth."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-08-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 743616
+      },
+      "images": [
+        {
+          "n": 6,
+          "name": "front",
+          "alt": "The house across its lawn"
+        },
+        {
+          "n": 19,
+          "name": "aerial",
+          "alt": "The house and its grounds from the air"
+        },
+        {
+          "n": 10,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 33,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 44,
+          "name": "great-room",
+          "alt": "The two-storey great room"
+        },
+        {
+          "n": 46,
+          "name": "kitchen",
+          "alt": "The kitchen and brick hearth"
+        },
+        {
+          "n": 48,
+          "name": "breakfast",
+          "alt": "The breakfast room"
+        },
+        {
+          "n": 39,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 42,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 24,
+          "name": "terrace",
+          "alt": "The terrace"
+        }
+      ]
+    }
+  ]
+}

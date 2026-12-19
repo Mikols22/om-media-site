@@ -1,0 +1,85 @@
+{
+  "slug": "809-n-taney-st-philadelphia",
+  "title": "809 N Taney St, Philadelphia",
+  "type": "Real Estate",
+  "address": "809 N Taney St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Kristen Foote",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A new townhouse in Brewerytown, Philadelphia — an open main floor with a floating stair, a marble kitchen and a roof deck with skyline views.",
+  "intro": [
+    "New construction on a tree-lined block: an open living and kitchen floor wrapped around a steel-and-oak stair, three bedrooms, a marble primary bath, and a roof deck looking back at the city skyline."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-08-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 744698
+      },
+      "images": [
+        {
+          "n": 4,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 7,
+          "name": "open-plan",
+          "alt": "The open plan and stair"
+        },
+        {
+          "n": 9,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 13,
+          "name": "kitchen-stair",
+          "alt": "The kitchen and floating stair"
+        },
+        {
+          "n": 16,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        },
+        {
+          "n": 22,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 26,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 20,
+          "name": "roof-deck",
+          "alt": "The roof deck and skyline"
+        },
+        {
+          "n": 21,
+          "name": "roof-view",
+          "alt": "The view from the roof"
+        },
+        {
+          "n": 31,
+          "name": "street",
+          "alt": "The house on its street"
+        }
+      ]
+    }
+  ]
+}

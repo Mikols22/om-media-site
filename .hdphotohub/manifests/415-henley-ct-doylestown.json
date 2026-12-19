@@ -1,0 +1,57 @@
+{
+  "slug": "415-henley-ct-doylestown",
+  "b2Prefix": "Galleries/projects/415-henley-ct-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-08-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 744658
+      },
+      "select": [
+        {
+          "n": 12,
+          "name": "fireplace"
+        },
+        {
+          "n": 16,
+          "name": "living-room"
+        },
+        {
+          "n": 14,
+          "name": "family-room"
+        },
+        {
+          "n": 11,
+          "name": "breakfast"
+        },
+        {
+          "n": 19,
+          "name": "kitchen"
+        },
+        {
+          "n": 23,
+          "name": "dining"
+        },
+        {
+          "n": 35,
+          "name": "music-room"
+        },
+        {
+          "n": 7,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 31,
+          "name": "patio"
+        },
+        {
+          "n": 29,
+          "name": "garage"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "809-n-taney-st-philadelphia",
+  "b2Prefix": "Galleries/projects/809-n-taney-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-08-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 744698
+      },
+      "select": [
+        {
+          "n": 4,
+          "name": "living-room"
+        },
+        {
+          "n": 7,
+          "name": "open-plan"
+        },
+        {
+          "n": 9,
+          "name": "kitchen"
+        },
+        {
+          "n": 13,
+          "name": "kitchen-stair"
+        },
+        {
+          "n": 16,
+          "name": "bedroom"
+        },
+        {
+          "n": 22,
+          "name": "primary-bath"
+        },
+        {
+          "n": 26,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 20,
+          "name": "roof-deck"
+        },
+        {
+          "n": 21,
+          "name": "roof-view"
+        },
+        {
+          "n": 31,
+          "name": "street"
+        }
+      ]
+    }
+  ]
+}

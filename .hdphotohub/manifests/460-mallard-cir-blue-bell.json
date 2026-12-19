@@ -1,0 +1,57 @@
+{
+  "slug": "460-mallard-cir-blue-bell",
+  "b2Prefix": "Galleries/projects/460-mallard-cir-blue-bell",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-08-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 683813
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "front"
+        },
+        {
+          "n": 1,
+          "name": "aerial"
+        },
+        {
+          "n": 3,
+          "name": "foyer"
+        },
+        {
+          "n": 4,
+          "name": "living-room"
+        },
+        {
+          "n": 7,
+          "name": "dining"
+        },
+        {
+          "n": 11,
+          "name": "great-room"
+        },
+        {
+          "n": 13,
+          "name": "library"
+        },
+        {
+          "n": 17,
+          "name": "kitchen"
+        },
+        {
+          "n": 23,
+          "name": "great-room-above"
+        },
+        {
+          "n": 21,
+          "name": "lower-level"
+        }
+      ]
+    }
+  ]
+}

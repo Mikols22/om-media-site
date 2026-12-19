@@ -1,0 +1,86 @@
+{
+  "slug": "460-mallard-cir-blue-bell",
+  "title": "460 Mallard Cir, Blue Bell",
+  "type": "Real Estate",
+  "address": "460 Mallard Cir, Blue Bell, PA",
+  "locality": "Blue Bell, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A brick colonial in Blue Bell — a great room with a stone fireplace and arched windows, a panelled library and a cherry kitchen.",
+  "intro": [
+    "A substantial brick house on a large lot: a sweeping foyer stair, a vaulted great room with a stone fireplace, a library lined in wood, a cherry kitchen and a finished lower level with a theatre and gym."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-08-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 683813
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "front",
+          "alt": "The brick house and its drive"
+        },
+        {
+          "n": 1,
+          "name": "aerial",
+          "alt": "The house in its grounds from the air"
+        },
+        {
+          "n": 3,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 4,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 7,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 11,
+          "name": "great-room",
+          "alt": "The great room and stone fireplace"
+        },
+        {
+          "n": 13,
+          "name": "library",
+          "alt": "The panelled library"
+        },
+        {
+          "n": 17,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 23,
+          "name": "great-room-above",
+          "alt": "The great room from the gallery"
+        },
+        {
+          "n": 21,
+          "name": "lower-level",
+          "alt": "The lower level"
+        }
+      ]
+    }
+  ]
+}

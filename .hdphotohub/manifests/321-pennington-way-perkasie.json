@@ -1,0 +1,57 @@
+{
+  "slug": "321-pennington-way-perkasie",
+  "b2Prefix": "Galleries/projects/321-pennington-way-perkasie",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-08-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 743531
+      },
+      "select": [
+        {
+          "n": 34,
+          "name": "front"
+        },
+        {
+          "n": 35,
+          "name": "porch"
+        },
+        {
+          "n": 1,
+          "name": "living-room"
+        },
+        {
+          "n": 4,
+          "name": "dining"
+        },
+        {
+          "n": 6,
+          "name": "kitchen"
+        },
+        {
+          "n": 11,
+          "name": "family-room"
+        },
+        {
+          "n": 26,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 40,
+          "name": "patio"
+        },
+        {
+          "n": 45,
+          "name": "aerial"
+        },
+        {
+          "n": 49,
+          "name": "backyard"
+        }
+      ]
+    }
+  ]
+}

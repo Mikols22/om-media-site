@@ -1,0 +1,85 @@
+{
+  "slug": "415-henley-ct-doylestown",
+  "title": "415 Henley Ct, Doylestown",
+  "type": "Real Estate",
+  "address": "415 Henley Ct, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Jeff Lavine",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A townhouse in Doylestown with a brick fireplace, a sunny family room, a dining room for a crowd and a private walled patio.",
+  "intro": [
+    "An end-unit townhouse full of character — a classic brick fireplace, rooms in deep red and sage, a sunny family room, and a fenced patio garden off the back."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-08-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 744658
+      },
+      "images": [
+        {
+          "n": 12,
+          "name": "fireplace",
+          "alt": "The living room fireplace"
+        },
+        {
+          "n": 16,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 14,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 11,
+          "name": "breakfast",
+          "alt": "The breakfast nook"
+        },
+        {
+          "n": 19,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 23,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 35,
+          "name": "music-room",
+          "alt": "The piano and garden doors"
+        },
+        {
+          "n": 7,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 31,
+          "name": "patio",
+          "alt": "The private patio"
+        },
+        {
+          "n": 29,
+          "name": "garage",
+          "alt": "The house and garage"
+        }
+      ]
+    }
+  ]
+}

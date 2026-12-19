@@ -1,0 +1,57 @@
+{
+  "slug": "1010-lorien-dr-lower-gwynedd-township",
+  "b2Prefix": "Galleries/projects/1010-lorien-dr-lower-gwynedd-township",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-08-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 743616
+      },
+      "select": [
+        {
+          "n": 6,
+          "name": "front"
+        },
+        {
+          "n": 19,
+          "name": "aerial"
+        },
+        {
+          "n": 10,
+          "name": "dining"
+        },
+        {
+          "n": 33,
+          "name": "family-room"
+        },
+        {
+          "n": 44,
+          "name": "great-room"
+        },
+        {
+          "n": 46,
+          "name": "kitchen"
+        },
+        {
+          "n": 48,
+          "name": "breakfast"
+        },
+        {
+          "n": 39,
+          "name": "foyer"
+        },
+        {
+          "n": 42,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 24,
+          "name": "terrace"
+        }
+      ]
+    }
+  ]
+}

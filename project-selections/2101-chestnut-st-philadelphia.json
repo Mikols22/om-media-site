@@ -1,0 +1,85 @@
+{
+  "slug": "2101-chestnut-st-philadelphia",
+  "title": "2101 Chestnut St, Philadelphia",
+  "type": "Real Estate",
+  "address": "2101 Chestnut St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Rachel Crowl-McGrath",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "An apartment building on Chestnut Street in Center City — a renovated lobby, residents' lounge, fitness centre and updated apartments.",
+  "intro": [
+    "A leasing shoot for a large Center City rental building: the street front and entrance, the refreshed lobby and residents' spaces, and the apartments themselves, with views over the rooftops toward the skyline."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-08-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 708265
+      },
+      "images": [
+        {
+          "n": 25,
+          "name": "building",
+          "alt": "The building at 21st and Chestnut"
+        },
+        {
+          "n": 24,
+          "name": "entrance",
+          "alt": "The entrance"
+        },
+        {
+          "n": 4,
+          "name": "lobby",
+          "alt": "The lobby"
+        },
+        {
+          "n": 7,
+          "name": "lounge",
+          "alt": "The residents' lounge"
+        },
+        {
+          "n": 10,
+          "name": "fitness",
+          "alt": "The fitness centre"
+        },
+        {
+          "n": 1,
+          "name": "apartment",
+          "alt": "An apartment living area"
+        },
+        {
+          "n": 2,
+          "name": "bedroom",
+          "alt": "An apartment bedroom"
+        },
+        {
+          "n": 19,
+          "name": "kitchen",
+          "alt": "An apartment kitchen"
+        },
+        {
+          "n": 14,
+          "name": "view",
+          "alt": "The view up Chestnut Street"
+        },
+        {
+          "n": 3,
+          "name": "street",
+          "alt": "The café at street level"
+        }
+      ]
+    }
+  ]
+}
