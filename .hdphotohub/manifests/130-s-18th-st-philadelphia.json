@@ -1,0 +1,57 @@
+{
+  "slug": "130-s-18th-st-philadelphia",
+  "b2Prefix": "Galleries/projects/130-s-18th-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-02-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 452682
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "view"
+        },
+        {
+          "n": 25,
+          "name": "dusk"
+        },
+        {
+          "n": 29,
+          "name": "square"
+        },
+        {
+          "n": 36,
+          "name": "living-room"
+        },
+        {
+          "n": 38,
+          "name": "living-room-view"
+        },
+        {
+          "n": 43,
+          "name": "sitting-room"
+        },
+        {
+          "n": 48,
+          "name": "dining"
+        },
+        {
+          "n": 52,
+          "name": "kitchen"
+        },
+        {
+          "n": 54,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 10,
+          "name": "square-day"
+        }
+      ]
+    }
+  ]
+}

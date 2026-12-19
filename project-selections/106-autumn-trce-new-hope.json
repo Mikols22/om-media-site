@@ -1,0 +1,85 @@
+{
+  "slug": "106-autumn-trce-new-hope",
+  "title": "106 Autumn Trce, New Hope",
+  "type": "Real Estate",
+  "address": "106 Autumn Trce, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone-fronted colonial in New Hope on a wooded lot — shot at dusk and in spring blossom, with a pool, a sunroom and a panelled study.",
+  "intro": [
+    "A large house in the woods photographed across two visits — at dusk and with the pear trees in bloom. Inside, two-storey rooms, a panelled study with a fireplace, a sunroom and a cherry kitchen; outside, a pool and broad patios."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-03-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 492097
+      },
+      "images": [
+        {
+          "n": 9,
+          "name": "front",
+          "alt": "The stone house"
+        },
+        {
+          "n": 14,
+          "name": "dusk",
+          "alt": "The house at dusk"
+        },
+        {
+          "n": 30,
+          "name": "pool",
+          "alt": "The pool"
+        },
+        {
+          "n": 28,
+          "name": "patio",
+          "alt": "The patio"
+        },
+        {
+          "n": 35,
+          "name": "great-room",
+          "alt": "The two-storey dining and great room"
+        },
+        {
+          "n": 39,
+          "name": "office",
+          "alt": "The study"
+        },
+        {
+          "n": 45,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 47,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 57,
+          "name": "sunroom",
+          "alt": "The sunroom"
+        },
+        {
+          "n": 60,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        }
+      ]
+    }
+  ]
+}

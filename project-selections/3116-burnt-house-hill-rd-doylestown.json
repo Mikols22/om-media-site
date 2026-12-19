@@ -1,0 +1,86 @@
+{
+  "slug": "3116-burnt-house-hill-rd-doylestown",
+  "title": "3116 Burnt House Hill Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "3116 Burnt House Hill Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A restored farmhouse in Doylestown with a red barn, a pool garden and a garage roof terrace — a white kitchen, a beamed stone dining room and a marble primary bath.",
+  "intro": [
+    "A historic house reworked with real care: a white kitchen with a big range, a timber-and-stone dining room, a study lined in grey panelling, and a marble bath. Outside, a red barn, a pool garden and a planted terrace on the garage roof."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-10-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 391376
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "pool-sunset",
+          "alt": "The pool garden at sunset"
+        },
+        {
+          "n": 2,
+          "name": "aerial",
+          "alt": "The house, barn and terrace from the air"
+        },
+        {
+          "n": 21,
+          "name": "front",
+          "alt": "The house from the garden"
+        },
+        {
+          "n": 17,
+          "name": "garage",
+          "alt": "The garage with its roof terrace"
+        },
+        {
+          "n": 27,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 35,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 47,
+          "name": "dining",
+          "alt": "The beamed dining room"
+        },
+        {
+          "n": 46,
+          "name": "study",
+          "alt": "The study"
+        },
+        {
+          "n": 55,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 58,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom and stone fireplace"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "145-e-bells-mill-rd-philadelphia",
+  "b2Prefix": "Galleries/projects/145-e-bells-mill-rd-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-01-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 449109
+      },
+      "select": [
+        {
+          "n": 38,
+          "name": "entrance"
+        },
+        {
+          "n": 1,
+          "name": "foyer"
+        },
+        {
+          "n": 3,
+          "name": "living-room"
+        },
+        {
+          "n": 6,
+          "name": "dining"
+        },
+        {
+          "n": 19,
+          "name": "kitchen"
+        },
+        {
+          "n": 8,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 32,
+          "name": "sunroom"
+        },
+        {
+          "n": 51,
+          "name": "family-room"
+        },
+        {
+          "n": 43,
+          "name": "pergola"
+        },
+        {
+          "n": 40,
+          "name": "garden"
+        }
+      ]
+    }
+  ]
+}

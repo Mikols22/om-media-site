@@ -1,0 +1,53 @@
+{
+  "slug": "428-w-ellet-st-philadelphia",
+  "b2Prefix": "Galleries/projects/428-w-ellet-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-05-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 592417
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 2,
+          "name": "entrance"
+        },
+        {
+          "n": 9,
+          "name": "living-room"
+        },
+        {
+          "n": 5,
+          "name": "sunroom"
+        },
+        {
+          "n": 14,
+          "name": "kitchen-dining"
+        },
+        {
+          "n": 16,
+          "name": "kitchen"
+        },
+        {
+          "n": 18,
+          "name": "open-plan"
+        },
+        {
+          "n": 24,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 27,
+          "name": "bath"
+        }
+      ]
+    }
+  ]
+}

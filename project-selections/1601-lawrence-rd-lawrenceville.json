@@ -1,0 +1,86 @@
+{
+  "slug": "1601-lawrence-rd-lawrenceville",
+  "title": "1601 Lawrence Rd, Lawrenceville",
+  "type": "Real Estate",
+  "address": "1601 Lawrence Rd, Lawrenceville, NJ",
+  "locality": "Lawrenceville, NJ",
+  "client": {
+    "name": "Lisa Candella-Hulbert",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A Victorian in Lawrenceville with a wraparound porch, a tower, original fireplaces and a red barn in the garden.",
+  "intro": [
+    "A turn-of-the-century house with a deep wraparound porch, a tower room and a slate roof, original fireplaces and woodwork, and a gambrel-roofed barn out back."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-01-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 446862
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The Victorian and its wraparound porch"
+        },
+        {
+          "n": 4,
+          "name": "aerial",
+          "alt": "The house and grounds from above"
+        },
+        {
+          "n": 14,
+          "name": "tower",
+          "alt": "The tower and slate roof"
+        },
+        {
+          "n": 10,
+          "name": "barn",
+          "alt": "The barn"
+        },
+        {
+          "n": 15,
+          "name": "dining",
+          "alt": "The dining room and fireplace"
+        },
+        {
+          "n": 16,
+          "name": "stair",
+          "alt": "The hall and stair"
+        },
+        {
+          "n": 17,
+          "name": "parlour",
+          "alt": "The parlour fireplace"
+        },
+        {
+          "n": 21,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 43,
+          "name": "music-room",
+          "alt": "The music room"
+        },
+        {
+          "n": 53,
+          "name": "porch",
+          "alt": "The porch"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "106-autumn-trce-new-hope",
+  "b2Prefix": "Galleries/projects/106-autumn-trce-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-03-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 492097
+      },
+      "select": [
+        {
+          "n": 9,
+          "name": "front"
+        },
+        {
+          "n": 14,
+          "name": "dusk"
+        },
+        {
+          "n": 30,
+          "name": "pool"
+        },
+        {
+          "n": 28,
+          "name": "patio"
+        },
+        {
+          "n": 35,
+          "name": "great-room"
+        },
+        {
+          "n": 39,
+          "name": "office"
+        },
+        {
+          "n": 45,
+          "name": "family-room"
+        },
+        {
+          "n": 47,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 57,
+          "name": "sunroom"
+        },
+        {
+          "n": 60,
+          "name": "kitchen"
+        }
+      ]
+    }
+  ]
+}

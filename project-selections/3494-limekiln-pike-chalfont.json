@@ -1,0 +1,86 @@
+{
+  "slug": "3494-limekiln-pike-chalfont",
+  "title": "3494 Limekiln Pike, Chalfont",
+  "type": "Real Estate",
+  "address": "3494 Limekiln Pike, Chalfont, PA",
+  "locality": "Chalfont, PA",
+  "client": {
+    "name": "Clinton Polchan",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A colonial on acreage in Chalfont — a long tree-lined drive, a beamed family room with a stone fireplace, a cherry kitchen and a pool in the fields.",
+  "intro": [
+    "A big family house set well back from the road at the end of a winding drive. The family room has timber beams and a stone fireplace, the kitchen a wall of stone, and out back there is a covered patio, a pool and open lawn."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-08-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 670542
+      },
+      "images": [
+        {
+          "n": 13,
+          "name": "front",
+          "alt": "The house and its circular drive"
+        },
+        {
+          "n": 9,
+          "name": "aerial",
+          "alt": "The house, pool and fields from the air"
+        },
+        {
+          "n": 23,
+          "name": "family-room",
+          "alt": "The beamed family room and stone fireplace"
+        },
+        {
+          "n": 27,
+          "name": "kitchen",
+          "alt": "The kitchen and island"
+        },
+        {
+          "n": 28,
+          "name": "kitchen-stone",
+          "alt": "The kitchen's stone wall"
+        },
+        {
+          "n": 47,
+          "name": "breakfast",
+          "alt": "The breakfast area"
+        },
+        {
+          "n": 32,
+          "name": "sitting-room",
+          "alt": "A sitting room"
+        },
+        {
+          "n": 37,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 56,
+          "name": "pool",
+          "alt": "The pool"
+        },
+        {
+          "n": 59,
+          "name": "covered-patio",
+          "alt": "The covered patio"
+        }
+      ]
+    }
+  ]
+}

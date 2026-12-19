@@ -1,0 +1,57 @@
+{
+  "slug": "431-paxinosa-rd-e-easton",
+  "b2Prefix": "Galleries/projects/431-paxinosa-rd-e-easton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-10-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 383815
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 13,
+          "name": "view"
+        },
+        {
+          "n": 7,
+          "name": "stairs"
+        },
+        {
+          "n": 20,
+          "name": "entrance"
+        },
+        {
+          "n": 27,
+          "name": "music-room"
+        },
+        {
+          "n": 28,
+          "name": "library"
+        },
+        {
+          "n": 31,
+          "name": "kitchen"
+        },
+        {
+          "n": 39,
+          "name": "balcony"
+        },
+        {
+          "n": 42,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 51,
+          "name": "porch"
+        }
+      ]
+    }
+  ]
+}

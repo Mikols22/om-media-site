@@ -1,0 +1,57 @@
+{
+  "slug": "114-w-duval-st-philadelphia",
+  "b2Prefix": "Galleries/projects/114-w-duval-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-06-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 632741
+      },
+      "select": [
+        {
+          "n": 7,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "porch"
+        },
+        {
+          "n": 11,
+          "name": "living-room"
+        },
+        {
+          "n": 10,
+          "name": "dining"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 16,
+          "name": "shelves"
+        },
+        {
+          "n": 20,
+          "name": "stair"
+        },
+        {
+          "n": 21,
+          "name": "bedroom"
+        },
+        {
+          "n": 25,
+          "name": "deck"
+        },
+        {
+          "n": 26,
+          "name": "garden"
+        }
+      ]
+    }
+  ]
+}

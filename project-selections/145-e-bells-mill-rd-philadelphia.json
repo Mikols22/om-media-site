@@ -1,0 +1,85 @@
+{
+  "slug": "145-e-bells-mill-rd-philadelphia",
+  "title": "145 E Bells Mill Rd, Philadelphia",
+  "type": "Real Estate",
+  "address": "145 E Bells Mill Rd, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Nina Furia",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A contemporary in Chestnut Hill with a spiral stair, rooms full of art and light, and a walled garden with a long stone pergola.",
+  "intro": [
+    "A white, art-filled house built around a sweeping spiral stair. Rooms open to the garden through French doors, and the grounds hold a walled courtyard and a long stone-columned pergola."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-01-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 449109
+      },
+      "images": [
+        {
+          "n": 38,
+          "name": "entrance",
+          "alt": "The curved entrance"
+        },
+        {
+          "n": 1,
+          "name": "foyer",
+          "alt": "The foyer and spiral stair"
+        },
+        {
+          "n": 3,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 6,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 19,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 8,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 32,
+          "name": "sunroom",
+          "alt": "The sunroom"
+        },
+        {
+          "n": 51,
+          "name": "family-room",
+          "alt": "The family room and fireplace"
+        },
+        {
+          "n": 43,
+          "name": "pergola",
+          "alt": "The pergola garden"
+        },
+        {
+          "n": 40,
+          "name": "garden",
+          "alt": "The walled garden"
+        }
+      ]
+    }
+  ]
+}

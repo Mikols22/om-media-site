@@ -48,6 +48,53 @@
           "name": "pool"
         }
       ]
+    },
+    {
+      "id": "jan-2022",
+      "label": "January 2022",
+      "date": "2022-01-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 449950
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "skyline"
+        },
+        {
+          "n": 6,
+          "name": "towers"
+        },
+        {
+          "n": 22,
+          "name": "kitchen"
+        },
+        {
+          "n": 26,
+          "name": "living-room"
+        },
+        {
+          "n": 33,
+          "name": "dining"
+        },
+        {
+          "n": 34,
+          "name": "city-hall"
+        },
+        {
+          "n": 42,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 37,
+          "name": "bath"
+        },
+        {
+          "n": 13,
+          "name": "hall"
+        }
+      ]
     }
   ]
 }

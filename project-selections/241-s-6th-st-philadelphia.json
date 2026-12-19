@@ -1,0 +1,85 @@
+{
+  "slug": "241-s-6th-st-philadelphia",
+  "title": "241 S 6th St, Philadelphia",
+  "type": "Real Estate",
+  "address": "241 S 6th St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Kristen Foote",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A penthouse in Society Hill — a book-matched marble fireplace, a bar along the windows, a glass-walled wine display and views across the city and the river.",
+  "intro": [
+    "A full-floor home high above Washington Square, finished like a gallery: a marble fireplace wall, a long bar against the glass, a wine wall, and a dressing room lined with shelves. Shot by day and at dusk, with views over the rooftops to the river."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-07-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 619950
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "living-room",
+          "alt": "The living room and marble fireplace"
+        },
+        {
+          "n": 6,
+          "name": "bar",
+          "alt": "The bar and skyline windows"
+        },
+        {
+          "n": 8,
+          "name": "great-room",
+          "alt": "The great room"
+        },
+        {
+          "n": 4,
+          "name": "wine-wall",
+          "alt": "The wine display"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 17,
+          "name": "dusk",
+          "alt": "The living room at dusk"
+        },
+        {
+          "n": 21,
+          "name": "view",
+          "alt": "The view over Society Hill"
+        },
+        {
+          "n": 38,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 41,
+          "name": "dressing-room",
+          "alt": "The dressing room"
+        },
+        {
+          "n": 20,
+          "name": "tower",
+          "alt": "The tower"
+        }
+      ]
+    }
+  ]
+}

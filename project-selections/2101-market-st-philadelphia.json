@@ -1,0 +1,85 @@
+{
+  "slug": "2101-market-st-philadelphia",
+  "title": "2101 Market St, Philadelphia",
+  "type": "Real Estate",
+  "address": "2101 Market St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Kristen Foote",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A corner condominium high above Market Street — a white kitchen with a waterfall island, floor-to-ceiling glass and a balcony over the skyline.",
+  "intro": [
+    "A modern apartment in a new Center City tower: an open plan wrapped in glass, a long white kitchen, marble baths, and a balcony looking across the city at sunset."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-01-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 454597
+      },
+      "images": [
+        {
+          "n": 5,
+          "name": "kitchen",
+          "alt": "The kitchen and its long island"
+        },
+        {
+          "n": 7,
+          "name": "dining",
+          "alt": "The dining area and skyline"
+        },
+        {
+          "n": 13,
+          "name": "open-plan",
+          "alt": "The open plan"
+        },
+        {
+          "n": 15,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 24,
+          "name": "balcony-view",
+          "alt": "The view from the balcony"
+        },
+        {
+          "n": 14,
+          "name": "balcony",
+          "alt": "The balcony"
+        },
+        {
+          "n": 27,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 19,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 32,
+          "name": "bath",
+          "alt": "A bath"
+        },
+        {
+          "n": 1,
+          "name": "entrance",
+          "alt": "The building entrance"
+        }
+      ]
+    }
+  ]
+}

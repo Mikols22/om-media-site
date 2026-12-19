@@ -1,0 +1,57 @@
+{
+  "slug": "2101-market-st-philadelphia",
+  "b2Prefix": "Galleries/projects/2101-market-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-01-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 454597
+      },
+      "select": [
+        {
+          "n": 5,
+          "name": "kitchen"
+        },
+        {
+          "n": 7,
+          "name": "dining"
+        },
+        {
+          "n": 13,
+          "name": "open-plan"
+        },
+        {
+          "n": 15,
+          "name": "living-room"
+        },
+        {
+          "n": 24,
+          "name": "balcony-view"
+        },
+        {
+          "n": 14,
+          "name": "balcony"
+        },
+        {
+          "n": 27,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 19,
+          "name": "primary-bath"
+        },
+        {
+          "n": 32,
+          "name": "bath"
+        },
+        {
+          "n": 1,
+          "name": "entrance"
+        }
+      ]
+    }
+  ]
+}

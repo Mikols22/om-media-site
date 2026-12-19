@@ -1,0 +1,80 @@
+{
+  "slug": "428-w-ellet-st-philadelphia",
+  "title": "428 W Ellet St, Philadelphia",
+  "type": "Real Estate",
+  "address": "428 W Ellet St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Rebecca Morley",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A condominium in a stone Tudor building in Mount Airy — an open living, dining and kitchen floor, a sunroom and leafy views.",
+  "intro": [
+    "An apartment in a classic stone and half-timbered building: an open main floor with a cherry kitchen, a sunroom office wrapped in windows, and bedrooms looking into the trees."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-05-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 592417
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The Tudor building and its garden"
+        },
+        {
+          "n": 2,
+          "name": "entrance",
+          "alt": "The entrance"
+        },
+        {
+          "n": 9,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 5,
+          "name": "sunroom",
+          "alt": "The sunroom"
+        },
+        {
+          "n": 14,
+          "name": "kitchen-dining",
+          "alt": "The kitchen and dining area"
+        },
+        {
+          "n": 16,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 18,
+          "name": "open-plan",
+          "alt": "The open plan"
+        },
+        {
+          "n": 24,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 27,
+          "name": "bath",
+          "alt": "The bath"
+        }
+      ]
+    }
+  ]
+}

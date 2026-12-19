@@ -1,0 +1,53 @@
+{
+  "slug": "3880-cephas-child-rd-doylestown",
+  "b2Prefix": "Galleries/projects/3880-cephas-child-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-11-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 419522
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "street"
+        },
+        {
+          "n": 4,
+          "name": "front"
+        },
+        {
+          "n": 12,
+          "name": "living-room"
+        },
+        {
+          "n": 15,
+          "name": "dining"
+        },
+        {
+          "n": 16,
+          "name": "kitchen"
+        },
+        {
+          "n": 18,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 19,
+          "name": "lower-level"
+        },
+        {
+          "n": 21,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 7,
+          "name": "patio"
+        }
+      ]
+    }
+  ]
+}

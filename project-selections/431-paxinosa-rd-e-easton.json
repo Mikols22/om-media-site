@@ -1,0 +1,85 @@
+{
+  "slug": "431-paxinosa-rd-e-easton",
+  "title": "431 Paxinosa Rd E, Easton",
+  "type": "Real Estate",
+  "address": "431 Paxinosa Rd E, Easton, PA",
+  "locality": "Easton, PA",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A mid-century hillside house on College Hill in Easton — walls of glass, a library with a stone fireplace, long balconies and views over the valley.",
+  "intro": [
+    "A contemporary built into a wooded hillside, all wood and glass. A music room and library with a stone fireplace, a warm wooden kitchen, and long balconies looking out over the trees to the valley below. Shot at dusk and by day."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-10-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 383815
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The house in the trees at dusk"
+        },
+        {
+          "n": 13,
+          "name": "view",
+          "alt": "The view over the valley"
+        },
+        {
+          "n": 7,
+          "name": "stairs",
+          "alt": "The garden stairs"
+        },
+        {
+          "n": 20,
+          "name": "entrance",
+          "alt": "The entrance"
+        },
+        {
+          "n": 27,
+          "name": "music-room",
+          "alt": "The music room"
+        },
+        {
+          "n": 28,
+          "name": "library",
+          "alt": "The library and stone fireplace"
+        },
+        {
+          "n": 31,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 39,
+          "name": "balcony",
+          "alt": "The long balcony"
+        },
+        {
+          "n": 42,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 51,
+          "name": "porch",
+          "alt": "The covered porch"
+        }
+      ]
+    }
+  ]
+}

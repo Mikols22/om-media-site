@@ -1,0 +1,57 @@
+{
+  "slug": "3494-limekiln-pike-chalfont",
+  "b2Prefix": "Galleries/projects/3494-limekiln-pike-chalfont",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-08-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 670542
+      },
+      "select": [
+        {
+          "n": 13,
+          "name": "front"
+        },
+        {
+          "n": 9,
+          "name": "aerial"
+        },
+        {
+          "n": 23,
+          "name": "family-room"
+        },
+        {
+          "n": 27,
+          "name": "kitchen"
+        },
+        {
+          "n": 28,
+          "name": "kitchen-stone"
+        },
+        {
+          "n": 47,
+          "name": "breakfast"
+        },
+        {
+          "n": 32,
+          "name": "sitting-room"
+        },
+        {
+          "n": 37,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 56,
+          "name": "pool"
+        },
+        {
+          "n": 59,
+          "name": "covered-patio"
+        }
+      ]
+    }
+  ]
+}

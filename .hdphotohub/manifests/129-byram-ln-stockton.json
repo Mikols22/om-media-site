@@ -1,0 +1,57 @@
+{
+  "slug": "129-byram-ln-stockton",
+  "b2Prefix": "Galleries/projects/129-byram-ln-stockton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-11-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 417412
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "front"
+        },
+        {
+          "n": 12,
+          "name": "aerial"
+        },
+        {
+          "n": 4,
+          "name": "river"
+        },
+        {
+          "n": 14,
+          "name": "porch"
+        },
+        {
+          "n": 13,
+          "name": "deck"
+        },
+        {
+          "n": 19,
+          "name": "great-room"
+        },
+        {
+          "n": 22,
+          "name": "living-dining"
+        },
+        {
+          "n": 25,
+          "name": "kitchen"
+        },
+        {
+          "n": 28,
+          "name": "bedroom"
+        },
+        {
+          "n": 23,
+          "name": "stove"
+        }
+      ]
+    }
+  ]
+}

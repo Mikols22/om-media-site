@@ -1,0 +1,57 @@
+{
+  "slug": "241-s-6th-st-philadelphia",
+  "b2Prefix": "Galleries/projects/241-s-6th-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-07-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 619950
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "living-room"
+        },
+        {
+          "n": 6,
+          "name": "bar"
+        },
+        {
+          "n": 8,
+          "name": "great-room"
+        },
+        {
+          "n": 4,
+          "name": "wine-wall"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 17,
+          "name": "dusk"
+        },
+        {
+          "n": 21,
+          "name": "view"
+        },
+        {
+          "n": 38,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 41,
+          "name": "dressing-room"
+        },
+        {
+          "n": 20,
+          "name": "tower"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "1601-lawrence-rd-lawrenceville",
+  "b2Prefix": "Galleries/projects/1601-lawrence-rd-lawrenceville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-01-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 446862
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "aerial"
+        },
+        {
+          "n": 14,
+          "name": "tower"
+        },
+        {
+          "n": 10,
+          "name": "barn"
+        },
+        {
+          "n": 15,
+          "name": "dining"
+        },
+        {
+          "n": 16,
+          "name": "stair"
+        },
+        {
+          "n": 17,
+          "name": "parlour"
+        },
+        {
+          "n": 21,
+          "name": "kitchen"
+        },
+        {
+          "n": 43,
+          "name": "music-room"
+        },
+        {
+          "n": 53,
+          "name": "porch"
+        }
+      ]
+    }
+  ]
+}

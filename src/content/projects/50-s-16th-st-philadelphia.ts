@@ -26,6 +26,12 @@ export const project: Project = {
       date: "2025-02-21",
       source: { system: "hdphotohub", siteId: 1991321 },
     },
+    {
+      id: "jan-2022",
+      label: "January 2022",
+      date: "2022-01-31",
+      source: { system: "hdphotohub", siteId: 449950 },
+    },
   ],
 
   address: "50 S 16th St, Philadelphia, PA",
@@ -55,5 +61,14 @@ export const project: Project = {
     image("main", "07-bath.jpg", "The primary bath"),
     image("main", "08-lobby.jpg", "The building lobby"),
     image("main", "09-pool.jpg", "The building pool"),
+    image("jan-2022", "01-skyline.jpg", "The skyline from the tower"),
+    image("jan-2022", "02-towers.jpg", "Liberty Place from above"),
+    image("jan-2022", "03-kitchen.jpg", "The kitchen and living area"),
+    image("jan-2022", "04-living-room.jpg", "The living room"),
+    image("jan-2022", "05-dining.jpg", "The dining area and the city"),
+    image("jan-2022", "06-city-hall.jpg", "City Hall below"),
+    image("jan-2022", "07-primary-bedroom.jpg", "The primary bedroom"),
+    image("jan-2022", "08-bath.jpg", "The primary bath"),
+    image("jan-2022", "09-hall.jpg", "The private elevator hall"),
   ],
 };

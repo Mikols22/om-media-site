@@ -1,0 +1,85 @@
+{
+  "slug": "130-s-18th-st-philadelphia",
+  "title": "130 S 18th St, Philadelphia",
+  "type": "Real Estate",
+  "address": "130 S 18th St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Alon Seltzer",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A high-floor residence on Rittenhouse Square — a white kitchen, formal living and dining rooms, and views across the skyline by day and by night.",
+  "intro": [
+    "A condominium high above Rittenhouse Square, shot as much for the view as the rooms: towers by day, the square lit at night, and inside, a classic white kitchen and formal rooms in soft grey."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-02-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 452682
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "view",
+          "alt": "The skyline from the residence"
+        },
+        {
+          "n": 25,
+          "name": "dusk",
+          "alt": "The city at dusk"
+        },
+        {
+          "n": 29,
+          "name": "square",
+          "alt": "Rittenhouse Square at night"
+        },
+        {
+          "n": 36,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 38,
+          "name": "living-room-view",
+          "alt": "The living room and its windows"
+        },
+        {
+          "n": 43,
+          "name": "sitting-room",
+          "alt": "The sitting room"
+        },
+        {
+          "n": 48,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 52,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 54,
+          "name": "kitchen-island",
+          "alt": "The kitchen island"
+        },
+        {
+          "n": 10,
+          "name": "square-day",
+          "alt": "The square from above"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "3880-cephas-child-rd-doylestown",
+  "title": "3880 Cephas Child Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "3880 Cephas Child Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Robyn O'Hara",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A stone-fronted townhouse in Doylestown on a green — a cherry kitchen, a living room with a fireplace and a private patio.",
+  "intro": [
+    "A townhouse facing a shared green, shot in autumn: a gas fireplace in the living room, a cherry kitchen with a granite island, a finished lower level and a walled brick patio out back."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-11-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 419522
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "street",
+          "alt": "The townhouses on the green"
+        },
+        {
+          "n": 4,
+          "name": "front",
+          "alt": "The stone front"
+        },
+        {
+          "n": 12,
+          "name": "living-room",
+          "alt": "The living room and fireplace"
+        },
+        {
+          "n": 15,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 16,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 18,
+          "name": "kitchen-island",
+          "alt": "The kitchen island"
+        },
+        {
+          "n": 19,
+          "name": "lower-level",
+          "alt": "The lower-level family room"
+        },
+        {
+          "n": 21,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 7,
+          "name": "patio",
+          "alt": "The patio"
+        }
+      ]
+    }
+  ]
+}

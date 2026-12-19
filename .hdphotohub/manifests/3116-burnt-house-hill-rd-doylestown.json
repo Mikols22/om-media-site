@@ -1,0 +1,57 @@
+{
+  "slug": "3116-burnt-house-hill-rd-doylestown",
+  "b2Prefix": "Galleries/projects/3116-burnt-house-hill-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-10-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 391376
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "pool-sunset"
+        },
+        {
+          "n": 2,
+          "name": "aerial"
+        },
+        {
+          "n": 21,
+          "name": "front"
+        },
+        {
+          "n": 17,
+          "name": "garage"
+        },
+        {
+          "n": 27,
+          "name": "living-room"
+        },
+        {
+          "n": 35,
+          "name": "kitchen"
+        },
+        {
+          "n": 47,
+          "name": "dining"
+        },
+        {
+          "n": 46,
+          "name": "study"
+        },
+        {
+          "n": 55,
+          "name": "primary-bath"
+        },
+        {
+          "n": 58,
+          "name": "primary-bedroom"
+        }
+      ]
+    }
+  ]
+}

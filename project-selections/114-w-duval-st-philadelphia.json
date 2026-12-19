@@ -1,0 +1,85 @@
+{
+  "slug": "114-w-duval-st-philadelphia",
+  "title": "114 W Duval St, Philadelphia",
+  "type": "Real Estate",
+  "address": "114 W Duval St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Kathy Dirksen",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A porch-front twin in Germantown with a garden out front, a kitchen under a wood ceiling and a walled deck garden behind.",
+  "intro": [
+    "A charming old twin with a deep front porch and flower garden, warm wood floors, a kitchen with open shelves under a knotty-pine ceiling, and a private deck garden out back."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-06-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 632741
+      },
+      "images": [
+        {
+          "n": 7,
+          "name": "front",
+          "alt": "The porch and garden"
+        },
+        {
+          "n": 4,
+          "name": "porch",
+          "alt": "The front porch"
+        },
+        {
+          "n": 11,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 10,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen and its wood ceiling"
+        },
+        {
+          "n": 16,
+          "name": "shelves",
+          "alt": "The open shelves"
+        },
+        {
+          "n": 20,
+          "name": "stair",
+          "alt": "The stair"
+        },
+        {
+          "n": 21,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        },
+        {
+          "n": 25,
+          "name": "deck",
+          "alt": "The back deck"
+        },
+        {
+          "n": 26,
+          "name": "garden",
+          "alt": "The walled garden"
+        }
+      ]
+    }
+  ]
+}

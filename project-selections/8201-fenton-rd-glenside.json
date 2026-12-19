@@ -1,0 +1,86 @@
+{
+  "slug": "8201-fenton-rd-glenside",
+  "title": "8201 Fenton Rd, Glenside",
+  "type": "Real Estate",
+  "address": "8201 Fenton Rd, Glenside, PA",
+  "locality": "Glenside, PA",
+  "client": {
+    "name": "Ryan Cortez",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A historic stone manor in Glenside — a curving stair, a dining room wrapped in a scenic mural, a double gallery and a pool garden.",
+  "intro": [
+    "A grand old stone house with outbuildings, shot from the forecourt to the attic. Inside: an oval stair hall, arched window seats, a dining room papered in a hand-painted scenic mural; outside, a double-decker gallery, terraces and a pool with a spa."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-01-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 451328
+      },
+      "images": [
+        {
+          "n": 3,
+          "name": "front",
+          "alt": "The stone manor and its forecourt"
+        },
+        {
+          "n": 13,
+          "name": "garden-front",
+          "alt": "The garden front"
+        },
+        {
+          "n": 7,
+          "name": "rear",
+          "alt": "The double gallery"
+        },
+        {
+          "n": 22,
+          "name": "pool",
+          "alt": "The pool and spa"
+        },
+        {
+          "n": 25,
+          "name": "aerial",
+          "alt": "The estate from the air"
+        },
+        {
+          "n": 33,
+          "name": "hall",
+          "alt": "The entrance hall and stair"
+        },
+        {
+          "n": 37,
+          "name": "stair",
+          "alt": "The stair from above"
+        },
+        {
+          "n": 44,
+          "name": "window-seat",
+          "alt": "The arched window seat"
+        },
+        {
+          "n": 53,
+          "name": "mural",
+          "alt": "The dining room mural"
+        },
+        {
+          "n": 56,
+          "name": "study",
+          "alt": "The beamed sitting room"
+        }
+      ]
+    }
+  ]
+}

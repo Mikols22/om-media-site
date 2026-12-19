@@ -1,0 +1,86 @@
+{
+  "slug": "38-sheepfield-farms-dr-harding-township",
+  "title": "38 Sheepfield farms dr, Harding Township",
+  "type": "Real Estate",
+  "address": "38 Sheepfield farms dr, Harding Township, NJ",
+  "locality": "Harding Township, NJ",
+  "client": {
+    "name": "Lorraine Hunt Kopacz",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A one-of-a-kind 1980s contemporary in Harding Township — soaring glass, a domed skylight, rooms in bold colour, a theatre and a tennis court in the woods.",
+  "intro": [
+    "A house that is unapologetically itself: a soaring glass entry, a kitchen under a domed skylight, living rooms in turquoise and saffron with sculptural furniture, a home theatre, and a tennis court on wooded grounds."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-06-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 641900
+      },
+      "images": [
+        {
+          "n": 3,
+          "name": "front",
+          "alt": "The house across its motor court"
+        },
+        {
+          "n": 5,
+          "name": "aerial",
+          "alt": "The estate from the air"
+        },
+        {
+          "n": 4,
+          "name": "entrance",
+          "alt": "The glass entrance"
+        },
+        {
+          "n": 16,
+          "name": "rear",
+          "alt": "The rear of the house"
+        },
+        {
+          "n": 17,
+          "name": "tennis",
+          "alt": "The tennis court"
+        },
+        {
+          "n": 27,
+          "name": "kitchen",
+          "alt": "The kitchen and its windows"
+        },
+        {
+          "n": 29,
+          "name": "skylight",
+          "alt": "The domed skylight"
+        },
+        {
+          "n": 37,
+          "name": "living-room",
+          "alt": "The living room in turquoise"
+        },
+        {
+          "n": 41,
+          "name": "great-room",
+          "alt": "The great room"
+        },
+        {
+          "n": 45,
+          "name": "theater",
+          "alt": "The home theatre"
+        }
+      ]
+    }
+  ]
+}

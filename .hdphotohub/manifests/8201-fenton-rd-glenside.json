@@ -1,0 +1,57 @@
+{
+  "slug": "8201-fenton-rd-glenside",
+  "b2Prefix": "Galleries/projects/8201-fenton-rd-glenside",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-01-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 451328
+      },
+      "select": [
+        {
+          "n": 3,
+          "name": "front"
+        },
+        {
+          "n": 13,
+          "name": "garden-front"
+        },
+        {
+          "n": 7,
+          "name": "rear"
+        },
+        {
+          "n": 22,
+          "name": "pool"
+        },
+        {
+          "n": 25,
+          "name": "aerial"
+        },
+        {
+          "n": 33,
+          "name": "hall"
+        },
+        {
+          "n": 37,
+          "name": "stair"
+        },
+        {
+          "n": 44,
+          "name": "window-seat"
+        },
+        {
+          "n": 53,
+          "name": "mural"
+        },
+        {
+          "n": 56,
+          "name": "study"
+        }
+      ]
+    }
+  ]
+}

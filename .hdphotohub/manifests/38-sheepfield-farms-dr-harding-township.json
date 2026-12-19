@@ -1,0 +1,57 @@
+{
+  "slug": "38-sheepfield-farms-dr-harding-township",
+  "b2Prefix": "Galleries/projects/38-sheepfield-farms-dr-harding-township",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-06-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 641900
+      },
+      "select": [
+        {
+          "n": 3,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "aerial"
+        },
+        {
+          "n": 4,
+          "name": "entrance"
+        },
+        {
+          "n": 16,
+          "name": "rear"
+        },
+        {
+          "n": 17,
+          "name": "tennis"
+        },
+        {
+          "n": 27,
+          "name": "kitchen"
+        },
+        {
+          "n": 29,
+          "name": "skylight"
+        },
+        {
+          "n": 37,
+          "name": "living-room"
+        },
+        {
+          "n": 41,
+          "name": "great-room"
+        },
+        {
+          "n": 45,
+          "name": "theater"
+        }
+      ]
+    }
+  ]
+}

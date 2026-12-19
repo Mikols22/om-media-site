@@ -1,0 +1,86 @@
+{
+  "slug": "129-byram-ln-stockton",
+  "title": "129 Byram Ln, Stockton",
+  "type": "Real Estate",
+  "address": "129 Byram Ln, Stockton, NJ",
+  "locality": "Stockton, NJ",
+  "client": {
+    "name": "Beth Danese",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A riverside chalet above the Delaware at Stockton — knotty-pine rooms, a wood stove and a wraparound deck over the water in autumn colour.",
+  "intro": [
+    "A classic river house, all knotty pine and picture windows, set on the bank of the Delaware. Shot in peak autumn colour, from the drone over the river bend to the screened porch and the wood stove inside."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2021-11-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 417412
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "front",
+          "alt": "The chalet over the river"
+        },
+        {
+          "n": 12,
+          "name": "aerial",
+          "alt": "The Delaware from the air"
+        },
+        {
+          "n": 4,
+          "name": "river",
+          "alt": "The river bend"
+        },
+        {
+          "n": 14,
+          "name": "porch",
+          "alt": "The screened porch"
+        },
+        {
+          "n": 13,
+          "name": "deck",
+          "alt": "The deck over the water"
+        },
+        {
+          "n": 19,
+          "name": "great-room",
+          "alt": "The great room and stove"
+        },
+        {
+          "n": 22,
+          "name": "living-dining",
+          "alt": "The living and dining room"
+        },
+        {
+          "n": 25,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 28,
+          "name": "bedroom",
+          "alt": "A bedroom"
+        },
+        {
+          "n": 23,
+          "name": "stove",
+          "alt": "The wood stove"
+        }
+      ]
+    }
+  ]
+}
