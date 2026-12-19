@@ -4,6 +4,49 @@
   "shoots": [
     {
       "id": "main",
+      "label": "October 2023",
+      "date": "2023-10-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1163029
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 12,
+          "name": "photo-02"
+        },
+        {
+          "n": 23,
+          "name": "photo-03"
+        },
+        {
+          "n": 34,
+          "name": "photo-04"
+        },
+        {
+          "n": 44,
+          "name": "photo-05"
+        },
+        {
+          "n": 55,
+          "name": "photo-06"
+        },
+        {
+          "n": 66,
+          "name": "photo-07"
+        },
+        {
+          "n": 77,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s387211",
       "label": "Shoot",
       "date": "2021-10-06",
       "source": {

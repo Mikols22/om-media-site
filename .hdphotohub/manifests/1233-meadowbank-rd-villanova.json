@@ -1,0 +1,49 @@
+{
+  "slug": "1233-meadowbank-rd-villanova",
+  "b2Prefix": "Galleries/projects/1233-meadowbank-rd-villanova",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2023",
+      "date": "2023-09-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1142330
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 19,
+          "name": "photo-02"
+        },
+        {
+          "n": 38,
+          "name": "photo-03"
+        },
+        {
+          "n": 56,
+          "name": "photo-04"
+        },
+        {
+          "n": 75,
+          "name": "photo-05"
+        },
+        {
+          "n": 93,
+          "name": "photo-06"
+        },
+        {
+          "n": 112,
+          "name": "photo-07"
+        },
+        {
+          "n": 130,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

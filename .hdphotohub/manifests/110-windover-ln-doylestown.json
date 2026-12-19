@@ -1,0 +1,49 @@
+{
+  "slug": "110-windover-ln-doylestown",
+  "b2Prefix": "Galleries/projects/110-windover-ln-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2020",
+      "date": "2020-12-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 186800
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 15,
+          "name": "photo-03"
+        },
+        {
+          "n": 22,
+          "name": "photo-04"
+        },
+        {
+          "n": 30,
+          "name": "photo-05"
+        },
+        {
+          "n": 37,
+          "name": "photo-06"
+        },
+        {
+          "n": 44,
+          "name": "photo-07"
+        },
+        {
+          "n": 51,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

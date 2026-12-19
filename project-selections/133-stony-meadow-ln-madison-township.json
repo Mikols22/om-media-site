@@ -1,0 +1,75 @@
+{
+  "slug": "133-stony-meadow-ln-madison-township",
+  "title": "133 Stony Meadow Ln, Madison Township",
+  "type": "Real Estate",
+  "address": "133 Stony Meadow Ln, Madison Township, PA",
+  "locality": "Madison Township, PA",
+  "client": {
+    "name": "Bernadette Rabel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "133 Stony Meadow Ln in Madison Township — listing photography for Bernadette Rabel, May 2024.",
+  "intro": [
+    "Photographed for Bernadette Rabel's listing in May 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2024",
+      "date": "2024-05-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1479217
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "133 Stony Meadow Ln, Madison Township — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "133 Stony Meadow Ln, Madison Township — photo 2"
+        },
+        {
+          "n": 17,
+          "name": "photo-03",
+          "alt": "133 Stony Meadow Ln, Madison Township — photo 3"
+        },
+        {
+          "n": 25,
+          "name": "photo-04",
+          "alt": "133 Stony Meadow Ln, Madison Township — photo 4"
+        },
+        {
+          "n": 34,
+          "name": "photo-05",
+          "alt": "133 Stony Meadow Ln, Madison Township — photo 5"
+        },
+        {
+          "n": 42,
+          "name": "photo-06",
+          "alt": "133 Stony Meadow Ln, Madison Township — photo 6"
+        },
+        {
+          "n": 50,
+          "name": "photo-07",
+          "alt": "133 Stony Meadow Ln, Madison Township — photo 7"
+        },
+        {
+          "n": 58,
+          "name": "photo-08",
+          "alt": "133 Stony Meadow Ln, Madison Township — photo 8"
+        }
+      ]
+    }
+  ]
+}

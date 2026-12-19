@@ -48,6 +48,49 @@
           "name": "garage"
         }
       ]
+    },
+    {
+      "id": "s1857700",
+      "label": "November 2024",
+      "date": "2024-11-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1857700
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 11,
+          "name": "photo-04"
+        },
+        {
+          "n": 14,
+          "name": "photo-05"
+        },
+        {
+          "n": 17,
+          "name": "photo-06"
+        },
+        {
+          "n": 21,
+          "name": "photo-07"
+        },
+        {
+          "n": 24,
+          "name": "photo-08"
+        }
+      ]
     }
   ]
 }

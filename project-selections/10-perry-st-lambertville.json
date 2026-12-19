@@ -1,0 +1,75 @@
+{
+  "slug": "10-perry-st-lambertville",
+  "title": "10 Perry St, Lambertville",
+  "type": "Real Estate",
+  "address": "10 Perry St, Lambertville, NJ",
+  "locality": "Lambertville, NJ",
+  "client": {
+    "name": "Revi Haviv",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "10 Perry St in Lambertville — listing photography for Revi Haviv, February 2026.",
+  "intro": [
+    "Photographed for Revi Haviv's listing in February 2026: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2026",
+      "date": "2026-02-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2823114
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "10 Perry St, Lambertville — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "10 Perry St, Lambertville — photo 2"
+        },
+        {
+          "n": 18,
+          "name": "photo-03",
+          "alt": "10 Perry St, Lambertville — photo 3"
+        },
+        {
+          "n": 26,
+          "name": "photo-04",
+          "alt": "10 Perry St, Lambertville — photo 4"
+        },
+        {
+          "n": 34,
+          "name": "photo-05",
+          "alt": "10 Perry St, Lambertville — photo 5"
+        },
+        {
+          "n": 42,
+          "name": "photo-06",
+          "alt": "10 Perry St, Lambertville — photo 6"
+        },
+        {
+          "n": 51,
+          "name": "photo-07",
+          "alt": "10 Perry St, Lambertville — photo 7"
+        },
+        {
+          "n": 59,
+          "name": "photo-08",
+          "alt": "10 Perry St, Lambertville — photo 8"
+        }
+      ]
+    }
+  ]
+}

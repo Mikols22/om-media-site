@@ -1,0 +1,75 @@
+{
+  "slug": "1202-hockley-dr-perkasie",
+  "title": "1202 Hockley Dr, Perkasie",
+  "type": "Real Estate",
+  "address": "1202 Hockley Dr, Perkasie, PA",
+  "locality": "Perkasie, PA",
+  "client": {
+    "name": "Laurie Dau",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "1202 Hockley Dr in Perkasie — listing photography for Laurie Dau, March 2025.",
+  "intro": [
+    "Photographed for Laurie Dau's listing in March 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2025",
+      "date": "2025-03-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2090964
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "1202 Hockley Dr, Perkasie — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "1202 Hockley Dr, Perkasie — photo 2"
+        },
+        {
+          "n": 14,
+          "name": "photo-03",
+          "alt": "1202 Hockley Dr, Perkasie — photo 3"
+        },
+        {
+          "n": 21,
+          "name": "photo-04",
+          "alt": "1202 Hockley Dr, Perkasie — photo 4"
+        },
+        {
+          "n": 28,
+          "name": "photo-05",
+          "alt": "1202 Hockley Dr, Perkasie — photo 5"
+        },
+        {
+          "n": 35,
+          "name": "photo-06",
+          "alt": "1202 Hockley Dr, Perkasie — photo 6"
+        },
+        {
+          "n": 41,
+          "name": "photo-07",
+          "alt": "1202 Hockley Dr, Perkasie — photo 7"
+        },
+        {
+          "n": 48,
+          "name": "photo-08",
+          "alt": "1202 Hockley Dr, Perkasie — photo 8"
+        }
+      ]
+    }
+  ]
+}

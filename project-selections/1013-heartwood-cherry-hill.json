@@ -1,0 +1,75 @@
+{
+  "slug": "1013-heartwood-cherry-hill",
+  "title": "1013 heartwood, Cherry hill",
+  "type": "Real Estate",
+  "address": "1013 heartwood, Cherry hill, NJ",
+  "locality": "Cherry hill, NJ",
+  "client": {
+    "name": "Juliana Martell",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "1013 heartwood in Cherry hill — listing photography for Juliana Martell, April 2021.",
+  "intro": [
+    "Photographed for Juliana Martell's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2021",
+      "date": "2021-04-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 253677
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "1013 heartwood, Cherry hill — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "1013 heartwood, Cherry hill — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "1013 heartwood, Cherry hill — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "1013 heartwood, Cherry hill — photo 4"
+        },
+        {
+          "n": 24,
+          "name": "photo-05",
+          "alt": "1013 heartwood, Cherry hill — photo 5"
+        },
+        {
+          "n": 30,
+          "name": "photo-06",
+          "alt": "1013 heartwood, Cherry hill — photo 6"
+        },
+        {
+          "n": 36,
+          "name": "photo-07",
+          "alt": "1013 heartwood, Cherry hill — photo 7"
+        },
+        {
+          "n": 42,
+          "name": "photo-08",
+          "alt": "1013 heartwood, Cherry hill — photo 8"
+        }
+      ]
+    }
+  ]
+}

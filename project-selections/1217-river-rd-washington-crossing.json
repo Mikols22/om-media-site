@@ -1,0 +1,75 @@
+{
+  "slug": "1217-river-rd-washington-crossing",
+  "title": "1217 River Rd, Washington Crossing",
+  "type": "Real Estate",
+  "address": "1217 River Rd, Washington Crossing, PA",
+  "locality": "Washington Crossing, PA",
+  "client": {
+    "name": "Jay Spaziano",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "1217 River Rd in Washington Crossing — listing photography for Jay Spaziano, April 2021.",
+  "intro": [
+    "Photographed for Jay Spaziano's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2021",
+      "date": "2021-04-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 248994
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "1217 River Rd, Washington Crossing — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "1217 River Rd, Washington Crossing — photo 2"
+        },
+        {
+          "n": 18,
+          "name": "photo-03",
+          "alt": "1217 River Rd, Washington Crossing — photo 3"
+        },
+        {
+          "n": 26,
+          "name": "photo-04",
+          "alt": "1217 River Rd, Washington Crossing — photo 4"
+        },
+        {
+          "n": 34,
+          "name": "photo-05",
+          "alt": "1217 River Rd, Washington Crossing — photo 5"
+        },
+        {
+          "n": 42,
+          "name": "photo-06",
+          "alt": "1217 River Rd, Washington Crossing — photo 6"
+        },
+        {
+          "n": 51,
+          "name": "photo-07",
+          "alt": "1217 River Rd, Washington Crossing — photo 7"
+        },
+        {
+          "n": 59,
+          "name": "photo-08",
+          "alt": "1217 River Rd, Washington Crossing — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "10-overlea-way-erdenheim",
+  "b2Prefix": "Galleries/projects/10-overlea-way-erdenheim",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 977727
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 12,
+          "name": "photo-03"
+        },
+        {
+          "n": 17,
+          "name": "photo-04"
+        },
+        {
+          "n": 22,
+          "name": "photo-05"
+        },
+        {
+          "n": 27,
+          "name": "photo-06"
+        },
+        {
+          "n": 33,
+          "name": "photo-07"
+        },
+        {
+          "n": 38,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

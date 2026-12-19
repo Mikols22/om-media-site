@@ -1,0 +1,49 @@
+{
+  "slug": "1232-wilshire-dr-yardley",
+  "b2Prefix": "Galleries/projects/1232-wilshire-dr-yardley",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2021",
+      "date": "2021-03-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 223089
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 15,
+          "name": "photo-03"
+        },
+        {
+          "n": 22,
+          "name": "photo-04"
+        },
+        {
+          "n": 29,
+          "name": "photo-05"
+        },
+        {
+          "n": 36,
+          "name": "photo-06"
+        },
+        {
+          "n": 43,
+          "name": "photo-07"
+        },
+        {
+          "n": 50,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "113-pondview-dr-washington-crossing",
+  "title": "113 Pondview Dr, Washington Crossing",
+  "type": "Real Estate",
+  "address": "113 Pondview Dr, Washington Crossing, PA",
+  "locality": "Washington Crossing, PA",
+  "client": {
+    "name": "Linda Danese",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "113 Pondview Dr in Washington Crossing — listing photography for Linda Danese, September 2021.",
+  "intro": [
+    "Photographed for Linda Danese's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2021",
+      "date": "2021-09-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 363805
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "113 Pondview Dr, Washington Crossing — photo 1"
+        },
+        {
+          "n": 13,
+          "name": "photo-02",
+          "alt": "113 Pondview Dr, Washington Crossing — photo 2"
+        },
+        {
+          "n": 25,
+          "name": "photo-03",
+          "alt": "113 Pondview Dr, Washington Crossing — photo 3"
+        },
+        {
+          "n": 37,
+          "name": "photo-04",
+          "alt": "113 Pondview Dr, Washington Crossing — photo 4"
+        },
+        {
+          "n": 50,
+          "name": "photo-05",
+          "alt": "113 Pondview Dr, Washington Crossing — photo 5"
+        },
+        {
+          "n": 62,
+          "name": "photo-06",
+          "alt": "113 Pondview Dr, Washington Crossing — photo 6"
+        },
+        {
+          "n": 74,
+          "name": "photo-07",
+          "alt": "113 Pondview Dr, Washington Crossing — photo 7"
+        },
+        {
+          "n": 86,
+          "name": "photo-08",
+          "alt": "113 Pondview Dr, Washington Crossing — photo 8"
+        }
+      ]
+    }
+  ]
+}

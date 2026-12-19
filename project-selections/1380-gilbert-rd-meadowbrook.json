@@ -1,0 +1,75 @@
+{
+  "slug": "1380-gilbert-rd-meadowbrook",
+  "title": "1380 Gilbert Rd, Meadowbrook",
+  "type": "Real Estate",
+  "address": "1380 Gilbert Rd, Meadowbrook, PA",
+  "locality": "Meadowbrook, PA",
+  "client": {
+    "name": "Ryan Cortez",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "1380 Gilbert Rd in Meadowbrook — listing photography for Ryan Cortez, June 2021.",
+  "intro": [
+    "Photographed for Ryan Cortez's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2021",
+      "date": "2021-06-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 280384
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "1380 Gilbert Rd, Meadowbrook — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "1380 Gilbert Rd, Meadowbrook — photo 2"
+        },
+        {
+          "n": 22,
+          "name": "photo-03",
+          "alt": "1380 Gilbert Rd, Meadowbrook — photo 3"
+        },
+        {
+          "n": 32,
+          "name": "photo-04",
+          "alt": "1380 Gilbert Rd, Meadowbrook — photo 4"
+        },
+        {
+          "n": 42,
+          "name": "photo-05",
+          "alt": "1380 Gilbert Rd, Meadowbrook — photo 5"
+        },
+        {
+          "n": 52,
+          "name": "photo-06",
+          "alt": "1380 Gilbert Rd, Meadowbrook — photo 6"
+        },
+        {
+          "n": 63,
+          "name": "photo-07",
+          "alt": "1380 Gilbert Rd, Meadowbrook — photo 7"
+        },
+        {
+          "n": 73,
+          "name": "photo-08",
+          "alt": "1380 Gilbert Rd, Meadowbrook — photo 8"
+        }
+      ]
+    }
+  ]
+}

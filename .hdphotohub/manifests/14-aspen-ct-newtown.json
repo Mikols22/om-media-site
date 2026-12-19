@@ -1,0 +1,49 @@
+{
+  "slug": "14-aspen-ct-newtown",
+  "b2Prefix": "Galleries/projects/14-aspen-ct-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2021",
+      "date": "2021-01-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 192488
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 12,
+          "name": "photo-04"
+        },
+        {
+          "n": 15,
+          "name": "photo-05"
+        },
+        {
+          "n": 19,
+          "name": "photo-06"
+        },
+        {
+          "n": 22,
+          "name": "photo-07"
+        },
+        {
+          "n": 26,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

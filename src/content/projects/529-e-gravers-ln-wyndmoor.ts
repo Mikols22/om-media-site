@@ -26,6 +26,12 @@ export const project: Project = {
       date: "2022-08-31",
       source: { system: "hdphotohub", siteId: 744735 },
     },
+    {
+      id: "s638527",
+      label: "June 2022",
+      date: "2022-06-29",
+      source: { system: "hdphotohub", siteId: 638527 },
+    },
   ],
 
   address: "529 E Gravers Ln, Wyndmoor, PA",
@@ -56,5 +62,13 @@ export const project: Project = {
     image("main", "08-pergola.jpg", "The timber pergola"),
     image("main", "09-house.jpg", "The house from the garden"),
     image("main", "10-garden.jpg", "The back garden"),
+    image("s638527", "01-photo-01.jpg", "529 E Gravers Ln, Wyndmoor — photo 1"),
+    image("s638527", "02-photo-02.jpg", "529 E Gravers Ln, Wyndmoor — photo 2"),
+    image("s638527", "03-photo-03.jpg", "529 E Gravers Ln, Wyndmoor — photo 3"),
+    image("s638527", "04-photo-04.jpg", "529 E Gravers Ln, Wyndmoor — photo 4"),
+    image("s638527", "05-photo-05.jpg", "529 E Gravers Ln, Wyndmoor — photo 5"),
+    image("s638527", "06-photo-06.jpg", "529 E Gravers Ln, Wyndmoor — photo 6"),
+    image("s638527", "07-photo-07.jpg", "529 E Gravers Ln, Wyndmoor — photo 7"),
+    image("s638527", "08-photo-08.jpg", "529 E Gravers Ln, Wyndmoor — photo 8"),
   ],
 };

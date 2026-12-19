@@ -1,0 +1,49 @@
+{
+  "slug": "1012-s-randolph-st-philadelphia",
+  "b2Prefix": "Galleries/projects/1012-s-randolph-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2023",
+      "date": "2023-12-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1231755
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 6,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        },
+        {
+          "n": 12,
+          "name": "photo-05"
+        },
+        {
+          "n": 15,
+          "name": "photo-06"
+        },
+        {
+          "n": 17,
+          "name": "photo-07"
+        },
+        {
+          "n": 20,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

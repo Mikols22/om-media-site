@@ -1,0 +1,75 @@
+{
+  "slug": "119-e-saucon-street-hellertown",
+  "title": "119 E Saucon Street, Hellertown",
+  "type": "Real Estate",
+  "address": "119 E Saucon Street, Hellertown, PA",
+  "locality": "Hellertown, PA",
+  "client": {
+    "name": "Beth Danese",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "119 E Saucon Street in Hellertown — listing photography for Beth Danese, March 2021.",
+  "intro": [
+    "Photographed for Beth Danese's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2021",
+      "date": "2021-03-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 230035
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "119 E Saucon Street, Hellertown — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "119 E Saucon Street, Hellertown — photo 2"
+        },
+        {
+          "n": 14,
+          "name": "photo-03",
+          "alt": "119 E Saucon Street, Hellertown — photo 3"
+        },
+        {
+          "n": 20,
+          "name": "photo-04",
+          "alt": "119 E Saucon Street, Hellertown — photo 4"
+        },
+        {
+          "n": 27,
+          "name": "photo-05",
+          "alt": "119 E Saucon Street, Hellertown — photo 5"
+        },
+        {
+          "n": 33,
+          "name": "photo-06",
+          "alt": "119 E Saucon Street, Hellertown — photo 6"
+        },
+        {
+          "n": 40,
+          "name": "photo-07",
+          "alt": "119 E Saucon Street, Hellertown — photo 7"
+        },
+        {
+          "n": 46,
+          "name": "photo-08",
+          "alt": "119 E Saucon Street, Hellertown — photo 8"
+        }
+      ]
+    }
+  ]
+}

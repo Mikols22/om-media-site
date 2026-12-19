@@ -1,0 +1,49 @@
+{
+  "slug": "118-kings-ct-chalfont",
+  "b2Prefix": "Galleries/projects/118-kings-ct-chalfont",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2025",
+      "date": "2025-05-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2130214
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 11,
+          "name": "photo-03"
+        },
+        {
+          "n": 16,
+          "name": "photo-04"
+        },
+        {
+          "n": 20,
+          "name": "photo-05"
+        },
+        {
+          "n": 25,
+          "name": "photo-06"
+        },
+        {
+          "n": 30,
+          "name": "photo-07"
+        },
+        {
+          "n": 35,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

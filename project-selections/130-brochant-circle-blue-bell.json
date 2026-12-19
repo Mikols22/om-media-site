@@ -1,0 +1,75 @@
+{
+  "slug": "130-brochant-circle-blue-bell",
+  "title": "130 Brochant Circle, Blue Bell",
+  "type": "Real Estate",
+  "address": "130 Brochant Circle, Blue Bell, PA",
+  "locality": "Blue Bell, PA",
+  "client": {
+    "name": "Rachel Crowl-McGrath",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "130 Brochant Circle in Blue Bell — listing photography for Rachel Crowl-McGrath, November 2021.",
+  "intro": [
+    "Photographed for Rachel Crowl-McGrath's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2021",
+      "date": "2021-11-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 423677
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "130 Brochant Circle, Blue Bell — photo 1"
+        },
+        {
+          "n": 13,
+          "name": "photo-02",
+          "alt": "130 Brochant Circle, Blue Bell — photo 2"
+        },
+        {
+          "n": 24,
+          "name": "photo-03",
+          "alt": "130 Brochant Circle, Blue Bell — photo 3"
+        },
+        {
+          "n": 36,
+          "name": "photo-04",
+          "alt": "130 Brochant Circle, Blue Bell — photo 4"
+        },
+        {
+          "n": 48,
+          "name": "photo-05",
+          "alt": "130 Brochant Circle, Blue Bell — photo 5"
+        },
+        {
+          "n": 60,
+          "name": "photo-06",
+          "alt": "130 Brochant Circle, Blue Bell — photo 6"
+        },
+        {
+          "n": 71,
+          "name": "photo-07",
+          "alt": "130 Brochant Circle, Blue Bell — photo 7"
+        },
+        {
+          "n": 83,
+          "name": "photo-08",
+          "alt": "130 Brochant Circle, Blue Bell — photo 8"
+        }
+      ]
+    }
+  ]
+}

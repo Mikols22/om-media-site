@@ -1,0 +1,75 @@
+{
+  "slug": "1185-roberts-rd-gilbertsville",
+  "title": "1185 Roberts Rd, Gilbertsville",
+  "type": "Real Estate",
+  "address": "1185 Roberts Rd, Gilbertsville, PA",
+  "locality": "Gilbertsville, PA",
+  "client": {
+    "name": "Wendie Steffens",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "1185 Roberts Rd in Gilbertsville — listing photography for Wendie Steffens, March 2025.",
+  "intro": [
+    "Photographed for Wendie Steffens's listing in March 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2025",
+      "date": "2025-03-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2071906
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "1185 Roberts Rd, Gilbertsville — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "1185 Roberts Rd, Gilbertsville — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "1185 Roberts Rd, Gilbertsville — photo 3"
+        },
+        {
+          "n": 14,
+          "name": "photo-04",
+          "alt": "1185 Roberts Rd, Gilbertsville — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "1185 Roberts Rd, Gilbertsville — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "1185 Roberts Rd, Gilbertsville — photo 6"
+        },
+        {
+          "n": 27,
+          "name": "photo-07",
+          "alt": "1185 Roberts Rd, Gilbertsville — photo 7"
+        },
+        {
+          "n": 31,
+          "name": "photo-08",
+          "alt": "1185 Roberts Rd, Gilbertsville — photo 8"
+        }
+      ]
+    }
+  ]
+}

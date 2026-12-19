@@ -1,0 +1,75 @@
+{
+  "slug": "12-birch-st-alloway",
+  "title": "12 Birch St, Alloway",
+  "type": "Real Estate",
+  "address": "12 Birch St, Alloway, NJ",
+  "locality": "Alloway, NJ",
+  "client": {
+    "name": "Juliana Martell",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "12 Birch St in Alloway — listing photography for Juliana Martell, May 2021.",
+  "intro": [
+    "Photographed for Juliana Martell's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2021",
+      "date": "2021-05-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 260657
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "12 Birch St, Alloway — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "12 Birch St, Alloway — photo 2"
+        },
+        {
+          "n": 11,
+          "name": "photo-03",
+          "alt": "12 Birch St, Alloway — photo 3"
+        },
+        {
+          "n": 16,
+          "name": "photo-04",
+          "alt": "12 Birch St, Alloway — photo 4"
+        },
+        {
+          "n": 21,
+          "name": "photo-05",
+          "alt": "12 Birch St, Alloway — photo 5"
+        },
+        {
+          "n": 26,
+          "name": "photo-06",
+          "alt": "12 Birch St, Alloway — photo 6"
+        },
+        {
+          "n": 31,
+          "name": "photo-07",
+          "alt": "12 Birch St, Alloway — photo 7"
+        },
+        {
+          "n": 36,
+          "name": "photo-08",
+          "alt": "12 Birch St, Alloway — photo 8"
+        }
+      ]
+    }
+  ]
+}

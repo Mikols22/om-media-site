@@ -1,0 +1,49 @@
+{
+  "slug": "1399-lamplighter-ct-lower-gwynedd-township",
+  "b2Prefix": "Galleries/projects/1399-lamplighter-ct-lower-gwynedd-township",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2022",
+      "date": "2022-05-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 588841
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 11,
+          "name": "photo-02"
+        },
+        {
+          "n": 21,
+          "name": "photo-03"
+        },
+        {
+          "n": 31,
+          "name": "photo-04"
+        },
+        {
+          "n": 42,
+          "name": "photo-05"
+        },
+        {
+          "n": 52,
+          "name": "photo-06"
+        },
+        {
+          "n": 62,
+          "name": "photo-07"
+        },
+        {
+          "n": 72,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

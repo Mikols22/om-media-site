@@ -26,6 +26,12 @@ export const project: Project = {
       date: "2025-08-28",
       source: { system: "hdphotohub", siteId: 2488135 },
     },
+    {
+      id: "s653492",
+      label: "July 2022",
+      date: "2022-07-12",
+      source: { system: "hdphotohub", siteId: 653492 },
+    },
   ],
 
   address: "6169 Carversville Rd, Doylestown, PA",
@@ -55,5 +61,13 @@ export const project: Project = {
     image("main", "07-dining.jpg", "The dining room and stone wall"),
     image("main", "08-bedroom.jpg", "A bedroom"),
     image("main", "09-porch-rear.jpg", "The covered back porch"),
+    image("s653492", "01-photo-01.jpg", "6169 Carversville Rd, Doylestown — photo 1"),
+    image("s653492", "02-photo-02.jpg", "6169 Carversville Rd, Doylestown — photo 2"),
+    image("s653492", "03-photo-03.jpg", "6169 Carversville Rd, Doylestown — photo 3"),
+    image("s653492", "04-photo-04.jpg", "6169 Carversville Rd, Doylestown — photo 4"),
+    image("s653492", "05-photo-05.jpg", "6169 Carversville Rd, Doylestown — photo 5"),
+    image("s653492", "06-photo-06.jpg", "6169 Carversville Rd, Doylestown — photo 6"),
+    image("s653492", "07-photo-07.jpg", "6169 Carversville Rd, Doylestown — photo 7"),
+    image("s653492", "08-photo-08.jpg", "6169 Carversville Rd, Doylestown — photo 8"),
   ],
 };

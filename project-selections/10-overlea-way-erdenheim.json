@@ -1,0 +1,75 @@
+{
+  "slug": "10-overlea-way-erdenheim",
+  "title": "10 Overlea Way, Erdenheim",
+  "type": "Real Estate",
+  "address": "10 Overlea Way, Erdenheim, PA",
+  "locality": "Erdenheim, PA",
+  "client": {
+    "name": "Team Whetzel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "10 Overlea Way in Erdenheim — listing photography for Team Whetzel, May 2023.",
+  "intro": [
+    "Photographed for Team Whetzel's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 977727
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "10 Overlea Way, Erdenheim — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "10 Overlea Way, Erdenheim — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "10 Overlea Way, Erdenheim — photo 3"
+        },
+        {
+          "n": 17,
+          "name": "photo-04",
+          "alt": "10 Overlea Way, Erdenheim — photo 4"
+        },
+        {
+          "n": 22,
+          "name": "photo-05",
+          "alt": "10 Overlea Way, Erdenheim — photo 5"
+        },
+        {
+          "n": 27,
+          "name": "photo-06",
+          "alt": "10 Overlea Way, Erdenheim — photo 6"
+        },
+        {
+          "n": 33,
+          "name": "photo-07",
+          "alt": "10 Overlea Way, Erdenheim — photo 7"
+        },
+        {
+          "n": 38,
+          "name": "photo-08",
+          "alt": "10 Overlea Way, Erdenheim — photo 8"
+        }
+      ]
+    }
+  ]
+}

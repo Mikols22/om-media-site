@@ -26,6 +26,12 @@ export const project: Project = {
       date: "2025-10-13",
       source: { system: "hdphotohub", siteId: 2586190 },
     },
+    {
+      id: "s1857700",
+      label: "November 2024",
+      date: "2024-11-27",
+      source: { system: "hdphotohub", siteId: 1857700 },
+    },
   ],
 
   address: "100 W Bridge St, New Hope, PA",
@@ -55,5 +61,13 @@ export const project: Project = {
     image("main", "07-primary-bedroom.jpg", "The primary bedroom"),
     image("main", "08-bath.jpg", "The primary bath"),
     image("main", "09-garage.jpg", "The brick garage"),
+    image("s1857700", "01-photo-01.jpg", "100 W Bridge St, New Hope — photo 1"),
+    image("s1857700", "02-photo-02.jpg", "100 W Bridge St, New Hope — photo 2"),
+    image("s1857700", "03-photo-03.jpg", "100 W Bridge St, New Hope — photo 3"),
+    image("s1857700", "04-photo-04.jpg", "100 W Bridge St, New Hope — photo 4"),
+    image("s1857700", "05-photo-05.jpg", "100 W Bridge St, New Hope — photo 5"),
+    image("s1857700", "06-photo-06.jpg", "100 W Bridge St, New Hope — photo 6"),
+    image("s1857700", "07-photo-07.jpg", "100 W Bridge St, New Hope — photo 7"),
+    image("s1857700", "08-photo-08.jpg", "100 W Bridge St, New Hope — photo 8"),
   ],
 };

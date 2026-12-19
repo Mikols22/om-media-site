@@ -1,0 +1,49 @@
+{
+  "slug": "117-banbury-ave-north-wales",
+  "b2Prefix": "Galleries/projects/117-banbury-ave-north-wales",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2023",
+      "date": "2023-03-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 889888
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 15,
+          "name": "photo-04"
+        },
+        {
+          "n": 19,
+          "name": "photo-05"
+        },
+        {
+          "n": 24,
+          "name": "photo-06"
+        },
+        {
+          "n": 28,
+          "name": "photo-07"
+        },
+        {
+          "n": 33,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "1204-s-12th-st-philadelphia",
+  "title": "1204 S 12th St, Philadelphia",
+  "type": "Real Estate",
+  "address": "1204 S 12th St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Martin Millner",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "1204 S 12th St in Philadelphia — listing photography for Martin Millner, May 2025.",
+  "intro": [
+    "Photographed for Martin Millner's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2025",
+      "date": "2025-05-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2253173
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "1204 S 12th St, Philadelphia — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "1204 S 12th St, Philadelphia — photo 2"
+        },
+        {
+          "n": 14,
+          "name": "photo-03",
+          "alt": "1204 S 12th St, Philadelphia — photo 3"
+        },
+        {
+          "n": 21,
+          "name": "photo-04",
+          "alt": "1204 S 12th St, Philadelphia — photo 4"
+        },
+        {
+          "n": 28,
+          "name": "photo-05",
+          "alt": "1204 S 12th St, Philadelphia — photo 5"
+        },
+        {
+          "n": 35,
+          "name": "photo-06",
+          "alt": "1204 S 12th St, Philadelphia — photo 6"
+        },
+        {
+          "n": 41,
+          "name": "photo-07",
+          "alt": "1204 S 12th St, Philadelphia — photo 7"
+        },
+        {
+          "n": 48,
+          "name": "photo-08",
+          "alt": "1204 S 12th St, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

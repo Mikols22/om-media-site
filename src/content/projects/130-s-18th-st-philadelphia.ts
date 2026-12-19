@@ -23,6 +23,12 @@ export const project: Project = {
   shoots: [
     {
       id: "main",
+      label: "May 2025",
+      date: "2025-05-29",
+      source: { system: "hdphotohub", siteId: 2246620 },
+    },
+    {
+      id: "s584241",
       label: "May 2022",
       date: "2022-05-19",
       source: { system: "hdphotohub", siteId: 584241 },
@@ -72,6 +78,14 @@ export const project: Project = {
     image("main", "06-photo-06.jpg", "130 S 18th St, Philadelphia — photo 6"),
     image("main", "07-photo-07.jpg", "130 S 18th St, Philadelphia — photo 7"),
     image("main", "08-photo-08.jpg", "130 S 18th St, Philadelphia — photo 8"),
+    image("s584241", "01-photo-01.jpg", "130 S 18th St, Philadelphia — photo 1"),
+    image("s584241", "02-photo-02.jpg", "130 S 18th St, Philadelphia — photo 2"),
+    image("s584241", "03-photo-03.jpg", "130 S 18th St, Philadelphia — photo 3"),
+    image("s584241", "04-photo-04.jpg", "130 S 18th St, Philadelphia — photo 4"),
+    image("s584241", "05-photo-05.jpg", "130 S 18th St, Philadelphia — photo 5"),
+    image("s584241", "06-photo-06.jpg", "130 S 18th St, Philadelphia — photo 6"),
+    image("s584241", "07-photo-07.jpg", "130 S 18th St, Philadelphia — photo 7"),
+    image("s584241", "08-photo-08.jpg", "130 S 18th St, Philadelphia — photo 8"),
     image("s537704", "01-photo-01.jpg", "130 S 18th St, Philadelphia — photo 1"),
     image("s537704", "02-photo-02.jpg", "130 S 18th St, Philadelphia — photo 2"),
     image("s537704", "03-photo-03.jpg", "130 S 18th St, Philadelphia — photo 3"),

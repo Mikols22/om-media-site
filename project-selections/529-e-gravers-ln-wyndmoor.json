@@ -80,6 +80,57 @@
           "alt": "The back garden"
         }
       ]
+    },
+    {
+      "id": "s638527",
+      "label": "June 2022",
+      "date": "2022-06-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 638527
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "529 E Gravers Ln, Wyndmoor — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "529 E Gravers Ln, Wyndmoor — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "529 E Gravers Ln, Wyndmoor — photo 3"
+        },
+        {
+          "n": 17,
+          "name": "photo-04",
+          "alt": "529 E Gravers Ln, Wyndmoor — photo 4"
+        },
+        {
+          "n": 22,
+          "name": "photo-05",
+          "alt": "529 E Gravers Ln, Wyndmoor — photo 5"
+        },
+        {
+          "n": 27,
+          "name": "photo-06",
+          "alt": "529 E Gravers Ln, Wyndmoor — photo 6"
+        },
+        {
+          "n": 34,
+          "name": "photo-07",
+          "alt": "529 E Gravers Ln, Wyndmoor — photo 7"
+        },
+        {
+          "n": 38,
+          "name": "photo-08",
+          "alt": "529 E Gravers Ln, Wyndmoor — photo 8"
+        }
+      ]
     }
   ]
 }

@@ -26,6 +26,12 @@ export const project: Project = {
       date: "2023-06-07",
       source: { system: "hdphotohub", siteId: 996715 },
     },
+    {
+      id: "s771989",
+      label: "October 2022",
+      date: "2022-10-20",
+      source: { system: "hdphotohub", siteId: 771989 },
+    },
   ],
 
   address: "2025 Freeh Ln, Quakertown, PA",
@@ -56,5 +62,13 @@ export const project: Project = {
     image("main", "08-den.jpg", "The den in charcoal"),
     image("main", "09-kitchen.jpg", "The kitchen and its curved island"),
     image("main", "10-dining.jpg", "The dining room and fireplace"),
+    image("s771989", "01-photo-01.jpg", "2025 Freeh Ln, Quakertown — photo 1"),
+    image("s771989", "02-photo-02.jpg", "2025 Freeh Ln, Quakertown — photo 2"),
+    image("s771989", "03-photo-03.jpg", "2025 Freeh Ln, Quakertown — photo 3"),
+    image("s771989", "04-photo-04.jpg", "2025 Freeh Ln, Quakertown — photo 4"),
+    image("s771989", "05-photo-05.jpg", "2025 Freeh Ln, Quakertown — photo 5"),
+    image("s771989", "06-photo-06.jpg", "2025 Freeh Ln, Quakertown — photo 6"),
+    image("s771989", "07-photo-07.jpg", "2025 Freeh Ln, Quakertown — photo 7"),
+    image("s771989", "08-photo-08.jpg", "2025 Freeh Ln, Quakertown — photo 8"),
   ],
 };

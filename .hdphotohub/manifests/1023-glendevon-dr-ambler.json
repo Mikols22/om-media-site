@@ -1,0 +1,49 @@
+{
+  "slug": "1023-glendevon-dr-ambler",
+  "b2Prefix": "Galleries/projects/1023-glendevon-dr-ambler",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2023",
+      "date": "2023-03-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 884173
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 9,
+          "name": "photo-02"
+        },
+        {
+          "n": 18,
+          "name": "photo-03"
+        },
+        {
+          "n": 26,
+          "name": "photo-04"
+        },
+        {
+          "n": 34,
+          "name": "photo-05"
+        },
+        {
+          "n": 42,
+          "name": "photo-06"
+        },
+        {
+          "n": 51,
+          "name": "photo-07"
+        },
+        {
+          "n": 59,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

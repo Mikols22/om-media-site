@@ -1,0 +1,75 @@
+{
+  "slug": "102-shelly-lane-yardley",
+  "title": "102 Shelly Lane, Yardley",
+  "type": "Real Estate",
+  "address": "102 Shelly Lane, Yardley, PA",
+  "locality": "Yardley, PA",
+  "client": {
+    "name": "Martin Millner",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "102 Shelly Lane in Yardley — listing photography for Martin Millner, February 2022.",
+  "intro": [
+    "Photographed for Martin Millner's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2022",
+      "date": "2022-02-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 474234
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "102 Shelly Lane, Yardley — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "102 Shelly Lane, Yardley — photo 2"
+        },
+        {
+          "n": 17,
+          "name": "photo-03",
+          "alt": "102 Shelly Lane, Yardley — photo 3"
+        },
+        {
+          "n": 25,
+          "name": "photo-04",
+          "alt": "102 Shelly Lane, Yardley — photo 4"
+        },
+        {
+          "n": 32,
+          "name": "photo-05",
+          "alt": "102 Shelly Lane, Yardley — photo 5"
+        },
+        {
+          "n": 40,
+          "name": "photo-06",
+          "alt": "102 Shelly Lane, Yardley — photo 6"
+        },
+        {
+          "n": 48,
+          "name": "photo-07",
+          "alt": "102 Shelly Lane, Yardley — photo 7"
+        },
+        {
+          "n": 56,
+          "name": "photo-08",
+          "alt": "102 Shelly Lane, Yardley — photo 8"
+        }
+      ]
+    }
+  ]
+}

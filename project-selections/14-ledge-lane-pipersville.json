@@ -1,0 +1,75 @@
+{
+  "slug": "14-ledge-lane-pipersville",
+  "title": "14 Ledge Lane, Pipersville",
+  "type": "Real Estate",
+  "address": "14 Ledge Lane, Pipersville, PA",
+  "locality": "Pipersville, PA",
+  "client": {
+    "name": "Georgi Sensing",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "14 Ledge Lane in Pipersville — listing photography for Georgi Sensing, February 2025.",
+  "intro": [
+    "Photographed for Georgi Sensing's listing in February 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2025",
+      "date": "2025-02-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1991387
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "14 Ledge Lane, Pipersville — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "14 Ledge Lane, Pipersville — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "14 Ledge Lane, Pipersville — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "14 Ledge Lane, Pipersville — photo 4"
+        },
+        {
+          "n": 25,
+          "name": "photo-05",
+          "alt": "14 Ledge Lane, Pipersville — photo 5"
+        },
+        {
+          "n": 31,
+          "name": "photo-06",
+          "alt": "14 Ledge Lane, Pipersville — photo 6"
+        },
+        {
+          "n": 37,
+          "name": "photo-07",
+          "alt": "14 Ledge Lane, Pipersville — photo 7"
+        },
+        {
+          "n": 43,
+          "name": "photo-08",
+          "alt": "14 Ledge Lane, Pipersville — photo 8"
+        }
+      ]
+    }
+  ]
+}

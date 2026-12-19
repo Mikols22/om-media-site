@@ -22,6 +22,57 @@
   "shoots": [
     {
       "id": "main",
+      "label": "March 2022",
+      "date": "2022-03-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 497778
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "476 Leverington Ave, Philadelphia — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "476 Leverington Ave, Philadelphia — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "476 Leverington Ave, Philadelphia — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "476 Leverington Ave, Philadelphia — photo 4"
+        },
+        {
+          "n": 25,
+          "name": "photo-05",
+          "alt": "476 Leverington Ave, Philadelphia — photo 5"
+        },
+        {
+          "n": 31,
+          "name": "photo-06",
+          "alt": "476 Leverington Ave, Philadelphia — photo 6"
+        },
+        {
+          "n": 37,
+          "name": "photo-07",
+          "alt": "476 Leverington Ave, Philadelphia — photo 7"
+        },
+        {
+          "n": 43,
+          "name": "photo-08",
+          "alt": "476 Leverington Ave, Philadelphia — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s343684",
       "label": "Shoot",
       "date": "2021-08-20",
       "source": {

@@ -1,0 +1,75 @@
+{
+  "slug": "119-old-canal-ln-upper-black-eddy",
+  "title": "119 Old Canal Ln, Upper Black Eddy",
+  "type": "Real Estate",
+  "address": "119 Old Canal Ln, Upper Black Eddy, PA",
+  "locality": "Upper Black Eddy, PA",
+  "client": {
+    "name": "Beth Danese",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "119 Old Canal Ln in Upper Black Eddy — listing photography for Beth Danese, July 2023.",
+  "intro": [
+    "Photographed for Beth Danese's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2023",
+      "date": "2023-07-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1043459
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "119 Old Canal Ln, Upper Black Eddy — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "119 Old Canal Ln, Upper Black Eddy — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "119 Old Canal Ln, Upper Black Eddy — photo 3"
+        },
+        {
+          "n": 12,
+          "name": "photo-04",
+          "alt": "119 Old Canal Ln, Upper Black Eddy — photo 4"
+        },
+        {
+          "n": 15,
+          "name": "photo-05",
+          "alt": "119 Old Canal Ln, Upper Black Eddy — photo 5"
+        },
+        {
+          "n": 19,
+          "name": "photo-06",
+          "alt": "119 Old Canal Ln, Upper Black Eddy — photo 6"
+        },
+        {
+          "n": 22,
+          "name": "photo-07",
+          "alt": "119 Old Canal Ln, Upper Black Eddy — photo 7"
+        },
+        {
+          "n": 26,
+          "name": "photo-08",
+          "alt": "119 Old Canal Ln, Upper Black Eddy — photo 8"
+        }
+      ]
+    }
+  ]
+}

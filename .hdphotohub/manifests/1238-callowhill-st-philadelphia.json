@@ -1,0 +1,45 @@
+{
+  "slug": "1238-callowhill-st-philadelphia",
+  "b2Prefix": "Galleries/projects/1238-callowhill-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2023",
+      "date": "2023-10-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1159775
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 13,
+          "name": "photo-04"
+        },
+        {
+          "n": 18,
+          "name": "photo-05"
+        },
+        {
+          "n": 22,
+          "name": "photo-06"
+        },
+        {
+          "n": 26,
+          "name": "photo-07"
+        }
+      ]
+    }
+  ]
+}

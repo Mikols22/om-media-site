@@ -1,0 +1,49 @@
+{
+  "slug": "1010-e-kennedy-rd-north-wales",
+  "b2Prefix": "Galleries/projects/1010-e-kennedy-rd-north-wales",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2022",
+      "date": "2022-03-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 499594
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 15,
+          "name": "photo-04"
+        },
+        {
+          "n": 20,
+          "name": "photo-05"
+        },
+        {
+          "n": 25,
+          "name": "photo-06"
+        },
+        {
+          "n": 29,
+          "name": "photo-07"
+        },
+        {
+          "n": 34,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

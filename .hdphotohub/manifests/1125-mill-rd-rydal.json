@@ -1,0 +1,49 @@
+{
+  "slug": "1125-mill-rd-rydal",
+  "b2Prefix": "Galleries/projects/1125-mill-rd-rydal",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 964048
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 14,
+          "name": "photo-02"
+        },
+        {
+          "n": 26,
+          "name": "photo-03"
+        },
+        {
+          "n": 39,
+          "name": "photo-04"
+        },
+        {
+          "n": 52,
+          "name": "photo-05"
+        },
+        {
+          "n": 65,
+          "name": "photo-06"
+        },
+        {
+          "n": 77,
+          "name": "photo-07"
+        },
+        {
+          "n": 90,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

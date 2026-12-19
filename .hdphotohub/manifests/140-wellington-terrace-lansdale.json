@@ -1,0 +1,49 @@
+{
+  "slug": "140-wellington-terrace-lansdale",
+  "b2Prefix": "Galleries/projects/140-wellington-terrace-lansdale",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2022",
+      "date": "2022-11-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 800619
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 6,
+          "name": "photo-03"
+        },
+        {
+          "n": 9,
+          "name": "photo-04"
+        },
+        {
+          "n": 12,
+          "name": "photo-05"
+        },
+        {
+          "n": 15,
+          "name": "photo-06"
+        },
+        {
+          "n": 17,
+          "name": "photo-07"
+        },
+        {
+          "n": 20,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

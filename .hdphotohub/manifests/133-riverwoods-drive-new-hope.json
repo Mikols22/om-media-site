@@ -1,0 +1,49 @@
+{
+  "slug": "133-riverwoods-drive-new-hope",
+  "b2Prefix": "Galleries/projects/133-riverwoods-drive-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2021",
+      "date": "2021-02-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 215492
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 12,
+          "name": "photo-03"
+        },
+        {
+          "n": 18,
+          "name": "photo-04"
+        },
+        {
+          "n": 24,
+          "name": "photo-05"
+        },
+        {
+          "n": 30,
+          "name": "photo-06"
+        },
+        {
+          "n": 35,
+          "name": "photo-07"
+        },
+        {
+          "n": 41,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

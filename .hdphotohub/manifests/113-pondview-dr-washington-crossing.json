@@ -1,0 +1,49 @@
+{
+  "slug": "113-pondview-dr-washington-crossing",
+  "b2Prefix": "Galleries/projects/113-pondview-dr-washington-crossing",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2021",
+      "date": "2021-09-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 363805
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 13,
+          "name": "photo-02"
+        },
+        {
+          "n": 25,
+          "name": "photo-03"
+        },
+        {
+          "n": 37,
+          "name": "photo-04"
+        },
+        {
+          "n": 50,
+          "name": "photo-05"
+        },
+        {
+          "n": 62,
+          "name": "photo-06"
+        },
+        {
+          "n": 74,
+          "name": "photo-07"
+        },
+        {
+          "n": 86,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

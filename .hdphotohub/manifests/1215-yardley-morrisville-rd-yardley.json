@@ -1,0 +1,49 @@
+{
+  "slug": "1215-yardley-morrisville-rd-yardley",
+  "b2Prefix": "Galleries/projects/1215-yardley-morrisville-rd-yardley",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2021",
+      "date": "2021-11-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 424337
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 9,
+          "name": "photo-02"
+        },
+        {
+          "n": 16,
+          "name": "photo-03"
+        },
+        {
+          "n": 24,
+          "name": "photo-04"
+        },
+        {
+          "n": 31,
+          "name": "photo-05"
+        },
+        {
+          "n": 39,
+          "name": "photo-06"
+        },
+        {
+          "n": 46,
+          "name": "photo-07"
+        },
+        {
+          "n": 54,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

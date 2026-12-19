@@ -1,0 +1,75 @@
+{
+  "slug": "120-woodhill-rd-newtown",
+  "title": "120 Woodhill Rd, Newtown",
+  "type": "Real Estate",
+  "address": "120 Woodhill Rd, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Jay Spaziano",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "120 Woodhill Rd in Newtown — listing photography for Jay Spaziano, September 2021.",
+  "intro": [
+    "Photographed for Jay Spaziano's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2021",
+      "date": "2021-09-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 378098
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "120 Woodhill Rd, Newtown — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "120 Woodhill Rd, Newtown — photo 2"
+        },
+        {
+          "n": 16,
+          "name": "photo-03",
+          "alt": "120 Woodhill Rd, Newtown — photo 3"
+        },
+        {
+          "n": 23,
+          "name": "photo-04",
+          "alt": "120 Woodhill Rd, Newtown — photo 4"
+        },
+        {
+          "n": 30,
+          "name": "photo-05",
+          "alt": "120 Woodhill Rd, Newtown — photo 5"
+        },
+        {
+          "n": 37,
+          "name": "photo-06",
+          "alt": "120 Woodhill Rd, Newtown — photo 6"
+        },
+        {
+          "n": 45,
+          "name": "photo-07",
+          "alt": "120 Woodhill Rd, Newtown — photo 7"
+        },
+        {
+          "n": 52,
+          "name": "photo-08",
+          "alt": "120 Woodhill Rd, Newtown — photo 8"
+        }
+      ]
+    }
+  ]
+}

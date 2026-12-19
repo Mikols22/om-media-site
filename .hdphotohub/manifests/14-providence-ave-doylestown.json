@@ -1,0 +1,49 @@
+{
+  "slug": "14-providence-ave-doylestown",
+  "b2Prefix": "Galleries/projects/14-providence-ave-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2025",
+      "date": "2025-06-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2271299
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 15,
+          "name": "photo-04"
+        },
+        {
+          "n": 19,
+          "name": "photo-05"
+        },
+        {
+          "n": 24,
+          "name": "photo-06"
+        },
+        {
+          "n": 28,
+          "name": "photo-07"
+        },
+        {
+          "n": 33,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

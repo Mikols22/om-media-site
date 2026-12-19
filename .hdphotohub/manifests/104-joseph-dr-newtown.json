@@ -1,0 +1,49 @@
+{
+  "slug": "104-joseph-dr-newtown",
+  "b2Prefix": "Galleries/projects/104-joseph-dr-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2023",
+      "date": "2023-01-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 839185
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 19,
+          "name": "photo-02"
+        },
+        {
+          "n": 36,
+          "name": "photo-03"
+        },
+        {
+          "n": 54,
+          "name": "photo-04"
+        },
+        {
+          "n": 71,
+          "name": "photo-05"
+        },
+        {
+          "n": 89,
+          "name": "photo-06"
+        },
+        {
+          "n": 106,
+          "name": "photo-07"
+        },
+        {
+          "n": 124,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

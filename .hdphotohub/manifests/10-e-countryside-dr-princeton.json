@@ -1,0 +1,49 @@
+{
+  "slug": "10-e-countryside-dr-princeton",
+  "b2Prefix": "Galleries/projects/10-e-countryside-dr-princeton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2023",
+      "date": "2023-10-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1161656
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 9,
+          "name": "photo-02"
+        },
+        {
+          "n": 18,
+          "name": "photo-03"
+        },
+        {
+          "n": 26,
+          "name": "photo-04"
+        },
+        {
+          "n": 34,
+          "name": "photo-05"
+        },
+        {
+          "n": 42,
+          "name": "photo-06"
+        },
+        {
+          "n": 51,
+          "name": "photo-07"
+        },
+        {
+          "n": 59,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

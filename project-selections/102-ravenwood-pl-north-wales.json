@@ -1,0 +1,75 @@
+{
+  "slug": "102-ravenwood-pl-north-wales",
+  "title": "102 Ravenwood Pl, North Wales",
+  "type": "Real Estate",
+  "address": "102 Ravenwood Pl, North Wales, PA",
+  "locality": "North Wales, PA",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "102 Ravenwood Pl in North Wales — listing photography for Ali Jankowski, June 2024.",
+  "intro": [
+    "Photographed for Ali Jankowski's listing in June 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2024",
+      "date": "2024-06-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1521560
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "102 Ravenwood Pl, North Wales — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "102 Ravenwood Pl, North Wales — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "102 Ravenwood Pl, North Wales — photo 3"
+        },
+        {
+          "n": 17,
+          "name": "photo-04",
+          "alt": "102 Ravenwood Pl, North Wales — photo 4"
+        },
+        {
+          "n": 23,
+          "name": "photo-05",
+          "alt": "102 Ravenwood Pl, North Wales — photo 5"
+        },
+        {
+          "n": 28,
+          "name": "photo-06",
+          "alt": "102 Ravenwood Pl, North Wales — photo 6"
+        },
+        {
+          "n": 34,
+          "name": "photo-07",
+          "alt": "102 Ravenwood Pl, North Wales — photo 7"
+        },
+        {
+          "n": 39,
+          "name": "photo-08",
+          "alt": "102 Ravenwood Pl, North Wales — photo 8"
+        }
+      ]
+    }
+  ]
+}

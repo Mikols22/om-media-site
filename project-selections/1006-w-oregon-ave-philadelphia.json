@@ -1,0 +1,75 @@
+{
+  "slug": "1006-w-oregon-ave-philadelphia",
+  "title": "1006 W Oregon Ave, Philadelphia",
+  "type": "Real Estate",
+  "address": "1006 W Oregon Ave, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Juliana Martell",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "1006 W Oregon Ave in Philadelphia — listing photography for Juliana Martell, February 2022.",
+  "intro": [
+    "Photographed for Juliana Martell's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2022",
+      "date": "2022-02-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 475316
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "1006 W Oregon Ave, Philadelphia — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "1006 W Oregon Ave, Philadelphia — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "1006 W Oregon Ave, Philadelphia — photo 3"
+        },
+        {
+          "n": 15,
+          "name": "photo-04",
+          "alt": "1006 W Oregon Ave, Philadelphia — photo 4"
+        },
+        {
+          "n": 20,
+          "name": "photo-05",
+          "alt": "1006 W Oregon Ave, Philadelphia — photo 5"
+        },
+        {
+          "n": 25,
+          "name": "photo-06",
+          "alt": "1006 W Oregon Ave, Philadelphia — photo 6"
+        },
+        {
+          "n": 29,
+          "name": "photo-07",
+          "alt": "1006 W Oregon Ave, Philadelphia — photo 7"
+        },
+        {
+          "n": 34,
+          "name": "photo-08",
+          "alt": "1006 W Oregon Ave, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

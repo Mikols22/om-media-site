@@ -1,0 +1,49 @@
+{
+  "slug": "10-hickory-dr-doylestown",
+  "b2Prefix": "Galleries/projects/10-hickory-dr-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2025",
+      "date": "2025-05-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2210216
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 14,
+          "name": "photo-04"
+        },
+        {
+          "n": 19,
+          "name": "photo-05"
+        },
+        {
+          "n": 23,
+          "name": "photo-06"
+        },
+        {
+          "n": 28,
+          "name": "photo-07"
+        },
+        {
+          "n": 32,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

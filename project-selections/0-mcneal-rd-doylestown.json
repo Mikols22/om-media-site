@@ -1,0 +1,75 @@
+{
+  "slug": "0-mcneal-rd-doylestown",
+  "title": "0 McNeal Rd, Doylestown",
+  "type": "Real Estate",
+  "address": "0 McNeal Rd, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Doug Pearson",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "0 McNeal Rd in Doylestown — listing photography for Doug Pearson, June 2021.",
+  "intro": [
+    "Photographed for Doug Pearson's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2021",
+      "date": "2021-06-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 298036
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "0 McNeal Rd, Doylestown — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "0 McNeal Rd, Doylestown — photo 2"
+        },
+        {
+          "n": 5,
+          "name": "photo-03",
+          "alt": "0 McNeal Rd, Doylestown — photo 3"
+        },
+        {
+          "n": 7,
+          "name": "photo-04",
+          "alt": "0 McNeal Rd, Doylestown — photo 4"
+        },
+        {
+          "n": 10,
+          "name": "photo-05",
+          "alt": "0 McNeal Rd, Doylestown — photo 5"
+        },
+        {
+          "n": 12,
+          "name": "photo-06",
+          "alt": "0 McNeal Rd, Doylestown — photo 6"
+        },
+        {
+          "n": 14,
+          "name": "photo-07",
+          "alt": "0 McNeal Rd, Doylestown — photo 7"
+        },
+        {
+          "n": 16,
+          "name": "photo-08",
+          "alt": "0 McNeal Rd, Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

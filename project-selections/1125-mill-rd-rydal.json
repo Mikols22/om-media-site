@@ -1,0 +1,75 @@
+{
+  "slug": "1125-mill-rd-rydal",
+  "title": "1125 Mill Rd, Rydal",
+  "type": "Real Estate",
+  "address": "1125 Mill Rd, Rydal, PA",
+  "locality": "Rydal, PA",
+  "client": {
+    "name": "Team Whetzel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "1125 Mill Rd in Rydal — listing photography for Team Whetzel, May 2023.",
+  "intro": [
+    "Photographed for Team Whetzel's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 964048
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "1125 Mill Rd, Rydal — photo 1"
+        },
+        {
+          "n": 14,
+          "name": "photo-02",
+          "alt": "1125 Mill Rd, Rydal — photo 2"
+        },
+        {
+          "n": 26,
+          "name": "photo-03",
+          "alt": "1125 Mill Rd, Rydal — photo 3"
+        },
+        {
+          "n": 39,
+          "name": "photo-04",
+          "alt": "1125 Mill Rd, Rydal — photo 4"
+        },
+        {
+          "n": 52,
+          "name": "photo-05",
+          "alt": "1125 Mill Rd, Rydal — photo 5"
+        },
+        {
+          "n": 65,
+          "name": "photo-06",
+          "alt": "1125 Mill Rd, Rydal — photo 6"
+        },
+        {
+          "n": 77,
+          "name": "photo-07",
+          "alt": "1125 Mill Rd, Rydal — photo 7"
+        },
+        {
+          "n": 90,
+          "name": "photo-08",
+          "alt": "1125 Mill Rd, Rydal — photo 8"
+        }
+      ]
+    }
+  ]
+}

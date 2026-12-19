@@ -1,0 +1,75 @@
+{
+  "slug": "14-spruce-dr-holland",
+  "title": "14 Spruce Dr, Holland",
+  "type": "Real Estate",
+  "address": "14 Spruce Dr, Holland, PA",
+  "locality": "Holland, PA",
+  "client": {
+    "name": "Gina Spaziano",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "14 Spruce Dr in Holland — listing photography for Gina Spaziano, January 2021.",
+  "intro": [
+    "Photographed for Gina Spaziano's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2021",
+      "date": "2021-01-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 197538
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "14 Spruce Dr, Holland — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "14 Spruce Dr, Holland — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "14 Spruce Dr, Holland — photo 3"
+        },
+        {
+          "n": 17,
+          "name": "photo-04",
+          "alt": "14 Spruce Dr, Holland — photo 4"
+        },
+        {
+          "n": 23,
+          "name": "photo-05",
+          "alt": "14 Spruce Dr, Holland — photo 5"
+        },
+        {
+          "n": 28,
+          "name": "photo-06",
+          "alt": "14 Spruce Dr, Holland — photo 6"
+        },
+        {
+          "n": 34,
+          "name": "photo-07",
+          "alt": "14 Spruce Dr, Holland — photo 7"
+        },
+        {
+          "n": 39,
+          "name": "photo-08",
+          "alt": "14 Spruce Dr, Holland — photo 8"
+        }
+      ]
+    }
+  ]
+}

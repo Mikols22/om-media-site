@@ -1,0 +1,92 @@
+{
+  "slug": "1085-camp-trail-rd-quakertown",
+  "b2Prefix": "Galleries/projects/1085-camp-trail-rd-quakertown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2022",
+      "date": "2022-06-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 638402
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 12,
+          "name": "photo-03"
+        },
+        {
+          "n": 18,
+          "name": "photo-04"
+        },
+        {
+          "n": 24,
+          "name": "photo-05"
+        },
+        {
+          "n": 30,
+          "name": "photo-06"
+        },
+        {
+          "n": 35,
+          "name": "photo-07"
+        },
+        {
+          "n": 41,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s597440",
+      "label": "June 2022",
+      "date": "2022-06-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 597440
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 4,
+          "name": "photo-03"
+        },
+        {
+          "n": 6,
+          "name": "photo-04"
+        },
+        {
+          "n": 8,
+          "name": "photo-05"
+        },
+        {
+          "n": 10,
+          "name": "photo-06"
+        },
+        {
+          "n": 11,
+          "name": "photo-07"
+        },
+        {
+          "n": 13,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

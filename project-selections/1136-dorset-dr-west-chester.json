@@ -1,0 +1,177 @@
+{
+  "slug": "1136-dorset-dr-west-chester",
+  "title": "1136 Dorset Dr, West Chester",
+  "type": "Real Estate",
+  "address": "1136 Dorset Dr, West Chester, PA",
+  "locality": "West Chester, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "1136 Dorset Dr in West Chester — listing photography for Cary Simons, April 2025.",
+  "intro": [
+    "Photographed for Cary Simons's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2025",
+      "date": "2025-04-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2156640
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "1136 Dorset Dr, West Chester — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "1136 Dorset Dr, West Chester — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "1136 Dorset Dr, West Chester — photo 3"
+        },
+        {
+          "n": 14,
+          "name": "photo-04",
+          "alt": "1136 Dorset Dr, West Chester — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "1136 Dorset Dr, West Chester — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "1136 Dorset Dr, West Chester — photo 6"
+        },
+        {
+          "n": 27,
+          "name": "photo-07",
+          "alt": "1136 Dorset Dr, West Chester — photo 7"
+        },
+        {
+          "n": 31,
+          "name": "photo-08",
+          "alt": "1136 Dorset Dr, West Chester — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s2149977",
+      "label": "April 2025",
+      "date": "2025-04-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2149977
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "1136 Dorset Dr, West Chester — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "1136 Dorset Dr, West Chester — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "1136 Dorset Dr, West Chester — photo 3"
+        },
+        {
+          "n": 14,
+          "name": "photo-04",
+          "alt": "1136 Dorset Dr, West Chester — photo 4"
+        },
+        {
+          "n": 19,
+          "name": "photo-05",
+          "alt": "1136 Dorset Dr, West Chester — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "1136 Dorset Dr, West Chester — photo 6"
+        },
+        {
+          "n": 27,
+          "name": "photo-07",
+          "alt": "1136 Dorset Dr, West Chester — photo 7"
+        },
+        {
+          "n": 31,
+          "name": "photo-08",
+          "alt": "1136 Dorset Dr, West Chester — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s1450896",
+      "label": "May 2024",
+      "date": "2024-05-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1450896
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "1136 Dorset Dr, West Chester — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "1136 Dorset Dr, West Chester — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "1136 Dorset Dr, West Chester — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "1136 Dorset Dr, West Chester — photo 4"
+        },
+        {
+          "n": 25,
+          "name": "photo-05",
+          "alt": "1136 Dorset Dr, West Chester — photo 5"
+        },
+        {
+          "n": 31,
+          "name": "photo-06",
+          "alt": "1136 Dorset Dr, West Chester — photo 6"
+        },
+        {
+          "n": 37,
+          "name": "photo-07",
+          "alt": "1136 Dorset Dr, West Chester — photo 7"
+        },
+        {
+          "n": 43,
+          "name": "photo-08",
+          "alt": "1136 Dorset Dr, West Chester — photo 8"
+        }
+      ]
+    }
+  ]
+}

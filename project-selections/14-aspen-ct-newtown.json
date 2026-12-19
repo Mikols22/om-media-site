@@ -1,0 +1,75 @@
+{
+  "slug": "14-aspen-ct-newtown",
+  "title": "14 Aspen Ct, Newtown",
+  "type": "Real Estate",
+  "address": "14 Aspen Ct, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Madeline Jones",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "14 Aspen Ct in Newtown — listing photography for Madeline Jones, January 2021.",
+  "intro": [
+    "Photographed for Madeline Jones's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2021",
+      "date": "2021-01-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 192488
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "photo-01",
+          "alt": "14 Aspen Ct, Newtown — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "14 Aspen Ct, Newtown — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "14 Aspen Ct, Newtown — photo 3"
+        },
+        {
+          "n": 12,
+          "name": "photo-04",
+          "alt": "14 Aspen Ct, Newtown — photo 4"
+        },
+        {
+          "n": 15,
+          "name": "photo-05",
+          "alt": "14 Aspen Ct, Newtown — photo 5"
+        },
+        {
+          "n": 19,
+          "name": "photo-06",
+          "alt": "14 Aspen Ct, Newtown — photo 6"
+        },
+        {
+          "n": 22,
+          "name": "photo-07",
+          "alt": "14 Aspen Ct, Newtown — photo 7"
+        },
+        {
+          "n": 26,
+          "name": "photo-08",
+          "alt": "14 Aspen Ct, Newtown — photo 8"
+        }
+      ]
+    }
+  ]
+}

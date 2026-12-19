@@ -1,0 +1,75 @@
+{
+  "slug": "124-n-2nd-st-unit-401-philadelphia",
+  "title": "124 N 2nd St, Unit 401, Philadelphia",
+  "type": "Real Estate",
+  "address": "124 N 2nd St, Unit 401, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Valerie Patterson",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "124 N 2nd St, Unit 401 in Philadelphia — listing photography for Valerie Patterson, August 2023.",
+  "intro": [
+    "Photographed for Valerie Patterson's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2023",
+      "date": "2023-08-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1112673
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "124 N 2nd St, Unit 401, Philadelphia — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "124 N 2nd St, Unit 401, Philadelphia — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "124 N 2nd St, Unit 401, Philadelphia — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "124 N 2nd St, Unit 401, Philadelphia — photo 4"
+        },
+        {
+          "n": 26,
+          "name": "photo-05",
+          "alt": "124 N 2nd St, Unit 401, Philadelphia — photo 5"
+        },
+        {
+          "n": 32,
+          "name": "photo-06",
+          "alt": "124 N 2nd St, Unit 401, Philadelphia — photo 6"
+        },
+        {
+          "n": 38,
+          "name": "photo-07",
+          "alt": "124 N 2nd St, Unit 401, Philadelphia — photo 7"
+        },
+        {
+          "n": 44,
+          "name": "photo-08",
+          "alt": "124 N 2nd St, Unit 401, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

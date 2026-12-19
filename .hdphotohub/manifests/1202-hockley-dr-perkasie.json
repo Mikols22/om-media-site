@@ -1,0 +1,49 @@
+{
+  "slug": "1202-hockley-dr-perkasie",
+  "b2Prefix": "Galleries/projects/1202-hockley-dr-perkasie",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2025",
+      "date": "2025-03-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2090964
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 14,
+          "name": "photo-03"
+        },
+        {
+          "n": 21,
+          "name": "photo-04"
+        },
+        {
+          "n": 28,
+          "name": "photo-05"
+        },
+        {
+          "n": 35,
+          "name": "photo-06"
+        },
+        {
+          "n": 41,
+          "name": "photo-07"
+        },
+        {
+          "n": 48,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

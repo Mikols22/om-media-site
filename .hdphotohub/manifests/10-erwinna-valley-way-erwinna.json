@@ -1,0 +1,49 @@
+{
+  "slug": "10-erwinna-valley-way-erwinna",
+  "b2Prefix": "Galleries/projects/10-erwinna-valley-way-erwinna",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2022",
+      "date": "2022-06-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 623025
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 10,
+          "name": "photo-02"
+        },
+        {
+          "n": 20,
+          "name": "photo-03"
+        },
+        {
+          "n": 29,
+          "name": "photo-04"
+        },
+        {
+          "n": 39,
+          "name": "photo-05"
+        },
+        {
+          "n": 48,
+          "name": "photo-06"
+        },
+        {
+          "n": 58,
+          "name": "photo-07"
+        },
+        {
+          "n": 67,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

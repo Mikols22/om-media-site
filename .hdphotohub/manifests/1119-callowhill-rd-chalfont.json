@@ -1,0 +1,49 @@
+{
+  "slug": "1119-callowhill-rd-chalfont",
+  "b2Prefix": "Galleries/projects/1119-callowhill-rd-chalfont",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2022",
+      "date": "2022-07-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 651756
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 12,
+          "name": "photo-02"
+        },
+        {
+          "n": 22,
+          "name": "photo-03"
+        },
+        {
+          "n": 33,
+          "name": "photo-04"
+        },
+        {
+          "n": 44,
+          "name": "photo-05"
+        },
+        {
+          "n": 55,
+          "name": "photo-06"
+        },
+        {
+          "n": 65,
+          "name": "photo-07"
+        },
+        {
+          "n": 76,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

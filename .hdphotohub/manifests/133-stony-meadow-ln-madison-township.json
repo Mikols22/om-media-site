@@ -1,0 +1,49 @@
+{
+  "slug": "133-stony-meadow-ln-madison-township",
+  "b2Prefix": "Galleries/projects/133-stony-meadow-ln-madison-township",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2024",
+      "date": "2024-05-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1479217
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 9,
+          "name": "photo-02"
+        },
+        {
+          "n": 17,
+          "name": "photo-03"
+        },
+        {
+          "n": 25,
+          "name": "photo-04"
+        },
+        {
+          "n": 34,
+          "name": "photo-05"
+        },
+        {
+          "n": 42,
+          "name": "photo-06"
+        },
+        {
+          "n": 50,
+          "name": "photo-07"
+        },
+        {
+          "n": 58,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

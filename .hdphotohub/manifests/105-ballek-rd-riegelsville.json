@@ -1,0 +1,49 @@
+{
+  "slug": "105-ballek-rd-riegelsville",
+  "b2Prefix": "Galleries/projects/105-ballek-rd-riegelsville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2022",
+      "date": "2022-03-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 517427
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 9,
+          "name": "photo-02"
+        },
+        {
+          "n": 17,
+          "name": "photo-03"
+        },
+        {
+          "n": 25,
+          "name": "photo-04"
+        },
+        {
+          "n": 34,
+          "name": "photo-05"
+        },
+        {
+          "n": 42,
+          "name": "photo-06"
+        },
+        {
+          "n": 50,
+          "name": "photo-07"
+        },
+        {
+          "n": 58,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

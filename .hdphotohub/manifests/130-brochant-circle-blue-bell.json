@@ -1,0 +1,49 @@
+{
+  "slug": "130-brochant-circle-blue-bell",
+  "b2Prefix": "Galleries/projects/130-brochant-circle-blue-bell",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2021",
+      "date": "2021-11-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 423677
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 13,
+          "name": "photo-02"
+        },
+        {
+          "n": 24,
+          "name": "photo-03"
+        },
+        {
+          "n": 36,
+          "name": "photo-04"
+        },
+        {
+          "n": 48,
+          "name": "photo-05"
+        },
+        {
+          "n": 60,
+          "name": "photo-06"
+        },
+        {
+          "n": 71,
+          "name": "photo-07"
+        },
+        {
+          "n": 83,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

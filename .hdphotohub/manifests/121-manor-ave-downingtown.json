@@ -1,0 +1,49 @@
+{
+  "slug": "121-manor-ave-downingtown",
+  "b2Prefix": "Galleries/projects/121-manor-ave-downingtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2022",
+      "date": "2022-01-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 456581
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 13,
+          "name": "photo-02"
+        },
+        {
+          "n": 24,
+          "name": "photo-03"
+        },
+        {
+          "n": 36,
+          "name": "photo-04"
+        },
+        {
+          "n": 48,
+          "name": "photo-05"
+        },
+        {
+          "n": 60,
+          "name": "photo-06"
+        },
+        {
+          "n": 71,
+          "name": "photo-07"
+        },
+        {
+          "n": 83,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

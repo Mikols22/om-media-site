@@ -23,6 +23,12 @@ export const project: Project = {
   shoots: [
     {
       id: "main",
+      label: "October 2023",
+      date: "2023-10-04",
+      source: { system: "hdphotohub", siteId: 1163029 },
+    },
+    {
+      id: "s387211",
       date: "2021-10-06",
       source: { system: "hdphotohub", siteId: 387211 },
     },
@@ -46,13 +52,21 @@ export const project: Project = {
   ],
 
   images: [
-    image("main", "01-building.jpg", "The converted building"),
-    image("main", "02-street.jpg", "The building on Locust Street"),
-    image("main", "03-living.jpg", "The open living space"),
-    image("main", "04-kitchen.jpg", "The kitchen"),
-    image("main", "05-steps.jpg", "The raised living area"),
-    image("main", "06-balcony.jpg", "The balcony"),
-    image("main", "07-lobby.jpg", "The lobby"),
-    image("main", "08-fitness.jpg", "The fitness room"),
+    image("main", "01-photo-01.jpg", "1101 Locust St, Philadelphia — photo 1"),
+    image("main", "02-photo-02.jpg", "1101 Locust St, Philadelphia — photo 2"),
+    image("main", "03-photo-03.jpg", "1101 Locust St, Philadelphia — photo 3"),
+    image("main", "04-photo-04.jpg", "1101 Locust St, Philadelphia — photo 4"),
+    image("main", "05-photo-05.jpg", "1101 Locust St, Philadelphia — photo 5"),
+    image("main", "06-photo-06.jpg", "1101 Locust St, Philadelphia — photo 6"),
+    image("main", "07-photo-07.jpg", "1101 Locust St, Philadelphia — photo 7"),
+    image("main", "08-photo-08.jpg", "1101 Locust St, Philadelphia — photo 8"),
+    image("s387211", "01-building.jpg", "The converted building"),
+    image("s387211", "02-street.jpg", "The building on Locust Street"),
+    image("s387211", "03-living.jpg", "The open living space"),
+    image("s387211", "04-kitchen.jpg", "The kitchen"),
+    image("s387211", "05-steps.jpg", "The raised living area"),
+    image("s387211", "06-balcony.jpg", "The balcony"),
+    image("s387211", "07-lobby.jpg", "The lobby"),
+    image("s387211", "08-fitness.jpg", "The fitness room"),
   ],
 };

@@ -1,0 +1,75 @@
+{
+  "slug": "102-brierley-ct-downingtown",
+  "title": "102 Brierley Ct, Downingtown",
+  "type": "Real Estate",
+  "address": "102 Brierley Ct, Downingtown, PA",
+  "locality": "Downingtown, PA",
+  "client": {
+    "name": "Mark Hildebrand",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "102 Brierley Ct in Downingtown — listing photography for Mark Hildebrand, May 2021.",
+  "intro": [
+    "Photographed for Mark Hildebrand's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2021",
+      "date": "2021-05-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 258873
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "102 Brierley Ct, Downingtown — photo 1"
+        },
+        {
+          "n": 12,
+          "name": "photo-02",
+          "alt": "102 Brierley Ct, Downingtown — photo 2"
+        },
+        {
+          "n": 24,
+          "name": "photo-03",
+          "alt": "102 Brierley Ct, Downingtown — photo 3"
+        },
+        {
+          "n": 35,
+          "name": "photo-04",
+          "alt": "102 Brierley Ct, Downingtown — photo 4"
+        },
+        {
+          "n": 47,
+          "name": "photo-05",
+          "alt": "102 Brierley Ct, Downingtown — photo 5"
+        },
+        {
+          "n": 58,
+          "name": "photo-06",
+          "alt": "102 Brierley Ct, Downingtown — photo 6"
+        },
+        {
+          "n": 70,
+          "name": "photo-07",
+          "alt": "102 Brierley Ct, Downingtown — photo 7"
+        },
+        {
+          "n": 81,
+          "name": "photo-08",
+          "alt": "102 Brierley Ct, Downingtown — photo 8"
+        }
+      ]
+    }
+  ]
+}

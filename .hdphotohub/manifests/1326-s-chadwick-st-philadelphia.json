@@ -1,0 +1,49 @@
+{
+  "slug": "1326-s-chadwick-st-philadelphia",
+  "b2Prefix": "Galleries/projects/1326-s-chadwick-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2024",
+      "date": "2024-06-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1509656
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 15,
+          "name": "photo-04"
+        },
+        {
+          "n": 20,
+          "name": "photo-05"
+        },
+        {
+          "n": 25,
+          "name": "photo-06"
+        },
+        {
+          "n": 29,
+          "name": "photo-07"
+        },
+        {
+          "n": 34,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

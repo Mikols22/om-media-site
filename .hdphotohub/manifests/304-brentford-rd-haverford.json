@@ -52,6 +52,49 @@
           "name": "terrace"
         }
       ]
+    },
+    {
+      "id": "s2217836",
+      "label": "May 2025",
+      "date": "2025-05-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2217836
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 16,
+          "name": "photo-02"
+        },
+        {
+          "n": 32,
+          "name": "photo-03"
+        },
+        {
+          "n": 47,
+          "name": "photo-04"
+        },
+        {
+          "n": 63,
+          "name": "photo-05"
+        },
+        {
+          "n": 78,
+          "name": "photo-06"
+        },
+        {
+          "n": 94,
+          "name": "photo-07"
+        },
+        {
+          "n": 109,
+          "name": "photo-08"
+        }
+      ]
     }
   ]
 }

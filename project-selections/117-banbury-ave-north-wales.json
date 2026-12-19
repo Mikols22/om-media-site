@@ -1,0 +1,75 @@
+{
+  "slug": "117-banbury-ave-north-wales",
+  "title": "117 Banbury Ave, North Wales",
+  "type": "Real Estate",
+  "address": "117 Banbury Ave, North Wales, PA",
+  "locality": "North Wales, PA",
+  "client": {
+    "name": "Marissa Holmes",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "117 Banbury Ave in North Wales — listing photography for Marissa Holmes, March 2023.",
+  "intro": [
+    "Photographed for Marissa Holmes's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2023",
+      "date": "2023-03-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 889888
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "117 Banbury Ave, North Wales — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "117 Banbury Ave, North Wales — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "117 Banbury Ave, North Wales — photo 3"
+        },
+        {
+          "n": 15,
+          "name": "photo-04",
+          "alt": "117 Banbury Ave, North Wales — photo 4"
+        },
+        {
+          "n": 19,
+          "name": "photo-05",
+          "alt": "117 Banbury Ave, North Wales — photo 5"
+        },
+        {
+          "n": 24,
+          "name": "photo-06",
+          "alt": "117 Banbury Ave, North Wales — photo 6"
+        },
+        {
+          "n": 28,
+          "name": "photo-07",
+          "alt": "117 Banbury Ave, North Wales — photo 7"
+        },
+        {
+          "n": 33,
+          "name": "photo-08",
+          "alt": "117 Banbury Ave, North Wales — photo 8"
+        }
+      ]
+    }
+  ]
+}

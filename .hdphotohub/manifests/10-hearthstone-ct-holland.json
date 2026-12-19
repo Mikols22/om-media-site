@@ -1,0 +1,49 @@
+{
+  "slug": "10-hearthstone-ct-holland",
+  "b2Prefix": "Galleries/projects/10-hearthstone-ct-holland",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2022",
+      "date": "2022-04-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 531209
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 13,
+          "name": "photo-04"
+        },
+        {
+          "n": 16,
+          "name": "photo-05"
+        },
+        {
+          "n": 20,
+          "name": "photo-06"
+        },
+        {
+          "n": 24,
+          "name": "photo-07"
+        },
+        {
+          "n": 28,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -80,6 +80,57 @@
           "alt": "The garden terrace"
         }
       ]
+    },
+    {
+      "id": "s2217836",
+      "label": "May 2025",
+      "date": "2025-05-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2217836
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "304 Brentford Rd, Haverford — photo 1"
+        },
+        {
+          "n": 16,
+          "name": "photo-02",
+          "alt": "304 Brentford Rd, Haverford — photo 2"
+        },
+        {
+          "n": 32,
+          "name": "photo-03",
+          "alt": "304 Brentford Rd, Haverford — photo 3"
+        },
+        {
+          "n": 47,
+          "name": "photo-04",
+          "alt": "304 Brentford Rd, Haverford — photo 4"
+        },
+        {
+          "n": 63,
+          "name": "photo-05",
+          "alt": "304 Brentford Rd, Haverford — photo 5"
+        },
+        {
+          "n": 78,
+          "name": "photo-06",
+          "alt": "304 Brentford Rd, Haverford — photo 6"
+        },
+        {
+          "n": 94,
+          "name": "photo-07",
+          "alt": "304 Brentford Rd, Haverford — photo 7"
+        },
+        {
+          "n": 109,
+          "name": "photo-08",
+          "alt": "304 Brentford Rd, Haverford — photo 8"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,75 @@
+{
+  "slug": "110-windover-ln-doylestown",
+  "title": "110 Windover Ln, Doylestown",
+  "type": "Real Estate",
+  "address": "110 Windover Ln, Doylestown, PA",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Jeff Lavine",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "110 Windover Ln in Doylestown — listing photography for Jeff Lavine, December 2020.",
+  "intro": [
+    "Photographed for Jeff Lavine's listing in December 2020: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2020",
+      "date": "2020-12-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 186800
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "110 Windover Ln, Doylestown — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "110 Windover Ln, Doylestown — photo 2"
+        },
+        {
+          "n": 15,
+          "name": "photo-03",
+          "alt": "110 Windover Ln, Doylestown — photo 3"
+        },
+        {
+          "n": 22,
+          "name": "photo-04",
+          "alt": "110 Windover Ln, Doylestown — photo 4"
+        },
+        {
+          "n": 30,
+          "name": "photo-05",
+          "alt": "110 Windover Ln, Doylestown — photo 5"
+        },
+        {
+          "n": 37,
+          "name": "photo-06",
+          "alt": "110 Windover Ln, Doylestown — photo 6"
+        },
+        {
+          "n": 44,
+          "name": "photo-07",
+          "alt": "110 Windover Ln, Doylestown — photo 7"
+        },
+        {
+          "n": 51,
+          "name": "photo-08",
+          "alt": "110 Windover Ln, Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

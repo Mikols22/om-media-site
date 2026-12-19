@@ -1,0 +1,75 @@
+{
+  "slug": "1212-lakemont-rd-villanova",
+  "title": "1212 Lakemont Rd, Villanova",
+  "type": "Real Estate",
+  "address": "1212 Lakemont Rd, Villanova, PA",
+  "locality": "Villanova, PA",
+  "client": {
+    "name": "Ali Ogelsby",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "1212 Lakemont Rd in Villanova — listing photography for Ali Ogelsby, July 2021.",
+  "intro": [
+    "Photographed for Ali Ogelsby's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2021",
+      "date": "2021-07-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 320749
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "photo-01",
+          "alt": "1212 Lakemont Rd, Villanova — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "1212 Lakemont Rd, Villanova — photo 2"
+        },
+        {
+          "n": 21,
+          "name": "photo-03",
+          "alt": "1212 Lakemont Rd, Villanova — photo 3"
+        },
+        {
+          "n": 31,
+          "name": "photo-04",
+          "alt": "1212 Lakemont Rd, Villanova — photo 4"
+        },
+        {
+          "n": 42,
+          "name": "photo-05",
+          "alt": "1212 Lakemont Rd, Villanova — photo 5"
+        },
+        {
+          "n": 52,
+          "name": "photo-06",
+          "alt": "1212 Lakemont Rd, Villanova — photo 6"
+        },
+        {
+          "n": 62,
+          "name": "photo-07",
+          "alt": "1212 Lakemont Rd, Villanova — photo 7"
+        },
+        {
+          "n": 72,
+          "name": "photo-08",
+          "alt": "1212 Lakemont Rd, Villanova — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "10-vintage-farm-ln-newtown",
+  "b2Prefix": "Galleries/projects/10-vintage-farm-ln-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2021",
+      "date": "2021-06-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 287298
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 15,
+          "name": "photo-02"
+        },
+        {
+          "n": 29,
+          "name": "photo-03"
+        },
+        {
+          "n": 43,
+          "name": "photo-04"
+        },
+        {
+          "n": 56,
+          "name": "photo-05"
+        },
+        {
+          "n": 70,
+          "name": "photo-06"
+        },
+        {
+          "n": 84,
+          "name": "photo-07"
+        },
+        {
+          "n": 98,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "126-short-rd-doylestown",
+  "b2Prefix": "Galleries/projects/126-short-rd-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2025",
+      "date": "2025-09-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2493583
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 14,
+          "name": "photo-03"
+        },
+        {
+          "n": 20,
+          "name": "photo-04"
+        },
+        {
+          "n": 27,
+          "name": "photo-05"
+        },
+        {
+          "n": 33,
+          "name": "photo-06"
+        },
+        {
+          "n": 40,
+          "name": "photo-07"
+        },
+        {
+          "n": 46,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

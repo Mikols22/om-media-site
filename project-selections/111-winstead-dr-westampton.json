@@ -1,0 +1,75 @@
+{
+  "slug": "111-winstead-dr-westampton",
+  "title": "111 Winstead Dr, Westampton",
+  "type": "Real Estate",
+  "address": "111 Winstead Dr, Westampton, NJ",
+  "locality": "Westampton, NJ",
+  "client": {
+    "name": "Tara DiBianca-Coldwell Banker Hearthside",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "111 Winstead Dr in Westampton — listing photography for Tara DiBianca-Coldwell Banker Hearthside, August 2024.",
+  "intro": [
+    "Photographed for Tara DiBianca-Coldwell Banker Hearthside's listing in August 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2024",
+      "date": "2024-08-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1643080
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "111 Winstead Dr, Westampton — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "111 Winstead Dr, Westampton — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "111 Winstead Dr, Westampton — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "111 Winstead Dr, Westampton — photo 4"
+        },
+        {
+          "n": 13,
+          "name": "photo-05",
+          "alt": "111 Winstead Dr, Westampton — photo 5"
+        },
+        {
+          "n": 16,
+          "name": "photo-06",
+          "alt": "111 Winstead Dr, Westampton — photo 6"
+        },
+        {
+          "n": 19,
+          "name": "photo-07",
+          "alt": "111 Winstead Dr, Westampton — photo 7"
+        },
+        {
+          "n": 22,
+          "name": "photo-08",
+          "alt": "111 Winstead Dr, Westampton — photo 8"
+        }
+      ]
+    }
+  ]
+}

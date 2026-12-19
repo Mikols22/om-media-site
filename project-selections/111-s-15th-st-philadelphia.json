@@ -1,0 +1,75 @@
+{
+  "slug": "111-s-15th-st-philadelphia",
+  "title": "111 S 15th St, Philadelphia",
+  "type": "Real Estate",
+  "address": "111 S 15th St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "111 S 15th St in Philadelphia — listing photography for Caryn Black, March 2021.",
+  "intro": [
+    "Photographed for Caryn Black's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2021",
+      "date": "2021-03-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 225125
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "111 S 15th St, Philadelphia — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "111 S 15th St, Philadelphia — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "111 S 15th St, Philadelphia — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "111 S 15th St, Philadelphia — photo 4"
+        },
+        {
+          "n": 11,
+          "name": "photo-05",
+          "alt": "111 S 15th St, Philadelphia — photo 5"
+        },
+        {
+          "n": 14,
+          "name": "photo-06",
+          "alt": "111 S 15th St, Philadelphia — photo 6"
+        },
+        {
+          "n": 16,
+          "name": "photo-07",
+          "alt": "111 S 15th St, Philadelphia — photo 7"
+        },
+        {
+          "n": 19,
+          "name": "photo-08",
+          "alt": "111 S 15th St, Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

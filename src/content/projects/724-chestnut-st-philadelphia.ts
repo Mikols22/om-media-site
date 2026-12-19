@@ -26,6 +26,12 @@ export const project: Project = {
       date: "2023-07-01",
       source: { system: "hdphotohub", siteId: 1027729 },
     },
+    {
+      id: "s1027725",
+      label: "July 2023",
+      date: "2023-07-01",
+      source: { system: "hdphotohub", siteId: 1027725 },
+    },
   ],
 
   address: "724 Chestnut St, Philadelphia, PA",
@@ -55,5 +61,13 @@ export const project: Project = {
     image("main", "07-closet.jpg", "The walk-in closet"),
     image("main", "08-bath.jpg", "The primary bath"),
     image("main", "09-shower.jpg", "The guest shower in dark tile"),
+    image("s1027725", "01-photo-01.jpg", "724 Chestnut St, Philadelphia — photo 1"),
+    image("s1027725", "02-photo-02.jpg", "724 Chestnut St, Philadelphia — photo 2"),
+    image("s1027725", "03-photo-03.jpg", "724 Chestnut St, Philadelphia — photo 3"),
+    image("s1027725", "04-photo-04.jpg", "724 Chestnut St, Philadelphia — photo 4"),
+    image("s1027725", "05-photo-05.jpg", "724 Chestnut St, Philadelphia — photo 5"),
+    image("s1027725", "06-photo-06.jpg", "724 Chestnut St, Philadelphia — photo 6"),
+    image("s1027725", "07-photo-07.jpg", "724 Chestnut St, Philadelphia — photo 7"),
+    image("s1027725", "08-photo-08.jpg", "724 Chestnut St, Philadelphia — photo 8"),
   ],
 };

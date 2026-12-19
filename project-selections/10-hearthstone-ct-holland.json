@@ -1,0 +1,75 @@
+{
+  "slug": "10-hearthstone-ct-holland",
+  "title": "10 Hearthstone Ct, Holland",
+  "type": "Real Estate",
+  "address": "10 Hearthstone Ct, Holland, PA",
+  "locality": "Holland, PA",
+  "client": {
+    "name": "Clinton Polchan",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "10 Hearthstone Ct in Holland — listing photography for Clinton Polchan, April 2022.",
+  "intro": [
+    "Photographed for Clinton Polchan's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2022",
+      "date": "2022-04-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 531209
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "10 Hearthstone Ct, Holland — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "10 Hearthstone Ct, Holland — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "10 Hearthstone Ct, Holland — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "10 Hearthstone Ct, Holland — photo 4"
+        },
+        {
+          "n": 16,
+          "name": "photo-05",
+          "alt": "10 Hearthstone Ct, Holland — photo 5"
+        },
+        {
+          "n": 20,
+          "name": "photo-06",
+          "alt": "10 Hearthstone Ct, Holland — photo 6"
+        },
+        {
+          "n": 24,
+          "name": "photo-07",
+          "alt": "10 Hearthstone Ct, Holland — photo 7"
+        },
+        {
+          "n": 28,
+          "name": "photo-08",
+          "alt": "10 Hearthstone Ct, Holland — photo 8"
+        }
+      ]
+    }
+  ]
+}

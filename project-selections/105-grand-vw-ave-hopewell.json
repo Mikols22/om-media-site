@@ -1,0 +1,75 @@
+{
+  "slug": "105-grand-vw-ave-hopewell",
+  "title": "105 Grand Vw Ave, Hopewell",
+  "type": "Real Estate",
+  "address": "105 Grand Vw Ave, Hopewell, NJ",
+  "locality": "Hopewell, NJ",
+  "client": {
+    "name": "Yael Zakut",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "105 Grand Vw Ave in Hopewell — listing photography for Yael Zakut, April 2023.",
+  "intro": [
+    "Photographed for Yael Zakut's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2023",
+      "date": "2023-04-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 933457
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "105 Grand Vw Ave, Hopewell — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "105 Grand Vw Ave, Hopewell — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "105 Grand Vw Ave, Hopewell — photo 3"
+        },
+        {
+          "n": 12,
+          "name": "photo-04",
+          "alt": "105 Grand Vw Ave, Hopewell — photo 4"
+        },
+        {
+          "n": 16,
+          "name": "photo-05",
+          "alt": "105 Grand Vw Ave, Hopewell — photo 5"
+        },
+        {
+          "n": 20,
+          "name": "photo-06",
+          "alt": "105 Grand Vw Ave, Hopewell — photo 6"
+        },
+        {
+          "n": 23,
+          "name": "photo-07",
+          "alt": "105 Grand Vw Ave, Hopewell — photo 7"
+        },
+        {
+          "n": 27,
+          "name": "photo-08",
+          "alt": "105 Grand Vw Ave, Hopewell — photo 8"
+        }
+      ]
+    }
+  ]
+}

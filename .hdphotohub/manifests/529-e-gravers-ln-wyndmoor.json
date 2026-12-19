@@ -52,6 +52,49 @@
           "name": "garden"
         }
       ]
+    },
+    {
+      "id": "s638527",
+      "label": "June 2022",
+      "date": "2022-06-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 638527
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 12,
+          "name": "photo-03"
+        },
+        {
+          "n": 17,
+          "name": "photo-04"
+        },
+        {
+          "n": 22,
+          "name": "photo-05"
+        },
+        {
+          "n": 27,
+          "name": "photo-06"
+        },
+        {
+          "n": 34,
+          "name": "photo-07"
+        },
+        {
+          "n": 38,
+          "name": "photo-08"
+        }
+      ]
     }
   ]
 }

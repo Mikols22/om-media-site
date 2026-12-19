@@ -1,0 +1,75 @@
+{
+  "slug": "10-bailey-farm-rd-pittstown",
+  "title": "10 Bailey Farm Rd, Pittstown",
+  "type": "Real Estate",
+  "address": "10 Bailey Farm Rd, Pittstown, NJ",
+  "locality": "Pittstown, NJ",
+  "client": {
+    "name": "Stefan Dahlmark",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "10 Bailey Farm Rd in Pittstown — listing photography for Stefan Dahlmark, November 2021.",
+  "intro": [
+    "Photographed for Stefan Dahlmark's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2021",
+      "date": "2021-11-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 409440
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "10 Bailey Farm Rd, Pittstown — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "10 Bailey Farm Rd, Pittstown — photo 2"
+        },
+        {
+          "n": 17,
+          "name": "photo-03",
+          "alt": "10 Bailey Farm Rd, Pittstown — photo 3"
+        },
+        {
+          "n": 25,
+          "name": "photo-04",
+          "alt": "10 Bailey Farm Rd, Pittstown — photo 4"
+        },
+        {
+          "n": 34,
+          "name": "photo-05",
+          "alt": "10 Bailey Farm Rd, Pittstown — photo 5"
+        },
+        {
+          "n": 42,
+          "name": "photo-06",
+          "alt": "10 Bailey Farm Rd, Pittstown — photo 6"
+        },
+        {
+          "n": 50,
+          "name": "photo-07",
+          "alt": "10 Bailey Farm Rd, Pittstown — photo 7"
+        },
+        {
+          "n": 58,
+          "name": "photo-08",
+          "alt": "10 Bailey Farm Rd, Pittstown — photo 8"
+        }
+      ]
+    }
+  ]
+}

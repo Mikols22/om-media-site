@@ -1,0 +1,166 @@
+{
+  "slug": "1-center-st-doylestown",
+  "b2Prefix": "Galleries/projects/1-center-st-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2026",
+      "date": "2026-03-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2884169
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 5,
+          "name": "photo-03"
+        },
+        {
+          "n": 7,
+          "name": "photo-04"
+        },
+        {
+          "n": 8,
+          "name": "photo-05"
+        },
+        {
+          "n": 10,
+          "name": "photo-06"
+        },
+        {
+          "n": 12,
+          "name": "photo-07"
+        },
+        {
+          "n": 14,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s2610673",
+      "label": "October 2025",
+      "date": "2025-10-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2610673
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 4,
+          "name": "photo-03"
+        },
+        {
+          "n": 5,
+          "name": "photo-04"
+        },
+        {
+          "n": 7,
+          "name": "photo-05"
+        },
+        {
+          "n": 8,
+          "name": "photo-06"
+        },
+        {
+          "n": 10,
+          "name": "photo-07"
+        },
+        {
+          "n": 11,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s2178564",
+      "label": "May 2025",
+      "date": "2025-05-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2178564
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        }
+      ]
+    },
+    {
+      "id": "s2056014",
+      "label": "March 2025",
+      "date": "2025-03-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2056014
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 12,
+          "name": "photo-03"
+        },
+        {
+          "n": 18,
+          "name": "photo-04"
+        },
+        {
+          "n": 23,
+          "name": "photo-05"
+        },
+        {
+          "n": 29,
+          "name": "photo-06"
+        },
+        {
+          "n": 34,
+          "name": "photo-07"
+        },
+        {
+          "n": 40,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

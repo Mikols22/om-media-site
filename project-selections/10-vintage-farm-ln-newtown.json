@@ -1,0 +1,75 @@
+{
+  "slug": "10-vintage-farm-ln-newtown",
+  "title": "10 Vintage Farm Ln, Newtown",
+  "type": "Real Estate",
+  "address": "10 Vintage Farm Ln, Newtown, PA",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "Louise Williamson",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "10 Vintage Farm Ln in Newtown — listing photography for Louise Williamson, June 2021.",
+  "intro": [
+    "Photographed for Louise Williamson's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2021",
+      "date": "2021-06-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 287298
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "10 Vintage Farm Ln, Newtown — photo 1"
+        },
+        {
+          "n": 15,
+          "name": "photo-02",
+          "alt": "10 Vintage Farm Ln, Newtown — photo 2"
+        },
+        {
+          "n": 29,
+          "name": "photo-03",
+          "alt": "10 Vintage Farm Ln, Newtown — photo 3"
+        },
+        {
+          "n": 43,
+          "name": "photo-04",
+          "alt": "10 Vintage Farm Ln, Newtown — photo 4"
+        },
+        {
+          "n": 56,
+          "name": "photo-05",
+          "alt": "10 Vintage Farm Ln, Newtown — photo 5"
+        },
+        {
+          "n": 70,
+          "name": "photo-06",
+          "alt": "10 Vintage Farm Ln, Newtown — photo 6"
+        },
+        {
+          "n": 84,
+          "name": "photo-07",
+          "alt": "10 Vintage Farm Ln, Newtown — photo 7"
+        },
+        {
+          "n": 98,
+          "name": "photo-08",
+          "alt": "10 Vintage Farm Ln, Newtown — photo 8"
+        }
+      ]
+    }
+  ]
+}

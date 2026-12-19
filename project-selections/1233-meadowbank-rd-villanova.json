@@ -1,0 +1,75 @@
+{
+  "slug": "1233-meadowbank-rd-villanova",
+  "title": "1233 Meadowbank Rd, Villanova",
+  "type": "Real Estate",
+  "address": "1233 Meadowbank Rd, Villanova, PA",
+  "locality": "Villanova, PA",
+  "client": {
+    "name": "Sarah West",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "1233 Meadowbank Rd in Villanova — listing photography for Sarah West, September 2023.",
+  "intro": [
+    "Photographed for Sarah West's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2023",
+      "date": "2023-09-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1142330
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "1233 Meadowbank Rd, Villanova — photo 1"
+        },
+        {
+          "n": 19,
+          "name": "photo-02",
+          "alt": "1233 Meadowbank Rd, Villanova — photo 2"
+        },
+        {
+          "n": 38,
+          "name": "photo-03",
+          "alt": "1233 Meadowbank Rd, Villanova — photo 3"
+        },
+        {
+          "n": 56,
+          "name": "photo-04",
+          "alt": "1233 Meadowbank Rd, Villanova — photo 4"
+        },
+        {
+          "n": 75,
+          "name": "photo-05",
+          "alt": "1233 Meadowbank Rd, Villanova — photo 5"
+        },
+        {
+          "n": 93,
+          "name": "photo-06",
+          "alt": "1233 Meadowbank Rd, Villanova — photo 6"
+        },
+        {
+          "n": 112,
+          "name": "photo-07",
+          "alt": "1233 Meadowbank Rd, Villanova — photo 7"
+        },
+        {
+          "n": 130,
+          "name": "photo-08",
+          "alt": "1233 Meadowbank Rd, Villanova — photo 8"
+        }
+      ]
+    }
+  ]
+}

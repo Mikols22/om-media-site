@@ -1,0 +1,49 @@
+{
+  "slug": "130-e-court-st-doylestown",
+  "b2Prefix": "Galleries/projects/130-e-court-st-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2023",
+      "date": "2023-02-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 858459
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 22,
+          "name": "photo-02"
+        },
+        {
+          "n": 44,
+          "name": "photo-03"
+        },
+        {
+          "n": 65,
+          "name": "photo-04"
+        },
+        {
+          "n": 87,
+          "name": "photo-05"
+        },
+        {
+          "n": 108,
+          "name": "photo-06"
+        },
+        {
+          "n": 130,
+          "name": "photo-07"
+        },
+        {
+          "n": 151,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}
