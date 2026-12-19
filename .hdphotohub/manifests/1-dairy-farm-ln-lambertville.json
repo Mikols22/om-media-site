@@ -1,0 +1,57 @@
+{
+  "slug": "1-dairy-farm-ln-lambertville",
+  "b2Prefix": "Galleries/projects/1-dairy-farm-ln-lambertville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-04-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 929229
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "drive"
+        },
+        {
+          "n": 8,
+          "name": "foyer"
+        },
+        {
+          "n": 14,
+          "name": "living-room"
+        },
+        {
+          "n": 16,
+          "name": "dining"
+        },
+        {
+          "n": 17,
+          "name": "kitchen"
+        },
+        {
+          "n": 20,
+          "name": "family-room"
+        },
+        {
+          "n": 30,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 40,
+          "name": "deck"
+        },
+        {
+          "n": 42,
+          "name": "pool"
+        }
+      ]
+    }
+  ]
+}

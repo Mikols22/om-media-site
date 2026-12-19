@@ -1,0 +1,57 @@
+{
+  "slug": "205-wecks-pond-rd-new-hope",
+  "b2Prefix": "Galleries/projects/205-wecks-pond-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-05-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 957124
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "aerial"
+        },
+        {
+          "n": 3,
+          "name": "pool-aerial"
+        },
+        {
+          "n": 7,
+          "name": "fountain"
+        },
+        {
+          "n": 9,
+          "name": "foyer"
+        },
+        {
+          "n": 12,
+          "name": "library"
+        },
+        {
+          "n": 16,
+          "name": "dining"
+        },
+        {
+          "n": 26,
+          "name": "kitchen"
+        },
+        {
+          "n": 34,
+          "name": "billiards"
+        },
+        {
+          "n": 56,
+          "name": "pool-house"
+        },
+        {
+          "n": 59,
+          "name": "pavilion"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "546-rockbridge-rd-nazareth",
+  "title": "546 Rockbridge Rd, Nazareth",
+  "type": "Real Estate",
+  "address": "546 Rockbridge Rd, Nazareth, PA",
+  "locality": "Nazareth, PA",
+  "client": {
+    "name": "Katie Werner",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A brick colonial in Nazareth with a pool lit by lanterns at dusk, a billiards room, a stone-fireplace family room and a white kitchen.",
+  "intro": [
+    "Shot at dusk for the pool and the lanterns, and again by day for the rooms. The house is large and traditional, with a curving stair, a billiards room, a family room around a stone fireplace and a big white kitchen; the aerial shows it on open farmland."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-04-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 922292
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "dusk",
+          "alt": "The brick colonial at dusk"
+        },
+        {
+          "n": 3,
+          "name": "pool-dusk",
+          "alt": "The pool and lanterns at dusk"
+        },
+        {
+          "n": 8,
+          "name": "pool",
+          "alt": "The pool and the back of the house"
+        },
+        {
+          "n": 17,
+          "name": "aerial",
+          "alt": "The house in the fields from the air"
+        },
+        {
+          "n": 20,
+          "name": "stair",
+          "alt": "The curving stair"
+        },
+        {
+          "n": 21,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 29,
+          "name": "billiards",
+          "alt": "The billiards room"
+        },
+        {
+          "n": 33,
+          "name": "family-room",
+          "alt": "The family room and stone fireplace"
+        },
+        {
+          "n": 39,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 51,
+          "name": "office",
+          "alt": "The study"
+        }
+      ]
+    }
+  ]
+}

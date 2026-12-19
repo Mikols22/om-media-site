@@ -1,0 +1,85 @@
+{
+  "slug": "42-ettl-cir-princeton",
+  "title": "42 Ettl Cir, Princeton",
+  "type": "Real Estate",
+  "address": "42 Ettl Cir, Princeton, NJ",
+  "locality": "Princeton, NJ",
+  "client": {
+    "name": "Amanda Botwood",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A colonial in Princeton with a pool and pavilion, an outdoor kitchen, a library and a white kitchen with a marble island.",
+  "intro": [
+    "A family house with a strong outdoor side — a freeform pool, a pavilion, a patio with an outdoor kitchen — and inside a library with built-ins, a family room with a fireplace, and a big white kitchen."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-05-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 955210
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The colonial across its lawn"
+        },
+        {
+          "n": 9,
+          "name": "patio",
+          "alt": "The patio and outdoor kitchen"
+        },
+        {
+          "n": 12,
+          "name": "pool",
+          "alt": "The pool and pavilion"
+        },
+        {
+          "n": 14,
+          "name": "pool-wide",
+          "alt": "The pool and the back of the house"
+        },
+        {
+          "n": 21,
+          "name": "foyer",
+          "alt": "The foyer and stair"
+        },
+        {
+          "n": 23,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 25,
+          "name": "library",
+          "alt": "The library"
+        },
+        {
+          "n": 31,
+          "name": "kitchen",
+          "alt": "The kitchen and its marble island"
+        },
+        {
+          "n": 37,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 52,
+          "name": "lower-level",
+          "alt": "The finished lower level"
+        }
+      ]
+    }
+  ]
+}

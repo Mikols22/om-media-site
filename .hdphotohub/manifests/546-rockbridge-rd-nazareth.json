@@ -1,0 +1,57 @@
+{
+  "slug": "546-rockbridge-rd-nazareth",
+  "b2Prefix": "Galleries/projects/546-rockbridge-rd-nazareth",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-04-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 922292
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "dusk"
+        },
+        {
+          "n": 3,
+          "name": "pool-dusk"
+        },
+        {
+          "n": 8,
+          "name": "pool"
+        },
+        {
+          "n": 17,
+          "name": "aerial"
+        },
+        {
+          "n": 20,
+          "name": "stair"
+        },
+        {
+          "n": 21,
+          "name": "dining"
+        },
+        {
+          "n": 29,
+          "name": "billiards"
+        },
+        {
+          "n": 33,
+          "name": "family-room"
+        },
+        {
+          "n": 39,
+          "name": "kitchen"
+        },
+        {
+          "n": 51,
+          "name": "office"
+        }
+      ]
+    }
+  ]
+}

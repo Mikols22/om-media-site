@@ -1,0 +1,57 @@
+{
+  "slug": "2025-freeh-ln-quakertown",
+  "b2Prefix": "Galleries/projects/2025-freeh-ln-quakertown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-06-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 996715
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "drive"
+        },
+        {
+          "n": 4,
+          "name": "stream-terrace"
+        },
+        {
+          "n": 8,
+          "name": "fire-pit"
+        },
+        {
+          "n": 14,
+          "name": "brick-house"
+        },
+        {
+          "n": 17,
+          "name": "arch"
+        },
+        {
+          "n": 21,
+          "name": "pond"
+        },
+        {
+          "n": 37,
+          "name": "aerial"
+        },
+        {
+          "n": 44,
+          "name": "den"
+        },
+        {
+          "n": 51,
+          "name": "kitchen"
+        },
+        {
+          "n": 58,
+          "name": "dining"
+        }
+      ]
+    }
+  ]
+}

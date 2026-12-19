@@ -1,0 +1,86 @@
+{
+  "slug": "205-wecks-pond-rd-new-hope",
+  "title": "205 Wecks Pond Rd, New Hope",
+  "type": "Real Estate",
+  "address": "205 Wecks Pond Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Ali Jankowski",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone and stucco estate in the woods of New Hope — a library, a lower-level billiards room, a terraced pool and a timber pool pavilion.",
+  "intro": [
+    "A big house deep in the trees, with a fountain court at the front and a terraced pool garden at the back finished by a timber-roofed pool pavilion. Inside, a two-storey foyer, a cherry-panelled library and a lower level with billiards and a bar."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-05-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 957124
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "aerial",
+          "alt": "The estate in the woods from the air"
+        },
+        {
+          "n": 3,
+          "name": "pool-aerial",
+          "alt": "The pool and house from above"
+        },
+        {
+          "n": 7,
+          "name": "fountain",
+          "alt": "The front fountain court"
+        },
+        {
+          "n": 9,
+          "name": "foyer",
+          "alt": "The two-storey foyer"
+        },
+        {
+          "n": 12,
+          "name": "library",
+          "alt": "The library"
+        },
+        {
+          "n": 16,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 26,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 34,
+          "name": "billiards",
+          "alt": "The lower-level billiards room"
+        },
+        {
+          "n": 56,
+          "name": "pool-house",
+          "alt": "The pool house"
+        },
+        {
+          "n": 59,
+          "name": "pavilion",
+          "alt": "Inside the pool pavilion"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "6336-e-valley-green-rd-flourtown",
+  "b2Prefix": "Galleries/projects/6336-e-valley-green-rd-flourtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-05-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 965846
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "porch"
+        },
+        {
+          "n": 6,
+          "name": "living-room"
+        },
+        {
+          "n": 8,
+          "name": "den"
+        },
+        {
+          "n": 14,
+          "name": "bedroom"
+        },
+        {
+          "n": 18,
+          "name": "kitchen"
+        },
+        {
+          "n": 22,
+          "name": "dining"
+        },
+        {
+          "n": 29,
+          "name": "yard"
+        }
+      ]
+    }
+  ]
+}

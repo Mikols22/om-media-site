@@ -1,0 +1,85 @@
+{
+  "slug": "1-dairy-farm-ln-lambertville",
+  "title": "1 Dairy Farm Ln, Lambertville",
+  "type": "Real Estate",
+  "address": "1 Dairy Farm Ln, Lambertville, NJ",
+  "locality": "Lambertville, NJ",
+  "client": {
+    "name": "Octavia Clark",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A colonial on open land in Lambertville with a long drive, a two-storey foyer, a stone-fireplace family room, a deck and a pool.",
+  "intro": [
+    "A family house set back on a long drive with open land around it. Inside: a two-storey foyer, a family room around a stone fireplace, a cherry kitchen. Outside: a deck and a pool overlooking the fields."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-04-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 929229
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house across its lawn"
+        },
+        {
+          "n": 5,
+          "name": "drive",
+          "alt": "The long drive"
+        },
+        {
+          "n": 8,
+          "name": "foyer",
+          "alt": "The two-storey foyer"
+        },
+        {
+          "n": 14,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 16,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 17,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 20,
+          "name": "family-room",
+          "alt": "The family room and stone fireplace"
+        },
+        {
+          "n": 30,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 40,
+          "name": "deck",
+          "alt": "The deck"
+        },
+        {
+          "n": 42,
+          "name": "pool",
+          "alt": "The pool"
+        }
+      ]
+    }
+  ]
+}

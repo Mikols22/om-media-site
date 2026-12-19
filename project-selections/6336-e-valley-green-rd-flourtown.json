@@ -1,0 +1,75 @@
+{
+  "slug": "6336-e-valley-green-rd-flourtown",
+  "title": "6336 E Valley Green Rd, Flourtown",
+  "type": "Real Estate",
+  "address": "6336 E Valley Green Rd, Flourtown, PA",
+  "locality": "Flourtown, PA",
+  "client": {
+    "name": "Team Whetzel",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A colonial in Flourtown with a front porch, a den with built-ins, a beamed bedroom and a deep, green back yard.",
+  "intro": [
+    "A classic old house on a village street, decorated with real personality: a dining room in bold red wallpaper, a den with black built-ins, a bedroom under timber beams. The back yard is long and green."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-05-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 965846
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The house on its street"
+        },
+        {
+          "n": 5,
+          "name": "porch",
+          "alt": "The front porch"
+        },
+        {
+          "n": 6,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 8,
+          "name": "den",
+          "alt": "The den and its built-ins"
+        },
+        {
+          "n": 14,
+          "name": "bedroom",
+          "alt": "A bedroom under the beams"
+        },
+        {
+          "n": 18,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 22,
+          "name": "dining",
+          "alt": "The dining room in red"
+        },
+        {
+          "n": 29,
+          "name": "yard",
+          "alt": "The back yard"
+        }
+      ]
+    }
+  ]
+}

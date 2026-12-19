@@ -1,0 +1,57 @@
+{
+  "slug": "42-ettl-cir-princeton",
+  "b2Prefix": "Galleries/projects/42-ettl-cir-princeton",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-05-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 955210
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 9,
+          "name": "patio"
+        },
+        {
+          "n": 12,
+          "name": "pool"
+        },
+        {
+          "n": 14,
+          "name": "pool-wide"
+        },
+        {
+          "n": 21,
+          "name": "foyer"
+        },
+        {
+          "n": 23,
+          "name": "family-room"
+        },
+        {
+          "n": 25,
+          "name": "library"
+        },
+        {
+          "n": 31,
+          "name": "kitchen"
+        },
+        {
+          "n": 37,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 52,
+          "name": "lower-level"
+        }
+      ]
+    }
+  ]
+}

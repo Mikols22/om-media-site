@@ -1,0 +1,57 @@
+{
+  "slug": "368-thompson-mill-rd-new-hope",
+  "b2Prefix": "Galleries/projects/368-thompson-mill-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-05-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 985337
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "gate"
+        },
+        {
+          "n": 2,
+          "name": "front"
+        },
+        {
+          "n": 4,
+          "name": "gardens"
+        },
+        {
+          "n": 7,
+          "name": "garden-path"
+        },
+        {
+          "n": 8,
+          "name": "barn"
+        },
+        {
+          "n": 14,
+          "name": "house"
+        },
+        {
+          "n": 15,
+          "name": "door"
+        },
+        {
+          "n": 23,
+          "name": "aerial"
+        },
+        {
+          "n": 26,
+          "name": "overhead"
+        },
+        {
+          "n": 28,
+          "name": "estate"
+        }
+      ]
+    }
+  ]
+}

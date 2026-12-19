@@ -1,0 +1,57 @@
+{
+  "slug": "156-s-main-st-new-hope",
+  "b2Prefix": "Galleries/projects/156-s-main-st-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-06-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1027339
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "river"
+        },
+        {
+          "n": 5,
+          "name": "river-view"
+        },
+        {
+          "n": 7,
+          "name": "aerial"
+        },
+        {
+          "n": 15,
+          "name": "living-room"
+        },
+        {
+          "n": 31,
+          "name": "family-room"
+        },
+        {
+          "n": 32,
+          "name": "kitchen"
+        },
+        {
+          "n": 38,
+          "name": "dining"
+        },
+        {
+          "n": 39,
+          "name": "sunroom"
+        },
+        {
+          "n": 51,
+          "name": "deck"
+        },
+        {
+          "n": 56,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

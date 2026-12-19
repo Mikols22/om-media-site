@@ -1,0 +1,86 @@
+{
+  "slug": "2025-freeh-ln-quakertown",
+  "title": "2025 Freeh Ln, Quakertown",
+  "type": "Real Estate",
+  "address": "2025 Freeh Ln, Quakertown, PA",
+  "locality": "Quakertown, PA",
+  "client": {
+    "name": "Caryn Black",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A brick modernist house in the woods in Quakertown — a stream with a stone terrace, a pond, a curved kitchen and terracotta floors.",
+  "intro": [
+    "A one-of-a-kind house, built in brick with tall narrow windows and arches, set in woods with a stream, a pond and a fire pit. Inside, terracotta floors, fireplaces, a curved white kitchen and a black steel stair. The set covers the grounds first, because they're half the appeal."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-06-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 996715
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "drive",
+          "alt": "The drive through the woods"
+        },
+        {
+          "n": 4,
+          "name": "stream-terrace",
+          "alt": "The stone terrace by the stream"
+        },
+        {
+          "n": 8,
+          "name": "fire-pit",
+          "alt": "The fire pit in the woods"
+        },
+        {
+          "n": 14,
+          "name": "brick-house",
+          "alt": "The brick house and its tall windows"
+        },
+        {
+          "n": 17,
+          "name": "arch",
+          "alt": "The brick arch"
+        },
+        {
+          "n": 21,
+          "name": "pond",
+          "alt": "The house by the pond"
+        },
+        {
+          "n": 37,
+          "name": "aerial",
+          "alt": "The house in the woods from above"
+        },
+        {
+          "n": 44,
+          "name": "den",
+          "alt": "The den in charcoal"
+        },
+        {
+          "n": 51,
+          "name": "kitchen",
+          "alt": "The kitchen and its curved island"
+        },
+        {
+          "n": 58,
+          "name": "dining",
+          "alt": "The dining room and fireplace"
+        }
+      ]
+    }
+  ]
+}
