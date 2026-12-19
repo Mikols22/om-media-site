@@ -1,0 +1,49 @@
+{
+  "slug": "restaurant-newtown",
+  "b2Prefix": "Galleries/projects/restaurant-newtown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2023",
+      "date": "2023-12-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1238374
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 11,
+          "name": "photo-04"
+        },
+        {
+          "n": 14,
+          "name": "photo-05"
+        },
+        {
+          "n": 17,
+          "name": "photo-06"
+        },
+        {
+          "n": 21,
+          "name": "photo-07"
+        },
+        {
+          "n": 24,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

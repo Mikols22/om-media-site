@@ -8,9 +8,17 @@
   "date": "2026-03-30",
   "shootId": "main",
   "shootLabel": "Shoot",
-  "source": { "system": "hdphotohub", "siteId": 2931966 },
-  "client": { "name": "Louise Williamson", "role": "Listing Agent" },
-  "industries": ["real-estate", "architecture"],
+  "source": {
+    "system": "hdphotohub",
+    "siteId": 2931966
+  },
+  "client": {
+    "name": "Louise Williamson",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
   "services": [
     "Architectural photography",
     "Interior photography",
@@ -23,15 +31,55 @@
     "The balcony frames are the ones to look at twice. You are standing directly over moving water."
   ],
   "images": [
-    { "n": 4, "name": "mill-from-river", "alt": "The red mill building seen from the water" },
-    { "n": 9, "name": "complex-dam", "alt": "The Waterworks along the dam" },
-    { "n": 10, "name": "aerial-valley", "alt": "The river valley from the air" },
-    { "n": 18, "name": "window-wall", "alt": "The window wall over the river" },
-    { "n": 27, "name": "balcony", "alt": "From the balcony above the dam" },
-    { "n": 14, "name": "kitchen", "alt": "The kitchen and its bar seating" },
-    { "n": 15, "name": "dining", "alt": "Dining in front of the windows" },
-    { "n": 22, "name": "bath", "alt": "The bath and its glass shower" },
-    { "n": 35, "name": "entrance-sign", "alt": "The Waterworks entrance" },
-    { "n": 39, "name": "courtyard", "alt": "The brick courtyard and stair" }
+    {
+      "n": 4,
+      "name": "mill-from-river",
+      "alt": "The red mill building seen from the water"
+    },
+    {
+      "n": 9,
+      "name": "complex-dam",
+      "alt": "The Waterworks along the dam"
+    },
+    {
+      "n": 10,
+      "name": "aerial-valley",
+      "alt": "The river valley from the air"
+    },
+    {
+      "n": 18,
+      "name": "window-wall",
+      "alt": "The window wall over the river"
+    },
+    {
+      "n": 27,
+      "name": "balcony",
+      "alt": "From the balcony above the dam"
+    },
+    {
+      "n": 14,
+      "name": "kitchen",
+      "alt": "The kitchen and its bar seating"
+    },
+    {
+      "n": 15,
+      "name": "dining",
+      "alt": "Dining in front of the windows"
+    },
+    {
+      "n": 22,
+      "name": "bath",
+      "alt": "The bath and its glass shower"
+    },
+    {
+      "n": 35,
+      "name": "entrance-sign",
+      "alt": "The Waterworks entrance"
+    },
+    {
+      "n": 39,
+      "name": "courtyard",
+      "alt": "The brick courtyard and stair"
+    }
   ]
 }

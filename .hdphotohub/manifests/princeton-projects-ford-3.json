@@ -1,0 +1,146 @@
+{
+  "slug": "princeton-projects-ford-3",
+  "b2Prefix": "Galleries/projects/princeton-projects-ford-3",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2023",
+      "date": "2023-03-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 898863
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 33,
+          "name": "photo-02"
+        },
+        {
+          "n": 65,
+          "name": "photo-03"
+        },
+        {
+          "n": 98,
+          "name": "photo-04"
+        },
+        {
+          "n": 130,
+          "name": "photo-05"
+        },
+        {
+          "n": 162,
+          "name": "photo-06"
+        }
+      ]
+    },
+    {
+      "id": "s789281",
+      "label": "November 2022",
+      "date": "2022-11-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 789281
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 13,
+          "name": "photo-04"
+        },
+        {
+          "n": 17,
+          "name": "photo-05"
+        },
+        {
+          "n": 21,
+          "name": "photo-06"
+        }
+      ]
+    },
+    {
+      "id": "s789273",
+      "label": "November 2022",
+      "date": "2022-11-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 789273
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 12,
+          "name": "photo-04"
+        },
+        {
+          "n": 16,
+          "name": "photo-05"
+        },
+        {
+          "n": 20,
+          "name": "photo-06"
+        }
+      ]
+    },
+    {
+      "id": "s251842",
+      "label": "April 2021",
+      "date": "2021-04-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 251842
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 12,
+          "name": "photo-02"
+        },
+        {
+          "n": 22,
+          "name": "photo-03"
+        },
+        {
+          "n": 33,
+          "name": "photo-04"
+        },
+        {
+          "n": 43,
+          "name": "photo-05"
+        },
+        {
+          "n": 54,
+          "name": "photo-06"
+        }
+      ]
+    }
+  ]
+}

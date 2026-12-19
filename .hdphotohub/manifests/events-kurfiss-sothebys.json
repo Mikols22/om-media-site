@@ -1,0 +1,135 @@
+{
+  "slug": "events-kurfiss-sothebys",
+  "b2Prefix": "Galleries/projects/events-kurfiss-sothebys",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2025",
+      "date": "2025-02-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1940088
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 16,
+          "name": "photo-02"
+        },
+        {
+          "n": 32,
+          "name": "photo-03"
+        },
+        {
+          "n": 47,
+          "name": "photo-04"
+        },
+        {
+          "n": 62,
+          "name": "photo-05"
+        },
+        {
+          "n": 77,
+          "name": "photo-06"
+        },
+        {
+          "n": 93,
+          "name": "photo-07"
+        },
+        {
+          "n": 108,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s1329515",
+      "label": "March 2024",
+      "date": "2024-03-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1329515
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 19,
+          "name": "photo-02"
+        },
+        {
+          "n": 36,
+          "name": "photo-03"
+        },
+        {
+          "n": 54,
+          "name": "photo-04"
+        },
+        {
+          "n": 72,
+          "name": "photo-05"
+        },
+        {
+          "n": 90,
+          "name": "photo-06"
+        },
+        {
+          "n": 107,
+          "name": "photo-07"
+        },
+        {
+          "n": 125,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s949004",
+      "label": "May 2023",
+      "date": "2023-05-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 949004
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 27,
+          "name": "photo-02"
+        },
+        {
+          "n": 54,
+          "name": "photo-03"
+        },
+        {
+          "n": 80,
+          "name": "photo-04"
+        },
+        {
+          "n": 107,
+          "name": "photo-05"
+        },
+        {
+          "n": 133,
+          "name": "photo-06"
+        },
+        {
+          "n": 160,
+          "name": "photo-07"
+        },
+        {
+          "n": 186,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

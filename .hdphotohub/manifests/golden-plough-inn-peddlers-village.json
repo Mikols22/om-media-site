@@ -1,0 +1,49 @@
+{
+  "slug": "golden-plough-inn-peddlers-village",
+  "b2Prefix": "Galleries/projects/golden-plough-inn-peddlers-village",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2024",
+      "date": "2024-10-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1754878
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 10,
+          "name": "photo-02"
+        },
+        {
+          "n": 19,
+          "name": "photo-03"
+        },
+        {
+          "n": 28,
+          "name": "photo-04"
+        },
+        {
+          "n": 37,
+          "name": "photo-05"
+        },
+        {
+          "n": 46,
+          "name": "photo-06"
+        },
+        {
+          "n": 55,
+          "name": "photo-07"
+        },
+        {
+          "n": 64,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

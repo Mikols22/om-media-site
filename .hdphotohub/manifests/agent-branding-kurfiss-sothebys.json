@@ -1,0 +1,68 @@
+{
+  "slug": "agent-branding-kurfiss-sothebys",
+  "b2Prefix": "Galleries/projects/agent-branding-kurfiss-sothebys",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2021",
+      "date": "2021-10-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 412060
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 9,
+          "name": "photo-02"
+        },
+        {
+          "n": 18,
+          "name": "photo-03"
+        },
+        {
+          "n": 27,
+          "name": "photo-04"
+        },
+        {
+          "n": 35,
+          "name": "photo-05"
+        }
+      ]
+    },
+    {
+      "id": "s400185",
+      "label": "October 2021",
+      "date": "2021-10-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 400185
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 11,
+          "name": "photo-03"
+        },
+        {
+          "n": 17,
+          "name": "photo-04"
+        },
+        {
+          "n": 22,
+          "name": "photo-05"
+        }
+      ]
+    }
+  ]
+}

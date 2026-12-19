@@ -1,0 +1,41 @@
+{
+  "slug": "podcast-gemmi-construction",
+  "b2Prefix": "Galleries/projects/podcast-gemmi-construction",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2025",
+      "date": "2025-12-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2696994
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 9,
+          "name": "photo-02"
+        },
+        {
+          "n": 17,
+          "name": "photo-03"
+        },
+        {
+          "n": 26,
+          "name": "photo-04"
+        },
+        {
+          "n": 34,
+          "name": "photo-05"
+        },
+        {
+          "n": 42,
+          "name": "photo-06"
+        }
+      ]
+    }
+  ]
+}

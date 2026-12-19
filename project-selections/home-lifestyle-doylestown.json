@@ -1,0 +1,101 @@
+{
+  "slug": "home-lifestyle-doylestown",
+  "title": "Home Lifestyle — Doylestown",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "industries": [
+    "lifestyle"
+  ],
+  "services": [
+    "Lifestyle photography",
+    "Portrait photography"
+  ],
+  "description": "Lifestyle pictures made in new Doylestown homes — a family in the kitchen and a homeowner at the front door.",
+  "intro": [
+    "A builder's finished houses look better with people in them. These sessions put the owners back in their homes for the marketing pictures."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2023",
+      "date": "2023-11-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1216091
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Home Lifestyle — Doylestown — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "Home Lifestyle — Doylestown — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "Home Lifestyle — Doylestown — photo 3"
+        },
+        {
+          "n": 5,
+          "name": "photo-04",
+          "alt": "Home Lifestyle — Doylestown — photo 4"
+        },
+        {
+          "n": 6,
+          "name": "photo-05",
+          "alt": "Home Lifestyle — Doylestown — photo 5"
+        },
+        {
+          "n": 7,
+          "name": "photo-06",
+          "alt": "Home Lifestyle — Doylestown — photo 6"
+        }
+      ]
+    },
+    {
+      "id": "s452581",
+      "label": "January 2022",
+      "date": "2022-01-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 452581
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Home Lifestyle — Doylestown — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "Home Lifestyle — Doylestown — photo 2"
+        },
+        {
+          "n": 16,
+          "name": "photo-03",
+          "alt": "Home Lifestyle — Doylestown — photo 3"
+        },
+        {
+          "n": 24,
+          "name": "photo-04",
+          "alt": "Home Lifestyle — Doylestown — photo 4"
+        },
+        {
+          "n": 31,
+          "name": "photo-05",
+          "alt": "Home Lifestyle — Doylestown — photo 5"
+        },
+        {
+          "n": 39,
+          "name": "photo-06",
+          "alt": "Home Lifestyle — Doylestown — photo 6"
+        }
+      ]
+    }
+  ]
+}

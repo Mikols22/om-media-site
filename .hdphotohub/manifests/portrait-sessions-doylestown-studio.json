@@ -1,0 +1,434 @@
+{
+  "slug": "portrait-sessions-doylestown-studio",
+  "b2Prefix": "Galleries/projects/portrait-sessions-doylestown-studio",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2026",
+      "date": "2026-04-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2937817
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 5,
+          "name": "photo-03"
+        }
+      ]
+    },
+    {
+      "id": "s2624907",
+      "label": "October 2025",
+      "date": "2025-10-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2624907
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 10,
+          "name": "photo-04"
+        }
+      ]
+    },
+    {
+      "id": "s2510018",
+      "label": "September 2025",
+      "date": "2025-09-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2510018
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 4,
+          "name": "photo-03"
+        },
+        {
+          "n": 5,
+          "name": "photo-04"
+        }
+      ]
+    },
+    {
+      "id": "s2448608",
+      "label": "August 2025",
+      "date": "2025-08-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2448608
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 5,
+          "name": "photo-03"
+        },
+        {
+          "n": 7,
+          "name": "photo-04"
+        }
+      ]
+    },
+    {
+      "id": "s2313626",
+      "label": "July 2025",
+      "date": "2025-07-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2313626
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 6,
+          "name": "photo-03"
+        },
+        {
+          "n": 8,
+          "name": "photo-04"
+        }
+      ]
+    },
+    {
+      "id": "s2308272",
+      "label": "June 2025",
+      "date": "2025-06-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2308272
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 4,
+          "name": "photo-03"
+        },
+        {
+          "n": 5,
+          "name": "photo-04"
+        }
+      ]
+    },
+    {
+      "id": "s1924524",
+      "label": "January 2025",
+      "date": "2025-01-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1924524
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 4,
+          "name": "photo-03"
+        },
+        {
+          "n": 6,
+          "name": "photo-04"
+        }
+      ]
+    },
+    {
+      "id": "s1868623",
+      "label": "January 2025",
+      "date": "2025-01-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1868623
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 4,
+          "name": "photo-03"
+        },
+        {
+          "n": 6,
+          "name": "photo-04"
+        }
+      ]
+    },
+    {
+      "id": "s1557880",
+      "label": "June 2024",
+      "date": "2024-06-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1557880
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 6,
+          "name": "photo-03"
+        },
+        {
+          "n": 8,
+          "name": "photo-04"
+        }
+      ]
+    },
+    {
+      "id": "s1479285",
+      "label": "June 2024",
+      "date": "2024-06-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1479285
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 6,
+          "name": "photo-03"
+        },
+        {
+          "n": 9,
+          "name": "photo-04"
+        }
+      ]
+    },
+    {
+      "id": "s1343522",
+      "label": "March 2024",
+      "date": "2024-03-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1343522
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 12,
+          "name": "photo-04"
+        }
+      ]
+    },
+    {
+      "id": "s1310251",
+      "label": "February 2024",
+      "date": "2024-02-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1310251
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 13,
+          "name": "photo-04"
+        }
+      ]
+    },
+    {
+      "id": "s1301674",
+      "label": "February 2024",
+      "date": "2024-02-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1301674
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 49,
+          "name": "photo-02"
+        },
+        {
+          "n": 98,
+          "name": "photo-03"
+        },
+        {
+          "n": 146,
+          "name": "photo-04"
+        }
+      ]
+    },
+    {
+      "id": "s909465",
+      "label": "March 2023",
+      "date": "2023-03-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 909465
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 11,
+          "name": "photo-03"
+        },
+        {
+          "n": 16,
+          "name": "photo-04"
+        }
+      ]
+    },
+    {
+      "id": "s445439",
+      "label": "December 2021",
+      "date": "2021-12-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 445439
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 11,
+          "name": "photo-02"
+        },
+        {
+          "n": 20,
+          "name": "photo-03"
+        },
+        {
+          "n": 30,
+          "name": "photo-04"
+        }
+      ]
+    },
+    {
+      "id": "s194780",
+      "label": "January 2021",
+      "date": "2021-01-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 194780
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 12,
+          "name": "photo-04"
+        }
+      ]
+    }
+  ]
+}

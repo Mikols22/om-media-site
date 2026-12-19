@@ -1,0 +1,95 @@
+{
+  "slug": "headshots-associated-design-studio",
+  "title": "Headshots — Associated Design Studio",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Associated Design Studio",
+    "role": "Client"
+  },
+  "industries": [
+    "headshots"
+  ],
+  "services": [
+    "Headshots",
+    "Portrait photography"
+  ],
+  "description": "Bright, informal headshots for the team at Associated Design Studio.",
+  "intro": [
+    "A design studio wanted portraits with some warmth in them, so these lean light and relaxed — white backgrounds and natural expressions rather than the formal corporate look."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2024",
+      "date": "2024-10-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1730239
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Headshots — Associated Design Studio — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "Headshots — Associated Design Studio — photo 2"
+        },
+        {
+          "n": 11,
+          "name": "photo-03",
+          "alt": "Headshots — Associated Design Studio — photo 3"
+        },
+        {
+          "n": 15,
+          "name": "photo-04",
+          "alt": "Headshots — Associated Design Studio — photo 4"
+        },
+        {
+          "n": 20,
+          "name": "photo-05",
+          "alt": "Headshots — Associated Design Studio — photo 5"
+        }
+      ]
+    },
+    {
+      "id": "s1421504",
+      "label": "May 2024",
+      "date": "2024-05-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1421504
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "photo-01",
+          "alt": "Headshots — Associated Design Studio — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "Headshots — Associated Design Studio — photo 2"
+        },
+        {
+          "n": 5,
+          "name": "photo-03",
+          "alt": "Headshots — Associated Design Studio — photo 3"
+        },
+        {
+          "n": 6,
+          "name": "photo-04",
+          "alt": "Headshots — Associated Design Studio — photo 4"
+        },
+        {
+          "n": 8,
+          "name": "photo-05",
+          "alt": "Headshots — Associated Design Studio — photo 5"
+        }
+      ]
+    }
+  ]
+}

@@ -8,9 +8,17 @@
   "date": "2026-02-16",
   "shootId": "main",
   "shootLabel": "Shoot",
-  "source": { "system": "hdphotohub", "siteId": 2817574 },
-  "client": { "name": "Mary Mazza", "role": "Listing Agent" },
-  "industries": ["real-estate", "architecture"],
+  "source": {
+    "system": "hdphotohub",
+    "siteId": 2817574
+  },
+  "client": {
+    "name": "Mary Mazza",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
   "services": [
     "Architectural photography",
     "Interior photography",
@@ -23,15 +31,55 @@
     "The aerial is of the canal rather than the house. Washington Crossing in snow is most of what the address means."
   ],
   "images": [
-    { "n": 7, "name": "front-elevation", "alt": "The long low elevation in snow" },
-    { "n": 3, "name": "side-elevation", "alt": "The horizontal roofline through the trees" },
-    { "n": 17, "name": "living-room", "alt": "The living room and its window wall" },
-    { "n": 15, "name": "library", "alt": "Bookshelves to the ceiling beside the fireplace" },
-    { "n": 20, "name": "kitchen", "alt": "The kitchen, in wood with a centre island" },
-    { "n": 22, "name": "dining", "alt": "The dining table, walled in books" },
-    { "n": 31, "name": "fireplace-room", "alt": "The fireplace and the corner windows" },
-    { "n": 42, "name": "bedroom", "alt": "A bedroom with its own fireplace" },
-    { "n": 32, "name": "deck", "alt": "The deck and the stacked firewood" },
-    { "n": 4, "name": "aerial-canal", "alt": "The canal at Washington Crossing under snow" }
+    {
+      "n": 7,
+      "name": "front-elevation",
+      "alt": "The long low elevation in snow"
+    },
+    {
+      "n": 3,
+      "name": "side-elevation",
+      "alt": "The horizontal roofline through the trees"
+    },
+    {
+      "n": 17,
+      "name": "living-room",
+      "alt": "The living room and its window wall"
+    },
+    {
+      "n": 15,
+      "name": "library",
+      "alt": "Bookshelves to the ceiling beside the fireplace"
+    },
+    {
+      "n": 20,
+      "name": "kitchen",
+      "alt": "The kitchen, in wood with a centre island"
+    },
+    {
+      "n": 22,
+      "name": "dining",
+      "alt": "The dining table, walled in books"
+    },
+    {
+      "n": 31,
+      "name": "fireplace-room",
+      "alt": "The fireplace and the corner windows"
+    },
+    {
+      "n": 42,
+      "name": "bedroom",
+      "alt": "A bedroom with its own fireplace"
+    },
+    {
+      "n": 32,
+      "name": "deck",
+      "alt": "The deck and the stacked firewood"
+    },
+    {
+      "n": 4,
+      "name": "aerial-canal",
+      "alt": "The canal at Washington Crossing under snow"
+    }
   ]
 }

@@ -1,0 +1,74 @@
+{
+  "slug": "golden-plough-inn-peddlers-village",
+  "title": "Guest Rooms — Peddler's Village",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Peddler's Village",
+    "role": "Client"
+  },
+  "industries": [
+    "hospitality"
+  ],
+  "services": [
+    "Hotel photography",
+    "Interior photography"
+  ],
+  "description": "Guest rooms at the inn at Peddler's Village — beamed ceilings, soaking tubs and fireside sitting areas.",
+  "intro": [
+    "Romantic, cottage-style rooms photographed for the village's inn: four-posters under timber beams, rose-petal baths and quiet corners."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2024",
+      "date": "2024-10-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1754878
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Guest Rooms — Peddler's Village — photo 1"
+        },
+        {
+          "n": 10,
+          "name": "photo-02",
+          "alt": "Guest Rooms — Peddler's Village — photo 2"
+        },
+        {
+          "n": 19,
+          "name": "photo-03",
+          "alt": "Guest Rooms — Peddler's Village — photo 3"
+        },
+        {
+          "n": 28,
+          "name": "photo-04",
+          "alt": "Guest Rooms — Peddler's Village — photo 4"
+        },
+        {
+          "n": 37,
+          "name": "photo-05",
+          "alt": "Guest Rooms — Peddler's Village — photo 5"
+        },
+        {
+          "n": 46,
+          "name": "photo-06",
+          "alt": "Guest Rooms — Peddler's Village — photo 6"
+        },
+        {
+          "n": 55,
+          "name": "photo-07",
+          "alt": "Guest Rooms — Peddler's Village — photo 7"
+        },
+        {
+          "n": 64,
+          "name": "photo-08",
+          "alt": "Guest Rooms — Peddler's Village — photo 8"
+        }
+      ]
+    }
+  ]
+}

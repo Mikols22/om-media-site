@@ -1,0 +1,125 @@
+{
+  "slug": "hyatt-centric-times-square",
+  "title": "Hyatt Centric Times Square",
+  "type": "Commercial",
+  "locality": "New York, NY",
+  "client": {
+    "name": "Hyatt Centric Times Square",
+    "role": "Client"
+  },
+  "industries": [
+    "hospitality"
+  ],
+  "services": [
+    "Hotel photography",
+    "Interior photography"
+  ],
+  "description": "Rooms, suites and event spaces at Hyatt Centric Times Square, across two shoots.",
+  "intro": [
+    "A Midtown hotel photographed twice: guest rooms with their city views, the bathrooms, the meeting rooms and the lobby café."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2023",
+      "date": "2023-10-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1085318
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Hyatt Centric Times Square — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "Hyatt Centric Times Square — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "Hyatt Centric Times Square — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "Hyatt Centric Times Square — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "Hyatt Centric Times Square — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "Hyatt Centric Times Square — photo 6"
+        },
+        {
+          "n": 17,
+          "name": "photo-07",
+          "alt": "Hyatt Centric Times Square — photo 7"
+        },
+        {
+          "n": 20,
+          "name": "photo-08",
+          "alt": "Hyatt Centric Times Square — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s746757",
+      "label": "August 2022",
+      "date": "2022-08-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746757
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Hyatt Centric Times Square — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "Hyatt Centric Times Square — photo 2"
+        },
+        {
+          "n": 16,
+          "name": "photo-03",
+          "alt": "Hyatt Centric Times Square — photo 3"
+        },
+        {
+          "n": 23,
+          "name": "photo-04",
+          "alt": "Hyatt Centric Times Square — photo 4"
+        },
+        {
+          "n": 30,
+          "name": "photo-05",
+          "alt": "Hyatt Centric Times Square — photo 5"
+        },
+        {
+          "n": 37,
+          "name": "photo-06",
+          "alt": "Hyatt Centric Times Square — photo 6"
+        },
+        {
+          "n": 45,
+          "name": "photo-07",
+          "alt": "Hyatt Centric Times Square — photo 7"
+        },
+        {
+          "n": 52,
+          "name": "photo-08",
+          "alt": "Hyatt Centric Times Square — photo 8"
+        }
+      ]
+    }
+  ]
+}

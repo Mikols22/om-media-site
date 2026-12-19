@@ -1,0 +1,135 @@
+{
+  "slug": "events-larken-associates",
+  "b2Prefix": "Galleries/projects/events-larken-associates",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2025",
+      "date": "2025-12-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2696909
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 19,
+          "name": "photo-02"
+        },
+        {
+          "n": 37,
+          "name": "photo-03"
+        },
+        {
+          "n": 55,
+          "name": "photo-04"
+        },
+        {
+          "n": 72,
+          "name": "photo-05"
+        },
+        {
+          "n": 90,
+          "name": "photo-06"
+        },
+        {
+          "n": 108,
+          "name": "photo-07"
+        },
+        {
+          "n": 126,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s2397374",
+      "label": "July 2025",
+      "date": "2025-07-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2397374
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 22,
+          "name": "photo-02"
+        },
+        {
+          "n": 43,
+          "name": "photo-03"
+        },
+        {
+          "n": 64,
+          "name": "photo-04"
+        },
+        {
+          "n": 86,
+          "name": "photo-05"
+        },
+        {
+          "n": 107,
+          "name": "photo-06"
+        },
+        {
+          "n": 128,
+          "name": "photo-07"
+        },
+        {
+          "n": 149,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s1890508",
+      "label": "December 2024",
+      "date": "2024-12-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1890508
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 39,
+          "name": "photo-02"
+        },
+        {
+          "n": 77,
+          "name": "photo-03"
+        },
+        {
+          "n": 115,
+          "name": "photo-04"
+        },
+        {
+          "n": 152,
+          "name": "photo-05"
+        },
+        {
+          "n": 190,
+          "name": "photo-06"
+        },
+        {
+          "n": 228,
+          "name": "photo-07"
+        },
+        {
+          "n": 266,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

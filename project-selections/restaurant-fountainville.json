@@ -1,0 +1,122 @@
+{
+  "slug": "restaurant-fountainville",
+  "title": "A Bar and Restaurant — Fountainville",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "industries": [
+    "food-and-bev",
+    "hospitality"
+  ],
+  "services": [
+    "Food photography",
+    "Restaurant photography"
+  ],
+  "description": "A busy bar and restaurant on Swamp Road, photographed across two visits — the room full, the drinks and the regulars.",
+  "intro": [
+    "Some places sell themselves on atmosphere more than the menu. These shoots were made with the room full, catching the crowd, the bar and the cocktails as they came out."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2024",
+      "date": "2024-06-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1532920
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Bar and Restaurant — Fountainville — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "A Bar and Restaurant — Fountainville — photo 2"
+        },
+        {
+          "n": 20,
+          "name": "photo-03",
+          "alt": "A Bar and Restaurant — Fountainville — photo 3"
+        },
+        {
+          "n": 30,
+          "name": "photo-04",
+          "alt": "A Bar and Restaurant — Fountainville — photo 4"
+        },
+        {
+          "n": 40,
+          "name": "photo-05",
+          "alt": "A Bar and Restaurant — Fountainville — photo 5"
+        },
+        {
+          "n": 50,
+          "name": "photo-06",
+          "alt": "A Bar and Restaurant — Fountainville — photo 6"
+        },
+        {
+          "n": 59,
+          "name": "photo-07",
+          "alt": "A Bar and Restaurant — Fountainville — photo 7"
+        },
+        {
+          "n": 69,
+          "name": "photo-08",
+          "alt": "A Bar and Restaurant — Fountainville — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s565205",
+      "label": "May 2022",
+      "date": "2022-05-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 565205
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Bar and Restaurant — Fountainville — photo 1"
+        },
+        {
+          "n": 12,
+          "name": "photo-02",
+          "alt": "A Bar and Restaurant — Fountainville — photo 2"
+        },
+        {
+          "n": 24,
+          "name": "photo-03",
+          "alt": "A Bar and Restaurant — Fountainville — photo 3"
+        },
+        {
+          "n": 35,
+          "name": "photo-04",
+          "alt": "A Bar and Restaurant — Fountainville — photo 4"
+        },
+        {
+          "n": 46,
+          "name": "photo-05",
+          "alt": "A Bar and Restaurant — Fountainville — photo 5"
+        },
+        {
+          "n": 57,
+          "name": "photo-06",
+          "alt": "A Bar and Restaurant — Fountainville — photo 6"
+        },
+        {
+          "n": 69,
+          "name": "photo-07",
+          "alt": "A Bar and Restaurant — Fountainville — photo 7"
+        },
+        {
+          "n": 80,
+          "name": "photo-08",
+          "alt": "A Bar and Restaurant — Fountainville — photo 8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "restaurant-plainsboro",
+  "title": "A Restaurant — Plainsboro",
+  "type": "Commercial",
+  "locality": "Plainsboro, NJ",
+  "industries": [
+    "food-and-bev",
+    "hospitality"
+  ],
+  "services": [
+    "Food photography",
+    "Restaurant photography"
+  ],
+  "description": "A modern restaurant in Plainsboro — the dining room, the bar and the counter seating.",
+  "intro": [
+    "A contemporary room of warm light and dark finishes, photographed empty and ready for service."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2021",
+      "date": "2021-08-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 351570
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Restaurant — Plainsboro — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "A Restaurant — Plainsboro — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "A Restaurant — Plainsboro — photo 3"
+        },
+        {
+          "n": 8,
+          "name": "photo-04",
+          "alt": "A Restaurant — Plainsboro — photo 4"
+        },
+        {
+          "n": 11,
+          "name": "photo-05",
+          "alt": "A Restaurant — Plainsboro — photo 5"
+        },
+        {
+          "n": 13,
+          "name": "photo-06",
+          "alt": "A Restaurant — Plainsboro — photo 6"
+        }
+      ]
+    }
+  ]
+}

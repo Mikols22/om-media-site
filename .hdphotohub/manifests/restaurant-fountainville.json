@@ -1,0 +1,92 @@
+{
+  "slug": "restaurant-fountainville",
+  "b2Prefix": "Galleries/projects/restaurant-fountainville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2024",
+      "date": "2024-06-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1532920
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 11,
+          "name": "photo-02"
+        },
+        {
+          "n": 20,
+          "name": "photo-03"
+        },
+        {
+          "n": 30,
+          "name": "photo-04"
+        },
+        {
+          "n": 40,
+          "name": "photo-05"
+        },
+        {
+          "n": 50,
+          "name": "photo-06"
+        },
+        {
+          "n": 59,
+          "name": "photo-07"
+        },
+        {
+          "n": 69,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s565205",
+      "label": "May 2022",
+      "date": "2022-05-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 565205
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 12,
+          "name": "photo-02"
+        },
+        {
+          "n": 24,
+          "name": "photo-03"
+        },
+        {
+          "n": 35,
+          "name": "photo-04"
+        },
+        {
+          "n": 46,
+          "name": "photo-05"
+        },
+        {
+          "n": 57,
+          "name": "photo-06"
+        },
+        {
+          "n": 69,
+          "name": "photo-07"
+        },
+        {
+          "n": 80,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

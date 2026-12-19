@@ -1,0 +1,41 @@
+{
+  "slug": "team-portraits-huntingdon-valley",
+  "b2Prefix": "Galleries/projects/team-portraits-huntingdon-valley",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2023",
+      "date": "2023-07-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1047989
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 22,
+          "name": "photo-02"
+        },
+        {
+          "n": 43,
+          "name": "photo-03"
+        },
+        {
+          "n": 64,
+          "name": "photo-04"
+        },
+        {
+          "n": 85,
+          "name": "photo-05"
+        },
+        {
+          "n": 106,
+          "name": "photo-06"
+        }
+      ]
+    }
+  ]
+}

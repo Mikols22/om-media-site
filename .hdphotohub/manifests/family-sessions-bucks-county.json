@@ -1,0 +1,223 @@
+{
+  "slug": "family-sessions-bucks-county",
+  "b2Prefix": "Galleries/projects/family-sessions-bucks-county",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2025",
+      "date": "2025-10-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2551430
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 15,
+          "name": "photo-04"
+        },
+        {
+          "n": 19,
+          "name": "photo-05"
+        }
+      ]
+    },
+    {
+      "id": "s2591613",
+      "label": "October 2025",
+      "date": "2025-10-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2591613
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 12,
+          "name": "photo-03"
+        },
+        {
+          "n": 17,
+          "name": "photo-04"
+        },
+        {
+          "n": 23,
+          "name": "photo-05"
+        }
+      ]
+    },
+    {
+      "id": "s2582713",
+      "label": "October 2025",
+      "date": "2025-10-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2582713
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        }
+      ]
+    },
+    {
+      "id": "s795251",
+      "label": "November 2022",
+      "date": "2022-11-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 795251
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 13,
+          "name": "photo-03"
+        },
+        {
+          "n": 20,
+          "name": "photo-04"
+        },
+        {
+          "n": 26,
+          "name": "photo-05"
+        }
+      ]
+    },
+    {
+      "id": "s787825",
+      "label": "November 2022",
+      "date": "2022-11-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 787825
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 11,
+          "name": "photo-03"
+        },
+        {
+          "n": 17,
+          "name": "photo-04"
+        },
+        {
+          "n": 22,
+          "name": "photo-05"
+        }
+      ]
+    },
+    {
+      "id": "s757210",
+      "label": "October 2022",
+      "date": "2022-10-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 757210
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 15,
+          "name": "photo-02"
+        },
+        {
+          "n": 28,
+          "name": "photo-03"
+        },
+        {
+          "n": 41,
+          "name": "photo-04"
+        },
+        {
+          "n": 55,
+          "name": "photo-05"
+        }
+      ]
+    },
+    {
+      "id": "s574787",
+      "label": "May 2022",
+      "date": "2022-05-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 574787
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 5,
+          "name": "photo-03"
+        },
+        {
+          "n": 7,
+          "name": "photo-04"
+        },
+        {
+          "n": 9,
+          "name": "photo-05"
+        }
+      ]
+    }
+  ]
+}

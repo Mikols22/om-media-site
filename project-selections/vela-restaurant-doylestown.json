@@ -1,0 +1,75 @@
+{
+  "slug": "vela-restaurant-doylestown",
+  "title": "Vela",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Vela",
+    "role": "Client"
+  },
+  "industries": [
+    "food-and-bev",
+    "hospitality"
+  ],
+  "services": [
+    "Food photography",
+    "Restaurant photography"
+  ],
+  "description": "Food and cocktail photography for Vela in Doylestown — bright, styled plates and drinks for the menu and social.",
+  "intro": [
+    "Shot against light backgrounds for a clean, modern look: the cocktails, the shared plates and the table settings."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2022",
+      "date": "2022-06-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 545062
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Vela — photo 1"
+        },
+        {
+          "n": 10,
+          "name": "photo-02",
+          "alt": "Vela — photo 2"
+        },
+        {
+          "n": 18,
+          "name": "photo-03",
+          "alt": "Vela — photo 3"
+        },
+        {
+          "n": 27,
+          "name": "photo-04",
+          "alt": "Vela — photo 4"
+        },
+        {
+          "n": 35,
+          "name": "photo-05",
+          "alt": "Vela — photo 5"
+        },
+        {
+          "n": 44,
+          "name": "photo-06",
+          "alt": "Vela — photo 6"
+        },
+        {
+          "n": 52,
+          "name": "photo-07",
+          "alt": "Vela — photo 7"
+        },
+        {
+          "n": 61,
+          "name": "photo-08",
+          "alt": "Vela — photo 8"
+        }
+      ]
+    }
+  ]
+}

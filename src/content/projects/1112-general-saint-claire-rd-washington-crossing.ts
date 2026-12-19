@@ -31,7 +31,7 @@ export const project: Project = {
   address: "1112 General Saint Claire Rd, Washington Crossing, PA",
   locality: "Washington Crossing, PA",
 
-  industries: ["real-estate", "architecture"],
+  industries: ["real-estate"],
   services: ["Architectural photography", "Interior photography", "Aerial photography"],
 
   credits: [

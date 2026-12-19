@@ -1,0 +1,41 @@
+{
+  "slug": "team-headshots-innovative-audio-video-design",
+  "b2Prefix": "Galleries/projects/team-headshots-innovative-audio-video-design",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2025",
+      "date": "2025-12-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2724704
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 5,
+          "name": "photo-03"
+        },
+        {
+          "n": 6,
+          "name": "photo-04"
+        },
+        {
+          "n": 8,
+          "name": "photo-05"
+        },
+        {
+          "n": 10,
+          "name": "photo-06"
+        }
+      ]
+    }
+  ]
+}

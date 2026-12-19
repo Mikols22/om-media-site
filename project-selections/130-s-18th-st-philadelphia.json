@@ -22,6 +22,159 @@
   "shoots": [
     {
       "id": "main",
+      "label": "May 2022",
+      "date": "2022-05-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 584241
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "130 S 18th St, Philadelphia — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "130 S 18th St, Philadelphia — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "130 S 18th St, Philadelphia — photo 3"
+        },
+        {
+          "n": 15,
+          "name": "photo-04",
+          "alt": "130 S 18th St, Philadelphia — photo 4"
+        },
+        {
+          "n": 19,
+          "name": "photo-05",
+          "alt": "130 S 18th St, Philadelphia — photo 5"
+        },
+        {
+          "n": 24,
+          "name": "photo-06",
+          "alt": "130 S 18th St, Philadelphia — photo 6"
+        },
+        {
+          "n": 28,
+          "name": "photo-07",
+          "alt": "130 S 18th St, Philadelphia — photo 7"
+        },
+        {
+          "n": 33,
+          "name": "photo-08",
+          "alt": "130 S 18th St, Philadelphia — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s537704",
+      "label": "April 2022",
+      "date": "2022-04-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 537704
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "130 S 18th St, Philadelphia — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "130 S 18th St, Philadelphia — photo 2"
+        },
+        {
+          "n": 10,
+          "name": "photo-03",
+          "alt": "130 S 18th St, Philadelphia — photo 3"
+        },
+        {
+          "n": 14,
+          "name": "photo-04",
+          "alt": "130 S 18th St, Philadelphia — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "130 S 18th St, Philadelphia — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "130 S 18th St, Philadelphia — photo 6"
+        },
+        {
+          "n": 27,
+          "name": "photo-07",
+          "alt": "130 S 18th St, Philadelphia — photo 7"
+        },
+        {
+          "n": 31,
+          "name": "photo-08",
+          "alt": "130 S 18th St, Philadelphia — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s504909",
+      "label": "March 2022",
+      "date": "2022-03-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 504909
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "130 S 18th St, Philadelphia — photo 1"
+        },
+        {
+          "n": 13,
+          "name": "photo-02",
+          "alt": "130 S 18th St, Philadelphia — photo 2"
+        },
+        {
+          "n": 26,
+          "name": "photo-03",
+          "alt": "130 S 18th St, Philadelphia — photo 3"
+        },
+        {
+          "n": 38,
+          "name": "photo-04",
+          "alt": "130 S 18th St, Philadelphia — photo 4"
+        },
+        {
+          "n": 50,
+          "name": "photo-05",
+          "alt": "130 S 18th St, Philadelphia — photo 5"
+        },
+        {
+          "n": 62,
+          "name": "photo-06",
+          "alt": "130 S 18th St, Philadelphia — photo 6"
+        },
+        {
+          "n": 75,
+          "name": "photo-07",
+          "alt": "130 S 18th St, Philadelphia — photo 7"
+        },
+        {
+          "n": 87,
+          "name": "photo-08",
+          "alt": "130 S 18th St, Philadelphia — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s452682",
       "label": "Shoot",
       "date": "2022-02-28",
       "source": {

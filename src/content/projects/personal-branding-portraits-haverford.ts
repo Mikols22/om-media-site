@@ -26,6 +26,12 @@ export const project: Project = {
       date: "2025-06-03",
       source: { system: "hdphotohub", siteId: 2253014 },
     },
+    {
+      id: "s2253018",
+      label: "June 2025",
+      date: "2025-06-03",
+      source: { system: "hdphotohub", siteId: 2253018 },
+    },
   ],
 
   locality: "Haverford, PA",
@@ -55,5 +61,11 @@ export const project: Project = {
     image("main", "07-porch.jpg", "On the porch in a linen blazer"),
     image("main", "08-garden.jpg", "Against the garden"),
     image("main", "09-porch-full.jpg", "Full length on the porch"),
+    image("s2253018", "01-photo-01.jpg", "Personal Branding Portraits — Haverford — photo 1"),
+    image("s2253018", "02-photo-02.jpg", "Personal Branding Portraits — Haverford — photo 2"),
+    image("s2253018", "03-photo-03.jpg", "Personal Branding Portraits — Haverford — photo 3"),
+    image("s2253018", "04-photo-04.jpg", "Personal Branding Portraits — Haverford — photo 4"),
+    image("s2253018", "05-photo-05.jpg", "Personal Branding Portraits — Haverford — photo 5"),
+    image("s2253018", "06-photo-06.jpg", "Personal Branding Portraits — Haverford — photo 6"),
   ],
 };

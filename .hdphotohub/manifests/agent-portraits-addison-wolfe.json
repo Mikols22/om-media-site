@@ -1,0 +1,33 @@
+{
+  "slug": "agent-portraits-addison-wolfe",
+  "b2Prefix": "Galleries/projects/agent-portraits-addison-wolfe",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2023",
+      "date": "2023-10-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1156279
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 23,
+          "name": "photo-02"
+        },
+        {
+          "n": 46,
+          "name": "photo-03"
+        },
+        {
+          "n": 68,
+          "name": "photo-04"
+        }
+      ]
+    }
+  ]
+}

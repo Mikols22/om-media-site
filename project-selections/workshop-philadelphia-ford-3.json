@@ -1,0 +1,126 @@
+{
+  "slug": "workshop-philadelphia-ford-3",
+  "title": "A Workshop and Studio — Ford 3 Architects",
+  "type": "Commercial",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Ford 3 Architects",
+    "role": "Architect"
+  },
+  "industries": [
+    "architecture",
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "Industrial workshop spaces in Philadelphia, photographed for Ford 3 Architects — foundry tools, benches and makers at work.",
+  "intro": [
+    "Working spaces rather than showrooms: a metal shop and a woodworking studio, photographed with the people who use them."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2023",
+      "date": "2023-07-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1056798
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Workshop and Studio — Ford 3 Architects — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "A Workshop and Studio — Ford 3 Architects — photo 2"
+        },
+        {
+          "n": 16,
+          "name": "photo-03",
+          "alt": "A Workshop and Studio — Ford 3 Architects — photo 3"
+        },
+        {
+          "n": 24,
+          "name": "photo-04",
+          "alt": "A Workshop and Studio — Ford 3 Architects — photo 4"
+        },
+        {
+          "n": 31,
+          "name": "photo-05",
+          "alt": "A Workshop and Studio — Ford 3 Architects — photo 5"
+        },
+        {
+          "n": 39,
+          "name": "photo-06",
+          "alt": "A Workshop and Studio — Ford 3 Architects — photo 6"
+        },
+        {
+          "n": 46,
+          "name": "photo-07",
+          "alt": "A Workshop and Studio — Ford 3 Architects — photo 7"
+        },
+        {
+          "n": 54,
+          "name": "photo-08",
+          "alt": "A Workshop and Studio — Ford 3 Architects — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s1031332",
+      "label": "June 2023",
+      "date": "2023-06-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1031332
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Workshop and Studio — Ford 3 Architects — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "A Workshop and Studio — Ford 3 Architects — photo 2"
+        },
+        {
+          "n": 22,
+          "name": "photo-03",
+          "alt": "A Workshop and Studio — Ford 3 Architects — photo 3"
+        },
+        {
+          "n": 32,
+          "name": "photo-04",
+          "alt": "A Workshop and Studio — Ford 3 Architects — photo 4"
+        },
+        {
+          "n": 42,
+          "name": "photo-05",
+          "alt": "A Workshop and Studio — Ford 3 Architects — photo 5"
+        },
+        {
+          "n": 52,
+          "name": "photo-06",
+          "alt": "A Workshop and Studio — Ford 3 Architects — photo 6"
+        },
+        {
+          "n": 63,
+          "name": "photo-07",
+          "alt": "A Workshop and Studio — Ford 3 Architects — photo 7"
+        },
+        {
+          "n": 73,
+          "name": "photo-08",
+          "alt": "A Workshop and Studio — Ford 3 Architects — photo 8"
+        }
+      ]
+    }
+  ]
+}

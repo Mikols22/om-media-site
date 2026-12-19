@@ -1,0 +1,74 @@
+{
+  "slug": "fall-festival-peddlers-village",
+  "title": "Fall Festival — Peddler's Village",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Peddler's Village",
+    "role": "Client"
+  },
+  "industries": [
+    "events",
+    "hospitality"
+  ],
+  "services": [
+    "Event photography"
+  ],
+  "description": "The autumn festival at Peddler's Village — crowds, vendors and the village in season.",
+  "intro": [
+    "Peddler's Village packs out for its fall weekends, and these photographs were made for the village to promote the next one: the crowds on the paths, the stalls and the colour."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2023",
+      "date": "2023-11-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1121632
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Fall Festival — Peddler's Village — photo 1"
+        },
+        {
+          "n": 16,
+          "name": "photo-02",
+          "alt": "Fall Festival — Peddler's Village — photo 2"
+        },
+        {
+          "n": 31,
+          "name": "photo-03",
+          "alt": "Fall Festival — Peddler's Village — photo 3"
+        },
+        {
+          "n": 46,
+          "name": "photo-04",
+          "alt": "Fall Festival — Peddler's Village — photo 4"
+        },
+        {
+          "n": 62,
+          "name": "photo-05",
+          "alt": "Fall Festival — Peddler's Village — photo 5"
+        },
+        {
+          "n": 77,
+          "name": "photo-06",
+          "alt": "Fall Festival — Peddler's Village — photo 6"
+        },
+        {
+          "n": 92,
+          "name": "photo-07",
+          "alt": "Fall Festival — Peddler's Village — photo 7"
+        },
+        {
+          "n": 107,
+          "name": "photo-08",
+          "alt": "Fall Festival — Peddler's Village — photo 8"
+        }
+      ]
+    }
+  ]
+}

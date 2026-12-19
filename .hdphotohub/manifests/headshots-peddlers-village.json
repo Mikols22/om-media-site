@@ -1,0 +1,33 @@
+{
+  "slug": "headshots-peddlers-village",
+  "b2Prefix": "Galleries/projects/headshots-peddlers-village",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2024",
+      "date": "2024-02-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1310251
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 13,
+          "name": "photo-04"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "agent-headshots-new-hope",
+  "b2Prefix": "Galleries/projects/agent-headshots-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2001",
+      "date": "2001-11-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 432800
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 15,
+          "name": "photo-03"
+        }
+      ]
+    }
+  ]
+}

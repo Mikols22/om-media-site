@@ -31,7 +31,7 @@ export const project: Project = {
   address: "The Waterworks, New Hope, PA",
   locality: "New Hope, PA",
 
-  industries: ["real-estate", "architecture"],
+  industries: ["real-estate"],
   services: ["Architectural photography", "Interior photography", "Aerial photography"],
 
   credits: [

@@ -1,0 +1,74 @@
+{
+  "slug": "miraval-berkshires",
+  "title": "Miraval Berkshires",
+  "type": "Commercial",
+  "locality": "Lenox, MA",
+  "client": {
+    "name": "Miraval Berkshires",
+    "role": "Client"
+  },
+  "industries": [
+    "hospitality"
+  ],
+  "services": [
+    "Hotel photography",
+    "Interior photography"
+  ],
+  "description": "Guest rooms and suites at Miraval Berkshires resort in Lenox, Massachusetts.",
+  "intro": [
+    "A wellness resort in the hills: suites with fireplaces, soft-toned living rooms and views out over the grounds."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2023",
+      "date": "2023-10-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1013067
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Miraval Berkshires — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "Miraval Berkshires — photo 2"
+        },
+        {
+          "n": 15,
+          "name": "photo-03",
+          "alt": "Miraval Berkshires — photo 3"
+        },
+        {
+          "n": 22,
+          "name": "photo-04",
+          "alt": "Miraval Berkshires — photo 4"
+        },
+        {
+          "n": 29,
+          "name": "photo-05",
+          "alt": "Miraval Berkshires — photo 5"
+        },
+        {
+          "n": 36,
+          "name": "photo-06",
+          "alt": "Miraval Berkshires — photo 6"
+        },
+        {
+          "n": 43,
+          "name": "photo-07",
+          "alt": "Miraval Berkshires — photo 7"
+        },
+        {
+          "n": 50,
+          "name": "photo-08",
+          "alt": "Miraval Berkshires — photo 8"
+        }
+      ]
+    }
+  ]
+}

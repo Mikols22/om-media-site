@@ -1,0 +1,188 @@
+{
+  "slug": "staff-portraits-lookaway-golf-club",
+  "title": "Staff Portraits — Lookaway Golf Club",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Lookaway Golf Club",
+    "role": "Client"
+  },
+  "industries": [
+    "headshots",
+    "golf-courses"
+  ],
+  "services": [
+    "Headshots",
+    "Portrait photography"
+  ],
+  "description": "Portraits of the staff and members' committee at Lookaway Golf Club, shot outdoors against the course.",
+  "intro": [
+    "Golf club portraits look best with the course behind them, so these were made outside on the grounds — the professionals and management in jackets with the fairways soft in the distance."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2026",
+      "date": "2026-05-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2977315
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 6"
+        }
+      ]
+    },
+    {
+      "id": "s1780829",
+      "label": "October 2024",
+      "date": "2024-10-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1780829
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 6"
+        }
+      ]
+    },
+    {
+      "id": "s1352315",
+      "label": "April 2024",
+      "date": "2024-04-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1352315
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 6"
+        }
+      ]
+    },
+    {
+      "id": "s419109",
+      "label": "May 2022",
+      "date": "2022-05-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 419109
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 3"
+        },
+        {
+          "n": 14,
+          "name": "photo-04",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "Staff Portraits — Lookaway Golf Club — photo 6"
+        }
+      ]
+    }
+  ]
+}

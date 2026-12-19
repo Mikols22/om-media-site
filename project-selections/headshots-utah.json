@@ -1,0 +1,50 @@
+{
+  "slug": "headshots-utah",
+  "title": "Portraits — Taylorsville, Utah",
+  "type": "Commercial",
+  "locality": "Taylorsville, UT",
+  "industries": [
+    "headshots"
+  ],
+  "services": [
+    "Headshots",
+    "Portrait photography"
+  ],
+  "description": "Outdoor portraits in Utah with the mountains behind.",
+  "intro": [
+    "An out-of-state job: portraits made outside so the Wasatch mountains form the backdrop."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2024",
+      "date": "2024-10-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1801854
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Portraits — Taylorsville, Utah — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "Portraits — Taylorsville, Utah — photo 2"
+        },
+        {
+          "n": 21,
+          "name": "photo-03",
+          "alt": "Portraits — Taylorsville, Utah — photo 3"
+        },
+        {
+          "n": 31,
+          "name": "photo-04",
+          "alt": "Portraits — Taylorsville, Utah — photo 4"
+        }
+      ]
+    }
+  ]
+}

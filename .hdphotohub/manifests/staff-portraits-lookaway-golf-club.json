@@ -1,0 +1,146 @@
+{
+  "slug": "staff-portraits-lookaway-golf-club",
+  "b2Prefix": "Galleries/projects/staff-portraits-lookaway-golf-club",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2026",
+      "date": "2026-05-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2977315
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 9,
+          "name": "photo-04"
+        },
+        {
+          "n": 12,
+          "name": "photo-05"
+        },
+        {
+          "n": 15,
+          "name": "photo-06"
+        }
+      ]
+    },
+    {
+      "id": "s1780829",
+      "label": "October 2024",
+      "date": "2024-10-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1780829
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 9,
+          "name": "photo-04"
+        },
+        {
+          "n": 12,
+          "name": "photo-05"
+        },
+        {
+          "n": 15,
+          "name": "photo-06"
+        }
+      ]
+    },
+    {
+      "id": "s1352315",
+      "label": "April 2024",
+      "date": "2024-04-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1352315
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 7,
+          "name": "photo-03"
+        },
+        {
+          "n": 9,
+          "name": "photo-04"
+        },
+        {
+          "n": 12,
+          "name": "photo-05"
+        },
+        {
+          "n": 15,
+          "name": "photo-06"
+        }
+      ]
+    },
+    {
+      "id": "s419109",
+      "label": "May 2022",
+      "date": "2022-05-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 419109
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 9,
+          "name": "photo-03"
+        },
+        {
+          "n": 14,
+          "name": "photo-04"
+        },
+        {
+          "n": 18,
+          "name": "photo-05"
+        },
+        {
+          "n": 22,
+          "name": "photo-06"
+        }
+      ]
+    }
+  ]
+}

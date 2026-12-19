@@ -1,0 +1,59 @@
+{
+  "slug": "christmas-trees-product",
+  "title": "Product Photography — Handmade Christmas Trees",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Product photography"
+  ],
+  "description": "Studio product photography of handmade wooden Christmas trees on white.",
+  "intro": [
+    "Clean, shadow-free product shots for an online shop — each tree photographed front-on and in detail."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2025",
+      "date": "2025-11-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2645475
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Product Photography — Handmade Christmas Trees — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "Product Photography — Handmade Christmas Trees — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "Product Photography — Handmade Christmas Trees — photo 3"
+        },
+        {
+          "n": 8,
+          "name": "photo-04",
+          "alt": "Product Photography — Handmade Christmas Trees — photo 4"
+        },
+        {
+          "n": 11,
+          "name": "photo-05",
+          "alt": "Product Photography — Handmade Christmas Trees — photo 5"
+        },
+        {
+          "n": 13,
+          "name": "photo-06",
+          "alt": "Product Photography — Handmade Christmas Trees — photo 6"
+        }
+      ]
+    }
+  ]
+}

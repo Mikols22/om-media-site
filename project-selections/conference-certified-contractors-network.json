@@ -1,0 +1,84 @@
+{
+  "slug": "conference-certified-contractors-network",
+  "title": "Conference — Certified Contractors Network",
+  "type": "Commercial",
+  "locality": "Fort Myers, FL",
+  "client": {
+    "name": "Certified Contractors Network",
+    "role": "Client"
+  },
+  "industries": [
+    "events",
+    "commercial"
+  ],
+  "services": [
+    "Event photography"
+  ],
+  "description": "Event coverage at a Certified Contractors Network conference in Fort Myers — sessions, the expo floor and the people.",
+  "intro": [
+    "A multi-day conference shot for the organiser: the main sessions, the exhibitor floor, networking and portraits, delivered fast enough for social during the event."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2026",
+      "date": "2026-01-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2754397
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Conference — Certified Contractors Network — photo 1"
+        },
+        {
+          "n": 42,
+          "name": "photo-02",
+          "alt": "Conference — Certified Contractors Network — photo 2"
+        },
+        {
+          "n": 83,
+          "name": "photo-03",
+          "alt": "Conference — Certified Contractors Network — photo 3"
+        },
+        {
+          "n": 123,
+          "name": "photo-04",
+          "alt": "Conference — Certified Contractors Network — photo 4"
+        },
+        {
+          "n": 164,
+          "name": "photo-05",
+          "alt": "Conference — Certified Contractors Network — photo 5"
+        },
+        {
+          "n": 205,
+          "name": "photo-06",
+          "alt": "Conference — Certified Contractors Network — photo 6"
+        },
+        {
+          "n": 246,
+          "name": "photo-07",
+          "alt": "Conference — Certified Contractors Network — photo 7"
+        },
+        {
+          "n": 286,
+          "name": "photo-08",
+          "alt": "Conference — Certified Contractors Network — photo 8"
+        },
+        {
+          "n": 327,
+          "name": "photo-09",
+          "alt": "Conference — Certified Contractors Network — photo 9"
+        },
+        {
+          "n": 368,
+          "name": "photo-10",
+          "alt": "Conference — Certified Contractors Network — photo 10"
+        }
+      ]
+    }
+  ]
+}

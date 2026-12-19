@@ -1,0 +1,65 @@
+{
+  "slug": "agent-branding-compass",
+  "title": "Agent Branding — Compass",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Compass",
+    "role": "Client"
+  },
+  "industries": [
+    "lifestyle",
+    "real-estate"
+  ],
+  "services": [
+    "Lifestyle photography",
+    "Portrait photography"
+  ],
+  "description": "Personal-branding portraits for a Compass agent, shot inside a contemporary listing in New Hope.",
+  "intro": [
+    "Rather than a studio, these portraits use a striking home as the set — the floating stair, the stone fireplace wall and the big windows."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2023",
+      "date": "2023-09-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1143409
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Agent Branding — Compass — photo 1"
+        },
+        {
+          "n": 23,
+          "name": "photo-02",
+          "alt": "Agent Branding — Compass — photo 2"
+        },
+        {
+          "n": 45,
+          "name": "photo-03",
+          "alt": "Agent Branding — Compass — photo 3"
+        },
+        {
+          "n": 66,
+          "name": "photo-04",
+          "alt": "Agent Branding — Compass — photo 4"
+        },
+        {
+          "n": 88,
+          "name": "photo-05",
+          "alt": "Agent Branding — Compass — photo 5"
+        },
+        {
+          "n": 110,
+          "name": "photo-06",
+          "alt": "Agent Branding — Compass — photo 6"
+        }
+      ]
+    }
+  ]
+}

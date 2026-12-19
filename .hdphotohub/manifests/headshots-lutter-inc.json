@@ -1,0 +1,41 @@
+{
+  "slug": "headshots-lutter-inc",
+  "b2Prefix": "Galleries/projects/headshots-lutter-inc",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2024",
+      "date": "2024-05-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1445697
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 9,
+          "name": "photo-02"
+        },
+        {
+          "n": 17,
+          "name": "photo-03"
+        },
+        {
+          "n": 25,
+          "name": "photo-04"
+        },
+        {
+          "n": 33,
+          "name": "photo-05"
+        },
+        {
+          "n": 41,
+          "name": "photo-06"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "penn-law-school-ford-3",
+  "title": "Penn Carey Law — Ford 3 Architects",
+  "type": "Commercial",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Ford 3 Architects",
+    "role": "Architect"
+  },
+  "industries": [
+    "architecture",
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "Renovated spaces at Penn Carey Law in Philadelphia, designed by Ford 3 Architects.",
+  "intro": [
+    "A university renovation: the restored brick and limestone front, panelled entrance halls and new open study spaces with exposed services overhead."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2023",
+      "date": "2023-09-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1110152
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Penn Carey Law — Ford 3 Architects — photo 1"
+        },
+        {
+          "n": 10,
+          "name": "photo-02",
+          "alt": "Penn Carey Law — Ford 3 Architects — photo 2"
+        },
+        {
+          "n": 18,
+          "name": "photo-03",
+          "alt": "Penn Carey Law — Ford 3 Architects — photo 3"
+        },
+        {
+          "n": 27,
+          "name": "photo-04",
+          "alt": "Penn Carey Law — Ford 3 Architects — photo 4"
+        },
+        {
+          "n": 35,
+          "name": "photo-05",
+          "alt": "Penn Carey Law — Ford 3 Architects — photo 5"
+        },
+        {
+          "n": 44,
+          "name": "photo-06",
+          "alt": "Penn Carey Law — Ford 3 Architects — photo 6"
+        },
+        {
+          "n": 52,
+          "name": "photo-07",
+          "alt": "Penn Carey Law — Ford 3 Architects — photo 7"
+        },
+        {
+          "n": 61,
+          "name": "photo-08",
+          "alt": "Penn Carey Law — Ford 3 Architects — photo 8"
+        }
+      ]
+    }
+  ]
+}

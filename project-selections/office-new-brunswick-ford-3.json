@@ -1,0 +1,75 @@
+{
+  "slug": "office-new-brunswick-ford-3",
+  "title": "An Office — New Brunswick",
+  "type": "Commercial",
+  "locality": "New Brunswick, NJ",
+  "client": {
+    "name": "Ford 3 Architects",
+    "role": "Architect"
+  },
+  "industries": [
+    "architecture",
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "An office and training space in New Brunswick for Ford 3 Architects.",
+  "intro": [
+    "Open workstations, glazed meeting rooms and a classroom, photographed bright and empty."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2023",
+      "date": "2023-08-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1077565
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "An Office — New Brunswick — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "An Office — New Brunswick — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "An Office — New Brunswick — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "An Office — New Brunswick — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "An Office — New Brunswick — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "An Office — New Brunswick — photo 6"
+        },
+        {
+          "n": 18,
+          "name": "photo-07",
+          "alt": "An Office — New Brunswick — photo 7"
+        },
+        {
+          "n": 21,
+          "name": "photo-08",
+          "alt": "An Office — New Brunswick — photo 8"
+        }
+      ]
+    }
+  ]
+}

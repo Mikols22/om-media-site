@@ -1,0 +1,55 @@
+{
+  "slug": "agent-portraits-addison-wolfe",
+  "title": "Agent Portraits — Addison Wolfe Real Estate",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Addison Wolfe Real Estate",
+    "role": "Client"
+  },
+  "industries": [
+    "headshots",
+    "real-estate"
+  ],
+  "services": [
+    "Headshots",
+    "Portrait photography"
+  ],
+  "description": "Personal-branding portraits for an Addison Wolfe Real Estate agent, in the studio and on location.",
+  "intro": [
+    "A mix of a clean studio headshot and environmental portraits on a staircase at home, giving the agent pictures for every use from the sign rider to social media."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2023",
+      "date": "2023-10-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1156279
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Agent Portraits — Addison Wolfe Real Estate — photo 1"
+        },
+        {
+          "n": 23,
+          "name": "photo-02",
+          "alt": "Agent Portraits — Addison Wolfe Real Estate — photo 2"
+        },
+        {
+          "n": 46,
+          "name": "photo-03",
+          "alt": "Agent Portraits — Addison Wolfe Real Estate — photo 3"
+        },
+        {
+          "n": 68,
+          "name": "photo-04",
+          "alt": "Agent Portraits — Addison Wolfe Real Estate — photo 4"
+        }
+      ]
+    }
+  ]
+}

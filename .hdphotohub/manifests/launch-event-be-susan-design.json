@@ -1,0 +1,41 @@
+{
+  "slug": "launch-event-be-susan-design",
+  "b2Prefix": "Galleries/projects/launch-event-be-susan-design",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2023",
+      "date": "2023-05-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 968224
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 8,
+          "name": "photo-03"
+        },
+        {
+          "n": 11,
+          "name": "photo-04"
+        },
+        {
+          "n": 15,
+          "name": "photo-05"
+        },
+        {
+          "n": 17,
+          "name": "photo-06"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "estate-celebration-malvern",
+  "title": "An Estate Celebration — Malvern",
+  "type": "Commercial",
+  "locality": "Malvern, PA",
+  "industries": [
+    "events",
+    "lifestyle"
+  ],
+  "services": [
+    "Event photography"
+  ],
+  "description": "A summer celebration on a Malvern estate — the couple, the guests, the pool party and the details.",
+  "intro": [
+    "A full day of event coverage at a private estate: portraits among the flowers, family by the pool and the party into the evening."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2024",
+      "date": "2024-08-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1641417
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "An Estate Celebration — Malvern — photo 1"
+        },
+        {
+          "n": 39,
+          "name": "photo-02",
+          "alt": "An Estate Celebration — Malvern — photo 2"
+        },
+        {
+          "n": 77,
+          "name": "photo-03",
+          "alt": "An Estate Celebration — Malvern — photo 3"
+        },
+        {
+          "n": 115,
+          "name": "photo-04",
+          "alt": "An Estate Celebration — Malvern — photo 4"
+        },
+        {
+          "n": 153,
+          "name": "photo-05",
+          "alt": "An Estate Celebration — Malvern — photo 5"
+        },
+        {
+          "n": 190,
+          "name": "photo-06",
+          "alt": "An Estate Celebration — Malvern — photo 6"
+        },
+        {
+          "n": 228,
+          "name": "photo-07",
+          "alt": "An Estate Celebration — Malvern — photo 7"
+        },
+        {
+          "n": 266,
+          "name": "photo-08",
+          "alt": "An Estate Celebration — Malvern — photo 8"
+        },
+        {
+          "n": 304,
+          "name": "photo-09",
+          "alt": "An Estate Celebration — Malvern — photo 9"
+        },
+        {
+          "n": 342,
+          "name": "photo-10",
+          "alt": "An Estate Celebration — Malvern — photo 10"
+        }
+      ]
+    }
+  ]
+}

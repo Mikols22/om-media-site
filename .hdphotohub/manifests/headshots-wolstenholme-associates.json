@@ -1,0 +1,33 @@
+{
+  "slug": "headshots-wolstenholme-associates",
+  "b2Prefix": "Galleries/projects/headshots-wolstenholme-associates",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2024",
+      "date": "2024-05-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1460196
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 12,
+          "name": "photo-03"
+        },
+        {
+          "n": 17,
+          "name": "photo-04"
+        }
+      ]
+    }
+  ]
+}

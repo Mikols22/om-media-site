@@ -1,0 +1,54 @@
+{
+  "slug": "headshots-show-the-bows",
+  "title": "Headshots — Show The Bows",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Show The Bows",
+    "role": "Client"
+  },
+  "industries": [
+    "headshots"
+  ],
+  "services": [
+    "Headshots",
+    "Portrait photography"
+  ],
+  "description": "Portraits for the founders of Show The Bows, shot together and individually.",
+  "intro": [
+    "A small business run by two people needs them photographed both ways — side by side for the brand story and alone for everything else."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2024",
+      "date": "2024-09-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1728194
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Headshots — Show The Bows — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "Headshots — Show The Bows — photo 2"
+        },
+        {
+          "n": 4,
+          "name": "photo-03",
+          "alt": "Headshots — Show The Bows — photo 3"
+        },
+        {
+          "n": 6,
+          "name": "photo-04",
+          "alt": "Headshots — Show The Bows — photo 4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "team-headshots-ford-3-architects",
+  "b2Prefix": "Galleries/projects/team-headshots-ford-3-architects",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2021",
+      "date": "2021-10-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 393560
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "photo-01"
+        },
+        {
+          "n": 12,
+          "name": "photo-02"
+        },
+        {
+          "n": 24,
+          "name": "photo-03"
+        },
+        {
+          "n": 35,
+          "name": "photo-04"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "restaurant-plainsboro",
+  "b2Prefix": "Galleries/projects/restaurant-plainsboro",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2021",
+      "date": "2021-08-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 351570
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 6,
+          "name": "photo-03"
+        },
+        {
+          "n": 8,
+          "name": "photo-04"
+        },
+        {
+          "n": 11,
+          "name": "photo-05"
+        },
+        {
+          "n": 13,
+          "name": "photo-06"
+        }
+      ]
+    }
+  ]
+}

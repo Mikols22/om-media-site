@@ -1,0 +1,176 @@
+{
+  "slug": "events-kurfiss-sothebys",
+  "title": "Agent Events — Kurfiss Sotheby's International Realty",
+  "type": "Commercial",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Kurfiss Sotheby's International Realty",
+    "role": "Client"
+  },
+  "industries": [
+    "events",
+    "real-estate"
+  ],
+  "services": [
+    "Event photography"
+  ],
+  "description": "Awards dinners and agent events for Kurfiss Sotheby's — at Jericho National Golf Club, in Newtown Square and in a Center City high-rise.",
+  "intro": [
+    "Brokerage events are as much about the people as the venue: the award winners on stage, the presenters, the table settings and the crowd. These cover three of Kurfiss's agent gatherings over two years."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2025",
+      "date": "2025-02-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1940088
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 1"
+        },
+        {
+          "n": 16,
+          "name": "photo-02",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 2"
+        },
+        {
+          "n": 32,
+          "name": "photo-03",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 3"
+        },
+        {
+          "n": 47,
+          "name": "photo-04",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 4"
+        },
+        {
+          "n": 62,
+          "name": "photo-05",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 5"
+        },
+        {
+          "n": 77,
+          "name": "photo-06",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 6"
+        },
+        {
+          "n": 93,
+          "name": "photo-07",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 7"
+        },
+        {
+          "n": 108,
+          "name": "photo-08",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s1329515",
+      "label": "March 2024",
+      "date": "2024-03-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1329515
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 1"
+        },
+        {
+          "n": 19,
+          "name": "photo-02",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 2"
+        },
+        {
+          "n": 36,
+          "name": "photo-03",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 3"
+        },
+        {
+          "n": 54,
+          "name": "photo-04",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 4"
+        },
+        {
+          "n": 72,
+          "name": "photo-05",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 5"
+        },
+        {
+          "n": 90,
+          "name": "photo-06",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 6"
+        },
+        {
+          "n": 107,
+          "name": "photo-07",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 7"
+        },
+        {
+          "n": 125,
+          "name": "photo-08",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s949004",
+      "label": "May 2023",
+      "date": "2023-05-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 949004
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 1"
+        },
+        {
+          "n": 27,
+          "name": "photo-02",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 2"
+        },
+        {
+          "n": 54,
+          "name": "photo-03",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 3"
+        },
+        {
+          "n": 80,
+          "name": "photo-04",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 4"
+        },
+        {
+          "n": 107,
+          "name": "photo-05",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 5"
+        },
+        {
+          "n": 133,
+          "name": "photo-06",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 6"
+        },
+        {
+          "n": 160,
+          "name": "photo-07",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 7"
+        },
+        {
+          "n": 186,
+          "name": "photo-08",
+          "alt": "Agent Events — Kurfiss Sotheby's International Realty — photo 8"
+        }
+      ]
+    }
+  ]
+}

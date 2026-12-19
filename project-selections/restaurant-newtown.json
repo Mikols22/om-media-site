@@ -1,0 +1,71 @@
+{
+  "slug": "restaurant-newtown",
+  "title": "A Restaurant and Bar — Newtown",
+  "type": "Commercial",
+  "locality": "Newtown, PA",
+  "industries": [
+    "food-and-bev",
+    "hospitality"
+  ],
+  "services": [
+    "Food photography",
+    "Restaurant photography"
+  ],
+  "description": "A restaurant on State Street in Newtown, decked out for the holidays — the bar, cocktails and desserts.",
+  "intro": [
+    "A winter shoot timed for the holiday menu: the long bar in its seasonal dress, festive cocktails and a run of plated desserts."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2023",
+      "date": "2023-12-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1238374
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Restaurant and Bar — Newtown — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "A Restaurant and Bar — Newtown — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "A Restaurant and Bar — Newtown — photo 3"
+        },
+        {
+          "n": 11,
+          "name": "photo-04",
+          "alt": "A Restaurant and Bar — Newtown — photo 4"
+        },
+        {
+          "n": 14,
+          "name": "photo-05",
+          "alt": "A Restaurant and Bar — Newtown — photo 5"
+        },
+        {
+          "n": 17,
+          "name": "photo-06",
+          "alt": "A Restaurant and Bar — Newtown — photo 6"
+        },
+        {
+          "n": 21,
+          "name": "photo-07",
+          "alt": "A Restaurant and Bar — Newtown — photo 7"
+        },
+        {
+          "n": 24,
+          "name": "photo-08",
+          "alt": "A Restaurant and Bar — Newtown — photo 8"
+        }
+      ]
+    }
+  ]
+}

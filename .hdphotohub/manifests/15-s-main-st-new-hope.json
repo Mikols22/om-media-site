@@ -4,6 +4,49 @@
   "shoots": [
     {
       "id": "main",
+      "label": "August 2025",
+      "date": "2025-08-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2424937
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 5,
+          "name": "photo-02"
+        },
+        {
+          "n": 10,
+          "name": "photo-03"
+        },
+        {
+          "n": 14,
+          "name": "photo-04"
+        },
+        {
+          "n": 19,
+          "name": "photo-05"
+        },
+        {
+          "n": 23,
+          "name": "photo-06"
+        },
+        {
+          "n": 28,
+          "name": "photo-07"
+        },
+        {
+          "n": 32,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s1130258",
       "label": "Shoot",
       "date": "2023-09-14",
       "source": {

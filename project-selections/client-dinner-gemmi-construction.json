@@ -1,0 +1,75 @@
+{
+  "slug": "client-dinner-gemmi-construction",
+  "title": "A Client Dinner — Gemmi Construction",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Gemmi Construction",
+    "role": "Client"
+  },
+  "industries": [
+    "events",
+    "food-and-bev",
+    "commercial"
+  ],
+  "services": [
+    "Event photography"
+  ],
+  "description": "A client dinner hosted by Gemmi Construction at Baci Ristorante in Doylestown.",
+  "intro": [
+    "Gemmi brought clients and trade partners together over dinner in Baci's stone-walled room. The coverage moves from arrivals and portraits to the table and the toasts."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2024",
+      "date": "2024-02-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1301685
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Client Dinner — Gemmi Construction — photo 1"
+        },
+        {
+          "n": 18,
+          "name": "photo-02",
+          "alt": "A Client Dinner — Gemmi Construction — photo 2"
+        },
+        {
+          "n": 36,
+          "name": "photo-03",
+          "alt": "A Client Dinner — Gemmi Construction — photo 3"
+        },
+        {
+          "n": 53,
+          "name": "photo-04",
+          "alt": "A Client Dinner — Gemmi Construction — photo 4"
+        },
+        {
+          "n": 70,
+          "name": "photo-05",
+          "alt": "A Client Dinner — Gemmi Construction — photo 5"
+        },
+        {
+          "n": 87,
+          "name": "photo-06",
+          "alt": "A Client Dinner — Gemmi Construction — photo 6"
+        },
+        {
+          "n": 105,
+          "name": "photo-07",
+          "alt": "A Client Dinner — Gemmi Construction — photo 7"
+        },
+        {
+          "n": 122,
+          "name": "photo-08",
+          "alt": "A Client Dinner — Gemmi Construction — photo 8"
+        }
+      ]
+    }
+  ]
+}

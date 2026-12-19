@@ -1,0 +1,33 @@
+{
+  "slug": "headshots-utah",
+  "b2Prefix": "Galleries/projects/headshots-utah",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2024",
+      "date": "2024-10-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1801854
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 11,
+          "name": "photo-02"
+        },
+        {
+          "n": 21,
+          "name": "photo-03"
+        },
+        {
+          "n": 31,
+          "name": "photo-04"
+        }
+      ]
+    }
+  ]
+}

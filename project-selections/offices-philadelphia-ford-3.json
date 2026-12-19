@@ -1,0 +1,126 @@
+{
+  "slug": "offices-philadelphia-ford-3",
+  "title": "Offices — Ford 3 Architects",
+  "type": "Commercial",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Ford 3 Architects",
+    "role": "Architect"
+  },
+  "industries": [
+    "architecture",
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "Office and lab fit-outs in Philadelphia designed by Ford 3 Architects — open workspaces, meeting rooms and a robotics lab.",
+  "intro": [
+    "Two University City projects: an open-plan office with glass meeting rooms, and a research space fitted for robotics work."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2022",
+      "date": "2022-12-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 801471
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Offices — Ford 3 Architects — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "Offices — Ford 3 Architects — photo 2"
+        },
+        {
+          "n": 14,
+          "name": "photo-03",
+          "alt": "Offices — Ford 3 Architects — photo 3"
+        },
+        {
+          "n": 20,
+          "name": "photo-04",
+          "alt": "Offices — Ford 3 Architects — photo 4"
+        },
+        {
+          "n": 27,
+          "name": "photo-05",
+          "alt": "Offices — Ford 3 Architects — photo 5"
+        },
+        {
+          "n": 33,
+          "name": "photo-06",
+          "alt": "Offices — Ford 3 Architects — photo 6"
+        },
+        {
+          "n": 40,
+          "name": "photo-07",
+          "alt": "Offices — Ford 3 Architects — photo 7"
+        },
+        {
+          "n": 46,
+          "name": "photo-08",
+          "alt": "Offices — Ford 3 Architects — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s503676",
+      "label": "March 2022",
+      "date": "2022-03-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 503676
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Offices — Ford 3 Architects — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "Offices — Ford 3 Architects — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "Offices — Ford 3 Architects — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "Offices — Ford 3 Architects — photo 4"
+        },
+        {
+          "n": 12,
+          "name": "photo-05",
+          "alt": "Offices — Ford 3 Architects — photo 5"
+        },
+        {
+          "n": 15,
+          "name": "photo-06",
+          "alt": "Offices — Ford 3 Architects — photo 6"
+        },
+        {
+          "n": 18,
+          "name": "photo-07",
+          "alt": "Offices — Ford 3 Architects — photo 7"
+        },
+        {
+          "n": 21,
+          "name": "photo-08",
+          "alt": "Offices — Ford 3 Architects — photo 8"
+        }
+      ]
+    }
+  ]
+}

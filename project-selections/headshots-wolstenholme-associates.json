@@ -1,0 +1,55 @@
+{
+  "slug": "headshots-wolstenholme-associates",
+  "title": "Team Headshots — Wolstenholme Associates",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Wolstenholme Associates",
+    "role": "Client"
+  },
+  "industries": [
+    "headshots",
+    "architecture"
+  ],
+  "services": [
+    "Headshots",
+    "Portrait photography"
+  ],
+  "description": "Headshots and a group portrait for the Wolstenholme Associates architecture team, shot against stone.",
+  "intro": [
+    "Individual portraits and a team group shot made outside against a stone wall — a backdrop that suits an architecture practice better than a studio sweep."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2024",
+      "date": "2024-05-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1460196
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Team Headshots — Wolstenholme Associates — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "Team Headshots — Wolstenholme Associates — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "Team Headshots — Wolstenholme Associates — photo 3"
+        },
+        {
+          "n": 17,
+          "name": "photo-04",
+          "alt": "Team Headshots — Wolstenholme Associates — photo 4"
+        }
+      ]
+    }
+  ]
+}

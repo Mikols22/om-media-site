@@ -1,0 +1,68 @@
+{
+  "slug": "headshots-associated-design-studio",
+  "b2Prefix": "Galleries/projects/headshots-associated-design-studio",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2024",
+      "date": "2024-10-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1730239
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 11,
+          "name": "photo-03"
+        },
+        {
+          "n": 15,
+          "name": "photo-04"
+        },
+        {
+          "n": 20,
+          "name": "photo-05"
+        }
+      ]
+    },
+    {
+      "id": "s1421504",
+      "label": "May 2024",
+      "date": "2024-05-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1421504
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 5,
+          "name": "photo-03"
+        },
+        {
+          "n": 6,
+          "name": "photo-04"
+        },
+        {
+          "n": 8,
+          "name": "photo-05"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "headshots-peddlers-village",
+  "title": "Headshots — Peddler's Village",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Peddler's Village",
+    "role": "Client"
+  },
+  "industries": [
+    "headshots",
+    "hospitality"
+  ],
+  "services": [
+    "Headshots",
+    "Portrait photography"
+  ],
+  "description": "Executive headshots for Peddler's Village, shot in the Doylestown studio.",
+  "intro": [
+    "Classic dark-background portraits for the Peddler's Village leadership — the kind of picture that runs in a press release or an annual report."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2024",
+      "date": "2024-02-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1310251
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Headshots — Peddler's Village — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "Headshots — Peddler's Village — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "Headshots — Peddler's Village — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "Headshots — Peddler's Village — photo 4"
+        }
+      ]
+    }
+  ]
+}

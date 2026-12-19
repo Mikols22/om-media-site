@@ -31,7 +31,7 @@ export const project: Project = {
   address: "3836 Smoke Rd, Doylestown, PA",
   locality: "Doylestown, PA",
 
-  industries: ["real-estate", "architecture"],
+  industries: ["real-estate"],
   services: ["Architectural photography", "Interior photography", "Exterior photography"],
 
   credits: [

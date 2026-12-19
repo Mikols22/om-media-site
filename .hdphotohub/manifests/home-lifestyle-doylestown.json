@@ -1,0 +1,76 @@
+{
+  "slug": "home-lifestyle-doylestown",
+  "b2Prefix": "Galleries/projects/home-lifestyle-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2023",
+      "date": "2023-11-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1216091
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 5,
+          "name": "photo-04"
+        },
+        {
+          "n": 6,
+          "name": "photo-05"
+        },
+        {
+          "n": 7,
+          "name": "photo-06"
+        }
+      ]
+    },
+    {
+      "id": "s452581",
+      "label": "January 2022",
+      "date": "2022-01-17",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 452581
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 9,
+          "name": "photo-02"
+        },
+        {
+          "n": 16,
+          "name": "photo-03"
+        },
+        {
+          "n": 24,
+          "name": "photo-04"
+        },
+        {
+          "n": 31,
+          "name": "photo-05"
+        },
+        {
+          "n": 39,
+          "name": "photo-06"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "headshots-national-floor-covering",
+  "b2Prefix": "Galleries/projects/headshots-national-floor-covering",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2024",
+      "date": "2024-11-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1856522
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 4,
+          "name": "photo-03"
+        },
+        {
+          "n": 5,
+          "name": "photo-04"
+        }
+      ]
+    }
+  ]
+}

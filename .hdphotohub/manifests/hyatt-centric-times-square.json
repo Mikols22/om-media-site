@@ -1,0 +1,92 @@
+{
+  "slug": "hyatt-centric-times-square",
+  "b2Prefix": "Galleries/projects/hyatt-centric-times-square",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2023",
+      "date": "2023-10-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1085318
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 4,
+          "name": "photo-02"
+        },
+        {
+          "n": 6,
+          "name": "photo-03"
+        },
+        {
+          "n": 9,
+          "name": "photo-04"
+        },
+        {
+          "n": 12,
+          "name": "photo-05"
+        },
+        {
+          "n": 15,
+          "name": "photo-06"
+        },
+        {
+          "n": 17,
+          "name": "photo-07"
+        },
+        {
+          "n": 20,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s746757",
+      "label": "August 2022",
+      "date": "2022-08-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746757
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 8,
+          "name": "photo-02"
+        },
+        {
+          "n": 16,
+          "name": "photo-03"
+        },
+        {
+          "n": 23,
+          "name": "photo-04"
+        },
+        {
+          "n": 30,
+          "name": "photo-05"
+        },
+        {
+          "n": 37,
+          "name": "photo-06"
+        },
+        {
+          "n": 45,
+          "name": "photo-07"
+        },
+        {
+          "n": 52,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

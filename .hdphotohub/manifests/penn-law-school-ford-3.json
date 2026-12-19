@@ -1,0 +1,49 @@
+{
+  "slug": "penn-law-school-ford-3",
+  "b2Prefix": "Galleries/projects/penn-law-school-ford-3",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2023",
+      "date": "2023-09-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1110152
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 10,
+          "name": "photo-02"
+        },
+        {
+          "n": 18,
+          "name": "photo-03"
+        },
+        {
+          "n": 27,
+          "name": "photo-04"
+        },
+        {
+          "n": 35,
+          "name": "photo-05"
+        },
+        {
+          "n": 44,
+          "name": "photo-06"
+        },
+        {
+          "n": 52,
+          "name": "photo-07"
+        },
+        {
+          "n": 61,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

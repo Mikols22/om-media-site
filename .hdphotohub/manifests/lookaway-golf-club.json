@@ -4,6 +4,92 @@
   "shoots": [
     {
       "id": "main",
+      "label": "October",
+      "date": "2022-10-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 662927
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "sunrise-aerial"
+        },
+        {
+          "n": 5,
+          "name": "autumn-green"
+        },
+        {
+          "n": 7,
+          "name": "bunkers-overhead"
+        },
+        {
+          "n": 13,
+          "name": "fairway"
+        },
+        {
+          "n": 20,
+          "name": "evening"
+        },
+        {
+          "n": 29,
+          "name": "long-fairway"
+        },
+        {
+          "n": 36,
+          "name": "valley"
+        },
+        {
+          "n": 44,
+          "name": "course-aerial"
+        }
+      ]
+    },
+    {
+      "id": "s662899",
+      "label": "July 2022",
+      "date": "2022-07-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 662899
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 9,
+          "name": "photo-02"
+        },
+        {
+          "n": 18,
+          "name": "photo-03"
+        },
+        {
+          "n": 26,
+          "name": "photo-04"
+        },
+        {
+          "n": 35,
+          "name": "photo-05"
+        },
+        {
+          "n": 43,
+          "name": "photo-06"
+        },
+        {
+          "n": 52,
+          "name": "photo-07"
+        },
+        {
+          "n": 60,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s588274",
       "label": "June",
       "date": "2022-06-07",
       "source": {
@@ -66,49 +152,6 @@
         {
           "n": 108,
           "name": "basket-of-balls"
-        }
-      ]
-    },
-    {
-      "id": "shoot-2",
-      "label": "October",
-      "date": "2022-10-10",
-      "source": {
-        "system": "hdphotohub",
-        "siteId": 662927
-      },
-      "select": [
-        {
-          "n": 1,
-          "name": "sunrise-aerial"
-        },
-        {
-          "n": 5,
-          "name": "autumn-green"
-        },
-        {
-          "n": 7,
-          "name": "bunkers-overhead"
-        },
-        {
-          "n": 13,
-          "name": "fairway"
-        },
-        {
-          "n": 20,
-          "name": "evening"
-        },
-        {
-          "n": 29,
-          "name": "long-fairway"
-        },
-        {
-          "n": 36,
-          "name": "valley"
-        },
-        {
-          "n": 44,
-          "name": "course-aerial"
         }
       ]
     }

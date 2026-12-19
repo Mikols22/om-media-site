@@ -1,0 +1,61 @@
+{
+  "slug": "mobile-bar-perkasie",
+  "title": "A Mobile Bar — Perkasie",
+  "type": "Commercial",
+  "locality": "Perkasie, PA",
+  "industries": [
+    "food-and-bev",
+    "events"
+  ],
+  "services": [
+    "Food photography",
+    "Restaurant photography"
+  ],
+  "description": "A vintage truck turned into a mobile bar, photographed at a farm in Perkasie.",
+  "intro": [
+    "An old flatbed truck rebuilt as a bar, shot on the farm where it lives — the truck, the setup and the drinks."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2022",
+      "date": "2022-04-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 534122
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Mobile Bar — Perkasie — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "A Mobile Bar — Perkasie — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "A Mobile Bar — Perkasie — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "A Mobile Bar — Perkasie — photo 4"
+        },
+        {
+          "n": 25,
+          "name": "photo-05",
+          "alt": "A Mobile Bar — Perkasie — photo 5"
+        },
+        {
+          "n": 31,
+          "name": "photo-06",
+          "alt": "A Mobile Bar — Perkasie — photo 6"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "slug": "team-headshots-ryan-james-agency",
+  "b2Prefix": "Galleries/projects/team-headshots-ryan-james-agency",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2026",
+      "date": "2026-02-26",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2770813
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 26,
+          "name": "photo-02"
+        },
+        {
+          "n": 51,
+          "name": "photo-03"
+        },
+        {
+          "n": 77,
+          "name": "photo-04"
+        },
+        {
+          "n": 102,
+          "name": "photo-05"
+        },
+        {
+          "n": 127,
+          "name": "photo-06"
+        }
+      ]
+    },
+    {
+      "id": "s2677824",
+      "label": "December 2025",
+      "date": "2025-12-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2677824
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 3,
+          "name": "photo-02"
+        },
+        {
+          "n": 6,
+          "name": "photo-03"
+        },
+        {
+          "n": 7,
+          "name": "photo-04"
+        },
+        {
+          "n": 9,
+          "name": "photo-05"
+        },
+        {
+          "n": 11,
+          "name": "photo-06"
+        }
+      ]
+    },
+    {
+      "id": "s2523254",
+      "label": "September 2025",
+      "date": "2025-09-22",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2523254
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 5,
+          "name": "photo-04"
+        }
+      ]
+    },
+    {
+      "id": "s1870496",
+      "label": "December 2024",
+      "date": "2024-12-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1870496
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 13,
+          "name": "photo-02"
+        },
+        {
+          "n": 25,
+          "name": "photo-03"
+        },
+        {
+          "n": 38,
+          "name": "photo-04"
+        },
+        {
+          "n": 50,
+          "name": "photo-05"
+        },
+        {
+          "n": 62,
+          "name": "photo-06"
+        }
+      ]
+    }
+  ]
+}

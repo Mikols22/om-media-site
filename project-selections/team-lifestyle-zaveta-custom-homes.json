@@ -1,0 +1,106 @@
+{
+  "slug": "team-lifestyle-zaveta-custom-homes",
+  "title": "Team Lifestyle — Zaveta Custom Homes",
+  "type": "Commercial",
+  "locality": "Upper Black Eddy, PA",
+  "client": {
+    "name": "Zaveta Custom Homes",
+    "role": "Client"
+  },
+  "industries": [
+    "lifestyle",
+    "commercial"
+  ],
+  "services": [
+    "Lifestyle photography",
+    "Portrait photography"
+  ],
+  "description": "Relaxed lifestyle pictures of the Zaveta Custom Homes family and team, on a farm in Upper Black Eddy.",
+  "intro": [
+    "Two autumn sessions on the land behind one of Zaveta's projects: an antique sleigh, the hay fields and the people behind the company, photographed for the brand's story."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2022",
+      "date": "2022-10-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 757328
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 2"
+        },
+        {
+          "n": 12,
+          "name": "photo-03",
+          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 3"
+        },
+        {
+          "n": 18,
+          "name": "photo-04",
+          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 4"
+        },
+        {
+          "n": 23,
+          "name": "photo-05",
+          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 5"
+        },
+        {
+          "n": 29,
+          "name": "photo-06",
+          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 6"
+        }
+      ]
+    },
+    {
+      "id": "s408203",
+      "label": "October 2021",
+      "date": "2021-10-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 408203
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 3"
+        },
+        {
+          "n": 14,
+          "name": "photo-04",
+          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 4"
+        },
+        {
+          "n": 18,
+          "name": "photo-05",
+          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 5"
+        },
+        {
+          "n": 22,
+          "name": "photo-06",
+          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 6"
+        }
+      ]
+    }
+  ]
+}

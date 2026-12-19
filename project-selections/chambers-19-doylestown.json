@@ -1,0 +1,126 @@
+{
+  "slug": "chambers-19-doylestown",
+  "title": "Chambers 19",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Chambers 19",
+    "role": "Client"
+  },
+  "industries": [
+    "food-and-bev",
+    "hospitality"
+  ],
+  "services": [
+    "Food photography",
+    "Restaurant photography"
+  ],
+  "description": "Chambers 19 on Main Street in Doylestown — the bar, the dining room and the plates, across two shoots.",
+  "intro": [
+    "Two visits to the same restaurant: the first for the rooms and the long bar, the second for the menu — steaks, cocktails and shared plates shot for print and social."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2023",
+      "date": "2023-09-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1097681
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Chambers 19 — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "Chambers 19 — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "Chambers 19 — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "Chambers 19 — photo 4"
+        },
+        {
+          "n": 26,
+          "name": "photo-05",
+          "alt": "Chambers 19 — photo 5"
+        },
+        {
+          "n": 32,
+          "name": "photo-06",
+          "alt": "Chambers 19 — photo 6"
+        },
+        {
+          "n": 38,
+          "name": "photo-07",
+          "alt": "Chambers 19 — photo 7"
+        },
+        {
+          "n": 44,
+          "name": "photo-08",
+          "alt": "Chambers 19 — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s508390",
+      "label": "March 2022",
+      "date": "2022-03-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 508390
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Chambers 19 — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "Chambers 19 — photo 2"
+        },
+        {
+          "n": 11,
+          "name": "photo-03",
+          "alt": "Chambers 19 — photo 3"
+        },
+        {
+          "n": 16,
+          "name": "photo-04",
+          "alt": "Chambers 19 — photo 4"
+        },
+        {
+          "n": 21,
+          "name": "photo-05",
+          "alt": "Chambers 19 — photo 5"
+        },
+        {
+          "n": 26,
+          "name": "photo-06",
+          "alt": "Chambers 19 — photo 6"
+        },
+        {
+          "n": 31,
+          "name": "photo-07",
+          "alt": "Chambers 19 — photo 7"
+        },
+        {
+          "n": 36,
+          "name": "photo-08",
+          "alt": "Chambers 19 — photo 8"
+        }
+      ]
+    }
+  ]
+}

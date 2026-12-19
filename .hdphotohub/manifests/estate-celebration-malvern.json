@@ -1,0 +1,57 @@
+{
+  "slug": "estate-celebration-malvern",
+  "b2Prefix": "Galleries/projects/estate-celebration-malvern",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "August 2024",
+      "date": "2024-08-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1641417
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 39,
+          "name": "photo-02"
+        },
+        {
+          "n": 77,
+          "name": "photo-03"
+        },
+        {
+          "n": 115,
+          "name": "photo-04"
+        },
+        {
+          "n": 153,
+          "name": "photo-05"
+        },
+        {
+          "n": 190,
+          "name": "photo-06"
+        },
+        {
+          "n": 228,
+          "name": "photo-07"
+        },
+        {
+          "n": 266,
+          "name": "photo-08"
+        },
+        {
+          "n": 304,
+          "name": "photo-09"
+        },
+        {
+          "n": 342,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

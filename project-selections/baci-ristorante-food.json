@@ -1,0 +1,65 @@
+{
+  "slug": "baci-ristorante-food",
+  "title": "Baci Ristorante — The Menu",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Baci Ristorante",
+    "role": "Client"
+  },
+  "industries": [
+    "food-and-bev",
+    "hospitality"
+  ],
+  "services": [
+    "Food photography",
+    "Restaurant photography"
+  ],
+  "description": "Plates and cocktails at Baci Ristorante in Doylestown.",
+  "intro": [
+    "A menu shoot at Baci: salads, mains and drinks styled on the bar and the dark-wood tables."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2022",
+      "date": "2022-02-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 466372
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Baci Ristorante — The Menu — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "Baci Ristorante — The Menu — photo 2"
+        },
+        {
+          "n": 3,
+          "name": "photo-03",
+          "alt": "Baci Ristorante — The Menu — photo 3"
+        },
+        {
+          "n": 5,
+          "name": "photo-04",
+          "alt": "Baci Ristorante — The Menu — photo 4"
+        },
+        {
+          "n": 6,
+          "name": "photo-05",
+          "alt": "Baci Ristorante — The Menu — photo 5"
+        },
+        {
+          "n": 7,
+          "name": "photo-06",
+          "alt": "Baci Ristorante — The Menu — photo 6"
+        }
+      ]
+    }
+  ]
+}

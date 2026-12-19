@@ -1,0 +1,71 @@
+{
+  "slug": "restaurant-state-street-doylestown",
+  "title": "A Restaurant on State Street — Doylestown",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "industries": [
+    "food-and-bev",
+    "hospitality"
+  ],
+  "services": [
+    "Food photography",
+    "Restaurant photography"
+  ],
+  "description": "A restaurant on West State Street in Doylestown with an enclosed patio — the rooms, the bar and the outdoor dining.",
+  "intro": [
+    "The patio is the draw here, so it leads: a glazed, heated terrace with a bar, followed by the dining rooms inside."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2025",
+      "date": "2025-02-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2001228
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Restaurant on State Street — Doylestown — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "A Restaurant on State Street — Doylestown — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "A Restaurant on State Street — Doylestown — photo 3"
+        },
+        {
+          "n": 8,
+          "name": "photo-04",
+          "alt": "A Restaurant on State Street — Doylestown — photo 4"
+        },
+        {
+          "n": 11,
+          "name": "photo-05",
+          "alt": "A Restaurant on State Street — Doylestown — photo 5"
+        },
+        {
+          "n": 13,
+          "name": "photo-06",
+          "alt": "A Restaurant on State Street — Doylestown — photo 6"
+        },
+        {
+          "n": 16,
+          "name": "photo-07",
+          "alt": "A Restaurant on State Street — Doylestown — photo 7"
+        },
+        {
+          "n": 18,
+          "name": "photo-08",
+          "alt": "A Restaurant on State Street — Doylestown — photo 8"
+        }
+      ]
+    }
+  ]
+}

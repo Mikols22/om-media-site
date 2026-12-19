@@ -1,0 +1,92 @@
+{
+  "slug": "chambers-19-doylestown",
+  "b2Prefix": "Galleries/projects/chambers-19-doylestown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "September 2023",
+      "date": "2023-09-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1097681
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 13,
+          "name": "photo-03"
+        },
+        {
+          "n": 19,
+          "name": "photo-04"
+        },
+        {
+          "n": 26,
+          "name": "photo-05"
+        },
+        {
+          "n": 32,
+          "name": "photo-06"
+        },
+        {
+          "n": 38,
+          "name": "photo-07"
+        },
+        {
+          "n": 44,
+          "name": "photo-08"
+        }
+      ]
+    },
+    {
+      "id": "s508390",
+      "label": "March 2022",
+      "date": "2022-03-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 508390
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 6,
+          "name": "photo-02"
+        },
+        {
+          "n": 11,
+          "name": "photo-03"
+        },
+        {
+          "n": 16,
+          "name": "photo-04"
+        },
+        {
+          "n": 21,
+          "name": "photo-05"
+        },
+        {
+          "n": 26,
+          "name": "photo-06"
+        },
+        {
+          "n": 31,
+          "name": "photo-07"
+        },
+        {
+          "n": 36,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

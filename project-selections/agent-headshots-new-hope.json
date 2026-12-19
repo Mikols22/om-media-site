@@ -1,0 +1,50 @@
+{
+  "slug": "agent-headshots-new-hope",
+  "title": "Agent Headshots — Keller Williams",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Keller Williams",
+    "role": "Client"
+  },
+  "industries": [
+    "headshots",
+    "real-estate"
+  ],
+  "services": [
+    "Headshots",
+    "Portrait photography"
+  ],
+  "description": "Headshots for Keller Williams agents, shot in front of bookshelves for a warmer look.",
+  "intro": [
+    "A softer setting than a plain backdrop — a library wall, out of focus — gives these agent portraits a little more character."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2001",
+      "date": "2001-11-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 432800
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Agent Headshots — Keller Williams — photo 1"
+        },
+        {
+          "n": 8,
+          "name": "photo-02",
+          "alt": "Agent Headshots — Keller Williams — photo 2"
+        },
+        {
+          "n": 15,
+          "name": "photo-03",
+          "alt": "Agent Headshots — Keller Williams — photo 3"
+        }
+      ]
+    }
+  ]
+}

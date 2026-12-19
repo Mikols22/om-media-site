@@ -1,0 +1,510 @@
+{
+  "slug": "portrait-sessions-doylestown-studio",
+  "title": "Portrait Sessions — The Doylestown Studio",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "industries": [
+    "headshots"
+  ],
+  "services": [
+    "Headshots",
+    "Portrait photography"
+  ],
+  "description": "Individual headshot sessions in the Doylestown studio — clean backdrops, consistent light and a choice of looks from each sitting.",
+  "intro": [
+    "Most of the people who come through the studio need one thing: a portrait that looks like them on a good day and works everywhere they will use it. These sessions run short — one lighting setup, a couple of backdrops, and time to get the expression right."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2026",
+      "date": "2026-04-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2937817
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Studio headshot, Doylestown — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "Studio headshot, Doylestown — photo 2"
+        },
+        {
+          "n": 5,
+          "name": "photo-03",
+          "alt": "Studio headshot, Doylestown — photo 3"
+        }
+      ]
+    },
+    {
+      "id": "s2624907",
+      "label": "October 2025",
+      "date": "2025-10-31",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2624907
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Studio headshot, Doylestown — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "Studio headshot, Doylestown — photo 2"
+        },
+        {
+          "n": 7,
+          "name": "photo-03",
+          "alt": "Studio headshot, Doylestown — photo 3"
+        },
+        {
+          "n": 10,
+          "name": "photo-04",
+          "alt": "Studio headshot, Doylestown — photo 4"
+        }
+      ]
+    },
+    {
+      "id": "s2510018",
+      "label": "September 2025",
+      "date": "2025-09-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2510018
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Studio headshot, Doylestown — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "Studio headshot, Doylestown — photo 2"
+        },
+        {
+          "n": 4,
+          "name": "photo-03",
+          "alt": "Studio headshot, Doylestown — photo 3"
+        },
+        {
+          "n": 5,
+          "name": "photo-04",
+          "alt": "Studio headshot, Doylestown — photo 4"
+        }
+      ]
+    },
+    {
+      "id": "s2448608",
+      "label": "August 2025",
+      "date": "2025-08-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2448608
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Studio headshot, Doylestown — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "Studio headshot, Doylestown — photo 2"
+        },
+        {
+          "n": 5,
+          "name": "photo-03",
+          "alt": "Studio headshot, Doylestown — photo 3"
+        },
+        {
+          "n": 7,
+          "name": "photo-04",
+          "alt": "Studio headshot, Doylestown — photo 4"
+        }
+      ]
+    },
+    {
+      "id": "s2313626",
+      "label": "July 2025",
+      "date": "2025-07-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2313626
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Studio headshot, Doylestown — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "Studio headshot, Doylestown — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "Studio headshot, Doylestown — photo 3"
+        },
+        {
+          "n": 8,
+          "name": "photo-04",
+          "alt": "Studio headshot, Doylestown — photo 4"
+        }
+      ]
+    },
+    {
+      "id": "s2308272",
+      "label": "June 2025",
+      "date": "2025-06-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2308272
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Studio headshot, Doylestown — photo 1"
+        },
+        {
+          "n": 2,
+          "name": "photo-02",
+          "alt": "Studio headshot, Doylestown — photo 2"
+        },
+        {
+          "n": 4,
+          "name": "photo-03",
+          "alt": "Studio headshot, Doylestown — photo 3"
+        },
+        {
+          "n": 5,
+          "name": "photo-04",
+          "alt": "Studio headshot, Doylestown — photo 4"
+        }
+      ]
+    },
+    {
+      "id": "s1924524",
+      "label": "January 2025",
+      "date": "2025-01-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1924524
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Studio headshot, Doylestown — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "Studio headshot, Doylestown — photo 2"
+        },
+        {
+          "n": 4,
+          "name": "photo-03",
+          "alt": "Studio headshot, Doylestown — photo 3"
+        },
+        {
+          "n": 6,
+          "name": "photo-04",
+          "alt": "Studio headshot, Doylestown — photo 4"
+        }
+      ]
+    },
+    {
+      "id": "s1868623",
+      "label": "January 2025",
+      "date": "2025-01-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1868623
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Studio headshot, Doylestown — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "Studio headshot, Doylestown — photo 2"
+        },
+        {
+          "n": 4,
+          "name": "photo-03",
+          "alt": "Studio headshot, Doylestown — photo 3"
+        },
+        {
+          "n": 6,
+          "name": "photo-04",
+          "alt": "Studio headshot, Doylestown — photo 4"
+        }
+      ]
+    },
+    {
+      "id": "s1557880",
+      "label": "June 2024",
+      "date": "2024-06-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1557880
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "photo-01",
+          "alt": "Studio headshot, Doylestown — photo 1"
+        },
+        {
+          "n": 3,
+          "name": "photo-02",
+          "alt": "Studio headshot, Doylestown — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "Studio headshot, Doylestown — photo 3"
+        },
+        {
+          "n": 8,
+          "name": "photo-04",
+          "alt": "Studio headshot, Doylestown — photo 4"
+        }
+      ]
+    },
+    {
+      "id": "s1479285",
+      "label": "June 2024",
+      "date": "2024-06-19",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1479285
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Studio headshot, Doylestown — photo 1"
+        },
+        {
+          "n": 4,
+          "name": "photo-02",
+          "alt": "Studio headshot, Doylestown — photo 2"
+        },
+        {
+          "n": 6,
+          "name": "photo-03",
+          "alt": "Studio headshot, Doylestown — photo 3"
+        },
+        {
+          "n": 9,
+          "name": "photo-04",
+          "alt": "Studio headshot, Doylestown — photo 4"
+        }
+      ]
+    },
+    {
+      "id": "s1343522",
+      "label": "March 2024",
+      "date": "2024-03-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1343522
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Studio headshot, Doylestown — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "Studio headshot, Doylestown — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "Studio headshot, Doylestown — photo 3"
+        },
+        {
+          "n": 12,
+          "name": "photo-04",
+          "alt": "Studio headshot, Doylestown — photo 4"
+        }
+      ]
+    },
+    {
+      "id": "s1310251",
+      "label": "February 2024",
+      "date": "2024-02-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1310251
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Studio headshot, Doylestown — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "Studio headshot, Doylestown — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "Studio headshot, Doylestown — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "Studio headshot, Doylestown — photo 4"
+        }
+      ]
+    },
+    {
+      "id": "s1301674",
+      "label": "February 2024",
+      "date": "2024-02-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1301674
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Studio headshot, Doylestown — photo 1"
+        },
+        {
+          "n": 49,
+          "name": "photo-02",
+          "alt": "Studio headshot, Doylestown — photo 2"
+        },
+        {
+          "n": 98,
+          "name": "photo-03",
+          "alt": "Studio headshot, Doylestown — photo 3"
+        },
+        {
+          "n": 146,
+          "name": "photo-04",
+          "alt": "Studio headshot, Doylestown — photo 4"
+        }
+      ]
+    },
+    {
+      "id": "s909465",
+      "label": "March 2023",
+      "date": "2023-03-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 909465
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Studio headshot, Doylestown — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "Studio headshot, Doylestown — photo 2"
+        },
+        {
+          "n": 11,
+          "name": "photo-03",
+          "alt": "Studio headshot, Doylestown — photo 3"
+        },
+        {
+          "n": 16,
+          "name": "photo-04",
+          "alt": "Studio headshot, Doylestown — photo 4"
+        }
+      ]
+    },
+    {
+      "id": "s445439",
+      "label": "December 2021",
+      "date": "2021-12-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 445439
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Studio headshot, Doylestown — photo 1"
+        },
+        {
+          "n": 11,
+          "name": "photo-02",
+          "alt": "Studio headshot, Doylestown — photo 2"
+        },
+        {
+          "n": 20,
+          "name": "photo-03",
+          "alt": "Studio headshot, Doylestown — photo 3"
+        },
+        {
+          "n": 30,
+          "name": "photo-04",
+          "alt": "Studio headshot, Doylestown — photo 4"
+        }
+      ]
+    },
+    {
+      "id": "s194780",
+      "label": "January 2021",
+      "date": "2021-01-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 194780
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Studio headshot, Doylestown — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "Studio headshot, Doylestown — photo 2"
+        },
+        {
+          "n": 8,
+          "name": "photo-03",
+          "alt": "Studio headshot, Doylestown — photo 3"
+        },
+        {
+          "n": 12,
+          "name": "photo-04",
+          "alt": "Studio headshot, Doylestown — photo 4"
+        }
+      ]
+    }
+  ]
+}

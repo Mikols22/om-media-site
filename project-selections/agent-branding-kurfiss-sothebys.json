@@ -1,0 +1,96 @@
+{
+  "slug": "agent-branding-kurfiss-sothebys",
+  "title": "Agent Branding — Kurfiss Sotheby's",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Kurfiss Sotheby's International Realty",
+    "role": "Client"
+  },
+  "industries": [
+    "lifestyle",
+    "real-estate"
+  ],
+  "services": [
+    "Lifestyle photography",
+    "Portrait photography"
+  ],
+  "description": "Personal-branding portraits for Kurfiss Sotheby's agents — on the Delaware riverfront and in the woods.",
+  "intro": [
+    "Real-estate agents sell themselves as much as the houses, so these sessions were made outdoors in places that feel like the area they work: the riverfront at New Hope and a wooded lane in autumn."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2021",
+      "date": "2021-10-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 412060
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Agent Branding — Kurfiss Sotheby's — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "Agent Branding — Kurfiss Sotheby's — photo 2"
+        },
+        {
+          "n": 18,
+          "name": "photo-03",
+          "alt": "Agent Branding — Kurfiss Sotheby's — photo 3"
+        },
+        {
+          "n": 27,
+          "name": "photo-04",
+          "alt": "Agent Branding — Kurfiss Sotheby's — photo 4"
+        },
+        {
+          "n": 35,
+          "name": "photo-05",
+          "alt": "Agent Branding — Kurfiss Sotheby's — photo 5"
+        }
+      ]
+    },
+    {
+      "id": "s400185",
+      "label": "October 2021",
+      "date": "2021-10-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 400185
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Agent Branding — Kurfiss Sotheby's — photo 1"
+        },
+        {
+          "n": 6,
+          "name": "photo-02",
+          "alt": "Agent Branding — Kurfiss Sotheby's — photo 2"
+        },
+        {
+          "n": 11,
+          "name": "photo-03",
+          "alt": "Agent Branding — Kurfiss Sotheby's — photo 3"
+        },
+        {
+          "n": 17,
+          "name": "photo-04",
+          "alt": "Agent Branding — Kurfiss Sotheby's — photo 4"
+        },
+        {
+          "n": 22,
+          "name": "photo-05",
+          "alt": "Agent Branding — Kurfiss Sotheby's — photo 5"
+        }
+      ]
+    }
+  ]
+}

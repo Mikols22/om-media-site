@@ -1,0 +1,37 @@
+{
+  "slug": "hotel-washington-dc",
+  "b2Prefix": "Galleries/projects/hotel-washington-dc",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2023",
+      "date": "2023-06-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1004365
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 4,
+          "name": "photo-04"
+        },
+        {
+          "n": 5,
+          "name": "photo-05"
+        }
+      ]
+    }
+  ]
+}

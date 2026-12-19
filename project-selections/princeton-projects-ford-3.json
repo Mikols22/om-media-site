@@ -1,0 +1,188 @@
+{
+  "slug": "princeton-projects-ford-3",
+  "title": "Princeton Projects — Ford 3 Architects",
+  "type": "Commercial",
+  "locality": "Princeton, NJ",
+  "client": {
+    "name": "Ford 3 Architects",
+    "role": "Architect"
+  },
+  "industries": [
+    "architecture",
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "Work in and around Princeton by Ford 3 Architects — a bank branch, a pavilion under construction and a pair of residential projects.",
+  "intro": [
+    "A run of Princeton-area jobs photographed for the firm: a new bank branch, a steel pavilion going up, and finished residential interiors."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "March 2023",
+      "date": "2023-03-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 898863
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 1"
+        },
+        {
+          "n": 33,
+          "name": "photo-02",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 2"
+        },
+        {
+          "n": 65,
+          "name": "photo-03",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 3"
+        },
+        {
+          "n": 98,
+          "name": "photo-04",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 4"
+        },
+        {
+          "n": 130,
+          "name": "photo-05",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 5"
+        },
+        {
+          "n": 162,
+          "name": "photo-06",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 6"
+        }
+      ]
+    },
+    {
+      "id": "s789281",
+      "label": "November 2022",
+      "date": "2022-11-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 789281
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 3"
+        },
+        {
+          "n": 13,
+          "name": "photo-04",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 4"
+        },
+        {
+          "n": 17,
+          "name": "photo-05",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 5"
+        },
+        {
+          "n": 21,
+          "name": "photo-06",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 6"
+        }
+      ]
+    },
+    {
+      "id": "s789273",
+      "label": "November 2022",
+      "date": "2022-11-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 789273
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 1"
+        },
+        {
+          "n": 5,
+          "name": "photo-02",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 2"
+        },
+        {
+          "n": 9,
+          "name": "photo-03",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 3"
+        },
+        {
+          "n": 12,
+          "name": "photo-04",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 4"
+        },
+        {
+          "n": 16,
+          "name": "photo-05",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 5"
+        },
+        {
+          "n": 20,
+          "name": "photo-06",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 6"
+        }
+      ]
+    },
+    {
+      "id": "s251842",
+      "label": "April 2021",
+      "date": "2021-04-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 251842
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 1"
+        },
+        {
+          "n": 12,
+          "name": "photo-02",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 2"
+        },
+        {
+          "n": 22,
+          "name": "photo-03",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 3"
+        },
+        {
+          "n": 33,
+          "name": "photo-04",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 4"
+        },
+        {
+          "n": 43,
+          "name": "photo-05",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 5"
+        },
+        {
+          "n": 54,
+          "name": "photo-06",
+          "alt": "Princeton Projects — Ford 3 Architects — photo 6"
+        }
+      ]
+    }
+  ]
+}

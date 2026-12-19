@@ -1,0 +1,70 @@
+{
+  "slug": "dog-park-philadelphia",
+  "title": "A Dog Park — Philadelphia",
+  "type": "Commercial",
+  "locality": "Philadelphia, PA",
+  "industries": [
+    "lifestyle"
+  ],
+  "services": [
+    "Lifestyle photography",
+    "Portrait photography"
+  ],
+  "description": "A neighbourhood dog park in Philadelphia in autumn, photographed with its regulars.",
+  "intro": [
+    "Lifestyle coverage of a dog park — the dogs, their owners and the park itself under autumn trees."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2023",
+      "date": "2023-11-21",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1217764
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "A Dog Park — Philadelphia — photo 1"
+        },
+        {
+          "n": 16,
+          "name": "photo-02",
+          "alt": "A Dog Park — Philadelphia — photo 2"
+        },
+        {
+          "n": 31,
+          "name": "photo-03",
+          "alt": "A Dog Park — Philadelphia — photo 3"
+        },
+        {
+          "n": 46,
+          "name": "photo-04",
+          "alt": "A Dog Park — Philadelphia — photo 4"
+        },
+        {
+          "n": 60,
+          "name": "photo-05",
+          "alt": "A Dog Park — Philadelphia — photo 5"
+        },
+        {
+          "n": 75,
+          "name": "photo-06",
+          "alt": "A Dog Park — Philadelphia — photo 6"
+        },
+        {
+          "n": 90,
+          "name": "photo-07",
+          "alt": "A Dog Park — Philadelphia — photo 7"
+        },
+        {
+          "n": 105,
+          "name": "photo-08",
+          "alt": "A Dog Park — Philadelphia — photo 8"
+        }
+      ]
+    }
+  ]
+}

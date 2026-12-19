@@ -1,0 +1,29 @@
+{
+  "slug": "table-hardware-product",
+  "b2Prefix": "Galleries/projects/table-hardware-product",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2026",
+      "date": "2026-01-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2727075
+      },
+      "select": [
+        {
+          "n": 7,
+          "name": "photo-01"
+        },
+        {
+          "n": 17,
+          "name": "photo-02"
+        },
+        {
+          "n": 19,
+          "name": "photo-03"
+        }
+      ]
+    }
+  ]
+}

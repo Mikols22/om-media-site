@@ -1,0 +1,41 @@
+{
+  "slug": "mobile-bar-perkasie",
+  "b2Prefix": "Galleries/projects/mobile-bar-perkasie",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "April 2022",
+      "date": "2022-04-23",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 534122
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 13,
+          "name": "photo-03"
+        },
+        {
+          "n": 19,
+          "name": "photo-04"
+        },
+        {
+          "n": 25,
+          "name": "photo-05"
+        },
+        {
+          "n": 31,
+          "name": "photo-06"
+        }
+      ]
+    }
+  ]
+}

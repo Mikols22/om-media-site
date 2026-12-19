@@ -31,7 +31,7 @@ export const project: Project = {
   address: "745 Newtown Rd, Villanova, PA",
   locality: "Villanova, PA",
 
-  industries: ["real-estate", "architecture"],
+  industries: ["real-estate"],
   services: ["Architectural photography", "Aerial photography", "Exterior photography"],
 
   credits: [

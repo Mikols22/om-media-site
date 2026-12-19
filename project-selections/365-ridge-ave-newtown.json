@@ -23,6 +23,57 @@
   "shoots": [
     {
       "id": "main",
+      "label": "May 2021",
+      "date": "2021-05-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 266442
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "365 Ridge Ave, Newtown — photo 1"
+        },
+        {
+          "n": 7,
+          "name": "photo-02",
+          "alt": "365 Ridge Ave, Newtown — photo 2"
+        },
+        {
+          "n": 13,
+          "name": "photo-03",
+          "alt": "365 Ridge Ave, Newtown — photo 3"
+        },
+        {
+          "n": 19,
+          "name": "photo-04",
+          "alt": "365 Ridge Ave, Newtown — photo 4"
+        },
+        {
+          "n": 27,
+          "name": "photo-05",
+          "alt": "365 Ridge Ave, Newtown — photo 5"
+        },
+        {
+          "n": 33,
+          "name": "photo-06",
+          "alt": "365 Ridge Ave, Newtown — photo 6"
+        },
+        {
+          "n": 39,
+          "name": "photo-07",
+          "alt": "365 Ridge Ave, Newtown — photo 7"
+        },
+        {
+          "n": 45,
+          "name": "photo-08",
+          "alt": "365 Ridge Ave, Newtown — photo 8"
+        }
+      ]
+    },
+    {
+      "id": "s265106",
       "label": "Shoot",
       "date": "2021-05-12",
       "source": {

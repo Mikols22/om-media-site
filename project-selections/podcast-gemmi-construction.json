@@ -1,0 +1,64 @@
+{
+  "slug": "podcast-gemmi-construction",
+  "title": "Podcast Recording — Gemmi Construction",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Gemmi Construction",
+    "role": "Client"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Podcast production",
+    "Photography"
+  ],
+  "description": "Behind-the-scenes photographs from a podcast recording with John Gemmi of Gemmi Construction in the OM Media studio.",
+  "intro": [
+    "Stills from the studio during a podcast session — the host and guest at the table, the set, and portraits made between takes."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2025",
+      "date": "2025-12-09",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2696994
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "photo-01",
+          "alt": "Podcast Recording — Gemmi Construction — photo 1"
+        },
+        {
+          "n": 9,
+          "name": "photo-02",
+          "alt": "Podcast Recording — Gemmi Construction — photo 2"
+        },
+        {
+          "n": 17,
+          "name": "photo-03",
+          "alt": "Podcast Recording — Gemmi Construction — photo 3"
+        },
+        {
+          "n": 26,
+          "name": "photo-04",
+          "alt": "Podcast Recording — Gemmi Construction — photo 4"
+        },
+        {
+          "n": 34,
+          "name": "photo-05",
+          "alt": "Podcast Recording — Gemmi Construction — photo 5"
+        },
+        {
+          "n": 42,
+          "name": "photo-06",
+          "alt": "Podcast Recording — Gemmi Construction — photo 6"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "conference-certified-contractors-network",
+  "b2Prefix": "Galleries/projects/conference-certified-contractors-network",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "January 2026",
+      "date": "2026-01-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2754397
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 42,
+          "name": "photo-02"
+        },
+        {
+          "n": 83,
+          "name": "photo-03"
+        },
+        {
+          "n": 123,
+          "name": "photo-04"
+        },
+        {
+          "n": 164,
+          "name": "photo-05"
+        },
+        {
+          "n": 205,
+          "name": "photo-06"
+        },
+        {
+          "n": 246,
+          "name": "photo-07"
+        },
+        {
+          "n": 286,
+          "name": "photo-08"
+        },
+        {
+          "n": 327,
+          "name": "photo-09"
+        },
+        {
+          "n": 368,
+          "name": "photo-10"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "team-headshots-ford-3-architects",
+  "title": "Team Headshots — Ford 3 Architects",
+  "type": "Commercial",
+  "locality": "Lambertville, NJ",
+  "client": {
+    "name": "Ford 3 Architects",
+    "role": "Client"
+  },
+  "industries": [
+    "headshots",
+    "architecture"
+  ],
+  "services": [
+    "Headshots",
+    "Portrait photography"
+  ],
+  "description": "Outdoor portraits for Ford 3 Architects in the autumn light at Lambertville.",
+  "intro": [
+    "Shot outside rather than in a studio, with autumn colour behind — portraits that feel like the firm rather than like an office."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "October 2021",
+      "date": "2021-10-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 393560
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "photo-01",
+          "alt": "Team Headshots — Ford 3 Architects — photo 1"
+        },
+        {
+          "n": 12,
+          "name": "photo-02",
+          "alt": "Team Headshots — Ford 3 Architects — photo 2"
+        },
+        {
+          "n": 24,
+          "name": "photo-03",
+          "alt": "Team Headshots — Ford 3 Architects — photo 3"
+        },
+        {
+          "n": 35,
+          "name": "photo-04",
+          "alt": "Team Headshots — Ford 3 Architects — photo 4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "headshots-greenhause-designs",
+  "b2Prefix": "Galleries/projects/headshots-greenhause-designs",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "June 2024",
+      "date": "2024-06-05",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1498999
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 12,
+          "name": "photo-03"
+        },
+        {
+          "n": 18,
+          "name": "photo-04"
+        }
+      ]
+    }
+  ]
+}

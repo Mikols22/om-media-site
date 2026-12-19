@@ -1,0 +1,49 @@
+{
+  "slug": "fall-festival-peddlers-village",
+  "b2Prefix": "Galleries/projects/fall-festival-peddlers-village",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "November 2023",
+      "date": "2023-11-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1121632
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 16,
+          "name": "photo-02"
+        },
+        {
+          "n": 31,
+          "name": "photo-03"
+        },
+        {
+          "n": 46,
+          "name": "photo-04"
+        },
+        {
+          "n": 62,
+          "name": "photo-05"
+        },
+        {
+          "n": 77,
+          "name": "photo-06"
+        },
+        {
+          "n": 92,
+          "name": "photo-07"
+        },
+        {
+          "n": 107,
+          "name": "photo-08"
+        }
+      ]
+    }
+  ]
+}

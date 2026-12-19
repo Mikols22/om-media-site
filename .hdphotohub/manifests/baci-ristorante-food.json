@@ -1,0 +1,41 @@
+{
+  "slug": "baci-ristorante-food",
+  "b2Prefix": "Galleries/projects/baci-ristorante-food",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "February 2022",
+      "date": "2022-02-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 466372
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 2,
+          "name": "photo-02"
+        },
+        {
+          "n": 3,
+          "name": "photo-03"
+        },
+        {
+          "n": 5,
+          "name": "photo-04"
+        },
+        {
+          "n": 6,
+          "name": "photo-05"
+        },
+        {
+          "n": 7,
+          "name": "photo-06"
+        }
+      ]
+    }
+  ]
+}

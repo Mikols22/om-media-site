@@ -1,0 +1,321 @@
+{
+  "slug": "events-lookaway-golf-club",
+  "b2Prefix": "Galleries/projects/events-lookaway-golf-club",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "December 2025",
+      "date": "2025-12-07",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 2527263
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 18,
+          "name": "photo-02"
+        },
+        {
+          "n": 34,
+          "name": "photo-03"
+        },
+        {
+          "n": 51,
+          "name": "photo-04"
+        },
+        {
+          "n": 67,
+          "name": "photo-05"
+        },
+        {
+          "n": 84,
+          "name": "photo-06"
+        }
+      ]
+    },
+    {
+      "id": "s1890527",
+      "label": "May 2025",
+      "date": "2025-05-11",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1890527
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 17,
+          "name": "photo-02"
+        },
+        {
+          "n": 33,
+          "name": "photo-03"
+        },
+        {
+          "n": 48,
+          "name": "photo-04"
+        },
+        {
+          "n": 64,
+          "name": "photo-05"
+        },
+        {
+          "n": 80,
+          "name": "photo-06"
+        }
+      ]
+    },
+    {
+      "id": "s1802091",
+      "label": "December 2024",
+      "date": "2024-12-01",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1802091
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 23,
+          "name": "photo-02"
+        },
+        {
+          "n": 45,
+          "name": "photo-03"
+        },
+        {
+          "n": 67,
+          "name": "photo-04"
+        },
+        {
+          "n": 89,
+          "name": "photo-05"
+        },
+        {
+          "n": 111,
+          "name": "photo-06"
+        }
+      ]
+    },
+    {
+      "id": "s1473441",
+      "label": "May 2024",
+      "date": "2024-05-18",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1473441
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 83,
+          "name": "photo-02"
+        },
+        {
+          "n": 165,
+          "name": "photo-03"
+        },
+        {
+          "n": 246,
+          "name": "photo-04"
+        },
+        {
+          "n": 328,
+          "name": "photo-05"
+        },
+        {
+          "n": 410,
+          "name": "photo-06"
+        }
+      ]
+    },
+    {
+      "id": "s1269725",
+      "label": "May 2024",
+      "date": "2024-05-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1269725
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 19,
+          "name": "photo-02"
+        },
+        {
+          "n": 36,
+          "name": "photo-03"
+        },
+        {
+          "n": 54,
+          "name": "photo-04"
+        },
+        {
+          "n": 71,
+          "name": "photo-05"
+        },
+        {
+          "n": 89,
+          "name": "photo-06"
+        }
+      ]
+    },
+    {
+      "id": "s930677",
+      "label": "December 2023",
+      "date": "2023-12-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 930677
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 23,
+          "name": "photo-02"
+        },
+        {
+          "n": 45,
+          "name": "photo-03"
+        },
+        {
+          "n": 67,
+          "name": "photo-04"
+        },
+        {
+          "n": 89,
+          "name": "photo-05"
+        },
+        {
+          "n": 111,
+          "name": "photo-06"
+        }
+      ]
+    },
+    {
+      "id": "s884511",
+      "label": "May 2023",
+      "date": "2023-05-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 884511
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 11,
+          "name": "photo-02"
+        },
+        {
+          "n": 21,
+          "name": "photo-03"
+        },
+        {
+          "n": 30,
+          "name": "photo-04"
+        },
+        {
+          "n": 40,
+          "name": "photo-05"
+        },
+        {
+          "n": 50,
+          "name": "photo-06"
+        }
+      ]
+    },
+    {
+      "id": "s782819",
+      "label": "December 2022",
+      "date": "2022-12-04",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 782819
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "photo-01"
+        },
+        {
+          "n": 17,
+          "name": "photo-02"
+        },
+        {
+          "n": 33,
+          "name": "photo-03"
+        },
+        {
+          "n": 48,
+          "name": "photo-04"
+        },
+        {
+          "n": 64,
+          "name": "photo-05"
+        },
+        {
+          "n": 80,
+          "name": "photo-06"
+        }
+      ]
+    },
+    {
+      "id": "s466448",
+      "label": "May 2022",
+      "date": "2022-05-08",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 466448
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "photo-01"
+        },
+        {
+          "n": 7,
+          "name": "photo-02"
+        },
+        {
+          "n": 13,
+          "name": "photo-03"
+        },
+        {
+          "n": 20,
+          "name": "photo-04"
+        },
+        {
+          "n": 26,
+          "name": "photo-05"
+        },
+        {
+          "n": 32,
+          "name": "photo-06"
+        }
+      ]
+    }
+  ]
+}
