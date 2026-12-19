@@ -1,0 +1,100 @@
+{
+  "slug": "bayfront-house-avalon-eldon-outside",
+  "title": "A Bayfront House — Avalon",
+  "type": "Commercial",
+  "locality": "Avalon, NJ",
+  "client": [
+    {
+      "name": "Allison Morgan",
+      "role": "Interior Designer",
+      "company": "Outside Interiors"
+    },
+    {
+      "name": "Nate Eldon",
+      "role": "Builder",
+      "company": "Eldon Builders"
+    }
+  ],
+  "industries": [
+    "interior-design",
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Aerial photography",
+    "Interior photography"
+  ],
+  "description": "A bayfront house in Avalon built by Eldon Builders with interiors by Outside Interiors — navy and white, a timber ceiling, and a pool on the lagoon.",
+  "intro": [
+    "The house sits on a lagoon with its own dock, so the exteriors are flown: the house among its neighbours, the pool deck over the water, and the whole bay behind. From the street it is a big shingle house with layered porches, shot square on.",
+    "Inside, the designers kept to navy and white with a warm timber ceiling in the great room, a navy bar, and a stair that is photographed straight down its well. The interiors face the water wherever they can, because that is the house's reason for being."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-11-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746780
+      },
+      "images": [
+        {
+          "n": 38,
+          "name": "aerial",
+          "alt": "The house and its pool on the lagoon"
+        },
+        {
+          "n": 40,
+          "name": "aerial-overhead",
+          "alt": "The house and docks from directly above"
+        },
+        {
+          "n": 80,
+          "name": "pool",
+          "alt": "The pool deck and the house"
+        },
+        {
+          "n": 88,
+          "name": "street",
+          "alt": "The house from the street"
+        },
+        {
+          "n": 12,
+          "name": "great-room",
+          "alt": "The great room under a timber ceiling"
+        },
+        {
+          "n": 18,
+          "name": "dining",
+          "alt": "A long dining table facing the water"
+        },
+        {
+          "n": 19,
+          "name": "kitchen",
+          "alt": "The kitchen in navy and white"
+        },
+        {
+          "n": 16,
+          "name": "bar",
+          "alt": "The navy bar"
+        },
+        {
+          "n": 66,
+          "name": "stair",
+          "alt": "The stair from above"
+        },
+        {
+          "n": 21,
+          "name": "porch",
+          "alt": "The covered porch over the lagoon"
+        },
+        {
+          "n": 56,
+          "name": "bedroom",
+          "alt": "A bedroom in blue and white"
+        }
+      ]
+    }
+  ]
+}

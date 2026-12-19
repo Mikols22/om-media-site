@@ -1,0 +1,92 @@
+{
+  "slug": "pavilion-pool-and-house-new-hope-gemmi",
+  "title": "Pavilion, Pool & House — New Hope",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "John Gemmi",
+    "role": "Builder",
+    "company": "Gemmi Construction"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Exterior photography"
+  ],
+  "description": "A Gemmi Construction estate project in New Hope — a steel and cedar pool pavilion, a pool house, a tennis court, and the house behind them.",
+  "intro": [
+    "The outdoor work is the headline: a modern pavilion in black steel and cedar with curtains and an outdoor kitchen, a small pool house, a freeform pool and spa, and a tennis court beyond. It was shot in spring with the tulips up, which is when a garden like this looks its most designed.",
+    "The house was renovated at the same time, and the interiors — a white kitchen, a stair with iron balusters, a music room in patterned paper — are photographed to show the same builder carried the finish through inside."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-03-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 892344
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "pavilion-and-pool",
+          "alt": "The pavilion and pool"
+        },
+        {
+          "n": 3,
+          "name": "pool",
+          "alt": "The pool and spa"
+        },
+        {
+          "n": 5,
+          "name": "pavilion-interior",
+          "alt": "Inside the pavilion and its outdoor kitchen"
+        },
+        {
+          "n": 12,
+          "name": "pavilion",
+          "alt": "The steel and cedar pavilion"
+        },
+        {
+          "n": 14,
+          "name": "pool-house",
+          "alt": "The pool house beside the pool"
+        },
+        {
+          "n": 18,
+          "name": "tulips",
+          "alt": "The pavilion behind a bed of tulips"
+        },
+        {
+          "n": 23,
+          "name": "tennis",
+          "alt": "The tennis court and the house"
+        },
+        {
+          "n": 35,
+          "name": "kitchen",
+          "alt": "The white kitchen and island"
+        },
+        {
+          "n": 26,
+          "name": "stair",
+          "alt": "The stair with iron balusters"
+        },
+        {
+          "n": 32,
+          "name": "music-room",
+          "alt": "A music room in patterned wallpaper"
+        },
+        {
+          "n": 69,
+          "name": "house",
+          "alt": "The house from the drive"
+        }
+      ]
+    }
+  ]
+}

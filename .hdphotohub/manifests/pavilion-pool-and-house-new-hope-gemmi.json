@@ -1,0 +1,61 @@
+{
+  "slug": "pavilion-pool-and-house-new-hope-gemmi",
+  "b2Prefix": "Galleries/projects/pavilion-pool-and-house-new-hope-gemmi",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-03-29",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 892344
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "pavilion-and-pool"
+        },
+        {
+          "n": 3,
+          "name": "pool"
+        },
+        {
+          "n": 5,
+          "name": "pavilion-interior"
+        },
+        {
+          "n": 12,
+          "name": "pavilion"
+        },
+        {
+          "n": 14,
+          "name": "pool-house"
+        },
+        {
+          "n": 18,
+          "name": "tulips"
+        },
+        {
+          "n": 23,
+          "name": "tennis"
+        },
+        {
+          "n": 35,
+          "name": "kitchen"
+        },
+        {
+          "n": 26,
+          "name": "stair"
+        },
+        {
+          "n": 32,
+          "name": "music-room"
+        },
+        {
+          "n": 69,
+          "name": "house"
+        }
+      ]
+    }
+  ]
+}

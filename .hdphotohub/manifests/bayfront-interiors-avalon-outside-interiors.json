@@ -1,0 +1,57 @@
+{
+  "slug": "bayfront-interiors-avalon-outside-interiors",
+  "b2Prefix": "Galleries/projects/bayfront-interiors-avalon-outside-interiors",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-09-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1089234
+      },
+      "select": [
+        {
+          "n": 34,
+          "name": "great-room"
+        },
+        {
+          "n": 35,
+          "name": "kitchen"
+        },
+        {
+          "n": 37,
+          "name": "dining"
+        },
+        {
+          "n": 9,
+          "name": "family-room"
+        },
+        {
+          "n": 11,
+          "name": "stair"
+        },
+        {
+          "n": 24,
+          "name": "deck"
+        },
+        {
+          "n": 30,
+          "name": "bedroom"
+        },
+        {
+          "n": 46,
+          "name": "pendant"
+        },
+        {
+          "n": 49,
+          "name": "team"
+        },
+        {
+          "n": 60,
+          "name": "portrait"
+        }
+      ]
+    }
+  ]
+}

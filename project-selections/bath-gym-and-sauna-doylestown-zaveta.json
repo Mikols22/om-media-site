@@ -1,0 +1,86 @@
+{
+  "slug": "bath-gym-and-sauna-doylestown-zaveta",
+  "title": "Bath, Gym & Sauna — Doylestown",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Travis Hutchison",
+    "role": "Builder",
+    "company": "Zaveta Custom Homes"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "A Zaveta Custom Homes wellness wing in Doylestown — a black and brass bath, a vaulted home gym under a painted ceiling, and a cedar sauna.",
+  "intro": [
+    "This is a renovation built around looking after yourself: a dark bath with a line-drawing wallpaper and brushed brass fittings, a gym in a vaulted room with exposed beams, and a cedar sauna beside a steam shower.",
+    "Each space has one strong idea, and the set follows it — the brass against black tile, the bold painted ceiling in the hall, the warm cedar against the white shower — with the gym shot wide to show the height."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-09-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1152983
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "bath",
+          "alt": "The bath in black tile and line-drawing wallpaper"
+        },
+        {
+          "n": 9,
+          "name": "faucet",
+          "alt": "A brushed brass faucet on black tile"
+        },
+        {
+          "n": 5,
+          "name": "shower",
+          "alt": "The shower fittings in brushed brass"
+        },
+        {
+          "n": 11,
+          "name": "sconce",
+          "alt": "A brass sconce on the wallpaper"
+        },
+        {
+          "n": 26,
+          "name": "hall",
+          "alt": "The hall under a painted geometric ceiling"
+        },
+        {
+          "n": 28,
+          "name": "painted-ceiling",
+          "alt": "The painted ceiling and its orange pendant"
+        },
+        {
+          "n": 29,
+          "name": "gym",
+          "alt": "The home gym under exposed beams"
+        },
+        {
+          "n": 30,
+          "name": "gym-wide",
+          "alt": "The gym from the far end"
+        },
+        {
+          "n": 36,
+          "name": "sauna",
+          "alt": "The cedar sauna beside the steam shower"
+        },
+        {
+          "n": 33,
+          "name": "sauna-interior",
+          "alt": "Inside the cedar sauna"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "kitchen-and-pool-newtown-gemmi",
+  "b2Prefix": "Galleries/projects/kitchen-and-pool-newtown-gemmi",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-04-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 444341
+      },
+      "select": [
+        {
+          "n": 22,
+          "name": "kitchen"
+        },
+        {
+          "n": 24,
+          "name": "island"
+        },
+        {
+          "n": 26,
+          "name": "through-arch"
+        },
+        {
+          "n": 58,
+          "name": "hood"
+        },
+        {
+          "n": 37,
+          "name": "mesh-cabinet"
+        },
+        {
+          "n": 13,
+          "name": "quartzite"
+        },
+        {
+          "n": 42,
+          "name": "window"
+        },
+        {
+          "n": 10,
+          "name": "breakfast-room"
+        },
+        {
+          "n": 1,
+          "name": "pool-terrace"
+        },
+        {
+          "n": 6,
+          "name": "pool"
+        }
+      ]
+    }
+  ]
+}

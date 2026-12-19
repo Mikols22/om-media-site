@@ -1,0 +1,57 @@
+{
+  "slug": "modern-dune-house-cape-may",
+  "b2Prefix": "Galleries/projects/modern-dune-house-cape-may",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-04-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 876105
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "aerial"
+        },
+        {
+          "n": 3,
+          "name": "dunes"
+        },
+        {
+          "n": 35,
+          "name": "great-room"
+        },
+        {
+          "n": 37,
+          "name": "kitchen"
+        },
+        {
+          "n": 38,
+          "name": "counter-detail"
+        },
+        {
+          "n": 12,
+          "name": "bedroom"
+        },
+        {
+          "n": 26,
+          "name": "powder-room"
+        },
+        {
+          "n": 19,
+          "name": "stair"
+        },
+        {
+          "n": 51,
+          "name": "porch"
+        },
+        {
+          "n": 66,
+          "name": "team"
+        }
+      ]
+    }
+  ]
+}

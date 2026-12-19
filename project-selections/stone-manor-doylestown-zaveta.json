@@ -1,0 +1,98 @@
+{
+  "slug": "stone-manor-doylestown-zaveta",
+  "title": "A Stone Manor — Doylestown",
+  "type": "Commercial",
+  "locality": "Doylestown, PA",
+  "client": {
+    "name": "Travis Hutchison",
+    "role": "Builder",
+    "company": "Zaveta Custom Homes"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Aerial photography",
+    "Interior photography",
+    "Construction progress photography"
+  ],
+  "description": "A large stone manor in Doylestown built by Zaveta Custom Homes — the build from the air, a library two storeys high, a glass conservatory and a vaulted great room.",
+  "intro": [
+    "The scale of this house is the story, so the set opens from the air: the site during construction, then the finished house in snow with its slate roofs and a glass conservatory set into the plan.",
+    "Inside, each room was built as its own piece of craft — a two-storey library in stained wood with a spiral stair, a great room under a vaulted ceiling with a stone fireplace, a kitchen in walnut and white, a conservatory full of plants on a checkerboard floor. The frames are wide enough to read the joinery and the height."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-09-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1142335
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "house",
+          "alt": "The finished stone house in snow"
+        },
+        {
+          "n": 18,
+          "name": "aerial",
+          "alt": "The house and its slate roofs from above"
+        },
+        {
+          "n": 13,
+          "name": "conservatory-roof",
+          "alt": "The conservatory's glass roof from the air"
+        },
+        {
+          "n": 26,
+          "name": "construction",
+          "alt": "The house under construction"
+        },
+        {
+          "n": 57,
+          "name": "library",
+          "alt": "The two-storey library"
+        },
+        {
+          "n": 61,
+          "name": "library-detail",
+          "alt": "Library shelving and the spiral stair"
+        },
+        {
+          "n": 76,
+          "name": "great-room",
+          "alt": "The great room and its stone fireplace"
+        },
+        {
+          "n": 67,
+          "name": "kitchen",
+          "alt": "The kitchen in walnut and white"
+        },
+        {
+          "n": 85,
+          "name": "conservatory",
+          "alt": "The conservatory on a checkerboard floor"
+        },
+        {
+          "n": 55,
+          "name": "tower-room",
+          "alt": "A blue tower room with stained glass"
+        },
+        {
+          "n": 65,
+          "name": "bar",
+          "alt": "The lower-level bar and stone archway"
+        },
+        {
+          "n": 107,
+          "name": "front-door",
+          "alt": "The arched front doors"
+        }
+      ]
+    }
+  ]
+}

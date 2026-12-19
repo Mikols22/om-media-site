@@ -1,0 +1,61 @@
+{
+  "slug": "apartment-community-readington-larken",
+  "b2Prefix": "Galleries/projects/apartment-community-readington-larken",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-05-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 962449
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "aerial"
+        },
+        {
+          "n": 6,
+          "name": "pool-overhead"
+        },
+        {
+          "n": 13,
+          "name": "pool"
+        },
+        {
+          "n": 11,
+          "name": "clubhouse"
+        },
+        {
+          "n": 17,
+          "name": "pavilion"
+        },
+        {
+          "n": 27,
+          "name": "lounge"
+        },
+        {
+          "n": 28,
+          "name": "screening-room"
+        },
+        {
+          "n": 35,
+          "name": "playground"
+        },
+        {
+          "n": 39,
+          "name": "kitchen"
+        },
+        {
+          "n": 43,
+          "name": "living-room"
+        },
+        {
+          "n": 57,
+          "name": "buildings"
+        }
+      ]
+    }
+  ]
+}

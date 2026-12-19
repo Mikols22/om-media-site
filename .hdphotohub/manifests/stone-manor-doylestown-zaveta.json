@@ -1,0 +1,65 @@
+{
+  "slug": "stone-manor-doylestown-zaveta",
+  "b2Prefix": "Galleries/projects/stone-manor-doylestown-zaveta",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-09-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1142335
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "house"
+        },
+        {
+          "n": 18,
+          "name": "aerial"
+        },
+        {
+          "n": 13,
+          "name": "conservatory-roof"
+        },
+        {
+          "n": 26,
+          "name": "construction"
+        },
+        {
+          "n": 57,
+          "name": "library"
+        },
+        {
+          "n": 61,
+          "name": "library-detail"
+        },
+        {
+          "n": 76,
+          "name": "great-room"
+        },
+        {
+          "n": 67,
+          "name": "kitchen"
+        },
+        {
+          "n": 85,
+          "name": "conservatory"
+        },
+        {
+          "n": 55,
+          "name": "tower-room"
+        },
+        {
+          "n": 65,
+          "name": "bar"
+        },
+        {
+          "n": 107,
+          "name": "front-door"
+        }
+      ]
+    }
+  ]
+}

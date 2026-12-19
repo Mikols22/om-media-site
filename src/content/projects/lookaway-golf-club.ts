@@ -17,14 +17,21 @@ export const project: Project = {
   slug: "lookaway-golf-club",
   title: "Lookaway Golf Club",
   description:
-    "A club shoot at Lookaway Golf Club in New Hope — the course at sunrise, the stone clubhouse, the pro shop, and members on the range.",
+    "A club shoot at Lookaway Golf Club in New Hope — the course at sunrise in June and again in October colour, the stone clubhouse, the pro shop, and members on the range.",
   type: "Commercial",
 
   shoots: [
     {
       id: "main",
+      label: "June",
       date: "2022-06-07",
       source: { system: "hdphotohub", siteId: 588274 },
+    },
+    {
+      id: "shoot-2",
+      label: "October",
+      date: "2022-10-10",
+      source: { system: "hdphotohub", siteId: 662927 },
     },
   ],
 
@@ -44,7 +51,7 @@ export const project: Project = {
     "The first frame is the whole reason to be there at that hour: sprinklers running across the fairway with the sun still low, which is a picture of a course that cannot be taken at any other time of day.",
     "After that the shoot splits the way a club does. The course for golfers, the clubhouse and terrace for everyone they bring, the pro shop because it is a business of its own, and the range because that is where most members actually spend their time.",
     "Instruction gets real coverage rather than a token frame. A lesson in progress is the clearest evidence a club can show that it will take a beginner seriously, and it is what a prospective member is quietly worried about.",
-    "Shot in June, with the course at its fullest.",
+    "Shot twice: in June, with the course at its fullest, and again in October from the air, when the trees turn and the low light gives every bunker its shape.",
   ],
 
   images: [
@@ -62,5 +69,13 @@ export const project: Project = {
     image("main", "12-shot-across-water.jpg", "A shot across the water"),
     image("main", "13-a-lesson.jpg", "A lesson on the range"),
     image("main", "14-basket-of-balls.jpg", "A basket of balls"),
+    image("shoot-2", "01-sunrise-aerial.jpg", "The course from the air at sunrise"),
+    image("shoot-2", "02-autumn-green.jpg", "A green and its bunkers in autumn colour"),
+    image("shoot-2", "03-bunkers-overhead.jpg", "Bunkers around a green from directly above"),
+    image("shoot-2", "04-fairway.jpg", "A fairway lined with bunkers and turning trees"),
+    image("shoot-2", "05-evening.jpg", "Bunkers under an evening sky"),
+    image("shoot-2", "06-long-fairway.jpg", "A long fairway running between the woods"),
+    image("shoot-2", "07-valley.jpg", "A fairway in the valley under the hills"),
+    image("shoot-2", "08-course-aerial.jpg", "The course across the valley from the air"),
   ],
 };

@@ -1,0 +1,53 @@
+{
+  "slug": "primary-bath-new-hope-gemmi",
+  "b2Prefix": "Galleries/projects/primary-bath-new-hope-gemmi",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-10-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 751834
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "tub"
+        },
+        {
+          "n": 6,
+          "name": "bath"
+        },
+        {
+          "n": 5,
+          "name": "vanity"
+        },
+        {
+          "n": 11,
+          "name": "tub-filler"
+        },
+        {
+          "n": 22,
+          "name": "marble"
+        },
+        {
+          "n": 30,
+          "name": "faucet"
+        },
+        {
+          "n": 34,
+          "name": "tile"
+        },
+        {
+          "n": 41,
+          "name": "navy-vanity"
+        },
+        {
+          "n": 47,
+          "name": "second-tub"
+        }
+      ]
+    }
+  ]
+}

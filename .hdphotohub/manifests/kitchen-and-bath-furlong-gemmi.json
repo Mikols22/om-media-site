@@ -1,0 +1,57 @@
+{
+  "slug": "kitchen-and-bath-furlong-gemmi",
+  "b2Prefix": "Galleries/projects/kitchen-and-bath-furlong-gemmi",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-09-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1136116
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "kitchen"
+        },
+        {
+          "n": 2,
+          "name": "pantry-wall"
+        },
+        {
+          "n": 3,
+          "name": "walnut-edge"
+        },
+        {
+          "n": 5,
+          "name": "kitchen-island"
+        },
+        {
+          "n": 20,
+          "name": "range"
+        },
+        {
+          "n": 12,
+          "name": "family-room"
+        },
+        {
+          "n": 14,
+          "name": "sunroom-dining"
+        },
+        {
+          "n": 28,
+          "name": "bath"
+        },
+        {
+          "n": 30,
+          "name": "tile"
+        },
+        {
+          "n": 33,
+          "name": "faucet"
+        }
+      ]
+    }
+  ]
+}

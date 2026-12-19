@@ -1,0 +1,81 @@
+{
+  "slug": "primary-bath-new-hope-gemmi",
+  "title": "A Primary Bath — New Hope",
+  "type": "Commercial",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "John Gemmi",
+    "role": "Builder",
+    "company": "Gemmi Construction"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "A Gemmi Construction bath renovation in New Hope — white marble, a freestanding tub under a wall of autumn windows, and a navy vanity next door.",
+  "intro": [
+    "A bath sells on its materials and its light. This one has both: book-matched marble, panelled cabinetry, and a freestanding tub set under a row of windows that were full of autumn colour on the day.",
+    "The set moves from the whole room to the fittings — the tub filler, the shower valves, the marble running up the wall — and finishes in a second bath with a navy vanity, so the builder has a light and a dark version to show."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-10-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 751834
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "tub",
+          "alt": "The freestanding tub under a row of windows"
+        },
+        {
+          "n": 6,
+          "name": "bath",
+          "alt": "The bath and vanity in white marble"
+        },
+        {
+          "n": 5,
+          "name": "vanity",
+          "alt": "The panelled vanity"
+        },
+        {
+          "n": 11,
+          "name": "tub-filler",
+          "alt": "The tub filler against autumn trees"
+        },
+        {
+          "n": 22,
+          "name": "marble",
+          "alt": "Book-matched marble on the shower wall"
+        },
+        {
+          "n": 30,
+          "name": "faucet",
+          "alt": "A chrome faucet on the tub deck"
+        },
+        {
+          "n": 34,
+          "name": "tile",
+          "alt": "Basketweave and marble tile"
+        },
+        {
+          "n": 41,
+          "name": "navy-vanity",
+          "alt": "A second bath with a navy vanity"
+        },
+        {
+          "n": 47,
+          "name": "second-tub",
+          "alt": "A soaking tub under a painting"
+        }
+      ]
+    }
+  ]
+}

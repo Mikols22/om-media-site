@@ -1,0 +1,87 @@
+{
+  "slug": "shore-house-stone-harbor-outside-interiors",
+  "title": "A Shore House in Blue — Stone Harbor",
+  "type": "Commercial",
+  "locality": "Stone Harbor, NJ",
+  "client": {
+    "name": "Allison Morgan",
+    "role": "Interior Designer",
+    "company": "Outside Interiors"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Styling photography",
+    "Detail photography"
+  ],
+  "description": "Interiors by Outside Interiors in a Stone Harbor shore house — blue and white pattern, woven pendants, and a covered porch over the town.",
+  "intro": [
+    "The scheme is blue and white with a lot of pattern — ikat wallpaper in the den, a tile fireplace wall, a printed vanity — kept from getting busy by plain white architecture and natural wood. The frames hold the pattern sharp and let the white rooms stay bright.",
+    "A few small styling touches come up close — a sunburst mirror against the wallpaper, a woven pendant, a bowl of lemons on the counter — because those are the decisions a designer wants credit for."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-04-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 883836
+      },
+      "images": [
+        {
+          "n": 14,
+          "name": "great-room",
+          "alt": "The great room under its vaulted ceiling"
+        },
+        {
+          "n": 15,
+          "name": "dining",
+          "alt": "The dining table under woven pendants"
+        },
+        {
+          "n": 4,
+          "name": "den",
+          "alt": "A den in grasscloth with a deep sofa"
+        },
+        {
+          "n": 2,
+          "name": "sunburst-mirror",
+          "alt": "A sunburst mirror on blue wallpaper"
+        },
+        {
+          "n": 17,
+          "name": "fireplace",
+          "alt": "A fireplace in blue patterned tile"
+        },
+        {
+          "n": 13,
+          "name": "vanity",
+          "alt": "A printed navy vanity"
+        },
+        {
+          "n": 16,
+          "name": "pendant",
+          "alt": "A woven pendant from below"
+        },
+        {
+          "n": 32,
+          "name": "porch",
+          "alt": "The covered porch over the town"
+        },
+        {
+          "n": 41,
+          "name": "bedroom",
+          "alt": "A bedroom in soft blue"
+        },
+        {
+          "n": 8,
+          "name": "tile-detail",
+          "alt": "Blue pebble tile meeting white oak"
+        }
+      ]
+    }
+  ]
+}

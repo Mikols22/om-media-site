@@ -1,0 +1,61 @@
+{
+  "slug": "bayfront-house-avalon-eldon-outside",
+  "b2Prefix": "Galleries/projects/bayfront-house-avalon-eldon-outside",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-11-30",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 746780
+      },
+      "select": [
+        {
+          "n": 38,
+          "name": "aerial"
+        },
+        {
+          "n": 40,
+          "name": "aerial-overhead"
+        },
+        {
+          "n": 80,
+          "name": "pool"
+        },
+        {
+          "n": 88,
+          "name": "street"
+        },
+        {
+          "n": 12,
+          "name": "great-room"
+        },
+        {
+          "n": 18,
+          "name": "dining"
+        },
+        {
+          "n": 19,
+          "name": "kitchen"
+        },
+        {
+          "n": 16,
+          "name": "bar"
+        },
+        {
+          "n": 66,
+          "name": "stair"
+        },
+        {
+          "n": 21,
+          "name": "porch"
+        },
+        {
+          "n": 56,
+          "name": "bedroom"
+        }
+      ]
+    }
+  ]
+}

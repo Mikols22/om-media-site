@@ -1,0 +1,57 @@
+{
+  "slug": "bath-gym-and-sauna-doylestown-zaveta",
+  "b2Prefix": "Galleries/projects/bath-gym-and-sauna-doylestown-zaveta",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-09-25",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1152983
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "bath"
+        },
+        {
+          "n": 9,
+          "name": "faucet"
+        },
+        {
+          "n": 5,
+          "name": "shower"
+        },
+        {
+          "n": 11,
+          "name": "sconce"
+        },
+        {
+          "n": 26,
+          "name": "hall"
+        },
+        {
+          "n": 28,
+          "name": "painted-ceiling"
+        },
+        {
+          "n": 29,
+          "name": "gym"
+        },
+        {
+          "n": 30,
+          "name": "gym-wide"
+        },
+        {
+          "n": 36,
+          "name": "sauna"
+        },
+        {
+          "n": 33,
+          "name": "sauna-interior"
+        }
+      ]
+    }
+  ]
+}

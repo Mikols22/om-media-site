@@ -1,0 +1,57 @@
+{
+  "slug": "shore-house-stone-harbor-outside-interiors",
+  "b2Prefix": "Galleries/projects/shore-house-stone-harbor-outside-interiors",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-04-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 883836
+      },
+      "select": [
+        {
+          "n": 14,
+          "name": "great-room"
+        },
+        {
+          "n": 15,
+          "name": "dining"
+        },
+        {
+          "n": 4,
+          "name": "den"
+        },
+        {
+          "n": 2,
+          "name": "sunburst-mirror"
+        },
+        {
+          "n": 17,
+          "name": "fireplace"
+        },
+        {
+          "n": 13,
+          "name": "vanity"
+        },
+        {
+          "n": 16,
+          "name": "pendant"
+        },
+        {
+          "n": 32,
+          "name": "porch"
+        },
+        {
+          "n": 41,
+          "name": "bedroom"
+        },
+        {
+          "n": 8,
+          "name": "tile-detail"
+        }
+      ]
+    }
+  ]
+}

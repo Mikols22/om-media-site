@@ -1,0 +1,87 @@
+{
+  "slug": "bayfront-interiors-avalon-outside-interiors",
+  "title": "Bayfront Interiors — Avalon",
+  "type": "Commercial",
+  "locality": "Avalon, NJ",
+  "client": {
+    "name": "Allison Morgan",
+    "role": "Interior Designer",
+    "company": "Outside Interiors"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Brand photography",
+    "Styling photography"
+  ],
+  "description": "Interiors by Outside Interiors in a new bayfront house in Avalon — walnut, navy and cane, with the design team photographed in the rooms.",
+  "intro": [
+    "The house sits on the bay with glass on every side, and the designers ran walnut through it — slatted ceilings, a floating stair in walnut and black steel, a wall of built-ins — against white and soft blue. The wide frames are taken toward the water; the close ones pick out the walnut and the cane.",
+    "Part of the day was a brand shoot for the firm, so the team is photographed together on the sofa and individually against the walnut, giving the studio portraits that match its portfolio."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-09-13",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1089234
+      },
+      "images": [
+        {
+          "n": 34,
+          "name": "great-room",
+          "alt": "The great room under a slatted walnut ceiling"
+        },
+        {
+          "n": 35,
+          "name": "kitchen",
+          "alt": "The kitchen and its walnut ceiling"
+        },
+        {
+          "n": 37,
+          "name": "dining",
+          "alt": "The dining table by the windows on the bay"
+        },
+        {
+          "n": 9,
+          "name": "family-room",
+          "alt": "Family room with blue built-ins"
+        },
+        {
+          "n": 11,
+          "name": "stair",
+          "alt": "The floating walnut and steel stair"
+        },
+        {
+          "n": 24,
+          "name": "deck",
+          "alt": "The deck over the bay"
+        },
+        {
+          "n": 30,
+          "name": "bedroom",
+          "alt": "A bedroom with a painted headboard wall"
+        },
+        {
+          "n": 46,
+          "name": "pendant",
+          "alt": "A sculptural pendant against walnut slats"
+        },
+        {
+          "n": 49,
+          "name": "team",
+          "alt": "The design team in the living room"
+        },
+        {
+          "n": 60,
+          "name": "portrait",
+          "alt": "A designer against the walnut wall"
+        }
+      ]
+    }
+  ]
+}

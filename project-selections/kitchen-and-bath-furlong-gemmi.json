@@ -1,0 +1,86 @@
+{
+  "slug": "kitchen-and-bath-furlong-gemmi",
+  "title": "A Kitchen & Bath — Furlong",
+  "type": "Commercial",
+  "locality": "Furlong, PA",
+  "client": {
+    "name": "John Gemmi",
+    "role": "Builder",
+    "company": "Gemmi Construction"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Interior photography",
+    "Detail photography"
+  ],
+  "description": "A Gemmi Construction renovation in Furlong — a kitchen with a blue pantry wall, a sunroom dining room, and a remodelled bath.",
+  "intro": [
+    "The kitchen runs long and narrow and ends in a wall of blue cabinetry with a walnut counter, so it is shot down its length to end on that wall, and close on the walnut edge where it meets the paint.",
+    "The family room and the sunroom dining room were refreshed alongside it, and the bath was redone in black fixtures and pebble tile; those get their own frames, with the range and its badge for the kitchen's one bit of polish."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-09-28",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 1136116
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "kitchen",
+          "alt": "The kitchen down its length to the blue pantry wall"
+        },
+        {
+          "n": 2,
+          "name": "pantry-wall",
+          "alt": "Blue cabinetry with a walnut counter"
+        },
+        {
+          "n": 3,
+          "name": "walnut-edge",
+          "alt": "The walnut counter edge against blue paint"
+        },
+        {
+          "n": 5,
+          "name": "kitchen-island",
+          "alt": "The island and stools"
+        },
+        {
+          "n": 20,
+          "name": "range",
+          "alt": "The range and wall ovens"
+        },
+        {
+          "n": 12,
+          "name": "family-room",
+          "alt": "The family room around its fireplace"
+        },
+        {
+          "n": 14,
+          "name": "sunroom-dining",
+          "alt": "The dining table in the sunroom"
+        },
+        {
+          "n": 28,
+          "name": "bath",
+          "alt": "The renovated bath"
+        },
+        {
+          "n": 30,
+          "name": "tile",
+          "alt": "Pebble and hexagon tile in the shower"
+        },
+        {
+          "n": 33,
+          "name": "faucet",
+          "alt": "A black faucet on a white basin"
+        }
+      ]
+    }
+  ]
+}

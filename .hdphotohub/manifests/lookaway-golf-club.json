@@ -4,7 +4,7 @@
   "shoots": [
     {
       "id": "main",
-      "label": "Shoot",
+      "label": "June",
       "date": "2022-06-07",
       "source": {
         "system": "hdphotohub",
@@ -66,6 +66,49 @@
         {
           "n": 108,
           "name": "basket-of-balls"
+        }
+      ]
+    },
+    {
+      "id": "shoot-2",
+      "label": "October",
+      "date": "2022-10-10",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 662927
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "sunrise-aerial"
+        },
+        {
+          "n": 5,
+          "name": "autumn-green"
+        },
+        {
+          "n": 7,
+          "name": "bunkers-overhead"
+        },
+        {
+          "n": 13,
+          "name": "fairway"
+        },
+        {
+          "n": 20,
+          "name": "evening"
+        },
+        {
+          "n": 29,
+          "name": "long-fairway"
+        },
+        {
+          "n": 36,
+          "name": "valley"
+        },
+        {
+          "n": 44,
+          "name": "course-aerial"
         }
       ]
     }

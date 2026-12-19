@@ -1,0 +1,92 @@
+{
+  "slug": "apartment-community-readington-larken",
+  "title": "An Apartment Community — Readington",
+  "type": "Commercial",
+  "locality": "Whitehouse Station, NJ",
+  "client": {
+    "name": "Larken Associates",
+    "role": "Developer"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Architectural photography",
+    "Aerial photography",
+    "Amenity photography",
+    "Interior photography"
+  ],
+  "description": "A new rental community in Readington for Larken Associates — the site against the hills, the clubhouse and pool, the dog park and playground, and the apartments.",
+  "intro": [
+    "A new apartment community has to sell a lifestyle before it has residents, so the amenities come first: the pool deck with its loungers, the clubhouse lounge and screening room, the pet wash, the playground and the walking paths. The aerials put all of it in context against the Cushetunk hills.",
+    "The apartments are shot clean and level — kitchen, living room, bath — because renters compare units room by room, and a flattering wide-angle that misleads them costs a lease."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-05-24",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 962449
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "aerial",
+          "alt": "The community and its pond from the air"
+        },
+        {
+          "n": 6,
+          "name": "pool-overhead",
+          "alt": "The pool deck from directly above"
+        },
+        {
+          "n": 13,
+          "name": "pool",
+          "alt": "The pool and clubhouse"
+        },
+        {
+          "n": 11,
+          "name": "clubhouse",
+          "alt": "The clubhouse entrance"
+        },
+        {
+          "n": 17,
+          "name": "pavilion",
+          "alt": "The outdoor pavilion and grills"
+        },
+        {
+          "n": 27,
+          "name": "lounge",
+          "alt": "The clubhouse lounge"
+        },
+        {
+          "n": 28,
+          "name": "screening-room",
+          "alt": "The residents' screening room"
+        },
+        {
+          "n": 35,
+          "name": "playground",
+          "alt": "The playground and walking paths"
+        },
+        {
+          "n": 39,
+          "name": "kitchen",
+          "alt": "An apartment kitchen"
+        },
+        {
+          "n": 43,
+          "name": "living-room",
+          "alt": "An apartment living room with sliding doors"
+        },
+        {
+          "n": 57,
+          "name": "buildings",
+          "alt": "The residential buildings across the pond"
+        }
+      ]
+    }
+  ]
+}

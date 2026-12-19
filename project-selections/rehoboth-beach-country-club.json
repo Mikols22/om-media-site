@@ -1,0 +1,98 @@
+{
+  "slug": "rehoboth-beach-country-club",
+  "title": "Rehoboth Beach Country Club",
+  "type": "Commercial",
+  "locality": "Rehoboth Beach, DE",
+  "client": {
+    "name": "Rehoboth Beach Country Club",
+    "role": "Client"
+  },
+  "industries": [
+    "golf-courses",
+    "hospitality"
+  ],
+  "services": [
+    "Golf course photography",
+    "Aerial photography",
+    "Lifestyle photography",
+    "Food photography"
+  ],
+  "description": "A full membership campaign for Rehoboth Beach Country Club — the course from the air, the clubhouse on the bay, the pool, the courts, the shop and the dining room.",
+  "intro": [
+    "A country club sells a way of spending a summer, so this shoot covers the whole of it in a few days: the course flown at morning and evening when the shadows give the bunkers their shape, the clubhouse on its point over Rehoboth Bay, and then the rest of club life — tennis and pickleball, the pool, the pro shop, the fitness room, dinner.",
+    "The aerials carry the golf. The course runs between ponds and pines down to the water, and the most useful frames are the ones that show a hole's whole strategy at once. The lifestyle frames are members and staff doing what they actually do there, with the food plated by the club's own kitchen."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-06-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 916909
+      },
+      "images": [
+        {
+          "n": 148,
+          "name": "clubhouse-dusk",
+          "alt": "The clubhouse on its point over the bay at dusk"
+        },
+        {
+          "n": 106,
+          "name": "island-green",
+          "alt": "A green between two ponds from the air"
+        },
+        {
+          "n": 125,
+          "name": "pond-hole",
+          "alt": "A hole running along a pond"
+        },
+        {
+          "n": 145,
+          "name": "approach",
+          "alt": "The approach to the clubhouse over the course"
+        },
+        {
+          "n": 111,
+          "name": "bunkers",
+          "alt": "Bunkers around a green from directly above"
+        },
+        {
+          "n": 151,
+          "name": "putting",
+          "alt": "A member putting with the clubhouse behind"
+        },
+        {
+          "n": 256,
+          "name": "clubhouse",
+          "alt": "The clubhouse from the course"
+        },
+        {
+          "n": 266,
+          "name": "pool",
+          "alt": "The pool on the bay"
+        },
+        {
+          "n": 54,
+          "name": "tennis",
+          "alt": "Doubles on the tennis courts"
+        },
+        {
+          "n": 199,
+          "name": "dining-room",
+          "alt": "The bar and dining room"
+        },
+        {
+          "n": 202,
+          "name": "pro-shop",
+          "alt": "Headcovers and gear in the pro shop"
+        },
+        {
+          "n": 2,
+          "name": "plated",
+          "alt": "A plated dish from the club kitchen"
+        }
+      ]
+    }
+  ]
+}

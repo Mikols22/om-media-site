@@ -1,0 +1,87 @@
+{
+  "slug": "modern-dune-house-cape-may",
+  "title": "A Modern Dune House — Cape May",
+  "type": "Commercial",
+  "locality": "Cape May, NJ",
+  "client": {
+    "name": "Allison Morgan",
+    "role": "Interior Designer",
+    "company": "Outside Interiors"
+  },
+  "industries": [
+    "interior-design"
+  ],
+  "services": [
+    "Interior photography",
+    "Aerial photography",
+    "Brand photography"
+  ],
+  "description": "Interiors by Outside Interiors in a modern house on the dunes at Cape May — wood ceilings, sage cabinetry, a hanging fireplace and the ocean through every window.",
+  "intro": [
+    "The house is modern and warm — timber ceilings, a floating steel stair, a hanging fireplace — and the designers softened it with sage-green cabinetry, cream upholstery and a powder room in bold yellow paper. The interiors are shot toward the windows to keep the dunes in the background.",
+    "The aerials show why it was built here, on the edge of the dune with the bay and the ocean both in sight. The team portraits at the end were taken in the breakfast nook for the studio's own brand."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-04-27",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 876105
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "aerial",
+          "alt": "The house on the dunes from the air"
+        },
+        {
+          "n": 3,
+          "name": "dunes",
+          "alt": "The dunes and the water beyond"
+        },
+        {
+          "n": 35,
+          "name": "great-room",
+          "alt": "The great room with a hanging fireplace"
+        },
+        {
+          "n": 37,
+          "name": "kitchen",
+          "alt": "The kitchen in sage and white oak"
+        },
+        {
+          "n": 38,
+          "name": "counter-detail",
+          "alt": "Quartzite and brass on sage cabinetry"
+        },
+        {
+          "n": 12,
+          "name": "bedroom",
+          "alt": "A bedroom with a four-poster bed"
+        },
+        {
+          "n": 26,
+          "name": "powder-room",
+          "alt": "A powder room in yellow floral paper"
+        },
+        {
+          "n": 19,
+          "name": "stair",
+          "alt": "The floating stair in steel and oak"
+        },
+        {
+          "n": 51,
+          "name": "porch",
+          "alt": "The covered porch over the dunes"
+        },
+        {
+          "n": 66,
+          "name": "team",
+          "alt": "The design team in the breakfast nook"
+        }
+      ]
+    }
+  ]
+}

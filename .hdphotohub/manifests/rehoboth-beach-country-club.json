@@ -1,0 +1,65 @@
+{
+  "slug": "rehoboth-beach-country-club",
+  "b2Prefix": "Galleries/projects/rehoboth-beach-country-club",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-06-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 916909
+      },
+      "select": [
+        {
+          "n": 148,
+          "name": "clubhouse-dusk"
+        },
+        {
+          "n": 106,
+          "name": "island-green"
+        },
+        {
+          "n": 125,
+          "name": "pond-hole"
+        },
+        {
+          "n": 145,
+          "name": "approach"
+        },
+        {
+          "n": 111,
+          "name": "bunkers"
+        },
+        {
+          "n": 151,
+          "name": "putting"
+        },
+        {
+          "n": 256,
+          "name": "clubhouse"
+        },
+        {
+          "n": 266,
+          "name": "pool"
+        },
+        {
+          "n": 54,
+          "name": "tennis"
+        },
+        {
+          "n": 199,
+          "name": "dining-room"
+        },
+        {
+          "n": 202,
+          "name": "pro-shop"
+        },
+        {
+          "n": 2,
+          "name": "plated"
+        }
+      ]
+    }
+  ]
+}

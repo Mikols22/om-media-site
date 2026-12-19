@@ -1,0 +1,87 @@
+{
+  "slug": "kitchen-and-pool-newtown-gemmi",
+  "title": "A Kitchen & Pool — Newtown",
+  "type": "Commercial",
+  "locality": "Newtown, PA",
+  "client": {
+    "name": "John Gemmi",
+    "role": "Builder",
+    "company": "Gemmi Construction"
+  },
+  "industries": [
+    "commercial"
+  ],
+  "services": [
+    "Interior photography",
+    "Detail photography",
+    "Exterior photography"
+  ],
+  "description": "A Gemmi Construction project in Newtown — a sage and walnut kitchen with a brass hood, and a pool terrace in travertine.",
+  "intro": [
+    "The kitchen is the craft piece: sage-green cabinetry and arched openings, a walnut island under a green quartzite top, a range under a hood banded in brass, and a scullery with brass mesh doors. The wide frames show how the rooms connect through the arches; the close ones show the mouldings and the metalwork.",
+    "Outside, the same builder laid a travertine terrace around a long pool, shot in high summer with the hydrangeas out and the umbrellas up."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-04-12",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 444341
+      },
+      "images": [
+        {
+          "n": 22,
+          "name": "kitchen",
+          "alt": "The kitchen with a sage wall and walnut island"
+        },
+        {
+          "n": 24,
+          "name": "island",
+          "alt": "The walnut island under lantern pendants"
+        },
+        {
+          "n": 26,
+          "name": "through-arch",
+          "alt": "The kitchen through an arched opening"
+        },
+        {
+          "n": 58,
+          "name": "hood",
+          "alt": "A range hood banded in brass"
+        },
+        {
+          "n": 37,
+          "name": "mesh-cabinet",
+          "alt": "A sage cabinet with brass mesh doors"
+        },
+        {
+          "n": 13,
+          "name": "quartzite",
+          "alt": "Green quartzite behind a bronze faucet"
+        },
+        {
+          "n": 42,
+          "name": "window",
+          "alt": "A leaded window onto the garden"
+        },
+        {
+          "n": 10,
+          "name": "breakfast-room",
+          "alt": "A breakfast table by the garden doors"
+        },
+        {
+          "n": 1,
+          "name": "pool-terrace",
+          "alt": "The pool and travertine terrace"
+        },
+        {
+          "n": 6,
+          "name": "pool",
+          "alt": "Chairs at the edge of the pool"
+        }
+      ]
+    }
+  ]
+}
