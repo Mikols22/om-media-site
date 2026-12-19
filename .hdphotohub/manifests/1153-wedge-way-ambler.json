@@ -1,0 +1,57 @@
+{
+  "slug": "1153-wedge-way-ambler",
+  "b2Prefix": "Galleries/projects/1153-wedge-way-ambler",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-02-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 840159
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 7,
+          "name": "aerial"
+        },
+        {
+          "n": 10,
+          "name": "foyer"
+        },
+        {
+          "n": 12,
+          "name": "dining"
+        },
+        {
+          "n": 18,
+          "name": "family-room"
+        },
+        {
+          "n": 21,
+          "name": "kitchen"
+        },
+        {
+          "n": 25,
+          "name": "breakfast"
+        },
+        {
+          "n": 33,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 37,
+          "name": "primary-bath"
+        },
+        {
+          "n": 48,
+          "name": "theater"
+        }
+      ]
+    }
+  ]
+}

@@ -17,14 +17,21 @@ export const project: Project = {
   slug: "2100-hamilton-st-philadelphia",
   title: "2100 Hamilton St, Philadelphia",
   description:
-    "A condo in a new building on the Benjamin Franklin Parkway — an indoor pool, a roof garden, and a private terrace looking at the skyline.",
+    "Two residences in a new building on the Benjamin Franklin Parkway — an indoor pool, a roof garden, private terraces and the skyline in every room.",
   type: "Real Estate",
 
   shoots: [
     {
       id: "main",
+      label: "2025",
       date: "2025-03-12",
       source: { system: "hdphotohub", siteId: 2030876 },
+    },
+    {
+      id: "shoot-2",
+      label: "2023 — a second residence",
+      date: "2023-02-20",
+      source: { system: "hdphotohub", siteId: 860857 },
     },
   ],
 
@@ -56,5 +63,13 @@ export const project: Project = {
     image("main", "08-terrace.jpg", "The private terrace"),
     image("main", "09-primary-bedroom.jpg", "The primary bedroom"),
     image("main", "10-roof-garden.jpg", "The roof garden"),
+    image("shoot-2", "01-tower.jpg", "The tower and the skyline"),
+    image("shoot-2", "02-parkway.jpg", "The Parkway from above"),
+    image("shoot-2", "03-bedroom.jpg", "A bedroom over the Parkway"),
+    image("shoot-2", "04-terrace.jpg", "The terrace over the trees"),
+    image("shoot-2", "05-kitchen.jpg", "The kitchen and its long island"),
+    image("shoot-2", "06-living-room.jpg", "The living room and its fireplace"),
+    image("shoot-2", "07-den.jpg", "The den"),
+    image("shoot-2", "08-bath.jpg", "The marble bath"),
   ],
 };

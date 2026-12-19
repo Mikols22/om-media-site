@@ -1,0 +1,57 @@
+{
+  "slug": "884-street-rd-new-hope",
+  "b2Prefix": "Galleries/projects/884-street-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-02-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 835156
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "lawn"
+        },
+        {
+          "n": 10,
+          "name": "great-room"
+        },
+        {
+          "n": 12,
+          "name": "living-room"
+        },
+        {
+          "n": 16,
+          "name": "dining"
+        },
+        {
+          "n": 20,
+          "name": "kitchen"
+        },
+        {
+          "n": 23,
+          "name": "lounge"
+        },
+        {
+          "n": 29,
+          "name": "bath"
+        },
+        {
+          "n": 32,
+          "name": "bedroom"
+        },
+        {
+          "n": 60,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}

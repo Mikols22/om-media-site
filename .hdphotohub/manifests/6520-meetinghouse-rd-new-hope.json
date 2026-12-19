@@ -1,0 +1,57 @@
+{
+  "slug": "6520-meetinghouse-rd-new-hope",
+  "b2Prefix": "Galleries/projects/6520-meetinghouse-rd-new-hope",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-11-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 793275
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "overhead"
+        },
+        {
+          "n": 13,
+          "name": "aerial"
+        },
+        {
+          "n": 22,
+          "name": "front"
+        },
+        {
+          "n": 34,
+          "name": "house"
+        },
+        {
+          "n": 36,
+          "name": "rear"
+        },
+        {
+          "n": 33,
+          "name": "pool"
+        },
+        {
+          "n": 42,
+          "name": "kitchen-garden"
+        },
+        {
+          "n": 70,
+          "name": "fountain"
+        },
+        {
+          "n": 136,
+          "name": "parterre"
+        },
+        {
+          "n": 146,
+          "name": "loggia"
+        }
+      ]
+    }
+  ]
+}

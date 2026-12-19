@@ -1,0 +1,80 @@
+{
+  "slug": "17-w-redman-ave-haddonfield",
+  "title": "17 W Redman Ave, Haddonfield",
+  "type": "Real Estate",
+  "address": "17 W Redman Ave, Haddonfield, NJ",
+  "locality": "Haddonfield, NJ",
+  "client": {
+    "name": "JoEllen Musselman",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A new house in Haddonfield — a white kitchen with black pendants, a family room fireplace, a walnut-vanity primary bath and a finished lower level.",
+  "intro": [
+    "A newly built house in an old town, finished in white with warm wood and black fixtures. The kitchen and family room run together on the main floor, and the primary bath has a walnut vanity and marble shower."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-03-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 881992
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The new house on its street"
+        },
+        {
+          "n": 5,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 8,
+          "name": "family-room",
+          "alt": "The family room and fireplace"
+        },
+        {
+          "n": 10,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 14,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 15,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 17,
+          "name": "shower",
+          "alt": "The primary shower"
+        },
+        {
+          "n": 23,
+          "name": "lower-level",
+          "alt": "The finished lower level"
+        },
+        {
+          "n": 37,
+          "name": "rear",
+          "alt": "The back garden"
+        }
+      ]
+    }
+  ]
+}

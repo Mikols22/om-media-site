@@ -1,0 +1,57 @@
+{
+  "slug": "1440-cloverly-ln-jenkintown",
+  "b2Prefix": "Galleries/projects/1440-cloverly-ln-jenkintown",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-03-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 891003
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "aerial"
+        },
+        {
+          "n": 2,
+          "name": "front"
+        },
+        {
+          "n": 10,
+          "name": "stair"
+        },
+        {
+          "n": 12,
+          "name": "library"
+        },
+        {
+          "n": 14,
+          "name": "fireplace"
+        },
+        {
+          "n": 17,
+          "name": "dining"
+        },
+        {
+          "n": 19,
+          "name": "kitchen"
+        },
+        {
+          "n": 23,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 40,
+          "name": "family-room"
+        },
+        {
+          "n": 43,
+          "name": "stone-fireplace"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "1153-wedge-way-ambler",
+  "title": "1153 Wedge Way, Ambler",
+  "type": "Real Estate",
+  "address": "1153 Wedge Way, Ambler, PA",
+  "locality": "Ambler, PA",
+  "client": {
+    "name": "Ryan Cortez",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A colonial in Ambler with a blue dining room, a family room lined with books, a home theatre and a patio with an outdoor fireplace.",
+  "intro": [
+    "A big, traditional family house in a new-ish neighbourhood: a deep blue dining room, a family room lined with bookshelves around a fireplace, a breakfast room in terracotta, and a lower level with a tiered home theatre."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-02-15",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 840159
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The colonial across its lawn"
+        },
+        {
+          "n": 7,
+          "name": "aerial",
+          "alt": "The house from the air"
+        },
+        {
+          "n": 10,
+          "name": "foyer",
+          "alt": "The foyer"
+        },
+        {
+          "n": 12,
+          "name": "dining",
+          "alt": "The dining room in blue"
+        },
+        {
+          "n": 18,
+          "name": "family-room",
+          "alt": "The family room and its library walls"
+        },
+        {
+          "n": 21,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 25,
+          "name": "breakfast",
+          "alt": "The breakfast room"
+        },
+        {
+          "n": 33,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 37,
+          "name": "primary-bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 48,
+          "name": "theater",
+          "alt": "The home theatre"
+        }
+      ]
+    }
+  ]
+}

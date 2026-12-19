@@ -1,0 +1,80 @@
+{
+  "slug": "941-nathaniel-trail-warminster",
+  "title": "941 Nathaniel Trail, Warminster",
+  "type": "Real Estate",
+  "address": "941 Nathaniel Trail, Warminster, PA",
+  "locality": "Warminster, PA",
+  "client": {
+    "name": "Wendie Steffens",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A carriage home in a Warminster 55+ community — a two-storey family room, a first-floor primary suite, a games room and a deck over open space.",
+  "intro": [
+    "An easy-living house in an active-adult community, shown warm and well kept: a two-storey family room, a cherry kitchen, a first-floor primary suite, a lower level with a pool table, and a deck over open space."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-04-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 920948
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "front",
+          "alt": "The house in its community"
+        },
+        {
+          "n": 7,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 9,
+          "name": "family-room",
+          "alt": "The two-storey family room"
+        },
+        {
+          "n": 13,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 17,
+          "name": "fireplace",
+          "alt": "The family room fireplace"
+        },
+        {
+          "n": 27,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 29,
+          "name": "lower-level",
+          "alt": "The lower-level games room"
+        },
+        {
+          "n": 39,
+          "name": "deck",
+          "alt": "The deck"
+        },
+        {
+          "n": 41,
+          "name": "view",
+          "alt": "The view over the open space"
+        }
+      ]
+    }
+  ]
+}

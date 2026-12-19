@@ -15,14 +15,14 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A condo in a new building on the Benjamin Franklin Parkway — an indoor pool, a roof garden, and a private terrace looking at the skyline.",
+  "description": "Two residences in a new building on the Benjamin Franklin Parkway — an indoor pool, a roof garden, private terraces and the skyline in every room.",
   "intro": [
     "A city listing where the building is half the story: an indoor pool, a gym, a landscaped roof garden and a lobby like a hotel. The unit itself has floor-to-ceiling glass and a private terrace facing the skyline, which is what the opening aerials set up."
   ],
   "shoots": [
     {
       "id": "main",
-      "label": "Shoot",
+      "label": "2025",
       "date": "2025-03-12",
       "source": {
         "system": "hdphotohub",
@@ -78,6 +78,57 @@
           "n": 47,
           "name": "roof-garden",
           "alt": "The roof garden"
+        }
+      ]
+    },
+    {
+      "id": "shoot-2",
+      "label": "2023 — a second residence",
+      "date": "2023-02-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 860857
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "tower",
+          "alt": "The tower and the skyline"
+        },
+        {
+          "n": 3,
+          "name": "parkway",
+          "alt": "The Parkway from above"
+        },
+        {
+          "n": 16,
+          "name": "bedroom",
+          "alt": "A bedroom over the Parkway"
+        },
+        {
+          "n": 19,
+          "name": "terrace",
+          "alt": "The terrace over the trees"
+        },
+        {
+          "n": 31,
+          "name": "kitchen",
+          "alt": "The kitchen and its long island"
+        },
+        {
+          "n": 33,
+          "name": "living-room",
+          "alt": "The living room and its fireplace"
+        },
+        {
+          "n": 14,
+          "name": "den",
+          "alt": "The den"
+        },
+        {
+          "n": 28,
+          "name": "bath",
+          "alt": "The marble bath"
         }
       ]
     }

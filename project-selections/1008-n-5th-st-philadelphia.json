@@ -1,0 +1,85 @@
+{
+  "slug": "1008-n-5th-st-philadelphia",
+  "title": "1008 N 5th St, Philadelphia",
+  "type": "Real Estate",
+  "address": "1008 N 5th St, Philadelphia, PA",
+  "locality": "Philadelphia, PA",
+  "client": {
+    "name": "Lisa Povlow",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A brick apartment building in Northern Liberties sold as an investment — the building, the block and the vacant units.",
+  "intro": [
+    "An investment listing: a brick apartment building close to Center City. The aerials put it on the map; inside, the set sticks to the empty, freshly finished units so a buyer can see what they would be renting out, and leaves the tenants' homes out."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-02-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 818520
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "skyline",
+          "alt": "The skyline from above Northern Liberties"
+        },
+        {
+          "n": 7,
+          "name": "building",
+          "alt": "The brick building on its street"
+        },
+        {
+          "n": 9,
+          "name": "overhead",
+          "alt": "The block from directly above"
+        },
+        {
+          "n": 13,
+          "name": "street",
+          "alt": "The street and the building"
+        },
+        {
+          "n": 15,
+          "name": "unit",
+          "alt": "An apartment's living room"
+        },
+        {
+          "n": 20,
+          "name": "kitchen",
+          "alt": "An apartment kitchen"
+        },
+        {
+          "n": 23,
+          "name": "bath",
+          "alt": "An apartment bath"
+        },
+        {
+          "n": 38,
+          "name": "unit-2",
+          "alt": "A second apartment"
+        },
+        {
+          "n": 51,
+          "name": "beamed-unit",
+          "alt": "An apartment under timber beams"
+        },
+        {
+          "n": 26,
+          "name": "courtyard",
+          "alt": "The rear courtyard"
+        }
+      ]
+    }
+  ]
+}

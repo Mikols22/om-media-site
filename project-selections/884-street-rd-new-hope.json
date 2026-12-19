@@ -1,0 +1,85 @@
+{
+  "slug": "884-street-rd-new-hope",
+  "title": "884 Street Rd, New Hope",
+  "type": "Real Estate",
+  "address": "884 Street Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Inayah Hart",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography"
+  ],
+  "description": "A white modern farmhouse on open land in New Hope — a great room under a glass gable, a black and white kitchen, and fields all around.",
+  "intro": [
+    "A strikingly modern house: white everywhere outside, white and black inside, with a great room that rises to a glazed gable looking out over open fields. The kitchen is a long run of black and white stone; the rest of the house is bright and spare."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-02-03",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 835156
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "front",
+          "alt": "The modern farmhouse on its land"
+        },
+        {
+          "n": 5,
+          "name": "lawn",
+          "alt": "The house across the lawn"
+        },
+        {
+          "n": 10,
+          "name": "great-room",
+          "alt": "The great room and its glass gable"
+        },
+        {
+          "n": 12,
+          "name": "living-room",
+          "alt": "The living room"
+        },
+        {
+          "n": 16,
+          "name": "dining",
+          "alt": "The dining area"
+        },
+        {
+          "n": 20,
+          "name": "kitchen",
+          "alt": "The kitchen in white and black"
+        },
+        {
+          "n": 23,
+          "name": "lounge",
+          "alt": "The lounge and fireplace"
+        },
+        {
+          "n": 29,
+          "name": "bath",
+          "alt": "The primary bath"
+        },
+        {
+          "n": 32,
+          "name": "bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 60,
+          "name": "rear",
+          "alt": "The back of the house over the fields"
+        }
+      ]
+    }
+  ]
+}

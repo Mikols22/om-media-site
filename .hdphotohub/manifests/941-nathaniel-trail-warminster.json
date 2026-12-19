@@ -1,0 +1,53 @@
+{
+  "slug": "941-nathaniel-trail-warminster",
+  "b2Prefix": "Galleries/projects/941-nathaniel-trail-warminster",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-04-06",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 920948
+      },
+      "select": [
+        {
+          "n": 2,
+          "name": "front"
+        },
+        {
+          "n": 7,
+          "name": "living-room"
+        },
+        {
+          "n": 9,
+          "name": "family-room"
+        },
+        {
+          "n": 13,
+          "name": "kitchen"
+        },
+        {
+          "n": 17,
+          "name": "fireplace"
+        },
+        {
+          "n": 27,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 29,
+          "name": "lower-level"
+        },
+        {
+          "n": 39,
+          "name": "deck"
+        },
+        {
+          "n": 41,
+          "name": "view"
+        }
+      ]
+    }
+  ]
+}

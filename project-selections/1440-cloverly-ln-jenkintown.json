@@ -1,0 +1,86 @@
+{
+  "slug": "1440-cloverly-ln-jenkintown",
+  "title": "1440 Cloverly Ln, Jenkintown",
+  "type": "Real Estate",
+  "address": "1440 Cloverly Ln, Jenkintown, PA",
+  "locality": "Jenkintown, PA",
+  "client": {
+    "name": "Ryan Cortez",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A stone house on a wooded hillside in Jenkintown — a coffered, panelled library, a crystal-lit stair hall and stone fireplaces.",
+  "intro": [
+    "A grand old stone house among mature trees. The rooms are full of craft — a mahogany-panelled library under a coffered ceiling, a stair hall hung with a crystal chandelier, stone fireplaces — and the aerials show it on its hillside."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-03-16",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 891003
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "aerial",
+          "alt": "The stone house on its hillside"
+        },
+        {
+          "n": 2,
+          "name": "front",
+          "alt": "The stone house"
+        },
+        {
+          "n": 10,
+          "name": "stair",
+          "alt": "The stair and its chandelier"
+        },
+        {
+          "n": 12,
+          "name": "library",
+          "alt": "The panelled library under a coffered ceiling"
+        },
+        {
+          "n": 14,
+          "name": "fireplace",
+          "alt": "The library fireplace"
+        },
+        {
+          "n": 17,
+          "name": "dining",
+          "alt": "The dining room"
+        },
+        {
+          "n": 19,
+          "name": "kitchen",
+          "alt": "The kitchen"
+        },
+        {
+          "n": 23,
+          "name": "primary-bedroom",
+          "alt": "The primary bedroom"
+        },
+        {
+          "n": 40,
+          "name": "family-room",
+          "alt": "The family room"
+        },
+        {
+          "n": 43,
+          "name": "stone-fireplace",
+          "alt": "The stone fireplace"
+        }
+      ]
+    }
+  ]
+}

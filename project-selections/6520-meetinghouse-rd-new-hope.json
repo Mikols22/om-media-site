@@ -1,0 +1,86 @@
+{
+  "slug": "6520-meetinghouse-rd-new-hope",
+  "title": "6520 Meetinghouse Rd, New Hope",
+  "type": "Real Estate",
+  "address": "6520 Meetinghouse Rd, New Hope, PA",
+  "locality": "New Hope, PA",
+  "client": {
+    "name": "Cary Simons",
+    "role": "Listing Agent"
+  },
+  "industries": [
+    "real-estate"
+  ],
+  "services": [
+    "Architectural photography",
+    "Interior photography",
+    "Aerial photography"
+  ],
+  "description": "A grand Bucks County estate in New Hope set in its own landscape — formal parterres, a fountain court, a long pool and a walled kitchen garden.",
+  "intro": [
+    "This was an exterior and grounds shoot, and the grounds are extraordinary: an allée of clipped hedges, a semicircular parterre cut into the lawn, a fountain court, a long pool and a walled kitchen garden, all set in open fields. It was photographed in spring and again in late autumn, mostly from the air."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2022-11-14",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 793275
+      },
+      "images": [
+        {
+          "n": 2,
+          "name": "overhead",
+          "alt": "The estate from directly above"
+        },
+        {
+          "n": 13,
+          "name": "aerial",
+          "alt": "The house and gardens from the air"
+        },
+        {
+          "n": 22,
+          "name": "front",
+          "alt": "The front court"
+        },
+        {
+          "n": 34,
+          "name": "house",
+          "alt": "The house across its lawn"
+        },
+        {
+          "n": 36,
+          "name": "rear",
+          "alt": "The garden front and its steps"
+        },
+        {
+          "n": 33,
+          "name": "pool",
+          "alt": "The pool"
+        },
+        {
+          "n": 42,
+          "name": "kitchen-garden",
+          "alt": "The kitchen garden"
+        },
+        {
+          "n": 70,
+          "name": "fountain",
+          "alt": "The fountain court"
+        },
+        {
+          "n": 136,
+          "name": "parterre",
+          "alt": "The parterre on the lawn"
+        },
+        {
+          "n": 146,
+          "name": "loggia",
+          "alt": "The garden loggia"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "1008-n-5th-st-philadelphia",
+  "b2Prefix": "Galleries/projects/1008-n-5th-st-philadelphia",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-02-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 818520
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "skyline"
+        },
+        {
+          "n": 7,
+          "name": "building"
+        },
+        {
+          "n": 9,
+          "name": "overhead"
+        },
+        {
+          "n": 13,
+          "name": "street"
+        },
+        {
+          "n": 15,
+          "name": "unit"
+        },
+        {
+          "n": 20,
+          "name": "kitchen"
+        },
+        {
+          "n": 23,
+          "name": "bath"
+        },
+        {
+          "n": 38,
+          "name": "unit-2"
+        },
+        {
+          "n": 51,
+          "name": "beamed-unit"
+        },
+        {
+          "n": 26,
+          "name": "courtyard"
+        }
+      ]
+    }
+  ]
+}

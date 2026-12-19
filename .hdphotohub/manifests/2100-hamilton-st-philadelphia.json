@@ -4,7 +4,7 @@
   "shoots": [
     {
       "id": "main",
-      "label": "Shoot",
+      "label": "2025",
       "date": "2025-03-12",
       "source": {
         "system": "hdphotohub",
@@ -50,6 +50,49 @@
         {
           "n": 47,
           "name": "roof-garden"
+        }
+      ]
+    },
+    {
+      "id": "shoot-2",
+      "label": "2023 — a second residence",
+      "date": "2023-02-20",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 860857
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "tower"
+        },
+        {
+          "n": 3,
+          "name": "parkway"
+        },
+        {
+          "n": 16,
+          "name": "bedroom"
+        },
+        {
+          "n": 19,
+          "name": "terrace"
+        },
+        {
+          "n": 31,
+          "name": "kitchen"
+        },
+        {
+          "n": 33,
+          "name": "living-room"
+        },
+        {
+          "n": 14,
+          "name": "den"
+        },
+        {
+          "n": 28,
+          "name": "bath"
         }
       ]
     }

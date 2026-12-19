@@ -1,0 +1,53 @@
+{
+  "slug": "17-w-redman-ave-haddonfield",
+  "b2Prefix": "Galleries/projects/17-w-redman-ave-haddonfield",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "Shoot",
+      "date": "2023-03-02",
+      "source": {
+        "system": "hdphotohub",
+        "siteId": 881992
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "front"
+        },
+        {
+          "n": 5,
+          "name": "dining"
+        },
+        {
+          "n": 8,
+          "name": "family-room"
+        },
+        {
+          "n": 10,
+          "name": "kitchen"
+        },
+        {
+          "n": 14,
+          "name": "primary-bedroom"
+        },
+        {
+          "n": 15,
+          "name": "primary-bath"
+        },
+        {
+          "n": 17,
+          "name": "shower"
+        },
+        {
+          "n": 23,
+          "name": "lower-level"
+        },
+        {
+          "n": 37,
+          "name": "rear"
+        }
+      ]
+    }
+  ]
+}
