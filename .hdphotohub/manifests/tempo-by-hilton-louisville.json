@@ -1,0 +1,37 @@
+{
+  "slug": "tempo-by-hilton-louisville",
+  "b2Prefix": "Galleries/projects/tempo-by-hilton-louisville",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2024",
+      "date": "2024-07-01",
+      "source": {
+        "system": "manual",
+        "dir": "~/.om-media-uploads/tempo-by-hilton-louisville"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "rooftop-sunset"
+        },
+        {
+          "n": 2,
+          "name": "lobby-bar"
+        },
+        {
+          "n": 3,
+          "name": "rooftop-bar"
+        },
+        {
+          "n": 4,
+          "name": "rooftop-terrace"
+        },
+        {
+          "n": 5,
+          "name": "dining-room"
+        }
+      ]
+    }
+  ]
+}

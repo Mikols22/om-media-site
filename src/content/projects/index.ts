@@ -1735,6 +1735,7 @@ import { project as renovatedStoneHouseAbington } from "@/content/projects/renov
 import { project as renovatedTwinLanghorne } from "@/content/projects/renovated-twin-langhorne";
 import { project as renovationGladwyneColonial } from "@/content/projects/renovation-gladwyne-colonial";
 import { project as renovationPipersvilleFreedom } from "@/content/projects/renovation-pipersville-freedom";
+import { project as residenceInnNewRocCity } from "@/content/projects/residence-inn-new-roc-city";
 import { project as restaurantFountainville } from "@/content/projects/restaurant-fountainville";
 import { project as restaurantNewtown } from "@/content/projects/restaurant-newtown";
 import { project as restaurantPlainsboro } from "@/content/projects/restaurant-plainsboro";
@@ -1785,6 +1786,7 @@ import { project as teamLifestyleZavetaCustomHomes } from "@/content/projects/te
 import { project as teamPortraitsGormleyFurlong } from "@/content/projects/team-portraits-gormley-furlong";
 import { project as teamPortraitsHuntingdonValley } from "@/content/projects/team-portraits-huntingdon-valley";
 import { project as teamPortraitsZavetaCustomHomes } from "@/content/projects/team-portraits-zaveta-custom-homes";
+import { project as tempoByHiltonLouisville } from "@/content/projects/tempo-by-hilton-louisville";
 import { project as theTileStudioDoylestown } from "@/content/projects/the-tile-studio-doylestown";
 import { project as theWaterworksNewHope } from "@/content/projects/the-waterworks-new-hope";
 import { project as timberLivingRoomLambertvilleZaveta } from "@/content/projects/timber-living-room-lambertville-zaveta";
@@ -3563,6 +3565,7 @@ export const projects: Project[] = [
   renovatedTwinLanghorne,
   renovationGladwyneColonial,
   renovationPipersvilleFreedom,
+  residenceInnNewRocCity,
   restaurantFountainville,
   restaurantNewtown,
   restaurantPlainsboro,
@@ -3613,6 +3616,7 @@ export const projects: Project[] = [
   teamPortraitsGormleyFurlong,
   teamPortraitsHuntingdonValley,
   teamPortraitsZavetaCustomHomes,
+  tempoByHiltonLouisville,
   theTileStudioDoylestown,
   theWaterworksNewHope,
   timberLivingRoomLambertvilleZaveta,

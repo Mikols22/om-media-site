@@ -34,6 +34,12 @@ function sourceOf(sh) {
   if (sh.source?.system === "hdphotohub") {
     return { system: "hdphotohub", siteId: sh.source.siteId };
   }
+  // Delivered files that never went through HDPhotoHub or the CRM (e.g. a
+  // hotel contract Oscar sends over directly). `dir` is a local folder of the
+  // finished JPEGs; the sync reads them from disk in filename order.
+  if (sh.source?.system === "manual") {
+    return { system: "manual", dir: sh.source.dir };
+  }
   return { system: "crm", projectId: sh.crmProjectId };
 }
 
@@ -42,6 +48,7 @@ function sourceOf(sh) {
 // and bury the real change in a 128-file diff.
 function sourceLiteral(sh) {
   const source = sourceOf(sh);
+  if (source.system === "manual") return `{ system: "manual" }`;
   return source.system === "hdphotohub"
     ? `{ system: "hdphotohub", siteId: ${source.siteId} }`
     : `{ system: "crm", projectId: "${esc(source.projectId)}" }`;
@@ -52,7 +59,7 @@ function sourceLiteral(sh) {
 // API by site id, so an exportPath there would be a path to nothing.
 function manifestSourceOf(sh) {
   const source = sourceOf(sh);
-  if (source.system === "hdphotohub") return source;
+  if (source.system === "hdphotohub" || source.system === "manual") return source;
   return {
     ...source,
     exportPath: `~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-${sh.crmProjectId}.json`,

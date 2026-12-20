@@ -19,7 +19,7 @@ const PATH = "/services/hospitality-photography";
 const title =
   "Hospitality Photography & Video for Hotels, Restaurants & Resorts | OM Media";
 const description =
-  "Hotel, resort, restaurant and private club photography, video and social media content by OM Media — trusted by Hyatt, Hilton, Miraval and The Pridwin. Based in Bucks County, PA; travelling worldwide.";
+  "Hotel, resort, restaurant and private club photography, video and social media content by OM Media — trusted by Hyatt, Hilton, Marriott, Miraval and The Pridwin. Based in Bucks County, PA; travelling worldwide.";
 
 export const metadata: Metadata = {
   title,
@@ -54,8 +54,8 @@ const SEGMENTS: {
 }[] = [
   {
     heading: "Hotels & resorts",
-    body: "Rooms and suites, lobbies, rooftops, spas and the arrival — from Hyatt Centric Times Square and the Hilton Tempo to Miraval Berkshires, The Pridwin and a waterfront hotel on Shelter Island.",
-    projects: ["hyatt-centric-times-square", "miraval-berkshires", "hotel-shelter-island"],
+    body: "Lobbies, rooftops, rooms and suites, restaurants and the arrival — for Tempo by Hilton in Louisville, the Residence Inn by Marriott at New Roc City, Hyatt Centric Times Square, Miraval Berkshires, The Pridwin and a waterfront hotel on Shelter Island.",
+    projects: ["tempo-by-hilton-louisville", "residence-inn-new-roc-city", "hyatt-centric-times-square"],
   },
   {
     heading: "Inns, B&Bs & short-term stays",
@@ -112,7 +112,7 @@ const FAQS = [
   {
     question: "Do you travel for hotel and resort shoots?",
     answer:
-      "Yes. We are based in Doylestown, Pennsylvania, and have produced hospitality work in New York City, the Hamptons, Shelter Island, the Berkshires, Cape May, Washington, DC, Breckenridge, Cancun and Costa Rica.",
+      "Yes. We are based in Doylestown, Pennsylvania, and have produced hospitality work in Louisville, New York City, New Rochelle, the Hamptons, Shelter Island, the Berkshires, Cape May, Washington, DC, Breckenridge, Cancun and Costa Rica.",
   },
   {
     question: "Do you photograph restaurants and food as well as hotels?",
@@ -217,15 +217,15 @@ export default function HospitalityPhotographyPage() {
       <ServiceHero
         eyebrow="Hospitality Photography & Video"
         title="Make Them Want to Stay"
-        intro="Photography, film and social content for hotels, resorts, restaurants, inns and private clubs — from Bucks County to Times Square, the Hamptons and Costa Rica."
+        intro="Photography, film and social content for hotels, resorts, restaurants, inns and private clubs — from Bucks County to Louisville, Times Square, the Hamptons and Costa Rica."
         media={
           <div className="relative aspect-[4/5] overflow-hidden rounded-sm bg-neutral-900">
             <Image
               src={getAssetUrl(
-                "Galleries/hospitality/hilton-tempo-rooftop.jpg",
-                "/images/portfolio/hospitality/hilton-tempo-rooftop.jpg",
+                "Galleries/projects/tempo-by-hilton-louisville/main/01-rooftop-sunset.jpg",
+                "/images/projects/tempo-by-hilton-louisville/main/01-rooftop-sunset.jpg",
               )}
-              alt="Rooftop terrace at the Hilton Tempo at sunset, photographed by OM Media"
+              alt="Rooftop terrace at Tempo by Hilton Louisville at sunset, photographed by OM Media"
               fill
               priority
               sizes="(min-width: 1024px) 40vw, 100vw"

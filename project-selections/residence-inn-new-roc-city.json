@@ -1,0 +1,47 @@
+{
+  "slug": "residence-inn-new-roc-city",
+  "title": "Residence Inn by Marriott — New Roc City",
+  "type": "Commercial",
+  "locality": "New Rochelle, NY",
+  "client": {
+    "name": "Residence Inn by Marriott",
+    "role": "Hotel"
+  },
+  "industries": [
+    "hospitality",
+    "architecture"
+  ],
+  "services": [
+    "Hotel photography",
+    "Twilight photography",
+    "Drone photography"
+  ],
+  "description": "Twilight and aerial photography of the Residence Inn by Marriott at New Roc City in New Rochelle, New York.",
+  "intro": [
+    "OM Media photographed the Residence Inn at New Roc City at dusk in May 2024, timing the shoot to the moment the sky and the lit windows balance.",
+    "An elevated view shows the hotel's round tower and brick facade above the plaza, and a street-level frame captures the glowing entrance and the cinema lights beyond."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2024",
+      "date": "2024-05-21",
+      "source": {
+        "system": "manual",
+        "dir": "~/.om-media-uploads/residence-inn-new-roc-city"
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "aerial-twilight",
+          "alt": "Residence Inn by Marriott at New Roc City at twilight, its round tower lit against a pink sunset sky"
+        },
+        {
+          "n": 2,
+          "name": "entrance-twilight",
+          "alt": "Lit entrance of the Residence Inn at New Roc City at dusk, with the plaza and cinema marquee beyond"
+        }
+      ]
+    }
+  ]
+}

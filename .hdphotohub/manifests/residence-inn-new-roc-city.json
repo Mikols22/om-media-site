@@ -1,0 +1,25 @@
+{
+  "slug": "residence-inn-new-roc-city",
+  "b2Prefix": "Galleries/projects/residence-inn-new-roc-city",
+  "shoots": [
+    {
+      "id": "main",
+      "label": "May 2024",
+      "date": "2024-05-21",
+      "source": {
+        "system": "manual",
+        "dir": "~/.om-media-uploads/residence-inn-new-roc-city"
+      },
+      "select": [
+        {
+          "n": 1,
+          "name": "aerial-twilight"
+        },
+        {
+          "n": 2,
+          "name": "entrance-twilight"
+        }
+      ]
+    }
+  ]
+}

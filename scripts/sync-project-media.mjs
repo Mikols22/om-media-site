@@ -109,6 +109,15 @@ async function b2Upload(auth, fileName, bytes) {
   if (!res.ok) throw new Error(`b2_upload_file ${fileName}: HTTP ${res.status} ${await res.text()}`);
 }
 
+/** Finished JPEGs in a local folder, in filename order (manual shoots). */
+function manualImages(dir) {
+  const root = dir.replace(/^~(?=\/)/, process.env.HOME ?? "~");
+  return readdirSync(root)
+    .filter((name) => /\.jpe?g$/i.test(name))
+    .sort()
+    .map((name) => ({ url: `file:${name}`, path: join(root, name), label: name }));
+}
+
 /* ---------- run ---------- */
 
 const auth = dryRun ? null : await b2Authorize();
@@ -133,7 +142,9 @@ for (const name of manifestNames) {
     try {
       pool = shoot.source.system === "hdphotohub"
         ? await hdphotohubImages(shoot.source.siteId)
-        : crmImages(shoot.source.exportPath);
+        : shoot.source.system === "manual"
+          ? manualImages(shoot.source.dir)
+          : crmImages(shoot.source.exportPath);
     } catch (error) {
       console.log(`  ${shoot.label}: source unavailable — ${error.message}`);
       continue;
@@ -155,7 +166,9 @@ for (const name of manifestNames) {
         // URL downloaded fine seconds later. Across a few hundred files that
         // is not an edge case, and an unattended backlog run must not lose a
         // photograph to one dropped connection.
-        let res = null;
+        let res = item.path
+          ? { ok: true, status: 200, arrayBuffer: async () => readFileSync(item.path) }
+          : null;
         let lastError = null;
         for (let attempt = 0; attempt < 4 && !res; attempt += 1) {
           try {

@@ -1,0 +1,62 @@
+{
+  "slug": "tempo-by-hilton-louisville",
+  "title": "Tempo by Hilton — Louisville",
+  "type": "Commercial",
+  "locality": "Louisville, KY",
+  "client": {
+    "name": "Tempo by Hilton",
+    "role": "Hotel"
+  },
+  "industries": [
+    "hospitality",
+    "food-and-bev"
+  ],
+  "services": [
+    "Hotel photography",
+    "Interior photography",
+    "Twilight photography"
+  ],
+  "description": "Hotel photography for Tempo by Hilton in Louisville, Kentucky — a terrazzo lobby bar, a rooftop bar and terrace at sunset, and a dining room hung with Derby art.",
+  "intro": [
+    "OM Media photographed the Tempo by Hilton in Louisville in July 2024, from the lobby bar at midday to the rooftop at sunset.",
+    "Terrazzo floors, brass-and-glass lighting, a marble-topped rooftop bar and a skyline terrace give the hotel a polished, social energy."
+  ],
+  "shoots": [
+    {
+      "id": "main",
+      "label": "July 2024",
+      "date": "2024-07-01",
+      "source": {
+        "system": "manual",
+        "dir": "~/.om-media-uploads/tempo-by-hilton-louisville"
+      },
+      "images": [
+        {
+          "n": 1,
+          "name": "rooftop-sunset",
+          "alt": "Rooftop terrace at Tempo by Hilton Louisville at sunset, with globe pendants and skyline views"
+        },
+        {
+          "n": 2,
+          "name": "lobby-bar",
+          "alt": "Lobby bar with terrazzo floor, brass ring pendants and a cognac banquette at Tempo by Hilton Louisville"
+        },
+        {
+          "n": 3,
+          "name": "rooftop-bar",
+          "alt": "Marble-topped rooftop bar with brass glass racks and blue leather stools at Tempo by Hilton Louisville"
+        },
+        {
+          "n": 4,
+          "name": "rooftop-terrace",
+          "alt": "Covered rooftop terrace with woven chairs and a wood-clad wall overlooking Louisville"
+        },
+        {
+          "n": 5,
+          "name": "dining-room",
+          "alt": "Dining room with round tables, globe chandeliers and a horse-racing triptych at Tempo by Hilton Louisville"
+        }
+      ]
+    }
+  ]
+}

@@ -154,7 +154,7 @@ export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> 
         {
           paragraphs: [
             "Guests choose where to stay and where to eat long before they arrive. OM Media produces the imagery and video that makes them choose your property.",
-            "We work with hotel groups, boutique properties, resorts, and restaurants — including Hyatt, Hilton, Hyatt Times Square, The Pridwin in the Hamptons, and Peddler's Village.",
+            "We work with hotel groups, boutique properties, resorts, and restaurants — including Tempo by Hilton in Louisville, the Residence Inn by Marriott at New Roc City, Hyatt Centric Times Square, The Pridwin in the Hamptons, and Peddler's Village.",
           ],
           link: {
             href: "/services/hospitality-photography",
