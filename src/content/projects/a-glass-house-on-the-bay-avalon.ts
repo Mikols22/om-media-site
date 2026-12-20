@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project cmox81aym0001jo04yihvp7lr. */
 export const project: Project = {
   slug: "a-glass-house-on-the-bay-avalon",
-  title: "A Glass House on the Bay — Avalon",
+  title: "A Glass House Above the Dunes — Avalon",
   description:
-    "A modern glass house in Avalon facing the bay, photographed from the stair to the marsh at sunset.",
+    "Architectural photography of a modern glass beach house among the dunes in Avalon, NJ — ocean views, a rooftop hot tub and a glowing twilight exterior.",
   type: "Commercial",
 
   shoots: [
@@ -36,19 +36,20 @@ export const project: Project = {
 
 
   intro: [
-    "Floating stairs, glass on every side and the back-bay marshes going gold at the end of the day.",
+    "OM Media photographed this Avalon home in June 2026, from the floating stair to the dunes at sunset.",
+    "Walls of glass frame the Atlantic from nearly every room, and drone views show how the house sits among the dunes with its pool and roof deck.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Glass House on the Bay — Avalon — photo 1"),
-    image("main", "02-photo-02.jpg", "A Glass House on the Bay — Avalon — photo 2"),
-    image("main", "03-photo-03.jpg", "A Glass House on the Bay — Avalon — photo 3"),
-    image("main", "04-photo-04.jpg", "A Glass House on the Bay — Avalon — photo 4"),
-    image("main", "05-photo-05.jpg", "A Glass House on the Bay — Avalon — photo 5"),
-    image("main", "06-photo-06.jpg", "A Glass House on the Bay — Avalon — photo 6"),
-    image("main", "07-photo-07.jpg", "A Glass House on the Bay — Avalon — photo 7"),
-    image("main", "08-photo-08.jpg", "A Glass House on the Bay — Avalon — photo 8"),
-    image("main", "09-photo-09.jpg", "A Glass House on the Bay — Avalon — photo 9"),
-    image("main", "10-photo-10.jpg", "A Glass House on the Bay — Avalon — photo 10"),
+    image("main", "01-photo-01.jpg", "Modern beach house exterior among the trees"),
+    image("main", "02-photo-02.jpg", "Aerial view of the pool and dunes"),
+    image("main", "03-photo-03.jpg", "Bedroom with sliding glass doors to the deck"),
+    image("main", "04-photo-04.jpg", "Living room with black-framed windows"),
+    image("main", "05-photo-05.jpg", "Primary bedroom facing the ocean"),
+    image("main", "06-photo-06.jpg", "Drone view over the dunes and pool"),
+    image("main", "07-photo-07.jpg", "Covered deck looking out to the ocean"),
+    image("main", "08-photo-08.jpg", "Lower terrace with lounge seating and stair"),
+    image("main", "09-photo-09.jpg", "Rooftop hot tub overlooking the ocean"),
+    image("main", "10-photo-10.jpg", "Glass house glowing among the dunes at dusk"),
   ],
 };

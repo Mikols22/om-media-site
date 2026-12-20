@@ -16,9 +16,10 @@
   "services": [
     "Interior photography"
   ],
-  "description": "A white-oak and marble kitchen in Ambler for the builder who made it.",
+  "description": "Interior photography of a rift white oak and marble kitchen in Ambler, PA, built by Long Custom Building.",
   "intro": [
-    "Rift oak, a marble slab backsplash and a range wall — photographed for the builder’s portfolio."
+    "OM Media photographed this kitchen for Long Custom Building in September 2026.",
+    "Warm white oak cabinetry, a marble slab backsplash and a wide island make it a showpiece of the builder’s finish work."
   ],
   "shoots": [
     {
@@ -30,22 +31,22 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A White Oak & Marble Kitchen — Ambler — photo 1"
+          "alt": "White oak kitchen with a marble slab backsplash"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A White Oak & Marble Kitchen — Ambler — photo 2"
+          "alt": "Marble backsplash and oak cabinetry in soft daylight"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "A White Oak & Marble Kitchen — Ambler — photo 3"
+          "alt": "White oak island with a marble top"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "A White Oak & Marble Kitchen — Ambler — photo 4"
+          "alt": "Kitchen island and range wall from the window side"
         }
       ]
     }

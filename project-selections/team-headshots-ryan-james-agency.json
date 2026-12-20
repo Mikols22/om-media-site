@@ -15,9 +15,10 @@
     "Headshots",
     "Portrait photography"
   ],
-  "description": "Headshot days for the Ryan James Agency across its New Jersey offices — matching navy backdrops so every portrait sits together on the team page.",
+  "description": "Team headshots and office branding photos for Ryan James Agency in Cranford, NJ.",
   "intro": [
-    "The agency has grown office by office, so the headshots have been shot the same way each time: the same mottled navy backdrop, the same light, the same crop. New hires slot straight in beside people photographed years earlier. One visit also took in candid team pictures around the Cranford office."
+    "OM Media has photographed the Ryan James Agency team across several sessions since 2025.",
+    "Consistent blue-backdrop headshots are paired with candid office photos of the team meeting with clients."
   ],
   "shoots": [
     {
@@ -32,32 +33,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Team Headshots — Ryan James Agency — photo 1"
+          "alt": "Team meeting at Ryan James Agency"
         },
         {
           "n": 26,
           "name": "photo-02",
-          "alt": "Team Headshots — Ryan James Agency — photo 2"
+          "alt": "Agents collaborating at a table"
         },
         {
           "n": 51,
           "name": "photo-03",
-          "alt": "Team Headshots — Ryan James Agency — photo 3"
+          "alt": "Team discussion in the conference room"
         },
         {
           "n": 77,
           "name": "photo-04",
-          "alt": "Team Headshots — Ryan James Agency — photo 4"
+          "alt": "Agent headshot on a blue backdrop"
         },
         {
           "n": 102,
           "name": "photo-05",
-          "alt": "Team Headshots — Ryan James Agency — photo 5"
+          "alt": "Full-length portrait on a blue backdrop"
         },
         {
           "n": 127,
           "name": "photo-06",
-          "alt": "Team Headshots — Ryan James Agency — photo 6"
+          "alt": "Agent portrait standing on blue"
         }
       ]
     },
@@ -73,32 +74,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Team Headshots — Ryan James Agency — photo 1"
+          "alt": "Agent headshot in a navy blazer"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "Team Headshots — Ryan James Agency — photo 2"
+          "alt": "Smiling headshot on a blue backdrop"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "Team Headshots — Ryan James Agency — photo 3"
+          "alt": "Headshot in a patterned top"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "Team Headshots — Ryan James Agency — photo 4"
+          "alt": "Professional headshot on blue"
         },
         {
           "n": 9,
           "name": "photo-05",
-          "alt": "Team Headshots — Ryan James Agency — photo 5"
+          "alt": "Full-length portrait in a navy suit"
         },
         {
           "n": 11,
           "name": "photo-06",
-          "alt": "Team Headshots — Ryan James Agency — photo 6"
+          "alt": "Full-length portrait on blue"
         }
       ]
     },
@@ -114,22 +115,22 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Team Headshots — Ryan James Agency — photo 1"
+          "alt": "Close headshot with a warm smile"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "Team Headshots — Ryan James Agency — photo 2"
+          "alt": "Headshot in a navy blazer"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "Team Headshots — Ryan James Agency — photo 3"
+          "alt": "Smiling professional headshot"
         },
         {
           "n": 5,
           "name": "photo-04",
-          "alt": "Team Headshots — Ryan James Agency — photo 4"
+          "alt": "Portrait on a blue backdrop"
         }
       ]
     },
@@ -145,32 +146,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Team Headshots — Ryan James Agency — photo 1"
+          "alt": "Headshot of a team member"
         },
         {
           "n": 13,
           "name": "photo-02",
-          "alt": "Team Headshots — Ryan James Agency — photo 2"
+          "alt": "Executive headshot on blue"
         },
         {
           "n": 25,
           "name": "photo-03",
-          "alt": "Team Headshots — Ryan James Agency — photo 3"
+          "alt": "Smiling team member headshot"
         },
         {
           "n": 38,
           "name": "photo-04",
-          "alt": "Team Headshots — Ryan James Agency — photo 4"
+          "alt": "Headshot with dark curly hair"
         },
         {
           "n": 50,
           "name": "photo-05",
-          "alt": "Team Headshots — Ryan James Agency — photo 5"
+          "alt": "Team portrait in the office lobby"
         },
         {
           "n": 62,
           "name": "photo-06",
-          "alt": "Team Headshots — Ryan James Agency — photo 6"
+          "alt": "Client meeting in the office lounge"
         }
       ]
     }

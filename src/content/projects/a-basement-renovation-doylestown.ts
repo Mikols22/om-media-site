@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "a-basement-renovation-doylestown",
   title: "A Finished Lower Level — Doylestown",
   description:
-    "A finished basement in Doylestown — media room, bar and barn door — by Gemmi Construction.",
+    "Photography of a finished lower level in Doylestown, PA by Gemmi Construction — a wet bar, media wall, stone accent wall and custom wine storage.",
   type: "Commercial",
 
   shoots: [
@@ -43,19 +43,20 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for the builder, with reels of the crew alongside.",
+    "OM Media photographed this lower-level renovation for Gemmi Construction in May 2026.",
+    "Warm wood cabinetry, a built-in media wall, a natural stone accent wall and custom wine storage turn the basement into the best room in the house.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Finished Lower Level — Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "A Finished Lower Level — Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "A Finished Lower Level — Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "A Finished Lower Level — Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "A Finished Lower Level — Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "A Finished Lower Level — Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "A Finished Lower Level — Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "A Finished Lower Level — Doylestown — photo 8"),
-    image("main", "09-photo-09.jpg", "A Finished Lower Level — Doylestown — photo 9"),
-    image("main", "10-photo-10.jpg", "A Finished Lower Level — Doylestown — photo 10"),
+    image("main", "01-photo-01.jpg", "Wet bar with wood cabinetry and open shelves"),
+    image("main", "02-photo-02.jpg", "Glass-front cabinet with glassware"),
+    image("main", "03-photo-03.jpg", "Bar island with a wood column"),
+    image("main", "04-photo-04.jpg", "Built-in media wall in warm wood"),
+    image("main", "05-photo-05.jpg", "Natural stone accent wall with lighting"),
+    image("main", "06-photo-06.jpg", "Custom wine storage wall"),
+    image("main", "07-photo-07.jpg", "Wine cubbies and drawer detail"),
+    image("main", "08-photo-08.jpg", "Marble and hexagon tile detail"),
+    image("main", "09-photo-09.jpg", "Wood cabinet with brass pulls"),
+    image("main", "10-photo-10.jpg", "Wet bar and lower-level kitchenette"),
   ],
 };

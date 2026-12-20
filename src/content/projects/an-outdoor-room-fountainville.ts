@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "an-outdoor-room-fountainville",
   title: "An Outdoor Room — Fountainville",
   description:
-    "A covered outdoor living room with a stone fireplace and a pool beyond, built by Gemmi Construction.",
+    "Photography of a covered outdoor living room by Gemmi Construction in Fountainville, PA — stone fireplace, outdoor kitchen and a pool beyond.",
   type: "Commercial",
 
   shoots: [
@@ -43,19 +43,20 @@ export const project: Project = {
   ],
 
   intro: [
-    "A porch built like a room: fireplace, television, kitchen, and a pool past the columns.",
+    "OM Media photographed this backyard project for Gemmi Construction in June 2026.",
+    "The covered pavilion is built like a room — vaulted ceiling, stone fireplace, television, grill station — opening onto a free-form pool and landscaped lawn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "An Outdoor Room — Fountainville — photo 1"),
-    image("main", "02-photo-02.jpg", "An Outdoor Room — Fountainville — photo 2"),
-    image("main", "03-photo-03.jpg", "An Outdoor Room — Fountainville — photo 3"),
-    image("main", "04-photo-04.jpg", "An Outdoor Room — Fountainville — photo 4"),
-    image("main", "05-photo-05.jpg", "An Outdoor Room — Fountainville — photo 5"),
-    image("main", "06-photo-06.jpg", "An Outdoor Room — Fountainville — photo 6"),
-    image("main", "07-photo-07.jpg", "An Outdoor Room — Fountainville — photo 7"),
-    image("main", "08-photo-08.jpg", "An Outdoor Room — Fountainville — photo 8"),
-    image("main", "09-photo-09.jpg", "An Outdoor Room — Fountainville — photo 9"),
-    image("main", "10-photo-10.jpg", "An Outdoor Room — Fountainville — photo 10"),
+    image("main", "01-photo-01.jpg", "Covered outdoor living room under a vaulted ceiling"),
+    image("main", "02-photo-02.jpg", "Pavilion seating with views of the yard"),
+    image("main", "03-photo-03.jpg", "Free-form pool with natural stone edging"),
+    image("main", "04-photo-04.jpg", "Patio dining under umbrellas beside the house"),
+    image("main", "05-photo-05.jpg", "Stone outdoor kitchen column"),
+    image("main", "06-photo-06.jpg", "Landscaped pool garden with boulders"),
+    image("main", "07-photo-07.jpg", "Built-in grill and stainless outdoor kitchen"),
+    image("main", "08-photo-08.jpg", "Stone fireplace with a mounted television"),
+    image("main", "09-photo-09.jpg", "Fire lit in the outdoor fireplace"),
+    image("main", "10-photo-10.jpg", "Stepping-stone path through the garden"),
   ],
 };

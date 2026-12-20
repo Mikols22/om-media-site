@@ -16,9 +16,10 @@
     "Interior photography",
     "Detail photography"
   ],
-  "description": "A farmhouse outside Pottstown, styled and photographed for its designer.",
+  "description": "Interior photography of a styled farmhouse dining room and study near Pottstown, PA, designed by Nancy Gracia of Bare Root Design.",
   "intro": [
-    "A short delivered set from a half-day shoot — the details the designer wanted to be known for."
+    "OM Media photographed this farmhouse for Bare Root Design in October 2026, focusing on the dining room, built-in shelving and the finishing details the designer is known for.",
+    "A lantern chandelier, a long wood table and a bright floral centrepiece give the rooms a warm, collected feel."
   ],
   "shoots": [
     {
@@ -30,22 +31,22 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Beautifully Styled Farmhouse — Pottstown — photo 1"
+          "alt": "Built-in bookshelves styled with books and pottery"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A Beautifully Styled Farmhouse — Pottstown — photo 2"
+          "alt": "Farmhouse dining room under an iron lantern chandelier"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "A Beautifully Styled Farmhouse — Pottstown — photo 3"
+          "alt": "Long dining table set for a gathering"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "A Beautifully Styled Farmhouse — Pottstown — photo 4"
+          "alt": "Yellow flowers and candles styled on the table"
         }
       ]
     }

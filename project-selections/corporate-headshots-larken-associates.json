@@ -11,9 +11,10 @@
     "Headshots",
     "Group portraits"
   ],
-  "description": "Executive and team headshots for Larken Associates.",
+  "description": "Corporate headshots and environmental portraits for Larken Associates in White House Station, NJ.",
   "intro": [
-    "A day of consistent dark-background portraits for the whole team, lit once and kept identical across every sitting."
+    "OM Media photographed Larken Associates’ leadership and team in August 2026.",
+    "Consistent dark-toned studio headshots sit alongside relaxed environmental portraits made around the office."
   ],
   "shoots": [
     {
@@ -25,52 +26,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Corporate Headshots — Larken Associates — photo 1"
+          "alt": "Executive headshot with a statement necklace"
         },
         {
           "n": 21,
           "name": "photo-02",
-          "alt": "Corporate Headshots — Larken Associates — photo 2"
+          "alt": "Executive headshot in a navy suit"
         },
         {
           "n": 41,
           "name": "photo-03",
-          "alt": "Corporate Headshots — Larken Associates — photo 3"
+          "alt": "Environmental portrait of a team member by bookshelves"
         },
         {
           "n": 61,
           "name": "photo-04",
-          "alt": "Corporate Headshots — Larken Associates — photo 4"
+          "alt": "Team member headshot in a navy top"
         },
         {
           "n": 81,
           "name": "photo-05",
-          "alt": "Corporate Headshots — Larken Associates — photo 5"
+          "alt": "Executive seated portrait in the office"
         },
         {
           "n": 102,
           "name": "photo-06",
-          "alt": "Corporate Headshots — Larken Associates — photo 6"
+          "alt": "Leader standing portrait in a modern lounge"
         },
         {
           "n": 122,
           "name": "photo-07",
-          "alt": "Corporate Headshots — Larken Associates — photo 7"
+          "alt": "Smiling team member headshot"
         },
         {
           "n": 142,
           "name": "photo-08",
-          "alt": "Corporate Headshots — Larken Associates — photo 8"
+          "alt": "Team member headshot with blonde hair"
         },
         {
           "n": 162,
           "name": "photo-09",
-          "alt": "Corporate Headshots — Larken Associates — photo 9"
+          "alt": "Executive headshot in a black blazer"
         },
         {
           "n": 182,
           "name": "photo-10",
-          "alt": "Corporate Headshots — Larken Associates — photo 10"
+          "alt": "Smiling executive headshot in a suit"
         }
       ]
     }

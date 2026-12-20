@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2710 River Rd in New Hope — listing photography for Caryn Black, February 2026.",
+  "description": "Real estate photography of 2710 River Rd, a glass-walled modern home on the Delaware River in New Hope, PA, listed by Caryn Black — twilight, aerial and snow-covered river views.",
   "intro": [
-    "Photographed for Caryn Black's listing in February 2026: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this riverfront modern home twice in 2026: in February snow and again in May with twilight and drone coverage.",
+    "Walls of glass, a cantilevered living wing and the Delaware River just beyond make this one of the most striking homes on River Road."
   ],
   "shoots": [
     {
@@ -29,52 +30,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2710 River Rd, New Hope — photo 1"
+          "alt": "Modern riverfront home glowing at twilight"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "2710 River Rd, New Hope — photo 2"
+          "alt": "Sunset over the Delaware River behind the trees"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "2710 River Rd, New Hope — photo 3"
+          "alt": "Glass hallway with reclaimed wood and river views"
         },
         {
           "n": 30,
           "name": "photo-04",
-          "alt": "2710 River Rd, New Hope — photo 4"
+          "alt": "Walnut kitchen with a black stone backsplash"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "2710 River Rd, New Hope — photo 5"
+          "alt": "Bath with a walnut vanity and glass"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "2710 River Rd, New Hope — photo 6"
+          "alt": "Glass-walled stair overlooking the river"
         },
         {
           "n": 60,
           "name": "photo-07",
-          "alt": "2710 River Rd, New Hope — photo 7"
+          "alt": "Cantilevered modern home above a circular drive"
         },
         {
           "n": 69,
           "name": "photo-08",
-          "alt": "2710 River Rd, New Hope — photo 8"
+          "alt": "Pool and garden behind the home"
         },
         {
           "n": 79,
           "name": "photo-09",
-          "alt": "2710 River Rd, New Hope — photo 9"
+          "alt": "Modern home lit at dusk among the trees"
         },
         {
           "n": 89,
           "name": "photo-10",
-          "alt": "2710 River Rd, New Hope — photo 10"
+          "alt": "Living room with a cognac leather sofa and media wall"
         }
       ]
     },
@@ -90,42 +91,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "2710 River Rd, New Hope — photo 1"
+          "alt": "Home across the snowy river at dusk"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "2710 River Rd, New Hope — photo 2"
+          "alt": "Lit windows reflected in the winter river"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "2710 River Rd, New Hope — photo 3"
+          "alt": "Aerial view of the frozen Delaware River"
         },
         {
           "n": 6,
           "name": "photo-04",
-          "alt": "2710 River Rd, New Hope — photo 4"
+          "alt": "Home glowing among bare winter trees"
         },
         {
           "n": 7,
           "name": "photo-05",
-          "alt": "2710 River Rd, New Hope — photo 5"
+          "alt": "Snowy riverbank at sunset"
         },
         {
           "n": 9,
           "name": "photo-06",
-          "alt": "2710 River Rd, New Hope — photo 6"
+          "alt": "Riverfront home lit above the snow"
         },
         {
           "n": 10,
           "name": "photo-07",
-          "alt": "2710 River Rd, New Hope — photo 7"
+          "alt": "Glass living wing glowing in the snow"
         },
         {
           "n": 12,
           "name": "photo-08",
-          "alt": "2710 River Rd, New Hope — photo 8"
+          "alt": "Modern home at twilight in winter"
         }
       ]
     }

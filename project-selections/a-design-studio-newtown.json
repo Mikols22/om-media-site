@@ -16,9 +16,10 @@
     "Interior photography",
     "Social media reels"
   ],
-  "description": "A Newtown kitchen built around a big stone hearth — oak, brass and painted cabinetry.",
+  "description": "Interior design photography of a Newtown, PA kitchen by Bare Root Design, built around a large stone hearth with oak and painted cabinetry.",
   "intro": [
-    "A small set from a half-day: the stone hearth, oak cabinetry and brass hardware."
+    "OM Media photographed this kitchen for Bare Root Design in May 2026.",
+    "A massive stone hearth anchors the room, with warm oak cabinetry, a marble island and brass hardware making it inviting and lived-in."
   ],
   "shoots": [
     {
@@ -30,42 +31,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Stone Hearth Kitchen — Newtown — photo 1"
+          "alt": "Sitting area with a leather sofa beside the kitchen"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A Stone Hearth Kitchen — Newtown — photo 2"
+          "alt": "Kitchen island facing a large stone hearth"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "A Stone Hearth Kitchen — Newtown — photo 3"
+          "alt": "Oak cabinetry and island seating"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "A Stone Hearth Kitchen — Newtown — photo 4"
+          "alt": "Oak tall cabinets beside white lower cabinets"
         },
         {
           "n": 5,
           "name": "photo-05",
-          "alt": "A Stone Hearth Kitchen — Newtown — photo 5"
+          "alt": "Kitchen island with wood stools and a stone wall"
         },
         {
           "n": 6,
           "name": "photo-06",
-          "alt": "A Stone Hearth Kitchen — Newtown — photo 6"
+          "alt": "White cabinetry with a wine fridge and window"
         },
         {
           "n": 7,
           "name": "photo-07",
-          "alt": "A Stone Hearth Kitchen — Newtown — photo 7"
+          "alt": "Long view through the kitchen"
         },
         {
           "n": 8,
           "name": "photo-08",
-          "alt": "A Stone Hearth Kitchen — Newtown — photo 8"
+          "alt": "Island seating and runner rug"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "325-olive-ave-horsham",
   title: "325 Olive Ave, Horsham",
   description:
-    "325 Olive Ave in Horsham — listing photography for Kurt Marhefka, March 2026.",
+    "Real estate photography of 325 Olive Ave, a family home on a wooded lot in Horsham, PA, listed by Kurt Marhefka.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Kurt Marhefka's listing in March 2026: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Horsham home in March 2026.",
+    "The set walks through the eat-in kitchen, family room, bedrooms and baths, and shows the deep wooded backyard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "325 Olive Ave, Horsham — photo 1"),
-    image("main", "02-photo-02.jpg", "325 Olive Ave, Horsham — photo 2"),
-    image("main", "03-photo-03.jpg", "325 Olive Ave, Horsham — photo 3"),
-    image("main", "04-photo-04.jpg", "325 Olive Ave, Horsham — photo 4"),
-    image("main", "05-photo-05.jpg", "325 Olive Ave, Horsham — photo 5"),
-    image("main", "06-photo-06.jpg", "325 Olive Ave, Horsham — photo 6"),
-    image("main", "07-photo-07.jpg", "325 Olive Ave, Horsham — photo 7"),
-    image("main", "08-photo-08.jpg", "325 Olive Ave, Horsham — photo 8"),
+    image("main", "01-photo-01.jpg", "Front of 325 Olive Ave with a long driveway"),
+    image("main", "02-photo-02.jpg", "Home set among mature trees"),
+    image("main", "03-photo-03.jpg", "Eat-in kitchen with wood cabinets"),
+    image("main", "04-photo-04.jpg", "Family room with sectional seating"),
+    image("main", "05-photo-05.jpg", "Bath with a double vanity"),
+    image("main", "06-photo-06.jpg", "Bedroom with a dark bed frame"),
+    image("main", "07-photo-07.jpg", "Bath vanity and shower"),
+    image("main", "08-photo-08.jpg", "Wooded backyard"),
   ],
 };

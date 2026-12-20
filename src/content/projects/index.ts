@@ -1168,11 +1168,9 @@ import { project as aBasementRenovationDoylestown } from "@/content/projects/a-b
 import { project as aBeachHouseLongport } from "@/content/projects/a-beach-house-longport";
 import { project as aCanalSideHouseNewHope } from "@/content/projects/a-canal-side-house-new-hope";
 import { project as aCustomKitchenAmbler } from "@/content/projects/a-custom-kitchen-ambler";
-import { project as aCustomStaircaseDoylestown } from "@/content/projects/a-custom-staircase-doylestown";
 import { project as aDarkKitchenPipersville } from "@/content/projects/a-dark-kitchen-pipersville";
 import { project as aDesignStudioNewtown } from "@/content/projects/a-design-studio-newtown";
 import { project as aFallDayOnTheFarmYardley } from "@/content/projects/a-fall-day-on-the-farm-yardley";
-import { project as aFarmhouseLivingRoomNewHope } from "@/content/projects/a-farmhouse-living-room-new-hope";
 import { project as aFarmhousePottstown } from "@/content/projects/a-farmhouse-pottstown";
 import { project as aFramePipersville } from "@/content/projects/a-frame-pipersville";
 import { project as aGlassHouseOnTheBayAvalon } from "@/content/projects/a-glass-house-on-the-bay-avalon";
@@ -2998,11 +2996,9 @@ export const projects: Project[] = [
   aBeachHouseLongport,
   aCanalSideHouseNewHope,
   aCustomKitchenAmbler,
-  aCustomStaircaseDoylestown,
   aDarkKitchenPipersville,
   aDesignStudioNewtown,
   aFallDayOnTheFarmYardley,
-  aFarmhouseLivingRoomNewHope,
   aFarmhousePottstown,
   aFramePipersville,
   aGlassHouseOnTheBayAvalon,

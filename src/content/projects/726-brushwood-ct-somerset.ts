@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "726-brushwood-ct-somerset",
   title: "726 Brushwood Ct, Somerset",
   description:
-    "A bright townhouse in Somerset — open stairs, a white kitchen and light from both ends.",
+    "Real estate photography of 726 Brushwood Ct in Somerset, NJ — a bright, move-in-ready townhome listed by Tara DiBianca of Coldwell Banker Hearthside.",
   type: "Real Estate",
 
   shoots: [
@@ -44,19 +44,20 @@ export const project: Project = {
   ],
 
   intro: [
-    "A straightforward listing done properly: level verticals, true whites and every room in the order a buyer walks it.",
+    "OM Media photographed this Somerset townhome in December 2026, room by room in the order a buyer walks it.",
+    "Wide, level frames show off the open stair, the kitchen with wood cabinetry, a cheerful red accent room and the community clubhouse.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "726 Brushwood Ct, Somerset — photo 1"),
-    image("main", "02-photo-02.jpg", "726 Brushwood Ct, Somerset — photo 2"),
-    image("main", "03-photo-03.jpg", "726 Brushwood Ct, Somerset — photo 3"),
-    image("main", "04-photo-04.jpg", "726 Brushwood Ct, Somerset — photo 4"),
-    image("main", "05-photo-05.jpg", "726 Brushwood Ct, Somerset — photo 5"),
-    image("main", "06-photo-06.jpg", "726 Brushwood Ct, Somerset — photo 6"),
-    image("main", "07-photo-07.jpg", "726 Brushwood Ct, Somerset — photo 7"),
-    image("main", "08-photo-08.jpg", "726 Brushwood Ct, Somerset — photo 8"),
-    image("main", "09-photo-09.jpg", "726 Brushwood Ct, Somerset — photo 9"),
-    image("main", "10-photo-10.jpg", "726 Brushwood Ct, Somerset — photo 10"),
+    image("main", "01-photo-01.jpg", "Front of 726 Brushwood Ct with a two-car garage"),
+    image("main", "02-photo-02.jpg", "Open living area with hardwood floors and a staircase"),
+    image("main", "03-photo-03.jpg", "Kitchen with warm wood cabinetry and a window over the sink"),
+    image("main", "04-photo-04.jpg", "Light-filled room with sliding doors to the deck"),
+    image("main", "05-photo-05.jpg", "Accent room painted bright red with white built-ins"),
+    image("main", "06-photo-06.jpg", "Spacious bedroom with a ceiling fan and window"),
+    image("main", "07-photo-07.jpg", "Loft overlooking the main level"),
+    image("main", "08-photo-08.jpg", "Hallway leading to the bath"),
+    image("main", "09-photo-09.jpg", "Rear of the home with a deck and green lawn"),
+    image("main", "10-photo-10.jpg", "Community clubhouse with a covered entrance"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "a-kitchen-remodel-doylestown-gemmi",
   title: "A Colonial, Beautifully Refreshed — Doylestown",
   description:
-    "A Doylestown colonial with a new portico, front door and landscaping, photographed for Gemmi Construction.",
+    "Exterior photography of a refreshed colonial in Doylestown, PA by Gemmi Construction — a new portico, front entry and landscaping.",
   type: "Commercial",
 
   shoots: [
@@ -43,12 +43,13 @@ export const project: Project = {
   ],
 
   intro: [
-    "The exterior after the work: a new entry portico, a painted front door and the planting around it.",
+    "OM Media photographed this Doylestown colonial for Gemmi Construction in September 2026.",
+    "A new columned portico, crisp white trim against sage siding and fresh plantings give the house real curb appeal.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Colonial, Beautifully Refreshed — Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "A Colonial, Beautifully Refreshed — Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "A Colonial, Beautifully Refreshed — Doylestown — photo 3"),
+    image("main", "01-photo-01.jpg", "Sage green colonial with a new white portico"),
+    image("main", "02-photo-02.jpg", "New front door and entry framed in white trim"),
+    image("main", "03-photo-03.jpg", "Side view of the colonial among mature plantings"),
   ],
 };

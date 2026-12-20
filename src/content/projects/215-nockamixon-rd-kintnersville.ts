@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "215-nockamixon-rd-kintnersville",
   title: "215 Nockamixon Rd, Kintnersville",
   description:
-    "215 Nockamixon Rd in Kintnersville — listing photography for Revi Haviv, April 2026.",
+    "Real estate photography of 215 Nockamixon Rd, a Bucks County farm property in Kintnersville, PA with rolling fields and a classic bank barn, listed by Revi Haviv.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Revi Haviv's listing in April 2026: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Kintnersville property in April 2026.",
+    "Drone views show the farmhouse surrounded by open fields, while the set also covers the long porch, the stone bank barn and the warm wood-panelled interiors.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "215 Nockamixon Rd, Kintnersville — photo 1"),
-    image("main", "02-photo-02.jpg", "215 Nockamixon Rd, Kintnersville — photo 2"),
-    image("main", "03-photo-03.jpg", "215 Nockamixon Rd, Kintnersville — photo 3"),
-    image("main", "04-photo-04.jpg", "215 Nockamixon Rd, Kintnersville — photo 4"),
-    image("main", "05-photo-05.jpg", "215 Nockamixon Rd, Kintnersville — photo 5"),
-    image("main", "06-photo-06.jpg", "215 Nockamixon Rd, Kintnersville — photo 6"),
-    image("main", "07-photo-07.jpg", "215 Nockamixon Rd, Kintnersville — photo 7"),
-    image("main", "08-photo-08.jpg", "215 Nockamixon Rd, Kintnersville — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the farmhouse and rolling fields"),
+    image("main", "02-photo-02.jpg", "Drone view over the farm fields and lane"),
+    image("main", "03-photo-03.jpg", "Stone and white bank barn"),
+    image("main", "04-photo-04.jpg", "Long covered porch overlooking the lawn"),
+    image("main", "05-photo-05.jpg", "Garages and outbuildings under a blue sky"),
+    image("main", "06-photo-06.jpg", "Wood-panelled dining room with a chandelier"),
+    image("main", "07-photo-07.jpg", "Bedroom with a quilt and blue trim"),
+    image("main", "08-photo-08.jpg", "Inside the timber-framed barn"),
   ],
 };

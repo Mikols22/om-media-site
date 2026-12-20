@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "greenwich-commons-stewartsville",
   title: "Greenwich Commons — Stewartsville",
   description:
-    "Greenwich Commons office buildings from the air.",
+    "Architectural and drone photography of Greenwich Commons, an office campus in Stewartsville, NJ, for Larken Associates.",
   type: "Commercial",
 
   shoots: [
@@ -36,19 +36,20 @@ export const project: Project = {
 
 
   intro: [
-    "Aerial and ground coverage of an office campus for its leasing team.",
+    "OM Media photographed Greenwich Commons in May 2026 for its leasing team.",
+    "Aerials show the brick office buildings set in open countryside, and interiors cover the glass entry, directory lobby and move-in-ready suites.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Greenwich Commons — Stewartsville — photo 1"),
-    image("main", "02-photo-02.jpg", "Greenwich Commons — Stewartsville — photo 2"),
-    image("main", "03-photo-03.jpg", "Greenwich Commons — Stewartsville — photo 3"),
-    image("main", "04-photo-04.jpg", "Greenwich Commons — Stewartsville — photo 4"),
-    image("main", "05-photo-05.jpg", "Greenwich Commons — Stewartsville — photo 5"),
-    image("main", "06-photo-06.jpg", "Greenwich Commons — Stewartsville — photo 6"),
-    image("main", "07-photo-07.jpg", "Greenwich Commons — Stewartsville — photo 7"),
-    image("main", "08-photo-08.jpg", "Greenwich Commons — Stewartsville — photo 8"),
-    image("main", "09-photo-09.jpg", "Greenwich Commons — Stewartsville — photo 9"),
-    image("main", "10-photo-10.jpg", "Greenwich Commons — Stewartsville — photo 10"),
+    image("main", "01-photo-01.jpg", "Greenwich Commons office buildings and parking from above"),
+    image("main", "02-photo-02.jpg", "Brick office building with landscaped parking"),
+    image("main", "03-photo-03.jpg", "Front of the two-storey office building"),
+    image("main", "04-photo-04.jpg", "Wide aerial of the campus and surrounding farmland"),
+    image("main", "05-photo-05.jpg", "Office entrance with a shaded picnic area"),
+    image("main", "06-photo-06.jpg", "Glass entry vestibule with black frames"),
+    image("main", "07-photo-07.jpg", "Lobby corridor with tenant directory"),
+    image("main", "08-photo-08.jpg", "Modern restroom with stone counters"),
+    image("main", "09-photo-09.jpg", "Bright suite with a black-framed window"),
+    image("main", "10-photo-10.jpg", "Mailbox kiosk outside the office building"),
   ],
 };

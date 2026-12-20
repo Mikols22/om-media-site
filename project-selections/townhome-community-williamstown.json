@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A new townhome community under construction in Williamstown for Ryan Homes, shot in the snow from the ground and the air.",
+  "description": "Drone and construction photography of a new Ryan Homes townhome community in Williamstown, NJ, captured in winter.",
   "intro": [
-    "Progress photography for the builder: the finished blocks, the next phase going up and the site from above."
+    "OM Media photographed this Ryan Homes community from the air in the snow.",
+    "The set shows rows of new townhomes taking shape, the site plan and the entrance sign."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Townhome Community — Williamstown — photo 1"
+          "alt": "New townhomes in the snow"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A Townhome Community — Williamstown — photo 2"
+          "alt": "Aerial view of the community under construction"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "A Townhome Community — Williamstown — photo 3"
+          "alt": "Townhome rows from above"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "A Townhome Community — Williamstown — photo 4"
+          "alt": "White townhomes and snowy lots"
         },
         {
           "n": 9,
           "name": "photo-05",
-          "alt": "A Townhome Community — Williamstown — photo 5"
+          "alt": "Site work in the snow from above"
         },
         {
           "n": 11,
           "name": "photo-06",
-          "alt": "A Townhome Community — Williamstown — photo 6"
+          "alt": "Community entrance sign"
         },
         {
           "n": 13,
           "name": "photo-07",
-          "alt": "A Townhome Community — Williamstown — photo 7"
+          "alt": "Aerial view of the development"
         },
         {
           "n": 15,
           "name": "photo-08",
-          "alt": "A Townhome Community — Williamstown — photo 8"
+          "alt": "Finished townhome row"
         }
       ]
     }

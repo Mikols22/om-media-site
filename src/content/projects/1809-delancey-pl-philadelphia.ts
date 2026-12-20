@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1809-delancey-pl-philadelphia",
   title: "1809 Delancey Pl, Philadelphia",
   description:
-    "A Rittenhouse townhouse on Delancey Place — brick front, arched doorways and a formal dining room under a chandelier.",
+    "Real estate photography of 1809 Delancey Pl, a classic Rittenhouse Square townhouse in Philadelphia, listed by Tom Dilsheimer of Compass.",
   type: "Real Estate",
 
   shoots: [
@@ -44,20 +44,20 @@ export const project: Project = {
   ],
 
   intro: [
-    "Delancey Place is one of the quietest, best-kept streets in Center City, and this house fits it: brick, black shutters, a deep front door.",
-    "Inside, the rooms are tall and formal, and the set follows them front to back.",
+    "OM Media photographed this Delancey Place townhouse in December 2026: a bright living room around a carved wood mantel, a chandelier-lit dining room and a lacquered gold-and-black powder room.",
+    "The set covers the rooms buyers ask about first — fireplaces, closets, laundry and the brick facade on one of Center City’s most admired streets.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1809 Delancey Pl, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1809 Delancey Pl, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1809 Delancey Pl, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1809 Delancey Pl, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1809 Delancey Pl, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1809 Delancey Pl, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1809 Delancey Pl, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1809 Delancey Pl, Philadelphia — photo 8"),
-    image("main", "09-photo-09.jpg", "1809 Delancey Pl, Philadelphia — photo 9"),
-    image("main", "10-photo-10.jpg", "1809 Delancey Pl, Philadelphia — photo 10"),
+    image("main", "01-photo-01.jpg", "Living room with a carved wood fireplace mantel and round mirror"),
+    image("main", "02-photo-02.jpg", "Dining room under a crystal chandelier with arched doorways"),
+    image("main", "03-photo-03.jpg", "Lacquered black-and-gold powder room with mirrored walls"),
+    image("main", "04-photo-04.jpg", "Sunlit bedroom with a fireplace and tall windows"),
+    image("main", "05-photo-05.jpg", "Laundry room with stacked white washer and dryer"),
+    image("main", "06-photo-06.jpg", "Walk-in closet lined with white built-in shelving"),
+    image("main", "07-photo-07.jpg", "Antique fireplace with a green marble surround"),
+    image("main", "08-photo-08.jpg", "Bedroom window seat beside a small chandelier"),
+    image("main", "09-photo-09.jpg", "Marble fireplace detail with black iron fittings"),
+    image("main", "10-photo-10.jpg", "Brick facade of 1809 Delancey Pl with a black front door"),
   ],
 };

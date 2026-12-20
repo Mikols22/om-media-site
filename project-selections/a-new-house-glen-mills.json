@@ -16,9 +16,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A new house in Glen Mills, shared between the builder and the designer — coffered ceilings and a bay-window breakfast room.",
+  "description": "Interior and architectural photography of a light-filled new home in Glen Mills, PA by Janiczek Homes, with design by Koczak Design.",
   "intro": [
-    "One shoot split between the builder and the interior designer, so the set covers both the architecture and the finished rooms."
+    "OM Media photographed this new home in August 2026 for the builder and interior designer together.",
+    "A bay-window breakfast room, coffered ceilings, a spa-like primary bath and a covered outdoor living room with a stone fireplace show off every part of the build."
   ],
   "shoots": [
     {
@@ -30,52 +31,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Light-Filled New Home — Glen Mills — photo 1"
+          "alt": "Breakfast room in a bay of windows with a chandelier"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A Light-Filled New Home — Glen Mills — photo 2"
+          "alt": "Primary bath with a soaking tub under windows"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "A Light-Filled New Home — Glen Mills — photo 3"
+          "alt": "Open kitchen and family room with coffered ceilings"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "A Light-Filled New Home — Glen Mills — photo 4"
+          "alt": "Kitchen with a long island and pendant lights"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "A Light-Filled New Home — Glen Mills — photo 5"
+          "alt": "White staircase with a dark handrail"
         },
         {
           "n": 28,
           "name": "photo-06",
-          "alt": "A Light-Filled New Home — Glen Mills — photo 6"
+          "alt": "Transom window and trim detail"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "A Light-Filled New Home — Glen Mills — photo 7"
+          "alt": "Styled branches in a vase on marble"
         },
         {
           "n": 39,
           "name": "photo-08",
-          "alt": "A Light-Filled New Home — Glen Mills — photo 8"
+          "alt": "Kitchen sink with a view of the garden and pool"
         },
         {
           "n": 45,
           "name": "photo-09",
-          "alt": "A Light-Filled New Home — Glen Mills — photo 9"
+          "alt": "Covered outdoor living room with a stone fireplace"
         },
         {
           "n": 50,
           "name": "photo-10",
-          "alt": "A Light-Filled New Home — Glen Mills — photo 10"
+          "alt": "New home on a green lawn with mature trees"
         }
       ]
     }

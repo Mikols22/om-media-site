@@ -1,6 +1,6 @@
 {
   "slug": "farmhouse-interior-new-hope-black-eyed-susan",
-  "title": "A Farmhouse Interior — New Hope",
+  "title": "A Vaulted Farmhouse Great Room — New Hope",
   "type": "Commercial",
   "locality": "New Hope, PA",
   "client": {
@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "An open farmhouse interior in New Hope styled by Black Eyed Susan Style — a long island, a dining room under a chandelier and a vaulted living room.",
+  "description": "Interior design photography of a farmhouse great room and kitchen outside New Hope, PA, styled by Susan Taylor — vaulted timber trusses, a stone fireplace and navy velvet chairs.",
   "intro": [
-    "Warm wood floors, timber trusses and a calm palette, styled down to the table settings."
+    "OM Media photographed this farmhouse in February 2026 for Susan Taylor’s Black Eyed Susan Style.",
+    "A long white kitchen island, a formal dining room and a vaulted great room under timber trusses make it warm, polished and made for gathering."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Farmhouse Interior — New Hope — photo 1"
+          "alt": "Long kitchen island with black counter stools"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A Farmhouse Interior — New Hope — photo 2"
+          "alt": "Kitchen island with pendant lights"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "A Farmhouse Interior — New Hope — photo 3"
+          "alt": "White kitchen with beadboard island"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "A Farmhouse Interior — New Hope — photo 4"
+          "alt": "Dining room with white chairs and a chandelier"
         },
         {
           "n": 6,
           "name": "photo-05",
-          "alt": "A Farmhouse Interior — New Hope — photo 5"
+          "alt": "Vaulted great room with timber trusses and navy chairs"
         },
         {
           "n": 7,
           "name": "photo-06",
-          "alt": "A Farmhouse Interior — New Hope — photo 6"
+          "alt": "Great room with a stone fireplace"
         },
         {
           "n": 8,
           "name": "photo-07",
-          "alt": "A Farmhouse Interior — New Hope — photo 7"
+          "alt": "Bright hallway with built-in storage"
         },
         {
           "n": 9,
           "name": "photo-08",
-          "alt": "A Farmhouse Interior — New Hope — photo 8"
+          "alt": "Primary bedroom with a tufted bed"
         }
       ]
     }

@@ -11,9 +11,10 @@
     "Drone photography",
     "Architectural photography"
   ],
-  "description": "Greenwich Commons office buildings from the air.",
+  "description": "Architectural and drone photography of Greenwich Commons, an office campus in Stewartsville, NJ, for Larken Associates.",
   "intro": [
-    "Aerial and ground coverage of an office campus for its leasing team."
+    "OM Media photographed Greenwich Commons in May 2026 for its leasing team.",
+    "Aerials show the brick office buildings set in open countryside, and interiors cover the glass entry, directory lobby and move-in-ready suites."
   ],
   "shoots": [
     {
@@ -25,52 +26,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Greenwich Commons — Stewartsville — photo 1"
+          "alt": "Greenwich Commons office buildings and parking from above"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "Greenwich Commons — Stewartsville — photo 2"
+          "alt": "Brick office building with landscaped parking"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "Greenwich Commons — Stewartsville — photo 3"
+          "alt": "Front of the two-storey office building"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "Greenwich Commons — Stewartsville — photo 4"
+          "alt": "Wide aerial of the campus and surrounding farmland"
         },
         {
           "n": 25,
           "name": "photo-05",
-          "alt": "Greenwich Commons — Stewartsville — photo 5"
+          "alt": "Office entrance with a shaded picnic area"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "Greenwich Commons — Stewartsville — photo 6"
+          "alt": "Glass entry vestibule with black frames"
         },
         {
           "n": 36,
           "name": "photo-07",
-          "alt": "Greenwich Commons — Stewartsville — photo 7"
+          "alt": "Lobby corridor with tenant directory"
         },
         {
           "n": 42,
           "name": "photo-08",
-          "alt": "Greenwich Commons — Stewartsville — photo 8"
+          "alt": "Modern restroom with stone counters"
         },
         {
           "n": 48,
           "name": "photo-09",
-          "alt": "Greenwich Commons — Stewartsville — photo 9"
+          "alt": "Bright suite with a black-framed window"
         },
         {
           "n": 54,
           "name": "photo-10",
-          "alt": "Greenwich Commons — Stewartsville — photo 10"
+          "alt": "Mailbox kiosk outside the office building"
         }
       ]
     }

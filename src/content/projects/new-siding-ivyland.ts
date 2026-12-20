@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "new-siding-ivyland",
   title: "A Fresh New Exterior — Ivyland",
   description:
-    "A Victorian house in Ivyland in new siding, from the ground and the air.",
+    "Exterior and drone photography of a Victorian home in Ivyland, PA with new siding by North Point Exteriors.",
   type: "Commercial",
 
   shoots: [
@@ -42,19 +42,20 @@ export const project: Project = {
   ],
 
   intro: [
-    "Exterior coverage for North Point Exteriors of a full siding job.",
+    "OM Media photographed this exterior project for North Point Exteriors in April 2026.",
+    "New grey-blue siding, crisp white trim and a wraparound porch make the house the standout on its street, shown from the ground and the air.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Fresh New Exterior — Ivyland — photo 1"),
-    image("main", "02-photo-02.jpg", "A Fresh New Exterior — Ivyland — photo 2"),
-    image("main", "03-photo-03.jpg", "A Fresh New Exterior — Ivyland — photo 3"),
-    image("main", "04-photo-04.jpg", "A Fresh New Exterior — Ivyland — photo 4"),
-    image("main", "05-photo-05.jpg", "A Fresh New Exterior — Ivyland — photo 5"),
-    image("main", "06-photo-06.jpg", "A Fresh New Exterior — Ivyland — photo 6"),
-    image("main", "07-photo-07.jpg", "A Fresh New Exterior — Ivyland — photo 7"),
-    image("main", "08-photo-08.jpg", "A Fresh New Exterior — Ivyland — photo 8"),
-    image("main", "09-photo-09.jpg", "A Fresh New Exterior — Ivyland — photo 9"),
-    image("main", "10-photo-10.jpg", "A Fresh New Exterior — Ivyland — photo 10"),
+    image("main", "01-photo-01.jpg", "Victorian home with new grey siding and a wraparound porch"),
+    image("main", "02-photo-02.jpg", "Corner view of the home and its street"),
+    image("main", "03-photo-03.jpg", "Tall gables with fresh siding and trim"),
+    image("main", "04-photo-04.jpg", "Aerial view of the home and backyard"),
+    image("main", "05-photo-05.jpg", "Drone view of the roof and new siding"),
+    image("main", "06-photo-06.jpg", "Front of the home with mature trees"),
+    image("main", "07-photo-07.jpg", "Wraparound porch with white railings"),
+    image("main", "08-photo-08.jpg", "View from the porch to the neighbourhood"),
+    image("main", "09-photo-09.jpg", "Shingle siding detail around the windows"),
+    image("main", "10-photo-10.jpg", "Rear of the home with a patio"),
   ],
 };

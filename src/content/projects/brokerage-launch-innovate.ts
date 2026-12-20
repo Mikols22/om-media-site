@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "brokerage-launch-innovate",
   title: "Brokerage Launch — Innovate Real Estate",
   description:
-    "Launch campaign photography for a new real estate brokerage — the team at work in its new office.",
+    "Brand and launch photography for Innovate Real Estate in Bucks County, PA — the agent team at work and individual portraits in the new office.",
   type: "Commercial",
 
   shoots: [
@@ -36,19 +36,20 @@ export const project: Project = {
 
 
   intro: [
-    "Brand photography for a launch: candid meetings, the team and the new space.",
+    "OM Media photographed the launch campaign for Innovate Real Estate, a new brokerage, in July 2026.",
+    "The set pairs candid team meetings around the conference table with polished agent portraits against the brand’s black-and-green wall.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Brokerage Launch — Innovate Real Estate — photo 1"),
-    image("main", "02-photo-02.jpg", "Brokerage Launch — Innovate Real Estate — photo 2"),
-    image("main", "03-photo-03.jpg", "Brokerage Launch — Innovate Real Estate — photo 3"),
-    image("main", "04-photo-04.jpg", "Brokerage Launch — Innovate Real Estate — photo 4"),
-    image("main", "05-photo-05.jpg", "Brokerage Launch — Innovate Real Estate — photo 5"),
-    image("main", "06-photo-06.jpg", "Brokerage Launch — Innovate Real Estate — photo 6"),
-    image("main", "07-photo-07.jpg", "Brokerage Launch — Innovate Real Estate — photo 7"),
-    image("main", "08-photo-08.jpg", "Brokerage Launch — Innovate Real Estate — photo 8"),
-    image("main", "09-photo-09.jpg", "Brokerage Launch — Innovate Real Estate — photo 9"),
-    image("main", "10-photo-10.jpg", "Brokerage Launch — Innovate Real Estate — photo 10"),
+    image("main", "01-photo-01.jpg", "Innovate Real Estate team meeting in the conference room"),
+    image("main", "02-photo-02.jpg", "Agents reviewing documents beside the Innovate logo wall"),
+    image("main", "03-photo-03.jpg", "Team discussion around a wood conference table"),
+    image("main", "04-photo-04.jpg", "Agents collaborating at a meeting"),
+    image("main", "05-photo-05.jpg", "Two agents smiling during a client consultation"),
+    image("main", "06-photo-06.jpg", "Agent portrait in front of the Innovate brand wall"),
+    image("main", "07-photo-07.jpg", "Agent portrait in a blue blazer"),
+    image("main", "08-photo-08.jpg", "Agent headshot against a black wall"),
+    image("main", "09-photo-09.jpg", "Agent portrait in a colourful scarf"),
+    image("main", "10-photo-10.jpg", "Full Innovate Real Estate team around the conference table"),
   ],
 };

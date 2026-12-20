@@ -10,9 +10,10 @@
   "services": [
     "Event photography"
   ],
-  "description": "Two summers of Larken Associates’ company picnic — a live band under the tent and a field full of families.",
+  "description": "Event photography of Larken Associates’ annual company picnic in Glen Gardner, NJ — live music under the tent, lawn games, food trucks and families.",
   "intro": [
-    "Event coverage two years running, including the company’s sixtieth-anniversary picnic."
+    "OM Media covered Larken Associates’ summer picnic in 2025 and 2026, including the company’s 60th-anniversary celebration.",
+    "The sets capture the whole day: the live band, team photos, lawn games, mocktail bar and food trucks."
   ],
   "shoots": [
     {
@@ -24,52 +25,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Company Picnic — Larken Associates — photo 1"
+          "alt": "Team members posing in matching shirts on the lawn"
         },
         {
           "n": 18,
           "name": "photo-02",
-          "alt": "Company Picnic — Larken Associates — photo 2"
+          "alt": "Friends smiling at the company picnic"
         },
         {
           "n": 35,
           "name": "photo-03",
-          "alt": "Company Picnic — Larken Associates — photo 3"
+          "alt": "Live band performing under the tent"
         },
         {
           "n": 51,
           "name": "photo-04",
-          "alt": "Company Picnic — Larken Associates — photo 4"
+          "alt": "Guests lining up at the food tables"
         },
         {
           "n": 68,
           "name": "photo-05",
-          "alt": "Company Picnic — Larken Associates — photo 5"
+          "alt": "Branded gift bags lined up for guests"
         },
         {
           "n": 85,
           "name": "photo-06",
-          "alt": "Company Picnic — Larken Associates — photo 6"
+          "alt": "Families dining under the white tent"
         },
         {
           "n": 102,
           "name": "photo-07",
-          "alt": "Company Picnic — Larken Associates — photo 7"
+          "alt": "Speaker welcoming guests on the mic"
         },
         {
           "n": 118,
           "name": "photo-08",
-          "alt": "Company Picnic — Larken Associates — photo 8"
+          "alt": "Guests dancing near the stage"
         },
         {
           "n": 135,
           "name": "photo-09",
-          "alt": "Company Picnic — Larken Associates — photo 9"
+          "alt": "Lawn games on the picnic field"
         },
         {
           "n": 152,
           "name": "photo-10",
-          "alt": "Company Picnic — Larken Associates — photo 10"
+          "alt": "Guest smiling under the tent"
         }
       ]
     },
@@ -82,52 +83,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Company Picnic — Larken Associates — photo 1"
+          "alt": "Couple posing in front of the band stage"
         },
         {
           "n": 18,
           "name": "photo-02",
-          "alt": "Company Picnic — Larken Associates — photo 2"
+          "alt": "Guests by the stage and drum kit"
         },
         {
           "n": 35,
           "name": "photo-03",
-          "alt": "Company Picnic — Larken Associates — photo 3"
+          "alt": "Mobile bar trailer serving drinks"
         },
         {
           "n": 51,
           "name": "photo-04",
-          "alt": "Company Picnic — Larken Associates — photo 4"
+          "alt": "Singer performing with a microphone"
         },
         {
           "n": 68,
           "name": "photo-05",
-          "alt": "Company Picnic — Larken Associates — photo 5"
+          "alt": "Coworkers laughing together"
         },
         {
           "n": 85,
           "name": "photo-06",
-          "alt": "Company Picnic — Larken Associates — photo 6"
+          "alt": "Band playing under the tent"
         },
         {
           "n": 102,
           "name": "photo-07",
-          "alt": "Company Picnic — Larken Associates — photo 7"
+          "alt": "Guests at the flower bar"
         },
         {
           "n": 118,
           "name": "photo-08",
-          "alt": "Company Picnic — Larken Associates — photo 8"
+          "alt": "Floral display and social media sign"
         },
         {
           "n": 135,
           "name": "photo-09",
-          "alt": "Company Picnic — Larken Associates — photo 9"
+          "alt": "Pink punch poured into glasses"
         },
         {
           "n": 152,
           "name": "photo-10",
-          "alt": "Company Picnic — Larken Associates — photo 10"
+          "alt": "Bartender serving from a vintage trailer"
         }
       ]
     }

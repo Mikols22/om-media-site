@@ -14,9 +14,10 @@
   "services": [
     "Event photography"
   ],
-  "description": "Holiday brunches with Santa, Mother's Day, the 25th-anniversary outing and gala, and member portraits — years of events at Lookaway Golf Club.",
+  "description": "Event photography at Lookaway Golf Club in New Hope, PA — holiday brunches with Santa, Mother’s Day portraits, the 25th-anniversary gala and member outings.",
   "intro": [
-    "Lookaway has brought OM Media back for its calendar of member events: the December Santa brunches, Mother's Day, family portrait days and the club's 25th-anniversary outing and gala. Each one is photographed the same way — portraits set up where the light is best, and candids of the room as it happens."
+    "OM Media has photographed Lookaway Golf Club’s member events every season since 2022: Santa and Mrs. Claus by the clubhouse fireplace each December, family portraits on the lawn each May, and the club’s 25th-anniversary celebrations.",
+    "Each event is shot as a set of polished family portraits members can keep, plus candid coverage the club uses for its own marketing."
   ],
   "shoots": [
     {
@@ -28,52 +29,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Events at Lookaway Golf Club — photo 1"
+          "alt": "Holiday brunch with Santa and Mrs. Claus at Lookaway Golf Club, family portrait photo 1"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "Events at Lookaway Golf Club — photo 2"
+          "alt": "Holiday brunch with Santa and Mrs. Claus at Lookaway Golf Club, family portrait photo 2"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "Events at Lookaway Golf Club — photo 3"
+          "alt": "Holiday brunch with Santa and Mrs. Claus at Lookaway Golf Club, family portrait photo 3"
         },
         {
           "n": 30,
           "name": "photo-04",
-          "alt": "Events at Lookaway Golf Club — photo 4"
+          "alt": "Holiday brunch with Santa and Mrs. Claus at Lookaway Golf Club, family portrait photo 4"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "Events at Lookaway Golf Club — photo 5"
+          "alt": "Holiday brunch with Santa and Mrs. Claus at Lookaway Golf Club, family portrait photo 5"
         },
         {
           "n": 49,
           "name": "photo-06",
-          "alt": "Events at Lookaway Golf Club — photo 6"
+          "alt": "Holiday brunch with Santa and Mrs. Claus at Lookaway Golf Club, family portrait photo 6"
         },
         {
           "n": 59,
           "name": "photo-07",
-          "alt": "Events at Lookaway Golf Club — photo 7"
+          "alt": "Holiday brunch with Santa and Mrs. Claus at Lookaway Golf Club, family portrait photo 7"
         },
         {
           "n": 69,
           "name": "photo-08",
-          "alt": "Events at Lookaway Golf Club — photo 8"
+          "alt": "Holiday brunch with Santa and Mrs. Claus at Lookaway Golf Club, family portrait photo 8"
         },
         {
           "n": 78,
           "name": "photo-09",
-          "alt": "Events at Lookaway Golf Club — photo 9"
+          "alt": "Holiday brunch with Santa and Mrs. Claus at Lookaway Golf Club, family portrait photo 9"
         },
         {
           "n": 88,
           "name": "photo-10",
-          "alt": "Events at Lookaway Golf Club — photo 10"
+          "alt": "Holiday brunch with Santa and Mrs. Claus at Lookaway Golf Club, family portrait photo 10"
         }
       ]
     },
@@ -86,52 +87,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Events at Lookaway Golf Club — photo 1"
+          "alt": "Mother’s Day brunch portrait on the lawn at Lookaway Golf Club, family photo 1"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "Events at Lookaway Golf Club — photo 2"
+          "alt": "Mother’s Day brunch portrait on the lawn at Lookaway Golf Club, family photo 2"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "Events at Lookaway Golf Club — photo 3"
+          "alt": "Mother’s Day brunch portrait on the lawn at Lookaway Golf Club, family photo 3"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "Events at Lookaway Golf Club — photo 4"
+          "alt": "Mother’s Day brunch portrait on the lawn at Lookaway Golf Club, family photo 4"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "Events at Lookaway Golf Club — photo 5"
+          "alt": "Mother’s Day brunch portrait on the lawn at Lookaway Golf Club, family photo 5"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "Events at Lookaway Golf Club — photo 6"
+          "alt": "Mother’s Day brunch portrait on the lawn at Lookaway Golf Club, family photo 6"
         },
         {
           "n": 38,
           "name": "photo-07",
-          "alt": "Events at Lookaway Golf Club — photo 7"
+          "alt": "Mother’s Day brunch portrait on the lawn at Lookaway Golf Club, family photo 7"
         },
         {
           "n": 45,
           "name": "photo-08",
-          "alt": "Events at Lookaway Golf Club — photo 8"
+          "alt": "Mother’s Day brunch portrait on the lawn at Lookaway Golf Club, family photo 8"
         },
         {
           "n": 51,
           "name": "photo-09",
-          "alt": "Events at Lookaway Golf Club — photo 9"
+          "alt": "Mother’s Day brunch portrait on the lawn at Lookaway Golf Club, family photo 9"
         },
         {
           "n": 57,
           "name": "photo-10",
-          "alt": "Events at Lookaway Golf Club — photo 10"
+          "alt": "Mother’s Day brunch portrait on the lawn at Lookaway Golf Club, family photo 10"
         }
       ]
     },
@@ -147,32 +148,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Events at Lookaway Golf Club — photo 1"
+          "alt": "Family photo with Santa and Mrs. Claus by the clubhouse fireplace, photo 1"
         },
         {
           "n": 18,
           "name": "photo-02",
-          "alt": "Events at Lookaway Golf Club — photo 2"
+          "alt": "Family photo with Santa and Mrs. Claus by the clubhouse fireplace, photo 2"
         },
         {
           "n": 34,
           "name": "photo-03",
-          "alt": "Events at Lookaway Golf Club — photo 3"
+          "alt": "Family photo with Santa and Mrs. Claus by the clubhouse fireplace, photo 3"
         },
         {
           "n": 51,
           "name": "photo-04",
-          "alt": "Events at Lookaway Golf Club — photo 4"
+          "alt": "Family photo with Santa and Mrs. Claus by the clubhouse fireplace, photo 4"
         },
         {
           "n": 67,
           "name": "photo-05",
-          "alt": "Events at Lookaway Golf Club — photo 5"
+          "alt": "Family photo with Santa and Mrs. Claus by the clubhouse fireplace, photo 5"
         },
         {
           "n": 84,
           "name": "photo-06",
-          "alt": "Events at Lookaway Golf Club — photo 6"
+          "alt": "Family photo with Santa and Mrs. Claus by the clubhouse fireplace, photo 6"
         }
       ]
     },
@@ -188,32 +189,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Events at Lookaway Golf Club — photo 1"
+          "alt": "Spring family portrait in the Lookaway garden, photo 1"
         },
         {
           "n": 17,
           "name": "photo-02",
-          "alt": "Events at Lookaway Golf Club — photo 2"
+          "alt": "Spring family portrait in the Lookaway garden, photo 2"
         },
         {
           "n": 33,
           "name": "photo-03",
-          "alt": "Events at Lookaway Golf Club — photo 3"
+          "alt": "Spring family portrait in the Lookaway garden, photo 3"
         },
         {
           "n": 48,
           "name": "photo-04",
-          "alt": "Events at Lookaway Golf Club — photo 4"
+          "alt": "Spring family portrait in the Lookaway garden, photo 4"
         },
         {
           "n": 64,
           "name": "photo-05",
-          "alt": "Events at Lookaway Golf Club — photo 5"
+          "alt": "Spring family portrait in the Lookaway garden, photo 5"
         },
         {
           "n": 80,
           "name": "photo-06",
-          "alt": "Events at Lookaway Golf Club — photo 6"
+          "alt": "Spring family portrait in the Lookaway garden, photo 6"
         }
       ]
     },
@@ -229,32 +230,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Events at Lookaway Golf Club — photo 1"
+          "alt": "Holiday portrait with Santa beside the Christmas tree at Lookaway, photo 1"
         },
         {
           "n": 23,
           "name": "photo-02",
-          "alt": "Events at Lookaway Golf Club — photo 2"
+          "alt": "Holiday portrait with Santa beside the Christmas tree at Lookaway, photo 2"
         },
         {
           "n": 45,
           "name": "photo-03",
-          "alt": "Events at Lookaway Golf Club — photo 3"
+          "alt": "Holiday portrait with Santa beside the Christmas tree at Lookaway, photo 3"
         },
         {
           "n": 67,
           "name": "photo-04",
-          "alt": "Events at Lookaway Golf Club — photo 4"
+          "alt": "Holiday portrait with Santa beside the Christmas tree at Lookaway, photo 4"
         },
         {
           "n": 89,
           "name": "photo-05",
-          "alt": "Events at Lookaway Golf Club — photo 5"
+          "alt": "Holiday portrait with Santa beside the Christmas tree at Lookaway, photo 5"
         },
         {
           "n": 111,
           "name": "photo-06",
-          "alt": "Events at Lookaway Golf Club — photo 6"
+          "alt": "Holiday portrait with Santa beside the Christmas tree at Lookaway, photo 6"
         }
       ]
     },
@@ -270,32 +271,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Events at Lookaway Golf Club — photo 1"
+          "alt": "Floral and balloon arch at Lookaway’s 25th-anniversary gala"
         },
         {
           "n": 83,
           "name": "photo-02",
-          "alt": "Events at Lookaway Golf Club — photo 2"
+          "alt": "Guests posing at the anniversary gala entrance"
         },
         {
           "n": 165,
           "name": "photo-03",
-          "alt": "Events at Lookaway Golf Club — photo 3"
+          "alt": "Gala welcome sign framed in white balloons"
         },
         {
           "n": 246,
           "name": "photo-04",
-          "alt": "Events at Lookaway Golf Club — photo 4"
+          "alt": "Pianist performing at the Lookaway anniversary gala"
         },
         {
           "n": 328,
           "name": "photo-05",
-          "alt": "Events at Lookaway Golf Club — photo 5"
+          "alt": "Golfers posing on the course at the Lookaway member outing"
         },
         {
           "n": 410,
           "name": "photo-06",
-          "alt": "Events at Lookaway Golf Club — photo 6"
+          "alt": "Foursome in matching red shirts at the Lookaway outing"
         }
       ]
     },
@@ -311,32 +312,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Events at Lookaway Golf Club — photo 1"
+          "alt": "Members’ holiday family portrait in the Lookaway clubhouse, photo 1"
         },
         {
           "n": 19,
           "name": "photo-02",
-          "alt": "Events at Lookaway Golf Club — photo 2"
+          "alt": "Members’ holiday family portrait in the Lookaway clubhouse, photo 2"
         },
         {
           "n": 36,
           "name": "photo-03",
-          "alt": "Events at Lookaway Golf Club — photo 3"
+          "alt": "Members’ holiday family portrait in the Lookaway clubhouse, photo 3"
         },
         {
           "n": 54,
           "name": "photo-04",
-          "alt": "Events at Lookaway Golf Club — photo 4"
+          "alt": "Members’ holiday family portrait in the Lookaway clubhouse, photo 4"
         },
         {
           "n": 71,
           "name": "photo-05",
-          "alt": "Events at Lookaway Golf Club — photo 5"
+          "alt": "Members’ holiday family portrait in the Lookaway clubhouse, photo 5"
         },
         {
           "n": 89,
           "name": "photo-06",
-          "alt": "Events at Lookaway Golf Club — photo 6"
+          "alt": "Members’ holiday family portrait in the Lookaway clubhouse, photo 6"
         }
       ]
     },
@@ -352,32 +353,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Events at Lookaway Golf Club — photo 1"
+          "alt": "Santa greeting children at the Lookaway holiday brunch, photo 1"
         },
         {
           "n": 23,
           "name": "photo-02",
-          "alt": "Events at Lookaway Golf Club — photo 2"
+          "alt": "Santa greeting children at the Lookaway holiday brunch, photo 2"
         },
         {
           "n": 45,
           "name": "photo-03",
-          "alt": "Events at Lookaway Golf Club — photo 3"
+          "alt": "Santa greeting children at the Lookaway holiday brunch, photo 3"
         },
         {
           "n": 67,
           "name": "photo-04",
-          "alt": "Events at Lookaway Golf Club — photo 4"
+          "alt": "Santa greeting children at the Lookaway holiday brunch, photo 4"
         },
         {
           "n": 89,
           "name": "photo-05",
-          "alt": "Events at Lookaway Golf Club — photo 5"
+          "alt": "Santa greeting children at the Lookaway holiday brunch, photo 5"
         },
         {
           "n": 111,
           "name": "photo-06",
-          "alt": "Events at Lookaway Golf Club — photo 6"
+          "alt": "Santa greeting children at the Lookaway holiday brunch, photo 6"
         }
       ]
     },
@@ -393,32 +394,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Events at Lookaway Golf Club — photo 1"
+          "alt": "Spring family portrait on the Lookaway lawn, photo 1"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "Events at Lookaway Golf Club — photo 2"
+          "alt": "Spring family portrait on the Lookaway lawn, photo 2"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "Events at Lookaway Golf Club — photo 3"
+          "alt": "Spring family portrait on the Lookaway lawn, photo 3"
         },
         {
           "n": 30,
           "name": "photo-04",
-          "alt": "Events at Lookaway Golf Club — photo 4"
+          "alt": "Spring family portrait on the Lookaway lawn, photo 4"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "Events at Lookaway Golf Club — photo 5"
+          "alt": "Spring family portrait on the Lookaway lawn, photo 5"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "Events at Lookaway Golf Club — photo 6"
+          "alt": "Spring family portrait on the Lookaway lawn, photo 6"
         }
       ]
     },
@@ -434,32 +435,32 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "Events at Lookaway Golf Club — photo 1"
+          "alt": "Holiday family portrait in the Lookaway clubhouse, photo 1"
         },
         {
           "n": 17,
           "name": "photo-02",
-          "alt": "Events at Lookaway Golf Club — photo 2"
+          "alt": "Holiday family portrait in the Lookaway clubhouse, photo 2"
         },
         {
           "n": 33,
           "name": "photo-03",
-          "alt": "Events at Lookaway Golf Club — photo 3"
+          "alt": "Holiday family portrait in the Lookaway clubhouse, photo 3"
         },
         {
           "n": 48,
           "name": "photo-04",
-          "alt": "Events at Lookaway Golf Club — photo 4"
+          "alt": "Holiday family portrait in the Lookaway clubhouse, photo 4"
         },
         {
           "n": 64,
           "name": "photo-05",
-          "alt": "Events at Lookaway Golf Club — photo 5"
+          "alt": "Holiday family portrait in the Lookaway clubhouse, photo 5"
         },
         {
           "n": 80,
           "name": "photo-06",
-          "alt": "Events at Lookaway Golf Club — photo 6"
+          "alt": "Holiday family portrait in the Lookaway clubhouse, photo 6"
         }
       ]
     },
@@ -475,32 +476,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Events at Lookaway Golf Club — photo 1"
+          "alt": "Holiday family portrait in the Lookaway clubhouse, photo 7"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "Events at Lookaway Golf Club — photo 2"
+          "alt": "Holiday family portrait in the Lookaway clubhouse, photo 8"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "Events at Lookaway Golf Club — photo 3"
+          "alt": "Holiday family portrait in the Lookaway clubhouse, photo 9"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "Events at Lookaway Golf Club — photo 4"
+          "alt": "Holiday family portrait in the Lookaway clubhouse, photo 10"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "Events at Lookaway Golf Club — photo 5"
+          "alt": "Holiday family portrait in the Lookaway clubhouse, photo 11"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "Events at Lookaway Golf Club — photo 6"
+          "alt": "Holiday family portrait in the Lookaway clubhouse, photo 12"
         }
       ]
     }

@@ -14,9 +14,10 @@
   "services": [
     "Event photography"
   ],
-  "description": "The Certified Contractors Network conference in Huntington Beach — keynotes, panels and the crowd.",
+  "description": "Event photography of the Certified Contractors Network (CCN) conference in Huntington Beach, CA — keynotes, breakout sessions and the awards ceremony.",
   "intro": [
-    "Full event coverage for a contractors’ conference: stage, panels and the room between sessions."
+    "OM Media travelled to Huntington Beach in May 2026 to cover the Certified Contractors Network conference.",
+    "The set captures the keynotes, packed sessions and the evening awards on stage in front of the CCN backdrop."
   ],
   "shoots": [
     {
@@ -28,52 +29,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "CCN Conference — Huntington Beach — photo 1"
+          "alt": "Keynote speaker on stage in a black suit"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "CCN Conference — Huntington Beach — photo 2"
+          "alt": "Presenter speaking beside a pricing slide"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "CCN Conference — Huntington Beach — photo 3"
+          "alt": "Attendees seated at conference tables"
         },
         {
           "n": 30,
           "name": "photo-04",
-          "alt": "CCN Conference — Huntington Beach — photo 4"
+          "alt": "Award winners celebrating on stage"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "CCN Conference — Huntington Beach — photo 5"
+          "alt": "Speaker at the podium in front of the CCN logo"
         },
         {
           "n": 49,
           "name": "photo-06",
-          "alt": "CCN Conference — Huntington Beach — photo 6"
+          "alt": "Award presentation on stage"
         },
         {
           "n": 59,
           "name": "photo-07",
-          "alt": "CCN Conference — Huntington Beach — photo 7"
+          "alt": "Two contractors shaking hands at the awards"
         },
         {
           "n": 69,
           "name": "photo-08",
-          "alt": "CCN Conference — Huntington Beach — photo 8"
+          "alt": "Award winners posing in front of the CCN backdrop"
         },
         {
           "n": 78,
           "name": "photo-09",
-          "alt": "CCN Conference — Huntington Beach — photo 9"
+          "alt": "Three award recipients on stage"
         },
         {
           "n": 88,
           "name": "photo-10",
-          "alt": "CCN Conference — Huntington Beach — photo 10"
+          "alt": "Host speaking at the podium"
         }
       ]
     }

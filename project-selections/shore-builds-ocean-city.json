@@ -14,9 +14,10 @@
   "services": [
     "Construction photography"
   ],
-  "description": "Two McLaughlin Construction houses in Ocean City — one in framing, one getting its trim and siding.",
+  "description": "Construction photography of two McLaughlin Construction shore homes in Ocean City, NJ — open framing on one, finish carpentry and tile on the other.",
   "intro": [
-    "Progress coverage of two builds on the same day: the bones of one house and the skin of the other."
+    "OM Media photographed two McLaughlin Construction builds in Ocean City in June 2026: one in framing, one getting its trim, siding and tile.",
+    "The set celebrates the crews and craftsmanship behind a shore house — layout on the plans, cedar shingles going up and the details that finish a home."
   ],
   "shoots": [
     {
@@ -28,52 +29,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Shore Homes Taking Shape — Ocean City — photo 1"
+          "alt": "Framed covered porch looking toward the street"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "Shore Homes Taking Shape — Ocean City — photo 2"
+          "alt": "Roof framing and exposed rafters"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "Shore Homes Taking Shape — Ocean City — photo 3"
+          "alt": "Carpenter reviewing plans on site"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "Shore Homes Taking Shape — Ocean City — photo 4"
+          "alt": "Framed great room with windows set"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "Shore Homes Taking Shape — Ocean City — photo 5"
+          "alt": "Framed room with a wall of windows"
         },
         {
           "n": 19,
           "name": "photo-06",
-          "alt": "Shore Homes Taking Shape — Ocean City — photo 6"
+          "alt": "Framed porch with a view of the neighbourhood"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "Shore Homes Taking Shape — Ocean City — photo 7"
+          "alt": "Interior wall framing in progress"
         },
         {
           "n": 26,
           "name": "photo-08",
-          "alt": "Shore Homes Taking Shape — Ocean City — photo 8"
+          "alt": "Carpenter laying out a wall"
         },
         {
           "n": 29,
           "name": "photo-09",
-          "alt": "Shore Homes Taking Shape — Ocean City — photo 9"
+          "alt": "Framed stair and second floor"
         },
         {
           "n": 33,
           "name": "photo-10",
-          "alt": "Shore Homes Taking Shape — Ocean City — photo 10"
+          "alt": "Exterior of the framed shore house"
         }
       ]
     },
@@ -86,52 +87,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Shore Homes Taking Shape — Ocean City — photo 1"
+          "alt": "Custom bracket detail on new siding"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "Shore Homes Taking Shape — Ocean City — photo 2"
+          "alt": "Worker installing trim on the house"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "Shore Homes Taking Shape — Ocean City — photo 3"
+          "alt": "Fresh shingle siding and white trim"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "Shore Homes Taking Shape — Ocean City — photo 4"
+          "alt": "Carpenter cutting trim with a mitre saw"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "Shore Homes Taking Shape — Ocean City — photo 5"
+          "alt": "Room with new drywall and windows"
         },
         {
           "n": 34,
           "name": "photo-06",
-          "alt": "Shore Homes Taking Shape — Ocean City — photo 6"
+          "alt": "Tile samples laid out for the bath"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "Shore Homes Taking Shape — Ocean City — photo 7"
+          "alt": "White and blue tile installation"
         },
         {
           "n": 47,
           "name": "photo-08",
-          "alt": "Shore Homes Taking Shape — Ocean City — photo 8"
+          "alt": "Arched panel and trim detail"
         },
         {
           "n": 53,
           "name": "photo-09",
-          "alt": "Shore Homes Taking Shape — Ocean City — photo 9"
+          "alt": "Window trim with wood panelling"
         },
         {
           "n": 60,
           "name": "photo-10",
-          "alt": "Shore Homes Taking Shape — Ocean City — photo 10"
+          "alt": "Finished shore house with porches"
         }
       ]
     }

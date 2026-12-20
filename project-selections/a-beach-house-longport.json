@@ -15,9 +15,10 @@
   "services": [
     "Interior photography"
   ],
-  "description": "A Longport beach house furnished by Outside Interiors — navy bar, white kitchen and a big family room.",
+  "description": "Interior photography of a bright Longport, NJ beach house by Outside Interiors — a coastal family room, white kitchen, navy bar and covered porches.",
   "intro": [
-    "A shoot split between the designer and the builder, covering every finished room."
+    "OM Media photographed this Longport home for Outside Interiors and the builder in April 2026.",
+    "Soft neutrals, a navy bar, a beaded chandelier and covered porches with ocean breezes give the house an easy, polished coastal feel."
   ],
   "shoots": [
     {
@@ -29,52 +30,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Beach House — Longport — photo 1"
+          "alt": "Coastal family room with a sectional and built-ins"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A Beach House — Longport — photo 2"
+          "alt": "White kitchen with a long island and pendants"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "A Beach House — Longport — photo 3"
+          "alt": "Navy bar with mirrored backsplash"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "A Beach House — Longport — photo 4"
+          "alt": "Overhead view of a custom table setting"
         },
         {
           "n": 30,
           "name": "photo-05",
-          "alt": "A Beach House — Longport — photo 5"
+          "alt": "Built-in shelving with coastal decor"
         },
         {
           "n": 37,
           "name": "photo-06",
-          "alt": "A Beach House — Longport — photo 6"
+          "alt": "Styled sofa with white flowers"
         },
         {
           "n": 44,
           "name": "photo-07",
-          "alt": "A Beach House — Longport — photo 7"
+          "alt": "Bright sitting room with white panelling"
         },
         {
           "n": 52,
           "name": "photo-08",
-          "alt": "A Beach House — Longport — photo 8"
+          "alt": "Beaded chandelier detail"
         },
         {
           "n": 59,
           "name": "photo-09",
-          "alt": "A Beach House — Longport — photo 9"
+          "alt": "Shingled beach house with layered porches"
         },
         {
           "n": 66,
           "name": "photo-10",
-          "alt": "A Beach House — Longport — photo 10"
+          "alt": "Covered porch with a wood ceiling"
         }
       ]
     }

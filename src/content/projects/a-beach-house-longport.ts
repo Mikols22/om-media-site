@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "a-beach-house-longport",
   title: "A Beach House — Longport",
   description:
-    "A Longport beach house furnished by Outside Interiors — navy bar, white kitchen and a big family room.",
+    "Interior photography of a bright Longport, NJ beach house by Outside Interiors — a coastal family room, white kitchen, navy bar and covered porches.",
   type: "Commercial",
 
   shoots: [
@@ -43,19 +43,20 @@ export const project: Project = {
   ],
 
   intro: [
-    "A shoot split between the designer and the builder, covering every finished room.",
+    "OM Media photographed this Longport home for Outside Interiors and the builder in April 2026.",
+    "Soft neutrals, a navy bar, a beaded chandelier and covered porches with ocean breezes give the house an easy, polished coastal feel.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Beach House — Longport — photo 1"),
-    image("main", "02-photo-02.jpg", "A Beach House — Longport — photo 2"),
-    image("main", "03-photo-03.jpg", "A Beach House — Longport — photo 3"),
-    image("main", "04-photo-04.jpg", "A Beach House — Longport — photo 4"),
-    image("main", "05-photo-05.jpg", "A Beach House — Longport — photo 5"),
-    image("main", "06-photo-06.jpg", "A Beach House — Longport — photo 6"),
-    image("main", "07-photo-07.jpg", "A Beach House — Longport — photo 7"),
-    image("main", "08-photo-08.jpg", "A Beach House — Longport — photo 8"),
-    image("main", "09-photo-09.jpg", "A Beach House — Longport — photo 9"),
-    image("main", "10-photo-10.jpg", "A Beach House — Longport — photo 10"),
+    image("main", "01-photo-01.jpg", "Coastal family room with a sectional and built-ins"),
+    image("main", "02-photo-02.jpg", "White kitchen with a long island and pendants"),
+    image("main", "03-photo-03.jpg", "Navy bar with mirrored backsplash"),
+    image("main", "04-photo-04.jpg", "Overhead view of a custom table setting"),
+    image("main", "05-photo-05.jpg", "Built-in shelving with coastal decor"),
+    image("main", "06-photo-06.jpg", "Styled sofa with white flowers"),
+    image("main", "07-photo-07.jpg", "Bright sitting room with white panelling"),
+    image("main", "08-photo-08.jpg", "Beaded chandelier detail"),
+    image("main", "09-photo-09.jpg", "Shingled beach house with layered porches"),
+    image("main", "10-photo-10.jpg", "Covered porch with a wood ceiling"),
   ],
 };

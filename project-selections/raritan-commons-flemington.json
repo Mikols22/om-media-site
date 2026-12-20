@@ -11,9 +11,10 @@
     "Drone photography",
     "Architectural photography"
   ],
-  "description": "Raritan Commons office park, photographed from the air.",
+  "description": "Architectural and drone photography of Raritan Commons, an office park in Flemington, NJ, for Larken Associates.",
   "intro": [
-    "Aerial coverage of the buildings, the parking and the setting for leasing material."
+    "OM Media photographed Raritan Commons in May 2026 for its leasing team.",
+    "Aerial views of the brick buildings and wooded grounds are paired with interiors — the lobby lounge, skylit atrium corridor and modern restrooms."
   ],
   "shoots": [
     {
@@ -25,52 +26,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Raritan Commons — Flemington — photo 1"
+          "alt": "Raritan Commons brick office building from the drive"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "Raritan Commons — Flemington — photo 2"
+          "alt": "Aerial view of the office park among trees"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "Raritan Commons — Flemington — photo 3"
+          "alt": "Raritan Commons entrance sign on the lawn"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "Raritan Commons — Flemington — photo 4"
+          "alt": "Lobby lounge with white chairs and art"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "Raritan Commons — Flemington — photo 5"
+          "alt": "Modern restroom with wood partitions"
         },
         {
           "n": 28,
           "name": "photo-06",
-          "alt": "Raritan Commons — Flemington — photo 6"
+          "alt": "Bright corridor with elevators"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "Raritan Commons — Flemington — photo 7"
+          "alt": "Skylit atrium corridor lined with offices"
         },
         {
           "n": 39,
           "name": "photo-08",
-          "alt": "Raritan Commons — Flemington — photo 8"
+          "alt": "Two-storey brick office building"
         },
         {
           "n": 45,
           "name": "photo-09",
-          "alt": "Raritan Commons — Flemington — photo 9"
+          "alt": "Office building and parking under a blue sky"
         },
         {
           "n": 50,
           "name": "photo-10",
-          "alt": "Raritan Commons — Flemington — photo 10"
+          "alt": "Brick and glass entrance detail"
         }
       ]
     }

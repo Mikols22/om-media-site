@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "325 Olive Ave in Horsham — listing photography for Kurt Marhefka, March 2026.",
+  "description": "Real estate photography of 325 Olive Ave, a family home on a wooded lot in Horsham, PA, listed by Kurt Marhefka.",
   "intro": [
-    "Photographed for Kurt Marhefka's listing in March 2026: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Horsham home in March 2026.",
+    "The set walks through the eat-in kitchen, family room, bedrooms and baths, and shows the deep wooded backyard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "325 Olive Ave, Horsham — photo 1"
+          "alt": "Front of 325 Olive Ave with a long driveway"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "325 Olive Ave, Horsham — photo 2"
+          "alt": "Home set among mature trees"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "325 Olive Ave, Horsham — photo 3"
+          "alt": "Eat-in kitchen with wood cabinets"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "325 Olive Ave, Horsham — photo 4"
+          "alt": "Family room with sectional seating"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "325 Olive Ave, Horsham — photo 5"
+          "alt": "Bath with a double vanity"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "325 Olive Ave, Horsham — photo 6"
+          "alt": "Bedroom with a dark bed frame"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "325 Olive Ave, Horsham — photo 7"
+          "alt": "Bath vanity and shower"
         },
         {
           "n": 21,
           "name": "photo-08",
-          "alt": "325 Olive Ave, Horsham — photo 8"
+          "alt": "Wooded backyard"
         }
       ]
     }

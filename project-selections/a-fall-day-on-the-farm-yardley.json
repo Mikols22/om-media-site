@@ -11,9 +11,10 @@
     "Lifestyle photography",
     "Social media content"
   ],
-  "description": "An autumn afternoon at a Yardley farm — pumpkins, hay slides and families under the tent.",
+  "description": "Lifestyle and drone photography of a fall weekend at Shady Brook Farm in Yardley, PA — the pumpkin patch, corn maze, slides and farm animals.",
   "intro": [
-    "Shot as social content: the farm at its busiest weekend of the year, with the light low and everyone outside."
+    "OM Media spent an October afternoon capturing Shady Brook Farm at its busiest and brightest: families in the pumpkin patch, kids on the giant slides and aerial views of the corn maze.",
+    "The set was made as social media content, mixing playful details with drone shots that show the scale of the farm."
   ],
   "shoots": [
     {
@@ -25,52 +26,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Fall Day on the Farm — Yardley — photo 1"
+          "alt": "Welcome to the Pumpkin Patch sign surrounded by pumpkins"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A Fall Day on the Farm — Yardley — photo 2"
+          "alt": "Colourful Cornado Slide sign against a blue sky"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A Fall Day on the Farm — Yardley — photo 3"
+          "alt": "Goat peeking through the fence at the petting farm"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A Fall Day on the Farm — Yardley — photo 4"
+          "alt": "Children playing on the jumping pillow"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "A Fall Day on the Farm — Yardley — photo 5"
+          "alt": "Bonfire glowing in a fire pit"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "A Fall Day on the Farm — Yardley — photo 6"
+          "alt": "Families gathered outside the farm market"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "A Fall Day on the Farm — Yardley — photo 7"
+          "alt": "Exit Here sign thanking visitors from Shady Brook Farm"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "A Fall Day on the Farm — Yardley — photo 8"
+          "alt": "Aerial view of the corn maze design"
         },
         {
           "n": 34,
           "name": "photo-09",
-          "alt": "A Fall Day on the Farm — Yardley — photo 9"
+          "alt": "Drone view over the fall festival grounds"
         },
         {
           "n": 38,
           "name": "photo-10",
-          "alt": "A Fall Day on the Farm — Yardley — photo 10"
+          "alt": "Families picking pumpkins in a sunny field"
         }
       ]
     }

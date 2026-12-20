@@ -12,9 +12,10 @@
     "Twilight photography",
     "Drone photography"
   ],
-  "description": "A new apartment community in Pohatcong at sunset, from the air.",
+  "description": "Twilight and drone photography of a new apartment community in Pohatcong Township, NJ — lit buildings, a stone-fireplace lounge and a sunset pool.",
   "intro": [
-    "Aerial twilight coverage of the whole site, buildings lit against the last of the sky."
+    "OM Media photographed this new community in July 2026, from the air at sunset and on the ground at the amenities.",
+    "The set shows the buildings against the hills at golden hour, the clubhouse lounge with its stone fireplace and the pool as the sky turns orange."
   ],
   "shoots": [
     {
@@ -26,52 +27,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "An Apartment Community at Sunset — Pohatcong — photo 1"
+          "alt": "Aerial view of the apartment buildings at sunset"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "An Apartment Community at Sunset — Pohatcong — photo 2"
+          "alt": "Drone view over the community and rolling hills"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "An Apartment Community at Sunset — Pohatcong — photo 3"
+          "alt": "Apartment building lit at dusk"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "An Apartment Community at Sunset — Pohatcong — photo 4"
+          "alt": "Community buildings glowing at golden hour"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "An Apartment Community at Sunset — Pohatcong — photo 5"
+          "alt": "Lit courtyard and lawn at night"
         },
         {
           "n": 18,
           "name": "photo-06",
-          "alt": "An Apartment Community at Sunset — Pohatcong — photo 6"
+          "alt": "Clubhouse lounge with a stone fireplace"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "An Apartment Community at Sunset — Pohatcong — photo 7"
+          "alt": "Covered patio with outdoor seating at sunset"
         },
         {
           "n": 25,
           "name": "photo-08",
-          "alt": "An Apartment Community at Sunset — Pohatcong — photo 8"
+          "alt": "Outdoor lounge beside the apartment building"
         },
         {
           "n": 29,
           "name": "photo-09",
-          "alt": "An Apartment Community at Sunset — Pohatcong — photo 9"
+          "alt": "Pool cabanas silhouetted at sunset"
         },
         {
           "n": 32,
           "name": "photo-10",
-          "alt": "An Apartment Community at Sunset — Pohatcong — photo 10"
+          "alt": "Resort-style pool under an orange evening sky"
         }
       ]
     }

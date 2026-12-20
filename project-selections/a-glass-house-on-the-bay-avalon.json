@@ -1,7 +1,7 @@
 {
   "slug": "a-glass-house-on-the-bay-avalon",
   "crmProjectId": "cmox81aym0001jo04yihvp7lr",
-  "title": "A Glass House on the Bay — Avalon",
+  "title": "A Glass House Above the Dunes — Avalon",
   "type": "Commercial",
   "locality": "Avalon, NJ",
   "industries": [
@@ -11,9 +11,10 @@
     "Architectural photography",
     "Drone photography"
   ],
-  "description": "A modern glass house in Avalon facing the bay, photographed from the stair to the marsh at sunset.",
+  "description": "Architectural photography of a modern glass beach house among the dunes in Avalon, NJ — ocean views, a rooftop hot tub and a glowing twilight exterior.",
   "intro": [
-    "Floating stairs, glass on every side and the back-bay marshes going gold at the end of the day."
+    "OM Media photographed this Avalon home in June 2026, from the floating stair to the dunes at sunset.",
+    "Walls of glass frame the Atlantic from nearly every room, and drone views show how the house sits among the dunes with its pool and roof deck."
   ],
   "shoots": [
     {
@@ -25,52 +26,52 @@
         {
           "n": 4,
           "name": "photo-01",
-          "alt": "A Glass House on the Bay — Avalon — photo 1"
+          "alt": "Modern beach house exterior among the trees"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "A Glass House on the Bay — Avalon — photo 2"
+          "alt": "Aerial view of the pool and dunes"
         },
         {
           "n": 19,
           "name": "photo-03",
-          "alt": "A Glass House on the Bay — Avalon — photo 3"
+          "alt": "Bedroom with sliding glass doors to the deck"
         },
         {
           "n": 27,
           "name": "photo-04",
-          "alt": "A Glass House on the Bay — Avalon — photo 4"
+          "alt": "Living room with black-framed windows"
         },
         {
           "n": 36,
           "name": "photo-05",
-          "alt": "A Glass House on the Bay — Avalon — photo 5"
+          "alt": "Primary bedroom facing the ocean"
         },
         {
           "n": 45,
           "name": "photo-06",
-          "alt": "A Glass House on the Bay — Avalon — photo 6"
+          "alt": "Drone view over the dunes and pool"
         },
         {
           "n": 54,
           "name": "photo-07",
-          "alt": "A Glass House on the Bay — Avalon — photo 7"
+          "alt": "Covered deck looking out to the ocean"
         },
         {
           "n": 62,
           "name": "photo-08",
-          "alt": "A Glass House on the Bay — Avalon — photo 8"
+          "alt": "Lower terrace with lounge seating and stair"
         },
         {
           "n": 71,
           "name": "photo-09",
-          "alt": "A Glass House on the Bay — Avalon — photo 9"
+          "alt": "Rooftop hot tub overlooking the ocean"
         },
         {
           "n": 80,
           "name": "photo-10",
-          "alt": "A Glass House on the Bay — Avalon — photo 10"
+          "alt": "Glass house glowing among the dunes at dusk"
         }
       ]
     }

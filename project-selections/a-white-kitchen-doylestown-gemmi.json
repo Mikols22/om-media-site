@@ -15,9 +15,10 @@
   "services": [
     "Interior photography"
   ],
-  "description": "A bright white kitchen renovation in Doylestown for Gemmi Construction.",
+  "description": "Interior photography of a bright white kitchen renovation in Doylestown, PA by Gemmi Construction, with a bold floral powder room.",
   "intro": [
-    "Dark island, white perimeter and big windows onto the yard."
+    "OM Media photographed this Doylestown renovation for Gemmi Construction in August 2026.",
+    "A bright white kitchen and dining room open to the yard, balanced by a dramatic floral-papered powder room and a sleek fireplace wall."
   ],
   "shoots": [
     {
@@ -29,52 +30,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Bright White Kitchen — Doylestown — photo 1"
+          "alt": "Dining room with a wood table beside the white kitchen"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A Bright White Kitchen — Doylestown — photo 2"
+          "alt": "White kitchen with a dark island"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "A Bright White Kitchen — Doylestown — photo 3"
+          "alt": "Powder room with dramatic floral wallpaper"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "A Bright White Kitchen — Doylestown — photo 4"
+          "alt": "Linear fireplace with a framed print above"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "A Bright White Kitchen — Doylestown — photo 5"
+          "alt": "Counter stool against a charcoal wall"
         },
         {
           "n": 23,
           "name": "photo-06",
-          "alt": "A Bright White Kitchen — Doylestown — photo 6"
+          "alt": "White kitchen cabinetry under a vaulted ceiling"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "A Bright White Kitchen — Doylestown — photo 7"
+          "alt": "Kitchen with white cabinets and stainless appliances"
         },
         {
           "n": 32,
           "name": "photo-08",
-          "alt": "A Bright White Kitchen — Doylestown — photo 8"
+          "alt": "Wood stools at a dark breakfast nook"
         },
         {
           "n": 37,
           "name": "photo-09",
-          "alt": "A Bright White Kitchen — Doylestown — photo 9"
+          "alt": "Floral wallpaper detail in reds and greens"
         },
         {
           "n": 41,
           "name": "photo-10",
-          "alt": "A Bright White Kitchen — Doylestown — photo 10"
+          "alt": "Clean white stair wall with an oak handrail"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Drone photography"
   ],
-  "description": "A Victorian house in Ivyland in new siding, from the ground and the air.",
+  "description": "Exterior and drone photography of a Victorian home in Ivyland, PA with new siding by North Point Exteriors.",
   "intro": [
-    "Exterior coverage for North Point Exteriors of a full siding job."
+    "OM Media photographed this exterior project for North Point Exteriors in April 2026.",
+    "New grey-blue siding, crisp white trim and a wraparound porch make the house the standout on its street, shown from the ground and the air."
   ],
   "shoots": [
     {
@@ -29,52 +30,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Fresh New Exterior — Ivyland — photo 1"
+          "alt": "Victorian home with new grey siding and a wraparound porch"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A Fresh New Exterior — Ivyland — photo 2"
+          "alt": "Corner view of the home and its street"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "A Fresh New Exterior — Ivyland — photo 3"
+          "alt": "Tall gables with fresh siding and trim"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "A Fresh New Exterior — Ivyland — photo 4"
+          "alt": "Aerial view of the home and backyard"
         },
         {
           "n": 5,
           "name": "photo-05",
-          "alt": "A Fresh New Exterior — Ivyland — photo 5"
+          "alt": "Drone view of the roof and new siding"
         },
         {
           "n": 6,
           "name": "photo-06",
-          "alt": "A Fresh New Exterior — Ivyland — photo 6"
+          "alt": "Front of the home with mature trees"
         },
         {
           "n": 7,
           "name": "photo-07",
-          "alt": "A Fresh New Exterior — Ivyland — photo 7"
+          "alt": "Wraparound porch with white railings"
         },
         {
           "n": 8,
           "name": "photo-08",
-          "alt": "A Fresh New Exterior — Ivyland — photo 8"
+          "alt": "View from the porch to the neighbourhood"
         },
         {
           "n": 9,
           "name": "photo-09",
-          "alt": "A Fresh New Exterior — Ivyland — photo 9"
+          "alt": "Shingle siding detail around the windows"
         },
         {
           "n": 10,
           "name": "photo-10",
-          "alt": "A Fresh New Exterior — Ivyland — photo 10"
+          "alt": "Rear of the home with a patio"
         }
       ]
     }

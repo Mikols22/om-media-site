@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "porch-rebuild-new-hope-freedom",
   title: "A Rebuilt Front Porch — New Hope",
   description:
-    "A rebuilt columned front porch on an old stone house in New Hope, by Freedom General Contractors.",
+    "Photography of a rebuilt columned front porch on a stone colonial in New Hope, PA by Freedom General Contractors.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Before-and-after craft: new columns, steps and a painted door on a stone farmhouse.",
+    "OM Media photographed this porch project for Freedom General Contractors in March 2026.",
+    "New columns, a beadboard ceiling and fresh white trim give this Bucks County stone colonial a classic, welcoming entry.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Rebuilt Front Porch — New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "A Rebuilt Front Porch — New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "A Rebuilt Front Porch — New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "A Rebuilt Front Porch — New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "A Rebuilt Front Porch — New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "A Rebuilt Front Porch — New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "A Rebuilt Front Porch — New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "A Rebuilt Front Porch — New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Rebuilt front porch with white columns"),
+    image("main", "02-photo-02.jpg", "Stone colonial with a red door and new porch"),
+    image("main", "03-photo-03.jpg", "Column base against the original stone wall"),
+    image("main", "04-photo-04.jpg", "Beadboard porch ceiling and crown trim"),
+    image("main", "05-photo-05.jpg", "Freedom General Contractors truck in the drive"),
+    image("main", "06-photo-06.jpg", "Stone colonial among spring trees"),
+    image("main", "07-photo-07.jpg", "Front of the house with the restored porch"),
+    image("main", "08-photo-08.jpg", "Contractor standing by the finished porch"),
   ],
 };

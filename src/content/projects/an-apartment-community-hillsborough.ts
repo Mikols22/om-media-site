@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "an-apartment-community-hillsborough",
   title: "An Apartment Community at Twilight — Hillsborough",
   description:
-    "A residential community in Hillsborough photographed from the air at dusk, pool lit and windows on.",
+    "Twilight drone and architectural photography of a luxury apartment community in Hillsborough Township, NJ — lit pool courtyard, townhome rows and resident amenities.",
   type: "Commercial",
 
   shoots: [
@@ -36,19 +36,20 @@ export const project: Project = {
 
 
   intro: [
-    "A twilight shoot timed to the ten minutes when the sky and the buildings balance.",
+    "OM Media photographed this Hillsborough community at dusk in July 2026, timing the flight to the few minutes when the sky and the lit windows balance.",
+    "The set covers the resort-style pool, the clubhouse terrace and the neighbourhood from above, made for the property’s leasing and marketing.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "An Apartment Community at Twilight — Hillsborough — photo 1"),
-    image("main", "02-photo-02.jpg", "An Apartment Community at Twilight — Hillsborough — photo 2"),
-    image("main", "03-photo-03.jpg", "An Apartment Community at Twilight — Hillsborough — photo 3"),
-    image("main", "04-photo-04.jpg", "An Apartment Community at Twilight — Hillsborough — photo 4"),
-    image("main", "05-photo-05.jpg", "An Apartment Community at Twilight — Hillsborough — photo 5"),
-    image("main", "06-photo-06.jpg", "An Apartment Community at Twilight — Hillsborough — photo 6"),
-    image("main", "07-photo-07.jpg", "An Apartment Community at Twilight — Hillsborough — photo 7"),
-    image("main", "08-photo-08.jpg", "An Apartment Community at Twilight — Hillsborough — photo 8"),
-    image("main", "09-photo-09.jpg", "An Apartment Community at Twilight — Hillsborough — photo 9"),
-    image("main", "10-photo-10.jpg", "An Apartment Community at Twilight — Hillsborough — photo 10"),
+    image("main", "01-photo-01.jpg", "Aerial twilight view of the apartment community and lit pool"),
+    image("main", "02-photo-02.jpg", "Drone view over the pool courtyard at dusk"),
+    image("main", "03-photo-03.jpg", "Clubhouse terrace glowing at twilight"),
+    image("main", "04-photo-04.jpg", "Wide aerial of the community at sunset"),
+    image("main", "05-photo-05.jpg", "Pool deck and townhomes lit at dusk from above"),
+    image("main", "06-photo-06.jpg", "Balcony view over the courtyard at twilight"),
+    image("main", "07-photo-07.jpg", "Pool courtyard with lounge chairs at dusk"),
+    image("main", "08-photo-08.jpg", "Resident pool surrounded by townhomes at twilight"),
+    image("main", "09-photo-09.jpg", "Ground-level view of the pool and buildings"),
+    image("main", "10-photo-10.jpg", "Covered patio with dining tables beside the pool"),
   ],
 };

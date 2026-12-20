@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "classic-cars-doylestown",
   title: "A Classic Camaro at Golden Hour — Doylestown",
   description:
-    "A classic Camaro and its stablemates photographed in a field at sunset.",
+    "Automotive photography of a gold 1967 Chevrolet Camaro SS near Doylestown, PA, shot at golden hour with detailed close-ups of the badges, engine and interior.",
   type: "Commercial",
 
   shoots: [
@@ -36,19 +36,20 @@ export const project: Project = {
 
 
   intro: [
-    "A car shoot done like a portrait session: low sun, a field and chrome details.",
+    "OM Media photographed this classic Camaro in April 2026, treating the car like a portrait subject.",
+    "Wide golden-hour frames in an open field give way to close-ups of the chrome badges, the V8 engine bay and the original steering wheel and gauges.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Classic Camaro at Golden Hour — Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "A Classic Camaro at Golden Hour — Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "A Classic Camaro at Golden Hour — Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "A Classic Camaro at Golden Hour — Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "A Classic Camaro at Golden Hour — Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "A Classic Camaro at Golden Hour — Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "A Classic Camaro at Golden Hour — Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "A Classic Camaro at Golden Hour — Doylestown — photo 8"),
-    image("main", "09-photo-09.jpg", "A Classic Camaro at Golden Hour — Doylestown — photo 9"),
-    image("main", "10-photo-10.jpg", "A Classic Camaro at Golden Hour — Doylestown — photo 10"),
+    image("main", "01-photo-01.jpg", "Gold classic Camaro in a field at golden hour"),
+    image("main", "02-photo-02.jpg", "Classic Camaro under a glowing sunset sky"),
+    image("main", "03-photo-03.jpg", "Front grille and SS badge of the Camaro"),
+    image("main", "04-photo-04.jpg", "Rear view of the gold Camaro"),
+    image("main", "05-photo-05.jpg", "Camaro fender badge detail"),
+    image("main", "06-photo-06.jpg", "Vintage script emblem on white paint"),
+    image("main", "07-photo-07.jpg", "Classic Camaro dashboard and shifter"),
+    image("main", "08-photo-08.jpg", "Chrome V8 engine bay"),
+    image("main", "09-photo-09.jpg", "Original wood-rim steering wheel"),
+    image("main", "10-photo-10.jpg", "Vintage pedals and floor detail"),
   ],
 };

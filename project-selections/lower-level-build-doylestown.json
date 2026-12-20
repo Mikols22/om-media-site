@@ -1,6 +1,6 @@
 {
   "slug": "lower-level-build-doylestown",
-  "title": "A Lower Level Taking Shape — Doylestown",
+  "title": "A Lower Level, Framed to Finished — Doylestown",
   "type": "Commercial",
   "locality": "Doylestown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A basement finished from bare framing to a bright lower level in Doylestown, photographed at both stages.",
+  "description": "A Doylestown, PA lower level by Lakeside Contractor, photographed from open framing to finished, bright walls.",
   "intro": [
-    "Before and after: the open framing, then the finished rooms with lighting and trim."
+    "OM Media photographed this lower level for Lakeside Contractor in May 2026, at the framing stage and again once the walls were finished.",
+    "Side-by-side, the set shows the planning and craftsmanship that turn an unfinished basement into bright, usable living space."
   ],
   "shoots": [
     {
@@ -27,44 +28,49 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Lower Level Taking Shape — Doylestown — photo 1"
+          "alt": "Framed lower-level rooms with new studs"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A Lower Level Taking Shape — Doylestown — photo 2"
+          "alt": "Framing and mechanicals in the basement"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "A Lower Level Taking Shape — Doylestown — photo 3"
+          "alt": "Framed walls defining a new room"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "A Lower Level Taking Shape — Doylestown — photo 4"
+          "alt": "Framing detail looking up at the joists"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "A Lower Level Taking Shape — Doylestown — photo 5"
+          "alt": "Electrical rough-in at a new outlet box"
         },
         {
           "n": 29,
           "name": "photo-06",
-          "alt": "A Lower Level Taking Shape — Doylestown — photo 6"
+          "alt": "Finished lower-level room with fresh drywall"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "A Lower Level Taking Shape — Doylestown — photo 7"
+          "alt": "Bright finished room with a window"
         },
         {
           "n": 40,
           "name": "photo-08",
-          "alt": "A Lower Level Taking Shape — Doylestown — photo 8"
+          "alt": "Finished lower-level space ready for flooring"
         }
       ]
     }
-  ]
+  ],
+  "client": {
+    "name": "Steve Metzler",
+    "role": "Contractor",
+    "company": "Lakeside Contractor"
+  }
 }

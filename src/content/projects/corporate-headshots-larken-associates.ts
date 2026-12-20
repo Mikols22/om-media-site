@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "corporate-headshots-larken-associates",
   title: "Corporate Headshots — Larken Associates",
   description:
-    "Executive and team headshots for Larken Associates.",
+    "Corporate headshots and environmental portraits for Larken Associates in White House Station, NJ.",
   type: "Commercial",
 
   shoots: [
@@ -36,19 +36,20 @@ export const project: Project = {
 
 
   intro: [
-    "A day of consistent dark-background portraits for the whole team, lit once and kept identical across every sitting.",
+    "OM Media photographed Larken Associates’ leadership and team in August 2026.",
+    "Consistent dark-toned studio headshots sit alongside relaxed environmental portraits made around the office.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Corporate Headshots — Larken Associates — photo 1"),
-    image("main", "02-photo-02.jpg", "Corporate Headshots — Larken Associates — photo 2"),
-    image("main", "03-photo-03.jpg", "Corporate Headshots — Larken Associates — photo 3"),
-    image("main", "04-photo-04.jpg", "Corporate Headshots — Larken Associates — photo 4"),
-    image("main", "05-photo-05.jpg", "Corporate Headshots — Larken Associates — photo 5"),
-    image("main", "06-photo-06.jpg", "Corporate Headshots — Larken Associates — photo 6"),
-    image("main", "07-photo-07.jpg", "Corporate Headshots — Larken Associates — photo 7"),
-    image("main", "08-photo-08.jpg", "Corporate Headshots — Larken Associates — photo 8"),
-    image("main", "09-photo-09.jpg", "Corporate Headshots — Larken Associates — photo 9"),
-    image("main", "10-photo-10.jpg", "Corporate Headshots — Larken Associates — photo 10"),
+    image("main", "01-photo-01.jpg", "Executive headshot with a statement necklace"),
+    image("main", "02-photo-02.jpg", "Executive headshot in a navy suit"),
+    image("main", "03-photo-03.jpg", "Environmental portrait of a team member by bookshelves"),
+    image("main", "04-photo-04.jpg", "Team member headshot in a navy top"),
+    image("main", "05-photo-05.jpg", "Executive seated portrait in the office"),
+    image("main", "06-photo-06.jpg", "Leader standing portrait in a modern lounge"),
+    image("main", "07-photo-07.jpg", "Smiling team member headshot"),
+    image("main", "08-photo-08.jpg", "Team member headshot with blonde hair"),
+    image("main", "09-photo-09.jpg", "Executive headshot in a black blazer"),
+    image("main", "10-photo-10.jpg", "Smiling executive headshot in a suit"),
   ],
 };

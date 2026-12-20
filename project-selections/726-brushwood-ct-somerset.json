@@ -17,9 +17,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A bright townhouse in Somerset — open stairs, a white kitchen and light from both ends.",
+  "description": "Real estate photography of 726 Brushwood Ct in Somerset, NJ — a bright, move-in-ready townhome listed by Tara DiBianca of Coldwell Banker Hearthside.",
   "intro": [
-    "A straightforward listing done properly: level verticals, true whites and every room in the order a buyer walks it."
+    "OM Media photographed this Somerset townhome in December 2026, room by room in the order a buyer walks it.",
+    "Wide, level frames show off the open stair, the kitchen with wood cabinetry, a cheerful red accent room and the community clubhouse."
   ],
   "shoots": [
     {
@@ -31,52 +32,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "726 Brushwood Ct, Somerset — photo 1"
+          "alt": "Front of 726 Brushwood Ct with a two-car garage"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "726 Brushwood Ct, Somerset — photo 2"
+          "alt": "Open living area with hardwood floors and a staircase"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "726 Brushwood Ct, Somerset — photo 3"
+          "alt": "Kitchen with warm wood cabinetry and a window over the sink"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "726 Brushwood Ct, Somerset — photo 4"
+          "alt": "Light-filled room with sliding doors to the deck"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "726 Brushwood Ct, Somerset — photo 5"
+          "alt": "Accent room painted bright red with white built-ins"
         },
         {
           "n": 24,
           "name": "photo-06",
-          "alt": "726 Brushwood Ct, Somerset — photo 6"
+          "alt": "Spacious bedroom with a ceiling fan and window"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "726 Brushwood Ct, Somerset — photo 7"
+          "alt": "Loft overlooking the main level"
         },
         {
           "n": 33,
           "name": "photo-08",
-          "alt": "726 Brushwood Ct, Somerset — photo 8"
+          "alt": "Hallway leading to the bath"
         },
         {
           "n": 37,
           "name": "photo-09",
-          "alt": "726 Brushwood Ct, Somerset — photo 9"
+          "alt": "Rear of the home with a deck and green lawn"
         },
         {
           "n": 42,
           "name": "photo-10",
-          "alt": "726 Brushwood Ct, Somerset — photo 10"
+          "alt": "Community clubhouse with a covered entrance"
         }
       ]
     }

@@ -10,9 +10,10 @@
   "services": [
     "Automotive photography"
   ],
-  "description": "A classic Camaro and its stablemates photographed in a field at sunset.",
+  "description": "Automotive photography of a gold 1967 Chevrolet Camaro SS near Doylestown, PA, shot at golden hour with detailed close-ups of the badges, engine and interior.",
   "intro": [
-    "A car shoot done like a portrait session: low sun, a field and chrome details."
+    "OM Media photographed this classic Camaro in April 2026, treating the car like a portrait subject.",
+    "Wide golden-hour frames in an open field give way to close-ups of the chrome badges, the V8 engine bay and the original steering wheel and gauges."
   ],
   "shoots": [
     {
@@ -24,52 +25,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Classic Camaro at Golden Hour — Doylestown — photo 1"
+          "alt": "Gold classic Camaro in a field at golden hour"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A Classic Camaro at Golden Hour — Doylestown — photo 2"
+          "alt": "Classic Camaro under a glowing sunset sky"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "A Classic Camaro at Golden Hour — Doylestown — photo 3"
+          "alt": "Front grille and SS badge of the Camaro"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "A Classic Camaro at Golden Hour — Doylestown — photo 4"
+          "alt": "Rear view of the gold Camaro"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "A Classic Camaro at Golden Hour — Doylestown — photo 5"
+          "alt": "Camaro fender badge detail"
         },
         {
           "n": 18,
           "name": "photo-06",
-          "alt": "A Classic Camaro at Golden Hour — Doylestown — photo 6"
+          "alt": "Vintage script emblem on white paint"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "A Classic Camaro at Golden Hour — Doylestown — photo 7"
+          "alt": "Classic Camaro dashboard and shifter"
         },
         {
           "n": 25,
           "name": "photo-08",
-          "alt": "A Classic Camaro at Golden Hour — Doylestown — photo 8"
+          "alt": "Chrome V8 engine bay"
         },
         {
           "n": 29,
           "name": "photo-09",
-          "alt": "A Classic Camaro at Golden Hour — Doylestown — photo 9"
+          "alt": "Original wood-rim steering wheel"
         },
         {
           "n": 32,
           "name": "photo-10",
-          "alt": "A Classic Camaro at Golden Hour — Doylestown — photo 10"
+          "alt": "Vintage pedals and floor detail"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "a-new-build-yardley-zaveta",
   title: "A Custom New Build — Yardley",
   description:
-    "A Zaveta custom home in Yardley, photographed for the builder’s social channels.",
+    "Photography of a new custom home by Zaveta Custom Homes in Yardley, PA — a sweeping staircase, open living spaces and designer kitchen finishes.",
   type: "Commercial",
 
   shoots: [
@@ -42,19 +42,20 @@ export const project: Project = {
   ],
 
   intro: [
-    "Content-day coverage of a house nearing finish: the landscaping going in, the stair, and the rooms before furniture.",
+    "OM Media photographed this Zaveta custom home in Yardley as it neared completion, capturing the curved staircase, bright open rooms and brass-and-stone finishes.",
+    "The set was created for the builder’s social channels to show the quality of the craftsmanship before move-in.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Custom New Build — Yardley — photo 1"),
-    image("main", "02-photo-02.jpg", "A Custom New Build — Yardley — photo 2"),
-    image("main", "03-photo-03.jpg", "A Custom New Build — Yardley — photo 3"),
-    image("main", "04-photo-04.jpg", "A Custom New Build — Yardley — photo 4"),
-    image("main", "05-photo-05.jpg", "A Custom New Build — Yardley — photo 5"),
-    image("main", "06-photo-06.jpg", "A Custom New Build — Yardley — photo 6"),
-    image("main", "07-photo-07.jpg", "A Custom New Build — Yardley — photo 7"),
-    image("main", "08-photo-08.jpg", "A Custom New Build — Yardley — photo 8"),
-    image("main", "09-photo-09.jpg", "A Custom New Build — Yardley — photo 9"),
-    image("main", "10-photo-10.jpg", "A Custom New Build — Yardley — photo 10"),
+    image("main", "01-photo-01.jpg", "Foyer with a curving staircase and French doors"),
+    image("main", "02-photo-02.jpg", "Open living room with wide-plank floors"),
+    image("main", "03-photo-03.jpg", "Bright upstairs landing with a white railing"),
+    image("main", "04-photo-04.jpg", "Spacious lower level ready for finishing"),
+    image("main", "05-photo-05.jpg", "Brass faucet on a marble kitchen counter"),
+    image("main", "06-photo-06.jpg", "Staircase rising beside tall windows"),
+    image("main", "07-photo-07.jpg", "Stair railing detail with turned balusters"),
+    image("main", "08-photo-08.jpg", "White cabinetry with brushed metal pulls"),
+    image("main", "09-photo-09.jpg", "Black vanity with brass fixtures"),
+    image("main", "10-photo-10.jpg", "Front of the new Zaveta home in Yardley"),
   ],
 };

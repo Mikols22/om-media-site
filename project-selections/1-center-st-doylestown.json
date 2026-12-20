@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1 Center St in Doylestown — listing photography for Clinton Polchan, March 2026.",
+  "description": "Real estate photography of 1 Center St in Doylestown, PA, listed by Clinton Polchan — photographed across four visits as units were refreshed and listed.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in March 2026: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1 Center St four times between March 2025 and March 2026.",
+    "Each set shows freshly updated living spaces, white kitchens and the grey-shingled exterior near the heart of Doylestown."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1 Center St, Doylestown — photo 1"
+          "alt": "Grey-shingled home at 1 Center St after rain"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "1 Center St, Doylestown — photo 2"
+          "alt": "Open living area with new floors"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "1 Center St, Doylestown — photo 3"
+          "alt": "Kitchen with white cabinets and granite"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "1 Center St, Doylestown — photo 4"
+          "alt": "Kitchen with stainless appliances"
         },
         {
           "n": 8,
           "name": "photo-05",
-          "alt": "1 Center St, Doylestown — photo 5"
+          "alt": "Bright room with white walls"
         },
         {
           "n": 10,
           "name": "photo-06",
-          "alt": "1 Center St, Doylestown — photo 6"
+          "alt": "Hallway and closet"
         },
         {
           "n": 12,
           "name": "photo-07",
-          "alt": "1 Center St, Doylestown — photo 7"
+          "alt": "Carpeted staircase"
         },
         {
           "n": 14,
           "name": "photo-08",
-          "alt": "1 Center St, Doylestown — photo 8"
+          "alt": "Side entry walkway"
         }
       ]
     },
@@ -83,42 +84,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1 Center St, Doylestown — photo 1"
+          "alt": "Front of the home and parking area"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "1 Center St, Doylestown — photo 2"
+          "alt": "Home from the corner of the lot"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "1 Center St, Doylestown — photo 3"
+          "alt": "Empty bedroom with new floors"
         },
         {
           "n": 5,
           "name": "photo-04",
-          "alt": "1 Center St, Doylestown — photo 4"
+          "alt": "Bright room with oak floors"
         },
         {
           "n": 7,
           "name": "photo-05",
-          "alt": "1 Center St, Doylestown — photo 5"
+          "alt": "White kitchen with a gas range"
         },
         {
           "n": 8,
           "name": "photo-06",
-          "alt": "1 Center St, Doylestown — photo 6"
+          "alt": "Kitchen with white cabinetry and windows"
         },
         {
           "n": 10,
           "name": "photo-07",
-          "alt": "1 Center St, Doylestown — photo 7"
+          "alt": "Bath with a glass shower"
         },
         {
           "n": 11,
           "name": "photo-08",
-          "alt": "1 Center St, Doylestown — photo 8"
+          "alt": "Bright bedroom with a window"
         }
       ]
     },
@@ -134,27 +135,27 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1 Center St, Doylestown — photo 1"
+          "alt": "Grey home among evergreens"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "1 Center St, Doylestown — photo 2"
+          "alt": "Shingled home with a covered porch"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "1 Center St, Doylestown — photo 3"
+          "alt": "Porch and front entry"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "1 Center St, Doylestown — photo 4"
+          "alt": "Home across the lawn"
         },
         {
           "n": 5,
           "name": "photo-05",
-          "alt": "1 Center St, Doylestown — photo 5"
+          "alt": "Driveway view of the house"
         }
       ]
     },
@@ -170,42 +171,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1 Center St, Doylestown — photo 1"
+          "alt": "Neighbouring yellow house and street"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "1 Center St, Doylestown — photo 2"
+          "alt": "Bright living space with windows"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "1 Center St, Doylestown — photo 3"
+          "alt": "Kitchen with new stainless appliances"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "1 Center St, Doylestown — photo 4"
+          "alt": "Open doorway between rooms"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "1 Center St, Doylestown — photo 5"
+          "alt": "Kitchen with granite counters"
         },
         {
           "n": 29,
           "name": "photo-06",
-          "alt": "1 Center St, Doylestown — photo 6"
+          "alt": "Bedroom with a ceiling light"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "1 Center St, Doylestown — photo 7"
+          "alt": "Kitchen corner with white cabinets"
         },
         {
           "n": 40,
           "name": "photo-08",
-          "alt": "1 Center St, Doylestown — photo 8"
+          "alt": "Side of the home with a ramp"
         }
       ]
     }

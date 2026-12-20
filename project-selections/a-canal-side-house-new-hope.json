@@ -16,9 +16,10 @@
     "Interior photography",
     "Styling photography"
   ],
-  "description": "A New Hope house by the canal, furnished and styled by its designer — purple, velvet and pattern.",
+  "description": "Interior design photography of a colourful New Hope, PA home by Susan Taylor of Be Susan Design — bold magenta, violet and teal rooms full of pattern.",
   "intro": [
-    "A designer’s house with a point of view: saturated colour, layered pattern and rooms that photograph like sets."
+    "OM Media photographed this New Hope home for Be Susan Design in September 2026.",
+    "It is a designer’s house with a confident point of view: a violet entry, a living room in magenta and animal print, and a serene teal bedroom."
   ],
   "shoots": [
     {
@@ -30,52 +31,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Canal-Side House — New Hope — photo 1"
+          "alt": "Violet entry hall with a statement mural"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A Canal-Side House — New Hope — photo 2"
+          "alt": "Entry console beneath dramatic floral art"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "A Canal-Side House — New Hope — photo 3"
+          "alt": "Living room with magenta chairs and a fireplace"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "A Canal-Side House — New Hope — photo 4"
+          "alt": "Living room styled with leopard print and plants"
         },
         {
           "n": 5,
           "name": "photo-05",
-          "alt": "A Canal-Side House — New Hope — photo 5"
+          "alt": "Dining nook beside tall windows"
         },
         {
           "n": 7,
           "name": "photo-06",
-          "alt": "A Canal-Side House — New Hope — photo 6"
+          "alt": "Bedroom with a teal velvet throw and gold wall art"
         },
         {
           "n": 8,
           "name": "photo-07",
-          "alt": "A Canal-Side House — New Hope — photo 7"
+          "alt": "Primary bedroom with a tufted grey headboard"
         },
         {
           "n": 9,
           "name": "photo-08",
-          "alt": "A Canal-Side House — New Hope — photo 8"
+          "alt": "Family room with a sectional and patterned rug"
         },
         {
           "n": 10,
           "name": "photo-09",
-          "alt": "A Canal-Side House — New Hope — photo 9"
+          "alt": "Orchid styled on a black tray"
         },
         {
           "n": 11,
           "name": "photo-10",
-          "alt": "A Canal-Side House — New Hope — photo 10"
+          "alt": "Plum drapery detail by a sunny window"
         }
       ]
     }

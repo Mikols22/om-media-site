@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "a-showroom-conshohocken",
   title: "A Dramatic Design Showroom — Conshohocken",
   description:
-    "A design showroom in Conshohocken — a suspended fireplace, a steel stair and a double-height room.",
+    "Interior photography of Gacek Design’s showroom in Conshohocken, PA — a suspended fireplace, floating steel stair and double-height living space.",
   type: "Commercial",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "A full day in a space built to show off: the hanging fireplace is the centrepiece and the set is built around it.",
+    "OM Media photographed Gacek Design’s Conshohocken showroom over a full day in September 2026.",
+    "The centrepiece is a suspended black fireplace beneath a steel stair, framed by layered lounge seating, a billiards room and a sleek conference space.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Dramatic Design Showroom — Conshohocken — photo 1"),
-    image("main", "02-photo-02.jpg", "A Dramatic Design Showroom — Conshohocken — photo 2"),
-    image("main", "03-photo-03.jpg", "A Dramatic Design Showroom — Conshohocken — photo 3"),
-    image("main", "04-photo-04.jpg", "A Dramatic Design Showroom — Conshohocken — photo 4"),
-    image("main", "05-photo-05.jpg", "A Dramatic Design Showroom — Conshohocken — photo 5"),
-    image("main", "06-photo-06.jpg", "A Dramatic Design Showroom — Conshohocken — photo 6"),
-    image("main", "07-photo-07.jpg", "A Dramatic Design Showroom — Conshohocken — photo 7"),
-    image("main", "08-photo-08.jpg", "A Dramatic Design Showroom — Conshohocken — photo 8"),
+    image("main", "01-photo-01.jpg", "Double-height showroom with a suspended black fireplace"),
+    image("main", "02-photo-02.jpg", "Hanging fireplace surrounded by curved lounge chairs"),
+    image("main", "03-photo-03.jpg", "Floating steel staircase above the lounge"),
+    image("main", "04-photo-04.jpg", "Sunken lounge with a curved sectional sofa"),
+    image("main", "05-photo-05.jpg", "Linear fireplace wall with walnut cabinetry"),
+    image("main", "06-photo-06.jpg", "Living area with a navy sofa and glass coffee table"),
+    image("main", "07-photo-07.jpg", "Billiards room off the main showroom"),
+    image("main", "08-photo-08.jpg", "Conference room with a long dark table"),
   ],
 };

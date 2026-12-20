@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A renovated school gymnasium and support spaces in Princeton by Ford 3 Architects — timber trusses, blue walls and a new stair.",
+  "description": "Architectural photography of a school gymnasium and campus spaces in Princeton, NJ, designed by Ford 3 Architects.",
   "intro": [
-    "The timber-roofed gym is the star, with the locker room, stair and cafeteria following."
+    "OM Media photographed this school project for Ford 3 Architects.",
+    "A timber-trussed gym, fitness room, stone corridors and bright classrooms show how the architects brought new life to the campus."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A School Gymnasium — Princeton — photo 1"
+          "alt": "Gymnasium under timber trusses with a basketball court"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A School Gymnasium — Princeton — photo 2"
+          "alt": "Gym with arched windows and blue padding"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "A School Gymnasium — Princeton — photo 3"
+          "alt": "Locker room shower"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "A School Gymnasium — Princeton — photo 4"
+          "alt": "Fitness room with equipment"
         },
         {
           "n": 30,
           "name": "photo-05",
-          "alt": "A School Gymnasium — Princeton — photo 5"
+          "alt": "Stone corridor with wood doors"
         },
         {
           "n": 37,
           "name": "photo-06",
-          "alt": "A School Gymnasium — Princeton — photo 6"
+          "alt": "Hall with arched windows"
         },
         {
           "n": 45,
           "name": "photo-07",
-          "alt": "A School Gymnasium — Princeton — photo 7"
+          "alt": "Bright classroom with desks"
         },
         {
           "n": 52,
           "name": "photo-08",
-          "alt": "A School Gymnasium — Princeton — photo 8"
+          "alt": "Common room with tables"
         }
       ]
     }

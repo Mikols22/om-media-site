@@ -16,9 +16,10 @@
     "Interior photography",
     "Social media content"
   ],
-  "description": "A renovated stone house outside New Hope — reclaimed wood, a calm bedroom and a new entry.",
+  "description": "Interior photography of a restored stone house near New Hope, PA by Freedom General Contracting — a sage kitchen, bright living room and spa-like baths.",
   "intro": [
-    "Social content for the builder covering the finished rooms of a careful renovation."
+    "OM Media photographed this renovation for Freedom General Contracting in March 2026.",
+    "Sage green cabinetry, a sunny living room and crisp white baths show a careful renovation that respects the house."
   ],
   "shoots": [
     {
@@ -30,52 +31,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Restored Stone House — New Hope — photo 1"
+          "alt": "Sage green kitchen with a stainless hood"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A Restored Stone House — New Hope — photo 2"
+          "alt": "Built-in sage cabinetry with a coffee bar"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A Restored Stone House — New Hope — photo 3"
+          "alt": "Bright living room with garden views"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A Restored Stone House — New Hope — photo 4"
+          "alt": "Clean white closet doors"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "A Restored Stone House — New Hope — photo 5"
+          "alt": "White sink and quartz counter"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "A Restored Stone House — New Hope — photo 6"
+          "alt": "Bath with a modern toilet and tile wall"
         },
         {
           "n": 24,
           "name": "photo-07",
-          "alt": "A Restored Stone House — New Hope — photo 7"
+          "alt": "Double vanity with white cabinetry"
         },
         {
           "n": 28,
           "name": "photo-08",
-          "alt": "A Restored Stone House — New Hope — photo 8"
+          "alt": "Sage cabinet crown moulding detail"
         },
         {
           "n": 32,
           "name": "photo-09",
-          "alt": "A Restored Stone House — New Hope — photo 9"
+          "alt": "Walk-in shower with matte black fixtures"
         },
         {
           "n": 36,
           "name": "photo-10",
-          "alt": "A Restored Stone House — New Hope — photo 10"
+          "alt": "White panelled door detail"
         }
       ]
     }

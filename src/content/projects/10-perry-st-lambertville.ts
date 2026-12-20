@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "10-perry-st-lambertville",
   title: "10 Perry St, Lambertville",
   description:
-    "10 Perry St in Lambertville — listing photography for Revi Haviv, February 2026.",
+    "Real estate photography of 10 Perry St, an updated home in Lambertville, NJ, listed by Revi Haviv.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Revi Haviv's listing in February 2026: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Lambertville home in February 2026.",
+    "Bright open living, a grey kitchen, a sunroom and a tidy stone patio make it an easy, light-filled house just steps from town.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "10 Perry St, Lambertville — photo 1"),
-    image("main", "02-photo-02.jpg", "10 Perry St, Lambertville — photo 2"),
-    image("main", "03-photo-03.jpg", "10 Perry St, Lambertville — photo 3"),
-    image("main", "04-photo-04.jpg", "10 Perry St, Lambertville — photo 4"),
-    image("main", "05-photo-05.jpg", "10 Perry St, Lambertville — photo 5"),
-    image("main", "06-photo-06.jpg", "10 Perry St, Lambertville — photo 6"),
-    image("main", "07-photo-07.jpg", "10 Perry St, Lambertville — photo 7"),
-    image("main", "08-photo-08.jpg", "10 Perry St, Lambertville — photo 8"),
+    image("main", "01-photo-01.jpg", "Front of 10 Perry St with a stone patio"),
+    image("main", "02-photo-02.jpg", "Open living and dining area"),
+    image("main", "03-photo-03.jpg", "Grey kitchen with stainless appliances"),
+    image("main", "04-photo-04.jpg", "Sunroom with wide windows"),
+    image("main", "05-photo-05.jpg", "Stair with black balusters"),
+    image("main", "06-photo-06.jpg", "Bright bedroom with white bedding"),
+    image("main", "07-photo-07.jpg", "Pink flowers styled on a table"),
+    image("main", "08-photo-08.jpg", "Patio and neighbouring homes"),
   ],
 };

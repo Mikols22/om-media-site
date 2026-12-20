@@ -15,9 +15,10 @@
   "services": [
     "Interior photography"
   ],
-  "description": "A charcoal kitchen in Pipersville, shared between the builder and the designer.",
+  "description": "Interior photography of a moody designer kitchen in Pipersville, PA — charcoal cabinetry, marble and warm oak floors by JR Maxwell Builders and Color and Crown.",
   "intro": [
-    "Black cabinetry, brass and warm oak floors — photographed for both the builder and the designer."
+    "OM Media photographed this kitchen in May 2026 for the builder and the designer.",
+    "Charcoal cabinetry, a marble backsplash and a black marble fireplace give the home a rich, enveloping mood brightened by tall windows."
   ],
   "shoots": [
     {
@@ -29,52 +30,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Moody Designer Kitchen — Pipersville — photo 1"
+          "alt": "Moody kitchen seen through an arched doorway"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A Moody Designer Kitchen — Pipersville — photo 2"
+          "alt": "Charcoal cabinetry with a marble counter"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "A Moody Designer Kitchen — Pipersville — photo 3"
+          "alt": "Living room with a black marble fireplace"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "A Moody Designer Kitchen — Pipersville — photo 4"
+          "alt": "Blue powder room with a wood vanity"
         },
         {
           "n": 29,
           "name": "photo-05",
-          "alt": "A Moody Designer Kitchen — Pipersville — photo 5"
+          "alt": "Range wall with marble backsplash and open shelves"
         },
         {
           "n": 37,
           "name": "photo-06",
-          "alt": "A Moody Designer Kitchen — Pipersville — photo 6"
+          "alt": "Black fireplace with veined marble surround"
         },
         {
           "n": 44,
           "name": "photo-07",
-          "alt": "A Moody Designer Kitchen — Pipersville — photo 7"
+          "alt": "Organised kitchen drawer with storage inserts"
         },
         {
           "n": 51,
           "name": "photo-08",
-          "alt": "A Moody Designer Kitchen — Pipersville — photo 8"
+          "alt": "Warm oak floor detail by the cabinets"
         },
         {
           "n": 58,
           "name": "photo-09",
-          "alt": "A Moody Designer Kitchen — Pipersville — photo 9"
+          "alt": "Black kitchen cabinets beneath a bright window"
         },
         {
           "n": 65,
           "name": "photo-10",
-          "alt": "A Moody Designer Kitchen — Pipersville — photo 10"
+          "alt": "Arched view into the kitchen and breakfast area"
         }
       ]
     }

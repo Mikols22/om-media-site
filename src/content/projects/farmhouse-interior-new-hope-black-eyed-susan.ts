@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "farmhouse-interior-new-hope-black-eyed-susan",
-  title: "A Farmhouse Interior — New Hope",
+  title: "A Vaulted Farmhouse Great Room — New Hope",
   description:
-    "An open farmhouse interior in New Hope styled by Black Eyed Susan Style — a long island, a dining room under a chandelier and a vaulted living room.",
+    "Interior design photography of a farmhouse great room and kitchen outside New Hope, PA, styled by Susan Taylor — vaulted timber trusses, a stone fireplace and navy velvet chairs.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Warm wood floors, timber trusses and a calm palette, styled down to the table settings.",
+    "OM Media photographed this farmhouse in February 2026 for Susan Taylor’s Black Eyed Susan Style.",
+    "A long white kitchen island, a formal dining room and a vaulted great room under timber trusses make it warm, polished and made for gathering.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Farmhouse Interior — New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "A Farmhouse Interior — New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "A Farmhouse Interior — New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "A Farmhouse Interior — New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "A Farmhouse Interior — New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "A Farmhouse Interior — New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "A Farmhouse Interior — New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "A Farmhouse Interior — New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Long kitchen island with black counter stools"),
+    image("main", "02-photo-02.jpg", "Kitchen island with pendant lights"),
+    image("main", "03-photo-03.jpg", "White kitchen with beadboard island"),
+    image("main", "04-photo-04.jpg", "Dining room with white chairs and a chandelier"),
+    image("main", "05-photo-05.jpg", "Vaulted great room with timber trusses and navy chairs"),
+    image("main", "06-photo-06.jpg", "Great room with a stone fireplace"),
+    image("main", "07-photo-07.jpg", "Bright hallway with built-in storage"),
+    image("main", "08-photo-08.jpg", "Primary bedroom with a tufted bed"),
   ],
 };

@@ -16,9 +16,10 @@
   "services": [
     "Interior photography"
   ],
-  "description": "A design showroom in Conshohocken — a suspended fireplace, a steel stair and a double-height room.",
+  "description": "Interior photography of Gacek Design’s showroom in Conshohocken, PA — a suspended fireplace, floating steel stair and double-height living space.",
   "intro": [
-    "A full day in a space built to show off: the hanging fireplace is the centrepiece and the set is built around it."
+    "OM Media photographed Gacek Design’s Conshohocken showroom over a full day in September 2026.",
+    "The centrepiece is a suspended black fireplace beneath a steel stair, framed by layered lounge seating, a billiards room and a sleek conference space."
   ],
   "shoots": [
     {
@@ -30,42 +31,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Dramatic Design Showroom — Conshohocken — photo 1"
+          "alt": "Double-height showroom with a suspended black fireplace"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A Dramatic Design Showroom — Conshohocken — photo 2"
+          "alt": "Hanging fireplace surrounded by curved lounge chairs"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "A Dramatic Design Showroom — Conshohocken — photo 3"
+          "alt": "Floating steel staircase above the lounge"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "A Dramatic Design Showroom — Conshohocken — photo 4"
+          "alt": "Sunken lounge with a curved sectional sofa"
         },
         {
           "n": 5,
           "name": "photo-05",
-          "alt": "A Dramatic Design Showroom — Conshohocken — photo 5"
+          "alt": "Linear fireplace wall with walnut cabinetry"
         },
         {
           "n": 6,
           "name": "photo-06",
-          "alt": "A Dramatic Design Showroom — Conshohocken — photo 6"
+          "alt": "Living area with a navy sofa and glass coffee table"
         },
         {
           "n": 7,
           "name": "photo-07",
-          "alt": "A Dramatic Design Showroom — Conshohocken — photo 7"
+          "alt": "Billiards room off the main showroom"
         },
         {
           "n": 8,
           "name": "photo-08",
-          "alt": "A Dramatic Design Showroom — Conshohocken — photo 8"
+          "alt": "Conference room with a long dark table"
         }
       ]
     }

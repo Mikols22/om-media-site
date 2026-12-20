@@ -10,9 +10,10 @@
   "services": [
     "Branding photography"
   ],
-  "description": "Launch campaign photography for a new real estate brokerage — the team at work in its new office.",
+  "description": "Brand and launch photography for Innovate Real Estate in Bucks County, PA — the agent team at work and individual portraits in the new office.",
   "intro": [
-    "Brand photography for a launch: candid meetings, the team and the new space."
+    "OM Media photographed the launch campaign for Innovate Real Estate, a new brokerage, in July 2026.",
+    "The set pairs candid team meetings around the conference table with polished agent portraits against the brand’s black-and-green wall."
   ],
   "shoots": [
     {
@@ -24,52 +25,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Brokerage Launch — Innovate Real Estate — photo 1"
+          "alt": "Innovate Real Estate team meeting in the conference room"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "Brokerage Launch — Innovate Real Estate — photo 2"
+          "alt": "Agents reviewing documents beside the Innovate logo wall"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "Brokerage Launch — Innovate Real Estate — photo 3"
+          "alt": "Team discussion around a wood conference table"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "Brokerage Launch — Innovate Real Estate — photo 4"
+          "alt": "Agents collaborating at a meeting"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "Brokerage Launch — Innovate Real Estate — photo 5"
+          "alt": "Two agents smiling during a client consultation"
         },
         {
           "n": 33,
           "name": "photo-06",
-          "alt": "Brokerage Launch — Innovate Real Estate — photo 6"
+          "alt": "Agent portrait in front of the Innovate brand wall"
         },
         {
           "n": 39,
           "name": "photo-07",
-          "alt": "Brokerage Launch — Innovate Real Estate — photo 7"
+          "alt": "Agent portrait in a blue blazer"
         },
         {
           "n": 45,
           "name": "photo-08",
-          "alt": "Brokerage Launch — Innovate Real Estate — photo 8"
+          "alt": "Agent headshot against a black wall"
         },
         {
           "n": 52,
           "name": "photo-09",
-          "alt": "Brokerage Launch — Innovate Real Estate — photo 9"
+          "alt": "Agent portrait in a colourful scarf"
         },
         {
           "n": 58,
           "name": "photo-10",
-          "alt": "Brokerage Launch — Innovate Real Estate — photo 10"
+          "alt": "Full Innovate Real Estate team around the conference table"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "215 Nockamixon Rd in Kintnersville — listing photography for Revi Haviv, April 2026.",
+  "description": "Real estate photography of 215 Nockamixon Rd, a Bucks County farm property in Kintnersville, PA with rolling fields and a classic bank barn, listed by Revi Haviv.",
   "intro": [
-    "Photographed for Revi Haviv's listing in April 2026: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Kintnersville property in April 2026.",
+    "Drone views show the farmhouse surrounded by open fields, while the set also covers the long porch, the stone bank barn and the warm wood-panelled interiors."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "215 Nockamixon Rd, Kintnersville — photo 1"
+          "alt": "Aerial view of the farmhouse and rolling fields"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "215 Nockamixon Rd, Kintnersville — photo 2"
+          "alt": "Drone view over the farm fields and lane"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "215 Nockamixon Rd, Kintnersville — photo 3"
+          "alt": "Stone and white bank barn"
         },
         {
           "n": 30,
           "name": "photo-04",
-          "alt": "215 Nockamixon Rd, Kintnersville — photo 4"
+          "alt": "Long covered porch overlooking the lawn"
         },
         {
           "n": 39,
           "name": "photo-05",
-          "alt": "215 Nockamixon Rd, Kintnersville — photo 5"
+          "alt": "Garages and outbuildings under a blue sky"
         },
         {
           "n": 49,
           "name": "photo-06",
-          "alt": "215 Nockamixon Rd, Kintnersville — photo 6"
+          "alt": "Wood-panelled dining room with a chandelier"
         },
         {
           "n": 58,
           "name": "photo-07",
-          "alt": "215 Nockamixon Rd, Kintnersville — photo 7"
+          "alt": "Bedroom with a quilt and blue trim"
         },
         {
           "n": 68,
           "name": "photo-08",
-          "alt": "215 Nockamixon Rd, Kintnersville — photo 8"
+          "alt": "Inside the timber-framed barn"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "raritan-commons-flemington",
   title: "Raritan Commons — Flemington",
   description:
-    "Raritan Commons office park, photographed from the air.",
+    "Architectural and drone photography of Raritan Commons, an office park in Flemington, NJ, for Larken Associates.",
   type: "Commercial",
 
   shoots: [
@@ -36,19 +36,20 @@ export const project: Project = {
 
 
   intro: [
-    "Aerial coverage of the buildings, the parking and the setting for leasing material.",
+    "OM Media photographed Raritan Commons in May 2026 for its leasing team.",
+    "Aerial views of the brick buildings and wooded grounds are paired with interiors — the lobby lounge, skylit atrium corridor and modern restrooms.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Raritan Commons — Flemington — photo 1"),
-    image("main", "02-photo-02.jpg", "Raritan Commons — Flemington — photo 2"),
-    image("main", "03-photo-03.jpg", "Raritan Commons — Flemington — photo 3"),
-    image("main", "04-photo-04.jpg", "Raritan Commons — Flemington — photo 4"),
-    image("main", "05-photo-05.jpg", "Raritan Commons — Flemington — photo 5"),
-    image("main", "06-photo-06.jpg", "Raritan Commons — Flemington — photo 6"),
-    image("main", "07-photo-07.jpg", "Raritan Commons — Flemington — photo 7"),
-    image("main", "08-photo-08.jpg", "Raritan Commons — Flemington — photo 8"),
-    image("main", "09-photo-09.jpg", "Raritan Commons — Flemington — photo 9"),
-    image("main", "10-photo-10.jpg", "Raritan Commons — Flemington — photo 10"),
+    image("main", "01-photo-01.jpg", "Raritan Commons brick office building from the drive"),
+    image("main", "02-photo-02.jpg", "Aerial view of the office park among trees"),
+    image("main", "03-photo-03.jpg", "Raritan Commons entrance sign on the lawn"),
+    image("main", "04-photo-04.jpg", "Lobby lounge with white chairs and art"),
+    image("main", "05-photo-05.jpg", "Modern restroom with wood partitions"),
+    image("main", "06-photo-06.jpg", "Bright corridor with elevators"),
+    image("main", "07-photo-07.jpg", "Skylit atrium corridor lined with offices"),
+    image("main", "08-photo-08.jpg", "Two-storey brick office building"),
+    image("main", "09-photo-09.jpg", "Office building and parking under a blue sky"),
+    image("main", "10-photo-10.jpg", "Brick and glass entrance detail"),
   ],
 };

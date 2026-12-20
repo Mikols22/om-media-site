@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "townhome-community-williamstown",
   title: "A Townhome Community — Williamstown",
   description:
-    "A new townhome community under construction in Williamstown for Ryan Homes, shot in the snow from the ground and the air.",
+    "Drone and construction photography of a new Ryan Homes townhome community in Williamstown, NJ, captured in winter.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Progress photography for the builder: the finished blocks, the next phase going up and the site from above.",
+    "OM Media photographed this Ryan Homes community from the air in the snow.",
+    "The set shows rows of new townhomes taking shape, the site plan and the entrance sign.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Townhome Community — Williamstown — photo 1"),
-    image("main", "02-photo-02.jpg", "A Townhome Community — Williamstown — photo 2"),
-    image("main", "03-photo-03.jpg", "A Townhome Community — Williamstown — photo 3"),
-    image("main", "04-photo-04.jpg", "A Townhome Community — Williamstown — photo 4"),
-    image("main", "05-photo-05.jpg", "A Townhome Community — Williamstown — photo 5"),
-    image("main", "06-photo-06.jpg", "A Townhome Community — Williamstown — photo 6"),
-    image("main", "07-photo-07.jpg", "A Townhome Community — Williamstown — photo 7"),
-    image("main", "08-photo-08.jpg", "A Townhome Community — Williamstown — photo 8"),
+    image("main", "01-photo-01.jpg", "New townhomes in the snow"),
+    image("main", "02-photo-02.jpg", "Aerial view of the community under construction"),
+    image("main", "03-photo-03.jpg", "Townhome rows from above"),
+    image("main", "04-photo-04.jpg", "White townhomes and snowy lots"),
+    image("main", "05-photo-05.jpg", "Site work in the snow from above"),
+    image("main", "06-photo-06.jpg", "Community entrance sign"),
+    image("main", "07-photo-07.jpg", "Aerial view of the development"),
+    image("main", "08-photo-08.jpg", "Finished townhome row"),
   ],
 };

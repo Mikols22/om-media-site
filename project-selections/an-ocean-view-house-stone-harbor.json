@@ -15,9 +15,10 @@
   "services": [
     "Interior photography"
   ],
-  "description": "A Stone Harbor house with glass walls onto the ocean, furnished by Outside Interiors.",
+  "description": "Interior photography of a modern Stone Harbor, NJ beach house furnished by Outside Interiors — floor-to-ceiling glass, ocean views and a plunge pool terrace.",
   "intro": [
-    "Every main room faces the water, so the set is about holding the view and the interior in one frame."
+    "OM Media photographed this Stone Harbor home for Outside Interiors in June 2026.",
+    "Every main room opens to the Atlantic through walls of glass, so the set holds the interior and the ocean view in one frame — living room, kitchen, baths and the rooftop pool."
   ],
   "shoots": [
     {
@@ -29,52 +30,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "An Ocean-View House — Stone Harbor — photo 1"
+          "alt": "Living room with floor-to-ceiling glass facing the ocean"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "An Ocean-View House — Stone Harbor — photo 2"
+          "alt": "Second living area with white sofas and dune views"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "An Ocean-View House — Stone Harbor — photo 3"
+          "alt": "Kitchen with white cabinetry and counter stools by the windows"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "An Ocean-View House — Stone Harbor — photo 4"
+          "alt": "Dining area beside the kitchen with ocean views"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "An Ocean-View House — Stone Harbor — photo 5"
+          "alt": "Bright bath with a white vanity"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "An Ocean-View House — Stone Harbor — photo 6"
+          "alt": "Sitting room with a ceiling fan and water views"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "An Ocean-View House — Stone Harbor — photo 7"
+          "alt": "Marble vanity with a round brass mirror"
         },
         {
           "n": 31,
           "name": "photo-08",
-          "alt": "An Ocean-View House — Stone Harbor — photo 8"
+          "alt": "Terrace plunge pool under a black pergola"
         },
         {
           "n": 35,
           "name": "photo-09",
-          "alt": "An Ocean-View House — Stone Harbor — photo 9"
+          "alt": "Modern exterior of the house among the dunes"
         },
         {
           "n": 39,
           "name": "photo-10",
-          "alt": "An Ocean-View House — Stone Harbor — photo 10"
+          "alt": "Light oak staircase with a glass rail"
         }
       ]
     }

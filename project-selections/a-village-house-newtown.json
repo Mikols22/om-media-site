@@ -16,9 +16,10 @@
     "Interior photography",
     "Social media reels"
   ],
-  "description": "An 1800 house in Newtown village, photographed twice — a green kitchen and the restored rooms around it.",
+  "description": "Interior design photography of a historic 1800s home in Newtown, PA by Bare Root Design and Village Handcrafted Cabinetry — a deep green kitchen, exposed brick and restored rooms.",
   "intro": [
-    "Two shoots at the same old house, months apart, for the designer and the cabinetmaker who worked on it."
+    "OM Media photographed this Newtown village home twice in 2026, for the interior designer and the cabinetmaker who restored it.",
+    "A deep green island, walnut cabinetry and marble counters sit alongside original exposed brick, timber beams and the home’s historic facade."
   ],
   "shoots": [
     {
@@ -30,52 +31,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Historic Village Home — Newtown — photo 1"
+          "alt": "Kitchen with a deep green island and wood floors"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A Historic Village Home — Newtown — photo 2"
+          "alt": "Walnut cabinetry beside the kitchen"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "A Historic Village Home — Newtown — photo 3"
+          "alt": "Marble-topped green island with brass hardware"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "A Historic Village Home — Newtown — photo 4"
+          "alt": "Green cabinet detail with brass pulls"
         },
         {
           "n": 9,
           "name": "photo-05",
-          "alt": "A Historic Village Home — Newtown — photo 5"
+          "alt": "Walnut cabinet with turned feet"
         },
         {
           "n": 10,
           "name": "photo-06",
-          "alt": "A Historic Village Home — Newtown — photo 6"
+          "alt": "Exposed brick wall with a window"
         },
         {
           "n": 12,
           "name": "photo-07",
-          "alt": "A Historic Village Home — Newtown — photo 7"
+          "alt": "Green built-ins beside a brick wall"
         },
         {
           "n": 14,
           "name": "photo-08",
-          "alt": "A Historic Village Home — Newtown — photo 8"
+          "alt": "Marble backsplash with brass wall faucet"
         },
         {
           "n": 16,
           "name": "photo-09",
-          "alt": "A Historic Village Home — Newtown — photo 9"
+          "alt": "Green island and walnut cabinetry under timber beams"
         },
         {
           "n": 18,
           "name": "photo-10",
-          "alt": "A Historic Village Home — Newtown — photo 10"
+          "alt": "Bright kitchen with white perimeter cabinets"
         }
       ]
     },
@@ -88,52 +89,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Historic Village Home — Newtown — photo 1"
+          "alt": "Historic home glowing at dusk"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A Historic Village Home — Newtown — photo 2"
+          "alt": "Green kitchen island with bar stools"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "A Historic Village Home — Newtown — photo 3"
+          "alt": "Dining room with antique table and art"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "A Historic Village Home — Newtown — photo 4"
+          "alt": "Sitting area with a vintage chair and art"
         },
         {
           "n": 25,
           "name": "photo-05",
-          "alt": "A Historic Village Home — Newtown — photo 5"
+          "alt": "Green pantry cabinets with brass hardware"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "A Historic Village Home — Newtown — photo 6"
+          "alt": "Brick wall and green cabinetry detail"
         },
         {
           "n": 38,
           "name": "photo-07",
-          "alt": "A Historic Village Home — Newtown — photo 7"
+          "alt": "Framed art above a dining chair"
         },
         {
           "n": 44,
           "name": "photo-08",
-          "alt": "A Historic Village Home — Newtown — photo 8"
+          "alt": "Walnut cabinet with green panelling"
         },
         {
           "n": 50,
           "name": "photo-09",
-          "alt": "A Historic Village Home — Newtown — photo 9"
+          "alt": "Timber posts and a painted antique door"
         },
         {
           "n": 56,
           "name": "photo-10",
-          "alt": "A Historic Village Home — Newtown — photo 10"
+          "alt": "Front of the historic Newtown home"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "a-custom-kitchen-ambler",
   title: "A White Oak & Marble Kitchen — Ambler",
   description:
-    "A white-oak and marble kitchen in Ambler for the builder who made it.",
+    "Interior photography of a rift white oak and marble kitchen in Ambler, PA, built by Long Custom Building.",
   type: "Commercial",
 
   shoots: [
@@ -43,13 +43,14 @@ export const project: Project = {
   ],
 
   intro: [
-    "Rift oak, a marble slab backsplash and a range wall — photographed for the builder’s portfolio.",
+    "OM Media photographed this kitchen for Long Custom Building in September 2026.",
+    "Warm white oak cabinetry, a marble slab backsplash and a wide island make it a showpiece of the builder’s finish work.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A White Oak & Marble Kitchen — Ambler — photo 1"),
-    image("main", "02-photo-02.jpg", "A White Oak & Marble Kitchen — Ambler — photo 2"),
-    image("main", "03-photo-03.jpg", "A White Oak & Marble Kitchen — Ambler — photo 3"),
-    image("main", "04-photo-04.jpg", "A White Oak & Marble Kitchen — Ambler — photo 4"),
+    image("main", "01-photo-01.jpg", "White oak kitchen with a marble slab backsplash"),
+    image("main", "02-photo-02.jpg", "Marble backsplash and oak cabinetry in soft daylight"),
+    image("main", "03-photo-03.jpg", "White oak island with a marble top"),
+    image("main", "04-photo-04.jpg", "Kitchen island and range wall from the window side"),
   ],
 };

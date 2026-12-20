@@ -12,9 +12,10 @@
     "Twilight photography",
     "Drone photography"
   ],
-  "description": "A residential community in Hillsborough photographed from the air at dusk, pool lit and windows on.",
+  "description": "Twilight drone and architectural photography of a luxury apartment community in Hillsborough Township, NJ — lit pool courtyard, townhome rows and resident amenities.",
   "intro": [
-    "A twilight shoot timed to the ten minutes when the sky and the buildings balance."
+    "OM Media photographed this Hillsborough community at dusk in July 2026, timing the flight to the few minutes when the sky and the lit windows balance.",
+    "The set covers the resort-style pool, the clubhouse terrace and the neighbourhood from above, made for the property’s leasing and marketing."
   ],
   "shoots": [
     {
@@ -26,52 +27,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "An Apartment Community at Twilight — Hillsborough — photo 1"
+          "alt": "Aerial twilight view of the apartment community and lit pool"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "An Apartment Community at Twilight — Hillsborough — photo 2"
+          "alt": "Drone view over the pool courtyard at dusk"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "An Apartment Community at Twilight — Hillsborough — photo 3"
+          "alt": "Clubhouse terrace glowing at twilight"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "An Apartment Community at Twilight — Hillsborough — photo 4"
+          "alt": "Wide aerial of the community at sunset"
         },
         {
           "n": 13,
           "name": "photo-05",
-          "alt": "An Apartment Community at Twilight — Hillsborough — photo 5"
+          "alt": "Pool deck and townhomes lit at dusk from above"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "An Apartment Community at Twilight — Hillsborough — photo 6"
+          "alt": "Balcony view over the courtyard at twilight"
         },
         {
           "n": 20,
           "name": "photo-07",
-          "alt": "An Apartment Community at Twilight — Hillsborough — photo 7"
+          "alt": "Pool courtyard with lounge chairs at dusk"
         },
         {
           "n": 23,
           "name": "photo-08",
-          "alt": "An Apartment Community at Twilight — Hillsborough — photo 8"
+          "alt": "Resident pool surrounded by townhomes at twilight"
         },
         {
           "n": 26,
           "name": "photo-09",
-          "alt": "An Apartment Community at Twilight — Hillsborough — photo 9"
+          "alt": "Ground-level view of the pool and buildings"
         },
         {
           "n": 29,
           "name": "photo-10",
-          "alt": "An Apartment Community at Twilight — Hillsborough — photo 10"
+          "alt": "Covered patio with dining tables beside the pool"
         }
       ]
     }

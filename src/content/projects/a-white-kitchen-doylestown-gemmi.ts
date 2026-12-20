@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "a-white-kitchen-doylestown-gemmi",
   title: "A Bright White Kitchen — Doylestown",
   description:
-    "A bright white kitchen renovation in Doylestown for Gemmi Construction.",
+    "Interior photography of a bright white kitchen renovation in Doylestown, PA by Gemmi Construction, with a bold floral powder room.",
   type: "Commercial",
 
   shoots: [
@@ -43,19 +43,20 @@ export const project: Project = {
   ],
 
   intro: [
-    "Dark island, white perimeter and big windows onto the yard.",
+    "OM Media photographed this Doylestown renovation for Gemmi Construction in August 2026.",
+    "A bright white kitchen and dining room open to the yard, balanced by a dramatic floral-papered powder room and a sleek fireplace wall.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Bright White Kitchen — Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "A Bright White Kitchen — Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "A Bright White Kitchen — Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "A Bright White Kitchen — Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "A Bright White Kitchen — Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "A Bright White Kitchen — Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "A Bright White Kitchen — Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "A Bright White Kitchen — Doylestown — photo 8"),
-    image("main", "09-photo-09.jpg", "A Bright White Kitchen — Doylestown — photo 9"),
-    image("main", "10-photo-10.jpg", "A Bright White Kitchen — Doylestown — photo 10"),
+    image("main", "01-photo-01.jpg", "Dining room with a wood table beside the white kitchen"),
+    image("main", "02-photo-02.jpg", "White kitchen with a dark island"),
+    image("main", "03-photo-03.jpg", "Powder room with dramatic floral wallpaper"),
+    image("main", "04-photo-04.jpg", "Linear fireplace with a framed print above"),
+    image("main", "05-photo-05.jpg", "Counter stool against a charcoal wall"),
+    image("main", "06-photo-06.jpg", "White kitchen cabinetry under a vaulted ceiling"),
+    image("main", "07-photo-07.jpg", "Kitchen with white cabinets and stainless appliances"),
+    image("main", "08-photo-08.jpg", "Wood stools at a dark breakfast nook"),
+    image("main", "09-photo-09.jpg", "Floral wallpaper detail in reds and greens"),
+    image("main", "10-photo-10.jpg", "Clean white stair wall with an oak handrail"),
   ],
 };

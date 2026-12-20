@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "10 Perry St in Lambertville — listing photography for Revi Haviv, February 2026.",
+  "description": "Real estate photography of 10 Perry St, an updated home in Lambertville, NJ, listed by Revi Haviv.",
   "intro": [
-    "Photographed for Revi Haviv's listing in February 2026: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Lambertville home in February 2026.",
+    "Bright open living, a grey kitchen, a sunroom and a tidy stone patio make it an easy, light-filled house just steps from town."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "10 Perry St, Lambertville — photo 1"
+          "alt": "Front of 10 Perry St with a stone patio"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "10 Perry St, Lambertville — photo 2"
+          "alt": "Open living and dining area"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "10 Perry St, Lambertville — photo 3"
+          "alt": "Grey kitchen with stainless appliances"
         },
         {
           "n": 26,
           "name": "photo-04",
-          "alt": "10 Perry St, Lambertville — photo 4"
+          "alt": "Sunroom with wide windows"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "10 Perry St, Lambertville — photo 5"
+          "alt": "Stair with black balusters"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "10 Perry St, Lambertville — photo 6"
+          "alt": "Bright bedroom with white bedding"
         },
         {
           "n": 51,
           "name": "photo-07",
-          "alt": "10 Perry St, Lambertville — photo 7"
+          "alt": "Pink flowers styled on a table"
         },
         {
           "n": 59,
           "name": "photo-08",
-          "alt": "10 Perry St, Lambertville — photo 8"
+          "alt": "Patio and neighbouring homes"
         }
       ]
     }

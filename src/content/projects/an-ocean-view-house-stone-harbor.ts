@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "an-ocean-view-house-stone-harbor",
   title: "An Ocean-View House — Stone Harbor",
   description:
-    "A Stone Harbor house with glass walls onto the ocean, furnished by Outside Interiors.",
+    "Interior photography of a modern Stone Harbor, NJ beach house furnished by Outside Interiors — floor-to-ceiling glass, ocean views and a plunge pool terrace.",
   type: "Commercial",
 
   shoots: [
@@ -43,19 +43,20 @@ export const project: Project = {
   ],
 
   intro: [
-    "Every main room faces the water, so the set is about holding the view and the interior in one frame.",
+    "OM Media photographed this Stone Harbor home for Outside Interiors in June 2026.",
+    "Every main room opens to the Atlantic through walls of glass, so the set holds the interior and the ocean view in one frame — living room, kitchen, baths and the rooftop pool.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "An Ocean-View House — Stone Harbor — photo 1"),
-    image("main", "02-photo-02.jpg", "An Ocean-View House — Stone Harbor — photo 2"),
-    image("main", "03-photo-03.jpg", "An Ocean-View House — Stone Harbor — photo 3"),
-    image("main", "04-photo-04.jpg", "An Ocean-View House — Stone Harbor — photo 4"),
-    image("main", "05-photo-05.jpg", "An Ocean-View House — Stone Harbor — photo 5"),
-    image("main", "06-photo-06.jpg", "An Ocean-View House — Stone Harbor — photo 6"),
-    image("main", "07-photo-07.jpg", "An Ocean-View House — Stone Harbor — photo 7"),
-    image("main", "08-photo-08.jpg", "An Ocean-View House — Stone Harbor — photo 8"),
-    image("main", "09-photo-09.jpg", "An Ocean-View House — Stone Harbor — photo 9"),
-    image("main", "10-photo-10.jpg", "An Ocean-View House — Stone Harbor — photo 10"),
+    image("main", "01-photo-01.jpg", "Living room with floor-to-ceiling glass facing the ocean"),
+    image("main", "02-photo-02.jpg", "Second living area with white sofas and dune views"),
+    image("main", "03-photo-03.jpg", "Kitchen with white cabinetry and counter stools by the windows"),
+    image("main", "04-photo-04.jpg", "Dining area beside the kitchen with ocean views"),
+    image("main", "05-photo-05.jpg", "Bright bath with a white vanity"),
+    image("main", "06-photo-06.jpg", "Sitting room with a ceiling fan and water views"),
+    image("main", "07-photo-07.jpg", "Marble vanity with a round brass mirror"),
+    image("main", "08-photo-08.jpg", "Terrace plunge pool under a black pergola"),
+    image("main", "09-photo-09.jpg", "Modern exterior of the house among the dunes"),
+    image("main", "10-photo-10.jpg", "Light oak staircase with a glass rail"),
   ],
 };
