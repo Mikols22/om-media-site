@@ -314,6 +314,64 @@ export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> 
     metaDescription:
       "Brand and lifestyle photography for businesses that need real images of real people.",
   },
+  "communities-multi-family": {
+    heading: "Multifamily & Community Photography",
+    intro:
+      "Photography, video and drone coverage for apartment communities, townhome developments, new-home communities and mixed-use buildings — for developers, builders and property managers who need units leased and homes sold.",
+    metaTitle: "Multifamily & New Community Photography for Developers & Builders | OM Media",
+    metaDescription:
+      "Apartment, townhome and new-home community photography, video and drone for developers and builders — trusted by Toll Brothers, Ryan Homes, NV Homes and Larken Associates. Based in Bucks County, PA.",
+    page: {
+      heading: "Multifamily & Community Photography",
+      sections: [
+        {
+          paragraphs: [
+            "Renters and buyers tour a community online long before they book a visit. The amenity deck, the clubhouse at night, the model kitchen and the view from above are what fill the calendar for the leasing office and the sales centre.",
+            "OM Media photographs communities for developers and production builders including Toll Brothers, Ryan Homes, NV Homes, Larken Associates, AVE Communities and Gabby Fattori Communities — from a single model unit to a whole development, and from the first framing to lease-up.",
+          ],
+        },
+        {
+          heading: "What We Produce",
+          list: [
+            "Twilight and drone aerials of the whole community",
+            "Clubhouse, pool, fitness and co-working amenity photography",
+            "Model homes and model apartment interiors",
+            "Streetscapes, townhome rows and site plans from the air",
+            "Construction progress from groundbreaking to grand opening",
+            "Leasing and sales-centre brand shoots with the team on site",
+            "Community films and short-form video for listings and social",
+            "Retail, office and mixed-use buildings within the development",
+          ],
+        },
+        {
+          heading: "Built for Leasing and Sales Teams",
+          paragraphs: [
+            "Every community set is planned around how it will be used: the hero aerial for the website, square crops for listing sites, amenity frames for the leasing deck and short clips for social. One visit covers what marketing, leasing and sales each need.",
+            "Large developers come back phase after phase, so we keep the look consistent across buildings and years — the same angles, the same light, the same standard — and the whole portfolio reads as one brand.",
+          ],
+        },
+        {
+          heading: "Where We Work",
+          paragraphs: [
+            "Headquartered in Doylestown, Pennsylvania, with communities photographed across Pennsylvania and New Jersey — Bucks, Montgomery, Chester and Berks counties and the Lehigh Valley, and Hunterdon, Somerset, Warren, Burlington, Camden and Gloucester counties — with travel for developers nationally.",
+          ],
+          link: {
+            href: "/services/real-estate-photography",
+            label: "Real estate and new construction photography",
+          },
+        },
+      ],
+      cta: {
+        title: "Opening a community or a new phase?",
+        description:
+          "Tell us about the development, the timeline and what leasing and sales need. We'll put a plan together.",
+      },
+      schema: {
+        serviceName: "Multifamily & Community Photography",
+        areaServed: ["Pennsylvania", "New Jersey", "Bucks County", "Philadelphia", "United States"],
+      },
+    },
+  },
   events: {
     heading: "Event Photography",
     intro:

@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "townhomes-hillsborough-larken",
-  title: "Townhomes — Hillsborough",
+  title: "A Townhome Community — Hillsborough",
   description:
-    "A townhome community in Hillsborough by Larken Associates — the streetscape from the air and the model interiors.",
+    "Multifamily photography of a Larken Associates townhome community in Hillsborough, NJ — clubhouse, pool, fitness centre and streets of new townhomes from the air.",
   type: "Commercial",
 
   shoots: [
@@ -31,7 +31,7 @@ export const project: Project = {
 
   locality: "Hillsborough Township, NJ",
 
-  industries: ["commercial"],
+  industries: ["commercial", "communities-multi-family"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "New townhomes photographed for leasing: aerials of the community and the finished model.",
+    "OM Media photographed this Hillsborough community for Larken Associates.",
+    "The clubhouse with its lounge and chandelier, a resort-style pool, a fitness centre and aerials of the townhome streets show what renters get.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Townhomes — Hillsborough — photo 1"),
-    image("main", "02-photo-02.jpg", "Townhomes — Hillsborough — photo 2"),
-    image("main", "03-photo-03.jpg", "Townhomes — Hillsborough — photo 3"),
-    image("main", "04-photo-04.jpg", "Townhomes — Hillsborough — photo 4"),
-    image("main", "05-photo-05.jpg", "Townhomes — Hillsborough — photo 5"),
-    image("main", "06-photo-06.jpg", "Townhomes — Hillsborough — photo 6"),
-    image("main", "07-photo-07.jpg", "Townhomes — Hillsborough — photo 7"),
-    image("main", "08-photo-08.jpg", "Townhomes — Hillsborough — photo 8"),
+    image("main", "01-photo-01.jpg", "Clubhouse and entrance drive"),
+    image("main", "02-photo-02.jpg", "Clubhouse lounge with blue booths"),
+    image("main", "03-photo-03.jpg", "Sculptural pendant chandelier"),
+    image("main", "04-photo-04.jpg", "Pool deck surrounded by townhomes"),
+    image("main", "05-photo-05.jpg", "Fitness centre with cardio and strength equipment"),
+    image("main", "06-photo-06.jpg", "Aerial view of the townhome community"),
+    image("main", "07-photo-07.jpg", "Rows of new townhomes along the street"),
+    image("main", "08-photo-08.jpg", "Townhome building with porches"),
   ],
 };

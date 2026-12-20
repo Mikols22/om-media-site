@@ -8,6 +8,7 @@ const nextConfig: NextConfig = {
     return [
       { source: "/portfolio/hospitality", destination: "/hospitality", permanent: true },
       { source: "/portfolio/golf-courses", destination: "/golf", permanent: true },
+      { source: "/portfolio/communities-multi-family", destination: "/multifamily", permanent: true },
       // Legacy Squarespace paths from oscarmikols.com. Active once that
       // domain points at Vercel — preserves link equity on the old URLs.
       { source: "/blog-1/a-speakeasy-downstairs-inside-a-lower-level-renovation-by-lakeside-custom-homes-amp-renovations", destination: "/blog/a-speakeasy-downstairs-lakeside-custom-homes-renovation", permanent: true },

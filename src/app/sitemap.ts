@@ -22,6 +22,7 @@ const staticRoutes: {
   { path: "/services", changeFrequency: "monthly", priority: 0.8 },
   { path: "/hospitality", changeFrequency: "monthly", priority: 0.8 },
   { path: "/golf", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/multifamily", changeFrequency: "monthly", priority: 0.8 },
   { path: "/about", changeFrequency: "monthly", priority: 0.6 },
   { path: "/contact", changeFrequency: "yearly", priority: 0.6 },
   { path: "/creators", changeFrequency: "monthly", priority: 0.5 },

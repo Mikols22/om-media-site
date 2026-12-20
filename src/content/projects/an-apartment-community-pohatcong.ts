@@ -31,9 +31,15 @@ export const project: Project = {
 
   locality: "Pohatcong Township, NJ",
 
-  industries: ["commercial", "architecture"],
+  industries: ["commercial", "architecture", "communities-multi-family"],
   services: ["Twilight photography", "Drone photography"],
 
+  credits: [
+    {
+      name: "Larken Associates",
+      role: "Developer",
+    },
+  ],
 
   intro: [
     "OM Media photographed this new community in July 2026, from the air at sunset and on the ground at the amenities.",

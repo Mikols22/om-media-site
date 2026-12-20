@@ -30,7 +30,7 @@ export const project: Project = {
 
   locality: "Port Murray, NJ",
 
-  industries: ["commercial"],
+  industries: ["commercial", "communities-multi-family"],
   services: ["Architectural photography", "Aerial photography", "Amenity photography"],
 
   credits: [

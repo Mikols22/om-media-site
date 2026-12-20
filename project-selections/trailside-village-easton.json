@@ -8,17 +8,18 @@
     "role": "Developer"
   },
   "industries": [
-    "commercial"
+    "commercial",
+    "communities-multi-family"
   ],
   "services": [
     "Architectural photography",
     "Interior photography",
     "Amenity photography"
   ],
-  "description": "A new rental community in Easton for Larken Associates — the clubhouse it is marketed on, and the apartments behind it.",
+  "description": "Multifamily photography of Trailside Village, a Larken Associates rental community in Easton, PA — the clubhouse lounge, game room, pool and model apartments.",
   "intro": [
-    "A rental community is sold twice. The clubhouse is what brings people in to look, and the apartment is what they sign for, so the set has to do both jobs without the second one reading as an afterthought.",
-    "The clubhouse gets the wide, warm frames: timber beams, a blue the whole interior is built around, the game room and the kitchen island where residents actually gather. The units are shot plainly and level, because a renter comparing floor plans wants to see the room, not a mood — and the balconies are in because the view is a line on the listing."
+    "OM Media photographed Trailside Village for Larken Associates in March and July 2026.",
+    "A timber-beamed clubhouse with a kitchen, billiards and arcade, a fire-pit patio and pool, and model units with walnut kitchens give the community its resort feel."
   ],
   "shoots": [
     {
@@ -30,52 +31,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Trailside Village — Easton — photo 1"
+          "alt": "Trailside Village clubhouse with leasing flags"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "Trailside Village — Easton — photo 2"
+          "alt": "Checkerboard game table detail"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "Trailside Village — Easton — photo 3"
+          "alt": "Fire-pit patio with seating"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "Trailside Village — Easton — photo 4"
+          "alt": "Resort-style pool with townhomes beyond"
         },
         {
           "n": 31,
           "name": "photo-05",
-          "alt": "Trailside Village — Easton — photo 5"
+          "alt": "Leasing office with a desk and art"
         },
         {
           "n": 38,
           "name": "photo-06",
-          "alt": "Trailside Village — Easton — photo 6"
+          "alt": "Three-storey apartment building"
         },
         {
           "n": 46,
           "name": "photo-07",
-          "alt": "Trailside Village — Easton — photo 7"
+          "alt": "Clubhouse kitchen with a long island and stools"
         },
         {
           "n": 53,
           "name": "photo-08",
-          "alt": "Trailside Village — Easton — photo 8"
+          "alt": "Game room with pool table and arcade"
         },
         {
           "n": 61,
           "name": "photo-09",
-          "alt": "Trailside Village — Easton — photo 9"
+          "alt": "Lounge sofa and coffee table detail"
         },
         {
           "n": 68,
           "name": "photo-10",
-          "alt": "Trailside Village — Easton — photo 10"
+          "alt": "Styled coffee table with plants and books"
         }
       ]
     },
@@ -91,52 +92,52 @@
         {
           "n": 145,
           "name": "clubhouse-lounge",
-          "alt": "The clubhouse lounge under timber beams, a long bar along the far wall"
+          "alt": "Clubhouse lounge under timber beams"
         },
         {
           "n": 140,
           "name": "game-room",
-          "alt": "Game room with a pool table and screens under a slatted timber ceiling"
+          "alt": "Billiards room with TVs"
         },
         {
           "n": 139,
           "name": "arcade-and-bar",
-          "alt": "Bar-height seating, a games shelf and an arcade cabinet"
+          "alt": "Bar seating with green stools"
         },
         {
           "n": 143,
           "name": "clubhouse-kitchen",
-          "alt": "Banquette seating and a marble island in the clubhouse kitchen"
+          "alt": "Café nook with a wall portrait"
         },
         {
           "n": 142,
           "name": "lounge-seating",
-          "alt": "Sectional sofas around a round coffee table in the lounge"
+          "alt": "Lounge with white sofas and timber beams"
         },
         {
           "n": 9,
           "name": "apartment-kitchen",
-          "alt": "An apartment kitchen with a dark island and stainless appliances"
+          "alt": "Model kitchen with walnut cabinets"
         },
         {
           "n": 101,
           "name": "open-plan",
-          "alt": "Kitchen and living space opening to a balcony"
+          "alt": "Open kitchen and living room"
         },
         {
           "n": 20,
           "name": "bathroom",
-          "alt": "Bathroom with a glass shower and dark vanity"
+          "alt": "Bath with a double vanity and glass shower"
         },
         {
           "n": 14,
           "name": "ground-floor-balcony",
-          "alt": "A ground-floor balcony over the lawn"
+          "alt": "Balcony overlooking the trees"
         },
         {
           "n": 115,
           "name": "upper-balcony",
-          "alt": "An upper-floor balcony looking across the community"
+          "alt": "Balcony view of the community"
         }
       ]
     }

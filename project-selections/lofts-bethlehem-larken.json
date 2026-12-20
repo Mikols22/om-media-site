@@ -1,6 +1,6 @@
 {
   "slug": "lofts-bethlehem-larken",
-  "title": "Lofts — Bethlehem",
+  "title": "Downtown Lofts — Bethlehem",
   "type": "Commercial",
   "locality": "Bethlehem, PA",
   "client": {
@@ -8,15 +8,17 @@
     "role": "Developer"
   },
   "industries": [
-    "commercial"
+    "commercial",
+    "communities-multi-family"
   ],
   "services": [
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A loft building in downtown Bethlehem by Larken Associates — the lobby, the lounge and a floating stair.",
+  "description": "Multifamily photography of a loft building in downtown Bethlehem, PA by Larken Associates — the streetscape, a timber-ceilinged lobby lounge and a sculptural open staircase.",
   "intro": [
-    "The building from the street, then the designed public spaces inside."
+    "OM Media photographed these Bethlehem lofts for Larken Associates.",
+    "Street-level views of the new building on Bethlehem's main corridor are paired with the wood-slat lobby lounge, the mailroom and the dramatic open stair."
   ],
   "shoots": [
     {
@@ -31,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Lofts — Bethlehem — photo 1"
+          "alt": "Loft building and downtown Bethlehem from above"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "Lofts — Bethlehem — photo 2"
+          "alt": "Exterior stair and planting"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "Lofts — Bethlehem — photo 3"
+          "alt": "Lobby lounge under a wood-slat ceiling"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "Lofts — Bethlehem — photo 4"
+          "alt": "Open stair landing with black railings"
         },
         {
           "n": 30,
           "name": "photo-05",
-          "alt": "Lofts — Bethlehem — photo 5"
+          "alt": "Overhead view of the steel and oak stair"
         },
         {
           "n": 37,
           "name": "photo-06",
-          "alt": "Lofts — Bethlehem — photo 6"
+          "alt": "Lounge with a blue sofa and framed art"
         },
         {
           "n": 44,
           "name": "photo-07",
-          "alt": "Lofts — Bethlehem — photo 7"
+          "alt": "New loft building along the street"
         },
         {
           "n": 51,
           "name": "photo-08",
-          "alt": "Lofts — Bethlehem — photo 8"
+          "alt": "Building entrance and parking access"
         }
       ]
     }

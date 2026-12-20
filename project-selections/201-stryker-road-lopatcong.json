@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "201 Stryker Road in Lopatcong — listing photography for Larken Associates, November 2022.",
+  "description": "Photography of a Larken Associates shopping centre at 201 Stryker Road, Lopatcong, NJ — aerials, storefronts and parking.",
   "intro": [
-    "Photographed for Larken Associates's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Lopatcong retail centre for Larken Associates in November 2022.",
+    "Drone views place the centre among the surrounding communities, and ground-level frames show the storefronts and gabled architecture."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "201 Stryker Road, Lopatcong — photo 1"
+          "alt": "Aerial view of the shopping centre and community"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "201 Stryker Road, Lopatcong — photo 2"
+          "alt": "Drone view of the area and roads"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "201 Stryker Road, Lopatcong — photo 3"
+          "alt": "Gabled roofline over the storefronts"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "201 Stryker Road, Lopatcong — photo 4"
+          "alt": "Shopping centre and parking from above"
         },
         {
           "n": 10,
           "name": "photo-05",
-          "alt": "201 Stryker Road, Lopatcong — photo 5"
+          "alt": "Storefront row with parking"
         },
         {
           "n": 12,
           "name": "photo-06",
-          "alt": "201 Stryker Road, Lopatcong — photo 6"
+          "alt": "Retail centre from the parking lot"
         },
         {
           "n": 14,
           "name": "photo-07",
-          "alt": "201 Stryker Road, Lopatcong — photo 7"
+          "alt": "Gabled storefront building"
         },
         {
           "n": 16,
           "name": "photo-08",
-          "alt": "201 Stryker Road, Lopatcong — photo 8"
+          "alt": "Shopfronts under a clock tower"
         }
       ]
     }

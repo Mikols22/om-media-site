@@ -8,7 +8,8 @@
   "shootId": "main",
   "shootLabel": "Shoot",
   "industries": [
-    "commercial"
+    "commercial",
+    "communities-multi-family"
   ],
   "services": [
     "Brand photography",

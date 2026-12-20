@@ -9,15 +9,17 @@
     "role": "Listing Agent"
   },
   "industries": [
-    "real-estate"
+    "real-estate",
+    "communities-multi-family"
   ],
   "services": [
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "205 Strykers Rd in Phillipsburg — listing photography for Larken Associates, November 2022.",
+  "description": "Multifamily photography of a Larken Associates apartment and townhome community at 205 Strykers Rd, Phillipsburg, NJ — aerials, buildings and the playground.",
   "intro": [
-    "Photographed for Larken Associates's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Phillipsburg community for Larken Associates in November 2022.",
+    "Drone views of the apartment and townhome buildings among the hills of Warren County, the playground and the grounds."
   ],
   "shoots": [
     {
@@ -32,42 +34,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "205 Strykers Rd, Phillipsburg — photo 1"
+          "alt": "Aerial view of the community in autumn"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "205 Strykers Rd, Phillipsburg — photo 2"
+          "alt": "Apartment building with parking"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "205 Strykers Rd, Phillipsburg — photo 3"
+          "alt": "Playground among the apartment buildings"
         },
         {
           "n": 27,
           "name": "photo-04",
-          "alt": "205 Strykers Rd, Phillipsburg — photo 4"
+          "alt": "Four-storey apartment building"
         },
         {
           "n": 35,
           "name": "photo-05",
-          "alt": "205 Strykers Rd, Phillipsburg — photo 5"
+          "alt": "Townhomes with garages"
         },
         {
           "n": 44,
           "name": "photo-06",
-          "alt": "205 Strykers Rd, Phillipsburg — photo 6"
+          "alt": "Aerial view of the buildings and clubhouse"
         },
         {
           "n": 52,
           "name": "photo-07",
-          "alt": "205 Strykers Rd, Phillipsburg — photo 7"
+          "alt": "Clubhouse across the parking area"
         },
         {
           "n": 61,
           "name": "photo-08",
-          "alt": "205 Strykers Rd, Phillipsburg — photo 8"
+          "alt": "Clubhouse building and trees"
         }
       ]
     }

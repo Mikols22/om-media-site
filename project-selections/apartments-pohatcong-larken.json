@@ -1,6 +1,6 @@
 {
   "slug": "apartments-pohatcong-larken",
-  "title": "Apartments — Pohatcong",
+  "title": "An Amenity-Rich Apartment Community — Pohatcong",
   "type": "Commercial",
   "locality": "Pohatcong Township, NJ",
   "client": {
@@ -8,15 +8,17 @@
     "role": "Developer"
   },
   "industries": [
-    "commercial"
+    "commercial",
+    "communities-multi-family"
   ],
   "services": [
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A new apartment community in Pohatcong by Larken Associates — the buildings, the courtyards and the model units.",
+  "description": "Multifamily photography of a new Larken Associates apartment community in Pohatcong Township, NJ — the buildings, a resort-style pool, a timber-beamed clubhouse lounge and model units.",
   "intro": [
-    "A large leasing shoot: the community from the air, the clubhouse and the apartments."
+    "OM Media photographed this Pohatcong community for Larken Associates in October 2024.",
+    "Model kitchens and baths, stacked laundry and a clubhouse lounge with a stone fireplace and timber beams are paired with a drone view straight down onto the pool courtyard."
   ],
   "shoots": [
     {
@@ -31,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Apartments — Pohatcong — photo 1"
+          "alt": "Apartment buildings in autumn light"
         },
         {
           "n": 50,
           "name": "photo-02",
-          "alt": "Apartments — Pohatcong — photo 2"
+          "alt": "Model kitchen with dark cabinets and white counters"
         },
         {
           "n": 100,
           "name": "photo-03",
-          "alt": "Apartments — Pohatcong — photo 3"
+          "alt": "Stacked washer and dryer in a bright unit"
         },
         {
           "n": 149,
           "name": "photo-04",
-          "alt": "Apartments — Pohatcong — photo 4"
+          "alt": "Bath with a glass shower and wood vanity"
         },
         {
           "n": 199,
           "name": "photo-05",
-          "alt": "Apartments — Pohatcong — photo 5"
+          "alt": "Bath with a tub and grey tile surround"
         },
         {
           "n": 248,
           "name": "photo-06",
-          "alt": "Apartments — Pohatcong — photo 6"
+          "alt": "Clubhouse lounge with timber beams and a sectional"
         },
         {
           "n": 298,
           "name": "photo-07",
-          "alt": "Apartments — Pohatcong — photo 7"
+          "alt": "Clubhouse lounge with a fireplace and built-ins"
         },
         {
           "n": 347,
           "name": "photo-08",
-          "alt": "Apartments — Pohatcong — photo 8"
+          "alt": "Overhead drone view of the pool courtyard"
         }
       ]
     }

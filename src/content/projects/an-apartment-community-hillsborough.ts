@@ -31,9 +31,15 @@ export const project: Project = {
 
   locality: "Hillsborough Township, NJ",
 
-  industries: ["commercial", "architecture"],
+  industries: ["commercial", "architecture", "communities-multi-family"],
   services: ["Twilight photography", "Drone photography"],
 
+  credits: [
+    {
+      name: "Larken Associates",
+      role: "Developer",
+    },
+  ],
 
   intro: [
     "OM Media photographed this Hillsborough community at dusk in July 2026, timing the flight to the few minutes when the sky and the lit windows balance.",

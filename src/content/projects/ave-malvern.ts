@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "ave-malvern",
   title: "AVE Malvern",
   description:
-    "Amenities and model apartments at AVE Malvern — the resort-style pool at dusk, the lounge and the kitchens.",
+    "Multifamily amenity photography of AVE Malvern, an AVE Communities apartment residence in Malvern, PA — a resort-style pool at dusk, lounges, a conference room and model kitchens.",
   type: "Commercial",
 
   shoots: [
@@ -31,7 +31,7 @@ export const project: Project = {
 
   locality: "Malvern, PA",
 
-  industries: ["commercial", "hospitality"],
+  industries: ["commercial", "hospitality", "communities-multi-family"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Apartment marketing lives on the amenities, so the pool leads, lit at twilight with its fountains running; the clubroom and model units follow.",
+    "OM Media photographed AVE Malvern's amenities and model apartments.",
+    "The pool and fountains glowing at twilight lead into a double-height lounge, a glass-walled conference room and bright white kitchens.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "AVE Malvern — photo 1"),
-    image("main", "02-photo-02.jpg", "AVE Malvern — photo 2"),
-    image("main", "03-photo-03.jpg", "AVE Malvern — photo 3"),
-    image("main", "04-photo-04.jpg", "AVE Malvern — photo 4"),
-    image("main", "05-photo-05.jpg", "AVE Malvern — photo 5"),
-    image("main", "06-photo-06.jpg", "AVE Malvern — photo 6"),
-    image("main", "07-photo-07.jpg", "AVE Malvern — photo 7"),
-    image("main", "08-photo-08.jpg", "AVE Malvern — photo 8"),
+    image("main", "01-photo-01.jpg", "Resort-style pool and clubhouse at twilight"),
+    image("main", "02-photo-02.jpg", "Double-height resident lounge"),
+    image("main", "03-photo-03.jpg", "Conference room with a long white table"),
+    image("main", "04-photo-04.jpg", "Lounge with glass partitions"),
+    image("main", "05-photo-05.jpg", "Model kitchen with white cabinets"),
+    image("main", "06-photo-06.jpg", "Apartment kitchen with stainless appliances"),
+    image("main", "07-photo-07.jpg", "Kitchen peninsula with grey counters"),
+    image("main", "08-photo-08.jpg", "Galley kitchen with white cabinetry"),
   ],
 };

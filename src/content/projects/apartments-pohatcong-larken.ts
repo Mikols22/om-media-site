@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "apartments-pohatcong-larken",
-  title: "Apartments — Pohatcong",
+  title: "An Amenity-Rich Apartment Community — Pohatcong",
   description:
-    "A new apartment community in Pohatcong by Larken Associates — the buildings, the courtyards and the model units.",
+    "Multifamily photography of a new Larken Associates apartment community in Pohatcong Township, NJ — the buildings, a resort-style pool, a timber-beamed clubhouse lounge and model units.",
   type: "Commercial",
 
   shoots: [
@@ -31,7 +31,7 @@ export const project: Project = {
 
   locality: "Pohatcong Township, NJ",
 
-  industries: ["commercial"],
+  industries: ["commercial", "communities-multi-family"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "A large leasing shoot: the community from the air, the clubhouse and the apartments.",
+    "OM Media photographed this Pohatcong community for Larken Associates in October 2024.",
+    "Model kitchens and baths, stacked laundry and a clubhouse lounge with a stone fireplace and timber beams are paired with a drone view straight down onto the pool courtyard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Apartments — Pohatcong — photo 1"),
-    image("main", "02-photo-02.jpg", "Apartments — Pohatcong — photo 2"),
-    image("main", "03-photo-03.jpg", "Apartments — Pohatcong — photo 3"),
-    image("main", "04-photo-04.jpg", "Apartments — Pohatcong — photo 4"),
-    image("main", "05-photo-05.jpg", "Apartments — Pohatcong — photo 5"),
-    image("main", "06-photo-06.jpg", "Apartments — Pohatcong — photo 6"),
-    image("main", "07-photo-07.jpg", "Apartments — Pohatcong — photo 7"),
-    image("main", "08-photo-08.jpg", "Apartments — Pohatcong — photo 8"),
+    image("main", "01-photo-01.jpg", "Apartment buildings in autumn light"),
+    image("main", "02-photo-02.jpg", "Model kitchen with dark cabinets and white counters"),
+    image("main", "03-photo-03.jpg", "Stacked washer and dryer in a bright unit"),
+    image("main", "04-photo-04.jpg", "Bath with a glass shower and wood vanity"),
+    image("main", "05-photo-05.jpg", "Bath with a tub and grey tile surround"),
+    image("main", "06-photo-06.jpg", "Clubhouse lounge with timber beams and a sectional"),
+    image("main", "07-photo-07.jpg", "Clubhouse lounge with a fireplace and built-ins"),
+    image("main", "08-photo-08.jpg", "Overhead drone view of the pool courtyard"),
   ],
 };

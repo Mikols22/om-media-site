@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "pinnacle-bethlehem-larken",
-  title: "The Pinnacle — Bethlehem",
+  title: "The Pinnacle Mixed-Use Building — Bethlehem",
   description:
-    "A mixed-use building in Bethlehem by Larken Associates — the tower, the street-level shops and the lobby.",
+    "Photography of The Pinnacle, a mixed-use building by Larken Associates in Bethlehem, PA — the tower from the air, street-level shops and a mural-filled café.",
   type: "Commercial",
 
   shoots: [
@@ -31,7 +31,7 @@ export const project: Project = {
 
   locality: "Bethlehem, PA",
 
-  industries: ["commercial"],
+  industries: ["commercial", "communities-multi-family"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "A downtown building photographed from the air and at the street: the shops, the entrance and the lobby directory.",
+    "OM Media photographed The Pinnacle for Larken Associates in November 2022.",
+    "Drone views of the tower in autumn colour, the leasing signage and storefronts, and a café with a bold graffiti mural show off a lively mixed-use address.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "The Pinnacle — Bethlehem — photo 1"),
-    image("main", "02-photo-02.jpg", "The Pinnacle — Bethlehem — photo 2"),
-    image("main", "03-photo-03.jpg", "The Pinnacle — Bethlehem — photo 3"),
-    image("main", "04-photo-04.jpg", "The Pinnacle — Bethlehem — photo 4"),
-    image("main", "05-photo-05.jpg", "The Pinnacle — Bethlehem — photo 5"),
-    image("main", "06-photo-06.jpg", "The Pinnacle — Bethlehem — photo 6"),
-    image("main", "07-photo-07.jpg", "The Pinnacle — Bethlehem — photo 7"),
-    image("main", "08-photo-08.jpg", "The Pinnacle — Bethlehem — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of The Pinnacle tower and Bethlehem in autumn"),
+    image("main", "02-photo-02.jpg", "The Pinnacle building against a blue sky"),
+    image("main", "03-photo-03.jpg", "Leasing sign and building facade"),
+    image("main", "04-photo-04.jpg", "Storefront café with outdoor seating"),
+    image("main", "05-photo-05.jpg", "Pinnacle entrance and street-level shops"),
+    image("main", "06-photo-06.jpg", "Bright lobby with glass doors"),
+    image("main", "07-photo-07.jpg", "Café with a colourful graffiti mural"),
+    image("main", "08-photo-08.jpg", "Digital building directory in the lobby"),
   ],
 };

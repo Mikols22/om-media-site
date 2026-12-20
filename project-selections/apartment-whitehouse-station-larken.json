@@ -1,6 +1,6 @@
 {
   "slug": "apartment-whitehouse-station-larken",
-  "title": "An Apartment — Whitehouse Station",
+  "title": "A Model Apartment — Whitehouse Station",
   "type": "Commercial",
   "locality": "Whitehouse Station, NJ",
   "client": {
@@ -8,15 +8,17 @@
     "role": "Developer"
   },
   "industries": [
-    "commercial"
+    "commercial",
+    "communities-multi-family"
   ],
   "services": [
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "Model apartment interiors at a Larken Associates community in Whitehouse Station.",
+  "description": "Model apartment photography for a Larken Associates rental community in Whitehouse Station, NJ — open living, an espresso-cabinet kitchen and a glass-enclosed shower.",
   "intro": [
-    "A clean set of leasing photographs: the open kitchen, living area and bath."
+    "OM Media photographed this model apartment for Larken Associates' leasing team.",
+    "Bright rooms with wide-plank floors, a dark-wood kitchen with stainless appliances and a modern bath show renters exactly what they will move into."
   ],
   "shoots": [
     {
@@ -31,32 +33,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "An Apartment — Whitehouse Station — photo 1"
+          "alt": "Bright living room with wide-plank floors and a large window"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "An Apartment — Whitehouse Station — photo 2"
+          "alt": "Bedroom with a window onto the lawn"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "An Apartment — Whitehouse Station — photo 3"
+          "alt": "Kitchen with espresso cabinets and a stainless refrigerator"
         },
         {
           "n": 5,
           "name": "photo-04",
-          "alt": "An Apartment — Whitehouse Station — photo 4"
+          "alt": "Open kitchen with an island and pendant lights"
         },
         {
           "n": 6,
           "name": "photo-05",
-          "alt": "An Apartment — Whitehouse Station — photo 5"
+          "alt": "Empty bedroom with neutral walls"
         },
         {
           "n": 7,
           "name": "photo-06",
-          "alt": "An Apartment — Whitehouse Station — photo 6"
+          "alt": "Bath with a double vanity and glass shower"
         }
       ]
     }

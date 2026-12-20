@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "205-strykers-rd-phillipsburg",
   title: "205 Strykers Rd, Phillipsburg",
   description:
-    "205 Strykers Rd in Phillipsburg — listing photography for Larken Associates, November 2022.",
+    "Multifamily photography of a Larken Associates apartment and townhome community at 205 Strykers Rd, Phillipsburg, NJ — aerials, buildings and the playground.",
   type: "Real Estate",
 
   shoots: [
@@ -32,7 +32,7 @@ export const project: Project = {
   address: "205 Strykers Rd, Phillipsburg, NJ",
   locality: "Phillipsburg, NJ",
 
-  industries: ["real-estate"],
+  industries: ["real-estate", "communities-multi-family"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Larken Associates's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Phillipsburg community for Larken Associates in November 2022.",
+    "Drone views of the apartment and townhome buildings among the hills of Warren County, the playground and the grounds.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "205 Strykers Rd, Phillipsburg — photo 1"),
-    image("main", "02-photo-02.jpg", "205 Strykers Rd, Phillipsburg — photo 2"),
-    image("main", "03-photo-03.jpg", "205 Strykers Rd, Phillipsburg — photo 3"),
-    image("main", "04-photo-04.jpg", "205 Strykers Rd, Phillipsburg — photo 4"),
-    image("main", "05-photo-05.jpg", "205 Strykers Rd, Phillipsburg — photo 5"),
-    image("main", "06-photo-06.jpg", "205 Strykers Rd, Phillipsburg — photo 6"),
-    image("main", "07-photo-07.jpg", "205 Strykers Rd, Phillipsburg — photo 7"),
-    image("main", "08-photo-08.jpg", "205 Strykers Rd, Phillipsburg — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the community in autumn"),
+    image("main", "02-photo-02.jpg", "Apartment building with parking"),
+    image("main", "03-photo-03.jpg", "Playground among the apartment buildings"),
+    image("main", "04-photo-04.jpg", "Four-storey apartment building"),
+    image("main", "05-photo-05.jpg", "Townhomes with garages"),
+    image("main", "06-photo-06.jpg", "Aerial view of the buildings and clubhouse"),
+    image("main", "07-photo-07.jpg", "Clubhouse across the parking area"),
+    image("main", "08-photo-08.jpg", "Clubhouse building and trees"),
   ],
 };

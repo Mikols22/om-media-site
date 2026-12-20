@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "new-construction-moorestown",
-  title: "New Construction — Moorestown",
+  title: "New Construction Homes — Moorestown",
   description:
-    "A new house in Moorestown for Christine Leigh's development — white kitchen, open plan and finished lower level.",
+    "New construction photography in Moorestown, NJ for a Christine Leigh development — a craftsman-style home with a white kitchen and open plan.",
   type: "Commercial",
 
   shoots: [
@@ -31,7 +31,7 @@ export const project: Project = {
 
   locality: "Moorestown, NJ",
 
-  industries: ["commercial"],
+  industries: ["commercial", "communities-multi-family"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "A new-build photographed for its developer, from the front elevation to the mechanicals.",
+    "OM Media photographed this new home in Moorestown for the developer's sales and marketing.",
+    "A craftsman exterior, a white kitchen with a dark island, a finished basement and new townhomes in the community.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "New Construction — Moorestown — photo 1"),
-    image("main", "02-photo-02.jpg", "New Construction — Moorestown — photo 2"),
-    image("main", "03-photo-03.jpg", "New Construction — Moorestown — photo 3"),
-    image("main", "04-photo-04.jpg", "New Construction — Moorestown — photo 4"),
-    image("main", "05-photo-05.jpg", "New Construction — Moorestown — photo 5"),
-    image("main", "06-photo-06.jpg", "New Construction — Moorestown — photo 6"),
-    image("main", "07-photo-07.jpg", "New Construction — Moorestown — photo 7"),
-    image("main", "08-photo-08.jpg", "New Construction — Moorestown — photo 8"),
+    image("main", "01-photo-01.jpg", "New craftsman-style home with a front porch"),
+    image("main", "02-photo-02.jpg", "White kitchen with a dark island and pendants"),
+    image("main", "03-photo-03.jpg", "Finished lower level with a stair"),
+    image("main", "04-photo-04.jpg", "Entry stair with white balusters"),
+    image("main", "05-photo-05.jpg", "Open lot and new construction views"),
+    image("main", "06-photo-06.jpg", "New townhomes with blue siding"),
+    image("main", "07-photo-07.jpg", "Unfinished garage interior"),
+    image("main", "08-photo-08.jpg", "Mechanical room with new HVAC"),
   ],
 };

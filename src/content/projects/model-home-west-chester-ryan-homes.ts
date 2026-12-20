@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "model-home-west-chester-ryan-homes",
-  title: "A Model Home — West Chester",
+  title: "A Classic Colonial — West Chester",
   description:
-    "A finished home in West Chester for Ryan Homes — styled dining room, staircase and bedrooms.",
+    "Home photography for Ryan Homes in West Chester, PA — a brick colonial with a front porch, cherry kitchen, sunroom and bedrooms.",
   type: "Commercial",
 
   shoots: [
@@ -31,7 +31,7 @@ export const project: Project = {
 
   locality: "West Chester, PA",
 
-  industries: ["commercial"],
+  industries: ["commercial", "communities-multi-family"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for the builder's sales team: the rooms dressed and ready for buyers.",
+    "OM Media photographed this West Chester home for Ryan Homes.",
+    "A brick colonial on a deep green lawn, a warm cherry kitchen, a bright sunroom and cosy bedrooms.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Model Home — West Chester — photo 1"),
-    image("main", "02-photo-02.jpg", "A Model Home — West Chester — photo 2"),
-    image("main", "03-photo-03.jpg", "A Model Home — West Chester — photo 3"),
-    image("main", "04-photo-04.jpg", "A Model Home — West Chester — photo 4"),
-    image("main", "05-photo-05.jpg", "A Model Home — West Chester — photo 5"),
-    image("main", "06-photo-06.jpg", "A Model Home — West Chester — photo 6"),
-    image("main", "07-photo-07.jpg", "A Model Home — West Chester — photo 7"),
-    image("main", "08-photo-08.jpg", "A Model Home — West Chester — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick colonial on a wide green lawn"),
+    image("main", "02-photo-02.jpg", "Front porch with rocking chairs and bunting"),
+    image("main", "03-photo-03.jpg", "Rear of the home and lawn"),
+    image("main", "04-photo-04.jpg", "Cherry kitchen with granite and stainless appliances"),
+    image("main", "05-photo-05.jpg", "Sunroom with a dining set"),
+    image("main", "06-photo-06.jpg", "Bedroom with a sleigh bed"),
+    image("main", "07-photo-07.jpg", "Sunroom lounge with white sofas"),
+    image("main", "08-photo-08.jpg", "Blue accent chair and throw"),
   ],
 };

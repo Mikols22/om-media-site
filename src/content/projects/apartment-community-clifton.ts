@@ -30,7 +30,7 @@ export const project: Project = {
 
   locality: "Clifton, NJ",
 
-  industries: ["commercial"],
+  industries: ["commercial", "communities-multi-family"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [

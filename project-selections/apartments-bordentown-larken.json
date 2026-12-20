@@ -1,6 +1,6 @@
 {
   "slug": "apartments-bordentown-larken",
-  "title": "Apartments — Bordentown",
+  "title": "A New Apartment Community — Bordentown",
   "type": "Commercial",
   "locality": "Bordentown, NJ",
   "client": {
@@ -8,15 +8,17 @@
     "role": "Developer"
   },
   "industries": [
-    "commercial"
+    "commercial",
+    "communities-multi-family"
   ],
   "services": [
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A new apartment community in Bordentown by Larken Associates — the building, the amenities and a model unit.",
+  "description": "Multifamily photography of a new Larken Associates apartment community in Bordentown, NJ — residential buildings, a clubhouse, a fire-pit courtyard and finished units.",
   "intro": [
-    "Leasing photography: the four-storey building, the games lounge and the finished apartments."
+    "OM Media photographed this Bordentown community for Larken Associates as it opened for leasing.",
+    "The set covers the four-storey buildings and clubhouse under a bright sky, the courtyard with Adirondack chairs and fire pits, and the kitchens and finishes inside."
   ],
   "shoots": [
     {
@@ -31,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Apartments — Bordentown — photo 1"
+          "alt": "Apartment kitchen with dark cabinets and stainless appliances"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "Apartments — Bordentown — photo 2"
+          "alt": "Panelled interior door with black hardware"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "Apartments — Bordentown — photo 3"
+          "alt": "Tiled shower with a corner niche"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "Apartments — Bordentown — photo 4"
+          "alt": "Clubhouse with a covered entry and landscaping"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "Apartments — Bordentown — photo 5"
+          "alt": "Courtyard with Adirondack chairs and fire pits"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "Apartments — Bordentown — photo 6"
+          "alt": "Four-storey apartment buildings along the street"
         },
         {
           "n": 35,
           "name": "photo-07",
-          "alt": "Apartments — Bordentown — photo 7"
+          "alt": "Clubhouse and buildings from across the drive"
         },
         {
           "n": 41,
           "name": "photo-08",
-          "alt": "Apartments — Bordentown — photo 8"
+          "alt": "Apartment building under a blue sky"
         }
       ]
     }

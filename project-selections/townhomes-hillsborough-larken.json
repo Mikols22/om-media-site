@@ -1,6 +1,6 @@
 {
   "slug": "townhomes-hillsborough-larken",
-  "title": "Townhomes — Hillsborough",
+  "title": "A Townhome Community — Hillsborough",
   "type": "Commercial",
   "locality": "Hillsborough Township, NJ",
   "client": {
@@ -8,15 +8,17 @@
     "role": "Developer"
   },
   "industries": [
-    "commercial"
+    "commercial",
+    "communities-multi-family"
   ],
   "services": [
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A townhome community in Hillsborough by Larken Associates — the streetscape from the air and the model interiors.",
+  "description": "Multifamily photography of a Larken Associates townhome community in Hillsborough, NJ — clubhouse, pool, fitness centre and streets of new townhomes from the air.",
   "intro": [
-    "New townhomes photographed for leasing: aerials of the community and the finished model."
+    "OM Media photographed this Hillsborough community for Larken Associates.",
+    "The clubhouse with its lounge and chandelier, a resort-style pool, a fitness centre and aerials of the townhome streets show what renters get."
   ],
   "shoots": [
     {
@@ -31,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Townhomes — Hillsborough — photo 1"
+          "alt": "Clubhouse and entrance drive"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "Townhomes — Hillsborough — photo 2"
+          "alt": "Clubhouse lounge with blue booths"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "Townhomes — Hillsborough — photo 3"
+          "alt": "Sculptural pendant chandelier"
         },
         {
           "n": 27,
           "name": "photo-04",
-          "alt": "Townhomes — Hillsborough — photo 4"
+          "alt": "Pool deck surrounded by townhomes"
         },
         {
           "n": 35,
           "name": "photo-05",
-          "alt": "Townhomes — Hillsborough — photo 5"
+          "alt": "Fitness centre with cardio and strength equipment"
         },
         {
           "n": 44,
           "name": "photo-06",
-          "alt": "Townhomes — Hillsborough — photo 6"
+          "alt": "Aerial view of the townhome community"
         },
         {
           "n": 52,
           "name": "photo-07",
-          "alt": "Townhomes — Hillsborough — photo 7"
+          "alt": "Rows of new townhomes along the street"
         },
         {
           "n": 61,
           "name": "photo-08",
-          "alt": "Townhomes — Hillsborough — photo 8"
+          "alt": "Townhome building with porches"
         }
       ]
     }

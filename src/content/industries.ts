@@ -23,6 +23,7 @@ export const PORTFOLIO_CATEGORY_ORDER = [
   "interior-design",
   "architecture",
   "commercial",
+  "communities-multi-family",
   "hospitality",
   "golf-courses",
   "food-and-bev",
@@ -77,7 +78,8 @@ export const industryItems: GridItem[] = [
     slug: "events",
     title: "Events",
     description: "Conferences, celebrations and the people in the room.",
-    imageSrc: "/images/lifestyle-place-holder.jpg",
+    imageSrc:
+      "https://f005.backblazeb2.com/file/om-media-site-assets/Galleries/projects/company-picnic-larken-associates/main/03-photo-03.jpg",
     className: "col-span-1 row-span-1",
   },
   {
@@ -105,6 +107,15 @@ export const industryItems: GridItem[] = [
     className: "col-span-1 row-span-1",
   },
   {
+    id: "communities-multi-family",
+    slug: "communities-multi-family",
+    title: "Communities & Multi-Family",
+    description: "Apartment communities, townhomes and new-home developments.",
+    imageSrc:
+      "https://f005.backblazeb2.com/file/om-media-site-assets/Galleries/projects/an-apartment-community-hillsborough/main/01-photo-01.jpg",
+    className: "col-span-1 row-span-1",
+  },
+  {
     id: "headshots",
     slug: "headshots",
     title: "Headshots",
@@ -120,6 +131,7 @@ export const industryItems: GridItem[] = [
 export const LANDING_PAGE_HREFS: Record<string, string> = {
   hospitality: "/hospitality",
   "golf-courses": "/golf",
+  "communities-multi-family": "/multifamily",
 };
 
 export function categoryHref(slug: string): string {

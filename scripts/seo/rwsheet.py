@@ -15,7 +15,7 @@ def targets():
         d=max([x.get('date') or '' for x in shs]+[s.get('date') or ''])
         out.append((d,slug))
     out.sort(reverse=True); return [x[1] for x in out]
-T=targets()
+T=os.environ["SLUGS"].split(",") if os.environ.get("SLUGS") else targets()
 if len(sys.argv)<2: print(len(T)); sys.exit()
 st,n=int(sys.argv[1]),int(sys.argv[2]); ch=T[st:st+n]
 rows=[];meta=[]

@@ -6,7 +6,8 @@
   "locality": "Pohatcong Township, NJ",
   "industries": [
     "commercial",
-    "architecture"
+    "architecture",
+    "communities-multi-family"
   ],
   "services": [
     "Twilight photography",
@@ -76,5 +77,9 @@
         }
       ]
     }
-  ]
+  ],
+  "client": {
+    "name": "Larken Associates",
+    "role": "Developer"
+  }
 }

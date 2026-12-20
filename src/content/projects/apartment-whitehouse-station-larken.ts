@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "apartment-whitehouse-station-larken",
-  title: "An Apartment — Whitehouse Station",
+  title: "A Model Apartment — Whitehouse Station",
   description:
-    "Model apartment interiors at a Larken Associates community in Whitehouse Station.",
+    "Model apartment photography for a Larken Associates rental community in Whitehouse Station, NJ — open living, an espresso-cabinet kitchen and a glass-enclosed shower.",
   type: "Commercial",
 
   shoots: [
@@ -31,7 +31,7 @@ export const project: Project = {
 
   locality: "Whitehouse Station, NJ",
 
-  industries: ["commercial"],
+  industries: ["commercial", "communities-multi-family"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [
@@ -42,15 +42,16 @@ export const project: Project = {
   ],
 
   intro: [
-    "A clean set of leasing photographs: the open kitchen, living area and bath.",
+    "OM Media photographed this model apartment for Larken Associates' leasing team.",
+    "Bright rooms with wide-plank floors, a dark-wood kitchen with stainless appliances and a modern bath show renters exactly what they will move into.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "An Apartment — Whitehouse Station — photo 1"),
-    image("main", "02-photo-02.jpg", "An Apartment — Whitehouse Station — photo 2"),
-    image("main", "03-photo-03.jpg", "An Apartment — Whitehouse Station — photo 3"),
-    image("main", "04-photo-04.jpg", "An Apartment — Whitehouse Station — photo 4"),
-    image("main", "05-photo-05.jpg", "An Apartment — Whitehouse Station — photo 5"),
-    image("main", "06-photo-06.jpg", "An Apartment — Whitehouse Station — photo 6"),
+    image("main", "01-photo-01.jpg", "Bright living room with wide-plank floors and a large window"),
+    image("main", "02-photo-02.jpg", "Bedroom with a window onto the lawn"),
+    image("main", "03-photo-03.jpg", "Kitchen with espresso cabinets and a stainless refrigerator"),
+    image("main", "04-photo-04.jpg", "Open kitchen with an island and pendant lights"),
+    image("main", "05-photo-05.jpg", "Empty bedroom with neutral walls"),
+    image("main", "06-photo-06.jpg", "Bath with a double vanity and glass shower"),
   ],
 };

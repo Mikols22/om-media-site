@@ -24,6 +24,8 @@ export const portfolioImages: Record<string, string[]> = {
   lifestyle: ["/images/lifestyle-place-holder.jpg"],
   commercial: ["/images/silverstein-properties.jpg"],
   events: [],
+  // Project photos already on B2 — see COMMUNITIES_FILES below.
+  "communities-multi-family": [],
   // B2-hosted (Galleries/hospitality/) — see HOSPITALITY_FILES below for the
   // file list and per-image alt text (portfolioImageAlts.hospitality).
   hospitality: [],
@@ -235,7 +237,30 @@ portfolioImages.hospitality = HOSPITALITY_FILES.map(({ file }) =>
 // descriptive enough — parallel to portfolioImages[slug], same length and
 // order. Categories without an entry here fall back to ALT_TEXT_OVERRIDES
 // (or formatSlug) + index in src/components/IndustryPage.tsx.
+// Communities & Multi-Family: a hand-picked set from the developer projects
+// (Larken Associates, Ryan Homes, AVE, Christine Leigh), reusing the project
+// photos already uploaded under Galleries/projects/.
+const COMMUNITIES_FILES: { file: string; alt: string }[] = [
+  { file: "Galleries/projects/an-apartment-community-hillsborough/main/01-photo-01.jpg", alt: "Aerial twilight view of the apartment community and lit pool, Hillsborough Township, NJ" },
+  { file: "Galleries/projects/ave-malvern/main/01-photo-01.jpg", alt: "Resort-style pool and clubhouse at twilight, Malvern, PA" },
+  { file: "Galleries/projects/trailside-village-easton/main/01-clubhouse-lounge.jpg", alt: "Clubhouse lounge under timber beams, Easton, PA" },
+  { file: "Galleries/projects/apartments-pohatcong-larken/main/06-photo-06.jpg", alt: "Clubhouse lounge with timber beams and a sectional, Pohatcong Township, NJ" },
+  { file: "Galleries/projects/townhomes-hillsborough-larken/main/04-photo-04.jpg", alt: "Pool deck surrounded by townhomes, Hillsborough Township, NJ" },
+  { file: "Galleries/projects/apartments-bordentown-larken/main/05-photo-05.jpg", alt: "Courtyard with Adirondack chairs and fire pits, Bordentown, NJ" },
+  { file: "Galleries/projects/an-apartment-community-pohatcong/main/01-photo-01.jpg", alt: "Aerial view of the apartment buildings at sunset, Pohatcong Township, NJ" },
+  { file: "Galleries/projects/apartments-reading-larken/main/03-photo-03.jpg", alt: "Resident lounge with orange chairs and a TV wall, Reading, PA" },
+  { file: "Galleries/projects/lofts-bethlehem-larken/main/05-photo-05.jpg", alt: "Overhead view of the steel and oak stair, Bethlehem, PA" },
+  { file: "Galleries/projects/new-construction-west-chester/main/03-photo-03.jpg", alt: "White kitchen with an island and pendant lights, West Chester, PA" },
+  { file: "Galleries/projects/mansfield-meadows-clubhouse/main/01-clubhouse-aerial.jpg", alt: "The clubhouse and pool from the air, farmland behind, Port Murray, NJ" },
+  { file: "Galleries/projects/pinnacle-bethlehem-larken/main/01-photo-01.jpg", alt: "Aerial view of The Pinnacle tower and Bethlehem in autumn" },
+];
+
+portfolioImages["communities-multi-family"] = COMMUNITIES_FILES.map(({ file }) =>
+  getAssetUrl(file, `/images/${file}`),
+);
+
 export const portfolioImageAlts: Record<string, string[]> = {
+  "communities-multi-family": COMMUNITIES_FILES.map(({ alt }) => alt),
   hospitality: HOSPITALITY_FILES.map(({ alt }) => alt),
   "food-and-bev": FOOD_AND_BEV_FILES.map(({ alt }) => alt),
   "golf-courses": GOLF_FILES.map(({ alt }) => alt),

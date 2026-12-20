@@ -30,7 +30,7 @@ export const project: Project = {
 
   locality: "Cherry Hill, NJ",
 
-  industries: ["commercial"],
+  industries: ["commercial", "communities-multi-family"],
   services: ["Architectural photography", "Aerial photography", "Amenity photography"],
 
   credits: [

@@ -1,6 +1,6 @@
 {
   "slug": "new-construction-west-chester",
-  "title": "New Construction — West Chester",
+  "title": "New Construction Homes — West Chester",
   "type": "Commercial",
   "locality": "West Chester, PA",
   "client": {
@@ -8,15 +8,17 @@
     "role": "Developer"
   },
   "industries": [
-    "commercial"
+    "commercial",
+    "communities-multi-family"
   ],
   "services": [
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "New houses in West Chester for Christine Leigh's development, across two shoots.",
+  "description": "New construction photography of new homes in West Chester, PA for a Christine Leigh development — bright white kitchens, open stairs and finished lower levels.",
   "intro": [
-    "Fresh construction ready for buyers: white kitchens, open stairs and porches onto the woods."
+    "OM Media photographed new homes in this West Chester development across two shoots, for sales and marketing.",
+    "Each set shows the finished product buyers are choosing: white shaker kitchens with islands, open stairs with oak rails, bright bedrooms, finished basements and the homes on their lots."
   ],
   "shoots": [
     {
@@ -31,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "New Construction — West Chester — photo 1"
+          "alt": "Entry foyer with a white staircase"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "New Construction — West Chester — photo 2"
+          "alt": "Bright room with two windows"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "New Construction — West Chester — photo 3"
+          "alt": "White kitchen with an island and pendant lights"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "New Construction — West Chester — photo 4"
+          "alt": "Finished lower level with a stair"
         },
         {
           "n": 30,
           "name": "photo-05",
-          "alt": "New Construction — West Chester — photo 5"
+          "alt": "Bath with a black-framed glass shower"
         },
         {
           "n": 37,
           "name": "photo-06",
-          "alt": "New Construction — West Chester — photo 6"
+          "alt": "Upstairs landing with an arched window"
         },
         {
           "n": 45,
           "name": "photo-07",
-          "alt": "New Construction — West Chester — photo 7"
+          "alt": "White kitchen sink with a black faucet"
         },
         {
           "n": 52,
           "name": "photo-08",
-          "alt": "New Construction — West Chester — photo 8"
+          "alt": "New colonial among trees under a blue sky"
         }
       ]
     },
@@ -82,42 +84,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "New Construction — West Chester — photo 1"
+          "alt": "White kitchen cabinetry with a gas range"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "New Construction — West Chester — photo 2"
+          "alt": "Kitchen island and breakfast area"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "New Construction — West Chester — photo 3"
+          "alt": "Bright empty bedroom"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "New Construction — West Chester — photo 4"
+          "alt": "New home with a rear deck"
         },
         {
           "n": 31,
           "name": "photo-05",
-          "alt": "New Construction — West Chester — photo 5"
+          "alt": "Primary bath with a double vanity"
         },
         {
           "n": 38,
           "name": "photo-06",
-          "alt": "New Construction — West Chester — photo 6"
+          "alt": "Bedroom with a large window"
         },
         {
           "n": 46,
           "name": "photo-07",
-          "alt": "New Construction — West Chester — photo 7"
+          "alt": "Entry with double doors and a staircase"
         },
         {
           "n": 53,
           "name": "photo-08",
-          "alt": "New Construction — West Chester — photo 8"
+          "alt": "Staircase with dark treads and white balusters"
         }
       ]
     }

@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "lofts-bethlehem-larken",
-  title: "Lofts — Bethlehem",
+  title: "Downtown Lofts — Bethlehem",
   description:
-    "A loft building in downtown Bethlehem by Larken Associates — the lobby, the lounge and a floating stair.",
+    "Multifamily photography of a loft building in downtown Bethlehem, PA by Larken Associates — the streetscape, a timber-ceilinged lobby lounge and a sculptural open staircase.",
   type: "Commercial",
 
   shoots: [
@@ -31,7 +31,7 @@ export const project: Project = {
 
   locality: "Bethlehem, PA",
 
-  industries: ["commercial"],
+  industries: ["commercial", "communities-multi-family"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "The building from the street, then the designed public spaces inside.",
+    "OM Media photographed these Bethlehem lofts for Larken Associates.",
+    "Street-level views of the new building on Bethlehem's main corridor are paired with the wood-slat lobby lounge, the mailroom and the dramatic open stair.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Lofts — Bethlehem — photo 1"),
-    image("main", "02-photo-02.jpg", "Lofts — Bethlehem — photo 2"),
-    image("main", "03-photo-03.jpg", "Lofts — Bethlehem — photo 3"),
-    image("main", "04-photo-04.jpg", "Lofts — Bethlehem — photo 4"),
-    image("main", "05-photo-05.jpg", "Lofts — Bethlehem — photo 5"),
-    image("main", "06-photo-06.jpg", "Lofts — Bethlehem — photo 6"),
-    image("main", "07-photo-07.jpg", "Lofts — Bethlehem — photo 7"),
-    image("main", "08-photo-08.jpg", "Lofts — Bethlehem — photo 8"),
+    image("main", "01-photo-01.jpg", "Loft building and downtown Bethlehem from above"),
+    image("main", "02-photo-02.jpg", "Exterior stair and planting"),
+    image("main", "03-photo-03.jpg", "Lobby lounge under a wood-slat ceiling"),
+    image("main", "04-photo-04.jpg", "Open stair landing with black railings"),
+    image("main", "05-photo-05.jpg", "Overhead view of the steel and oak stair"),
+    image("main", "06-photo-06.jpg", "Lounge with a blue sofa and framed art"),
+    image("main", "07-photo-07.jpg", "New loft building along the street"),
+    image("main", "08-photo-08.jpg", "Building entrance and parking access"),
   ],
 };

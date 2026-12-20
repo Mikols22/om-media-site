@@ -1,6 +1,6 @@
 {
   "slug": "model-home-west-chester-ryan-homes",
-  "title": "A Model Home — West Chester",
+  "title": "A Classic Colonial — West Chester",
   "type": "Commercial",
   "locality": "West Chester, PA",
   "client": {
@@ -8,15 +8,17 @@
     "role": "Builder"
   },
   "industries": [
-    "commercial"
+    "commercial",
+    "communities-multi-family"
   ],
   "services": [
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A finished home in West Chester for Ryan Homes — styled dining room, staircase and bedrooms.",
+  "description": "Home photography for Ryan Homes in West Chester, PA — a brick colonial with a front porch, cherry kitchen, sunroom and bedrooms.",
   "intro": [
-    "Photographed for the builder's sales team: the rooms dressed and ready for buyers."
+    "OM Media photographed this West Chester home for Ryan Homes.",
+    "A brick colonial on a deep green lawn, a warm cherry kitchen, a bright sunroom and cosy bedrooms."
   ],
   "shoots": [
     {
@@ -31,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Model Home — West Chester — photo 1"
+          "alt": "Brick colonial on a wide green lawn"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A Model Home — West Chester — photo 2"
+          "alt": "Front porch with rocking chairs and bunting"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "A Model Home — West Chester — photo 3"
+          "alt": "Rear of the home and lawn"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "A Model Home — West Chester — photo 4"
+          "alt": "Cherry kitchen with granite and stainless appliances"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "A Model Home — West Chester — photo 5"
+          "alt": "Sunroom with a dining set"
         },
         {
           "n": 28,
           "name": "photo-06",
-          "alt": "A Model Home — West Chester — photo 6"
+          "alt": "Bedroom with a sleigh bed"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "A Model Home — West Chester — photo 7"
+          "alt": "Sunroom lounge with white sofas"
         },
         {
           "n": 39,
           "name": "photo-08",
-          "alt": "A Model Home — West Chester — photo 8"
+          "alt": "Blue accent chair and throw"
         }
       ]
     }

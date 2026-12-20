@@ -31,7 +31,7 @@ export const project: Project = {
 
   locality: "Williamstown, NJ",
 
-  industries: ["commercial"],
+  industries: ["commercial", "communities-multi-family"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [

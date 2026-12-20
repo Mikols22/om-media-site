@@ -1,6 +1,6 @@
 {
   "slug": "apartments-reading-larken",
-  "title": "Apartments — Reading",
+  "title": "A Renovated Apartment Building — Reading",
   "type": "Commercial",
   "locality": "Reading, PA",
   "client": {
@@ -8,15 +8,17 @@
     "role": "Developer"
   },
   "industries": [
-    "commercial"
+    "commercial",
+    "communities-multi-family"
   ],
   "services": [
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "An apartment building in Reading by Larken Associates — the lounge, a model unit and the laundry.",
+  "description": "Multifamily photography of a renovated Larken Associates apartment building in Reading, PA — a modern lobby lounge, co-working space, package room and aerial views.",
   "intro": [
-    "Leasing photography for a renovated apartment building, from the residents' lounge to the units."
+    "OM Media photographed this Reading community for Larken Associates.",
+    "A smart package locker, a leather-and-wood lobby lounge, a game lounge with orange accents and a bright co-working room show the amenities residents come for."
   ],
   "shoots": [
     {
@@ -31,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Apartments — Reading — photo 1"
+          "alt": "Smart package locker in the lobby"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "Apartments — Reading — photo 2"
+          "alt": "Lobby lounge with leather sofas and art"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "Apartments — Reading — photo 3"
+          "alt": "Resident lounge with orange chairs and a TV wall"
         },
         {
           "n": 30,
           "name": "photo-04",
-          "alt": "Apartments — Reading — photo 4"
+          "alt": "Glass-walled office off the lobby"
         },
         {
           "n": 39,
           "name": "photo-05",
-          "alt": "Apartments — Reading — photo 5"
+          "alt": "Coffee bar with a window counter"
         },
         {
           "n": 49,
           "name": "photo-06",
-          "alt": "Apartments — Reading — photo 6"
+          "alt": "Brick apartment building on a sunny day"
         },
         {
           "n": 58,
           "name": "photo-07",
-          "alt": "Apartments — Reading — photo 7"
+          "alt": "Co-working room with teal chairs"
         },
         {
           "n": 68,
           "name": "photo-08",
-          "alt": "Apartments — Reading — photo 8"
+          "alt": "Aerial view of the apartments among autumn trees"
         }
       ]
     }

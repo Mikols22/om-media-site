@@ -9,15 +9,17 @@
   },
   "industries": [
     "commercial",
-    "hospitality"
+    "hospitality",
+    "communities-multi-family"
   ],
   "services": [
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "Amenities and model apartments at AVE Malvern — the resort-style pool at dusk, the lounge and the kitchens.",
+  "description": "Multifamily amenity photography of AVE Malvern, an AVE Communities apartment residence in Malvern, PA — a resort-style pool at dusk, lounges, a conference room and model kitchens.",
   "intro": [
-    "Apartment marketing lives on the amenities, so the pool leads, lit at twilight with its fountains running; the clubroom and model units follow."
+    "OM Media photographed AVE Malvern's amenities and model apartments.",
+    "The pool and fountains glowing at twilight lead into a double-height lounge, a glass-walled conference room and bright white kitchens."
   ],
   "shoots": [
     {
@@ -32,42 +34,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "AVE Malvern — photo 1"
+          "alt": "Resort-style pool and clubhouse at twilight"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "AVE Malvern — photo 2"
+          "alt": "Double-height resident lounge"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "AVE Malvern — photo 3"
+          "alt": "Conference room with a long white table"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "AVE Malvern — photo 4"
+          "alt": "Lounge with glass partitions"
         },
         {
           "n": 6,
           "name": "photo-05",
-          "alt": "AVE Malvern — photo 5"
+          "alt": "Model kitchen with white cabinets"
         },
         {
           "n": 7,
           "name": "photo-06",
-          "alt": "AVE Malvern — photo 6"
+          "alt": "Apartment kitchen with stainless appliances"
         },
         {
           "n": 8,
           "name": "photo-07",
-          "alt": "AVE Malvern — photo 7"
+          "alt": "Kitchen peninsula with grey counters"
         },
         {
           "n": 9,
           "name": "photo-08",
-          "alt": "AVE Malvern — photo 8"
+          "alt": "Galley kitchen with white cabinetry"
         }
       ]
     }

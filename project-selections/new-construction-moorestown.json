@@ -1,6 +1,6 @@
 {
   "slug": "new-construction-moorestown",
-  "title": "New Construction — Moorestown",
+  "title": "New Construction Homes — Moorestown",
   "type": "Commercial",
   "locality": "Moorestown, NJ",
   "client": {
@@ -8,15 +8,17 @@
     "role": "Developer"
   },
   "industries": [
-    "commercial"
+    "commercial",
+    "communities-multi-family"
   ],
   "services": [
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A new house in Moorestown for Christine Leigh's development — white kitchen, open plan and finished lower level.",
+  "description": "New construction photography in Moorestown, NJ for a Christine Leigh development — a craftsman-style home with a white kitchen and open plan.",
   "intro": [
-    "A new-build photographed for its developer, from the front elevation to the mechanicals."
+    "OM Media photographed this new home in Moorestown for the developer's sales and marketing.",
+    "A craftsman exterior, a white kitchen with a dark island, a finished basement and new townhomes in the community."
   ],
   "shoots": [
     {
@@ -31,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "New Construction — Moorestown — photo 1"
+          "alt": "New craftsman-style home with a front porch"
         },
         {
           "n": 19,
           "name": "photo-02",
-          "alt": "New Construction — Moorestown — photo 2"
+          "alt": "White kitchen with a dark island and pendants"
         },
         {
           "n": 36,
           "name": "photo-03",
-          "alt": "New Construction — Moorestown — photo 3"
+          "alt": "Finished lower level with a stair"
         },
         {
           "n": 54,
           "name": "photo-04",
-          "alt": "New Construction — Moorestown — photo 4"
+          "alt": "Entry stair with white balusters"
         },
         {
           "n": 71,
           "name": "photo-05",
-          "alt": "New Construction — Moorestown — photo 5"
+          "alt": "Open lot and new construction views"
         },
         {
           "n": 89,
           "name": "photo-06",
-          "alt": "New Construction — Moorestown — photo 6"
+          "alt": "New townhomes with blue siding"
         },
         {
           "n": 106,
           "name": "photo-07",
-          "alt": "New Construction — Moorestown — photo 7"
+          "alt": "Unfinished garage interior"
         },
         {
           "n": 124,
           "name": "photo-08",
-          "alt": "New Construction — Moorestown — photo 8"
+          "alt": "Mechanical room with new HVAC"
         }
       ]
     }

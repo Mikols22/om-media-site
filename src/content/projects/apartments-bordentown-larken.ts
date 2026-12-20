@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "apartments-bordentown-larken",
-  title: "Apartments — Bordentown",
+  title: "A New Apartment Community — Bordentown",
   description:
-    "A new apartment community in Bordentown by Larken Associates — the building, the amenities and a model unit.",
+    "Multifamily photography of a new Larken Associates apartment community in Bordentown, NJ — residential buildings, a clubhouse, a fire-pit courtyard and finished units.",
   type: "Commercial",
 
   shoots: [
@@ -31,7 +31,7 @@ export const project: Project = {
 
   locality: "Bordentown, NJ",
 
-  industries: ["commercial"],
+  industries: ["commercial", "communities-multi-family"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Leasing photography: the four-storey building, the games lounge and the finished apartments.",
+    "OM Media photographed this Bordentown community for Larken Associates as it opened for leasing.",
+    "The set covers the four-storey buildings and clubhouse under a bright sky, the courtyard with Adirondack chairs and fire pits, and the kitchens and finishes inside.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Apartments — Bordentown — photo 1"),
-    image("main", "02-photo-02.jpg", "Apartments — Bordentown — photo 2"),
-    image("main", "03-photo-03.jpg", "Apartments — Bordentown — photo 3"),
-    image("main", "04-photo-04.jpg", "Apartments — Bordentown — photo 4"),
-    image("main", "05-photo-05.jpg", "Apartments — Bordentown — photo 5"),
-    image("main", "06-photo-06.jpg", "Apartments — Bordentown — photo 6"),
-    image("main", "07-photo-07.jpg", "Apartments — Bordentown — photo 7"),
-    image("main", "08-photo-08.jpg", "Apartments — Bordentown — photo 8"),
+    image("main", "01-photo-01.jpg", "Apartment kitchen with dark cabinets and stainless appliances"),
+    image("main", "02-photo-02.jpg", "Panelled interior door with black hardware"),
+    image("main", "03-photo-03.jpg", "Tiled shower with a corner niche"),
+    image("main", "04-photo-04.jpg", "Clubhouse with a covered entry and landscaping"),
+    image("main", "05-photo-05.jpg", "Courtyard with Adirondack chairs and fire pits"),
+    image("main", "06-photo-06.jpg", "Four-storey apartment buildings along the street"),
+    image("main", "07-photo-07.jpg", "Clubhouse and buildings from across the drive"),
+    image("main", "08-photo-08.jpg", "Apartment building under a blue sky"),
   ],
 };
