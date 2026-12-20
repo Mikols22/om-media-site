@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-atglen-october-2025",
-  title: "A Home in Atglen — October 2025",
+  title: "A Refreshed Ranch Home — Atglen",
   description:
-    "A home in Atglen, photographed in October 2025.",
+    "Real estate photography of a freshly renovated ranch home in Atglen, PA, photographed by OM Media in October 2025.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Atglen: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Atglen home in October 2025.",
+    "A refreshed open kitchen, hardwood floors and a big green yard make it a bright, simple place to settle in.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Atglen — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Atglen — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Atglen — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Atglen — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Atglen — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Atglen — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Atglen — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Atglen — photo 8"),
+    image("main", "01-photo-01.jpg", "Ranch home on a wide lawn"),
+    image("main", "02-photo-02.jpg", "Home from the road with autumn trees"),
+    image("main", "03-photo-03.jpg", "Living room with hardwood floors"),
+    image("main", "04-photo-04.jpg", "Grey kitchen with stainless appliances"),
+    image("main", "05-photo-05.jpg", "Bath with a white vanity"),
+    image("main", "06-photo-06.jpg", "Bright bedroom"),
+    image("main", "07-photo-07.jpg", "Side yard and home"),
+    image("main", "08-photo-08.jpg", "Front entry with grey siding"),
   ],
 };

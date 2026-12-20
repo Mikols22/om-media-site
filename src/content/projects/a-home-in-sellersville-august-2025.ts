@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-sellersville-august-2025",
-  title: "A Home in Sellersville — August 2025",
+  title: "A Classic Brick Home with a Porch — Sellersville",
   description:
-    "A home in Sellersville, photographed in August 2025.",
+    "Real estate photography of a red-brick home with a front porch in Sellersville, PA, photographed by OM Media in August 2025.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Sellersville: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Sellersville home in August 2025.",
+    "A classic red-brick house with a columned porch, a cosy living room, two kitchens and a deep backyard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Sellersville — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Sellersville — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Sellersville — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Sellersville — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Sellersville — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Sellersville — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Sellersville — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Sellersville — photo 8"),
+    image("main", "01-photo-01.jpg", "Red-brick home with a white columned porch"),
+    image("main", "02-photo-02.jpg", "Porch and front facade"),
+    image("main", "03-photo-03.jpg", "Living room with a blue sofa"),
+    image("main", "04-photo-04.jpg", "White kitchen with stainless appliances"),
+    image("main", "05-photo-05.jpg", "Wood kitchen with white counters"),
+    image("main", "06-photo-06.jpg", "Bath with a wood vanity"),
+    image("main", "07-photo-07.jpg", "Bedroom with a rug"),
+    image("main", "08-photo-08.jpg", "Backyard lawn"),
   ],
 };

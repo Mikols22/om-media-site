@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-atglen-october-2025",
-  "title": "A Home in Atglen — October 2025",
+  "title": "A Refreshed Ranch Home — Atglen",
   "type": "Commercial",
   "locality": "Atglen, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Atglen, photographed in October 2025.",
+  "description": "Real estate photography of a freshly renovated ranch home in Atglen, PA, photographed by OM Media in October 2025.",
   "intro": [
-    "Residential photography in Atglen: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Atglen home in October 2025.",
+    "A refreshed open kitchen, hardwood floors and a big green yard make it a bright, simple place to settle in."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Atglen — photo 1"
+          "alt": "Ranch home on a wide lawn"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A home in Atglen — photo 2"
+          "alt": "Home from the road with autumn trees"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "A home in Atglen — photo 3"
+          "alt": "Living room with hardwood floors"
         },
         {
           "n": 8,
           "name": "photo-04",
-          "alt": "A home in Atglen — photo 4"
+          "alt": "Grey kitchen with stainless appliances"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "A home in Atglen — photo 5"
+          "alt": "Bath with a white vanity"
         },
         {
           "n": 13,
           "name": "photo-06",
-          "alt": "A home in Atglen — photo 6"
+          "alt": "Bright bedroom"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "A home in Atglen — photo 7"
+          "alt": "Side yard and home"
         },
         {
           "n": 18,
           "name": "photo-08",
-          "alt": "A home in Atglen — photo 8"
+          "alt": "Front entry with grey siding"
         }
       ]
     }

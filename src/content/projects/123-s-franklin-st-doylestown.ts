@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "123-s-franklin-st-doylestown",
   title: "123 S Franklin St, Doylestown",
   description:
-    "123 S Franklin St in Doylestown — listing photography for Clinton Polchan, August 2025.",
+    "Real estate photography of 123 S Franklin St, a home with a screened gazebo in Doylestown, PA, listed by Clinton Polchan.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in August 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Doylestown home in August 2025.",
+    "Walkable to town, the house has a classic staircase, an aqua bath, a wooded backyard and a screened gazebo.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "123 S Franklin St, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "123 S Franklin St, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "123 S Franklin St, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "123 S Franklin St, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "123 S Franklin St, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "123 S Franklin St, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "123 S Franklin St, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "123 S Franklin St, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Home at 123 S Franklin St"),
+    image("main", "02-photo-02.jpg", "Entry with a white staircase"),
+    image("main", "03-photo-03.jpg", "Aqua bath with a white vanity"),
+    image("main", "04-photo-04.jpg", "Steps down the wooded yard"),
+    image("main", "05-photo-05.jpg", "Screened gazebo with dining set"),
+    image("main", "06-photo-06.jpg", "Side entry steps"),
+    image("main", "07-photo-07.jpg", "Home and garage from above"),
+    image("main", "08-photo-08.jpg", "Bath with framed art"),
   ],
 };

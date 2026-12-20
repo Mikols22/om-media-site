@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "462-logan-ave-burlington",
   title: "462 Logan Ave, Burlington",
   description:
-    "462 Logan Ave in Burlington — listing photography for Charlie Rushing, August 2025.",
+    "Real estate photography of 462 Logan Ave, a home with a front porch in Burlington, NJ, listed by Charlie Rushing.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Charlie Rushing's listing in August 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Burlington home in August 2025.",
+    "A classic porch-front house with a carpeted living room, wood kitchen and a yard backing onto a park.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "462 Logan Ave, Burlington — photo 1"),
-    image("main", "02-photo-02.jpg", "462 Logan Ave, Burlington — photo 2"),
-    image("main", "03-photo-03.jpg", "462 Logan Ave, Burlington — photo 3"),
-    image("main", "04-photo-04.jpg", "462 Logan Ave, Burlington — photo 4"),
-    image("main", "05-photo-05.jpg", "462 Logan Ave, Burlington — photo 5"),
-    image("main", "06-photo-06.jpg", "462 Logan Ave, Burlington — photo 6"),
-    image("main", "07-photo-07.jpg", "462 Logan Ave, Burlington — photo 7"),
-    image("main", "08-photo-08.jpg", "462 Logan Ave, Burlington — photo 8"),
+    image("main", "01-photo-01.jpg", "Home at 462 Logan Ave with a front porch"),
+    image("main", "02-photo-02.jpg", "Front porch with white railings"),
+    image("main", "03-photo-03.jpg", "Living room with a staircase"),
+    image("main", "04-photo-04.jpg", "Kitchen with wood cabinets"),
+    image("main", "05-photo-05.jpg", "Bath with a floral shower curtain"),
+    image("main", "06-photo-06.jpg", "Attic bedroom"),
+    image("main", "07-photo-07.jpg", "Backyard with a shed"),
+    image("main", "08-photo-08.jpg", "Park behind the home"),
   ],
 };

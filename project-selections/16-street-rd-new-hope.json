@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "16 Street Rd in New Hope — listing photography for Revi Haviv, October 2025.",
+  "description": "Real estate photography of 16 Street Rd, a stone-and-timber estate set in the hills of New Hope, PA, listed by Revi Haviv.",
   "intro": [
-    "Photographed for Revi Haviv's listing in October 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this New Hope estate in October 2025.",
+    "Drone views reveal rolling countryside around the long, dark-shingled house, with a pool, terraces and a stone garden courtyard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "16 Street Rd, New Hope — photo 1"
+          "alt": "Estate home at sunset among the trees"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "16 Street Rd, New Hope — photo 2"
+          "alt": "Aerial view of the valley and property"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "16 Street Rd, New Hope — photo 3"
+          "alt": "Long dark-shingled house and drive"
         },
         {
           "n": 29,
           "name": "photo-04",
-          "alt": "16 Street Rd, New Hope — photo 4"
+          "alt": "Entry courtyard under tall trees"
         },
         {
           "n": 39,
           "name": "photo-05",
-          "alt": "16 Street Rd, New Hope — photo 5"
+          "alt": "Home across the gravel drive"
         },
         {
           "n": 48,
           "name": "photo-06",
-          "alt": "16 Street Rd, New Hope — photo 6"
+          "alt": "Pool terrace beside the house"
         },
         {
           "n": 58,
           "name": "photo-07",
-          "alt": "16 Street Rd, New Hope — photo 7"
+          "alt": "Garage wing among the trees"
         },
         {
           "n": 67,
           "name": "photo-08",
-          "alt": "16 Street Rd, New Hope — photo 8"
+          "alt": "Stone courtyard and pergola"
         }
       ]
     }

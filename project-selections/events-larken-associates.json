@@ -14,9 +14,10 @@
   "services": [
     "Event photography"
   ],
-  "description": "Company events for Larken Associates — a holiday party, the 60th-anniversary picnic and a recent celebration in Bethlehem.",
+  "description": "Event photography for Larken Associates — holiday parties, the summer company picnic and team celebrations from 2024 to 2025.",
   "intro": [
-    "Larken's events range from a black-tie holiday party to a summer picnic on a hillside, and each needs the same thing: everyone photographed, the room captured, and enough candids to tell the story afterwards."
+    "OM Media has covered Larken Associates’ company events since 2024.",
+    "The sets move from festive holiday parties with live music and dancing to the summer picnic under the tent."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Events — Larken Associates — photo 1"
+          "alt": "Holiday party in a warm venue with a stage"
         },
         {
           "n": 19,
           "name": "photo-02",
-          "alt": "Events — Larken Associates — photo 2"
+          "alt": "Guests chatting at a table"
         },
         {
           "n": 37,
           "name": "photo-03",
-          "alt": "Events — Larken Associates — photo 3"
+          "alt": "Guest dancing at the holiday party"
         },
         {
           "n": 55,
           "name": "photo-04",
-          "alt": "Events — Larken Associates — photo 4"
+          "alt": "Party guests at a festive table"
         },
         {
           "n": 72,
           "name": "photo-05",
-          "alt": "Events — Larken Associates — photo 5"
+          "alt": "Guests dancing to the band"
         },
         {
           "n": 90,
           "name": "photo-06",
-          "alt": "Events — Larken Associates — photo 6"
+          "alt": "Guests in party dresses celebrating"
         },
         {
           "n": 108,
           "name": "photo-07",
-          "alt": "Events — Larken Associates — photo 7"
+          "alt": "Group of guests laughing together"
         },
         {
           "n": 126,
           "name": "photo-08",
-          "alt": "Events — Larken Associates — photo 8"
+          "alt": "Dance floor at the holiday party"
         }
       ]
     },
@@ -82,42 +83,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Events — Larken Associates — photo 1"
+          "alt": "Guests under the picnic tent"
         },
         {
           "n": 22,
           "name": "photo-02",
-          "alt": "Events — Larken Associates — photo 2"
+          "alt": "Band playing at the summer picnic"
         },
         {
           "n": 43,
           "name": "photo-03",
-          "alt": "Events — Larken Associates — photo 3"
+          "alt": "Guests by the stage"
         },
         {
           "n": 64,
           "name": "photo-04",
-          "alt": "Events — Larken Associates — photo 4"
+          "alt": "Guest at the picnic"
         },
         {
           "n": 86,
           "name": "photo-05",
-          "alt": "Events — Larken Associates — photo 5"
+          "alt": "Families under the tent"
         },
         {
           "n": 107,
           "name": "photo-06",
-          "alt": "Events — Larken Associates — photo 6"
+          "alt": "Coworkers smiling at the picnic"
         },
         {
           "n": 128,
           "name": "photo-07",
-          "alt": "Events — Larken Associates — photo 7"
+          "alt": "Open field and hills beyond the picnic"
         },
         {
           "n": 149,
           "name": "photo-08",
-          "alt": "Events — Larken Associates — photo 8"
+          "alt": "Group photo outside the tent"
         }
       ]
     },
@@ -133,42 +134,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Events — Larken Associates — photo 1"
+          "alt": "Couple posing at the holiday party"
         },
         {
           "n": 39,
           "name": "photo-02",
-          "alt": "Events — Larken Associates — photo 2"
+          "alt": "Guest on the dance floor"
         },
         {
           "n": 77,
           "name": "photo-03",
-          "alt": "Events — Larken Associates — photo 3"
+          "alt": "Party under string lights"
         },
         {
           "n": 115,
           "name": "photo-04",
-          "alt": "Events — Larken Associates — photo 4"
+          "alt": "Guests celebrating in red and black"
         },
         {
           "n": 152,
           "name": "photo-05",
-          "alt": "Events — Larken Associates — photo 5"
+          "alt": "Coworkers posing for a group photo"
         },
         {
           "n": 190,
           "name": "photo-06",
-          "alt": "Events — Larken Associates — photo 6"
+          "alt": "Dance floor full of guests"
         },
         {
           "n": 228,
           "name": "photo-07",
-          "alt": "Events — Larken Associates — photo 7"
+          "alt": "Team group photo at the party"
         },
         {
           "n": 266,
           "name": "photo-08",
-          "alt": "Events — Larken Associates — photo 8"
+          "alt": "Speaker addressing the room"
         }
       ]
     }

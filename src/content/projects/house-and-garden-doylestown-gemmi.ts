@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "house-and-garden-doylestown-gemmi",
   title: "A House and Garden — Doylestown",
   description:
-    "A Doylestown house by Gemmi Construction — a garden pool lit at dusk, a car-lift garage and a marble kitchen.",
+    "Photography of a renovated home and garden in Doylestown, PA by Gemmi Construction — a lit deck, pool, garage showroom and modern kitchen.",
   type: "Commercial",
 
   shoots: [
@@ -49,25 +49,26 @@ export const project: Project = {
   ],
 
   intro: [
-    "Two shoots of one property: the garden and pool at twilight, then the finished interiors including a garage built for a classic car.",
+    "OM Media photographed this Gemmi Construction project in 2024 and 2025.",
+    "A multi-level lit deck, a lagoon-style pool, a car showroom garage with a classic Corvette and crisp white interiors.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A House and Garden — Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "A House and Garden — Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "A House and Garden — Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "A House and Garden — Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "A House and Garden — Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "A House and Garden — Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "A House and Garden — Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "A House and Garden — Doylestown — photo 8"),
-    image("s1526305", "01-photo-01.jpg", "A House and Garden — Doylestown — photo 1"),
-    image("s1526305", "02-photo-02.jpg", "A House and Garden — Doylestown — photo 2"),
-    image("s1526305", "03-photo-03.jpg", "A House and Garden — Doylestown — photo 3"),
-    image("s1526305", "04-photo-04.jpg", "A House and Garden — Doylestown — photo 4"),
-    image("s1526305", "05-photo-05.jpg", "A House and Garden — Doylestown — photo 5"),
-    image("s1526305", "06-photo-06.jpg", "A House and Garden — Doylestown — photo 6"),
-    image("s1526305", "07-photo-07.jpg", "A House and Garden — Doylestown — photo 7"),
-    image("s1526305", "08-photo-08.jpg", "A House and Garden — Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Home and deck glowing at dusk"),
+    image("main", "02-photo-02.jpg", "Deck planter with built-in lighting"),
+    image("main", "03-photo-03.jpg", "Deck detail with a hose reel"),
+    image("main", "04-photo-04.jpg", "Multi-level deck with lighting"),
+    image("main", "05-photo-05.jpg", "Deck dining under an umbrella"),
+    image("main", "06-photo-06.jpg", "Pool and pavilion under tall trees"),
+    image("main", "07-photo-07.jpg", "Garden and house at dusk"),
+    image("main", "08-photo-08.jpg", "Pool lit at night"),
+    image("s1526305", "01-photo-01.jpg", "Classic Corvette on a garage lift"),
+    image("s1526305", "02-photo-02.jpg", "Garage showroom with a vintage Corvette"),
+    image("s1526305", "03-photo-03.jpg", "Laundry room with white cabinets"),
+    image("s1526305", "04-photo-04.jpg", "Kitchen with a window"),
+    image("s1526305", "05-photo-05.jpg", "Coffee station in the pantry"),
+    image("s1526305", "06-photo-06.jpg", "Coffee machine detail"),
+    image("s1526305", "07-photo-07.jpg", "Bath with a skylight and tub"),
+    image("s1526305", "08-photo-08.jpg", "Bath vanity with a mirror"),
   ],
 };

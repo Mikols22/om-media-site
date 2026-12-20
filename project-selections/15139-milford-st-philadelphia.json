@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "15139 Milford St in Philadelphia — listing photography for Martin Millner, August 2025.",
+  "description": "Real estate photography of 15139 Milford St, a brick twin in Northeast Philadelphia, listed by Martin Millner.",
   "intro": [
-    "Photographed for Martin Millner's listing in August 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Philadelphia home in August 2025.",
+    "A well-kept brick twin with a garage, dining room, bright living room and a fenced yard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "15139 Milford St, Philadelphia — photo 1"
+          "alt": "Brick twin at 15139 Milford St"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "15139 Milford St, Philadelphia — photo 2"
+          "alt": "Dining room with a wood table"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "15139 Milford St, Philadelphia — photo 3"
+          "alt": "Living room with a blue sofa"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "15139 Milford St, Philadelphia — photo 4"
+          "alt": "White kitchen"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "15139 Milford St, Philadelphia — photo 5"
+          "alt": "Bath with patterned tile"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "15139 Milford St, Philadelphia — photo 6"
+          "alt": "Lower level with laundry"
         },
         {
           "n": 23,
           "name": "photo-07",
-          "alt": "15139 Milford St, Philadelphia — photo 7"
+          "alt": "Backyard lawn"
         },
         {
           "n": 27,
           "name": "photo-08",
-          "alt": "15139 Milford St, Philadelphia — photo 8"
+          "alt": "Rear of the home and steps"
         }
       ]
     }

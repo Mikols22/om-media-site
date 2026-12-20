@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "6145-greenhill-rd-new-hope",
   title: "6145 Greenhill Rd, New Hope",
   description:
-    "6145 Greenhill Rd in New Hope — listing photography for Revi Haviv, November 2025.",
+    "Real estate photography of 6145 Greenhill Rd, a luxury home with a pool in New Hope, PA, listed by Revi Haviv.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Revi Haviv's listing in November 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this New Hope home in November 2025.",
+    "A pool and landscaped grounds, a formal dining room, a white kitchen with a long island, a dressing-room closet and a finished game room show off a home built for entertaining.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "6145 Greenhill Rd, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "6145 Greenhill Rd, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "6145 Greenhill Rd, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "6145 Greenhill Rd, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "6145 Greenhill Rd, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "6145 Greenhill Rd, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "6145 Greenhill Rd, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "6145 Greenhill Rd, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Home and pool among landscaped gardens"),
+    image("main", "02-photo-02.jpg", "Formal dining room with a wood table"),
+    image("main", "03-photo-03.jpg", "Living room with a stone fireplace"),
+    image("main", "04-photo-04.jpg", "White kitchen with a long island"),
+    image("main", "05-photo-05.jpg", "Mudroom with built-ins"),
+    image("main", "06-photo-06.jpg", "Walk-in closet with a centre island"),
+    image("main", "07-photo-07.jpg", "Primary bedroom with a gold chandelier"),
+    image("main", "08-photo-08.jpg", "Game room with ping pong and billiards"),
   ],
 };

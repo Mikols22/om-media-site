@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "126 Short Rd in Doylestown — listing photography for Brandon Hill, September 2025.",
+  "description": "Real estate photography of 126 Short Rd, a colonial with a deck and wooded yard in Doylestown, PA, listed by Brandon Hill.",
   "intro": [
-    "Photographed for Brandon Hill's listing in September 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Doylestown home in September 2025.",
+    "A stone-front colonial with a chandelier-lit dining room, bright living room, finished lower level and a large deck."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "126 Short Rd, Doylestown — photo 1"
+          "alt": "Stone-front colonial at 126 Short Rd"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "126 Short Rd, Doylestown — photo 2"
+          "alt": "Rear of the home with a deck"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "126 Short Rd, Doylestown — photo 3"
+          "alt": "Dining room with a chandelier"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "126 Short Rd, Doylestown — photo 4"
+          "alt": "Living room with hardwood floors"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "126 Short Rd, Doylestown — photo 5"
+          "alt": "Bath with a white vanity"
         },
         {
           "n": 33,
           "name": "photo-06",
-          "alt": "126 Short Rd, Doylestown — photo 6"
+          "alt": "Finished lower-level family room"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "126 Short Rd, Doylestown — photo 7"
+          "alt": "Home seen from the backyard"
         },
         {
           "n": 46,
           "name": "photo-08",
-          "alt": "126 Short Rd, Doylestown — photo 8"
+          "alt": "Deck with dining set and grill"
         }
       ]
     }

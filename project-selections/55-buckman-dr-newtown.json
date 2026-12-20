@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "55 Buckman Dr in Newtown — listing photography for Jay Spaziano, September 2025.",
+  "description": "Real estate photography of 55 Buckman Dr, a blue colonial with gardens and a deck in Newtown, PA, listed by Jay Spaziano.",
   "intro": [
-    "Photographed for Jay Spaziano's listing in September 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Newtown home in September 2025.",
+    "A blue colonial with a stone chimney, a large deck and a backyard opening to a natural meadow."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "55 Buckman Dr, Newtown — photo 1"
+          "alt": "Blue colonial with landscaped front gardens"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "55 Buckman Dr, Newtown — photo 2"
+          "alt": "Front of the home and stone walk"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "55 Buckman Dr, Newtown — photo 3"
+          "alt": "Deck with an umbrella and dining set"
         },
         {
           "n": 8,
           "name": "photo-04",
-          "alt": "55 Buckman Dr, Newtown — photo 4"
+          "alt": "Rear of the home and deck"
         },
         {
           "n": 10,
           "name": "photo-05",
-          "alt": "55 Buckman Dr, Newtown — photo 5"
+          "alt": "Natural meadow behind the home"
         },
         {
           "n": 12,
           "name": "photo-06",
-          "alt": "55 Buckman Dr, Newtown — photo 6"
+          "alt": "Backyard meadow and trees"
         },
         {
           "n": 15,
           "name": "photo-07",
-          "alt": "55 Buckman Dr, Newtown — photo 7"
+          "alt": "Colonial with a stone chimney"
         },
         {
           "n": 17,
           "name": "photo-08",
-          "alt": "55 Buckman Dr, Newtown — photo 8"
+          "alt": "Front garden and driveway"
         }
       ]
     }

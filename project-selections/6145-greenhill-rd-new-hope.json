@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6145 Greenhill Rd in New Hope — listing photography for Revi Haviv, November 2025.",
+  "description": "Real estate photography of 6145 Greenhill Rd, a luxury home with a pool in New Hope, PA, listed by Revi Haviv.",
   "intro": [
-    "Photographed for Revi Haviv's listing in November 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this New Hope home in November 2025.",
+    "A pool and landscaped grounds, a formal dining room, a white kitchen with a long island, a dressing-room closet and a finished game room show off a home built for entertaining."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "6145 Greenhill Rd, New Hope — photo 1"
+          "alt": "Home and pool among landscaped gardens"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "6145 Greenhill Rd, New Hope — photo 2"
+          "alt": "Formal dining room with a wood table"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "6145 Greenhill Rd, New Hope — photo 3"
+          "alt": "Living room with a stone fireplace"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "6145 Greenhill Rd, New Hope — photo 4"
+          "alt": "White kitchen with a long island"
         },
         {
           "n": 33,
           "name": "photo-05",
-          "alt": "6145 Greenhill Rd, New Hope — photo 5"
+          "alt": "Mudroom with built-ins"
         },
         {
           "n": 41,
           "name": "photo-06",
-          "alt": "6145 Greenhill Rd, New Hope — photo 6"
+          "alt": "Walk-in closet with a centre island"
         },
         {
           "n": 49,
           "name": "photo-07",
-          "alt": "6145 Greenhill Rd, New Hope — photo 7"
+          "alt": "Primary bedroom with a gold chandelier"
         },
         {
           "n": 57,
           "name": "photo-08",
-          "alt": "6145 Greenhill Rd, New Hope — photo 8"
+          "alt": "Game room with ping pong and billiards"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "15137 Ina Dr in Philadelphia — listing photography for Martin Millner, October 2025.",
+  "description": "Real estate photography of 15137 Ina Dr, a family home in Northeast Philadelphia, listed by Martin Millner.",
   "intro": [
-    "Photographed for Martin Millner's listing in October 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Philadelphia home in October 2025.",
+    "The set covers the living room, updated kitchen, bath and bedrooms, plus the lower level."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "15137 Ina Dr, Philadelphia — photo 1"
+          "alt": "Front of 15137 Ina Dr with a lawn"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "15137 Ina Dr, Philadelphia — photo 2"
+          "alt": "Living room with a leather sofa"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "15137 Ina Dr, Philadelphia — photo 3"
+          "alt": "Second view of the living room"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "15137 Ina Dr, Philadelphia — photo 4"
+          "alt": "Kitchen with stainless appliances"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "15137 Ina Dr, Philadelphia — photo 5"
+          "alt": "Bath with white wainscoting"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "15137 Ina Dr, Philadelphia — photo 6"
+          "alt": "Bedroom with blue walls"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "15137 Ina Dr, Philadelphia — photo 7"
+          "alt": "Nursery with a pink crib"
         },
         {
           "n": 21,
           "name": "photo-08",
-          "alt": "15137 Ina Dr, Philadelphia — photo 8"
+          "alt": "Lower level with laundry"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Headshots",
     "Portrait photography"
   ],
-  "description": "Studio headshots for Innovative Audio & Video Design, in suit and casual looks against white.",
+  "description": "Team headshots for Innovative Audio & Video Design (IAVD) in Doylestown, PA, on a clean white background.",
   "intro": [
-    "Two looks per person — a jacket for proposals and something more relaxed for the website — shot against white so they drop cleanly onto any background."
+    "OM Media photographed the IAVD team in December 2025 as part of the company’s rebrand.",
+    "Bright, consistent white-background headshots in two outfits give the team a polished, approachable look across the new website."
   ],
   "shoots": [
     {
@@ -32,32 +33,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Team Headshots — Innovative Audio & Video Design — photo 1"
+          "alt": "Smiling headshot in a navy quarter-zip"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "Team Headshots — Innovative Audio & Video Design — photo 2"
+          "alt": "Headshot in a navy quarter-zip on white"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "Team Headshots — Innovative Audio & Video Design — photo 3"
+          "alt": "Headshot in a navy blazer"
         },
         {
           "n": 6,
           "name": "photo-04",
-          "alt": "Team Headshots — Innovative Audio & Video Design — photo 4"
+          "alt": "Professional headshot in a blazer"
         },
         {
           "n": 8,
           "name": "photo-05",
-          "alt": "Team Headshots — Innovative Audio & Video Design — photo 5"
+          "alt": "Casual portrait in a green sweater"
         },
         {
           "n": 10,
           "name": "photo-06",
-          "alt": "Team Headshots — Innovative Audio & Video Design — photo 6"
+          "alt": "Smiling headshot in a green quarter-zip"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "conference-certified-contractors-network",
   title: "Conference — Certified Contractors Network",
   description:
-    "Event coverage at a Certified Contractors Network conference in Fort Myers — sessions, the expo floor and the people.",
+    "Event photography of a Certified Contractors Network (CCN) conference in Fort Myers, FL — sessions, networking and expo moments.",
   type: "Commercial",
 
   shoots: [
@@ -42,19 +42,20 @@ export const project: Project = {
   ],
 
   intro: [
-    "A multi-day conference shot for the organiser: the main sessions, the exhibitor floor, networking and portraits, delivered fast enough for social during the event.",
+    "OM Media covered this CCN conference in January 2026.",
+    "The set captures packed breakout sessions, contractors networking and the energy between talks.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Conference — Certified Contractors Network — photo 1"),
-    image("main", "02-photo-02.jpg", "Conference — Certified Contractors Network — photo 2"),
-    image("main", "03-photo-03.jpg", "Conference — Certified Contractors Network — photo 3"),
-    image("main", "04-photo-04.jpg", "Conference — Certified Contractors Network — photo 4"),
-    image("main", "05-photo-05.jpg", "Conference — Certified Contractors Network — photo 5"),
-    image("main", "06-photo-06.jpg", "Conference — Certified Contractors Network — photo 6"),
-    image("main", "07-photo-07.jpg", "Conference — Certified Contractors Network — photo 7"),
-    image("main", "08-photo-08.jpg", "Conference — Certified Contractors Network — photo 8"),
-    image("main", "09-photo-09.jpg", "Conference — Certified Contractors Network — photo 9"),
-    image("main", "10-photo-10.jpg", "Conference — Certified Contractors Network — photo 10"),
+    image("main", "01-photo-01.jpg", "Attendees listening in a breakout session"),
+    image("main", "02-photo-02.jpg", "Fresh pizza served at the event"),
+    image("main", "03-photo-03.jpg", "Room of contractors watching a presentation"),
+    image("main", "04-photo-04.jpg", "Exhibitor demonstrating a product"),
+    image("main", "05-photo-05.jpg", "Attendees networking in the lobby"),
+    image("main", "06-photo-06.jpg", "Speaker on stage under blue lights"),
+    image("main", "07-photo-07.jpg", "Attendee visiting an expo booth"),
+    image("main", "08-photo-08.jpg", "Contractors engaged in a roundtable session"),
+    image("main", "09-photo-09.jpg", "Attendees seated in conversation"),
+    image("main", "10-photo-10.jpg", "Two attendees talking between sessions"),
   ],
 };

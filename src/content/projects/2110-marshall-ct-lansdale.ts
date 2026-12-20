@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2110-marshall-ct-lansdale",
   title: "2110 Marshall Ct, Lansdale",
   description:
-    "2110 Marshall Ct in Lansdale — listing photography for Cary Simons, November 2025.",
+    "Real estate photography of 2110 Marshall Ct, a townhome in Lansdale, PA, listed by Cary Simons.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in November 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Lansdale townhome in November 2025.",
+    "The set covers the community entrance, staircase, kitchen and fresh sage green bedrooms.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2110 Marshall Ct, Lansdale — photo 1"),
-    image("main", "02-photo-02.jpg", "2110 Marshall Ct, Lansdale — photo 2"),
-    image("main", "03-photo-03.jpg", "2110 Marshall Ct, Lansdale — photo 3"),
-    image("main", "04-photo-04.jpg", "2110 Marshall Ct, Lansdale — photo 4"),
-    image("main", "05-photo-05.jpg", "2110 Marshall Ct, Lansdale — photo 5"),
-    image("main", "06-photo-06.jpg", "2110 Marshall Ct, Lansdale — photo 6"),
-    image("main", "07-photo-07.jpg", "2110 Marshall Ct, Lansdale — photo 7"),
-    image("main", "08-photo-08.jpg", "2110 Marshall Ct, Lansdale — photo 8"),
+    image("main", "01-photo-01.jpg", "Community entrance sign in brick"),
+    image("main", "02-photo-02.jpg", "Entry hall and staircase"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets"),
+    image("main", "04-photo-04.jpg", "Open living room with a ceiling fan"),
+    image("main", "05-photo-05.jpg", "Sage green bedroom"),
+    image("main", "06-photo-06.jpg", "Bedroom with green walls and white trim"),
+    image("main", "07-photo-07.jpg", "Utility closet"),
+    image("main", "08-photo-08.jpg", "Townhome exterior with autumn shrubs"),
   ],
 };

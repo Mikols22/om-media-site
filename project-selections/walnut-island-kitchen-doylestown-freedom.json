@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A white kitchen with a walnut-topped island in Doylestown by Freedom General Contractors.",
+  "description": "Interior photography of a white kitchen with a walnut-topped island in Doylestown, PA by Freedom General Contractors.",
   "intro": [
-    "Bright white cabinetry around a warm walnut island, photographed from above and at counter height."
+    "OM Media photographed this kitchen for Freedom General Contractors in January 2026.",
+    "White cabinetry, a copper-toned hood and a warm walnut island top make the room both bright and inviting."
   ],
   "shoots": [
     {
@@ -32,32 +33,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Walnut-Island Kitchen — Doylestown — photo 1"
+          "alt": "White kitchen with a copper hood"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A Walnut-Island Kitchen — Doylestown — photo 2"
+          "alt": "Walnut-topped island and white cabinetry"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "A Walnut-Island Kitchen — Doylestown — photo 3"
+          "alt": "Kitchen island facing the range"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "A Walnut-Island Kitchen — Doylestown — photo 4"
+          "alt": "Island with seating and pendant lights"
         },
         {
           "n": 5,
           "name": "photo-05",
-          "alt": "A Walnut-Island Kitchen — Doylestown — photo 5"
+          "alt": "Overhead view of the cooktop and walnut counter"
         },
         {
           "n": 6,
           "name": "photo-06",
-          "alt": "A Walnut-Island Kitchen — Doylestown — photo 6"
+          "alt": "Organised pantry drawers from above"
         }
       ]
     }

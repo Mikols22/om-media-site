@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "226 Cafferty Rd in Ottsville — listing photography for Jay Spaziano, August 2025.",
+  "description": "Real estate photography of 226 Cafferty Rd, a rancher with a pond and wooded acreage in Ottsville, PA, listed by Jay Spaziano.",
   "intro": [
-    "Photographed for Jay Spaziano's listing in August 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Ottsville property in August 2025.",
+    "A sprawling ranch home on a private, wooded lot with a pond, gardens and a twilight-lit exterior."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "226 Cafferty Rd, Ottsville — photo 1"
+          "alt": "Ranch home at twilight"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "226 Cafferty Rd, Ottsville — photo 2"
+          "alt": "Aerial view of the pond and woods"
         },
         {
           "n": 22,
           "name": "photo-03",
-          "alt": "226 Cafferty Rd, Ottsville — photo 3"
+          "alt": "Bedroom with garden views"
         },
         {
           "n": 32,
           "name": "photo-04",
-          "alt": "226 Cafferty Rd, Ottsville — photo 4"
+          "alt": "Rear of the home among trees"
         },
         {
           "n": 42,
           "name": "photo-05",
-          "alt": "226 Cafferty Rd, Ottsville — photo 5"
+          "alt": "Ranch home and front lawn"
         },
         {
           "n": 52,
           "name": "photo-06",
-          "alt": "226 Cafferty Rd, Ottsville — photo 6"
+          "alt": "Bath with wood cabinets"
         },
         {
           "n": 63,
           "name": "photo-07",
-          "alt": "226 Cafferty Rd, Ottsville — photo 7"
+          "alt": "Bath with patterned tile"
         },
         {
           "n": 73,
           "name": "photo-08",
-          "alt": "226 Cafferty Rd, Ottsville — photo 8"
+          "alt": "Bath with a window"
         }
       ]
     }

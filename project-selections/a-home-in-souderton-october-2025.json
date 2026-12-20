@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-souderton-october-2025",
-  "title": "A Home in Souderton — October 2025",
+  "title": "An Updated Family Home — Souderton",
   "type": "Commercial",
   "locality": "Souderton, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Souderton, photographed in October 2025.",
+  "description": "Real estate photography of an updated family home in Souderton, PA, photographed by OM Media in October 2025.",
   "intro": [
-    "Residential photography in Souderton: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Souderton home in October 2025.",
+    "A modern grey kitchen with an island, a styled staircase, cosy bedrooms and a covered back patio make it bright and move-in ready."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Souderton — photo 1"
+          "alt": "Front of the home on a quiet street"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A home in Souderton — photo 2"
+          "alt": "Staircase with a gallery wall"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "A home in Souderton — photo 3"
+          "alt": "Kitchen with an island and pendants"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "A home in Souderton — photo 4"
+          "alt": "Grey kitchen with stainless appliances"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "A home in Souderton — photo 5"
+          "alt": "Living room with a sectional"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "A home in Souderton — photo 6"
+          "alt": "Bedroom with a blue headboard"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "A home in Souderton — photo 7"
+          "alt": "Covered back patio with seating"
         },
         {
           "n": 21,
           "name": "photo-08",
-          "alt": "A home in Souderton — photo 8"
+          "alt": "Backyard lawn"
         }
       ]
     }

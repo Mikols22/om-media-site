@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "55-buckman-dr-newtown",
   title: "55 Buckman Dr, Newtown",
   description:
-    "55 Buckman Dr in Newtown — listing photography for Jay Spaziano, September 2025.",
+    "Real estate photography of 55 Buckman Dr, a blue colonial with gardens and a deck in Newtown, PA, listed by Jay Spaziano.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jay Spaziano's listing in September 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Newtown home in September 2025.",
+    "A blue colonial with a stone chimney, a large deck and a backyard opening to a natural meadow.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "55 Buckman Dr, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "55 Buckman Dr, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "55 Buckman Dr, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "55 Buckman Dr, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "55 Buckman Dr, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "55 Buckman Dr, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "55 Buckman Dr, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "55 Buckman Dr, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Blue colonial with landscaped front gardens"),
+    image("main", "02-photo-02.jpg", "Front of the home and stone walk"),
+    image("main", "03-photo-03.jpg", "Deck with an umbrella and dining set"),
+    image("main", "04-photo-04.jpg", "Rear of the home and deck"),
+    image("main", "05-photo-05.jpg", "Natural meadow behind the home"),
+    image("main", "06-photo-06.jpg", "Backyard meadow and trees"),
+    image("main", "07-photo-07.jpg", "Colonial with a stone chimney"),
+    image("main", "08-photo-08.jpg", "Front garden and driveway"),
   ],
 };

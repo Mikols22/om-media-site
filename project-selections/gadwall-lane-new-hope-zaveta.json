@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A modern farmhouse in New Hope by Zaveta Custom Homes, photographed in winter and again as the interiors were finished.",
+  "description": "Photography of a farmhouse on Gadwall Lane in New Hope, PA by Zaveta Custom Homes — a navy library, blue sitting room and winter aerials.",
   "intro": [
-    "Two visits: the white farmhouse in the snow with the Zaveta van out front, then the black-and-white kitchen and stair inside."
+    "OM Media photographed this Zaveta project in February and October 2025.",
+    "The set follows the home from snowy aerials to finished rooms: a navy panelled library, a blue sitting room with black-framed windows and crisp white millwork."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Farmhouse on Gadwall Lane — New Hope — photo 1"
+          "alt": "Bright room during finishing"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "A Farmhouse on Gadwall Lane — New Hope — photo 2"
+          "alt": "Styled dried flowers on a console"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "A Farmhouse on Gadwall Lane — New Hope — photo 3"
+          "alt": "Sitting room with a blue sofa and stone fireplace"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "A Farmhouse on Gadwall Lane — New Hope — photo 4"
+          "alt": "Bedroom with timber beams"
         },
         {
           "n": 41,
           "name": "photo-05",
-          "alt": "A Farmhouse on Gadwall Lane — New Hope — photo 5"
+          "alt": "Laundry room with white cabinets"
         },
         {
           "n": 51,
           "name": "photo-06",
-          "alt": "A Farmhouse on Gadwall Lane — New Hope — photo 6"
+          "alt": "Aerial view of the property in snow"
         },
         {
           "n": 61,
           "name": "photo-07",
-          "alt": "A Farmhouse on Gadwall Lane — New Hope — photo 7"
+          "alt": "Home and outbuildings under snow"
         },
         {
           "n": 71,
           "name": "photo-08",
-          "alt": "A Farmhouse on Gadwall Lane — New Hope — photo 8"
+          "alt": "Snowy farmhouse from above"
         }
       ]
     },
@@ -82,42 +83,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Farmhouse on Gadwall Lane — New Hope — photo 1"
+          "alt": "White farmhouse with a Zaveta van"
         },
         {
           "n": 24,
           "name": "photo-02",
-          "alt": "A Farmhouse on Gadwall Lane — New Hope — photo 2"
+          "alt": "White column detail"
         },
         {
           "n": 47,
           "name": "photo-03",
-          "alt": "A Farmhouse on Gadwall Lane — New Hope — photo 3"
+          "alt": "Hallway with blue cabinetry"
         },
         {
           "n": 70,
           "name": "photo-04",
-          "alt": "A Farmhouse on Gadwall Lane — New Hope — photo 4"
+          "alt": "Tiled shower niche"
         },
         {
           "n": 94,
           "name": "photo-05",
-          "alt": "A Farmhouse on Gadwall Lane — New Hope — photo 5"
+          "alt": "Cabinet drawer detail"
         },
         {
           "n": 117,
           "name": "photo-06",
-          "alt": "A Farmhouse on Gadwall Lane — New Hope — photo 6"
+          "alt": "Entry with a chandelier"
         },
         {
           "n": 140,
           "name": "photo-07",
-          "alt": "A Farmhouse on Gadwall Lane — New Hope — photo 7"
+          "alt": "Navy panelled library with a fireplace"
         },
         {
           "n": 163,
           "name": "photo-08",
-          "alt": "A Farmhouse on Gadwall Lane — New Hope — photo 8"
+          "alt": "Bright room with a chandelier"
         }
       ]
     }

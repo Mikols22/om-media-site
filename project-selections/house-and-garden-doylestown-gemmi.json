@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A Doylestown house by Gemmi Construction — a garden pool lit at dusk, a car-lift garage and a marble kitchen.",
+  "description": "Photography of a renovated home and garden in Doylestown, PA by Gemmi Construction — a lit deck, pool, garage showroom and modern kitchen.",
   "intro": [
-    "Two shoots of one property: the garden and pool at twilight, then the finished interiors including a garage built for a classic car."
+    "OM Media photographed this Gemmi Construction project in 2024 and 2025.",
+    "A multi-level lit deck, a lagoon-style pool, a car showroom garage with a classic Corvette and crisp white interiors."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A House and Garden — Doylestown — photo 1"
+          "alt": "Home and deck glowing at dusk"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A House and Garden — Doylestown — photo 2"
+          "alt": "Deck planter with built-in lighting"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "A House and Garden — Doylestown — photo 3"
+          "alt": "Deck detail with a hose reel"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "A House and Garden — Doylestown — photo 4"
+          "alt": "Multi-level deck with lighting"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "A House and Garden — Doylestown — photo 5"
+          "alt": "Deck dining under an umbrella"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "A House and Garden — Doylestown — photo 6"
+          "alt": "Pool and pavilion under tall trees"
         },
         {
           "n": 20,
           "name": "photo-07",
-          "alt": "A House and Garden — Doylestown — photo 7"
+          "alt": "Garden and house at dusk"
         },
         {
           "n": 23,
           "name": "photo-08",
-          "alt": "A House and Garden — Doylestown — photo 8"
+          "alt": "Pool lit at night"
         }
       ]
     },
@@ -83,42 +84,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A House and Garden — Doylestown — photo 1"
+          "alt": "Classic Corvette on a garage lift"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A House and Garden — Doylestown — photo 2"
+          "alt": "Garage showroom with a vintage Corvette"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "A House and Garden — Doylestown — photo 3"
+          "alt": "Laundry room with white cabinets"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "A House and Garden — Doylestown — photo 4"
+          "alt": "Kitchen with a window"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "A House and Garden — Doylestown — photo 5"
+          "alt": "Coffee station in the pantry"
         },
         {
           "n": 23,
           "name": "photo-06",
-          "alt": "A House and Garden — Doylestown — photo 6"
+          "alt": "Coffee machine detail"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "A House and Garden — Doylestown — photo 7"
+          "alt": "Bath with a skylight and tub"
         },
         {
           "n": 32,
           "name": "photo-08",
-          "alt": "A House and Garden — Doylestown — photo 8"
+          "alt": "Bath vanity with a mirror"
         }
       ]
     }

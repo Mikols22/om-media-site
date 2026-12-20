@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3307 Windy Bush Rd in New Hope — listing photography for Revi Haviv, October 2025.",
+  "description": "Real estate photography of 3307 Windy Bush Rd, a classic farmhouse with a pool in New Hope, PA, listed by Revi Haviv.",
   "intro": [
-    "Photographed for Revi Haviv's listing in October 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this New Hope property in October 2025.",
+    "A white farmhouse on green lawns, a fenced pool, a stone patio and a modern barn studio sit on a private wooded lot."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3307 Windy Bush Rd, New Hope — photo 1"
+          "alt": "Aerial view of the house among trees"
         },
         {
           "n": 13,
           "name": "photo-02",
-          "alt": "3307 Windy Bush Rd, New Hope — photo 2"
+          "alt": "Fenced pool and lawn from above"
         },
         {
           "n": 26,
           "name": "photo-03",
-          "alt": "3307 Windy Bush Rd, New Hope — photo 3"
+          "alt": "Living room with a fireplace"
         },
         {
           "n": 38,
           "name": "photo-04",
-          "alt": "3307 Windy Bush Rd, New Hope — photo 4"
+          "alt": "Bedroom with a sunny window"
         },
         {
           "n": 51,
           "name": "photo-05",
-          "alt": "3307 Windy Bush Rd, New Hope — photo 5"
+          "alt": "Marble shower"
         },
         {
           "n": 63,
           "name": "photo-06",
-          "alt": "3307 Windy Bush Rd, New Hope — photo 6"
+          "alt": "White farmhouse across the lawn"
         },
         {
           "n": 76,
           "name": "photo-07",
-          "alt": "3307 Windy Bush Rd, New Hope — photo 7"
+          "alt": "Stone patio and pool garden"
         },
         {
           "n": 88,
           "name": "photo-08",
-          "alt": "3307 Windy Bush Rd, New Hope — photo 8"
+          "alt": "Barn studio with a grey roof"
         }
       ]
     }

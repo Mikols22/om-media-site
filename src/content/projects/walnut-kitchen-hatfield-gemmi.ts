@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "walnut-kitchen-hatfield-gemmi",
   title: "A Walnut Kitchen — Hatfield",
   description:
-    "A kitchen in Hatfield by Gemmi Construction — walnut cabinetry, built-in ovens and organised drawers.",
+    "Interior photography of a walnut and stone kitchen in Hatfield, PA by Gemmi Construction.",
   type: "Commercial",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "A warm, tidy kitchen photographed down to the spice drawer.",
+    "OM Media photographed this kitchen for Gemmi Construction in September 2025.",
+    "Rich walnut cabinetry, a black range hood, marble counters and organised drawers make it a warm, modern kitchen.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Walnut Kitchen — Hatfield — photo 1"),
-    image("main", "02-photo-02.jpg", "A Walnut Kitchen — Hatfield — photo 2"),
-    image("main", "03-photo-03.jpg", "A Walnut Kitchen — Hatfield — photo 3"),
-    image("main", "04-photo-04.jpg", "A Walnut Kitchen — Hatfield — photo 4"),
-    image("main", "05-photo-05.jpg", "A Walnut Kitchen — Hatfield — photo 5"),
-    image("main", "06-photo-06.jpg", "A Walnut Kitchen — Hatfield — photo 6"),
-    image("main", "07-photo-07.jpg", "A Walnut Kitchen — Hatfield — photo 7"),
-    image("main", "08-photo-08.jpg", "A Walnut Kitchen — Hatfield — photo 8"),
+    image("main", "01-photo-01.jpg", "Walnut kitchen with an island and pendants"),
+    image("main", "02-photo-02.jpg", "Walnut island and black cabinetry"),
+    image("main", "03-photo-03.jpg", "Organised walnut drawer"),
+    image("main", "04-photo-04.jpg", "Charcuterie board on marble"),
+    image("main", "05-photo-05.jpg", "Walnut cabinet doors with brass pulls"),
+    image("main", "06-photo-06.jpg", "Range wall with marble backsplash"),
+    image("main", "07-photo-07.jpg", "Black hood detail"),
+    image("main", "08-photo-08.jpg", "Black cabinet with glass doors"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "walnut-island-kitchen-doylestown-freedom",
   title: "A Walnut-Island Kitchen — Doylestown",
   description:
-    "A white kitchen with a walnut-topped island in Doylestown by Freedom General Contractors.",
+    "Interior photography of a white kitchen with a walnut-topped island in Doylestown, PA by Freedom General Contractors.",
   type: "Commercial",
 
   shoots: [
@@ -42,15 +42,16 @@ export const project: Project = {
   ],
 
   intro: [
-    "Bright white cabinetry around a warm walnut island, photographed from above and at counter height.",
+    "OM Media photographed this kitchen for Freedom General Contractors in January 2026.",
+    "White cabinetry, a copper-toned hood and a warm walnut island top make the room both bright and inviting.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Walnut-Island Kitchen — Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "A Walnut-Island Kitchen — Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "A Walnut-Island Kitchen — Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "A Walnut-Island Kitchen — Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "A Walnut-Island Kitchen — Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "A Walnut-Island Kitchen — Doylestown — photo 6"),
+    image("main", "01-photo-01.jpg", "White kitchen with a copper hood"),
+    image("main", "02-photo-02.jpg", "Walnut-topped island and white cabinetry"),
+    image("main", "03-photo-03.jpg", "Kitchen island facing the range"),
+    image("main", "04-photo-04.jpg", "Island with seating and pendant lights"),
+    image("main", "05-photo-05.jpg", "Overhead view of the cooktop and walnut counter"),
+    image("main", "06-photo-06.jpg", "Organised pantry drawers from above"),
   ],
 };

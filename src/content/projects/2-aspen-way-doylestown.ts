@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2-aspen-way-doylestown",
   title: "2 Aspen Way, Doylestown",
   description:
-    "2 Aspen Way in Doylestown — listing photography for Lorraine Eastman, October 2025.",
+    "Real estate photography of 2 Aspen Way, a townhome surrounded by gardens in Doylestown, PA, listed by Lorraine Eastman.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Lorraine Eastman's listing in October 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Doylestown townhome in October 2025.",
+    "Lush gardens, a private deck, a maple kitchen and bright living spaces give it a peaceful, tucked-away feel.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2 Aspen Way, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "2 Aspen Way, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "2 Aspen Way, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "2 Aspen Way, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "2 Aspen Way, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "2 Aspen Way, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "2 Aspen Way, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "2 Aspen Way, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Townhome entry framed by gardens"),
+    image("main", "02-photo-02.jpg", "Living and dining room"),
+    image("main", "03-photo-03.jpg", "Maple kitchen with stainless appliances"),
+    image("main", "04-photo-04.jpg", "Laundry room with shelving"),
+    image("main", "05-photo-05.jpg", "Bath with a wood vanity"),
+    image("main", "06-photo-06.jpg", "Bedroom with a bookcase"),
+    image("main", "07-photo-07.jpg", "Garden with banana plants and red flowers"),
+    image("main", "08-photo-08.jpg", "Private deck with ferns"),
   ],
 };

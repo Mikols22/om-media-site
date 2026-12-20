@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2110 Marshall Ct in Lansdale — listing photography for Cary Simons, November 2025.",
+  "description": "Real estate photography of 2110 Marshall Ct, a townhome in Lansdale, PA, listed by Cary Simons.",
   "intro": [
-    "Photographed for Cary Simons's listing in November 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Lansdale townhome in November 2025.",
+    "The set covers the community entrance, staircase, kitchen and fresh sage green bedrooms."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2110 Marshall Ct, Lansdale — photo 1"
+          "alt": "Community entrance sign in brick"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "2110 Marshall Ct, Lansdale — photo 2"
+          "alt": "Entry hall and staircase"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "2110 Marshall Ct, Lansdale — photo 3"
+          "alt": "Kitchen with wood cabinets"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "2110 Marshall Ct, Lansdale — photo 4"
+          "alt": "Open living room with a ceiling fan"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "2110 Marshall Ct, Lansdale — photo 5"
+          "alt": "Sage green bedroom"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "2110 Marshall Ct, Lansdale — photo 6"
+          "alt": "Bedroom with green walls and white trim"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "2110 Marshall Ct, Lansdale — photo 7"
+          "alt": "Utility closet"
         },
         {
           "n": 21,
           "name": "photo-08",
-          "alt": "2110 Marshall Ct, Lansdale — photo 8"
+          "alt": "Townhome exterior with autumn shrubs"
         }
       ]
     }

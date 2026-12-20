@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6853 Phillips Mill Rd in New Hope — listing photography for Lorraine Eastman, July 2025.",
+  "description": "Aerial real estate photography of 6853 Phillips Mill Rd, a contemporary home on rolling acreage in New Hope, PA, listed by Lorraine Eastman.",
   "intro": [
-    "Photographed for Lorraine Eastman's listing in July 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this New Hope property from the air in July 2025.",
+    "Drone views show the home among fields and woods, with the surrounding Bucks County countryside and a nearby quarry lake."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "6853 Phillips Mill Rd, New Hope — photo 1"
+          "alt": "Countryside at sunrise from the air"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "6853 Phillips Mill Rd, New Hope — photo 2"
+          "alt": "Aerial view of fields and the property"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "6853 Phillips Mill Rd, New Hope — photo 3"
+          "alt": "Drone view of farmland and woods"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "6853 Phillips Mill Rd, New Hope — photo 4"
+          "alt": "Wooded hills around the property"
         },
         {
           "n": 13,
           "name": "photo-05",
-          "alt": "6853 Phillips Mill Rd, New Hope — photo 5"
+          "alt": "Wide aerial of the countryside"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "6853 Phillips Mill Rd, New Hope — photo 6"
+          "alt": "Contemporary home on its lawn from the air"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "6853 Phillips Mill Rd, New Hope — photo 7"
+          "alt": "Fields and treeline from above"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "6853 Phillips Mill Rd, New Hope — photo 8"
+          "alt": "Quarry lake in the countryside"
         }
       ]
     }

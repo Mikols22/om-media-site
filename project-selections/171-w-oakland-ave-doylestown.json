@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "171 W Oakland Ave in Doylestown — listing photography for Clinton Polchan, December 2025.",
+  "description": "Real estate photography of 171 W Oakland Ave, a charming historic home in Doylestown, PA, listed by Clinton Polchan — photographed in 2022 and again in 2025.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in December 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Doylestown home twice, in December 2022 and December 2025.",
+    "Beamed ceilings, a brick fireplace, a sage kitchen and a detached carriage-house garage give it classic Doylestown character within walking distance of town."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "171 W Oakland Ave, Doylestown — photo 1"
+          "alt": "Historic home at 171 W Oakland Ave"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "171 W Oakland Ave, Doylestown — photo 2"
+          "alt": "Bright living room with white beams and a fireplace"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "171 W Oakland Ave, Doylestown — photo 3"
+          "alt": "View from the kitchen into the sunroom"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "171 W Oakland Ave, Doylestown — photo 4"
+          "alt": "Backyard and garden in early spring"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "171 W Oakland Ave, Doylestown — photo 5"
+          "alt": "Bedroom with a woven pendant light"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "171 W Oakland Ave, Doylestown — photo 6"
+          "alt": "Bright room with a built-in desk"
         },
         {
           "n": 41,
           "name": "photo-07",
-          "alt": "171 W Oakland Ave, Doylestown — photo 7"
+          "alt": "Sunroom with wood built-ins"
         },
         {
           "n": 48,
           "name": "photo-08",
-          "alt": "171 W Oakland Ave, Doylestown — photo 8"
+          "alt": "Detached carriage-house garage"
         }
       ]
     },
@@ -83,42 +84,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "171 W Oakland Ave, Doylestown — photo 1"
+          "alt": "Front of the home on its corner lot"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "171 W Oakland Ave, Doylestown — photo 2"
+          "alt": "Living room with a patterned rug"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "171 W Oakland Ave, Doylestown — photo 3"
+          "alt": "Dining room with a brick fireplace"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "171 W Oakland Ave, Doylestown — photo 4"
+          "alt": "Sage green kitchen with a black range"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "171 W Oakland Ave, Doylestown — photo 5"
+          "alt": "Kitchen sink beneath a wide window"
         },
         {
           "n": 19,
           "name": "photo-06",
-          "alt": "171 W Oakland Ave, Doylestown — photo 6"
+          "alt": "Bedroom with a quilted bed"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "171 W Oakland Ave, Doylestown — photo 7"
+          "alt": "Back porch with an orange door"
         },
         {
           "n": 26,
           "name": "photo-08",
-          "alt": "171 W Oakland Ave, Doylestown — photo 8"
+          "alt": "Rear of the home and garage from the alley"
         }
       ]
     }

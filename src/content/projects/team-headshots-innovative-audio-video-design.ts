@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "team-headshots-innovative-audio-video-design",
   title: "Team Headshots — Innovative Audio & Video Design",
   description:
-    "Studio headshots for Innovative Audio & Video Design, in suit and casual looks against white.",
+    "Team headshots for Innovative Audio & Video Design (IAVD) in Doylestown, PA, on a clean white background.",
   type: "Commercial",
 
   shoots: [
@@ -42,15 +42,16 @@ export const project: Project = {
   ],
 
   intro: [
-    "Two looks per person — a jacket for proposals and something more relaxed for the website — shot against white so they drop cleanly onto any background.",
+    "OM Media photographed the IAVD team in December 2025 as part of the company’s rebrand.",
+    "Bright, consistent white-background headshots in two outfits give the team a polished, approachable look across the new website.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Team Headshots — Innovative Audio & Video Design — photo 1"),
-    image("main", "02-photo-02.jpg", "Team Headshots — Innovative Audio & Video Design — photo 2"),
-    image("main", "03-photo-03.jpg", "Team Headshots — Innovative Audio & Video Design — photo 3"),
-    image("main", "04-photo-04.jpg", "Team Headshots — Innovative Audio & Video Design — photo 4"),
-    image("main", "05-photo-05.jpg", "Team Headshots — Innovative Audio & Video Design — photo 5"),
-    image("main", "06-photo-06.jpg", "Team Headshots — Innovative Audio & Video Design — photo 6"),
+    image("main", "01-photo-01.jpg", "Smiling headshot in a navy quarter-zip"),
+    image("main", "02-photo-02.jpg", "Headshot in a navy quarter-zip on white"),
+    image("main", "03-photo-03.jpg", "Headshot in a navy blazer"),
+    image("main", "04-photo-04.jpg", "Professional headshot in a blazer"),
+    image("main", "05-photo-05.jpg", "Casual portrait in a green sweater"),
+    image("main", "06-photo-06.jpg", "Smiling headshot in a green quarter-zip"),
   ],
 };

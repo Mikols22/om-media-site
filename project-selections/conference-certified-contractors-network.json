@@ -14,9 +14,10 @@
   "services": [
     "Event photography"
   ],
-  "description": "Event coverage at a Certified Contractors Network conference in Fort Myers — sessions, the expo floor and the people.",
+  "description": "Event photography of a Certified Contractors Network (CCN) conference in Fort Myers, FL — sessions, networking and expo moments.",
   "intro": [
-    "A multi-day conference shot for the organiser: the main sessions, the exhibitor floor, networking and portraits, delivered fast enough for social during the event."
+    "OM Media covered this CCN conference in January 2026.",
+    "The set captures packed breakout sessions, contractors networking and the energy between talks."
   ],
   "shoots": [
     {
@@ -31,52 +32,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Conference — Certified Contractors Network — photo 1"
+          "alt": "Attendees listening in a breakout session"
         },
         {
           "n": 42,
           "name": "photo-02",
-          "alt": "Conference — Certified Contractors Network — photo 2"
+          "alt": "Fresh pizza served at the event"
         },
         {
           "n": 83,
           "name": "photo-03",
-          "alt": "Conference — Certified Contractors Network — photo 3"
+          "alt": "Room of contractors watching a presentation"
         },
         {
           "n": 123,
           "name": "photo-04",
-          "alt": "Conference — Certified Contractors Network — photo 4"
+          "alt": "Exhibitor demonstrating a product"
         },
         {
           "n": 164,
           "name": "photo-05",
-          "alt": "Conference — Certified Contractors Network — photo 5"
+          "alt": "Attendees networking in the lobby"
         },
         {
           "n": 205,
           "name": "photo-06",
-          "alt": "Conference — Certified Contractors Network — photo 6"
+          "alt": "Speaker on stage under blue lights"
         },
         {
           "n": 246,
           "name": "photo-07",
-          "alt": "Conference — Certified Contractors Network — photo 7"
+          "alt": "Attendee visiting an expo booth"
         },
         {
           "n": 286,
           "name": "photo-08",
-          "alt": "Conference — Certified Contractors Network — photo 8"
+          "alt": "Contractors engaged in a roundtable session"
         },
         {
           "n": 327,
           "name": "photo-09",
-          "alt": "Conference — Certified Contractors Network — photo 9"
+          "alt": "Attendees seated in conversation"
         },
         {
           "n": 368,
           "name": "photo-10",
-          "alt": "Conference — Certified Contractors Network — photo 10"
+          "alt": "Two attendees talking between sessions"
         }
       ]
     }

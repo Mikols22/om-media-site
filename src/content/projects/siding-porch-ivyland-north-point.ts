@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "siding-porch-ivyland-north-point",
   title: "A Fresh Exterior and Porch — Ivyland",
   description:
-    "New siding, trim and a wraparound porch on a Victorian in Ivyland by North Point Exteriors.",
+    "Exterior photography of new siding and a restored wraparound porch on a Victorian home in Ivyland, PA by North Point Exteriors.",
   type: "Commercial",
 
   shoots: [
@@ -42,13 +42,14 @@ export const project: Project = {
   ],
 
   intro: [
-    "Exterior work photographed from the street and the air: the porch, the siding and the details.",
+    "OM Media photographed this North Point Exteriors project in September 2025.",
+    "Grey-blue siding, crisp white trim and a refreshed wraparound porch bring the Victorian back to life.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Fresh Exterior and Porch — Ivyland — photo 1"),
-    image("main", "02-photo-02.jpg", "A Fresh Exterior and Porch — Ivyland — photo 2"),
-    image("main", "03-photo-03.jpg", "A Fresh Exterior and Porch — Ivyland — photo 3"),
-    image("main", "04-photo-04.jpg", "A Fresh Exterior and Porch — Ivyland — photo 4"),
+    image("main", "01-photo-01.jpg", "Victorian home with new siding and a wraparound porch"),
+    image("main", "02-photo-02.jpg", "Porch view toward the street"),
+    image("main", "03-photo-03.jpg", "Shingle siding detail by the windows"),
+    image("main", "04-photo-04.jpg", "Aerial view of the home and yard"),
   ],
 };

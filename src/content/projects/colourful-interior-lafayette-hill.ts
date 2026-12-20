@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "colourful-interior-lafayette-hill",
   title: "A Colourful Interior — Lafayette Hill",
   description:
-    "A teal-tiled bath and an eclectic living room in Lafayette Hill, by JasperMoon Interiors.",
+    "Interior design photography of a colourful home in Lafayette Hill, PA by JasperMoon Interiors — sea-glass walls, patterned tile and curated decor.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Glazed teal tile, brass fittings and a living room full of colour and pattern.",
+    "OM Media photographed this home for JasperMoon Interiors in December 2025.",
+    "Soft aqua walls, a sculptural bookcase, teal tile and terracotta patterned floors give each room a joyful, collected personality.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Colourful Interior — Lafayette Hill — photo 1"),
-    image("main", "02-photo-02.jpg", "A Colourful Interior — Lafayette Hill — photo 2"),
-    image("main", "03-photo-03.jpg", "A Colourful Interior — Lafayette Hill — photo 3"),
-    image("main", "04-photo-04.jpg", "A Colourful Interior — Lafayette Hill — photo 4"),
-    image("main", "05-photo-05.jpg", "A Colourful Interior — Lafayette Hill — photo 5"),
-    image("main", "06-photo-06.jpg", "A Colourful Interior — Lafayette Hill — photo 6"),
-    image("main", "07-photo-07.jpg", "A Colourful Interior — Lafayette Hill — photo 7"),
-    image("main", "08-photo-08.jpg", "A Colourful Interior — Lafayette Hill — photo 8"),
+    image("main", "01-photo-01.jpg", "Living room with a sculptural wood bookcase"),
+    image("main", "02-photo-02.jpg", "Bookcase styled with ceramics and art"),
+    image("main", "03-photo-03.jpg", "Bedroom with a live-edge bed and blue rug"),
+    image("main", "04-photo-04.jpg", "Teal tiled bath with a round mirror"),
+    image("main", "05-photo-05.jpg", "Bath vanity with arched mirror"),
+    image("main", "06-photo-06.jpg", "Teal tile and patterned floor detail"),
+    image("main", "07-photo-07.jpg", "Terracotta and white patterned tile floor"),
+    image("main", "08-photo-08.jpg", "Framed art over a wood console"),
   ],
 };

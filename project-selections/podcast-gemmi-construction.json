@@ -14,9 +14,10 @@
     "Podcast production",
     "Photography"
   ],
-  "description": "Behind-the-scenes photographs from a podcast recording with John Gemmi of Gemmi Construction in the OM Media studio.",
+  "description": "Behind-the-scenes photography of a Gemmi Construction podcast recording at OM Media’s studio in Doylestown, PA.",
   "intro": [
-    "Stills from the studio during a podcast session — the host and guest at the table, the set, and portraits made between takes."
+    "OM Media recorded and photographed this podcast episode with Gemmi Construction in December 2025.",
+    "Warm studio lighting and a wood-slat set make the conversation feel relaxed and personal."
   ],
   "shoots": [
     {
@@ -31,32 +32,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Podcast Recording — Gemmi Construction — photo 1"
+          "alt": "Podcast host and guest seated in the studio"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "Podcast Recording — Gemmi Construction — photo 2"
+          "alt": "Two guests laughing on the podcast set"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "Podcast Recording — Gemmi Construction — photo 3"
+          "alt": "Guest speaking on camera"
         },
         {
           "n": 26,
           "name": "photo-04",
-          "alt": "Podcast Recording — Gemmi Construction — photo 4"
+          "alt": "Wide view of the podcast set"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "Podcast Recording — Gemmi Construction — photo 5"
+          "alt": "Guest at the microphone with warm lighting"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "Podcast Recording — Gemmi Construction — photo 6"
+          "alt": "Podcast chair and studio details"
         }
       ]
     }

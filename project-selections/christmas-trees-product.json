@@ -9,9 +9,10 @@
   "services": [
     "Product photography"
   ],
-  "description": "Studio product photography of handmade wooden Christmas trees on white.",
+  "description": "Product photography of handmade paper Christmas trees on white, shot in OM Media’s Doylestown studio.",
   "intro": [
-    "Clean, shadow-free product shots for an online shop — each tree photographed front-on and in detail."
+    "OM Media photographed this collection of handmade Christmas trees in November 2025.",
+    "Clean white-background frames show the folded layers and natural bases for online sales."
   ],
   "shoots": [
     {
@@ -26,32 +27,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Product Photography — Handmade Christmas Trees — photo 1"
+          "alt": "Handmade paper Christmas tree on white"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "Product Photography — Handmade Christmas Trees — photo 2"
+          "alt": "Small folded paper tree on a wood base"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "Product Photography — Handmade Christmas Trees — photo 3"
+          "alt": "Paper tree on a black-trimmed base"
         },
         {
           "n": 8,
           "name": "photo-04",
-          "alt": "Product Photography — Handmade Christmas Trees — photo 4"
+          "alt": "Large handmade tree on a wood base"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "Product Photography — Handmade Christmas Trees — photo 5"
+          "alt": "Tree on a square wood base"
         },
         {
           "n": 13,
           "name": "photo-06",
-          "alt": "Product Photography — Handmade Christmas Trees — photo 6"
+          "alt": "Folded paper tree with a natural base"
         }
       ]
     }

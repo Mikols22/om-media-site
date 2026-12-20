@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "renovation-pipersville-freedom",
   title: "A Renovation Taking Shape — Pipersville",
   description:
-    "A whole-house renovation in Pipersville by Freedom General Contractors, photographed while the structure was open.",
+    "Construction photography of a whole-house renovation in Pipersville, PA by Freedom General Contractors.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Progress coverage: the crew, the new framing and the old house opened up before the finishes went in.",
+    "OM Media photographed this renovation in progress for Freedom General Contractors in December 2025.",
+    "The set shows the framing, opened-up ceilings and the crew at work as the house is rebuilt from the inside.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Renovation Taking Shape — Pipersville — photo 1"),
-    image("main", "02-photo-02.jpg", "A Renovation Taking Shape — Pipersville — photo 2"),
-    image("main", "03-photo-03.jpg", "A Renovation Taking Shape — Pipersville — photo 3"),
-    image("main", "04-photo-04.jpg", "A Renovation Taking Shape — Pipersville — photo 4"),
-    image("main", "05-photo-05.jpg", "A Renovation Taking Shape — Pipersville — photo 5"),
-    image("main", "06-photo-06.jpg", "A Renovation Taking Shape — Pipersville — photo 6"),
-    image("main", "07-photo-07.jpg", "A Renovation Taking Shape — Pipersville — photo 7"),
-    image("main", "08-photo-08.jpg", "A Renovation Taking Shape — Pipersville — photo 8"),
+    image("main", "01-photo-01.jpg", "Exterior of the house under renovation"),
+    image("main", "02-photo-02.jpg", "Framed interior with new subfloor"),
+    image("main", "03-photo-03.jpg", "Vaulted framing and clerestory windows"),
+    image("main", "04-photo-04.jpg", "Framed walls and new window openings"),
+    image("main", "05-photo-05.jpg", "Lower level opened up for renovation"),
+    image("main", "06-photo-06.jpg", "Crew member working on the ceiling"),
+    image("main", "07-photo-07.jpg", "Wheelbarrow and tools on site"),
+    image("main", "08-photo-08.jpg", "Crew mixing materials"),
   ],
 };

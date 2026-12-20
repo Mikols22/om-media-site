@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3740-creamery-rd-furlong",
   title: "3740 Creamery Rd, Furlong",
   description:
-    "3740 Creamery Rd in Furlong — listing photography for Lorraine Eastman, July 2025.",
+    "Aerial real estate photography of 3740 Creamery Rd, a building lot of open land in Furlong, PA, listed by Lorraine Eastman.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Lorraine Eastman's listing in July 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Furlong parcel in July 2025.",
+    "Drone views with the lot outlined show open meadow surrounded by mature trees in a quiet corner of Bucks County.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3740 Creamery Rd, Furlong — photo 1"),
-    image("main", "02-photo-02.jpg", "3740 Creamery Rd, Furlong — photo 2"),
-    image("main", "03-photo-03.jpg", "3740 Creamery Rd, Furlong — photo 3"),
-    image("main", "04-photo-04.jpg", "3740 Creamery Rd, Furlong — photo 4"),
-    image("main", "05-photo-05.jpg", "3740 Creamery Rd, Furlong — photo 5"),
-    image("main", "06-photo-06.jpg", "3740 Creamery Rd, Furlong — photo 6"),
-    image("main", "07-photo-07.jpg", "3740 Creamery Rd, Furlong — photo 7"),
-    image("main", "08-photo-08.jpg", "3740 Creamery Rd, Furlong — photo 8"),
+    image("main", "01-photo-01.jpg", "Open meadow at 3740 Creamery Rd"),
+    image("main", "02-photo-02.jpg", "Aerial view with the lot outlined"),
+    image("main", "03-photo-03.jpg", "Parcel from above with tree borders"),
+    image("main", "04-photo-04.jpg", "Meadow and woods from the air"),
+    image("main", "05-photo-05.jpg", "Open field framed by trees"),
+    image("main", "06-photo-06.jpg", "Ground view of the meadow"),
+    image("main", "07-photo-07.jpg", "Aerial of the lot and road"),
+    image("main", "08-photo-08.jpg", "Fields and neighbouring land"),
   ],
 };

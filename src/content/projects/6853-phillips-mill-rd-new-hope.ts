@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "6853-phillips-mill-rd-new-hope",
   title: "6853 Phillips Mill Rd, New Hope",
   description:
-    "6853 Phillips Mill Rd in New Hope — listing photography for Lorraine Eastman, July 2025.",
+    "Aerial real estate photography of 6853 Phillips Mill Rd, a contemporary home on rolling acreage in New Hope, PA, listed by Lorraine Eastman.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Lorraine Eastman's listing in July 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this New Hope property from the air in July 2025.",
+    "Drone views show the home among fields and woods, with the surrounding Bucks County countryside and a nearby quarry lake.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "6853 Phillips Mill Rd, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "6853 Phillips Mill Rd, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "6853 Phillips Mill Rd, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "6853 Phillips Mill Rd, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "6853 Phillips Mill Rd, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "6853 Phillips Mill Rd, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "6853 Phillips Mill Rd, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "6853 Phillips Mill Rd, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Countryside at sunrise from the air"),
+    image("main", "02-photo-02.jpg", "Aerial view of fields and the property"),
+    image("main", "03-photo-03.jpg", "Drone view of farmland and woods"),
+    image("main", "04-photo-04.jpg", "Wooded hills around the property"),
+    image("main", "05-photo-05.jpg", "Wide aerial of the countryside"),
+    image("main", "06-photo-06.jpg", "Contemporary home on its lawn from the air"),
+    image("main", "07-photo-07.jpg", "Fields and treeline from above"),
+    image("main", "08-photo-08.jpg", "Quarry lake in the countryside"),
   ],
 };

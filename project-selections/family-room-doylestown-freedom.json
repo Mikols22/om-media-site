@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A family room with a green feature wall, a bar and a tiled bath in Doylestown, by Freedom General Contractors.",
+  "description": "Interior photography of a renovated family room and bath in Doylestown, PA by Freedom General Contractors — linear fireplace, barn doors and a marble shower.",
   "intro": [
-    "A finished lower level with a media wall, a wet bar and a walk-in shower."
+    "OM Media photographed this renovation for Freedom General Contractors in February 2026.",
+    "A teal accent wall, linear fireplace and media wall with sliding barn doors pair with a bright bath finished in marble and warm wood."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Family Room and Bath — Doylestown — photo 1"
+          "alt": "Family room with a teal accent wall and bar"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A Family Room and Bath — Doylestown — photo 2"
+          "alt": "Bar seating beside the family room"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "A Family Room and Bath — Doylestown — photo 3"
+          "alt": "Media wall with linear fireplace and barn doors"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "A Family Room and Bath — Doylestown — photo 4"
+          "alt": "Linear fireplace below a large television"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "A Family Room and Bath — Doylestown — photo 5"
+          "alt": "Media wall with white built-ins"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "A Family Room and Bath — Doylestown — photo 6"
+          "alt": "Glass shower and wood vanity"
         },
         {
           "n": 21,
           "name": "photo-07",
-          "alt": "A Family Room and Bath — Doylestown — photo 7"
+          "alt": "Wood vanity with a round brass mirror"
         },
         {
           "n": 24,
           "name": "photo-08",
-          "alt": "A Family Room and Bath — Doylestown — photo 8"
+          "alt": "Marble shower with brass fixtures"
         }
       ]
     }

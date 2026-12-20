@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A teal-tiled bath and an eclectic living room in Lafayette Hill, by JasperMoon Interiors.",
+  "description": "Interior design photography of a colourful home in Lafayette Hill, PA by JasperMoon Interiors — sea-glass walls, patterned tile and curated decor.",
   "intro": [
-    "Glazed teal tile, brass fittings and a living room full of colour and pattern."
+    "OM Media photographed this home for JasperMoon Interiors in December 2025.",
+    "Soft aqua walls, a sculptural bookcase, teal tile and terracotta patterned floors give each room a joyful, collected personality."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Colourful Interior — Lafayette Hill — photo 1"
+          "alt": "Living room with a sculptural wood bookcase"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A Colourful Interior — Lafayette Hill — photo 2"
+          "alt": "Bookcase styled with ceramics and art"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "A Colourful Interior — Lafayette Hill — photo 3"
+          "alt": "Bedroom with a live-edge bed and blue rug"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "A Colourful Interior — Lafayette Hill — photo 4"
+          "alt": "Teal tiled bath with a round mirror"
         },
         {
           "n": 10,
           "name": "photo-05",
-          "alt": "A Colourful Interior — Lafayette Hill — photo 5"
+          "alt": "Bath vanity with arched mirror"
         },
         {
           "n": 12,
           "name": "photo-06",
-          "alt": "A Colourful Interior — Lafayette Hill — photo 6"
+          "alt": "Teal tile and patterned floor detail"
         },
         {
           "n": 14,
           "name": "photo-07",
-          "alt": "A Colourful Interior — Lafayette Hill — photo 7"
+          "alt": "Terracotta and white patterned tile floor"
         },
         {
           "n": 16,
           "name": "photo-08",
-          "alt": "A Colourful Interior — Lafayette Hill — photo 8"
+          "alt": "Framed art over a wood console"
         }
       ]
     }

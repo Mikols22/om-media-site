@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "36-w-mechanic-st-new-hope",
   title: "36 W Mechanic St, New Hope",
   description:
-    "36 W Mechanic St in New Hope — listing photography for Revi Haviv, December 2025.",
+    "Real estate photography of 36 W Mechanic St, a historic home in the heart of New Hope, PA, listed by Revi Haviv.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Revi Haviv's listing in December 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this New Hope home in December 2025.",
+    "Rich wood details, a chandelier-lit dining room, a chef’s kitchen and a classic front porch make it a standout just off Main Street.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "36 W Mechanic St, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "36 W Mechanic St, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "36 W Mechanic St, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "36 W Mechanic St, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "36 W Mechanic St, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "36 W Mechanic St, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "36 W Mechanic St, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "36 W Mechanic St, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Entry with an arched wood door and colourful art"),
+    image("main", "02-photo-02.jpg", "Study with a desk and bookshelves"),
+    image("main", "03-photo-03.jpg", "Dining room with a chandelier and wood table"),
+    image("main", "04-photo-04.jpg", "Kitchen with a pro range and hood"),
+    image("main", "05-photo-05.jpg", "Bedroom with a dark wood dresser"),
+    image("main", "06-photo-06.jpg", "Bath with a long vanity and soaking tub"),
+    image("main", "07-photo-07.jpg", "Bedroom with a Persian rug"),
+    image("main", "08-photo-08.jpg", "Front of the home with a columned porch"),
   ],
 };

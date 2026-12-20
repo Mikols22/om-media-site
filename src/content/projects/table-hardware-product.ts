@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "table-hardware-product",
   title: "Product Photography — Table Hardware",
   description:
-    "Studio product photography of steel table hardware and kits, shot on white.",
+    "Product photography of stainless steel table base hardware, shot on white in OM Media’s Doylestown studio.",
   type: "Commercial",
 
   shoots: [
@@ -36,12 +36,13 @@ export const project: Project = {
 
 
   intro: [
-    "Technical product shots for a hardware maker: each component isolated on white for the catalogue and web store.",
+    "OM Media photographed this table hardware for its manufacturer in January 2026.",
+    "Clean, evenly lit studio frames show the finish and engineering of each piece for catalogue and web use.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Product Photography — Table Hardware — photo 1"),
-    image("main", "02-photo-02.jpg", "Product Photography — Table Hardware — photo 2"),
-    image("main", "03-photo-03.jpg", "Product Photography — Table Hardware — photo 3"),
+    image("main", "01-photo-01.jpg", "Stainless steel table base hub on white"),
+    image("main", "02-photo-02.jpg", "Radial steel table base from above"),
+    image("main", "03-photo-03.jpg", "Steel table leg and mount detail"),
   ],
 };

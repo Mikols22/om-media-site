@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "New siding, trim and a wraparound porch on a Victorian in Ivyland by North Point Exteriors.",
+  "description": "Exterior photography of new siding and a restored wraparound porch on a Victorian home in Ivyland, PA by North Point Exteriors.",
   "intro": [
-    "Exterior work photographed from the street and the air: the porch, the siding and the details."
+    "OM Media photographed this North Point Exteriors project in September 2025.",
+    "Grey-blue siding, crisp white trim and a refreshed wraparound porch bring the Victorian back to life."
   ],
   "shoots": [
     {
@@ -31,22 +32,22 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Fresh Exterior and Porch — Ivyland — photo 1"
+          "alt": "Victorian home with new siding and a wraparound porch"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A Fresh Exterior and Porch — Ivyland — photo 2"
+          "alt": "Porch view toward the street"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "A Fresh Exterior and Porch — Ivyland — photo 3"
+          "alt": "Shingle siding detail by the windows"
         },
         {
           "n": 5,
           "name": "photo-04",
-          "alt": "A Fresh Exterior and Porch — Ivyland — photo 4"
+          "alt": "Aerial view of the home and yard"
         }
       ]
     }

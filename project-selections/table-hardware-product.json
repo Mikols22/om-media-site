@@ -9,9 +9,10 @@
   "services": [
     "Product photography"
   ],
-  "description": "Studio product photography of steel table hardware and kits, shot on white.",
+  "description": "Product photography of stainless steel table base hardware, shot on white in OM Media’s Doylestown studio.",
   "intro": [
-    "Technical product shots for a hardware maker: each component isolated on white for the catalogue and web store."
+    "OM Media photographed this table hardware for its manufacturer in January 2026.",
+    "Clean, evenly lit studio frames show the finish and engineering of each piece for catalogue and web use."
   ],
   "shoots": [
     {
@@ -26,17 +27,17 @@
         {
           "n": 7,
           "name": "photo-01",
-          "alt": "Product Photography — Table Hardware — photo 1"
+          "alt": "Stainless steel table base hub on white"
         },
         {
           "n": 17,
           "name": "photo-02",
-          "alt": "Product Photography — Table Hardware — photo 2"
+          "alt": "Radial steel table base from above"
         },
         {
           "n": 19,
           "name": "photo-03",
-          "alt": "Product Photography — Table Hardware — photo 3"
+          "alt": "Steel table leg and mount detail"
         }
       ]
     }

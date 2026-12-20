@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3740 Creamery Rd in Furlong — listing photography for Lorraine Eastman, July 2025.",
+  "description": "Aerial real estate photography of 3740 Creamery Rd, a building lot of open land in Furlong, PA, listed by Lorraine Eastman.",
   "intro": [
-    "Photographed for Lorraine Eastman's listing in July 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Furlong parcel in July 2025.",
+    "Drone views with the lot outlined show open meadow surrounded by mature trees in a quiet corner of Bucks County."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3740 Creamery Rd, Furlong — photo 1"
+          "alt": "Open meadow at 3740 Creamery Rd"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "3740 Creamery Rd, Furlong — photo 2"
+          "alt": "Aerial view with the lot outlined"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "3740 Creamery Rd, Furlong — photo 3"
+          "alt": "Parcel from above with tree borders"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "3740 Creamery Rd, Furlong — photo 4"
+          "alt": "Meadow and woods from the air"
         },
         {
           "n": 5,
           "name": "photo-05",
-          "alt": "3740 Creamery Rd, Furlong — photo 5"
+          "alt": "Open field framed by trees"
         },
         {
           "n": 6,
           "name": "photo-06",
-          "alt": "3740 Creamery Rd, Furlong — photo 6"
+          "alt": "Ground view of the meadow"
         },
         {
           "n": 7,
           "name": "photo-07",
-          "alt": "3740 Creamery Rd, Furlong — photo 7"
+          "alt": "Aerial of the lot and road"
         },
         {
           "n": 8,
           "name": "photo-08",
-          "alt": "3740 Creamery Rd, Furlong — photo 8"
+          "alt": "Fields and neighbouring land"
         }
       ]
     }

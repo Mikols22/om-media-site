@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2 Aspen Way in Doylestown — listing photography for Lorraine Eastman, October 2025.",
+  "description": "Real estate photography of 2 Aspen Way, a townhome surrounded by gardens in Doylestown, PA, listed by Lorraine Eastman.",
   "intro": [
-    "Photographed for Lorraine Eastman's listing in October 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Doylestown townhome in October 2025.",
+    "Lush gardens, a private deck, a maple kitchen and bright living spaces give it a peaceful, tucked-away feel."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2 Aspen Way, Doylestown — photo 1"
+          "alt": "Townhome entry framed by gardens"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "2 Aspen Way, Doylestown — photo 2"
+          "alt": "Living and dining room"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "2 Aspen Way, Doylestown — photo 3"
+          "alt": "Maple kitchen with stainless appliances"
         },
         {
           "n": 8,
           "name": "photo-04",
-          "alt": "2 Aspen Way, Doylestown — photo 4"
+          "alt": "Laundry room with shelving"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "2 Aspen Way, Doylestown — photo 5"
+          "alt": "Bath with a wood vanity"
         },
         {
           "n": 13,
           "name": "photo-06",
-          "alt": "2 Aspen Way, Doylestown — photo 6"
+          "alt": "Bedroom with a bookcase"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "2 Aspen Way, Doylestown — photo 7"
+          "alt": "Garden with banana plants and red flowers"
         },
         {
           "n": 18,
           "name": "photo-08",
-          "alt": "2 Aspen Way, Doylestown — photo 8"
+          "alt": "Private deck with ferns"
         }
       ]
     }

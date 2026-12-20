@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-willow-grove-september-2025",
-  "title": "A Home in Willow Grove — September 2025",
+  "title": "A Bright Split-Level Home — Willow Grove",
   "type": "Commercial",
   "locality": "Willow Grove, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Willow Grove, photographed in September 2025.",
+  "description": "Real estate photography of a bright split-level family home in Willow Grove, PA, photographed by OM Media in September 2025.",
   "intro": [
-    "Residential photography in Willow Grove: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Willow Grove home in September 2025.",
+    "Hardwood floors, a white kitchen, sliding doors to the yard and a big shaded lawn make it an easy family home."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Willow Grove — photo 1"
+          "alt": "Split-level home with a two-car garage"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Willow Grove — photo 2"
+          "alt": "Bright room with sliding doors and hardwood"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A home in Willow Grove — photo 3"
+          "alt": "Living room with a fireplace"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A home in Willow Grove — photo 4"
+          "alt": "White kitchen with stainless appliances"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "A home in Willow Grove — photo 5"
+          "alt": "Bedroom with a ceiling fan"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "A home in Willow Grove — photo 6"
+          "alt": "Finished lower level"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "A home in Willow Grove — photo 7"
+          "alt": "Shaded backyard with a large tree"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "A home in Willow Grove — photo 8"
+          "alt": "Patio and side yard"
         }
       ]
     }

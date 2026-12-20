@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A primary suite and living room in Doylestown by Freedom General Contractors — vaulted ceilings and board-and-batten walls.",
+  "description": "Interior photography of a renovated primary suite in Doylestown, PA by Freedom General Contractors — vaulted ceiling, barn doors and a freestanding tub.",
   "intro": [
-    "A renovation that opened up the top floor: a vaulted bedroom, a sitting room with a fireplace and a new stair."
+    "OM Media photographed this primary suite for Freedom General Contractors in January 2026.",
+    "A vaulted ceiling with a timber beam, rustic sliding barn doors and a bath with a freestanding tub create a calm, retreat-like space."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Primary Suite — Doylestown — photo 1"
+          "alt": "Primary bedroom with a vaulted ceiling"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A Primary Suite — Doylestown — photo 2"
+          "alt": "Rustic barn doors open to the bath"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "A Primary Suite — Doylestown — photo 3"
+          "alt": "Bedroom with a timber beam and bench"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "A Primary Suite — Doylestown — photo 4"
+          "alt": "Barn door beside the dresser"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "A Primary Suite — Doylestown — photo 5"
+          "alt": "Freestanding tub by the windows"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "A Primary Suite — Doylestown — photo 6"
+          "alt": "Vaulted bedroom from the doorway"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "A Primary Suite — Doylestown — photo 7"
+          "alt": "Bath vanity and glass shower"
         },
         {
           "n": 21,
           "name": "photo-08",
-          "alt": "A Primary Suite — Doylestown — photo 8"
+          "alt": "Bedroom alcove with soft lighting"
         }
       ]
     }

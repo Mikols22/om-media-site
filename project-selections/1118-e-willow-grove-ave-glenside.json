@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1118 E Willow Grove Ave in Glenside — listing photography for Team Whetzel, November 2025.",
+  "description": "Real estate photography of 1118 E Willow Grove Ave, a renovated home with a bright white kitchen in Glenside, PA, listed by Team Whetzel.",
   "intro": [
-    "Photographed for Team Whetzel's listing in November 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Glenside home in November 2025.",
+    "A fully renovated white kitchen with a pro range and a sunny open plan lead the set."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1118 E Willow Grove Ave, Glenside — photo 1"
+          "alt": "Pro range knobs and stainless detail"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "1118 E Willow Grove Ave, Glenside — photo 2"
+          "alt": "White kitchen with an island and chandelier"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "1118 E Willow Grove Ave, Glenside — photo 3"
+          "alt": "Farmhouse sink under a wide window"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "1118 E Willow Grove Ave, Glenside — photo 4"
+          "alt": "White cabinets and stainless appliances"
         },
         {
           "n": 9,
           "name": "photo-05",
-          "alt": "1118 E Willow Grove Ave, Glenside — photo 5"
+          "alt": "Dining area with a console"
         },
         {
           "n": 11,
           "name": "photo-06",
-          "alt": "1118 E Willow Grove Ave, Glenside — photo 6"
+          "alt": "Bath with a freestanding tub"
         },
         {
           "n": 13,
           "name": "photo-07",
-          "alt": "1118 E Willow Grove Ave, Glenside — photo 7"
+          "alt": "Range wall with white cabinetry"
         },
         {
           "n": 15,
           "name": "photo-08",
-          "alt": "1118 E Willow Grove Ave, Glenside — photo 8"
+          "alt": "Open dining and living area"
         }
       ]
     }

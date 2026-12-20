@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1310 Dennis Rd in Southampton — listing photography for Kurt Marhefka, September 2025.",
+  "description": "Real estate photography of 1310 Dennis Rd, a colonial on a large lot in Southampton, PA, listed by Kurt Marhefka.",
   "intro": [
-    "Photographed for Kurt Marhefka's listing in September 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Southampton home in September 2025.",
+    "A classic colonial with a covered patio, bright living spaces and a full lower level."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "1310 Dennis Rd, Southampton — photo 1"
+          "alt": "Colonial at 1310 Dennis Rd with a long drive"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "1310 Dennis Rd, Southampton — photo 2"
+          "alt": "Living room with a sofa and armchair"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "1310 Dennis Rd, Southampton — photo 3"
+          "alt": "Dining room with a chandelier"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "1310 Dennis Rd, Southampton — photo 4"
+          "alt": "Bright living room with windows"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "1310 Dennis Rd, Southampton — photo 5"
+          "alt": "Blue bedroom with a ceiling fan"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "1310 Dennis Rd, Southampton — photo 6"
+          "alt": "Bedroom with a dark wood bed"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "1310 Dennis Rd, Southampton — photo 7"
+          "alt": "Covered patio with seating"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "1310 Dennis Rd, Southampton — photo 8"
+          "alt": "Unfinished lower level"
         }
       ]
     }

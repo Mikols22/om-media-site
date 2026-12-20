@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "226-cafferty-rd-ottsville",
   title: "226 Cafferty Rd, Ottsville",
   description:
-    "226 Cafferty Rd in Ottsville — listing photography for Jay Spaziano, August 2025.",
+    "Real estate photography of 226 Cafferty Rd, a rancher with a pond and wooded acreage in Ottsville, PA, listed by Jay Spaziano.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jay Spaziano's listing in August 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Ottsville property in August 2025.",
+    "A sprawling ranch home on a private, wooded lot with a pond, gardens and a twilight-lit exterior.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "226 Cafferty Rd, Ottsville — photo 1"),
-    image("main", "02-photo-02.jpg", "226 Cafferty Rd, Ottsville — photo 2"),
-    image("main", "03-photo-03.jpg", "226 Cafferty Rd, Ottsville — photo 3"),
-    image("main", "04-photo-04.jpg", "226 Cafferty Rd, Ottsville — photo 4"),
-    image("main", "05-photo-05.jpg", "226 Cafferty Rd, Ottsville — photo 5"),
-    image("main", "06-photo-06.jpg", "226 Cafferty Rd, Ottsville — photo 6"),
-    image("main", "07-photo-07.jpg", "226 Cafferty Rd, Ottsville — photo 7"),
-    image("main", "08-photo-08.jpg", "226 Cafferty Rd, Ottsville — photo 8"),
+    image("main", "01-photo-01.jpg", "Ranch home at twilight"),
+    image("main", "02-photo-02.jpg", "Aerial view of the pond and woods"),
+    image("main", "03-photo-03.jpg", "Bedroom with garden views"),
+    image("main", "04-photo-04.jpg", "Rear of the home among trees"),
+    image("main", "05-photo-05.jpg", "Ranch home and front lawn"),
+    image("main", "06-photo-06.jpg", "Bath with wood cabinets"),
+    image("main", "07-photo-07.jpg", "Bath with patterned tile"),
+    image("main", "08-photo-08.jpg", "Bath with a window"),
   ],
 };

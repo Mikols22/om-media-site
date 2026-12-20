@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "182 W Court St in Doylestown — listing photography for Clinton Polchan, October 2025.",
+  "description": "Real estate photography of 182 W Court St, a classic home in Doylestown, PA, listed by Clinton Polchan — photographed in 2022 and 2025.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in October 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Doylestown home in December 2022 and again in October 2025.",
+    "The sets cover the gabled exterior, hardwood rooms, an exposed-brick bath, a finished lower level and a deep backyard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "182 W Court St, Doylestown — photo 1"
+          "alt": "Gabled home at 182 W Court St"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "182 W Court St, Doylestown — photo 2"
+          "alt": "Bright room with hardwood floors"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "182 W Court St, Doylestown — photo 3"
+          "alt": "Bath with an exposed brick wall"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "182 W Court St, Doylestown — photo 4"
+          "alt": "Hall with arched doorway"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "182 W Court St, Doylestown — photo 5"
+          "alt": "Detached garage and side yard"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "182 W Court St, Doylestown — photo 6"
+          "alt": "Two-car garage"
         },
         {
           "n": 23,
           "name": "photo-07",
-          "alt": "182 W Court St, Doylestown — photo 7"
+          "alt": "Side of the home and backyard"
         },
         {
           "n": 27,
           "name": "photo-08",
-          "alt": "182 W Court St, Doylestown — photo 8"
+          "alt": "Glass shower with stone tile"
         }
       ]
     },
@@ -83,42 +84,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "182 W Court St, Doylestown — photo 1"
+          "alt": "Front walk and porch"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "182 W Court St, Doylestown — photo 2"
+          "alt": "Finished lower level"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "182 W Court St, Doylestown — photo 3"
+          "alt": "Stair to the lower level"
         },
         {
           "n": 6,
           "name": "photo-04",
-          "alt": "182 W Court St, Doylestown — photo 4"
+          "alt": "Bonus room with warm walls"
         },
         {
           "n": 8,
           "name": "photo-05",
-          "alt": "182 W Court St, Doylestown — photo 5"
+          "alt": "Finished lower-level room"
         },
         {
           "n": 10,
           "name": "photo-06",
-          "alt": "182 W Court St, Doylestown — photo 6"
+          "alt": "Built-in cabinet in the hall"
         },
         {
           "n": 11,
           "name": "photo-07",
-          "alt": "182 W Court St, Doylestown — photo 7"
+          "alt": "Red powder room"
         },
         {
           "n": 13,
           "name": "photo-08",
-          "alt": "182 W Court St, Doylestown — photo 8"
+          "alt": "Rear patio and covered porch"
         }
       ]
     }

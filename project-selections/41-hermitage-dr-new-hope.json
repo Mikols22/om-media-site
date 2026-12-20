@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "41 Hermitage Dr in New Hope — listing photography for Lorraine Eastman, December 2025.",
+  "description": "Real estate photography of 41 Hermitage Dr, a renovated condo in New Hope, PA, listed by Lorraine Eastman.",
   "intro": [
-    "Photographed for Lorraine Eastman's listing in December 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this New Hope condo in December 2025.",
+    "Freshly renovated open living with a white kitchen, bright bedrooms and wooded grounds along a walking path."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "41 Hermitage Dr, New Hope — photo 1"
+          "alt": "Open kitchen and living area with sliding doors"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "41 Hermitage Dr, New Hope — photo 2"
+          "alt": "White kitchen with an island"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "41 Hermitage Dr, New Hope — photo 3"
+          "alt": "Bright bedroom with new carpet"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "41 Hermitage Dr, New Hope — photo 4"
+          "alt": "Bedroom with white closet doors"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "41 Hermitage Dr, New Hope — photo 5"
+          "alt": "Bath with a dark vanity"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "41 Hermitage Dr, New Hope — photo 6"
+          "alt": "Brick building with private patios"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "41 Hermitage Dr, New Hope — photo 7"
+          "alt": "Footbridge leading to the building"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "41 Hermitage Dr, New Hope — photo 8"
+          "alt": "Wooded grounds with a path"
         }
       ]
     }

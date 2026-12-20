@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "126-short-rd-doylestown",
   title: "126 Short Rd, Doylestown",
   description:
-    "126 Short Rd in Doylestown — listing photography for Brandon Hill, September 2025.",
+    "Real estate photography of 126 Short Rd, a colonial with a deck and wooded yard in Doylestown, PA, listed by Brandon Hill.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Brandon Hill's listing in September 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Doylestown home in September 2025.",
+    "A stone-front colonial with a chandelier-lit dining room, bright living room, finished lower level and a large deck.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "126 Short Rd, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "126 Short Rd, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "126 Short Rd, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "126 Short Rd, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "126 Short Rd, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "126 Short Rd, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "126 Short Rd, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "126 Short Rd, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone-front colonial at 126 Short Rd"),
+    image("main", "02-photo-02.jpg", "Rear of the home with a deck"),
+    image("main", "03-photo-03.jpg", "Dining room with a chandelier"),
+    image("main", "04-photo-04.jpg", "Living room with hardwood floors"),
+    image("main", "05-photo-05.jpg", "Bath with a white vanity"),
+    image("main", "06-photo-06.jpg", "Finished lower-level family room"),
+    image("main", "07-photo-07.jpg", "Home seen from the backyard"),
+    image("main", "08-photo-08.jpg", "Deck with dining set and grill"),
   ],
 };

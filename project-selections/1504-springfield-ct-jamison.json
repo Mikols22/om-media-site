@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1504 Springfield Ct in Jamison — listing photography for Martin Millner, October 2025.",
+  "description": "Real estate photography of 1504 Springfield Ct, a home in Jamison, PA, listed by Martin Millner.",
   "intro": [
-    "Photographed for Martin Millner's listing in October 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Jamison home in October 2025.",
+    "Spacious bedrooms, a white kitchen, a game room and a patio overlooking the common grounds round out the set."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1504 Springfield Ct, Jamison — photo 1"
+          "alt": "Home at 1504 Springfield Ct"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "1504 Springfield Ct, Jamison — photo 2"
+          "alt": "Spacious bedroom with neutral carpet"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "1504 Springfield Ct, Jamison — photo 3"
+          "alt": "Bedroom with a floral bedspread"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "1504 Springfield Ct, Jamison — photo 4"
+          "alt": "White kitchen with black counters"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "1504 Springfield Ct, Jamison — photo 5"
+          "alt": "Staircase with built-in shelves"
         },
         {
           "n": 29,
           "name": "photo-06",
-          "alt": "1504 Springfield Ct, Jamison — photo 6"
+          "alt": "Patio with garden mums"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "1504 Springfield Ct, Jamison — photo 7"
+          "alt": "Game room with a red carpet"
         },
         {
           "n": 40,
           "name": "photo-08",
-          "alt": "1504 Springfield Ct, Jamison — photo 8"
+          "alt": "Community parking and grounds"
         }
       ]
     }

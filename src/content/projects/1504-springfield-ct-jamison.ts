@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1504-springfield-ct-jamison",
   title: "1504 Springfield Ct, Jamison",
   description:
-    "1504 Springfield Ct in Jamison — listing photography for Martin Millner, October 2025.",
+    "Real estate photography of 1504 Springfield Ct, a home in Jamison, PA, listed by Martin Millner.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Martin Millner's listing in October 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Jamison home in October 2025.",
+    "Spacious bedrooms, a white kitchen, a game room and a patio overlooking the common grounds round out the set.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1504 Springfield Ct, Jamison — photo 1"),
-    image("main", "02-photo-02.jpg", "1504 Springfield Ct, Jamison — photo 2"),
-    image("main", "03-photo-03.jpg", "1504 Springfield Ct, Jamison — photo 3"),
-    image("main", "04-photo-04.jpg", "1504 Springfield Ct, Jamison — photo 4"),
-    image("main", "05-photo-05.jpg", "1504 Springfield Ct, Jamison — photo 5"),
-    image("main", "06-photo-06.jpg", "1504 Springfield Ct, Jamison — photo 6"),
-    image("main", "07-photo-07.jpg", "1504 Springfield Ct, Jamison — photo 7"),
-    image("main", "08-photo-08.jpg", "1504 Springfield Ct, Jamison — photo 8"),
+    image("main", "01-photo-01.jpg", "Home at 1504 Springfield Ct"),
+    image("main", "02-photo-02.jpg", "Spacious bedroom with neutral carpet"),
+    image("main", "03-photo-03.jpg", "Bedroom with a floral bedspread"),
+    image("main", "04-photo-04.jpg", "White kitchen with black counters"),
+    image("main", "05-photo-05.jpg", "Staircase with built-in shelves"),
+    image("main", "06-photo-06.jpg", "Patio with garden mums"),
+    image("main", "07-photo-07.jpg", "Game room with a red carpet"),
+    image("main", "08-photo-08.jpg", "Community parking and grounds"),
   ],
 };

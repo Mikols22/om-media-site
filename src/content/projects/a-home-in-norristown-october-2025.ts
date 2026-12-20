@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-norristown-october-2025",
-  title: "A Home in Norristown — October 2025",
+  title: "A Modern Brick Townhome — Norristown",
   description:
-    "A home in Norristown, photographed in October 2025.",
+    "Real estate photography of a modern brick townhome in Norristown, PA, photographed by OM Media in October 2025.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Norristown: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Norristown townhome in October 2025.",
+    "Bright bedrooms, a cherry-wood kitchen, a navy-accented bath and a balcony over the street make it an easy, low-maintenance home.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Norristown — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Norristown — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Norristown — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Norristown — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Norristown — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Norristown — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Norristown — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Norristown — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick townhomes along the street"),
+    image("main", "02-photo-02.jpg", "Bedroom with a double closet"),
+    image("main", "03-photo-03.jpg", "Bright bedroom with two windows"),
+    image("main", "04-photo-04.jpg", "Kitchen with cherry cabinets and stainless appliances"),
+    image("main", "05-photo-05.jpg", "Living area with wood floors"),
+    image("main", "06-photo-06.jpg", "Navy accent bath with a pedestal sink"),
+    image("main", "07-photo-07.jpg", "Balcony view down the street"),
+    image("main", "08-photo-08.jpg", "Rear garages and lane"),
   ],
 };

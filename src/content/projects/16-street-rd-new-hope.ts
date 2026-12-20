@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "16-street-rd-new-hope",
   title: "16 Street Rd, New Hope",
   description:
-    "16 Street Rd in New Hope — listing photography for Revi Haviv, October 2025.",
+    "Real estate photography of 16 Street Rd, a stone-and-timber estate set in the hills of New Hope, PA, listed by Revi Haviv.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Revi Haviv's listing in October 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this New Hope estate in October 2025.",
+    "Drone views reveal rolling countryside around the long, dark-shingled house, with a pool, terraces and a stone garden courtyard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "16 Street Rd, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "16 Street Rd, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "16 Street Rd, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "16 Street Rd, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "16 Street Rd, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "16 Street Rd, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "16 Street Rd, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "16 Street Rd, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Estate home at sunset among the trees"),
+    image("main", "02-photo-02.jpg", "Aerial view of the valley and property"),
+    image("main", "03-photo-03.jpg", "Long dark-shingled house and drive"),
+    image("main", "04-photo-04.jpg", "Entry courtyard under tall trees"),
+    image("main", "05-photo-05.jpg", "Home across the gravel drive"),
+    image("main", "06-photo-06.jpg", "Pool terrace beside the house"),
+    image("main", "07-photo-07.jpg", "Garage wing among the trees"),
+    image("main", "08-photo-08.jpg", "Stone courtyard and pergola"),
   ],
 };
