@@ -5,7 +5,7 @@ import { ogCard } from "@/lib/ogImage";
 
 const title = "Services | OM Media";
 const description =
-  "OM Media's full range of services — social media management, content creation, branding shoots, podcast production, and video production.";
+  "OM Media's services — real estate photography, hospitality photography and video, social media management, content creation, branding shoots, podcast production and video production.";
 
 export const metadata: Metadata = {
   title,

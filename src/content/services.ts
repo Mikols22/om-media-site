@@ -21,6 +21,14 @@ export const serviceLines: ServiceLine[] = [
       "Real estate photography and video for agents, brokerages and builders across Bucks County, Doylestown and the Philadelphia region.",
   },
   {
+    // A 2027 priority. The offer page; /hospitality is the portfolio.
+    slug: "hospitality-photography",
+    name: "Hospitality",
+    tagline: "Photography, film and social content that fills rooms, tables and tee sheets.",
+    summary:
+      "Hospitality photography, video and social media content for hotels, resorts, restaurants, inns and private clubs — Bucks County, New York and worldwide.",
+  },
+  {
     slug: "social-media-management",
     name: "Social Media Management",
     tagline: "Consistent, on-brand content that keeps your audience engaged.",

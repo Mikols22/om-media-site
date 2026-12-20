@@ -67,6 +67,14 @@ export const serviceGalleries: Record<string, ServiceGalleryImage[]> = {
     },
   ],
 
+  // Hospitality: a drink, a room detail and an arrival — the three things a
+  // guest is picturing when they book.
+  "hospitality-photography": [
+    { src: hospitality("DSC00979.jpg"), alt: "Moscow mule with fresh mint and lime, photographed for a hospitality bar menu" },
+    { src: hospitality("mason-cottage-tub.jpg"), alt: "Clawfoot soaking tub with a bath caddy at The Mason Cottage in Cape May" },
+    { src: hospitality("mirival-resort-lexus.jpg"), alt: "Arrival at Miraval Berkshires resort in Lenox, Massachusetts" },
+  ],
+
   // Listing work. These come from the local real-estate portfolio rather than
   // B2, so the band renders even when NEXT_PUBLIC_ASSET_URL is unset — which
   // matters more here than elsewhere, because this is the page local search

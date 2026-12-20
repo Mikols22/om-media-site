@@ -111,6 +111,16 @@ function Section({ section }: { section: IndustrySection }) {
           ))}
         </div>
       )}
+      {section.link && (
+        <p className="mt-6 max-w-2xl">
+          <Link
+            href={section.link.href}
+            className="text-white underline decoration-white/30 underline-offset-4 hover:decoration-white"
+          >
+            {section.link.label} &rarr;
+          </Link>
+        </p>
+      )}
       {section.list && (
         <ul className={`max-w-2xl space-y-3 ${section.heading || section.paragraphs ? "mt-6" : ""}`}>
           {section.list.map((item) => (

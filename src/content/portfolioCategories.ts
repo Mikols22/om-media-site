@@ -18,6 +18,8 @@ export type IndustrySection = {
   heading?: string;
   paragraphs?: string[];
   list?: string[];
+  /** Optional text link under the section, e.g. to the matching service page. */
+  link?: { href: string; label: string };
 };
 
 // A single embedded video on a category page, rendered as a click-to-play
@@ -126,7 +128,9 @@ export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> 
   hospitality: {
     intro:
       "Photography and video that makes people want to stay, dine, and come back.",
-    metaTitle: "Hospitality Production for Hotels, Resorts & Restaurants | OM Media",
+    // Portfolio-flavoured title: /services/hospitality-photography is the
+    // offer page and owns "hospitality photography" as a search phrase.
+    metaTitle: "Hospitality Portfolio — Hotels, Resorts & Restaurants | OM Media",
     metaDescription:
       "Photography and video production for hotel groups, boutique properties, resorts, and restaurants — OM Media works with hospitality brands worldwide.",
     // [PLACEHOLDER] Provisional pick (every 4th image) so the strip isn't all
@@ -152,6 +156,10 @@ export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> 
             "Guests choose where to stay and where to eat long before they arrive. OM Media produces the imagery and video that makes them choose your property.",
             "We work with hotel groups, boutique properties, resorts, and restaurants — including Hyatt, Hilton, Hyatt Times Square, The Pridwin in the Hamptons, and Peddler's Village.",
           ],
+          link: {
+            href: "/services/hospitality-photography",
+            label: "How our hospitality photography and video service works",
+          },
         },
         {
           heading: "Capture the Experience",
