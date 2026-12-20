@@ -31,7 +31,7 @@ export const project: Project = {
 
   locality: "West Chester, PA",
 
-  industries: ["commercial", "communities-multi-family"],
+  industries: ["commercial"],
   services: ["Architectural photography", "Interior photography"],
 
   credits: [
