@@ -1,7 +1,7 @@
 # usage: rwsheet.py START COUNT  -> /tmp/rw/sheet-START.jpg + /tmp/rw/meta-START.json
-os.makedirs("/tmp/rw",exist_ok=True)
 import json,glob,re,os,sys,hashlib,subprocess
 from PIL import Image,ImageDraw,ImageFont
+os.makedirs("/tmp/rw",exist_ok=True)
 from concurrent.futures import ThreadPoolExecutor
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))
 BASE='https://f005.backblazeb2.com/file/om-media-site-assets'
