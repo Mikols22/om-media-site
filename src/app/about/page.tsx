@@ -5,7 +5,7 @@ import { ogCard } from "@/lib/ogImage";
 
 const title = "About | OM Media";
 const description =
-  "OM Media is a real estate and hospitality production company founded in 2017 in Doylestown, PA, with work featured in Dwell, The New York Times, and Bucks County Magazine.";
+  "OM Media is a real estate and hospitality production company founded in 2017 in Doylestown, PA, with work published in Dwell, The New York Times, Architectural Digest and Bucks County Magazine.";
 
 export const metadata: Metadata = {
   title,
@@ -18,6 +18,13 @@ export const metadata: Metadata = {
     images: ogCard("About OM Media", "A creative production team in Doylestown, Pennsylvania."),
   },
 };
+
+const PRESS: { name: string; logo?: string }[] = [
+  { name: "Dwell" },
+  { name: "The New York Times" },
+  { name: "Architectural Digest" },
+  { name: "Bucks County Magazine" },
+];
 
 const processSteps = [
   {
@@ -99,10 +106,38 @@ export default function AboutPage() {
           Recognition
         </h2>
         <p className="mt-6 max-w-2xl text-neutral-400">
-          Our work has appeared in Dwell, The New York Times, and Bucks
-          County Magazine. We&apos;ve produced content for musical events
-          headlined by Dierks Bentley and The O&apos;Jays.
+          Our photography has been published in Dwell, The New York Times,
+          Architectural Digest and Bucks County Magazine — much of it in
+          features on the homes and projects of the builders, architects and
+          designers we shoot for. We&apos;ve also produced content for
+          musical events headlined by Dierks Bentley and The O&apos;Jays.
         </p>
+
+        {/* Publications that have run OM Media photography. Each shows its
+            logo once a file is added to public/press/ (white or transparent,
+            set `logo` below); until then the name is set in type. */}
+        <ul className="mt-14 grid grid-cols-2 border-l border-t border-white/10 lg:grid-cols-4">
+          {PRESS.map((outlet) => (
+            <li
+              key={outlet.name}
+              className="flex h-28 items-center justify-center border-b border-r border-white/10 px-6 lg:h-36"
+            >
+              {outlet.logo ? (
+                <Image
+                  src={outlet.logo}
+                  alt={outlet.name}
+                  width={180}
+                  height={48}
+                  className="h-8 w-auto max-w-[70%] object-contain opacity-70 brightness-0 invert lg:h-10"
+                />
+              ) : (
+                <span className="text-center font-display text-sm uppercase tracking-[0.12em] text-neutral-300 lg:text-base">
+                  {outlet.name}
+                </span>
+              )}
+            </li>
+          ))}
+        </ul>
       </div>
 
       <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
