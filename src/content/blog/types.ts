@@ -8,7 +8,9 @@ export type BlogBlock =
   | { type: "quote"; text: string }
   | { type: "image"; src: string; alt: string }
   | { type: "video"; youTubeId: string; title: string }
-  | { type: "note"; text: string };
+  | { type: "note"; text: string }
+  | { type: "links"; items: { label: string; href: string }[] }
+  | { type: "gallery"; images: { src: string; alt: string }[] };
 
 export type BlogPost = {
   slug: string;
@@ -41,7 +43,7 @@ export function readingMinutes(post: BlogPost): number {
     if (block.type === "ul") {
       return total + block.items.join(" ").split(/\s+/).length;
     }
-    if (block.type === "image" || block.type === "video") return total;
+    if (block.type === "image" || block.type === "video" || block.type === "links" || block.type === "gallery") return total;
     return total + block.text.split(/\s+/).length;
   }, 0);
   return Math.max(1, Math.round(words / 220));
