@@ -9,9 +9,11 @@ import { farmStaySightUnseen } from "./posts/photographing-a-farm-stay-guests-bo
 import { hotelPhotographyBookings } from "./posts/why-hotels-need-professional-photography-to-increase-bookings";
 import { interiorDesignerPhotography } from "./posts/why-interior-designers-need-professional-photography";
 import { bucksCountyListingsSellFaster } from "./posts/why-professional-real-estate-photography-sells-homes-faster-in-bucks-county";
+import { gemmiGroundUpNewHope } from "./posts/john-gemmi-ground-up-build-new-hope";
 
 // Newest first. Add new posts to this array; ordering is derived from `date`.
 export const blogPosts: BlogPost[] = [
+  gemmiGroundUpNewHope,
   farmStaySightUnseen,
   speakeasyLowerLevel,
   benMaurerReputation,
