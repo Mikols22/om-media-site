@@ -68,6 +68,23 @@ export default function BlogBody({ blocks }: { blocks: BlogBlock[] }) {
                 <BlogVideo youTubeId={block.youTubeId} title={block.title} />
               </div>
             );
+          case "links":
+            return (
+              <ul key={key} className="my-8 space-y-2 border-l border-white/20 pl-6">
+                {block.items.map((item) => (
+                  <li key={item.href} className="text-lg leading-relaxed">
+                    <a
+                      href={item.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-white underline decoration-white/30 underline-offset-4 transition hover:decoration-white"
+                    >
+                      {item.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            );
           case "note":
             return (
               <p

@@ -49,6 +49,10 @@ export const gemmiGroundUpNewHope: BlogPost = {
   { type: "p", text: "If you are a builder: start the record on day one. The finished house is the least distinctive thing you will own. The hole in the ground where the old house used to be is the part nobody else can show." },
   { type: "h2", text: "Watch the Full Episode" },
   { type: "video", youTubeId: "PZ72A7LA5us", title: "Luxury Home Building & Custom Construction Insights | Gemmi Construction - S1 E1" },
+  { type: "h3", text: "More on This Project" },
+  { type: "links", items: [
+    { label: "Gemmi Construction", href: "https://gemmiconstruction.com/" },
+  ] },
   { type: "h3", text: "About The OM hOMe Show" },
   { type: "p", text: "The OM hOMe Show, produced by OM Media, features conversations with the builders, contractors, designers, architects, real estate professionals, and entrepreneurs shaping the future of the home industry. Every episode brings real stories, practical advice, and lessons learned from people doing the work." },
   ],
