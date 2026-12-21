@@ -257,6 +257,10 @@ export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> 
           paragraphs: [
             "Headquartered in Doylestown, Pennsylvania. Regular work from Bucks County to the New Jersey and Delaware shore, and travel for projects nationally.",
           ],
+          link: {
+            href: "/services/golf-course-photography",
+            label: "See our golf course and country club packages",
+          },
         },
       ],
       cta: {
