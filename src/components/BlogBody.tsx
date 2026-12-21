@@ -85,6 +85,25 @@ export default function BlogBody({ blocks }: { blocks: BlogBlock[] }) {
                 ))}
               </ul>
             );
+          case "gallery":
+            return (
+              <div key={key} className="my-10 grid grid-cols-1 gap-3 sm:grid-cols-2">
+                {block.images.map((image) => (
+                  <figure
+                    key={image.src}
+                    className="relative aspect-[4/3] w-full overflow-hidden bg-neutral-950"
+                  >
+                    <Image
+                      src={image.src}
+                      alt={image.alt}
+                      fill
+                      sizes="(max-width: 640px) 100vw, 384px"
+                      className="object-cover"
+                    />
+                  </figure>
+                ))}
+              </div>
+            );
           case "note":
             return (
               <p
