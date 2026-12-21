@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "175-wiltshire-ln-warminster",
   title: "175 Wiltshire Ln, Warminster",
   description:
-    "175 Wiltshire Ln in Warminster — listing photography for Stacy Hilman, April 2025.",
+    "Real estate photography of 175 Wiltshire Ln, a two-story home with a fireplace family room and a dark double-vanity bath in Warminster, PA, listed by Stacy Hilman and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stacy Hilman's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 175 Wiltshire Ln in Warminster in April 2025.",
+    "The photos show the home and two-car garage, a foyer with an open staircase, a family room with a fireplace, a cosy loft, a bedroom with an iron bed and a bath with a dark double vanity.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "175 Wiltshire Ln, Warminster — photo 1"),
-    image("main", "02-photo-02.jpg", "175 Wiltshire Ln, Warminster — photo 2"),
-    image("main", "03-photo-03.jpg", "175 Wiltshire Ln, Warminster — photo 3"),
-    image("main", "04-photo-04.jpg", "175 Wiltshire Ln, Warminster — photo 4"),
-    image("main", "05-photo-05.jpg", "175 Wiltshire Ln, Warminster — photo 5"),
-    image("main", "06-photo-06.jpg", "175 Wiltshire Ln, Warminster — photo 6"),
-    image("main", "07-photo-07.jpg", "175 Wiltshire Ln, Warminster — photo 7"),
-    image("main", "08-photo-08.jpg", "175 Wiltshire Ln, Warminster — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-story home with a two-car garage and front lawn"),
+    image("main", "02-photo-02.jpg", "Foyer with a console table, artwork and staircase"),
+    image("main", "03-photo-03.jpg", "Family room with a fireplace, blue rug and sofa"),
+    image("main", "04-photo-04.jpg", "Powder room with a pedestal sink and round mirror"),
+    image("main", "05-photo-05.jpg", "Loft with a floral armchair and white banister"),
+    image("main", "06-photo-06.jpg", "Bedroom with an iron bed and white dresser"),
+    image("main", "07-photo-07.jpg", "Bathroom with a dark double vanity and glass shower"),
+    image("main", "08-photo-08.jpg", "Stone community entrance sign with homes beyond"),
   ],
 };

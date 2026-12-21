@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "kitchen-deck-new-hope-zaveta",
   title: "A Kitchen and Deck — New Hope",
   description:
-    "A kitchen with a long table-island and a deck over the woods in New Hope, by Zaveta Custom Homes.",
+    "Interior and exterior photography of a white kitchen with a long table-style island, a navy-accented living room and a multi-level deck above the woods in New Hope, PA, built by Zaveta Custom Homes and photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "A family kitchen open to a sunroom and a deck looking into the trees.",
+    "OM Media photographed this Zaveta Custom Homes project in New Hope in July 2025.",
+    "The photos show a white kitchen with a long island, upholstered stools and pendant lights, a living room with a navy feature wall and fireplace, and a deck stepping down to a wooded garden.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Kitchen and Deck — New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "A Kitchen and Deck — New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "A Kitchen and Deck — New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "A Kitchen and Deck — New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "A Kitchen and Deck — New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "A Kitchen and Deck — New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "A Kitchen and Deck — New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "A Kitchen and Deck — New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "White kitchen with a long island, upholstered bar stools and glass pendant lights"),
+    image("main", "02-photo-02.jpg", "Living room with a white fireplace set into a navy feature wall and built-in shelves"),
+    image("main", "03-photo-03.jpg", "Sitting room under an arched window with cream sofas and a patterned rug"),
+    image("main", "04-photo-04.jpg", "Rear of the home with multi-level decks above a wooded garden"),
+    image("main", "05-photo-05.jpg", "Kitchen island with cream stools, stainless appliances and white cabinetry"),
+    image("main", "06-photo-06.jpg", "Navy kitchen island beneath a wall of windows looking out to the trees"),
+    image("main", "07-photo-07.jpg", "Back of the house with stone landscaping, decks and a lush green yard"),
+    image("main", "08-photo-08.jpg", "White kitchen with a long island and pendant lights, seen from the dining end"),
   ],
 };

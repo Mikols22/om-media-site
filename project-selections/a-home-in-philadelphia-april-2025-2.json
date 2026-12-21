@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-april-2025-2",
-  "title": "A Home in Philadelphia — April 2025 (2)",
+  "title": "A Storybook Stone Cottage — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in April 2025.",
+  "description": "Real estate photography of a storybook stone home with arched doors, a chef's kitchen and terracotta floors in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia home in April 2025.",
+    "The photos show the stone façade behind a garden wall, arched interior doors, tall French windows, a kitchen with a black hood and terracotta tile, a cosy family room and an original architectural drawing of the house."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Storybook stone home with steep rooflines behind a stone wall"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Hallway with an arched wood door and white walls"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Tall French windows overlooking the garden"
         },
         {
           "n": 29,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Kitchen with a black range hood, stainless ovens and terracotta floor"
         },
         {
           "n": 38,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Doorway view into the kitchen"
         },
         {
           "n": 47,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Family room with a built-in media wall and leather sofa"
         },
         {
           "n": 57,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Bedroom with white bedding and wood floors"
         },
         {
           "n": 66,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Framed architectural elevation drawing of the house"
         }
       ]
     }

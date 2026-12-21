@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "121-hilltop-rd-philadelphia",
   title: "121 Hilltop Rd, Philadelphia",
   description:
-    "121 Hilltop Rd in Philadelphia — listing photography for Kim Whetzel, April 2025.",
+    "Real estate photography of 121 Hilltop Rd, a cottage-style home with a sunroom, a brick patio and spring gardens in Philadelphia, PA, listed by Kim Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Kim Whetzel's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 121 Hilltop Rd in Philadelphia in April 2025.",
+    "The photos show a garden-lined front walk, a teal door with a picket gate, a sunroom with skylights, a dining room with a china cabinet, a built-in library wall and a brick patio among flowering trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "121 Hilltop Rd, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "121 Hilltop Rd, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "121 Hilltop Rd, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "121 Hilltop Rd, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "121 Hilltop Rd, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "121 Hilltop Rd, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "121 Hilltop Rd, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "121 Hilltop Rd, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Cottage-style home framed by spring trees and a stone walk"),
+    image("main", "02-photo-02.jpg", "Teal front door beside a picket gate and daffodils"),
+    image("main", "03-photo-03.jpg", "Sunroom with skylights, a blue sofa and Persian rug"),
+    image("main", "04-photo-04.jpg", "Dining room with a wood table and china cabinet"),
+    image("main", "05-photo-05.jpg", "Living room with built-in bookshelves and a leather chair"),
+    image("main", "06-photo-06.jpg", "Family room with a vaulted ceiling and French doors"),
+    image("main", "07-photo-07.jpg", "Brick patio with garden furniture"),
+    image("main", "08-photo-08.jpg", "Garden path beneath blossoming trees"),
   ],
 };

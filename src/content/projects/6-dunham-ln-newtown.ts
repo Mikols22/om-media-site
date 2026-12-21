@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "6-dunham-ln-newtown",
   title: "6 Dunham Ln, Newtown",
   description:
-    "6 Dunham Ln in Newtown — listing photography for Martin Millner, April 2025.",
+    "Real estate photography of 6 Dunham Ln, a brick colonial with a wood kitchen and a tray-ceiling primary suite in Newtown, PA, listed by Martin Millner and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Martin Millner's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 6 Dunham Ln in Newtown in April 2025.",
+    "The photos show the brick colonial with dormers, a kitchen with wood cabinets and a breakfast table, a two-story foyer, a primary bedroom with a tray ceiling and an aerial view of the street.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "6 Dunham Ln, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "6 Dunham Ln, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "6 Dunham Ln, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "6 Dunham Ln, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "6 Dunham Ln, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "6 Dunham Ln, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "6 Dunham Ln, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "6 Dunham Ln, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick colonial with dormers and a front walk"),
+    image("main", "02-photo-02.jpg", "Kitchen with wood cabinets, a chandelier and breakfast table"),
+    image("main", "03-photo-03.jpg", "Front door with a sidelight and wainscoted hall"),
+    image("main", "04-photo-04.jpg", "Foyer with a staircase and large wall portrait"),
+    image("main", "05-photo-05.jpg", "Primary bedroom with a tray ceiling and ceiling fan"),
+    image("main", "06-photo-06.jpg", "Bedroom with a dark accent wall and floral bedding"),
+    image("main", "07-photo-07.jpg", "Powder room with striped walls and a pedestal sink"),
+    image("main", "08-photo-08.jpg", "Aerial view of the brick homes and cul-de-sac"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2623 E Huntingdon St in Philadelphia — listing photography for Kim Whetzel, July 2025.",
+  "description": "Real estate photography of 2623 E Huntingdon St, a brick rowhome with hardwood floors and bright bedrooms in Philadelphia, PA, listed by Kim Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Kim Whetzel's listing in July 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2623 E Huntingdon St in Philadelphia in July 2025.",
+    "The photos show the brick façade, sunny rooms with hardwood floors and ceiling fans, an open living space and off-street parking out back."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2623 E Huntingdon St, Philadelphia — photo 1"
+          "alt": "Brick rowhome façade on a sunny city street"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "2623 E Huntingdon St, Philadelphia — photo 2"
+          "alt": "Living room with hardwood floors, a ceiling fan and a home office desk"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "2623 E Huntingdon St, Philadelphia — photo 3"
+          "alt": "Bedroom with hardwood floors, a large bed and two windows"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "2623 E Huntingdon St, Philadelphia — photo 4"
+          "alt": "Bedroom with a glass-panel wardrobe and patterned bedding"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "2623 E Huntingdon St, Philadelphia — photo 5"
+          "alt": "Bedroom with a platform bed, open shelving and wood floors"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "2623 E Huntingdon St, Philadelphia — photo 6"
+          "alt": "Open living room with a teal sectional, ceiling fan and kitchen beyond"
         },
         {
           "n": 21,
           "name": "photo-07",
-          "alt": "2623 E Huntingdon St, Philadelphia — photo 7"
+          "alt": "Living room with teal sofa, keyboard and a television on a stand"
         },
         {
           "n": 24,
           "name": "photo-08",
-          "alt": "2623 E Huntingdon St, Philadelphia — photo 8"
+          "alt": "Rear parking pad beside the home under a blue sky"
         }
       ]
     }

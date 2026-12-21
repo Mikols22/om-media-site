@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "805 Evans Rd in Lower Gwynedd Township — listing photography for Melissa Klick, April 2025.",
+  "description": "Real estate photography of 805 Evans Rd, a stone manor with a pond, courtyard gardens and a covered terrace in Lower Gwynedd Township, PA, listed by Melissa Klick and photographed by OM Media.",
   "intro": [
-    "Photographed for Melissa Klick's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 805 Evans Rd in Lower Gwynedd Township in April 2025.",
+    "The photos show the stone manor and grounds, a kitchen with a long island, a marble bath, aerial views over the pond and gardens, a formal courtyard and a covered stone terrace."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "805 Evans Rd, Lower Gwynedd Township — photo 1"
+          "alt": "Stone manor house behind a wide lawn and mature trees"
         },
         {
           "n": 20,
           "name": "photo-02",
-          "alt": "805 Evans Rd, Lower Gwynedd Township — photo 2"
+          "alt": "Kitchen with a long granite island and white cabinetry"
         },
         {
           "n": 39,
           "name": "photo-03",
-          "alt": "805 Evans Rd, Lower Gwynedd Township — photo 3"
+          "alt": "Marble bathroom with a soaking tub"
         },
         {
           "n": 58,
           "name": "photo-04",
-          "alt": "805 Evans Rd, Lower Gwynedd Township — photo 4"
+          "alt": "Aerial view of the house, pond and wooded grounds"
         },
         {
           "n": 77,
           "name": "photo-05",
-          "alt": "805 Evans Rd, Lower Gwynedd Township — photo 5"
+          "alt": "Formal courtyard with a lawn panel and stone entrance"
         },
         {
           "n": 96,
           "name": "photo-06",
-          "alt": "805 Evans Rd, Lower Gwynedd Township — photo 6"
+          "alt": "Green lawn with trees and gardens"
         },
         {
           "n": 115,
           "name": "photo-07",
-          "alt": "805 Evans Rd, Lower Gwynedd Township — photo 7"
+          "alt": "Covered stone terrace with seating"
         },
         {
           "n": 134,
           "name": "photo-08",
-          "alt": "805 Evans Rd, Lower Gwynedd Township — photo 8"
+          "alt": "Aerial view over green treetops to the horizon"
         }
       ]
     }

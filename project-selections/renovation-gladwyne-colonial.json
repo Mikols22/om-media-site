@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A major renovation in Gladwyne by Colonial Construction, photographed mid-build.",
+  "description": "Construction progress photography of a large home renovation in Gladwyne, PA, by Colonial Construction, photographed mid-build by OM Media.",
   "intro": [
-    "Progress photography: the crews at work, the structure opened up and the house taking shape."
+    "OM Media photographed this Colonial Construction renovation in Gladwyne in February 2025.",
+    "The photos show the house and grounds, new framing opening up the rooms, crews at work and a vaulted timber roof structure taking shape."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Renovation Taking Shape — Gladwyne — photo 1"
+          "alt": "Front of the house and gravel drive on a winter day"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "A Renovation Taking Shape — Gladwyne — photo 2"
+          "alt": "Rear of the house with landscaping and a pond"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "A Renovation Taking Shape — Gladwyne — photo 3"
+          "alt": "New wood framing opening up the interior"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "A Renovation Taking Shape — Gladwyne — photo 4"
+          "alt": "Worker installing insulation between studs"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "A Renovation Taking Shape — Gladwyne — photo 5"
+          "alt": "Tennis court and outbuilding in the wooded grounds"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "A Renovation Taking Shape — Gladwyne — photo 6"
+          "alt": "Worker on a ladder in a framed room"
         },
         {
           "n": 50,
           "name": "photo-07",
-          "alt": "A Renovation Taking Shape — Gladwyne — photo 7"
+          "alt": "Vaulted timber rafters over an open space"
         },
         {
           "n": 58,
           "name": "photo-08",
-          "alt": "A Renovation Taking Shape — Gladwyne — photo 8"
+          "alt": "Staircase and wood framing at the entry"
         }
       ]
     }

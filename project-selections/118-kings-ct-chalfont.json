@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "118 Kings Ct in Chalfont — listing photography for Laurie Dau, May 2025.",
+  "description": "Real estate photography of 118 Kings Ct, a colonial with a two-car garage, an island kitchen and a landscaped backyard in Chalfont, PA, listed by Laurie Dau and photographed by OM Media.",
   "intro": [
-    "Photographed for Laurie Dau's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 118 Kings Ct in Chalfont in May 2025.",
+    "The photos show the colonial on a green lawn, a sage living room, a kitchen with a grey island and lantern pendant, a bright family room and a backyard with garden beds."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "118 Kings Ct, Chalfont — photo 1"
+          "alt": "Colonial home with a two-car garage on a green lawn"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "118 Kings Ct, Chalfont — photo 2"
+          "alt": "Living room with sage walls, a patterned sofa and curio cabinet"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "118 Kings Ct, Chalfont — photo 3"
+          "alt": "Powder room with a wood vanity and mustard walls"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "118 Kings Ct, Chalfont — photo 4"
+          "alt": "Kitchen with a grey island, lantern pendant and stainless appliances"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "118 Kings Ct, Chalfont — photo 5"
+          "alt": "Family room with a ceiling fan, large windows and sectional"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "118 Kings Ct, Chalfont — photo 6"
+          "alt": "Bedroom with a ceiling fan and light wood furniture"
         },
         {
           "n": 30,
           "name": "photo-07",
-          "alt": "118 Kings Ct, Chalfont — photo 7"
+          "alt": "Home office with gold walls, a desk and window"
         },
         {
           "n": 35,
           "name": "photo-08",
-          "alt": "118 Kings Ct, Chalfont — photo 8"
+          "alt": "Rear of the home with landscaped garden beds and patio"
         }
       ]
     }

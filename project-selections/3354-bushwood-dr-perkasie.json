@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3354 Bushwood Dr in Perkasie — listing photography for Kurt Marhefka, May 2025.",
+  "description": "Real estate photography of 3354 Bushwood Dr, a home in a community with a pool and green open space in Perkasie, PA, listed by Kurt Marhefka and photographed by OM Media.",
   "intro": [
-    "Photographed for Kurt Marhefka's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3354 Bushwood Dr in Perkasie in May 2025.",
+    "The photos show the stone-accented façade, a walking path through open lawn, bright rooms with large windows, a granite-island kitchen and the community pool."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3354 Bushwood Dr, Perkasie — photo 1"
+          "alt": "Home with a stone-accented façade and green front lawn"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "3354 Bushwood Dr, Perkasie — photo 2"
+          "alt": "Walking path through open lawn beside neighbouring homes"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "3354 Bushwood Dr, Perkasie — photo 3"
+          "alt": "Bright room with two windows overlooking green fields"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "3354 Bushwood Dr, Perkasie — photo 4"
+          "alt": "Open room with neutral carpet and white walls"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "3354 Bushwood Dr, Perkasie — photo 5"
+          "alt": "Kitchen with a granite island and view to the living area"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "3354 Bushwood Dr, Perkasie — photo 6"
+          "alt": "Bedroom with a wood bed frame and window"
         },
         {
           "n": 30,
           "name": "photo-07",
-          "alt": "3354 Bushwood Dr, Perkasie — photo 7"
+          "alt": "Bedroom with a four-poster bed and carpeted floor"
         },
         {
           "n": 35,
           "name": "photo-08",
-          "alt": "3354 Bushwood Dr, Perkasie — photo 8"
+          "alt": "Community pool with lounge chairs and a clubhouse"
         }
       ]
     }

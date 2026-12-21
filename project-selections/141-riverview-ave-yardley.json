@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "141 Riverview Ave in Yardley — listing photography for Martin Millner, March 2025.",
+  "description": "Real estate photography of 141 Riverview Ave, a home with hardwood floors, built-in shelving and a stone fire-pit patio in Yardley, PA, listed by Martin Millner and photographed by OM Media.",
   "intro": [
-    "Photographed for Martin Millner's listing in March 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 141 Riverview Ave in Yardley in March 2025.",
+    "The photos show the home at the end of its driveway, an open living area with a curved sofa, a reading room with dark built-in shelves, a bedroom with skylights, a glass shower and a stone patio in the backyard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "141 Riverview Ave, Yardley — photo 1"
+          "alt": "Home with a garage at the end of a sloping driveway"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "141 Riverview Ave, Yardley — photo 2"
+          "alt": "Open living area with a curved white sofa and kitchen beyond"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "141 Riverview Ave, Yardley — photo 3"
+          "alt": "Room with dark built-in shelving and a pink velvet chair"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "141 Riverview Ave, Yardley — photo 4"
+          "alt": "Hallway with white closets and a laundry nook"
         },
         {
           "n": 31,
           "name": "photo-05",
-          "alt": "141 Riverview Ave, Yardley — photo 5"
+          "alt": "Bedroom with skylights and hardwood floors"
         },
         {
           "n": 38,
           "name": "photo-06",
-          "alt": "141 Riverview Ave, Yardley — photo 6"
+          "alt": "Bathroom with a glass-enclosed shower"
         },
         {
           "n": 46,
           "name": "photo-07",
-          "alt": "141 Riverview Ave, Yardley — photo 7"
+          "alt": "Round stone patio in the backyard"
         },
         {
           "n": 53,
           "name": "photo-08",
-          "alt": "141 Riverview Ave, Yardley — photo 8"
+          "alt": "Rear of the home with a sunroom and lawn"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "67 W Ferry St in New Hope — listing photography for Revi Haviv, June 2025.",
+  "description": "Real estate photography of 67 W Ferry St, a historic stone home with exposed beams, a sage-green kitchen and a private garden patio in New Hope, PA, listed by Revi Haviv and photographed by OM Media.",
   "intro": [
-    "Photographed for Revi Haviv's listing in June 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 67 W Ferry St in New Hope in June 2025.",
+    "The photos show a stone façade with a flag-hung porch, exposed-beam ceilings, a sage-green kitchen with a butcher-block island, a fireplace and a walled garden patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "67 W Ferry St, New Hope — photo 1"
+          "alt": "Stone façade with a wooden porch, red shutters and an American flag"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "67 W Ferry St, New Hope — photo 2"
+          "alt": "Kitchen with exposed beams and pendant lights"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "67 W Ferry St, New Hope — photo 3"
+          "alt": "White fireplace with stacked firewood below"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "67 W Ferry St, New Hope — photo 4"
+          "alt": "Walled garden patio with chairs beneath a large shade tree"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "67 W Ferry St, New Hope — photo 5"
+          "alt": "Sage-green kitchen with a butcher-block island and exposed ceiling beams"
         },
         {
           "n": 18,
           "name": "photo-06",
-          "alt": "67 W Ferry St, New Hope — photo 6"
+          "alt": "Room with a wood-beamed ceiling, hardwood floors and white walls"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "67 W Ferry St, New Hope — photo 7"
+          "alt": "Black garden gate set into a dark fence beside the patio"
         },
         {
           "n": 25,
           "name": "photo-08",
-          "alt": "67 W Ferry St, New Hope — photo 8"
+          "alt": "Attic room with skylights, white walls and wood floors"
         }
       ]
     }

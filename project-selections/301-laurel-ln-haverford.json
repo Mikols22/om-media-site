@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "301 Laurel Ln in Haverford — listing photography for Lavinia Smerconish, May 2025.",
+  "description": "Real estate photography of 301 Laurel Ln, a stone Tudor-style home with a modern kitchen and classic details in Haverford, PA, listed by Lavinia Smerconish and photographed by OM Media.",
   "intro": [
-    "Photographed for Lavinia Smerconish's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 301 Laurel Ln in Haverford in May 2025.",
+    "The photos show the stone façade with a copper-roofed entry, a curving staircase with a lantern, an open kitchen with a dark wood island, a spacious bedroom and a book-lined family room."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "301 Laurel Ln, Haverford — photo 1"
+          "alt": "Entry hall with a dark wood door, lantern and curving white staircase"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "301 Laurel Ln, Haverford — photo 2"
+          "alt": "Open kitchen with a dark wood island, white cabinets and dining area"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "301 Laurel Ln, Haverford — photo 3"
+          "alt": "Large bedroom with a Persian rug, upholstered bed and armchairs"
         },
         {
           "n": 30,
           "name": "photo-04",
-          "alt": "301 Laurel Ln, Haverford — photo 4"
+          "alt": "Family room with leather seating and a dark bookcase"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "301 Laurel Ln, Haverford — photo 5"
+          "alt": "Curving staircase with a wood handrail and hanging lantern"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "301 Laurel Ln, Haverford — photo 6"
+          "alt": "Arched wood front door set in stone"
         },
         {
           "n": 59,
           "name": "photo-07",
-          "alt": "301 Laurel Ln, Haverford — photo 7"
+          "alt": "Stone and shingle side elevation with a copper roof over the entry"
         },
         {
           "n": 69,
           "name": "photo-08",
-          "alt": "301 Laurel Ln, Haverford — photo 8"
+          "alt": "Stone Tudor-style façade with a front lawn and terrace"
         }
       ]
     }

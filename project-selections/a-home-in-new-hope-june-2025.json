@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-new-hope-june-2025",
-  "title": "A Home in New Hope — June 2025",
+  "title": "A Sunny Townhome with Open Views — New Hope",
   "type": "Commercial",
   "locality": "New Hope, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in New Hope, photographed in June 2025.",
+  "description": "Real estate photography of a townhome with a white kitchen, bright living spaces and a deck overlooking open green space in New Hope, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in New Hope: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this New Hope townhome in June 2025.",
+    "The photos show a sunny living room, a white kitchen with an island and pendant lights, comfortable bedrooms and a back deck looking over open lawn."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in New Hope — photo 1"
+          "alt": "Row of two-story townhomes with garages and a front lawn"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A home in New Hope — photo 2"
+          "alt": "Sunny living room with a white sofa, ottoman and large windows"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "A home in New Hope — photo 3"
+          "alt": "Powder room with a framed photograph above the toilet"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "A home in New Hope — photo 4"
+          "alt": "White kitchen with an island, bar stools and pendant lights"
         },
         {
           "n": 13,
           "name": "photo-05",
-          "alt": "A home in New Hope — photo 5"
+          "alt": "Kitchen island and dining area beside a bright window"
         },
         {
           "n": 16,
           "name": "photo-06",
-          "alt": "A home in New Hope — photo 6"
+          "alt": "Bathroom with a soaking tub and a wood vanity with double sinks"
         },
         {
           "n": 19,
           "name": "photo-07",
-          "alt": "A home in New Hope — photo 7"
+          "alt": "Bedroom with grey bedding, a white bookcase and soft light"
         },
         {
           "n": 22,
           "name": "photo-08",
-          "alt": "A home in New Hope — photo 8"
+          "alt": "Back deck with a bistro table overlooking open green lawn"
         }
       ]
     }

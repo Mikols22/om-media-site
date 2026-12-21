@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2-avenrowe-ct-fairless-hills",
   title: "2 Avenrowe Ct, Fairless Hills",
   description:
-    "2 Avenrowe Ct in Fairless Hills — listing photography for Mary Mazza, April 2025.",
+    "Real estate photography of 2 Avenrowe Ct, a home with a front porch, a wood kitchen and a sunroom in Fairless Hills, PA, listed by Mary Mazza and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Mary Mazza's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2 Avenrowe Ct in Fairless Hills in April 2025.",
+    "The photos show the home on a corner lawn, a front porch with red chairs, a living and dining area, a kitchen with wood cabinets and stainless appliances, comfortable bedrooms and baths and a sunroom.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2 Avenrowe Ct, Fairless Hills — photo 1"),
-    image("main", "02-photo-02.jpg", "2 Avenrowe Ct, Fairless Hills — photo 2"),
-    image("main", "03-photo-03.jpg", "2 Avenrowe Ct, Fairless Hills — photo 3"),
-    image("main", "04-photo-04.jpg", "2 Avenrowe Ct, Fairless Hills — photo 4"),
-    image("main", "05-photo-05.jpg", "2 Avenrowe Ct, Fairless Hills — photo 5"),
-    image("main", "06-photo-06.jpg", "2 Avenrowe Ct, Fairless Hills — photo 6"),
-    image("main", "07-photo-07.jpg", "2 Avenrowe Ct, Fairless Hills — photo 7"),
-    image("main", "08-photo-08.jpg", "2 Avenrowe Ct, Fairless Hills — photo 8"),
+    image("main", "01-photo-01.jpg", "Home on a corner lawn with a tree and walkway"),
+    image("main", "02-photo-02.jpg", "Front porch with red chairs and white railings"),
+    image("main", "03-photo-03.jpg", "Living and dining area with a ceiling fan"),
+    image("main", "04-photo-04.jpg", "Kitchen with wood cabinets and a stainless refrigerator"),
+    image("main", "05-photo-05.jpg", "Bathroom with a wood vanity and lighted mirror"),
+    image("main", "06-photo-06.jpg", "Bedroom with a ceiling fan and carpet"),
+    image("main", "07-photo-07.jpg", "Bathroom with a glass shower and white vanity"),
+    image("main", "08-photo-08.jpg", "Sunroom with tall windows and a tiled floor"),
   ],
 };

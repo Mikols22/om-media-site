@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2-earles-ln-newtown-square",
   title: "2 Earles Ln, Newtown Square",
   description:
-    "2 Earles Ln in Newtown Square — listing photography for Lavinia Smerconish, April 2025.",
+    "Real estate photography of 2 Earles Ln, a white home set among flowering redbuds and woodland gardens in Newtown Square, PA, listed by Lavinia Smerconish and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Lavinia Smerconish's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2 Earles Ln in Newtown Square in April 2025.",
+    "The photos show a winding drive through spring blossoms, a white home with an arched entry and courtyard garden, and a covered patio with lounge seating overlooking the trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2 Earles Ln, Newtown Square — photo 1"),
-    image("main", "02-photo-02.jpg", "2 Earles Ln, Newtown Square — photo 2"),
-    image("main", "03-photo-03.jpg", "2 Earles Ln, Newtown Square — photo 3"),
-    image("main", "04-photo-04.jpg", "2 Earles Ln, Newtown Square — photo 4"),
-    image("main", "05-photo-05.jpg", "2 Earles Ln, Newtown Square — photo 5"),
-    image("main", "06-photo-06.jpg", "2 Earles Ln, Newtown Square — photo 6"),
-    image("main", "07-photo-07.jpg", "2 Earles Ln, Newtown Square — photo 7"),
-    image("main", "08-photo-08.jpg", "2 Earles Ln, Newtown Square — photo 8"),
+    image("main", "01-photo-01.jpg", "Driveway curving through woodland gardens with flowering redbuds"),
+    image("main", "02-photo-02.jpg", "Aerial view of the home among trees and spring blossoms"),
+    image("main", "03-photo-03.jpg", "White home with pink redbuds and a stone path"),
+    image("main", "04-photo-04.jpg", "White home beside a curving driveway and green lawn"),
+    image("main", "05-photo-05.jpg", "Arched front entry with a courtyard garden and white fence"),
+    image("main", "06-photo-06.jpg", "Side path along the house lined with shrubs"),
+    image("main", "07-photo-07.jpg", "Covered patio with lounge seating and an umbrella beside the lawn"),
+    image("main", "08-photo-08.jpg", "Wooded backyard lawn with spring foliage"),
   ],
 };

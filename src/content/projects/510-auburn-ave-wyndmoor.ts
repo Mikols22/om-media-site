@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "510-auburn-ave-wyndmoor",
   title: "510 Auburn Ave, Wyndmoor",
   description:
-    "510 Auburn Ave in Wyndmoor — listing photography for Kim Whetzel, April 2025.",
+    "Real estate photography of 510 Auburn Ave, a shingle-style home with bright living spaces, a game room and landscaped grounds in Wyndmoor, PA, listed by Kim Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Kim Whetzel's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 510 Auburn Ave in Wyndmoor in April 2025.",
+    "The photos show the shingle-style home and gravel courtyard, a sunlit family room with plantation shutters, a game room with a billiards table, a patterned bath, a home office and a broad striped lawn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "510 Auburn Ave, Wyndmoor — photo 1"),
-    image("main", "02-photo-02.jpg", "510 Auburn Ave, Wyndmoor — photo 2"),
-    image("main", "03-photo-03.jpg", "510 Auburn Ave, Wyndmoor — photo 3"),
-    image("main", "04-photo-04.jpg", "510 Auburn Ave, Wyndmoor — photo 4"),
-    image("main", "05-photo-05.jpg", "510 Auburn Ave, Wyndmoor — photo 5"),
-    image("main", "06-photo-06.jpg", "510 Auburn Ave, Wyndmoor — photo 6"),
-    image("main", "07-photo-07.jpg", "510 Auburn Ave, Wyndmoor — photo 7"),
-    image("main", "08-photo-08.jpg", "510 Auburn Ave, Wyndmoor — photo 8"),
+    image("main", "01-photo-01.jpg", "Shingle-style home with dormers and a gravel courtyard"),
+    image("main", "02-photo-02.jpg", "Sunlit living room with white sofas and hardwood floors"),
+    image("main", "03-photo-03.jpg", "Family room with a white sectional and plantation shutters"),
+    image("main", "04-photo-04.jpg", "Game room with a billiards table and pendant lights"),
+    image("main", "05-photo-05.jpg", "Bathroom with an orange patterned shower curtain and white vanity"),
+    image("main", "06-photo-06.jpg", "Home office with dark grey walls and a desk"),
+    image("main", "07-photo-07.jpg", "Striped green lawn bordered by evergreens"),
+    image("main", "08-photo-08.jpg", "Rear of the home with a porch above a landscaped lawn"),
   ],
 };

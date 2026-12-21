@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "121 Hilltop Rd in Philadelphia — listing photography for Kim Whetzel, April 2025.",
+  "description": "Real estate photography of 121 Hilltop Rd, a cottage-style home with a sunroom, a brick patio and spring gardens in Philadelphia, PA, listed by Kim Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Kim Whetzel's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 121 Hilltop Rd in Philadelphia in April 2025.",
+    "The photos show a garden-lined front walk, a teal door with a picket gate, a sunroom with skylights, a dining room with a china cabinet, a built-in library wall and a brick patio among flowering trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "121 Hilltop Rd, Philadelphia — photo 1"
+          "alt": "Cottage-style home framed by spring trees and a stone walk"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "121 Hilltop Rd, Philadelphia — photo 2"
+          "alt": "Teal front door beside a picket gate and daffodils"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "121 Hilltop Rd, Philadelphia — photo 3"
+          "alt": "Sunroom with skylights, a blue sofa and Persian rug"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "121 Hilltop Rd, Philadelphia — photo 4"
+          "alt": "Dining room with a wood table and china cabinet"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "121 Hilltop Rd, Philadelphia — photo 5"
+          "alt": "Living room with built-in bookshelves and a leather chair"
         },
         {
           "n": 24,
           "name": "photo-06",
-          "alt": "121 Hilltop Rd, Philadelphia — photo 6"
+          "alt": "Family room with a vaulted ceiling and French doors"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "121 Hilltop Rd, Philadelphia — photo 7"
+          "alt": "Brick patio with garden furniture"
         },
         {
           "n": 33,
           "name": "photo-08",
-          "alt": "121 Hilltop Rd, Philadelphia — photo 8"
+          "alt": "Garden path beneath blossoming trees"
         }
       ]
     }

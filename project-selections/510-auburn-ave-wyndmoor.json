@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "510 Auburn Ave in Wyndmoor — listing photography for Kim Whetzel, April 2025.",
+  "description": "Real estate photography of 510 Auburn Ave, a shingle-style home with bright living spaces, a game room and landscaped grounds in Wyndmoor, PA, listed by Kim Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Kim Whetzel's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 510 Auburn Ave in Wyndmoor in April 2025.",
+    "The photos show the shingle-style home and gravel courtyard, a sunlit family room with plantation shutters, a game room with a billiards table, a patterned bath, a home office and a broad striped lawn."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "510 Auburn Ave, Wyndmoor — photo 1"
+          "alt": "Shingle-style home with dormers and a gravel courtyard"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "510 Auburn Ave, Wyndmoor — photo 2"
+          "alt": "Sunlit living room with white sofas and hardwood floors"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "510 Auburn Ave, Wyndmoor — photo 3"
+          "alt": "Family room with a white sectional and plantation shutters"
         },
         {
           "n": 26,
           "name": "photo-04",
-          "alt": "510 Auburn Ave, Wyndmoor — photo 4"
+          "alt": "Game room with a billiards table and pendant lights"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "510 Auburn Ave, Wyndmoor — photo 5"
+          "alt": "Bathroom with an orange patterned shower curtain and white vanity"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "510 Auburn Ave, Wyndmoor — photo 6"
+          "alt": "Home office with dark grey walls and a desk"
         },
         {
           "n": 51,
           "name": "photo-07",
-          "alt": "510 Auburn Ave, Wyndmoor — photo 7"
+          "alt": "Striped green lawn bordered by evergreens"
         },
         {
           "n": 59,
           "name": "photo-08",
-          "alt": "510 Auburn Ave, Wyndmoor — photo 8"
+          "alt": "Rear of the home with a porch above a landscaped lawn"
         }
       ]
     }

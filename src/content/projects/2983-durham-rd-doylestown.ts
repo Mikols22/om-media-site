@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2983-durham-rd-doylestown",
   title: "2983 Durham Rd, Doylestown",
   description:
-    "2983 Durham Rd in Doylestown — listing photography for Stacy Hilman, March 2025.",
+    "Real estate photography of 2983 Durham Rd, a blue Cape Cod home with a remodelled kitchen and a wooded lot in Doylestown, PA, listed by Stacy Hilman and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stacy Hilman's listing in March 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2983 Durham Rd in Doylestown in March 2025.",
+    "The photos show the blue Cape Cod and garage, a kitchen with a stainless hood and wood cabinets, a tiled shower, a light blue bedroom and aerial views of the wooded lot.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2983 Durham Rd, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "2983 Durham Rd, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "2983 Durham Rd, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "2983 Durham Rd, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "2983 Durham Rd, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "2983 Durham Rd, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "2983 Durham Rd, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "2983 Durham Rd, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Blue Cape Cod home with a detached garage"),
+    image("main", "02-photo-02.jpg", "Kitchen with a stainless hood, wood cabinets and a window over the sink"),
+    image("main", "03-photo-03.jpg", "Grey tiled walk-in shower"),
+    image("main", "04-photo-04.jpg", "Lower level with storage and a workout area"),
+    image("main", "05-photo-05.jpg", "Light blue bedroom with a gaming chair and sofa"),
+    image("main", "06-photo-06.jpg", "Shower with a white curtain"),
+    image("main", "07-photo-07.jpg", "Aerial view of the home and surrounding trees"),
+    image("main", "08-photo-08.jpg", "Wooded lot with the home in the distance"),
   ],
 };

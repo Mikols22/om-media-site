@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2 Earles Ln in Newtown Square — listing photography for Lavinia Smerconish, April 2025.",
+  "description": "Real estate photography of 2 Earles Ln, a white home set among flowering redbuds and woodland gardens in Newtown Square, PA, listed by Lavinia Smerconish and photographed by OM Media.",
   "intro": [
-    "Photographed for Lavinia Smerconish's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2 Earles Ln in Newtown Square in April 2025.",
+    "The photos show a winding drive through spring blossoms, a white home with an arched entry and courtyard garden, and a covered patio with lounge seating overlooking the trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2 Earles Ln, Newtown Square — photo 1"
+          "alt": "Driveway curving through woodland gardens with flowering redbuds"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "2 Earles Ln, Newtown Square — photo 2"
+          "alt": "Aerial view of the home among trees and spring blossoms"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "2 Earles Ln, Newtown Square — photo 3"
+          "alt": "White home with pink redbuds and a stone path"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "2 Earles Ln, Newtown Square — photo 4"
+          "alt": "White home beside a curving driveway and green lawn"
         },
         {
           "n": 13,
           "name": "photo-05",
-          "alt": "2 Earles Ln, Newtown Square — photo 5"
+          "alt": "Arched front entry with a courtyard garden and white fence"
         },
         {
           "n": 16,
           "name": "photo-06",
-          "alt": "2 Earles Ln, Newtown Square — photo 6"
+          "alt": "Side path along the house lined with shrubs"
         },
         {
           "n": 19,
           "name": "photo-07",
-          "alt": "2 Earles Ln, Newtown Square — photo 7"
+          "alt": "Covered patio with lounge seating and an umbrella beside the lawn"
         },
         {
           "n": 22,
           "name": "photo-08",
-          "alt": "2 Earles Ln, Newtown Square — photo 8"
+          "alt": "Wooded backyard lawn with spring foliage"
         }
       ]
     }

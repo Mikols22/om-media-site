@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "502-e-creamery-rd-perkasie",
   title: "502 E Creamery Rd, Perkasie",
   description:
-    "502 E Creamery Rd in Perkasie — listing photography for Laurie Dau, February 2025.",
+    "Real estate photography of 502 E Creamery Rd, a Cape Cod home with a sunroom, a loft with a ladder and a see-through fireplace in Perkasie, PA, listed by Laurie Dau and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Laurie Dau's listing in February 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 502 E Creamery Rd in Perkasie in February 2025.",
+    "The photos show the Cape Cod with dormers, a loft reached by a wooden ladder, a sunroom with French doors and a wood stove, a sunny bedroom, a coral entry hall and a see-through fireplace between living spaces.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "502 E Creamery Rd, Perkasie — photo 1"),
-    image("main", "02-photo-02.jpg", "502 E Creamery Rd, Perkasie — photo 2"),
-    image("main", "03-photo-03.jpg", "502 E Creamery Rd, Perkasie — photo 3"),
-    image("main", "04-photo-04.jpg", "502 E Creamery Rd, Perkasie — photo 4"),
-    image("main", "05-photo-05.jpg", "502 E Creamery Rd, Perkasie — photo 5"),
-    image("main", "06-photo-06.jpg", "502 E Creamery Rd, Perkasie — photo 6"),
-    image("main", "07-photo-07.jpg", "502 E Creamery Rd, Perkasie — photo 7"),
-    image("main", "08-photo-08.jpg", "502 E Creamery Rd, Perkasie — photo 8"),
+    image("main", "01-photo-01.jpg", "Cape Cod home with dormers on a broad lawn"),
+    image("main", "02-photo-02.jpg", "Bright loft with a wooden ladder and white cabinets"),
+    image("main", "03-photo-03.jpg", "Sunroom with French doors and a black wood stove"),
+    image("main", "04-photo-04.jpg", "Sunny bedroom with a pink bench and large windows"),
+    image("main", "05-photo-05.jpg", "Dining nook with a pendant light and wood table"),
+    image("main", "06-photo-06.jpg", "Coral entry hall with a coat bench and front door"),
+    image("main", "07-photo-07.jpg", "See-through fireplace between French doors"),
+    image("main", "08-photo-08.jpg", "Wooded backyard with open grass"),
   ],
 };

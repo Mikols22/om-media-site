@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "270-rocksville-rd-holland",
   title: "270 Rocksville Rd, Holland",
   description:
-    "270 Rocksville Rd in Holland — listing photography for Lisa Povlow, July 2025.",
+    "Real estate photography of 270 Rocksville Rd, a ranch home on wooded acreage with rolling countryside views in Holland, PA, listed by Lisa Povlow and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Lisa Povlow's listing in July 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 270 Rocksville Rd in Holland in July 2025.",
+    "The aerial photos show the property set among dense woods and fields, alongside views of the single-story home and its split-rail-fenced meadow.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "270 Rocksville Rd, Holland — photo 1"),
-    image("main", "02-photo-02.jpg", "270 Rocksville Rd, Holland — photo 2"),
-    image("main", "03-photo-03.jpg", "270 Rocksville Rd, Holland — photo 3"),
-    image("main", "04-photo-04.jpg", "270 Rocksville Rd, Holland — photo 4"),
-    image("main", "05-photo-05.jpg", "270 Rocksville Rd, Holland — photo 5"),
-    image("main", "06-photo-06.jpg", "270 Rocksville Rd, Holland — photo 6"),
-    image("main", "07-photo-07.jpg", "270 Rocksville Rd, Holland — photo 7"),
-    image("main", "08-photo-08.jpg", "270 Rocksville Rd, Holland — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view over green woodland and fields toward the horizon"),
+    image("main", "02-photo-02.jpg", "Aerial view of wooded hillside and a clearing on the property"),
+    image("main", "03-photo-03.jpg", "Overhead aerial view of dense tree canopy"),
+    image("main", "04-photo-04.jpg", "Aerial view of the home and lawn at the edge of the woods"),
+    image("main", "05-photo-05.jpg", "Single-story home with a green lawn framed by trees"),
+    image("main", "06-photo-06.jpg", "Side view of the single-story home and driveway"),
+    image("main", "07-photo-07.jpg", "Aerial view of rolling fields and woods under a blue sky"),
+    image("main", "08-photo-08.jpg", "Meadow with a split-rail fence and a tree line beyond"),
   ],
 };

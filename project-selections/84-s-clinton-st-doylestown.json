@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "84 S Clinton St in Doylestown — listing photography for Caitlin Deppeler, April 2025.",
+  "description": "Real estate photography of 84 S Clinton St, a Victorian with a decorative front porch, a stone-wall fireplace and a landscaped patio in Doylestown, PA, listed by Caitlin Deppeler and photographed by OM Media.",
   "intro": [
-    "Photographed for Caitlin Deppeler's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 84 S Clinton St in Doylestown in May 2025.",
+    "The photos show a front porch with red gingerbread trim, a living room with a stacked-stone fireplace wall, crisp white baths, a library with built-in bookshelves and a backyard patio with lounge seating."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "84 S Clinton St, Doylestown — photo 1"
+          "alt": "Victorian front porch with red trim and an American flag"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "84 S Clinton St, Doylestown — photo 2"
+          "alt": "Living room with a stacked-stone fireplace wall and mounted television"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "84 S Clinton St, Doylestown — photo 3"
+          "alt": "Bathroom with a white vanity and large black-framed mirror"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "84 S Clinton St, Doylestown — photo 4"
+          "alt": "Bathroom with a glass shower and dark cabinets"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "84 S Clinton St, Doylestown — photo 5"
+          "alt": "Bedroom with white bedding and navy pillows"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "84 S Clinton St, Doylestown — photo 6"
+          "alt": "Library with built-in bookshelves and red armchairs"
         },
         {
           "n": 29,
           "name": "photo-07",
-          "alt": "84 S Clinton St, Doylestown — photo 7"
+          "alt": "Backyard patio with lounge seating and a fire table"
         },
         {
           "n": 34,
           "name": "photo-08",
-          "alt": "84 S Clinton St, Doylestown — photo 8"
+          "alt": "Side patio with a dining set and umbrella"
         }
       ]
     }

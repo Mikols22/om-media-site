@@ -15,9 +15,10 @@
     "Headshots",
     "Portrait photography"
   ],
-  "description": "Group and individual portraits for the Laurie Dau real-estate team, shot on white.",
+  "description": "Professional team portraits of the Laurie Dau Team, photographed against a clean white backdrop in Doylestown, PA by OM Media.",
   "intro": [
-    "A real-estate team needs the group shot for signs and ads as much as the individual headshots, so this session covered both, full-length and head-and-shoulders."
+    "OM Media photographed these team portraits for the Laurie Dau Team in June 2025.",
+    "The set includes full-length group shots and individual portraits in polished business attire on a seamless white background."
   ],
   "shoots": [
     {
@@ -32,27 +33,27 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Team Portraits — Laurie Dau Team — photo 1"
+          "alt": "Four team members standing together in business attire on a white background"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "Team Portraits — Laurie Dau Team — photo 2"
+          "alt": "Two team members posing side by side in dark business attire"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "Team Portraits — Laurie Dau Team — photo 3"
+          "alt": "Full-length individual portrait in a grey suit on a white background"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "Team Portraits — Laurie Dau Team — photo 4"
+          "alt": "Individual portrait in a black blazer on a white background"
         },
         {
           "n": 33,
           "name": "photo-05",
-          "alt": "Team Portraits — Laurie Dau Team — photo 5"
+          "alt": "Group portrait of four team members with soft shadows on a white backdrop"
         }
       ]
     }

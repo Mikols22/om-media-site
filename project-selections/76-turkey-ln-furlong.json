@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "76 Turkey Ln in Furlong — listing photography for Clinton Polchan, July 2025.",
+  "description": "Real estate photography of 76 Turkey Ln, a home with a modern kitchen, spa-style bath and wooded yard in Furlong, PA, listed by Clinton Polchan and photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in July 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 76 Turkey Ln in Furlong in July 2025.",
+    "The photos show a wooded driveway approach, a bright living room, a white kitchen with a gas cooktop and island, a bath with a freestanding tub, and a finished lower level with a ping-pong table."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "76 Turkey Ln, Furlong — photo 1"
+          "alt": "Driveway winding through tall trees to the home"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "76 Turkey Ln, Furlong — photo 2"
+          "alt": "Living room with a grey sectional, mounted television and large windows"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "76 Turkey Ln, Furlong — photo 3"
+          "alt": "White kitchen with a gas cooktop, stainless hood and dark island"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "76 Turkey Ln, Furlong — photo 4"
+          "alt": "Bathroom with a white vanity and frosted-glass door"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "76 Turkey Ln, Furlong — photo 5"
+          "alt": "Spa-style bathroom with a freestanding tub and glass shower"
         },
         {
           "n": 34,
           "name": "photo-06",
-          "alt": "76 Turkey Ln, Furlong — photo 6"
+          "alt": "Side entrance with sage siding, a stone path and potted plants"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "76 Turkey Ln, Furlong — photo 7"
+          "alt": "Backyard with a wooden shed and sunlit lawn among trees"
         },
         {
           "n": 47,
           "name": "photo-08",
-          "alt": "76 Turkey Ln, Furlong — photo 8"
+          "alt": "Lower level with a ping-pong table and exposed ceiling beams"
         }
       ]
     }

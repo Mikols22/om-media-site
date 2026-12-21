@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "renovation-gladwyne-colonial",
   title: "A Renovation Taking Shape — Gladwyne",
   description:
-    "A major renovation in Gladwyne by Colonial Construction, photographed mid-build.",
+    "Construction progress photography of a large home renovation in Gladwyne, PA, by Colonial Construction, photographed mid-build by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Progress photography: the crews at work, the structure opened up and the house taking shape.",
+    "OM Media photographed this Colonial Construction renovation in Gladwyne in February 2025.",
+    "The photos show the house and grounds, new framing opening up the rooms, crews at work and a vaulted timber roof structure taking shape.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Renovation Taking Shape — Gladwyne — photo 1"),
-    image("main", "02-photo-02.jpg", "A Renovation Taking Shape — Gladwyne — photo 2"),
-    image("main", "03-photo-03.jpg", "A Renovation Taking Shape — Gladwyne — photo 3"),
-    image("main", "04-photo-04.jpg", "A Renovation Taking Shape — Gladwyne — photo 4"),
-    image("main", "05-photo-05.jpg", "A Renovation Taking Shape — Gladwyne — photo 5"),
-    image("main", "06-photo-06.jpg", "A Renovation Taking Shape — Gladwyne — photo 6"),
-    image("main", "07-photo-07.jpg", "A Renovation Taking Shape — Gladwyne — photo 7"),
-    image("main", "08-photo-08.jpg", "A Renovation Taking Shape — Gladwyne — photo 8"),
+    image("main", "01-photo-01.jpg", "Front of the house and gravel drive on a winter day"),
+    image("main", "02-photo-02.jpg", "Rear of the house with landscaping and a pond"),
+    image("main", "03-photo-03.jpg", "New wood framing opening up the interior"),
+    image("main", "04-photo-04.jpg", "Worker installing insulation between studs"),
+    image("main", "05-photo-05.jpg", "Tennis court and outbuilding in the wooded grounds"),
+    image("main", "06-photo-06.jpg", "Worker on a ladder in a framed room"),
+    image("main", "07-photo-07.jpg", "Vaulted timber rafters over an open space"),
+    image("main", "08-photo-08.jpg", "Staircase and wood framing at the entry"),
   ],
 };

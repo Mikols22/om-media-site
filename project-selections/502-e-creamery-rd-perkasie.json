@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "502 E Creamery Rd in Perkasie — listing photography for Laurie Dau, February 2025.",
+  "description": "Real estate photography of 502 E Creamery Rd, a Cape Cod home with a sunroom, a loft with a ladder and a see-through fireplace in Perkasie, PA, listed by Laurie Dau and photographed by OM Media.",
   "intro": [
-    "Photographed for Laurie Dau's listing in February 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 502 E Creamery Rd in Perkasie in February 2025.",
+    "The photos show the Cape Cod with dormers, a loft reached by a wooden ladder, a sunroom with French doors and a wood stove, a sunny bedroom, a coral entry hall and a see-through fireplace between living spaces."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "502 E Creamery Rd, Perkasie — photo 1"
+          "alt": "Cape Cod home with dormers on a broad lawn"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "502 E Creamery Rd, Perkasie — photo 2"
+          "alt": "Bright loft with a wooden ladder and white cabinets"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "502 E Creamery Rd, Perkasie — photo 3"
+          "alt": "Sunroom with French doors and a black wood stove"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "502 E Creamery Rd, Perkasie — photo 4"
+          "alt": "Sunny bedroom with a pink bench and large windows"
         },
         {
           "n": 41,
           "name": "photo-05",
-          "alt": "502 E Creamery Rd, Perkasie — photo 5"
+          "alt": "Dining nook with a pendant light and wood table"
         },
         {
           "n": 51,
           "name": "photo-06",
-          "alt": "502 E Creamery Rd, Perkasie — photo 6"
+          "alt": "Coral entry hall with a coat bench and front door"
         },
         {
           "n": 61,
           "name": "photo-07",
-          "alt": "502 E Creamery Rd, Perkasie — photo 7"
+          "alt": "See-through fireplace between French doors"
         },
         {
           "n": 71,
           "name": "photo-08",
-          "alt": "502 E Creamery Rd, Perkasie — photo 8"
+          "alt": "Wooded backyard with open grass"
         }
       ]
     }

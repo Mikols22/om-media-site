@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "105-south-dr-newtown",
   title: "105 South Dr, Newtown",
   description:
-    "105 South Dr in Newtown — listing photography for Jay Spaziano, May 2025.",
+    "Real estate photography of 105 South Dr, a farmhouse-style home with a wraparound porch and a renovated kitchen and baths in Newtown, PA, listed by Jay Spaziano and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jay Spaziano's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 105 South Dr in Newtown in May 2025.",
+    "The photos show a wraparound front porch, a white-and-grey kitchen, marble-look baths with a navy double vanity, a serene bedroom and an outdoor lounge with an umbrella.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "105 South Dr, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "105 South Dr, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "105 South Dr, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "105 South Dr, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "105 South Dr, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "105 South Dr, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "105 South Dr, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "105 South Dr, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Farmhouse-style home with a wraparound porch on a green lawn"),
+    image("main", "02-photo-02.jpg", "Powder room with marble-look tile and a pedestal sink"),
+    image("main", "03-photo-03.jpg", "Kitchen with white uppers, grey lowers and stainless appliances"),
+    image("main", "04-photo-04.jpg", "Bathroom with a navy double vanity, round mirrors and plants"),
+    image("main", "05-photo-05.jpg", "Bedroom with a navy tufted headboard and grey walls"),
+    image("main", "06-photo-06.jpg", "Dining area with a round table and kitchen beyond"),
+    image("main", "07-photo-07.jpg", "Patio lounge with sofas and a large umbrella"),
+    image("main", "08-photo-08.jpg", "Covered porch with white railings and potted plants"),
   ],
 };

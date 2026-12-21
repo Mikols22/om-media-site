@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "Offices at North Point in Chalfont — listing photography for Clinton Polchan, May 2025.",
+  "description": "Commercial real estate photography of the Offices at North Point, a professional office building with bright suites in Chalfont, PA, listed by Clinton Polchan and photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed the Offices at North Point in Chalfont in May 2025.",
+    "The photos show the roadside sign and building, a reception area, bright private offices with carpet and windows, accessible restrooms and an elevator lobby."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Offices at North Point, Chalfont — photo 1"
+          "alt": "Roadside sign for the Offices at North Point with the building behind"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "Offices at North Point, Chalfont — photo 2"
+          "alt": "Reception area with a white counter and recessed lighting"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "Offices at North Point, Chalfont — photo 3"
+          "alt": "Office with a reception desk and windows"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "Offices at North Point, Chalfont — photo 4"
+          "alt": "Empty office with grey carpet and a window"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "Offices at North Point, Chalfont — photo 5"
+          "alt": "Bright private office with a window and white walls"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "Offices at North Point, Chalfont — photo 6"
+          "alt": "Accessible restroom with a white sink and grab bar"
         },
         {
           "n": 20,
           "name": "photo-07",
-          "alt": "Offices at North Point, Chalfont — photo 7"
+          "alt": "Hallway with white doors and grey carpet"
         },
         {
           "n": 23,
           "name": "photo-08",
-          "alt": "Offices at North Point, Chalfont — photo 8"
+          "alt": "Elevator lobby with tan walls and a white door"
         }
       ]
     }

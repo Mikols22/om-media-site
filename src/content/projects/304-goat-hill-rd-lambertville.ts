@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "304-goat-hill-rd-lambertville",
   title: "304 Goat Hill Rd, Lambertville",
   description:
-    "304 Goat Hill Rd in Lambertville — listing photography for Laurie Madaus, May 2025.",
+    "Aerial land photography of 304 Goat Hill Rd, a wooded parcel among rolling green hills in Lambertville, NJ, listed by Laurie Madaus and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Laurie Madaus's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 304 Goat Hill Rd in Lambertville in May 2025.",
+    "The drone photos show the parcel outlined on the hillside and the surrounding patchwork of forest, meadows and countryside.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "304 Goat Hill Rd, Lambertville — photo 1"),
-    image("main", "02-photo-02.jpg", "304 Goat Hill Rd, Lambertville — photo 2"),
-    image("main", "03-photo-03.jpg", "304 Goat Hill Rd, Lambertville — photo 3"),
-    image("main", "04-photo-04.jpg", "304 Goat Hill Rd, Lambertville — photo 4"),
-    image("main", "05-photo-05.jpg", "304 Goat Hill Rd, Lambertville — photo 5"),
-    image("main", "06-photo-06.jpg", "304 Goat Hill Rd, Lambertville — photo 6"),
-    image("main", "07-photo-07.jpg", "304 Goat Hill Rd, Lambertville — photo 7"),
-    image("main", "08-photo-08.jpg", "304 Goat Hill Rd, Lambertville — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view with the parcel boundary outlined on a green hillside"),
+    image("main", "02-photo-02.jpg", "Aerial view of rolling wooded hills and fields"),
+    image("main", "03-photo-03.jpg", "Aerial view of mixed forest and open meadows"),
+    image("main", "04-photo-04.jpg", "Aerial view of woodland and clearings across the countryside"),
+    image("main", "05-photo-05.jpg", "Close aerial view of dense tree canopy on the parcel"),
+    image("main", "06-photo-06.jpg", "Wide aerial view of rolling green countryside to the horizon"),
+    image("main", "07-photo-07.jpg", "Aerial panorama of woods and farmland"),
+    image("main", "08-photo-08.jpg", "Aerial view of the hillside and surrounding fields"),
   ],
 };

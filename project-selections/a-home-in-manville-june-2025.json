@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-manville-june-2025",
-  "title": "A Home in Manville — June 2025",
+  "title": "A Charming Cape Cod with a Shaded Deck — Manville",
   "type": "Commercial",
   "locality": "Manville, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Manville, photographed in June 2025.",
+  "description": "Real estate photography of a cheerful Cape Cod–style home with a white kitchen and a gazebo-covered deck in Manville, NJ, photographed by OM Media.",
   "intro": [
-    "Residential photography in Manville: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Manville home in June 2025.",
+    "The photos show a welcoming front porch, a white kitchen with an island and open shelving, a bright home office and a backyard deck shaded by a gazebo."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Manville — photo 1"
+          "alt": "Cape Cod–style home with tan siding, a dormer and trimmed hedges"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Manville — photo 2"
+          "alt": "Front porch with a navy loveseat, blue shutters and a white front door"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A home in Manville — photo 3"
+          "alt": "White kitchen with an island, open wood shelving and stainless appliances"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A home in Manville — photo 4"
+          "alt": "Bathroom with a white vanity, shower curtain and open shelves"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "A home in Manville — photo 5"
+          "alt": "Home office with a wood desk beneath a window and a peace sign on the wall"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "A home in Manville — photo 6"
+          "alt": "Unfinished basement with exposed joists and utility space"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "A home in Manville — photo 7"
+          "alt": "Deck with a dining set under an orange gazebo canopy"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "A home in Manville — photo 8"
+          "alt": "Rear of the home with a deck and wide green lawn"
         }
       ]
     }

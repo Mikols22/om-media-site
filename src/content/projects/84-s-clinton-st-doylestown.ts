@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "84-s-clinton-st-doylestown",
   title: "84 S Clinton St, Doylestown",
   description:
-    "84 S Clinton St in Doylestown — listing photography for Caitlin Deppeler, April 2025.",
+    "Real estate photography of 84 S Clinton St, a Victorian with a decorative front porch, a stone-wall fireplace and a landscaped patio in Doylestown, PA, listed by Caitlin Deppeler and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Caitlin Deppeler's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 84 S Clinton St in Doylestown in May 2025.",
+    "The photos show a front porch with red gingerbread trim, a living room with a stacked-stone fireplace wall, crisp white baths, a library with built-in bookshelves and a backyard patio with lounge seating.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "84 S Clinton St, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "84 S Clinton St, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "84 S Clinton St, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "84 S Clinton St, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "84 S Clinton St, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "84 S Clinton St, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "84 S Clinton St, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "84 S Clinton St, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Victorian front porch with red trim and an American flag"),
+    image("main", "02-photo-02.jpg", "Living room with a stacked-stone fireplace wall and mounted television"),
+    image("main", "03-photo-03.jpg", "Bathroom with a white vanity and large black-framed mirror"),
+    image("main", "04-photo-04.jpg", "Bathroom with a glass shower and dark cabinets"),
+    image("main", "05-photo-05.jpg", "Bedroom with white bedding and navy pillows"),
+    image("main", "06-photo-06.jpg", "Library with built-in bookshelves and red armchairs"),
+    image("main", "07-photo-07.jpg", "Backyard patio with lounge seating and a fire table"),
+    image("main", "08-photo-08.jpg", "Side patio with a dining set and umbrella"),
   ],
 };

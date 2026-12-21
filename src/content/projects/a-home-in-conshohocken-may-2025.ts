@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-conshohocken-may-2025",
-  title: "A Home in Conshohocken — May 2025",
+  title: "A Fresh Twin Home with a Finished Lower Level — Conshohocken",
   description:
-    "A home in Conshohocken, photographed in May 2025.",
+    "Real estate photography of a renovated twin home with a white kitchen, hardwood floors and a finished lower level with a bar in Conshohocken, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Conshohocken: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Conshohocken home in May 2025.",
+    "The photos show the classic front porch, a bright living room, a white kitchen with stainless appliances, hardwood-floored bedrooms and a finished lower level with a bar and stools.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Conshohocken — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Conshohocken — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Conshohocken — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Conshohocken — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Conshohocken — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Conshohocken — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Conshohocken — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Conshohocken — photo 8"),
+    image("main", "01-photo-01.jpg", "Twin home with a front porch on a quiet street"),
+    image("main", "02-photo-02.jpg", "Living room with a white sofa, staircase and wood floors"),
+    image("main", "03-photo-03.jpg", "Dining area with a small table and white kitchen beyond"),
+    image("main", "04-photo-04.jpg", "White kitchen with stainless appliances and track lighting"),
+    image("main", "05-photo-05.jpg", "Bedroom with hardwood floors and a single window"),
+    image("main", "06-photo-06.jpg", "Bedroom with hardwood floors and white doors"),
+    image("main", "07-photo-07.jpg", "Finished lower level with a bar, stools and black ceiling"),
+    image("main", "08-photo-08.jpg", "Rear patio with a privacy fence"),
   ],
 };

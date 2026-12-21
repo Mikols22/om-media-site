@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1725-rodman-st-philadelphia",
   title: "1725 Rodman St, Philadelphia",
   description:
-    "1725 Rodman St in Philadelphia — listing photography for Cary Simons, May 2025.",
+    "Real estate photography of 1725 Rodman St, a brick rowhome with exposed-brick walls, a fireplace and a private patio in Philadelphia, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1725 Rodman St in Philadelphia in May 2025.",
+    "The photos show the classic brick façade, a brick-paved patio, a living room with a brick fireplace, hardwood floors and an exposed-brick bedroom wall.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1725 Rodman St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1725 Rodman St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1725 Rodman St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1725 Rodman St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1725 Rodman St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1725 Rodman St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1725 Rodman St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1725 Rodman St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick rowhome façade on a tree-lined city street"),
+    image("main", "02-photo-02.jpg", "Close view of the brick front with a black door"),
+    image("main", "03-photo-03.jpg", "Brick-paved rear patio with a wood fence"),
+    image("main", "04-photo-04.jpg", "Living room with a brick fireplace and a pedestal sink beyond"),
+    image("main", "05-photo-05.jpg", "Room with hardwood floors and two windows"),
+    image("main", "06-photo-06.jpg", "Bathroom with a white tub, dark vanity and framed mirror"),
+    image("main", "07-photo-07.jpg", "Bedroom with an exposed-brick wall and ceiling fan"),
+    image("main", "08-photo-08.jpg", "Rooftop or upper deck beside the stucco wall"),
   ],
 };

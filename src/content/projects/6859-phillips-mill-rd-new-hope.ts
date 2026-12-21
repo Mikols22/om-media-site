@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "6859-phillips-mill-rd-new-hope",
   title: "6859 Phillips Mill Rd, New Hope",
   description:
-    "6859 Phillips Mill Rd in New Hope — listing photography for Jay Spaziano, June 2025.",
+    "Real estate photography of 6859 Phillips Mill Rd, a farmhouse with historic barns on rolling open land in New Hope, PA, listed by Jay Spaziano and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jay Spaziano's listing in June 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 6859 Phillips Mill Rd in New Hope in June 2025.",
+    "The photos show sweeping aerial views of green fields, a long lane lined with old trees, a deep covered porch, a white farmhouse and weathered stone-and-timber barns.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "6859 Phillips Mill Rd, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "6859 Phillips Mill Rd, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "6859 Phillips Mill Rd, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "6859 Phillips Mill Rd, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "6859 Phillips Mill Rd, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "6859 Phillips Mill Rd, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "6859 Phillips Mill Rd, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "6859 Phillips Mill Rd, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of rolling green fields with a path cutting through the meadow"),
+    image("main", "02-photo-02.jpg", "Wide aerial view of open countryside and tree lines"),
+    image("main", "03-photo-03.jpg", "Gravel lane beneath a large sycamore with a barn in the distance"),
+    image("main", "04-photo-04.jpg", "Covered porch with columns overlooking the trees and fields"),
+    image("main", "05-photo-05.jpg", "Weathered timber barn with stone foundation in an open field"),
+    image("main", "06-photo-06.jpg", "White farmhouse framed by bare-branched trees and lawn"),
+    image("main", "07-photo-07.jpg", "Historic barn and outbuildings across a grassy field"),
+    image("main", "08-photo-08.jpg", "Gravel farm lane running through golden meadow grasses"),
   ],
 };

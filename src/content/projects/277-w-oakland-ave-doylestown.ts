@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "277-w-oakland-ave-doylestown",
   title: "277 W Oakland Ave, Doylestown",
   description:
-    "277 W Oakland Ave in Doylestown — listing photography for Clinton Polchan, April 2025.",
+    "Real estate photography of 277 W Oakland Ave, a brick colonial with a wood-beamed den, fireplaces and a game room in Doylestown, PA, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 277 W Oakland Ave in Doylestown in April 2025.",
+    "The photos show the brick colonial with a long front walk, a sunroom entry with a fanlight door, a living room with a fireplace, a wood-panelled den with a beamed ceiling and a lower-level game room with a pool table.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "277 W Oakland Ave, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "277 W Oakland Ave, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "277 W Oakland Ave, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "277 W Oakland Ave, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "277 W Oakland Ave, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "277 W Oakland Ave, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "277 W Oakland Ave, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "277 W Oakland Ave, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick colonial with green shutters and a long front walk"),
+    image("main", "02-photo-02.jpg", "Entry with a fanlight door opening to a sunroom"),
+    image("main", "03-photo-03.jpg", "Living room with a fireplace, floral sofa and built-in cabinet"),
+    image("main", "04-photo-04.jpg", "Wood-panelled den with a beamed ceiling and fireplace"),
+    image("main", "05-photo-05.jpg", "Bedroom with white bedding and a fireplace"),
+    image("main", "06-photo-06.jpg", "Lower-level game room with a pool table and wood posts"),
+    image("main", "07-photo-07.jpg", "Side yard and covered entry beside the brick house"),
+    image("main", "08-photo-08.jpg", "Overhead aerial view of the roof and lawn"),
   ],
 };

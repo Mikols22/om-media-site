@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "241 Line Rd in Malvern — listing photography for Kim Whetzel, July 2025.",
+  "description": "Real estate photography of 241 Line Rd, a white colonial with an in-ground pool, gazebo and gardens in Malvern, PA, listed by Kim Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Kim Whetzel's listing in July 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 241 Line Rd in Malvern in July 2025.",
+    "The photos show the white colonial on a tree-shaded lawn, French doors opening to a pool and gazebo, a wood kitchen with an island and stainless appliances, and a multi-jet shower."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "241 Line Rd, Malvern — photo 1"
+          "alt": "White colonial home with a green lawn and mature trees"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "241 Line Rd, Malvern — photo 2"
+          "alt": "French doors opening onto a patio, pool and gazebo"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "241 Line Rd, Malvern — photo 3"
+          "alt": "Kitchen with wood cabinets, stainless appliances and an island with stools"
         },
         {
           "n": 27,
           "name": "photo-04",
-          "alt": "241 Line Rd, Malvern — photo 4"
+          "alt": "Tiled shower with multiple body-spray jets"
         },
         {
           "n": 35,
           "name": "photo-05",
-          "alt": "241 Line Rd, Malvern — photo 5"
+          "alt": "Rear deck with white railings overlooking the lawn"
         },
         {
           "n": 44,
           "name": "photo-06",
-          "alt": "241 Line Rd, Malvern — photo 6"
+          "alt": "In-ground pool with a gazebo and fenced garden"
         },
         {
           "n": 52,
           "name": "photo-07",
-          "alt": "241 Line Rd, Malvern — photo 7"
+          "alt": "Pool surrounded by stone and lush trees"
         },
         {
           "n": 61,
           "name": "photo-08",
-          "alt": "241 Line Rd, Malvern — photo 8"
+          "alt": "Unfinished lower level with a staircase and storage shelving"
         }
       ]
     }

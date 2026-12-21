@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1204 S 12th St in Philadelphia — listing photography for Martin Millner, May 2025.",
+  "description": "Real estate photography of 1204 S 12th St, a modern townhome with a garage, hardwood floors and a rooftop deck in Philadelphia, PA, listed by Martin Millner and photographed by OM Media.",
   "intro": [
-    "Photographed for Martin Millner's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1204 S 12th St in Philadelphia in May 2025.",
+    "The photos show a red front door beside a covered garage, hardwood floors with dark stair treads, an open kitchen and dining area and a rooftop deck with skyline views."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1204 S 12th St, Philadelphia — photo 1"
+          "alt": "Covered garage and red front door with potted plants"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "1204 S 12th St, Philadelphia — photo 2"
+          "alt": "Entry hall with hardwood floors and white doors"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "1204 S 12th St, Philadelphia — photo 3"
+          "alt": "Open kitchen with wood cabinets and a dining table"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "1204 S 12th St, Philadelphia — photo 4"
+          "alt": "Bedroom with light blue walls and a navy bedspread"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "1204 S 12th St, Philadelphia — photo 5"
+          "alt": "Bathroom glimpsed beyond a hallway and stairs"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "1204 S 12th St, Philadelphia — photo 6"
+          "alt": "Staircase with dark wood treads and white walls"
         },
         {
           "n": 41,
           "name": "photo-07",
-          "alt": "1204 S 12th St, Philadelphia — photo 7"
+          "alt": "Rooftop deck with city views under a blue sky"
         },
         {
           "n": 48,
           "name": "photo-08",
-          "alt": "1204 S 12th St, Philadelphia — photo 8"
+          "alt": "Modern townhome exterior with grey siding on a city street"
         }
       ]
     }

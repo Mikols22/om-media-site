@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1202 Hockley Dr in Perkasie — listing photography for Laurie Dau, March 2025.",
+  "description": "Real estate photography of 1202 Hockley Dr, a brick colonial with a white kitchen and a playground in the community in Perkasie, PA, listed by Laurie Dau and photographed by OM Media.",
   "intro": [
-    "Photographed for Laurie Dau's listing in March 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1202 Hockley Dr in Perkasie in March 2025.",
+    "The photos show the brick colonial and two-car garage, a living room with a staircase, a bright white kitchen with an island, white baths, an unfinished lower level and a covered pavilion beside a playground."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1202 Hockley Dr, Perkasie — photo 1"
+          "alt": "Brick colonial with a two-car garage and front lawn"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "1202 Hockley Dr, Perkasie — photo 2"
+          "alt": "Living room with a sofa, staircase and chandelier"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "1202 Hockley Dr, Perkasie — photo 3"
+          "alt": "White kitchen with an island and pendant lights"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "1202 Hockley Dr, Perkasie — photo 4"
+          "alt": "Bathroom with a white vanity and window"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "1202 Hockley Dr, Perkasie — photo 5"
+          "alt": "Bathroom with a double vanity and wood floors"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "1202 Hockley Dr, Perkasie — photo 6"
+          "alt": "White kitchen cabinets with a range hood and tile backsplash"
         },
         {
           "n": 41,
           "name": "photo-07",
-          "alt": "1202 Hockley Dr, Perkasie — photo 7"
+          "alt": "Unfinished lower level with storage"
         },
         {
           "n": 48,
           "name": "photo-08",
-          "alt": "1202 Hockley Dr, Perkasie — photo 8"
+          "alt": "Covered pavilion with picnic tables beside a playground"
         }
       ]
     }

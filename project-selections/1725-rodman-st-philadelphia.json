@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1725 Rodman St in Philadelphia — listing photography for Cary Simons, May 2025.",
+  "description": "Real estate photography of 1725 Rodman St, a brick rowhome with exposed-brick walls, a fireplace and a private patio in Philadelphia, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1725 Rodman St in Philadelphia in May 2025.",
+    "The photos show the classic brick façade, a brick-paved patio, a living room with a brick fireplace, hardwood floors and an exposed-brick bedroom wall."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1725 Rodman St, Philadelphia — photo 1"
+          "alt": "Brick rowhome façade on a tree-lined city street"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "1725 Rodman St, Philadelphia — photo 2"
+          "alt": "Close view of the brick front with a black door"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "1725 Rodman St, Philadelphia — photo 3"
+          "alt": "Brick-paved rear patio with a wood fence"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "1725 Rodman St, Philadelphia — photo 4"
+          "alt": "Living room with a brick fireplace and a pedestal sink beyond"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "1725 Rodman St, Philadelphia — photo 5"
+          "alt": "Room with hardwood floors and two windows"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "1725 Rodman St, Philadelphia — photo 6"
+          "alt": "Bathroom with a white tub, dark vanity and framed mirror"
         },
         {
           "n": 20,
           "name": "photo-07",
-          "alt": "1725 Rodman St, Philadelphia — photo 7"
+          "alt": "Bedroom with an exposed-brick wall and ceiling fan"
         },
         {
           "n": 23,
           "name": "photo-08",
-          "alt": "1725 Rodman St, Philadelphia — photo 8"
+          "alt": "Rooftop or upper deck beside the stucco wall"
         }
       ]
     }

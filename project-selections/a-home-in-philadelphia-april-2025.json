@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-april-2025",
-  "title": "A Home in Philadelphia — April 2025",
+  "title": "A Garden Colonial with a Glass-Tiled Pool — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in April 2025.",
+  "description": "Real estate photography of a stately brick colonial with a screened porch, lush gardens and a blue pool in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia colonial in April 2025.",
+    "The photos show an arched entry with a white staircase, a screened porch facing the garden, a dining room with black-framed windows, a circular drive and a pool surrounded by spring plantings."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Brick colonial with a green lawn and spring trees"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Arched entry opening to a white staircase"
         },
         {
           "n": 23,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Screened porch with seating facing the garden"
         },
         {
           "n": 34,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Dining room with a long table and black-framed doors"
         },
         {
           "n": 44,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "White staircase with natural wood treads"
         },
         {
           "n": 55,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Circular driveway with a lamppost among flowering trees"
         },
         {
           "n": 66,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Aerial view of the pool surrounded by gardens"
         },
         {
           "n": 77,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Brick façade with a slate roof and flowering redbud"
         }
       ]
     }

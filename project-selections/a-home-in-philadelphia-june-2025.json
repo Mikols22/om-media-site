@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-june-2025",
-  "title": "A Home in Philadelphia — June 2025",
+  "title": "A Modern Rowhome with a Rooftop Deck — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in June 2025.",
+  "description": "Real estate photography of a modern Philadelphia rowhome with a quartz-island kitchen, hardwood floors and a rooftop deck in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia rowhome in June 2025.",
+    "The photos show espresso cabinetry with a white quartz island, warm hardwood floors throughout, a glass-enclosed shower and a private rooftop deck with city views."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Brick and panel façade of the rowhome on a city street"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Empty room with hardwood floors and two windows"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Kitchen with espresso cabinets, white island and a modern staircase"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Rooftop deck with open views over the neighbourhood"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Bedroom with hardwood floors, a closet and natural light"
         },
         {
           "n": 29,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Kitchen with white quartz island, stainless range and pendant lights"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Kitchen with stainless refrigerator, dark cabinets and hardwood floors"
         },
         {
           "n": 40,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "White-tiled bathroom with a glass shower and floating vanity"
         }
       ]
     }

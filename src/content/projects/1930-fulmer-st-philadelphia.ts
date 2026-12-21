@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1930-fulmer-st-philadelphia",
   title: "1930 Fulmer St, Philadelphia",
   description:
-    "1930 Fulmer St in Philadelphia — listing photography for Martin Millner, May 2025.",
+    "Real estate photography of 1930 Fulmer St, a home with a wood-panelled lower level, a garden and a pergola-shaded yard in Philadelphia, PA, listed by Martin Millner and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Martin Millner's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1930 Fulmer St in Philadelphia in May 2025.",
+    "The photos show the home on a quiet street, a living room with a crystal chandelier, a bright room with patterned curtains, a panelled lower level and a landscaped backyard with a pergola.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1930 Fulmer St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1930 Fulmer St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1930 Fulmer St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1930 Fulmer St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1930 Fulmer St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1930 Fulmer St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1930 Fulmer St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1930 Fulmer St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Home set back from a quiet street under blue sky"),
+    image("main", "02-photo-02.jpg", "Hallway with blue patterned wallpaper and wood doors"),
+    image("main", "03-photo-03.jpg", "Living room with a crystal chandelier and hardwood floors"),
+    image("main", "04-photo-04.jpg", "Bright room with yellow patterned curtains and a ceiling fan"),
+    image("main", "05-photo-05.jpg", "Lower level with wood panelling, a bar and stools"),
+    image("main", "06-photo-06.jpg", "Laundry room with a utility sink and wall shelves"),
+    image("main", "07-photo-07.jpg", "Backyard with a wooden pergola, garden beds and lawn"),
+    image("main", "08-photo-08.jpg", "Side yard lawn with trimmed shrubs and the home behind"),
   ],
 };

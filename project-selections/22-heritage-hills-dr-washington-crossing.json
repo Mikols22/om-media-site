@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "22 Heritage Hills Dr in Washington Crossing — listing photography for Jay Spaziano, June 2025.",
+  "description": "Real estate photography of 22 Heritage Hills Dr, a brick-front townhome with a wooded deck view in Washington Crossing, PA, listed by Jay Spaziano and photographed by OM Media.",
   "intro": [
-    "Photographed for Jay Spaziano's listing in June 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 22 Heritage Hills Dr in Washington Crossing in June 2025.",
+    "The photos show a brick-front townhome, a living room with a curved staircase, a dining area with hardwood floors and decks overlooking the trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "22 Heritage Hills Dr, Washington Crossing — photo 1"
+          "alt": "Brick-front townhome with a two-car garage and front lawn"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "22 Heritage Hills Dr, Washington Crossing — photo 2"
+          "alt": "Living room with leather sofas, built-in shelves and a curved staircase"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "22 Heritage Hills Dr, Washington Crossing — photo 3"
+          "alt": "Dining area with hardwood floors and a pendant light"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "22 Heritage Hills Dr, Washington Crossing — photo 4"
+          "alt": "Powder room with a pedestal sink and framed mirror"
         },
         {
           "n": 13,
           "name": "photo-05",
-          "alt": "22 Heritage Hills Dr, Washington Crossing — photo 5"
+          "alt": "Deck with railings overlooking green woods"
         },
         {
           "n": 16,
           "name": "photo-06",
-          "alt": "22 Heritage Hills Dr, Washington Crossing — photo 6"
+          "alt": "Covered lower patio with an outdoor sofa beside the trees"
         },
         {
           "n": 19,
           "name": "photo-07",
-          "alt": "22 Heritage Hills Dr, Washington Crossing — photo 7"
+          "alt": "Bathroom with white vanity and framed artwork"
         },
         {
           "n": 22,
           "name": "photo-08",
-          "alt": "22 Heritage Hills Dr, Washington Crossing — photo 8"
+          "alt": "Rear of the townhomes with stacked decks and lawn"
         }
       ]
     }

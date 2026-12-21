@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "301-laurel-ln-haverford",
   title: "301 Laurel Ln, Haverford",
   description:
-    "301 Laurel Ln in Haverford — listing photography for Lavinia Smerconish, May 2025.",
+    "Real estate photography of 301 Laurel Ln, a stone Tudor-style home with a modern kitchen and classic details in Haverford, PA, listed by Lavinia Smerconish and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Lavinia Smerconish's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 301 Laurel Ln in Haverford in May 2025.",
+    "The photos show the stone façade with a copper-roofed entry, a curving staircase with a lantern, an open kitchen with a dark wood island, a spacious bedroom and a book-lined family room.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "301 Laurel Ln, Haverford — photo 1"),
-    image("main", "02-photo-02.jpg", "301 Laurel Ln, Haverford — photo 2"),
-    image("main", "03-photo-03.jpg", "301 Laurel Ln, Haverford — photo 3"),
-    image("main", "04-photo-04.jpg", "301 Laurel Ln, Haverford — photo 4"),
-    image("main", "05-photo-05.jpg", "301 Laurel Ln, Haverford — photo 5"),
-    image("main", "06-photo-06.jpg", "301 Laurel Ln, Haverford — photo 6"),
-    image("main", "07-photo-07.jpg", "301 Laurel Ln, Haverford — photo 7"),
-    image("main", "08-photo-08.jpg", "301 Laurel Ln, Haverford — photo 8"),
+    image("main", "01-photo-01.jpg", "Entry hall with a dark wood door, lantern and curving white staircase"),
+    image("main", "02-photo-02.jpg", "Open kitchen with a dark wood island, white cabinets and dining area"),
+    image("main", "03-photo-03.jpg", "Large bedroom with a Persian rug, upholstered bed and armchairs"),
+    image("main", "04-photo-04.jpg", "Family room with leather seating and a dark bookcase"),
+    image("main", "05-photo-05.jpg", "Curving staircase with a wood handrail and hanging lantern"),
+    image("main", "06-photo-06.jpg", "Arched wood front door set in stone"),
+    image("main", "07-photo-07.jpg", "Stone and shingle side elevation with a copper roof over the entry"),
+    image("main", "08-photo-08.jpg", "Stone Tudor-style façade with a front lawn and terrace"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "35 Parkview Way in Newtown — listing photography for Kurt Marhefka, May 2025.",
+  "description": "Real estate photography of 35 Parkview Way, a townhome with French doors, a wood-cabinet kitchen and light blue living spaces in Newtown, PA, listed by Kurt Marhefka and photographed by OM Media.",
   "intro": [
-    "Photographed for Kurt Marhefka's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 35 Parkview Way in Newtown in May 2025.",
+    "The photos show the townhome's landscaped front, a light blue living room, a dining room with French doors, a kitchen with a gas range and island, a bright breakfast nook and comfortable bedrooms and baths."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "35 Parkview Way, Newtown — photo 1"
+          "alt": "Townhome with a landscaped front bed and red mulch"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "35 Parkview Way, Newtown — photo 2"
+          "alt": "Living room with light blue walls and a grey sectional"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "35 Parkview Way, Newtown — photo 3"
+          "alt": "Dining room with French doors and a pendant light"
         },
         {
           "n": 8,
           "name": "photo-04",
-          "alt": "35 Parkview Way, Newtown — photo 4"
+          "alt": "Kitchen with wood cabinets, gas range and an island"
         },
         {
           "n": 10,
           "name": "photo-05",
-          "alt": "35 Parkview Way, Newtown — photo 5"
+          "alt": "Breakfast nook with a table and chairs by a bright window"
         },
         {
           "n": 12,
           "name": "photo-06",
-          "alt": "35 Parkview Way, Newtown — photo 6"
+          "alt": "Bedroom with a ceiling fan and window"
         },
         {
           "n": 15,
           "name": "photo-07",
-          "alt": "35 Parkview Way, Newtown — photo 7"
+          "alt": "Bathroom with a wood vanity and framed mirror"
         },
         {
           "n": 17,
           "name": "photo-08",
-          "alt": "35 Parkview Way, Newtown — photo 8"
+          "alt": "Powder room with a round vanity and blue door"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "805 Hoopes Ln in Media — listing photography for Jason Katz, April 2025.",
+  "description": "Real estate photography of 805 Hoopes Ln, a modern townhome with a white kitchen, a wooded-view deck and a community pool in Media, PA, listed by Jason Katz and photographed by OM Media.",
   "intro": [
-    "Photographed for Jason Katz's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 805 Hoopes Ln in Media in April 2025.",
+    "The photos show the townhome's façade, a bright dining area, a white kitchen with an island and farmhouse sink, a deck with wooded views, a double-vanity bath, a home office and the community pool."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "805 Hoopes Ln, Media — photo 1"
+          "alt": "Modern townhomes with garages and a lamppost"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "805 Hoopes Ln, Media — photo 2"
+          "alt": "Dining area with a white table and chandelier"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "805 Hoopes Ln, Media — photo 3"
+          "alt": "White kitchen with an island, stools and stainless appliances"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "805 Hoopes Ln, Media — photo 4"
+          "alt": "Farmhouse sink with a modern faucet on a white island"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "805 Hoopes Ln, Media — photo 5"
+          "alt": "Deck with outdoor seating overlooking wooded hills"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "805 Hoopes Ln, Media — photo 6"
+          "alt": "Bathroom with a white double vanity and large mirror"
         },
         {
           "n": 36,
           "name": "photo-07",
-          "alt": "805 Hoopes Ln, Media — photo 7"
+          "alt": "Home office with a wood desk and white walls"
         },
         {
           "n": 42,
           "name": "photo-08",
-          "alt": "805 Hoopes Ln, Media — photo 8"
+          "alt": "Community swimming pool with townhomes beyond"
         }
       ]
     }

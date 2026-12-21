@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "4840-w-blossom-dr-doylestown",
   title: "4840 W Blossom Dr, Doylestown",
   description:
-    "4840 W Blossom Dr in Doylestown — listing photography for Jay Spaziano, July 2025.",
+    "Real estate photography of 4840 W Blossom Dr, a stone farmhouse with a stone barn and a gazebo on rolling green acreage in Doylestown, PA, listed by Jay Spaziano and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jay Spaziano's listing in July 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 4840 W Blossom Dr in Doylestown in July 2025.",
+    "The photos show a stone-pillared entrance and long drive, wide aerial views of the grounds, a classic stone farmhouse, a stone bank barn and a timber gazebo.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "4840 W Blossom Dr, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "4840 W Blossom Dr, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "4840 W Blossom Dr, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "4840 W Blossom Dr, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "4840 W Blossom Dr, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "4840 W Blossom Dr, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "4840 W Blossom Dr, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "4840 W Blossom Dr, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone entrance pillars with bunting at the start of a long tree-lined drive"),
+    image("main", "02-photo-02.jpg", "Aerial view of the drive winding to the stone farmhouse across green lawns"),
+    image("main", "03-photo-03.jpg", "Aerial view of rolling meadows and tree lines around the property"),
+    image("main", "04-photo-04.jpg", "Wide aerial view of open fields, a pond and surrounding woodland"),
+    image("main", "05-photo-05.jpg", "Stone farmhouse with a metal roof beside mature trees"),
+    image("main", "06-photo-06.jpg", "Stone barn with a wood upper story and garage doors off the drive"),
+    image("main", "07-photo-07.jpg", "Aerial view of the farmhouse among lawns and trees"),
+    image("main", "08-photo-08.jpg", "Timber-frame gazebo with a metal roof on a green lawn"),
   ],
 };

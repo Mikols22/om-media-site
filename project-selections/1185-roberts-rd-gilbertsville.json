@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1185 Roberts Rd in Gilbertsville — listing photography for Wendie Steffens, March 2025.",
+  "description": "Real estate photography of 1185 Roberts Rd, a colonial with a white kitchen, a fireplace family room and an in-ground pool in Gilbertsville, PA, listed by Wendie Steffens and photographed by OM Media.",
   "intro": [
-    "Photographed for Wendie Steffens's listing in March 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1185 Roberts Rd in Gilbertsville in March 2025.",
+    "The photos show the colonial on a broad lawn, a dining room off the staircase, a family room with a fireplace, a white kitchen with an island, a calm primary bedroom and a deck beside the pool."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1185 Roberts Rd, Gilbertsville — photo 1"
+          "alt": "Colonial home on a broad lawn under blue sky"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "1185 Roberts Rd, Gilbertsville — photo 2"
+          "alt": "Dining room beside the staircase with a chandelier"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "1185 Roberts Rd, Gilbertsville — photo 3"
+          "alt": "Family room with a fireplace, recliners and mounted television"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "1185 Roberts Rd, Gilbertsville — photo 4"
+          "alt": "White kitchen with an island, stools and stainless appliances"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "1185 Roberts Rd, Gilbertsville — photo 5"
+          "alt": "Bathroom with a wood vanity and window"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "1185 Roberts Rd, Gilbertsville — photo 6"
+          "alt": "Bedroom with a ceiling fan and grey bedding"
         },
         {
           "n": 27,
           "name": "photo-07",
-          "alt": "1185 Roberts Rd, Gilbertsville — photo 7"
+          "alt": "Powder room with a white vanity"
         },
         {
           "n": 31,
           "name": "photo-08",
-          "alt": "1185 Roberts Rd, Gilbertsville — photo 8"
+          "alt": "Deck with a dining table overlooking the covered pool"
         }
       ]
     }

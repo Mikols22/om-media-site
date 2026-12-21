@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-collegeville-july-2025",
-  title: "A Home in Collegeville — July 2025",
+  title: "A Garden Home Among the Trees — Collegeville",
   description:
-    "A home in Collegeville, photographed in July 2025.",
+    "Real estate photography of a light-filled home with a vaulted family room and tree-lined grounds in Collegeville, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Collegeville: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Collegeville home in July 2025.",
+    "The photos show a cozy living room, a vaulted family room with a wrought-iron chandelier, a double-vanity bath and leafy aerial views of the property.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Collegeville — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Collegeville — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Collegeville — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Collegeville — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Collegeville — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Collegeville — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Collegeville — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Collegeville — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-story home with a front lawn and mature trees in Collegeville"),
+    image("main", "02-photo-02.jpg", "Living room with a beige sofa, area rug and dining area beyond"),
+    image("main", "03-photo-03.jpg", "Powder room with a white vessel-style sink and wood-framed mirror"),
+    image("main", "04-photo-04.jpg", "Vaulted family room with a round iron chandelier, built-in shelving and sectional sofa"),
+    image("main", "05-photo-05.jpg", "Bathroom with a dark wood double vanity, framed mirror and vanity lights"),
+    image("main", "06-photo-06.jpg", "Bedroom with a ceiling fan, white bedding and a dark wood dresser"),
+    image("main", "07-photo-07.jpg", "Aerial view of the house and driveway framed by tall green trees"),
+    image("main", "08-photo-08.jpg", "Overhead aerial view of the property surrounded by dense tree canopy"),
   ],
 };

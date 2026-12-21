@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2623-e-huntingdon-st-philadelphia",
   title: "2623 E Huntingdon St, Philadelphia",
   description:
-    "2623 E Huntingdon St in Philadelphia — listing photography for Kim Whetzel, July 2025.",
+    "Real estate photography of 2623 E Huntingdon St, a brick rowhome with hardwood floors and bright bedrooms in Philadelphia, PA, listed by Kim Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Kim Whetzel's listing in July 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2623 E Huntingdon St in Philadelphia in July 2025.",
+    "The photos show the brick façade, sunny rooms with hardwood floors and ceiling fans, an open living space and off-street parking out back.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2623 E Huntingdon St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "2623 E Huntingdon St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "2623 E Huntingdon St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "2623 E Huntingdon St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "2623 E Huntingdon St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "2623 E Huntingdon St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "2623 E Huntingdon St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "2623 E Huntingdon St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick rowhome façade on a sunny city street"),
+    image("main", "02-photo-02.jpg", "Living room with hardwood floors, a ceiling fan and a home office desk"),
+    image("main", "03-photo-03.jpg", "Bedroom with hardwood floors, a large bed and two windows"),
+    image("main", "04-photo-04.jpg", "Bedroom with a glass-panel wardrobe and patterned bedding"),
+    image("main", "05-photo-05.jpg", "Bedroom with a platform bed, open shelving and wood floors"),
+    image("main", "06-photo-06.jpg", "Open living room with a teal sectional, ceiling fan and kitchen beyond"),
+    image("main", "07-photo-07.jpg", "Living room with teal sofa, keyboard and a television on a stand"),
+    image("main", "08-photo-08.jpg", "Rear parking pad beside the home under a blue sky"),
   ],
 };

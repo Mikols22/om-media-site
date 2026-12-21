@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "177 Wyndham Woods Way in Hatfield — listing photography for Clinton Polchan, April 2025.",
+  "description": "Real estate photography of 177 Wyndham Woods Way, a carriage-style home with spring blossoms and a landscaped yard in Hatfield, PA, listed by Clinton Polchan and photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 177 Wyndham Woods Way in Hatfield in April 2025.",
+    "The photos show the home's front porch, a garage framed by a flowering cherry, a bright living room, a primary bedroom, a wood kitchen with stainless appliances and a landscaped backyard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "177 Wyndham Woods Way, Hatfield — photo 1"
+          "alt": "Home with a front porch and white fence"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "177 Wyndham Woods Way, Hatfield — photo 2"
+          "alt": "Brick garage beneath a flowering cherry tree"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "177 Wyndham Woods Way, Hatfield — photo 3"
+          "alt": "Living room with a floral sofa and large windows"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "177 Wyndham Woods Way, Hatfield — photo 4"
+          "alt": "Bedroom with a ceiling fan and wood furniture"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "177 Wyndham Woods Way, Hatfield — photo 5"
+          "alt": "Kitchen with wood cabinets and stainless steel appliances"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "177 Wyndham Woods Way, Hatfield — photo 6"
+          "alt": "Room with a desk and white walls"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "177 Wyndham Woods Way, Hatfield — photo 7"
+          "alt": "Storage and workshop space"
         },
         {
           "n": 29,
           "name": "photo-08",
-          "alt": "177 Wyndham Woods Way, Hatfield — photo 8"
+          "alt": "Rear of the home with garden beds and a green lawn"
         }
       ]
     }

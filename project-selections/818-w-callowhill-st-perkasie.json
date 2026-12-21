@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "818 W Callowhill St in Perkasie — listing photography for Jason Katz, April 2025.",
+  "description": "Real estate photography of 818 W Callowhill St, a colonial with a stone fireplace, a stone patio and a wooded yard in Perkasie, PA, listed by Jason Katz and photographed by OM Media.",
   "intro": [
-    "Photographed for Jason Katz's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 818 W Callowhill St in Perkasie in April 2025.",
+    "The photos show the colonial on a green lawn, a living room with a floor-to-ceiling stone fireplace, a dining room with a wrought-iron chandelier, a stone patio and a covered side porch."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "818 W Callowhill St, Perkasie — photo 1"
+          "alt": "Colonial home on a green lawn with mature trees"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "818 W Callowhill St, Perkasie — photo 2"
+          "alt": "Living room with a floor-to-ceiling stone fireplace"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "818 W Callowhill St, Perkasie — photo 3"
+          "alt": "Dining room with a wood table and iron chandelier"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "818 W Callowhill St, Perkasie — photo 4"
+          "alt": "Stone patio with outdoor seating and trees beyond"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "818 W Callowhill St, Perkasie — photo 5"
+          "alt": "Room with grey carpet, a ceiling fan and two windows"
         },
         {
           "n": 29,
           "name": "photo-06",
-          "alt": "818 W Callowhill St, Perkasie — photo 6"
+          "alt": "Covered porch with red shutters and a hanging fern"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "818 W Callowhill St, Perkasie — photo 7"
+          "alt": "Shed in the wooded backyard"
         },
         {
           "n": 40,
           "name": "photo-08",
-          "alt": "818 W Callowhill St, Perkasie — photo 8"
+          "alt": "Bathroom with a soaking tub and red window shade"
         }
       ]
     }

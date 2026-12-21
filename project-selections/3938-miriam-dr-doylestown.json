@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3938 Miriam Dr in Doylestown — listing photography for Clinton Polchan, May 2025.",
+  "description": "Real estate photography of 3938 Miriam Dr, a colonial with a three-car garage, a light wood kitchen and a broad lawn in Doylestown, PA, listed by Clinton Polchan and photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3938 Miriam Dr in Doylestown in May 2025.",
+    "The photos show the colonial and three-car garage, a laundry room, a light wood kitchen, a walk-in closet, a home office and a dining area beside the kitchen."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3938 Miriam Dr, Doylestown — photo 1"
+          "alt": "Colonial home with a three-car garage and front lawn"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "3938 Miriam Dr, Doylestown — photo 2"
+          "alt": "Laundry room with washer, dryer and shelving"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "3938 Miriam Dr, Doylestown — photo 3"
+          "alt": "Kitchen with light wood cabinets and tile floor"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "3938 Miriam Dr, Doylestown — photo 4"
+          "alt": "Walk-in closet with hanging clothes"
         },
         {
           "n": 32,
           "name": "photo-05",
-          "alt": "3938 Miriam Dr, Doylestown — photo 5"
+          "alt": "Home office with a desk, patterned rug and futon"
         },
         {
           "n": 40,
           "name": "photo-06",
-          "alt": "3938 Miriam Dr, Doylestown — photo 6"
+          "alt": "Rear of the home across a wide green lawn"
         },
         {
           "n": 48,
           "name": "photo-07",
-          "alt": "3938 Miriam Dr, Doylestown — photo 7"
+          "alt": "Side of the home with a screened porch and driveway"
         },
         {
           "n": 56,
           "name": "photo-08",
-          "alt": "3938 Miriam Dr, Doylestown — photo 8"
+          "alt": "Dining area with a wood table beside the kitchen"
         }
       ]
     }

@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A new university building in North Philadelphia, built by Lutter, Inc., photographed from the air.",
+  "description": "Architectural and aerial photography of a glass-and-panel campus building in Philadelphia, PA, for Lutter, Inc., photographed by OM Media.",
   "intro": [
-    "Aerial coverage of the finished building in its campus setting."
+    "OM Media photographed this Philadelphia campus building for Lutter, Inc. in April 2025.",
+    "The photos show the modern glass façade from street level and from the air, set among neighbouring towers and city streets."
   ],
   "shoots": [
     {
@@ -31,32 +32,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Campus Building — Philadelphia — photo 1"
+          "alt": "Aerial view of the glass building among campus towers"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A Campus Building — Philadelphia — photo 2"
+          "alt": "Glass tower rising above a plaza"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "A Campus Building — Philadelphia — photo 3"
+          "alt": "Modern façade with blue glass panels beside a brick building"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "A Campus Building — Philadelphia — photo 4"
+          "alt": "Aerial view down onto the building's roof and surrounding blocks"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "A Campus Building — Philadelphia — photo 5"
+          "alt": "Glass façade reflecting the city skyline"
         },
         {
           "n": 24,
           "name": "photo-06",
-          "alt": "A Campus Building — Philadelphia — photo 6"
+          "alt": "Aerial view of the building and nearby streets"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "200 E Hillcrest Ave in Philadelphia — listing photography for Kim Whetzel, March 2025.",
+  "description": "Real estate photography of 200 E Hillcrest Ave, a white colonial with a glass conservatory, a white kitchen and a terraced garden in Philadelphia, PA, listed by Kim Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Kim Whetzel's listing in March 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 200 E Hillcrest Ave in Philadelphia in March 2025.",
+    "The photos show the white colonial among evergreens, an open dining area, a white kitchen with a farmhouse sink, a glass-roofed conservatory, baths with vessel sinks and a pedestal sink, and a long green lawn."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "200 E Hillcrest Ave, Philadelphia — photo 1"
+          "alt": "White colonial with a garage among evergreens"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "200 E Hillcrest Ave, Philadelphia — photo 2"
+          "alt": "Open dining area with French doors to the garden"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "200 E Hillcrest Ave, Philadelphia — photo 3"
+          "alt": "White kitchen with black counters, farmhouse sink and stainless appliances"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "200 E Hillcrest Ave, Philadelphia — photo 4"
+          "alt": "Glass-roofed conservatory looking out to the trees"
         },
         {
           "n": 31,
           "name": "photo-05",
-          "alt": "200 E Hillcrest Ave, Philadelphia — photo 5"
+          "alt": "Bathroom with double vessel sinks and a striped feature wall"
         },
         {
           "n": 38,
           "name": "photo-06",
-          "alt": "200 E Hillcrest Ave, Philadelphia — photo 6"
+          "alt": "Bathroom with a pedestal sink and framed prints"
         },
         {
           "n": 46,
           "name": "photo-07",
-          "alt": "200 E Hillcrest Ave, Philadelphia — photo 7"
+          "alt": "Long green lawn and stone path behind the house"
         },
         {
           "n": 53,
           "name": "photo-08",
-          "alt": "200 E Hillcrest Ave, Philadelphia — photo 8"
+          "alt": "Family room with floral sofas and a media cabinet"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "388-w-oakland-ave-doylestown",
   title: "388 W Oakland Ave, Doylestown",
   description:
-    "388 W Oakland Ave in Doylestown — listing photography for Clinton Polchan, April 2025.",
+    "Real estate photography of 388 W Oakland Ave, a classic colonial with a renovated white-and-teal kitchen, a patterned-tile sunroom and a garden shed in Doylestown, PA, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -49,25 +49,26 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 388 W Oakland Ave in Doylestown in August 2023 and again in April 2025.",
+    "The photos show the colonial with its brick walk and teal door, a white kitchen with teal tile and a teal-painted island, a sunroom with black-framed doors and patterned floor tile, and the landscaped yard and garden shed.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "388 W Oakland Ave, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "388 W Oakland Ave, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "388 W Oakland Ave, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "388 W Oakland Ave, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "388 W Oakland Ave, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "388 W Oakland Ave, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "388 W Oakland Ave, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "388 W Oakland Ave, Doylestown — photo 8"),
-    image("s1106809", "01-photo-01.jpg", "388 W Oakland Ave, Doylestown — photo 1"),
-    image("s1106809", "02-photo-02.jpg", "388 W Oakland Ave, Doylestown — photo 2"),
-    image("s1106809", "03-photo-03.jpg", "388 W Oakland Ave, Doylestown — photo 3"),
-    image("s1106809", "04-photo-04.jpg", "388 W Oakland Ave, Doylestown — photo 4"),
-    image("s1106809", "05-photo-05.jpg", "388 W Oakland Ave, Doylestown — photo 5"),
-    image("s1106809", "06-photo-06.jpg", "388 W Oakland Ave, Doylestown — photo 6"),
-    image("s1106809", "07-photo-07.jpg", "388 W Oakland Ave, Doylestown — photo 7"),
-    image("s1106809", "08-photo-08.jpg", "388 W Oakland Ave, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "White colonial with a teal front door and brick walkway"),
+    image("main", "02-photo-02.jpg", "Teal front door opening to a white kitchen with a teal island"),
+    image("main", "03-photo-03.jpg", "White kitchen with teal tile backsplash and stainless ovens"),
+    image("main", "04-photo-04.jpg", "Sunroom with black-framed windows and patterned black-and-white floor tile"),
+    image("main", "05-photo-05.jpg", "Bright room with light wood floors and white walls"),
+    image("main", "06-photo-06.jpg", "Rear of the colonial with a garden path"),
+    image("main", "07-photo-07.jpg", "Aerial view of the home and neighbouring yards"),
+    image("main", "08-photo-08.jpg", "Rear of the home with a balcony and black-framed glass doors"),
+    image("s1106809", "01-photo-01.jpg", "Colonial with blooming shrubs along the front"),
+    image("s1106809", "02-photo-02.jpg", "Garden shed with French doors and the house beyond"),
+    image("s1106809", "03-photo-03.jpg", "Living room with leather sofas and a ceiling fan"),
+    image("s1106809", "04-photo-04.jpg", "Dining room with a window and chandelier"),
+    image("s1106809", "05-photo-05.jpg", "Bathroom with a wood vanity and round mirror"),
+    image("s1106809", "06-photo-06.jpg", "Living room with leather seating and stairs"),
+    image("s1106809", "07-photo-07.jpg", "Window with a sculpture and desk lamp"),
+    image("s1106809", "08-photo-08.jpg", "Carpeted staircase with artwork and a leather sofa"),
   ],
 };

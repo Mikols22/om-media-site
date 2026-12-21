@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "105 South Dr in Newtown — listing photography for Jay Spaziano, May 2025.",
+  "description": "Real estate photography of 105 South Dr, a farmhouse-style home with a wraparound porch and a renovated kitchen and baths in Newtown, PA, listed by Jay Spaziano and photographed by OM Media.",
   "intro": [
-    "Photographed for Jay Spaziano's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 105 South Dr in Newtown in May 2025.",
+    "The photos show a wraparound front porch, a white-and-grey kitchen, marble-look baths with a navy double vanity, a serene bedroom and an outdoor lounge with an umbrella."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "105 South Dr, Newtown — photo 1"
+          "alt": "Farmhouse-style home with a wraparound porch on a green lawn"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "105 South Dr, Newtown — photo 2"
+          "alt": "Powder room with marble-look tile and a pedestal sink"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "105 South Dr, Newtown — photo 3"
+          "alt": "Kitchen with white uppers, grey lowers and stainless appliances"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "105 South Dr, Newtown — photo 4"
+          "alt": "Bathroom with a navy double vanity, round mirrors and plants"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "105 South Dr, Newtown — photo 5"
+          "alt": "Bedroom with a navy tufted headboard and grey walls"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "105 South Dr, Newtown — photo 6"
+          "alt": "Dining area with a round table and kitchen beyond"
         },
         {
           "n": 41,
           "name": "photo-07",
-          "alt": "105 South Dr, Newtown — photo 7"
+          "alt": "Patio lounge with sofas and a large umbrella"
         },
         {
           "n": 48,
           "name": "photo-08",
-          "alt": "105 South Dr, Newtown — photo 8"
+          "alt": "Covered porch with white railings and potted plants"
         }
       ]
     }

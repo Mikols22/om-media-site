@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "16-dorothy-ave-doylestown",
   title: "16 Dorothy Ave, Doylestown",
   description:
-    "16 Dorothy Ave in Doylestown — listing photography for Marissa Holmes, April 2025.",
+    "Real estate photography of 16 Dorothy Ave, a ranch home with a wood stove, a finished lower level and a wide lawn in Doylestown, PA, listed by Marissa Holmes and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Marissa Holmes's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 16 Dorothy Ave in Doylestown in April 2025.",
+    "The photos show the ranch on a broad green lawn, a living room with a wood stove and hardwood floors, a lilac bath, a kitchen with cherry cabinets, a finished lower level and a laundry room.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "16 Dorothy Ave, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "16 Dorothy Ave, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "16 Dorothy Ave, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "16 Dorothy Ave, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "16 Dorothy Ave, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "16 Dorothy Ave, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "16 Dorothy Ave, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "16 Dorothy Ave, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Ranch home on a broad green lawn"),
+    image("main", "02-photo-02.jpg", "Entry door with a window onto the lawn"),
+    image("main", "03-photo-03.jpg", "Living room with a wood stove, ceiling fan and hardwood floors"),
+    image("main", "04-photo-04.jpg", "Bathroom with a lilac wall, tiled shower and soaking tub"),
+    image("main", "05-photo-05.jpg", "Kitchen with cherry cabinets and white appliances"),
+    image("main", "06-photo-06.jpg", "Finished lower level with carpet and a staircase"),
+    image("main", "07-photo-07.jpg", "Laundry room with washer and dryer"),
+    image("main", "08-photo-08.jpg", "Rear of the ranch home across the lawn"),
   ],
 };

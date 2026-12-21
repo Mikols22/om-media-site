@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "901 N Penn St in Philadelphia — listing photography for Cary Simons, May 2025.",
+  "description": "Real estate photography of 901 N Penn St, a waterfront residence with floor-to-ceiling windows, river and bridge views and building amenities in Philadelphia, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 901 N Penn St in Philadelphia in May 2025.",
+    "The photos show a riverside deck with lounge chairs, a living room wrapped in floor-to-ceiling glass, a private lawn, a fitness centre and wide views of the river and bridge."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "901 N Penn St, Philadelphia — photo 1"
+          "alt": "Riverside deck with lounge chairs and a bridge in the distance"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "901 N Penn St, Philadelphia — photo 2"
+          "alt": "Living room with floor-to-ceiling windows and glossy wood floors"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "901 N Penn St, Philadelphia — photo 3"
+          "alt": "Glass-walled building with a private lawn and patio"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "901 N Penn St, Philadelphia — photo 4"
+          "alt": "Bright room with wood floors and large windows"
         },
         {
           "n": 25,
           "name": "photo-05",
-          "alt": "901 N Penn St, Philadelphia — photo 5"
+          "alt": "Waterfront deck with Adirondack chairs and tables facing the river and bridge"
         },
         {
           "n": 31,
           "name": "photo-06",
-          "alt": "901 N Penn St, Philadelphia — photo 6"
+          "alt": "Fitness centre with weight machines and cardio equipment"
         },
         {
           "n": 37,
           "name": "photo-07",
-          "alt": "901 N Penn St, Philadelphia — photo 7"
+          "alt": "Lawn beside the glass façade of the building"
         },
         {
           "n": 43,
           "name": "photo-08",
-          "alt": "901 N Penn St, Philadelphia — photo 8"
+          "alt": "Empty room with wood floors and a wall of windows"
         }
       ]
     }

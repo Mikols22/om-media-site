@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "52 Woodside Rd in Perkasie — listing photography for Jay Spaziano, May 2025.",
+  "description": "Real estate photography of 52 Woodside Rd, a brick home with a three-car garage in a wooded setting in Perkasie, PA, listed by Jay Spaziano and photographed by OM Media.",
   "intro": [
-    "Photographed for Jay Spaziano's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 52 Woodside Rd in Perkasie in May 2025.",
+    "The photos show the brick home and three-car garage framed by mature trees and a sunlit lawn."
   ],
   "shoots": [
     {
@@ -32,27 +33,27 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "52 Woodside Rd, Perkasie — photo 1"
+          "alt": "Brick home with a three-car garage and paved courtyard"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "52 Woodside Rd, Perkasie — photo 2"
+          "alt": "Front view of the brick home beneath tall trees"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "52 Woodside Rd, Perkasie — photo 3"
+          "alt": "Brick home seen through trees from the lawn"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "52 Woodside Rd, Perkasie — photo 4"
+          "alt": "Brick façade and garages with landscaped beds"
         },
         {
           "n": 5,
           "name": "photo-05",
-          "alt": "52 Woodside Rd, Perkasie — photo 5"
+          "alt": "Brick home and garage framed by leafy branches"
         }
       ]
     }

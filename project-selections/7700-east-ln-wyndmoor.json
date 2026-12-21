@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "7700 East Ln in Wyndmoor — listing photography for Melissa Klick, March 2025.",
+  "description": "Real estate photography of 7700 East Ln, a classic home with a carved fireplace, a sunny kitchen and a garden shed in Wyndmoor, PA, listed by Melissa Klick and photographed by OM Media.",
   "intro": [
-    "Photographed for Melissa Klick's listing in March 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 7700 East Ln in Wyndmoor in March 2025.",
+    "The photos show an aerial view of the home on a tree-lined corner, a living room with a white carved mantel, a sunny yellow dining room, a kitchen with a cream island and copper sink, a patterned powder room and a navy home office."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "7700 East Ln, Wyndmoor — photo 1"
+          "alt": "Aerial view of the home on a tree-lined corner lot"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "7700 East Ln, Wyndmoor — photo 2"
+          "alt": "Living room with a white carved fireplace mantel"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "7700 East Ln, Wyndmoor — photo 3"
+          "alt": "Yellow dining room with a chandelier and tall windows"
         },
         {
           "n": 30,
           "name": "photo-04",
-          "alt": "7700 East Ln, Wyndmoor — photo 4"
+          "alt": "Kitchen with wood cabinets, a cream island and yellow walls"
         },
         {
           "n": 39,
           "name": "photo-05",
-          "alt": "7700 East Ln, Wyndmoor — photo 5"
+          "alt": "Cream island with a copper sink and bridge faucet"
         },
         {
           "n": 49,
           "name": "photo-06",
-          "alt": "7700 East Ln, Wyndmoor — photo 6"
+          "alt": "Powder room with toile wallpaper and a pedestal sink"
         },
         {
           "n": 58,
           "name": "photo-07",
-          "alt": "7700 East Ln, Wyndmoor — photo 7"
+          "alt": "Home office with navy walls, a desk and leather sofa"
         },
         {
           "n": 68,
           "name": "photo-08",
-          "alt": "7700 East Ln, Wyndmoor — photo 8"
+          "alt": "Shingled garden shed with a white door"
         }
       ]
     }

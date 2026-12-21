@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "34 Elfman Dr in Doylestown — listing photography for Amy Emery, April 2025.",
+  "description": "Real estate photography of 34 Elfman Dr, a home with a butcher-block island kitchen, bright rooms and a detached garage in Doylestown, PA, listed by Amy Emery and photographed by OM Media.",
   "intro": [
-    "Photographed for Amy Emery's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 34 Elfman Dr in Doylestown in April 2025.",
+    "The photos show a mudroom with built-in storage, a patterned powder room, a white kitchen with a butcher-block island, bright carpeted rooms with fresh paint and a detached garage on the lawn."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "34 Elfman Dr, Doylestown — photo 1"
+          "alt": "Mudroom with built-in white cabinets and a garden door"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "34 Elfman Dr, Doylestown — photo 2"
+          "alt": "Powder room with geometric wallpaper"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "34 Elfman Dr, Doylestown — photo 3"
+          "alt": "White kitchen with a butcher-block island and chandelier"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "34 Elfman Dr, Doylestown — photo 4"
+          "alt": "Dining room with a chandelier and carpet"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "34 Elfman Dr, Doylestown — photo 5"
+          "alt": "Bright carpeted room with a window"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "34 Elfman Dr, Doylestown — photo 6"
+          "alt": "Bathroom with a wood vanity and tub"
         },
         {
           "n": 21,
           "name": "photo-07",
-          "alt": "34 Elfman Dr, Doylestown — photo 7"
+          "alt": "Room with a ceiling fan and carpet"
         },
         {
           "n": 24,
           "name": "photo-08",
-          "alt": "34 Elfman Dr, Doylestown — photo 8"
+          "alt": "Detached garage on a green lawn"
         }
       ]
     }

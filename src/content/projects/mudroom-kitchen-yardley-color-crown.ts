@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "mudroom-kitchen-yardley-color-crown",
   title: "A Blue Mudroom and Kitchen — Yardley",
   description:
-    "A blue mudroom, a reading nook and a terracotta-floored kitchen in Yardley by Color & Crown Interior Design.",
+    "Interior design photography of a blue mudroom with built-in bench and a sunny kitchen with a window seat and hexagon terracotta tile in Yardley, PA, by Color & Crown Interior Design, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Small, well-made spaces: a deep-blue bench nook, peg rails and a breakfast corner on hexagonal terracotta.",
+    "OM Media photographed this Color & Crown Interior Design project in Yardley in April 2025.",
+    "The photos show a slate-blue mudroom with built-ins and woven baskets, brass hardware on painted millwork, a breakfast nook with a window seat and terracotta hexagon floor tile.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Blue Mudroom and Kitchen — Yardley — photo 1"),
-    image("main", "02-photo-02.jpg", "A Blue Mudroom and Kitchen — Yardley — photo 2"),
-    image("main", "03-photo-03.jpg", "A Blue Mudroom and Kitchen — Yardley — photo 3"),
-    image("main", "04-photo-04.jpg", "A Blue Mudroom and Kitchen — Yardley — photo 4"),
-    image("main", "05-photo-05.jpg", "A Blue Mudroom and Kitchen — Yardley — photo 5"),
-    image("main", "06-photo-06.jpg", "A Blue Mudroom and Kitchen — Yardley — photo 6"),
-    image("main", "07-photo-07.jpg", "A Blue Mudroom and Kitchen — Yardley — photo 7"),
-    image("main", "08-photo-08.jpg", "A Blue Mudroom and Kitchen — Yardley — photo 8"),
+    image("main", "01-photo-01.jpg", "Slate-blue built-in nook with shelving and a woven pouf"),
+    image("main", "02-photo-02.jpg", "Mudroom with blue cabinetry, bookshelves and a woven basket"),
+    image("main", "03-photo-03.jpg", "Brass latch on slate-blue painted door"),
+    image("main", "04-photo-04.jpg", "Close-up of slate-blue crown moulding meeting the ceiling"),
+    image("main", "05-photo-05.jpg", "Kitchen with a peninsula, pendant light and French doors"),
+    image("main", "06-photo-06.jpg", "White wall with brass picture light and a stool"),
+    image("main", "07-photo-07.jpg", "Breakfast nook with a window seat and wood chairs"),
+    image("main", "08-photo-08.jpg", "Striped cushion edge above terracotta hexagon tile"),
   ],
 };

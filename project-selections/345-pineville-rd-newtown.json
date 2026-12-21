@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "345 Pineville Rd in Newtown — listing photography for Jay Spaziano, July 2025.",
+  "description": "Real estate photography of 345 Pineville Rd, a farmhouse with a red barn on rolling lawns in Newtown, PA, listed by Jay Spaziano and photographed by OM Media.",
   "intro": [
-    "Photographed for Jay Spaziano's listing in July 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 345 Pineville Rd in Newtown in July 2025.",
+    "The photos show a long driveway through open lawns, a red gambrel barn, a navy-walled room with a fireplace and chandelier, and an updated kitchen with stainless appliances."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "345 Pineville Rd, Newtown — photo 1"
+          "alt": "Long gravel driveway leading to a farmhouse and red barn among mature trees"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "345 Pineville Rd, Newtown — photo 2"
+          "alt": "Aerial view of the farmhouse, barn and wide green lawns"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "345 Pineville Rd, Newtown — photo 3"
+          "alt": "White farmhouse with landscaped beds on a broad lawn"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "345 Pineville Rd, Newtown — photo 4"
+          "alt": "Red gambrel-roof barn with white trim beside the lawn"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "345 Pineville Rd, Newtown — photo 5"
+          "alt": "Flower garden and patio with an umbrella beside white porch railings"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "345 Pineville Rd, Newtown — photo 6"
+          "alt": "Navy-walled room with a white brick fireplace, chandelier and French doors to the yard"
         },
         {
           "n": 39,
           "name": "photo-07",
-          "alt": "345 Pineville Rd, Newtown — photo 7"
+          "alt": "Upstairs hallway with a dark wood banister and white spindles"
         },
         {
           "n": 45,
           "name": "photo-08",
-          "alt": "345 Pineville Rd, Newtown — photo 8"
+          "alt": "Kitchen with stainless French-door refrigerator, white cabinets and granite counters"
         }
       ]
     }

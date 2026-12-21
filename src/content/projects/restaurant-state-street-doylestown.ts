@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "restaurant-state-street-doylestown",
   title: "A Restaurant on State Street — Doylestown",
   description:
-    "A restaurant on West State Street in Doylestown with an enclosed patio — the rooms, the bar and the outdoor dining.",
+    "Interior and exterior photography of a restaurant on West State Street in Doylestown, PA, with a glass-roofed heated patio, a long bar and warm dining rooms, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "The patio is the draw here, so it leads: a glazed, heated terrace with a bar, followed by the dining rooms inside.",
+    "OM Media photographed this State Street restaurant in Doylestown in February 2025.",
+    "The photos show the shingled street front, an ivy-covered patio entrance, a glass-roofed terrace with a bar, leather bar stools under globe lights and bright dining rooms.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Restaurant on State Street — Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "A Restaurant on State Street — Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "A Restaurant on State Street — Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "A Restaurant on State Street — Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "A Restaurant on State Street — Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "A Restaurant on State Street — Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "A Restaurant on State Street — Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "A Restaurant on State Street — Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Restaurant street front with shingle siding and planters"),
+    image("main", "02-photo-02.jpg", "Gated patio entrance framed by ivy"),
+    image("main", "03-photo-03.jpg", "Glass-roofed patio with dining tables and ivy walls"),
+    image("main", "04-photo-04.jpg", "Bar with leather stools beneath globe pendant lights"),
+    image("main", "05-photo-05.jpg", "Long bar with orange leather stools and dining area"),
+    image("main", "06-photo-06.jpg", "Glass-roofed dining terrace with set tables"),
+    image("main", "07-photo-07.jpg", "Dining room with a staircase and wood furniture"),
+    image("main", "08-photo-08.jpg", "Bar with backlit bottle shelves and leather stools"),
   ],
 };

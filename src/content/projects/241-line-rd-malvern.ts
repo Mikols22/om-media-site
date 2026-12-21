@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "241-line-rd-malvern",
   title: "241 Line Rd, Malvern",
   description:
-    "241 Line Rd in Malvern — listing photography for Kim Whetzel, July 2025.",
+    "Real estate photography of 241 Line Rd, a white colonial with an in-ground pool, gazebo and gardens in Malvern, PA, listed by Kim Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Kim Whetzel's listing in July 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 241 Line Rd in Malvern in July 2025.",
+    "The photos show the white colonial on a tree-shaded lawn, French doors opening to a pool and gazebo, a wood kitchen with an island and stainless appliances, and a multi-jet shower.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "241 Line Rd, Malvern — photo 1"),
-    image("main", "02-photo-02.jpg", "241 Line Rd, Malvern — photo 2"),
-    image("main", "03-photo-03.jpg", "241 Line Rd, Malvern — photo 3"),
-    image("main", "04-photo-04.jpg", "241 Line Rd, Malvern — photo 4"),
-    image("main", "05-photo-05.jpg", "241 Line Rd, Malvern — photo 5"),
-    image("main", "06-photo-06.jpg", "241 Line Rd, Malvern — photo 6"),
-    image("main", "07-photo-07.jpg", "241 Line Rd, Malvern — photo 7"),
-    image("main", "08-photo-08.jpg", "241 Line Rd, Malvern — photo 8"),
+    image("main", "01-photo-01.jpg", "White colonial home with a green lawn and mature trees"),
+    image("main", "02-photo-02.jpg", "French doors opening onto a patio, pool and gazebo"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets, stainless appliances and an island with stools"),
+    image("main", "04-photo-04.jpg", "Tiled shower with multiple body-spray jets"),
+    image("main", "05-photo-05.jpg", "Rear deck with white railings overlooking the lawn"),
+    image("main", "06-photo-06.jpg", "In-ground pool with a gazebo and fenced garden"),
+    image("main", "07-photo-07.jpg", "Pool surrounded by stone and lush trees"),
+    image("main", "08-photo-08.jpg", "Unfinished lower level with a staircase and storage shelving"),
   ],
 };

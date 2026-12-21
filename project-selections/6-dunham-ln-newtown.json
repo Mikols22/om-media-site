@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6 Dunham Ln in Newtown — listing photography for Martin Millner, April 2025.",
+  "description": "Real estate photography of 6 Dunham Ln, a brick colonial with a wood kitchen and a tray-ceiling primary suite in Newtown, PA, listed by Martin Millner and photographed by OM Media.",
   "intro": [
-    "Photographed for Martin Millner's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 6 Dunham Ln in Newtown in April 2025.",
+    "The photos show the brick colonial with dormers, a kitchen with wood cabinets and a breakfast table, a two-story foyer, a primary bedroom with a tray ceiling and an aerial view of the street."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "6 Dunham Ln, Newtown — photo 1"
+          "alt": "Brick colonial with dormers and a front walk"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "6 Dunham Ln, Newtown — photo 2"
+          "alt": "Kitchen with wood cabinets, a chandelier and breakfast table"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "6 Dunham Ln, Newtown — photo 3"
+          "alt": "Front door with a sidelight and wainscoted hall"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "6 Dunham Ln, Newtown — photo 4"
+          "alt": "Foyer with a staircase and large wall portrait"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "6 Dunham Ln, Newtown — photo 5"
+          "alt": "Primary bedroom with a tray ceiling and ceiling fan"
         },
         {
           "n": 24,
           "name": "photo-06",
-          "alt": "6 Dunham Ln, Newtown — photo 6"
+          "alt": "Bedroom with a dark accent wall and floral bedding"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "6 Dunham Ln, Newtown — photo 7"
+          "alt": "Powder room with striped walls and a pedestal sink"
         },
         {
           "n": 33,
           "name": "photo-08",
-          "alt": "6 Dunham Ln, Newtown — photo 8"
+          "alt": "Aerial view of the brick homes and cul-de-sac"
         }
       ]
     }

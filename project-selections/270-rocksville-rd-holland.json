@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "270 Rocksville Rd in Holland — listing photography for Lisa Povlow, July 2025.",
+  "description": "Real estate photography of 270 Rocksville Rd, a ranch home on wooded acreage with rolling countryside views in Holland, PA, listed by Lisa Povlow and photographed by OM Media.",
   "intro": [
-    "Photographed for Lisa Povlow's listing in July 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 270 Rocksville Rd in Holland in July 2025.",
+    "The aerial photos show the property set among dense woods and fields, alongside views of the single-story home and its split-rail-fenced meadow."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "270 Rocksville Rd, Holland — photo 1"
+          "alt": "Aerial view over green woodland and fields toward the horizon"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "270 Rocksville Rd, Holland — photo 2"
+          "alt": "Aerial view of wooded hillside and a clearing on the property"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "270 Rocksville Rd, Holland — photo 3"
+          "alt": "Overhead aerial view of dense tree canopy"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "270 Rocksville Rd, Holland — photo 4"
+          "alt": "Aerial view of the home and lawn at the edge of the woods"
         },
         {
           "n": 22,
           "name": "photo-05",
-          "alt": "270 Rocksville Rd, Holland — photo 5"
+          "alt": "Single-story home with a green lawn framed by trees"
         },
         {
           "n": 27,
           "name": "photo-06",
-          "alt": "270 Rocksville Rd, Holland — photo 6"
+          "alt": "Side view of the single-story home and driveway"
         },
         {
           "n": 32,
           "name": "photo-07",
-          "alt": "270 Rocksville Rd, Holland — photo 7"
+          "alt": "Aerial view of rolling fields and woods under a blue sky"
         },
         {
           "n": 37,
           "name": "photo-08",
-          "alt": "270 Rocksville Rd, Holland — photo 8"
+          "alt": "Meadow with a split-rail fence and a tree line beyond"
         }
       ]
     }

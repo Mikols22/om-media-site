@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "two-tone-kitchen-doylestown-freedom",
   title: "A Two-Tone Kitchen — Doylestown",
   description:
-    "A kitchen in Doylestown by Freedom General Contractors — oak and white cabinetry, a waterfall island and a soapstone-look top.",
+    "Interior photography of a two-tone kitchen with wood-grain and white cabinetry, a gas fireplace family room and a blue-tiled powder room in Doylestown, PA, by Freedom General Contractors, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Warm oak lowers, white uppers and a marble-veined island, photographed down to the hardware.",
+    "OM Media photographed this Freedom General Contractors project in Doylestown in June 2025.",
+    "The photos show warm wood cabinetry paired with white, iron lantern pendants, a bright family room with a fireplace, crisp hardware details and a blue-accented powder room.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Two-Tone Kitchen — Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "A Two-Tone Kitchen — Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "A Two-Tone Kitchen — Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "A Two-Tone Kitchen — Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "A Two-Tone Kitchen — Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "A Two-Tone Kitchen — Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "A Two-Tone Kitchen — Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "A Two-Tone Kitchen — Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Kitchen with wood-grain cabinets, a black sliding barn-style door and an island with stools"),
+    image("main", "02-photo-02.jpg", "Family room with a grey sectional, fireplace and iron chandelier"),
+    image("main", "03-photo-03.jpg", "Bright family room with a fireplace, mounted television and windows on two walls"),
+    image("main", "04-photo-04.jpg", "Galley view of wood cabinets, stainless appliances and a patterned runner"),
+    image("main", "05-photo-05.jpg", "White panelled wall with a seating nook beyond"),
+    image("main", "06-photo-06.jpg", "Close-up of a brushed metal bar pull on wood-grain cabinetry"),
+    image("main", "07-photo-07.jpg", "White island with gold-accented stools beneath lantern pendants"),
+    image("main", "08-photo-08.jpg", "Powder room with a blue patterned wall and wood vanity"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6859 Phillips Mill Rd in New Hope — listing photography for Jay Spaziano, June 2025.",
+  "description": "Real estate photography of 6859 Phillips Mill Rd, a farmhouse with historic barns on rolling open land in New Hope, PA, listed by Jay Spaziano and photographed by OM Media.",
   "intro": [
-    "Photographed for Jay Spaziano's listing in June 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 6859 Phillips Mill Rd in New Hope in June 2025.",
+    "The photos show sweeping aerial views of green fields, a long lane lined with old trees, a deep covered porch, a white farmhouse and weathered stone-and-timber barns."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "6859 Phillips Mill Rd, New Hope — photo 1"
+          "alt": "Aerial view of rolling green fields with a path cutting through the meadow"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "6859 Phillips Mill Rd, New Hope — photo 2"
+          "alt": "Wide aerial view of open countryside and tree lines"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "6859 Phillips Mill Rd, New Hope — photo 3"
+          "alt": "Gravel lane beneath a large sycamore with a barn in the distance"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "6859 Phillips Mill Rd, New Hope — photo 4"
+          "alt": "Covered porch with columns overlooking the trees and fields"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "6859 Phillips Mill Rd, New Hope — photo 5"
+          "alt": "Weathered timber barn with stone foundation in an open field"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "6859 Phillips Mill Rd, New Hope — photo 6"
+          "alt": "White farmhouse framed by bare-branched trees and lawn"
         },
         {
           "n": 24,
           "name": "photo-07",
-          "alt": "6859 Phillips Mill Rd, New Hope — photo 7"
+          "alt": "Historic barn and outbuildings across a grassy field"
         },
         {
           "n": 28,
           "name": "photo-08",
-          "alt": "6859 Phillips Mill Rd, New Hope — photo 8"
+          "alt": "Gravel farm lane running through golden meadow grasses"
         }
       ]
     }

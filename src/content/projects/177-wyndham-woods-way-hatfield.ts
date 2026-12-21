@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "177-wyndham-woods-way-hatfield",
   title: "177 Wyndham Woods Way, Hatfield",
   description:
-    "177 Wyndham Woods Way in Hatfield — listing photography for Clinton Polchan, April 2025.",
+    "Real estate photography of 177 Wyndham Woods Way, a carriage-style home with spring blossoms and a landscaped yard in Hatfield, PA, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 177 Wyndham Woods Way in Hatfield in April 2025.",
+    "The photos show the home's front porch, a garage framed by a flowering cherry, a bright living room, a primary bedroom, a wood kitchen with stainless appliances and a landscaped backyard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "177 Wyndham Woods Way, Hatfield — photo 1"),
-    image("main", "02-photo-02.jpg", "177 Wyndham Woods Way, Hatfield — photo 2"),
-    image("main", "03-photo-03.jpg", "177 Wyndham Woods Way, Hatfield — photo 3"),
-    image("main", "04-photo-04.jpg", "177 Wyndham Woods Way, Hatfield — photo 4"),
-    image("main", "05-photo-05.jpg", "177 Wyndham Woods Way, Hatfield — photo 5"),
-    image("main", "06-photo-06.jpg", "177 Wyndham Woods Way, Hatfield — photo 6"),
-    image("main", "07-photo-07.jpg", "177 Wyndham Woods Way, Hatfield — photo 7"),
-    image("main", "08-photo-08.jpg", "177 Wyndham Woods Way, Hatfield — photo 8"),
+    image("main", "01-photo-01.jpg", "Home with a front porch and white fence"),
+    image("main", "02-photo-02.jpg", "Brick garage beneath a flowering cherry tree"),
+    image("main", "03-photo-03.jpg", "Living room with a floral sofa and large windows"),
+    image("main", "04-photo-04.jpg", "Bedroom with a ceiling fan and wood furniture"),
+    image("main", "05-photo-05.jpg", "Kitchen with wood cabinets and stainless steel appliances"),
+    image("main", "06-photo-06.jpg", "Room with a desk and white walls"),
+    image("main", "07-photo-07.jpg", "Storage and workshop space"),
+    image("main", "08-photo-08.jpg", "Rear of the home with garden beds and a green lawn"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "304 Goat Hill Rd in Lambertville — listing photography for Laurie Madaus, May 2025.",
+  "description": "Aerial land photography of 304 Goat Hill Rd, a wooded parcel among rolling green hills in Lambertville, NJ, listed by Laurie Madaus and photographed by OM Media.",
   "intro": [
-    "Photographed for Laurie Madaus's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 304 Goat Hill Rd in Lambertville in May 2025.",
+    "The drone photos show the parcel outlined on the hillside and the surrounding patchwork of forest, meadows and countryside."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "304 Goat Hill Rd, Lambertville — photo 1"
+          "alt": "Aerial view with the parcel boundary outlined on a green hillside"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "304 Goat Hill Rd, Lambertville — photo 2"
+          "alt": "Aerial view of rolling wooded hills and fields"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "304 Goat Hill Rd, Lambertville — photo 3"
+          "alt": "Aerial view of mixed forest and open meadows"
         },
         {
           "n": 8,
           "name": "photo-04",
-          "alt": "304 Goat Hill Rd, Lambertville — photo 4"
+          "alt": "Aerial view of woodland and clearings across the countryside"
         },
         {
           "n": 10,
           "name": "photo-05",
-          "alt": "304 Goat Hill Rd, Lambertville — photo 5"
+          "alt": "Close aerial view of dense tree canopy on the parcel"
         },
         {
           "n": 12,
           "name": "photo-06",
-          "alt": "304 Goat Hill Rd, Lambertville — photo 6"
+          "alt": "Wide aerial view of rolling green countryside to the horizon"
         },
         {
           "n": 15,
           "name": "photo-07",
-          "alt": "304 Goat Hill Rd, Lambertville — photo 7"
+          "alt": "Aerial panorama of woods and farmland"
         },
         {
           "n": 17,
           "name": "photo-08",
-          "alt": "304 Goat Hill Rd, Lambertville — photo 8"
+          "alt": "Aerial view of the hillside and surrounding fields"
         }
       ]
     }

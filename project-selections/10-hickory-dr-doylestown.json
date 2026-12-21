@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "10 Hickory Dr in Doylestown — listing photography for Ali Jankowski, May 2025.",
+  "description": "Real estate photography of 10 Hickory Dr, a colonial with a screened sunroom and a large wooded yard in Doylestown, PA, listed by Ali Jankowski and photographed by OM Media.",
   "intro": [
-    "Photographed for Ali Jankowski's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 10 Hickory Dr in Doylestown in May 2025.",
+    "The photos show the colonial at the end of a curving driveway, a sunny living room, a wood kitchen, a bright sunroom with teal wicker furniture and a broad backyard with a deck."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "10 Hickory Dr, Doylestown — photo 1"
+          "alt": "Colonial home at the end of a curving driveway with mature trees"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "10 Hickory Dr, Doylestown — photo 2"
+          "alt": "Living room with red sofas, large window and wood floors"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "10 Hickory Dr, Doylestown — photo 3"
+          "alt": "Kitchen with wood cabinets and a grey countertop"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "10 Hickory Dr, Doylestown — photo 4"
+          "alt": "Sunroom with teal wicker furniture and windows on three sides"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "10 Hickory Dr, Doylestown — photo 5"
+          "alt": "Backyard lawn with deck stairs and tall trees"
         },
         {
           "n": 23,
           "name": "photo-06",
-          "alt": "10 Hickory Dr, Doylestown — photo 6"
+          "alt": "Tiled walk-in shower"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "10 Hickory Dr, Doylestown — photo 7"
+          "alt": "Rear lawn with the colonial behind the trees"
         },
         {
           "n": 32,
           "name": "photo-08",
-          "alt": "10 Hickory Dr, Doylestown — photo 8"
+          "alt": "Sunroom with teal wicker seating and garden views"
         }
       ]
     }

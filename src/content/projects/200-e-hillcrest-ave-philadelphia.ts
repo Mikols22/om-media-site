@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "200-e-hillcrest-ave-philadelphia",
   title: "200 E Hillcrest Ave, Philadelphia",
   description:
-    "200 E Hillcrest Ave in Philadelphia — listing photography for Kim Whetzel, March 2025.",
+    "Real estate photography of 200 E Hillcrest Ave, a white colonial with a glass conservatory, a white kitchen and a terraced garden in Philadelphia, PA, listed by Kim Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Kim Whetzel's listing in March 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 200 E Hillcrest Ave in Philadelphia in March 2025.",
+    "The photos show the white colonial among evergreens, an open dining area, a white kitchen with a farmhouse sink, a glass-roofed conservatory, baths with vessel sinks and a pedestal sink, and a long green lawn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "200 E Hillcrest Ave, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "200 E Hillcrest Ave, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "200 E Hillcrest Ave, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "200 E Hillcrest Ave, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "200 E Hillcrest Ave, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "200 E Hillcrest Ave, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "200 E Hillcrest Ave, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "200 E Hillcrest Ave, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "White colonial with a garage among evergreens"),
+    image("main", "02-photo-02.jpg", "Open dining area with French doors to the garden"),
+    image("main", "03-photo-03.jpg", "White kitchen with black counters, farmhouse sink and stainless appliances"),
+    image("main", "04-photo-04.jpg", "Glass-roofed conservatory looking out to the trees"),
+    image("main", "05-photo-05.jpg", "Bathroom with double vessel sinks and a striped feature wall"),
+    image("main", "06-photo-06.jpg", "Bathroom with a pedestal sink and framed prints"),
+    image("main", "07-photo-07.jpg", "Long green lawn and stone path behind the house"),
+    image("main", "08-photo-08.jpg", "Family room with floral sofas and a media cabinet"),
   ],
 };

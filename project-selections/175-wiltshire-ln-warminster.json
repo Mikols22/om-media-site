@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "175 Wiltshire Ln in Warminster — listing photography for Stacy Hilman, April 2025.",
+  "description": "Real estate photography of 175 Wiltshire Ln, a two-story home with a fireplace family room and a dark double-vanity bath in Warminster, PA, listed by Stacy Hilman and photographed by OM Media.",
   "intro": [
-    "Photographed for Stacy Hilman's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 175 Wiltshire Ln in Warminster in April 2025.",
+    "The photos show the home and two-car garage, a foyer with an open staircase, a family room with a fireplace, a cosy loft, a bedroom with an iron bed and a bath with a dark double vanity."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "175 Wiltshire Ln, Warminster — photo 1"
+          "alt": "Two-story home with a two-car garage and front lawn"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "175 Wiltshire Ln, Warminster — photo 2"
+          "alt": "Foyer with a console table, artwork and staircase"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "175 Wiltshire Ln, Warminster — photo 3"
+          "alt": "Family room with a fireplace, blue rug and sofa"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "175 Wiltshire Ln, Warminster — photo 4"
+          "alt": "Powder room with a pedestal sink and round mirror"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "175 Wiltshire Ln, Warminster — photo 5"
+          "alt": "Loft with a floral armchair and white banister"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "175 Wiltshire Ln, Warminster — photo 6"
+          "alt": "Bedroom with an iron bed and white dresser"
         },
         {
           "n": 38,
           "name": "photo-07",
-          "alt": "175 Wiltshire Ln, Warminster — photo 7"
+          "alt": "Bathroom with a dark double vanity and glass shower"
         },
         {
           "n": 44,
           "name": "photo-08",
-          "alt": "175 Wiltshire Ln, Warminster — photo 8"
+          "alt": "Stone community entrance sign with homes beyond"
         }
       ]
     }

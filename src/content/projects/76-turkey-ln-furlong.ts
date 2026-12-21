@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "76-turkey-ln-furlong",
   title: "76 Turkey Ln, Furlong",
   description:
-    "76 Turkey Ln in Furlong — listing photography for Clinton Polchan, July 2025.",
+    "Real estate photography of 76 Turkey Ln, a home with a modern kitchen, spa-style bath and wooded yard in Furlong, PA, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in July 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 76 Turkey Ln in Furlong in July 2025.",
+    "The photos show a wooded driveway approach, a bright living room, a white kitchen with a gas cooktop and island, a bath with a freestanding tub, and a finished lower level with a ping-pong table.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "76 Turkey Ln, Furlong — photo 1"),
-    image("main", "02-photo-02.jpg", "76 Turkey Ln, Furlong — photo 2"),
-    image("main", "03-photo-03.jpg", "76 Turkey Ln, Furlong — photo 3"),
-    image("main", "04-photo-04.jpg", "76 Turkey Ln, Furlong — photo 4"),
-    image("main", "05-photo-05.jpg", "76 Turkey Ln, Furlong — photo 5"),
-    image("main", "06-photo-06.jpg", "76 Turkey Ln, Furlong — photo 6"),
-    image("main", "07-photo-07.jpg", "76 Turkey Ln, Furlong — photo 7"),
-    image("main", "08-photo-08.jpg", "76 Turkey Ln, Furlong — photo 8"),
+    image("main", "01-photo-01.jpg", "Driveway winding through tall trees to the home"),
+    image("main", "02-photo-02.jpg", "Living room with a grey sectional, mounted television and large windows"),
+    image("main", "03-photo-03.jpg", "White kitchen with a gas cooktop, stainless hood and dark island"),
+    image("main", "04-photo-04.jpg", "Bathroom with a white vanity and frosted-glass door"),
+    image("main", "05-photo-05.jpg", "Spa-style bathroom with a freestanding tub and glass shower"),
+    image("main", "06-photo-06.jpg", "Side entrance with sage siding, a stone path and potted plants"),
+    image("main", "07-photo-07.jpg", "Backyard with a wooden shed and sunlit lawn among trees"),
+    image("main", "08-photo-08.jpg", "Lower level with a ping-pong table and exposed ceiling beams"),
   ],
 };

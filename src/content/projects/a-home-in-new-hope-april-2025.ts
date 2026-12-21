@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-new-hope-april-2025",
-  title: "A Home in New Hope — April 2025",
+  title: "A Mid-Century Hillside Home — New Hope",
   description:
-    "A home in New Hope, photographed in April 2025.",
+    "Real estate photography of a mid-century hillside home with a brick fireplace, a cherry kitchen and wraparound windows in New Hope, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in New Hope: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this New Hope home in April 2025.",
+    "The photos show the multi-level façade with balconies, a cherry-wood kitchen with stainless appliances, a living room with a floor-to-ceiling brick fireplace, a bright bedroom and a landscaped yard and garage.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Mid-century home with balconies set on a green hillside"),
+    image("main", "02-photo-02.jpg", "Kitchen with cherry cabinets, dark counters and stainless appliances"),
+    image("main", "03-photo-03.jpg", "Living room with a floor-to-ceiling brick fireplace"),
+    image("main", "04-photo-04.jpg", "Walk-in closet beside a bright bedroom"),
+    image("main", "05-photo-05.jpg", "Lower-level laundry with washer and dryer"),
+    image("main", "06-photo-06.jpg", "Bedroom with floral bedding and a garden door"),
+    image("main", "07-photo-07.jpg", "Garage and paved driveway beside the home"),
+    image("main", "08-photo-08.jpg", "Front of the home with stone walls and a garden"),
   ],
 };

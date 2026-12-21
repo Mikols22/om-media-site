@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "headshots-laurie-dau-team",
   title: "Team Portraits — Laurie Dau Team",
   description:
-    "Group and individual portraits for the Laurie Dau real-estate team, shot on white.",
+    "Professional team portraits of the Laurie Dau Team, photographed against a clean white backdrop in Doylestown, PA by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,14 +42,15 @@ export const project: Project = {
   ],
 
   intro: [
-    "A real-estate team needs the group shot for signs and ads as much as the individual headshots, so this session covered both, full-length and head-and-shoulders.",
+    "OM Media photographed these team portraits for the Laurie Dau Team in June 2025.",
+    "The set includes full-length group shots and individual portraits in polished business attire on a seamless white background.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Team Portraits — Laurie Dau Team — photo 1"),
-    image("main", "02-photo-02.jpg", "Team Portraits — Laurie Dau Team — photo 2"),
-    image("main", "03-photo-03.jpg", "Team Portraits — Laurie Dau Team — photo 3"),
-    image("main", "04-photo-04.jpg", "Team Portraits — Laurie Dau Team — photo 4"),
-    image("main", "05-photo-05.jpg", "Team Portraits — Laurie Dau Team — photo 5"),
+    image("main", "01-photo-01.jpg", "Four team members standing together in business attire on a white background"),
+    image("main", "02-photo-02.jpg", "Two team members posing side by side in dark business attire"),
+    image("main", "03-photo-03.jpg", "Full-length individual portrait in a grey suit on a white background"),
+    image("main", "04-photo-04.jpg", "Individual portrait in a black blazer on a white background"),
+    image("main", "05-photo-05.jpg", "Group portrait of four team members with soft shadows on a white backdrop"),
   ],
 };

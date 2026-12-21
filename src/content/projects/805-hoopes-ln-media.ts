@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "805-hoopes-ln-media",
   title: "805 Hoopes Ln, Media",
   description:
-    "805 Hoopes Ln in Media — listing photography for Jason Katz, April 2025.",
+    "Real estate photography of 805 Hoopes Ln, a modern townhome with a white kitchen, a wooded-view deck and a community pool in Media, PA, listed by Jason Katz and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jason Katz's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 805 Hoopes Ln in Media in April 2025.",
+    "The photos show the townhome's façade, a bright dining area, a white kitchen with an island and farmhouse sink, a deck with wooded views, a double-vanity bath, a home office and the community pool.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "805 Hoopes Ln, Media — photo 1"),
-    image("main", "02-photo-02.jpg", "805 Hoopes Ln, Media — photo 2"),
-    image("main", "03-photo-03.jpg", "805 Hoopes Ln, Media — photo 3"),
-    image("main", "04-photo-04.jpg", "805 Hoopes Ln, Media — photo 4"),
-    image("main", "05-photo-05.jpg", "805 Hoopes Ln, Media — photo 5"),
-    image("main", "06-photo-06.jpg", "805 Hoopes Ln, Media — photo 6"),
-    image("main", "07-photo-07.jpg", "805 Hoopes Ln, Media — photo 7"),
-    image("main", "08-photo-08.jpg", "805 Hoopes Ln, Media — photo 8"),
+    image("main", "01-photo-01.jpg", "Modern townhomes with garages and a lamppost"),
+    image("main", "02-photo-02.jpg", "Dining area with a white table and chandelier"),
+    image("main", "03-photo-03.jpg", "White kitchen with an island, stools and stainless appliances"),
+    image("main", "04-photo-04.jpg", "Farmhouse sink with a modern faucet on a white island"),
+    image("main", "05-photo-05.jpg", "Deck with outdoor seating overlooking wooded hills"),
+    image("main", "06-photo-06.jpg", "Bathroom with a white double vanity and large mirror"),
+    image("main", "07-photo-07.jpg", "Home office with a wood desk and white walls"),
+    image("main", "08-photo-08.jpg", "Community swimming pool with townhomes beyond"),
   ],
 };

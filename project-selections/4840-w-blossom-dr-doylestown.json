@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "4840 W Blossom Dr in Doylestown — listing photography for Jay Spaziano, July 2025.",
+  "description": "Real estate photography of 4840 W Blossom Dr, a stone farmhouse with a stone barn and a gazebo on rolling green acreage in Doylestown, PA, listed by Jay Spaziano and photographed by OM Media.",
   "intro": [
-    "Photographed for Jay Spaziano's listing in July 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 4840 W Blossom Dr in Doylestown in July 2025.",
+    "The photos show a stone-pillared entrance and long drive, wide aerial views of the grounds, a classic stone farmhouse, a stone bank barn and a timber gazebo."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "4840 W Blossom Dr, Doylestown — photo 1"
+          "alt": "Stone entrance pillars with bunting at the start of a long tree-lined drive"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "4840 W Blossom Dr, Doylestown — photo 2"
+          "alt": "Aerial view of the drive winding to the stone farmhouse across green lawns"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "4840 W Blossom Dr, Doylestown — photo 3"
+          "alt": "Aerial view of rolling meadows and tree lines around the property"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "4840 W Blossom Dr, Doylestown — photo 4"
+          "alt": "Wide aerial view of open fields, a pond and surrounding woodland"
         },
         {
           "n": 10,
           "name": "photo-05",
-          "alt": "4840 W Blossom Dr, Doylestown — photo 5"
+          "alt": "Stone farmhouse with a metal roof beside mature trees"
         },
         {
           "n": 12,
           "name": "photo-06",
-          "alt": "4840 W Blossom Dr, Doylestown — photo 6"
+          "alt": "Stone barn with a wood upper story and garage doors off the drive"
         },
         {
           "n": 14,
           "name": "photo-07",
-          "alt": "4840 W Blossom Dr, Doylestown — photo 7"
+          "alt": "Aerial view of the farmhouse among lawns and trees"
         },
         {
           "n": 16,
           "name": "photo-08",
-          "alt": "4840 W Blossom Dr, Doylestown — photo 8"
+          "alt": "Timber-frame gazebo with a metal roof on a green lawn"
         }
       ]
     }

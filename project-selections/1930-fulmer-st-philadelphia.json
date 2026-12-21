@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1930 Fulmer St in Philadelphia — listing photography for Martin Millner, May 2025.",
+  "description": "Real estate photography of 1930 Fulmer St, a home with a wood-panelled lower level, a garden and a pergola-shaded yard in Philadelphia, PA, listed by Martin Millner and photographed by OM Media.",
   "intro": [
-    "Photographed for Martin Millner's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1930 Fulmer St in Philadelphia in May 2025.",
+    "The photos show the home on a quiet street, a living room with a crystal chandelier, a bright room with patterned curtains, a panelled lower level and a landscaped backyard with a pergola."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1930 Fulmer St, Philadelphia — photo 1"
+          "alt": "Home set back from a quiet street under blue sky"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "1930 Fulmer St, Philadelphia — photo 2"
+          "alt": "Hallway with blue patterned wallpaper and wood doors"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "1930 Fulmer St, Philadelphia — photo 3"
+          "alt": "Living room with a crystal chandelier and hardwood floors"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "1930 Fulmer St, Philadelphia — photo 4"
+          "alt": "Bright room with yellow patterned curtains and a ceiling fan"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "1930 Fulmer St, Philadelphia — photo 5"
+          "alt": "Lower level with wood panelling, a bar and stools"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "1930 Fulmer St, Philadelphia — photo 6"
+          "alt": "Laundry room with a utility sink and wall shelves"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "1930 Fulmer St, Philadelphia — photo 7"
+          "alt": "Backyard with a wooden pergola, garden beds and lawn"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "1930 Fulmer St, Philadelphia — photo 8"
+          "alt": "Side yard lawn with trimmed shrubs and the home behind"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "249 51 N Second St in Philadelphia — listing photography for Kim Whetzel, July 2025.",
+  "description": "Real estate photography of 249-51 N Second St, a bright, freshly finished residence with hardwood floors and tall windows in Philadelphia, PA, listed by Kim Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Kim Whetzel's listing in July 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 249-51 N Second St in Philadelphia in July 2025.",
+    "The photos show warm hardwood floors, crisp white walls with recessed lighting, a granite-topped kitchen with stainless appliances and a tiled bath."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "249 51 N Second St, Philadelphia — photo 1"
+          "alt": "Open living area with hardwood floors and recessed lighting leading to a white kitchen"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "249 51 N Second St, Philadelphia — photo 2"
+          "alt": "Empty living room with hardwood floors and a pair of tall windows"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "249 51 N Second St, Philadelphia — photo 3"
+          "alt": "Carpeted bedroom with three tall windows and white walls"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "249 51 N Second St, Philadelphia — photo 4"
+          "alt": "Bright carpeted bedroom with windows on two walls"
         },
         {
           "n": 9,
           "name": "photo-05",
-          "alt": "249 51 N Second St, Philadelphia — photo 5"
+          "alt": "Bathroom with white vanity, toilet and a beige tiled tub and shower"
         },
         {
           "n": 11,
           "name": "photo-06",
-          "alt": "249 51 N Second St, Philadelphia — photo 6"
+          "alt": "White kitchen with granite counters, stainless steel range and refrigerator"
         },
         {
           "n": 13,
           "name": "photo-07",
-          "alt": "249 51 N Second St, Philadelphia — photo 7"
+          "alt": "Long open room with hardwood floors and tall windows at the far end"
         },
         {
           "n": 15,
           "name": "photo-08",
-          "alt": "249 51 N Second St, Philadelphia — photo 8"
+          "alt": "Laundry room with stacked washer and dryer and wire shelving behind white doors"
         }
       ]
     }

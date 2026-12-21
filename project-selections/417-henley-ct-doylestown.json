@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "417 Henley Ct in Doylestown — listing photography for Jeff Lavine, April 2025.",
+  "description": "Real estate photography of 417 Henley Ct, a light-filled home with a white kitchen and a private patio in Doylestown, PA, listed by Jeff Lavine and photographed by OM Media.",
   "intro": [
-    "Photographed for Jeff Lavine's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 417 Henley Ct in Doylestown in April 2025.",
+    "The photos show the home on a quiet cul-de-sac, a living room with a fireplace, a white kitchen with a breakfast bar, a home office, a calm bedroom and a fenced patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "417 Henley Ct, Doylestown — photo 1"
+          "alt": "Two-story home on a quiet cul-de-sac with spring trees"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "417 Henley Ct, Doylestown — photo 2"
+          "alt": "Home and driveway seen from the street"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "417 Henley Ct, Doylestown — photo 3"
+          "alt": "Living room with a fireplace, mounted television and grey sofa"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "417 Henley Ct, Doylestown — photo 4"
+          "alt": "White kitchen with a breakfast bar and stools"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "417 Henley Ct, Doylestown — photo 5"
+          "alt": "Home office with a desk beneath a window and patterned rug"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "417 Henley Ct, Doylestown — photo 6"
+          "alt": "Bedroom with white bedding and a wood dresser"
         },
         {
           "n": 23,
           "name": "photo-07",
-          "alt": "417 Henley Ct, Doylestown — photo 7"
+          "alt": "Bathroom with a white vanity and mirror"
         },
         {
           "n": 27,
           "name": "photo-08",
-          "alt": "417 Henley Ct, Doylestown — photo 8"
+          "alt": "Fenced backyard patio beside the home"
         }
       ]
     }

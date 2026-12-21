@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "345-pineville-rd-newtown",
   title: "345 Pineville Rd, Newtown",
   description:
-    "345 Pineville Rd in Newtown — listing photography for Jay Spaziano, July 2025.",
+    "Real estate photography of 345 Pineville Rd, a farmhouse with a red barn on rolling lawns in Newtown, PA, listed by Jay Spaziano and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jay Spaziano's listing in July 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 345 Pineville Rd in Newtown in July 2025.",
+    "The photos show a long driveway through open lawns, a red gambrel barn, a navy-walled room with a fireplace and chandelier, and an updated kitchen with stainless appliances.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "345 Pineville Rd, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "345 Pineville Rd, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "345 Pineville Rd, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "345 Pineville Rd, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "345 Pineville Rd, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "345 Pineville Rd, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "345 Pineville Rd, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "345 Pineville Rd, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Long gravel driveway leading to a farmhouse and red barn among mature trees"),
+    image("main", "02-photo-02.jpg", "Aerial view of the farmhouse, barn and wide green lawns"),
+    image("main", "03-photo-03.jpg", "White farmhouse with landscaped beds on a broad lawn"),
+    image("main", "04-photo-04.jpg", "Red gambrel-roof barn with white trim beside the lawn"),
+    image("main", "05-photo-05.jpg", "Flower garden and patio with an umbrella beside white porch railings"),
+    image("main", "06-photo-06.jpg", "Navy-walled room with a white brick fireplace, chandelier and French doors to the yard"),
+    image("main", "07-photo-07.jpg", "Upstairs hallway with a dark wood banister and white spindles"),
+    image("main", "08-photo-08.jpg", "Kitchen with stainless French-door refrigerator, white cabinets and granite counters"),
   ],
 };

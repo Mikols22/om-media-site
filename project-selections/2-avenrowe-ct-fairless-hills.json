@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2 Avenrowe Ct in Fairless Hills — listing photography for Mary Mazza, April 2025.",
+  "description": "Real estate photography of 2 Avenrowe Ct, a home with a front porch, a wood kitchen and a sunroom in Fairless Hills, PA, listed by Mary Mazza and photographed by OM Media.",
   "intro": [
-    "Photographed for Mary Mazza's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2 Avenrowe Ct in Fairless Hills in April 2025.",
+    "The photos show the home on a corner lawn, a front porch with red chairs, a living and dining area, a kitchen with wood cabinets and stainless appliances, comfortable bedrooms and baths and a sunroom."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2 Avenrowe Ct, Fairless Hills — photo 1"
+          "alt": "Home on a corner lawn with a tree and walkway"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "2 Avenrowe Ct, Fairless Hills — photo 2"
+          "alt": "Front porch with red chairs and white railings"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "2 Avenrowe Ct, Fairless Hills — photo 3"
+          "alt": "Living and dining area with a ceiling fan"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "2 Avenrowe Ct, Fairless Hills — photo 4"
+          "alt": "Kitchen with wood cabinets and a stainless refrigerator"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "2 Avenrowe Ct, Fairless Hills — photo 5"
+          "alt": "Bathroom with a wood vanity and lighted mirror"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "2 Avenrowe Ct, Fairless Hills — photo 6"
+          "alt": "Bedroom with a ceiling fan and carpet"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "2 Avenrowe Ct, Fairless Hills — photo 7"
+          "alt": "Bathroom with a glass shower and white vanity"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "2 Avenrowe Ct, Fairless Hills — photo 8"
+          "alt": "Sunroom with tall windows and a tiled floor"
         }
       ]
     }

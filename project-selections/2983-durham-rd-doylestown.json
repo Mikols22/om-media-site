@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2983 Durham Rd in Doylestown — listing photography for Stacy Hilman, March 2025.",
+  "description": "Real estate photography of 2983 Durham Rd, a blue Cape Cod home with a remodelled kitchen and a wooded lot in Doylestown, PA, listed by Stacy Hilman and photographed by OM Media.",
   "intro": [
-    "Photographed for Stacy Hilman's listing in March 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2983 Durham Rd in Doylestown in March 2025.",
+    "The photos show the blue Cape Cod and garage, a kitchen with a stainless hood and wood cabinets, a tiled shower, a light blue bedroom and aerial views of the wooded lot."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2983 Durham Rd, Doylestown — photo 1"
+          "alt": "Blue Cape Cod home with a detached garage"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "2983 Durham Rd, Doylestown — photo 2"
+          "alt": "Kitchen with a stainless hood, wood cabinets and a window over the sink"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "2983 Durham Rd, Doylestown — photo 3"
+          "alt": "Grey tiled walk-in shower"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "2983 Durham Rd, Doylestown — photo 4"
+          "alt": "Lower level with storage and a workout area"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "2983 Durham Rd, Doylestown — photo 5"
+          "alt": "Light blue bedroom with a gaming chair and sofa"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "2983 Durham Rd, Doylestown — photo 6"
+          "alt": "Shower with a white curtain"
         },
         {
           "n": 38,
           "name": "photo-07",
-          "alt": "2983 Durham Rd, Doylestown — photo 7"
+          "alt": "Aerial view of the home and surrounding trees"
         },
         {
           "n": 44,
           "name": "photo-08",
-          "alt": "2983 Durham Rd, Doylestown — photo 8"
+          "alt": "Wooded lot with the home in the distance"
         }
       ]
     }

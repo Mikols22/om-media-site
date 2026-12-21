@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1204-s-12th-st-philadelphia",
   title: "1204 S 12th St, Philadelphia",
   description:
-    "1204 S 12th St in Philadelphia — listing photography for Martin Millner, May 2025.",
+    "Real estate photography of 1204 S 12th St, a modern townhome with a garage, hardwood floors and a rooftop deck in Philadelphia, PA, listed by Martin Millner and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Martin Millner's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1204 S 12th St in Philadelphia in May 2025.",
+    "The photos show a red front door beside a covered garage, hardwood floors with dark stair treads, an open kitchen and dining area and a rooftop deck with skyline views.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1204 S 12th St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1204 S 12th St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1204 S 12th St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1204 S 12th St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1204 S 12th St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1204 S 12th St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1204 S 12th St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1204 S 12th St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Covered garage and red front door with potted plants"),
+    image("main", "02-photo-02.jpg", "Entry hall with hardwood floors and white doors"),
+    image("main", "03-photo-03.jpg", "Open kitchen with wood cabinets and a dining table"),
+    image("main", "04-photo-04.jpg", "Bedroom with light blue walls and a navy bedspread"),
+    image("main", "05-photo-05.jpg", "Bathroom glimpsed beyond a hallway and stairs"),
+    image("main", "06-photo-06.jpg", "Staircase with dark wood treads and white walls"),
+    image("main", "07-photo-07.jpg", "Rooftop deck with city views under a blue sky"),
+    image("main", "08-photo-08.jpg", "Modern townhome exterior with grey siding on a city street"),
   ],
 };

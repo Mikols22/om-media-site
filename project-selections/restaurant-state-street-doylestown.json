@@ -11,9 +11,10 @@
     "Food photography",
     "Restaurant photography"
   ],
-  "description": "A restaurant on West State Street in Doylestown with an enclosed patio — the rooms, the bar and the outdoor dining.",
+  "description": "Interior and exterior photography of a restaurant on West State Street in Doylestown, PA, with a glass-roofed heated patio, a long bar and warm dining rooms, photographed by OM Media.",
   "intro": [
-    "The patio is the draw here, so it leads: a glazed, heated terrace with a bar, followed by the dining rooms inside."
+    "OM Media photographed this State Street restaurant in Doylestown in February 2025.",
+    "The photos show the shingled street front, an ivy-covered patio entrance, a glass-roofed terrace with a bar, leather bar stools under globe lights and bright dining rooms."
   ],
   "shoots": [
     {
@@ -28,42 +29,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Restaurant on State Street — Doylestown — photo 1"
+          "alt": "Restaurant street front with shingle siding and planters"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A Restaurant on State Street — Doylestown — photo 2"
+          "alt": "Gated patio entrance framed by ivy"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "A Restaurant on State Street — Doylestown — photo 3"
+          "alt": "Glass-roofed patio with dining tables and ivy walls"
         },
         {
           "n": 8,
           "name": "photo-04",
-          "alt": "A Restaurant on State Street — Doylestown — photo 4"
+          "alt": "Bar with leather stools beneath globe pendant lights"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "A Restaurant on State Street — Doylestown — photo 5"
+          "alt": "Long bar with orange leather stools and dining area"
         },
         {
           "n": 13,
           "name": "photo-06",
-          "alt": "A Restaurant on State Street — Doylestown — photo 6"
+          "alt": "Glass-roofed dining terrace with set tables"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "A Restaurant on State Street — Doylestown — photo 7"
+          "alt": "Dining room with a staircase and wood furniture"
         },
         {
           "n": 18,
           "name": "photo-08",
-          "alt": "A Restaurant on State Street — Doylestown — photo 8"
+          "alt": "Bar with backlit bottle shelves and leather stools"
         }
       ]
     }

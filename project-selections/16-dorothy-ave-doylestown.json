@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "16 Dorothy Ave in Doylestown — listing photography for Marissa Holmes, April 2025.",
+  "description": "Real estate photography of 16 Dorothy Ave, a ranch home with a wood stove, a finished lower level and a wide lawn in Doylestown, PA, listed by Marissa Holmes and photographed by OM Media.",
   "intro": [
-    "Photographed for Marissa Holmes's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 16 Dorothy Ave in Doylestown in April 2025.",
+    "The photos show the ranch on a broad green lawn, a living room with a wood stove and hardwood floors, a lilac bath, a kitchen with cherry cabinets, a finished lower level and a laundry room."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "16 Dorothy Ave, Doylestown — photo 1"
+          "alt": "Ranch home on a broad green lawn"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "16 Dorothy Ave, Doylestown — photo 2"
+          "alt": "Entry door with a window onto the lawn"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "16 Dorothy Ave, Doylestown — photo 3"
+          "alt": "Living room with a wood stove, ceiling fan and hardwood floors"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "16 Dorothy Ave, Doylestown — photo 4"
+          "alt": "Bathroom with a lilac wall, tiled shower and soaking tub"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "16 Dorothy Ave, Doylestown — photo 5"
+          "alt": "Kitchen with cherry cabinets and white appliances"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "16 Dorothy Ave, Doylestown — photo 6"
+          "alt": "Finished lower level with carpet and a staircase"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "16 Dorothy Ave, Doylestown — photo 7"
+          "alt": "Laundry room with washer and dryer"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "16 Dorothy Ave, Doylestown — photo 8"
+          "alt": "Rear of the ranch home across the lawn"
         }
       ]
     }

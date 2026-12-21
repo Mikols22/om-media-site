@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-coatesville-may-2025",
-  title: "A Home in Coatesville — May 2025",
+  title: "A Renovated Home with a Modern Kitchen — Coatesville",
   description:
-    "A home in Coatesville, photographed in May 2025.",
+    "Real estate photography of a renovated home with a stone fireplace, a grey-and-white kitchen and a spacious lower level in Coatesville, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Coatesville: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Coatesville home in May 2025.",
+    "The photos show a hilltop setting, a dark front door, a living room with a stone fireplace, a two-tone kitchen with an island and a large finished lower level.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Coatesville — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Coatesville — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Coatesville — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Coatesville — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Coatesville — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Coatesville — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Coatesville — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Coatesville — photo 8"),
+    image("main", "01-photo-01.jpg", "Home on a green hillside above a quiet road"),
+    image("main", "02-photo-02.jpg", "Entry with a dark wood front door and stone fireplace beside it"),
+    image("main", "03-photo-03.jpg", "Bright room with a ceiling fan and dark wood floors"),
+    image("main", "04-photo-04.jpg", "Living room with a stone fireplace and windows"),
+    image("main", "05-photo-05.jpg", "Bathroom with a glass-door shower and white tub"),
+    image("main", "06-photo-06.jpg", "Kitchen with white upper and grey lower cabinets and stainless appliances"),
+    image("main", "07-photo-07.jpg", "Kitchen island with a white quartz top and pendant lights"),
+    image("main", "08-photo-08.jpg", "Spacious lower level with a black ceiling and grey floor"),
   ],
 };

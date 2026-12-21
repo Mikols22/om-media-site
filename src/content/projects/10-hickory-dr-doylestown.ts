@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "10-hickory-dr-doylestown",
   title: "10 Hickory Dr, Doylestown",
   description:
-    "10 Hickory Dr in Doylestown — listing photography for Ali Jankowski, May 2025.",
+    "Real estate photography of 10 Hickory Dr, a colonial with a screened sunroom and a large wooded yard in Doylestown, PA, listed by Ali Jankowski and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Ali Jankowski's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 10 Hickory Dr in Doylestown in May 2025.",
+    "The photos show the colonial at the end of a curving driveway, a sunny living room, a wood kitchen, a bright sunroom with teal wicker furniture and a broad backyard with a deck.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "10 Hickory Dr, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "10 Hickory Dr, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "10 Hickory Dr, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "10 Hickory Dr, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "10 Hickory Dr, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "10 Hickory Dr, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "10 Hickory Dr, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "10 Hickory Dr, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home at the end of a curving driveway with mature trees"),
+    image("main", "02-photo-02.jpg", "Living room with red sofas, large window and wood floors"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets and a grey countertop"),
+    image("main", "04-photo-04.jpg", "Sunroom with teal wicker furniture and windows on three sides"),
+    image("main", "05-photo-05.jpg", "Backyard lawn with deck stairs and tall trees"),
+    image("main", "06-photo-06.jpg", "Tiled walk-in shower"),
+    image("main", "07-photo-07.jpg", "Rear lawn with the colonial behind the trees"),
+    image("main", "08-photo-08.jpg", "Sunroom with teal wicker seating and garden views"),
   ],
 };

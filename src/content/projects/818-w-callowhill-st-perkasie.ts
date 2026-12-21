@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "818-w-callowhill-st-perkasie",
   title: "818 W Callowhill St, Perkasie",
   description:
-    "818 W Callowhill St in Perkasie — listing photography for Jason Katz, April 2025.",
+    "Real estate photography of 818 W Callowhill St, a colonial with a stone fireplace, a stone patio and a wooded yard in Perkasie, PA, listed by Jason Katz and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jason Katz's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 818 W Callowhill St in Perkasie in April 2025.",
+    "The photos show the colonial on a green lawn, a living room with a floor-to-ceiling stone fireplace, a dining room with a wrought-iron chandelier, a stone patio and a covered side porch.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "818 W Callowhill St, Perkasie — photo 1"),
-    image("main", "02-photo-02.jpg", "818 W Callowhill St, Perkasie — photo 2"),
-    image("main", "03-photo-03.jpg", "818 W Callowhill St, Perkasie — photo 3"),
-    image("main", "04-photo-04.jpg", "818 W Callowhill St, Perkasie — photo 4"),
-    image("main", "05-photo-05.jpg", "818 W Callowhill St, Perkasie — photo 5"),
-    image("main", "06-photo-06.jpg", "818 W Callowhill St, Perkasie — photo 6"),
-    image("main", "07-photo-07.jpg", "818 W Callowhill St, Perkasie — photo 7"),
-    image("main", "08-photo-08.jpg", "818 W Callowhill St, Perkasie — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home on a green lawn with mature trees"),
+    image("main", "02-photo-02.jpg", "Living room with a floor-to-ceiling stone fireplace"),
+    image("main", "03-photo-03.jpg", "Dining room with a wood table and iron chandelier"),
+    image("main", "04-photo-04.jpg", "Stone patio with outdoor seating and trees beyond"),
+    image("main", "05-photo-05.jpg", "Room with grey carpet, a ceiling fan and two windows"),
+    image("main", "06-photo-06.jpg", "Covered porch with red shutters and a hanging fern"),
+    image("main", "07-photo-07.jpg", "Shed in the wooded backyard"),
+    image("main", "08-photo-08.jpg", "Bathroom with a soaking tub and red window shade"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "4285-applebutter-rd-perkasie",
   title: "4285 Applebutter Rd, Perkasie",
   description:
-    "4285 Applebutter Rd in Perkasie — listing photography for Jay Spaziano, May 2025.",
+    "Real estate photography of 4285 Applebutter Rd, a brick colonial with an in-ground pool, a historic bank barn and fenced pastures in Perkasie, PA, listed by Jay Spaziano and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jay Spaziano's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 4285 Applebutter Rd in Perkasie in May 2025.",
+    "The photos show the brick colonial and fenced paddocks, a white kitchen with a blue-stooled island, a primary bedroom, an in-ground pool and a stone-and-red bank barn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "4285 Applebutter Rd, Perkasie — photo 1"),
-    image("main", "02-photo-02.jpg", "4285 Applebutter Rd, Perkasie — photo 2"),
-    image("main", "03-photo-03.jpg", "4285 Applebutter Rd, Perkasie — photo 3"),
-    image("main", "04-photo-04.jpg", "4285 Applebutter Rd, Perkasie — photo 4"),
-    image("main", "05-photo-05.jpg", "4285 Applebutter Rd, Perkasie — photo 5"),
-    image("main", "06-photo-06.jpg", "4285 Applebutter Rd, Perkasie — photo 6"),
-    image("main", "07-photo-07.jpg", "4285 Applebutter Rd, Perkasie — photo 7"),
-    image("main", "08-photo-08.jpg", "4285 Applebutter Rd, Perkasie — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick colonial with a stone wing and green lawn"),
+    image("main", "02-photo-02.jpg", "Fenced paddock with lawn and a red barn in the distance"),
+    image("main", "03-photo-03.jpg", "White kitchen with a long island, blue bar stools and pendant lights"),
+    image("main", "04-photo-04.jpg", "Bedroom with a wood bed and wood floors"),
+    image("main", "05-photo-05.jpg", "In-ground pool with the home behind"),
+    image("main", "06-photo-06.jpg", "Oval in-ground pool with patio and pool house"),
+    image("main", "07-photo-07.jpg", "Stone-and-red-sided bank barn"),
+    image("main", "08-photo-08.jpg", "Driveway curving past a white house and young trees"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "offices-at-north-point-chalfont",
   title: "Offices at North Point, Chalfont",
   description:
-    "Offices at North Point in Chalfont — listing photography for Clinton Polchan, May 2025.",
+    "Commercial real estate photography of the Offices at North Point, a professional office building with bright suites in Chalfont, PA, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed the Offices at North Point in Chalfont in May 2025.",
+    "The photos show the roadside sign and building, a reception area, bright private offices with carpet and windows, accessible restrooms and an elevator lobby.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Offices at North Point, Chalfont — photo 1"),
-    image("main", "02-photo-02.jpg", "Offices at North Point, Chalfont — photo 2"),
-    image("main", "03-photo-03.jpg", "Offices at North Point, Chalfont — photo 3"),
-    image("main", "04-photo-04.jpg", "Offices at North Point, Chalfont — photo 4"),
-    image("main", "05-photo-05.jpg", "Offices at North Point, Chalfont — photo 5"),
-    image("main", "06-photo-06.jpg", "Offices at North Point, Chalfont — photo 6"),
-    image("main", "07-photo-07.jpg", "Offices at North Point, Chalfont — photo 7"),
-    image("main", "08-photo-08.jpg", "Offices at North Point, Chalfont — photo 8"),
+    image("main", "01-photo-01.jpg", "Roadside sign for the Offices at North Point with the building behind"),
+    image("main", "02-photo-02.jpg", "Reception area with a white counter and recessed lighting"),
+    image("main", "03-photo-03.jpg", "Office with a reception desk and windows"),
+    image("main", "04-photo-04.jpg", "Empty office with grey carpet and a window"),
+    image("main", "05-photo-05.jpg", "Bright private office with a window and white walls"),
+    image("main", "06-photo-06.jpg", "Accessible restroom with a white sink and grab bar"),
+    image("main", "07-photo-07.jpg", "Hallway with white doors and grey carpet"),
+    image("main", "08-photo-08.jpg", "Elevator lobby with tan walls and a white door"),
   ],
 };

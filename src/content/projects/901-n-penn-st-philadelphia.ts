@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "901-n-penn-st-philadelphia",
   title: "901 N Penn St, Philadelphia",
   description:
-    "901 N Penn St in Philadelphia — listing photography for Cary Simons, May 2025.",
+    "Real estate photography of 901 N Penn St, a waterfront residence with floor-to-ceiling windows, river and bridge views and building amenities in Philadelphia, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 901 N Penn St in Philadelphia in May 2025.",
+    "The photos show a riverside deck with lounge chairs, a living room wrapped in floor-to-ceiling glass, a private lawn, a fitness centre and wide views of the river and bridge.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "901 N Penn St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "901 N Penn St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "901 N Penn St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "901 N Penn St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "901 N Penn St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "901 N Penn St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "901 N Penn St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "901 N Penn St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Riverside deck with lounge chairs and a bridge in the distance"),
+    image("main", "02-photo-02.jpg", "Living room with floor-to-ceiling windows and glossy wood floors"),
+    image("main", "03-photo-03.jpg", "Glass-walled building with a private lawn and patio"),
+    image("main", "04-photo-04.jpg", "Bright room with wood floors and large windows"),
+    image("main", "05-photo-05.jpg", "Waterfront deck with Adirondack chairs and tables facing the river and bridge"),
+    image("main", "06-photo-06.jpg", "Fitness centre with weight machines and cardio equipment"),
+    image("main", "07-photo-07.jpg", "Lawn beside the glass façade of the building"),
+    image("main", "08-photo-08.jpg", "Empty room with wood floors and a wall of windows"),
   ],
 };

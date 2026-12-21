@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "14-providence-ave-doylestown",
   title: "14 Providence Ave, Doylestown",
   description:
-    "14 Providence Ave in Doylestown — listing photography for Caitlin Deppeler, June 2025.",
+    "Real estate photography of 14 Providence Ave, a brick townhome with a warm wood-trimmed interior in Doylestown, PA, listed by Caitlin Deppeler and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Caitlin Deppeler's listing in June 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 14 Providence Ave in Doylestown in June 2025.",
+    "The photos show a brick-and-siding façade, a dining room with wood trim and a pendant lamp, a galley kitchen, two baths and a bedroom with a quilted bed.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "14 Providence Ave, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "14 Providence Ave, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "14 Providence Ave, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "14 Providence Ave, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "14 Providence Ave, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "14 Providence Ave, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "14 Providence Ave, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "14 Providence Ave, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick townhome row with blue shutters and rounded shrubs"),
+    image("main", "02-photo-02.jpg", "Dining room with a wood table, pendant lamp and stairs beyond"),
+    image("main", "03-photo-03.jpg", "Galley kitchen with cream cabinets and a brick-look backsplash"),
+    image("main", "04-photo-04.jpg", "Bathroom with a wood vanity, glass shower door and mirror"),
+    image("main", "05-photo-05.jpg", "Bathroom with a patterned shower curtain and wood cabinets"),
+    image("main", "06-photo-06.jpg", "Bedroom with a navy quilted bed and wood dresser"),
+    image("main", "07-photo-07.jpg", "Backyard with a mature tree and patio behind the home"),
+    image("main", "08-photo-08.jpg", "Side entrance with a white door and brick wall"),
   ],
 };

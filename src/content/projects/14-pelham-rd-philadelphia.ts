@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "14-pelham-rd-philadelphia",
   title: "14 Pelham Rd, Philadelphia",
   description:
-    "14 Pelham Rd in Philadelphia — listing photography for Kim Whetzel, April 2025.",
+    "Real estate photography of 14 Pelham Rd, a renovated white colonial with a navy-island kitchen and spa-style baths in Philadelphia, PA, listed by Kim Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Kim Whetzel's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 14 Pelham Rd in Philadelphia in April 2025.",
+    "The photos show the crisp white façade with a navy door, light oak floors, a living room with a fireplace, a kitchen with a navy island and brass pendants, and bright baths with a freestanding tub and floating oak vanity.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "14 Pelham Rd, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "14 Pelham Rd, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "14 Pelham Rd, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "14 Pelham Rd, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "14 Pelham Rd, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "14 Pelham Rd, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "14 Pelham Rd, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "14 Pelham Rd, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "White colonial with a navy front door and landscaped beds"),
+    image("main", "02-photo-02.jpg", "Living room with a fireplace and light oak floors"),
+    image("main", "03-photo-03.jpg", "Kitchen with a navy island, brass pendants and stainless hood"),
+    image("main", "04-photo-04.jpg", "Bright room with windows on two walls and oak floors"),
+    image("main", "05-photo-05.jpg", "Bathroom with a white tiled tub"),
+    image("main", "06-photo-06.jpg", "Rear of the house with pink azaleas in bloom"),
+    image("main", "07-photo-07.jpg", "Bathroom with a freestanding tub and glass shower"),
+    image("main", "08-photo-08.jpg", "Floating light oak double vanity with open shelving"),
   ],
 };

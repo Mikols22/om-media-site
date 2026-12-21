@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "home-bar-lansdale-iavd",
   title: "A Home Bar — Lansdale",
   description:
-    "A dark, lit home bar in Lansdale with automation and AV by Innovative Audio & Video Design.",
+    "Interior photography of a dramatic home bar with backlit shelving, a wood-slat ceiling and a wine wall in Lansdale, PA, with audio, video and lighting by Innovative Audio & Video Design, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,14 +42,15 @@ export const project: Project = {
   ],
 
   intro: [
-    "Backlit shelving, a wine wall and integrated sound, photographed in low light.",
+    "OM Media photographed this home bar for Innovative Audio & Video Design in Lansdale in March 2025.",
+    "The photos show black walls and cabinetry, glowing glass shelves of bottles, leather bar stools, a chevron wood ceiling and a built-in wine rack.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Home Bar — Lansdale — photo 1"),
-    image("main", "02-photo-02.jpg", "A Home Bar — Lansdale — photo 2"),
-    image("main", "03-photo-03.jpg", "A Home Bar — Lansdale — photo 3"),
-    image("main", "04-photo-04.jpg", "A Home Bar — Lansdale — photo 4"),
-    image("main", "05-photo-05.jpg", "A Home Bar — Lansdale — photo 5"),
+    image("main", "01-photo-01.jpg", "Home bar with backlit shelving, leather stools and a chevron wood ceiling"),
+    image("main", "02-photo-02.jpg", "Home bar with glowing glass shelves and a wine rack beneath"),
+    image("main", "03-photo-03.jpg", "Close-up of backlit shelves and dark cabinetry"),
+    image("main", "04-photo-04.jpg", "Detail of a bronze pull on dark textured cabinetry"),
+    image("main", "05-photo-05.jpg", "Built-in wine rack and glass display shelving"),
   ],
 };

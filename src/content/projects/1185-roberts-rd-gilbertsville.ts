@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1185-roberts-rd-gilbertsville",
   title: "1185 Roberts Rd, Gilbertsville",
   description:
-    "1185 Roberts Rd in Gilbertsville — listing photography for Wendie Steffens, March 2025.",
+    "Real estate photography of 1185 Roberts Rd, a colonial with a white kitchen, a fireplace family room and an in-ground pool in Gilbertsville, PA, listed by Wendie Steffens and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Wendie Steffens's listing in March 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1185 Roberts Rd in Gilbertsville in March 2025.",
+    "The photos show the colonial on a broad lawn, a dining room off the staircase, a family room with a fireplace, a white kitchen with an island, a calm primary bedroom and a deck beside the pool.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1185 Roberts Rd, Gilbertsville — photo 1"),
-    image("main", "02-photo-02.jpg", "1185 Roberts Rd, Gilbertsville — photo 2"),
-    image("main", "03-photo-03.jpg", "1185 Roberts Rd, Gilbertsville — photo 3"),
-    image("main", "04-photo-04.jpg", "1185 Roberts Rd, Gilbertsville — photo 4"),
-    image("main", "05-photo-05.jpg", "1185 Roberts Rd, Gilbertsville — photo 5"),
-    image("main", "06-photo-06.jpg", "1185 Roberts Rd, Gilbertsville — photo 6"),
-    image("main", "07-photo-07.jpg", "1185 Roberts Rd, Gilbertsville — photo 7"),
-    image("main", "08-photo-08.jpg", "1185 Roberts Rd, Gilbertsville — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home on a broad lawn under blue sky"),
+    image("main", "02-photo-02.jpg", "Dining room beside the staircase with a chandelier"),
+    image("main", "03-photo-03.jpg", "Family room with a fireplace, recliners and mounted television"),
+    image("main", "04-photo-04.jpg", "White kitchen with an island, stools and stainless appliances"),
+    image("main", "05-photo-05.jpg", "Bathroom with a wood vanity and window"),
+    image("main", "06-photo-06.jpg", "Bedroom with a ceiling fan and grey bedding"),
+    image("main", "07-photo-07.jpg", "Powder room with a white vanity"),
+    image("main", "08-photo-08.jpg", "Deck with a dining table overlooking the covered pool"),
   ],
 };

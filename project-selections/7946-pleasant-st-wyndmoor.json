@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "7946 Pleasant St in Wyndmoor — listing photography for Melissa Klick, April 2025.",
+  "description": "Real estate photography of 7946 Pleasant St, a stone colonial with a red front door, a screened porch and a garden patio in Wyndmoor, PA, listed by Melissa Klick and photographed by OM Media.",
   "intro": [
-    "Photographed for Melissa Klick's listing in April 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 7946 Pleasant St in Wyndmoor in April 2025.",
+    "The photos show the stone colonial, an arched entry with a red door, a screened porch with rocking chairs, an eat-in kitchen, a bedroom with a four-poster bed, a garden patio and aerial views across the neighbourhood."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "7946 Pleasant St, Wyndmoor — photo 1"
+          "alt": "Stone colonial set among spring trees and gardens"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "7946 Pleasant St, Wyndmoor — photo 2"
+          "alt": "Arched entry with a red front door and white trim"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "7946 Pleasant St, Wyndmoor — photo 3"
+          "alt": "Screened porch with rocking chairs and a stone wall"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "7946 Pleasant St, Wyndmoor — photo 4"
+          "alt": "Eat-in kitchen with wood cabinets and a round table"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "7946 Pleasant St, Wyndmoor — photo 5"
+          "alt": "Bedroom with a four-poster bed and green rug"
         },
         {
           "n": 33,
           "name": "photo-06",
-          "alt": "7946 Pleasant St, Wyndmoor — photo 6"
+          "alt": "Driveway lined with flowering shrubs"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "7946 Pleasant St, Wyndmoor — photo 7"
+          "alt": "Garden patio with outdoor seating among plantings"
         },
         {
           "n": 46,
           "name": "photo-08",
-          "alt": "7946 Pleasant St, Wyndmoor — photo 8"
+          "alt": "Aerial view over the leafy neighbourhood"
         }
       ]
     }

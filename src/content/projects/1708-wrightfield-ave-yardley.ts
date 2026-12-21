@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1708-wrightfield-ave-yardley",
   title: "1708 Wrightfield Ave, Yardley",
   description:
-    "1708 Wrightfield Ave in Yardley — listing photography for Caitlin Deppeler, May 2025.",
+    "Real estate photography of 1708 Wrightfield Ave, a white colonial with a sunroom, fireplace and a red Japanese maple in Yardley, PA, listed by Caitlin Deppeler and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Caitlin Deppeler's listing in May 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1708 Wrightfield Ave in Yardley in May 2025.",
+    "The photos show a white colonial behind a striking red maple, a living room with a dark fireplace surround, a sunroom with exposed brick, cozy bedrooms and a broad green backyard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1708 Wrightfield Ave, Yardley — photo 1"),
-    image("main", "02-photo-02.jpg", "1708 Wrightfield Ave, Yardley — photo 2"),
-    image("main", "03-photo-03.jpg", "1708 Wrightfield Ave, Yardley — photo 3"),
-    image("main", "04-photo-04.jpg", "1708 Wrightfield Ave, Yardley — photo 4"),
-    image("main", "05-photo-05.jpg", "1708 Wrightfield Ave, Yardley — photo 5"),
-    image("main", "06-photo-06.jpg", "1708 Wrightfield Ave, Yardley — photo 6"),
-    image("main", "07-photo-07.jpg", "1708 Wrightfield Ave, Yardley — photo 7"),
-    image("main", "08-photo-08.jpg", "1708 Wrightfield Ave, Yardley — photo 8"),
+    image("main", "01-photo-01.jpg", "White colonial with a red Japanese maple and green lawn"),
+    image("main", "02-photo-02.jpg", "Living room with a black fireplace surround and wood floors"),
+    image("main", "03-photo-03.jpg", "Sunroom with an exposed brick wall and windows to the garden"),
+    image("main", "04-photo-04.jpg", "Family room with a guitar, pendant light and colourful blanket"),
+    image("main", "05-photo-05.jpg", "Bedroom with a ceiling fan and patterned rug"),
+    image("main", "06-photo-06.jpg", "Bedroom with a window seat and wood furniture"),
+    image("main", "07-photo-07.jpg", "Rear of the home across a wide green lawn"),
+    image("main", "08-photo-08.jpg", "Side view of the home with the sunroom and red maple"),
   ],
 };

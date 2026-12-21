@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1149-brian-s-way-wayne",
   title: "1149 Brian's Way, Wayne",
   description:
-    "1149 Brian's Way in Wayne — listing photography for Cary Simons, June 2025.",
+    "Real estate photography of 1149 Brian's Way, a home with a bright kitchen, vaulted primary suite and wooded deck views in Wayne, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in June 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1149 Brian's Way in Wayne in June 2025.",
+    "The photos show a paver driveway, a sunlit dining room, a deck with a patterned rug, a wood kitchen with double ovens, a spa-style bath and a vaulted bedroom with skylights.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1149 Brian's Way, Wayne — photo 1"),
-    image("main", "02-photo-02.jpg", "1149 Brian's Way, Wayne — photo 2"),
-    image("main", "03-photo-03.jpg", "1149 Brian's Way, Wayne — photo 3"),
-    image("main", "04-photo-04.jpg", "1149 Brian's Way, Wayne — photo 4"),
-    image("main", "05-photo-05.jpg", "1149 Brian's Way, Wayne — photo 5"),
-    image("main", "06-photo-06.jpg", "1149 Brian's Way, Wayne — photo 6"),
-    image("main", "07-photo-07.jpg", "1149 Brian's Way, Wayne — photo 7"),
-    image("main", "08-photo-08.jpg", "1149 Brian's Way, Wayne — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-story home with a paver driveway and attached garage"),
+    image("main", "02-photo-02.jpg", "Dining room with a wood table, chandelier and windows on two sides"),
+    image("main", "03-photo-03.jpg", "Deck with patterned outdoor rug and seating overlooking the trees"),
+    image("main", "04-photo-04.jpg", "Kitchen with light wood cabinets, double wall ovens and an island"),
+    image("main", "05-photo-05.jpg", "Bathroom with a soaking tub beneath an arched window and a glass shower"),
+    image("main", "06-photo-06.jpg", "Vaulted bedroom with skylights, a tufted headboard and armchair"),
+    image("main", "07-photo-07.jpg", "Lower-level walkout patio beneath the deck with sliding glass doors"),
+    image("main", "08-photo-08.jpg", "Bright living room with an arched window and white sofa"),
   ],
 };
