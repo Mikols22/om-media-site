@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import GolfHeroVideo from "@/components/GolfHeroVideo";
+import ServiceVideoHero from "@/components/ServiceVideoHero";
 import ServiceCTA from "@/components/ServiceCTA";
 import ServiceGallery from "@/components/ServiceGallery";
 import { getProject } from "@/content/projects";
@@ -285,13 +285,14 @@ export default function GolfCoursePhotographyPage() {
         }}
       />
 
-      <GolfHeroVideo
+      <ServiceVideoHero
         videoSrc={HERO_VIDEO}
         posterSrc={HERO_POSTER}
         posterAlt="Drone view over morning mist at Lookaway Golf Club, New Hope, PA"
         eyebrow="Golf Course & Country Club Photography & Video"
         title="Every Hole, at Its Best"
         intro="Course aerials, clubhouse photography and membership films for private clubs and resorts — from Bucks County to the New Jersey and Delaware shore."
+        secondaryCta={{ href: "#packages", label: "See the Packages" }}
       />
 
       <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">

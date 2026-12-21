@@ -6,21 +6,23 @@ import { useState } from "react";
 import { usePrefersReducedMotion } from "@/lib/usePrefersReducedMotion";
 
 /**
- * Full-bleed hero for /services/golf-course-photography: a muted, looping
- * course film behind the headline, like the old Squarespace golf page.
+ * Full-bleed service-page hero: a muted, looping film behind the headline
+ * (golf and hospitality so far).
  *
  * The still is always rendered first (and is the LCP image); the film fades
  * in over it once it is actually playing, so a slow connection or a blocked
  * autoplay never shows a black box. Visitors who ask for reduced motion get
  * the still only. With no `videoSrc` the hero is simply the still.
  */
-export default function GolfHeroVideo({
+export default function ServiceVideoHero({
   videoSrc,
   posterSrc,
   posterAlt,
   eyebrow,
   title,
   intro,
+  primaryCta = { href: "/call", label: "Book a Discovery Call" },
+  secondaryCta,
 }: {
   videoSrc?: string | null;
   posterSrc: string;
@@ -28,6 +30,9 @@ export default function GolfHeroVideo({
   eyebrow: string;
   title: string;
   intro: string;
+  primaryCta?: { href: string; label: string };
+  /** In-page anchor (e.g. "#packages") or route. */
+  secondaryCta?: { href: string; label: string };
 }) {
   const reduceMotion = usePrefersReducedMotion();
   const [isPlaying, setIsPlaying] = useState(false);
@@ -76,17 +81,19 @@ export default function GolfHeroVideo({
           <p className="mt-6 max-w-2xl text-lg text-white/80">{intro}</p>
           <div className="mt-10 flex flex-wrap gap-4">
             <Link
-              href="/call"
+              href={primaryCta.href}
               className="inline-block bg-white px-9 py-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-black transition-colors duration-300 hover:bg-neutral-200"
             >
-              Book a Discovery Call
+              {primaryCta.label}
             </Link>
-            <a
-              href="#packages"
-              className="inline-block border border-white/40 px-9 py-4 text-[11px] font-medium uppercase tracking-[0.16em] text-white transition-colors duration-300 hover:border-white"
-            >
-              See the Packages
-            </a>
+            {secondaryCta && (
+              <a
+                href={secondaryCta.href}
+                className="inline-block border border-white/40 px-9 py-4 text-[11px] font-medium uppercase tracking-[0.16em] text-white transition-colors duration-300 hover:border-white"
+              >
+                {secondaryCta.label}
+              </a>
+            )}
           </div>
         </div>
       </div>
