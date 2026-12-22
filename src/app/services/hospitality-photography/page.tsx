@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import BlogVideo from "@/components/BlogVideo";
 import ServiceCTA from "@/components/ServiceCTA";
-import HospitalityMosaic from "@/components/HospitalityMosaic";
+import ImageMosaic from "@/components/ImageMosaic";
 import ServiceVideoHero from "@/components/ServiceVideoHero";
 import { getProject } from "@/content/projects";
 import type { Project } from "@/content/projects/types";
@@ -269,7 +269,7 @@ export default function HospitalityPhotographyPage() {
           </h2>
         </div>
         <div className="mx-auto max-w-[1600px]">
-          <HospitalityMosaic tiles={hospitalityMosaic} />
+          <ImageMosaic tiles={hospitalityMosaic} />
         </div>
       </section>
 

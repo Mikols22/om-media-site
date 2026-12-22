@@ -1,4 +1,5 @@
-import { getAssetUrl } from "@/lib/assets";
+import type { MosaicTile } from "@/content/mosaic";
+import { projectImage as project } from "@/content/mosaic";
 
 // The mosaic on /services/hospitality-photography: a mix of hotels, food and
 // clubs, ordered so no two neighbouring tiles come from the same property
@@ -9,22 +10,8 @@ import { getAssetUrl } from "@/lib/assets";
 // public/images/hospitality/tempo-louisville/ are from the Tempo by Hilton
 // Louisville shoot (not in that project's gallery yet), so they link there.
 //
-// Keep the count a multiple of six — HospitalityMosaic lays tiles out in
+// Keep the count a multiple of six — ImageMosaic lays tiles out in
 // blocks of six (one large, five small).
-
-export type MosaicTile = {
-  src: string;
-  alt: string;
-  title: string;
-  place?: string;
-  href?: string;
-};
-
-const project = (slug: string, file: string) =>
-  getAssetUrl(
-    `Galleries/projects/${slug}/main/${file}`,
-    `/images/projects/${slug}/main/${file}`,
-  );
 
 const home2 = (file: string) => `/images/projects/home2-suites-poughkeepsie/${file}`;
 const tempoFood = (file: string) => `/images/hospitality/tempo-louisville/${file}`;

@@ -360,8 +360,8 @@ export const portfolioCategoryContent: Record<string, PortfolioCategoryContent> 
             "Headquartered in Doylestown, Pennsylvania, with communities photographed across Pennsylvania and New Jersey — Bucks, Montgomery, Chester and Berks counties and the Lehigh Valley, and Hunterdon, Somerset, Warren, Burlington, Camden and Gloucester counties — with travel for developers nationally.",
           ],
           link: {
-            href: "/services/real-estate-photography",
-            label: "Real estate and new construction photography",
+            href: "/services/builders-and-developers",
+            label: "Photography and film for builders and developers",
           },
         },
       ],

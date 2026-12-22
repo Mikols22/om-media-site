@@ -3,13 +3,14 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
-import type { MosaicTile } from "@/content/hospitalityGallery";
+import type { MosaicTile } from "@/content/mosaic";
 
 /**
  * Editorial image mosaic: tiles in blocks of six — one large frame and five
  * smaller ones — with the large frame alternating left and right from block
  * to block. Tiles rise in as they scroll into view, zoom gently on hover and
  * reveal their property and place. Tiles with an `href` link to the project.
+ * Used on the hospitality and builders & developers service pages.
  *
  * Desktop: 12-column grid with `grid-flow-dense`, so the right-hand large
  * frame in odd blocks lets the two small tiles beside it fill in on the left.
@@ -27,7 +28,7 @@ const DESKTOP_SPANS = [
 
 const MOBILE_SPANS = ["col-span-2 row-span-2", "", "", "", "", "col-span-2"];
 
-export default function HospitalityMosaic({ tiles }: { tiles: MosaicTile[] }) {
+export default function ImageMosaic({ tiles }: { tiles: MosaicTile[] }) {
   const reduceMotion = useReducedMotion();
 
   return (

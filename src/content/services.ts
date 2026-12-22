@@ -29,6 +29,16 @@ export const serviceLines: ServiceLine[] = [
       "Hospitality photography, video and social media content for hotels, resorts, restaurants, inns and private clubs — Bucks County, New York and worldwide.",
   },
   {
+    // Dec 2026. The page Oscar sends to builder and developer leads: Ryan
+    // Homes / NV Homes, Larken and the custom builders. /multifamily stays the
+    // community portfolio; this is the offer, and they link to each other.
+    slug: "builders-and-developers",
+    name: "Builders & Developers",
+    tagline: "Community aerials, model homes, construction progress and lifestyle films that sell homes before they're finished.",
+    summary:
+      "Photography, drone and video for home builders and real estate developers — new communities, model homes, amenities, multifamily, construction progress and lifestyle films, for Ryan Homes, NV Homes, Larken Associates and custom builders across Pennsylvania and New Jersey.",
+  },
+  {
     // Dec 2026: the old Squarespace site had a golf page with packages and a
     // course film; this is its replacement. The offer page — /golf stays the
     // portfolio, and they link to each other. Packages show deliverables but
