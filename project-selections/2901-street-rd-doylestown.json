@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2901 Street Rd in Doylestown — listing photography for Louise Williamson, September 2024.",
+  "description": "Real estate photography of 2901 Street Rd, a home on landscaped grounds with a fireplace living room in Doylestown, PA, listed by Louise Williamson and photographed by OM Media.",
   "intro": [
-    "Photographed for Louise Williamson's listing in September 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2901 Street Rd in September 2024.",
+    "The photos show the home beneath mature trees, an entry with a white staircase, a kitchen with wood cabinets, a living room with a fireplace and patterned rug, cozy bedrooms and drone views over the green grounds."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2901 Street Rd, Doylestown — photo 1"
+          "alt": "Home and garage set beneath mature trees"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "2901 Street Rd, Doylestown — photo 2"
+          "alt": "Entry with a white staircase and closet"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "2901 Street Rd, Doylestown — photo 3"
+          "alt": "Kitchen with wood cabinets and white appliances"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "2901 Street Rd, Doylestown — photo 4"
+          "alt": "Living room with a fireplace and blue patterned rug"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "2901 Street Rd, Doylestown — photo 5"
+          "alt": "Bedroom with a leather recliner and patterned rug"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "2901 Street Rd, Doylestown — photo 6"
+          "alt": "Bedroom with a sleigh bed and white bedding"
         },
         {
           "n": 35,
           "name": "photo-07",
-          "alt": "2901 Street Rd, Doylestown — photo 7"
+          "alt": "Home with a picket fence and mature tree"
         },
         {
           "n": 41,
           "name": "photo-08",
-          "alt": "2901 Street Rd, Doylestown — photo 8"
+          "alt": "Overhead aerial view of the lush green grounds"
         }
       ]
     }

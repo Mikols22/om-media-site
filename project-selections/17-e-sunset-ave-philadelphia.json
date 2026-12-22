@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "17 E Sunset Ave in Philadelphia — listing photography for Team Whetzel, October 2024.",
+  "description": "Real estate photography of 17 E Sunset Ave, a brick home with a pool, patio and landscaped grounds in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in October 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 17 E Sunset Ave in October 2024.",
+    "The photos show a brick home with a hip roof and circular drive, a long reflecting pool, an outdoor dining terrace, a swimming pool beside an elevated deck and mature, manicured gardens."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "17 E Sunset Ave, Philadelphia — photo 1"
+          "alt": "Brick home with a hip roof and a manicured front lawn"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "17 E Sunset Ave, Philadelphia — photo 2"
+          "alt": "Rear of the home with a long reflecting pool and lawn"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "17 E Sunset Ave, Philadelphia — photo 3"
+          "alt": "Wide lawn and gardens behind the brick house"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "17 E Sunset Ave, Philadelphia — photo 4"
+          "alt": "Outdoor dining terrace beneath a covered porch"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "17 E Sunset Ave, Philadelphia — photo 5"
+          "alt": "Lawn and gardens with a raised deck beside the pool"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "17 E Sunset Ave, Philadelphia — photo 6"
+          "alt": "Swimming pool with an elevated deck and lounge area"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "17 E Sunset Ave, Philadelphia — photo 7"
+          "alt": "Brick garage and the driveway lined with trees"
         },
         {
           "n": 21,
           "name": "photo-08",
-          "alt": "17 E Sunset Ave, Philadelphia — photo 8"
+          "alt": "Front of the home with a circular drive and landscaping"
         }
       ]
     }

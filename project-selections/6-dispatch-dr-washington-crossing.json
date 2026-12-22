@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6 Dispatch Dr in Washington Crossing — listing photography for Martin Millner, February 2025.",
+  "description": "Real estate photography of 6 Dispatch Dr, a brick-front townhome in Washington Crossing, PA, listed by Martin Millner and photographed by OM Media.",
   "intro": [
-    "Photographed for Martin Millner's listing in February 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 6 Dispatch Dr in February 2025.",
+    "The photos show a brick-front townhome with an attached garage, a dining room with a chandelier, a kitchen with granite counters, bright neutral rooms and a dual-sink bathroom."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "6 Dispatch Dr, Washington Crossing — photo 1"
+          "alt": "Brick-front townhome with an attached garage on a sunny day"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "6 Dispatch Dr, Washington Crossing — photo 2"
+          "alt": "Dining room with a chandelier and neutral walls"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "6 Dispatch Dr, Washington Crossing — photo 3"
+          "alt": "Kitchen with granite countertops and white cabinets"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "6 Dispatch Dr, Washington Crossing — photo 4"
+          "alt": "Open hallway and stair railing with neutral walls"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "6 Dispatch Dr, Washington Crossing — photo 5"
+          "alt": "Empty room with neutral carpet and a bright window"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "6 Dispatch Dr, Washington Crossing — photo 6"
+          "alt": "Bathroom with a double vanity and large mirror"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "6 Dispatch Dr, Washington Crossing — photo 7"
+          "alt": "Unfinished utility space with insulated walls"
         },
         {
           "n": 29,
           "name": "photo-08",
-          "alt": "6 Dispatch Dr, Washington Crossing — photo 8"
+          "alt": "Row of brick-front townhomes with driveways"
         }
       ]
     }

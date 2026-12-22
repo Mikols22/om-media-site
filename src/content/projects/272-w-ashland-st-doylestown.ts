@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "272-w-ashland-st-doylestown",
   title: "272 W Ashland St, Doylestown",
   description:
-    "272 W Ashland St in Doylestown — listing photography for Clinton Polchan, August 2024.",
+    "Real estate photography of 272 W Ashland St, a brick townhome in Doylestown, PA, with a bright white kitchen and drone views over the borough, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in August 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 272 W Ashland St in August 2024.",
+    "The photos show a brick townhome façade, a sitting room with built-ins, a wood-paneled elevator, a white kitchen with stainless appliances, a light living room, a walk-in closet and an aerial view of Doylestown.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "272 W Ashland St, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "272 W Ashland St, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "272 W Ashland St, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "272 W Ashland St, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "272 W Ashland St, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "272 W Ashland St, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "272 W Ashland St, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "272 W Ashland St, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Row of brick townhomes with black shutters"),
+    image("main", "02-photo-02.jpg", "Sitting room with a wood hutch, armchairs and a patterned rug"),
+    image("main", "03-photo-03.jpg", "Elevator with warm wood paneling"),
+    image("main", "04-photo-04.jpg", "White kitchen with stainless appliances and a large island"),
+    image("main", "05-photo-05.jpg", "Living room with white sofas and wood floors"),
+    image("main", "06-photo-06.jpg", "Walk-in closet with shelves and hanging clothes"),
+    image("main", "07-photo-07.jpg", "Bathroom with light blue walls and a dark vanity"),
+    image("main", "08-photo-08.jpg", "Aerial view over the tree-lined streets of Doylestown"),
   ],
 };

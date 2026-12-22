@@ -14,9 +14,10 @@
     "Headshots",
     "Portrait photography"
   ],
-  "description": "Portraits for the founders of Show The Bows, shot together and individually.",
+  "description": "Headshot photography for the founders of Show The Bows in Doylestown, PA, photographed together and individually by OM Media.",
   "intro": [
-    "A small business run by two people needs them photographed both ways — side by side for the brand story and alone for everything else."
+    "OM Media photographed the Show The Bows founders in September 2024.",
+    "The set includes a bright joint portrait and individual headshots against a clean white wall with flowering branches."
   ],
   "shoots": [
     {
@@ -31,22 +32,22 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Headshots — Show The Bows — photo 1"
+          "alt": "Two founders posing together smiling against a white wall with flowers"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "Headshots — Show The Bows — photo 2"
+          "alt": "Smiling headshot in a black top beside purple flowers"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "Headshots — Show The Bows — photo 3"
+          "alt": "Headshot in a black top against a white wall with flowers"
         },
         {
           "n": 6,
           "name": "photo-04",
-          "alt": "Headshots — Show The Bows — photo 4"
+          "alt": "Smiling headshot in a white blouse beside purple flowers"
         }
       ]
     }

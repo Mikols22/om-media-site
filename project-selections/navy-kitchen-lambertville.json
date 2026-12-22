@@ -1,6 +1,6 @@
 {
   "slug": "navy-kitchen-lambertville",
-  "title": "A Navy Kitchen — Lambertville",
+  "title": "A Crisp Navy-and-White Kitchen — Lambertville",
   "type": "Commercial",
   "locality": "Lambertville, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A navy and white kitchen in Lambertville — open shelving, a big range and a breakfast bar.",
+  "description": "Interior photography of a navy and white kitchen in Lambertville, NJ, with open shelving, a large range and a breakfast bar, photographed by OM Media.",
   "intro": [
-    "A small kitchen with a strong colour, photographed for the designer."
+    "OM Media photographed this Lambertville kitchen in June 2024.",
+    "The photos show navy lower cabinets with white uppers, open shelving, a stainless range, wood floors and a breakfast bar with stools."
   ],
   "shoots": [
     {
@@ -27,32 +28,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Navy Kitchen — Lambertville — photo 1"
+          "alt": "Navy and white kitchen with a stainless range and wood floors"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A Navy Kitchen — Lambertville — photo 2"
+          "alt": "Kitchen with a navy island and bar stools"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A Navy Kitchen — Lambertville — photo 3"
+          "alt": "Breakfast bar with stools beside navy cabinetry"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "A Navy Kitchen — Lambertville — photo 4"
+          "alt": "Navy island with a white countertop and stools"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "A Navy Kitchen — Lambertville — photo 5"
+          "alt": "Kitchen corner with open shelving and navy cabinets"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "A Navy Kitchen — Lambertville — photo 6"
+          "alt": "Kitchen with navy lower cabinets and a stainless range"
         }
       ]
     }

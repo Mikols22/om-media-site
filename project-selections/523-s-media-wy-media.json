@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "523 S Media Wy in Media — listing photography for Martin Millner, December 2024.",
+  "description": "Real estate photography of 523 S Media Wy, a newer two-story home with a front porch in Media, PA, listed by Martin Millner and photographed by OM Media.",
   "intro": [
-    "Photographed for Martin Millner's listing in December 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 523 S Media Wy in December 2024.",
+    "The photos show a two-story home with a covered front porch, a white kitchen with wall ovens and a gas cooktop, a bright bath and hallways, and drone views over the neighborhood."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "523 S Media Wy, Media — photo 1"
+          "alt": "Two-story home with a covered front porch and landscaping"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "523 S Media Wy, Media — photo 2"
+          "alt": "White kitchen with double wall ovens, a gas cooktop and range hood"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "523 S Media Wy, Media — photo 3"
+          "alt": "Bathroom with white tile and a glass shower"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "523 S Media Wy, Media — photo 4"
+          "alt": "Bright room with neutral carpet and white walls"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "523 S Media Wy, Media — photo 5"
+          "alt": "Upstairs hallway with a white stair railing"
         },
         {
           "n": 29,
           "name": "photo-06",
-          "alt": "523 S Media Wy, Media — photo 6"
+          "alt": "Front view of the home under a blue sky"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "523 S Media Wy, Media — photo 7"
+          "alt": "Aerial view of the home and its rear deck"
         },
         {
           "n": 40,
           "name": "photo-08",
-          "alt": "523 S Media Wy, Media — photo 8"
+          "alt": "Aerial view of the street and surrounding neighborhood"
         }
       ]
     }

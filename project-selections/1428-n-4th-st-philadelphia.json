@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1428 N 4th St in Philadelphia — listing photography for Juliana Martell, August 2024.",
+  "description": "Real estate photography of 1428 N 4th St, a brick rowhome with exposed-brick interiors and a roof deck in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in August 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1428 N 4th St in August 2024.",
+    "The photos show a red-brick rowhome, a living room with exposed brick and a red sofa, a floating staircase, a modern bath, bright wood-floored rooms and a deck with city views."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1428 N 4th St, Philadelphia — photo 1"
+          "alt": "Red-brick rowhome on a tree-lined city street"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "1428 N 4th St, Philadelphia — photo 2"
+          "alt": "Living room with an exposed brick wall and red sofa"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "1428 N 4th St, Philadelphia — photo 3"
+          "alt": "Living space with exposed brick and a floating staircase"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "1428 N 4th St, Philadelphia — photo 4"
+          "alt": "Open staircase with dark treads and a modern railing"
         },
         {
           "n": 13,
           "name": "photo-05",
-          "alt": "1428 N 4th St, Philadelphia — photo 5"
+          "alt": "Bathroom with wood-look tile and a glass shower"
         },
         {
           "n": 16,
           "name": "photo-06",
-          "alt": "1428 N 4th St, Philadelphia — photo 6"
+          "alt": "Bright room with an exposed brick wall and wood floors"
         },
         {
           "n": 19,
           "name": "photo-07",
-          "alt": "1428 N 4th St, Philadelphia — photo 7"
+          "alt": "Deck overlooking neighboring rooftops"
         },
         {
           "n": 22,
           "name": "photo-08",
-          "alt": "1428 N 4th St, Philadelphia — photo 8"
+          "alt": "Room with a washer, dryer and clothing rack"
         }
       ]
     }

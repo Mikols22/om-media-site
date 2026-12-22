@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "stone-timber-house-new-hope-cre",
   title: "A New Stone-and-Timber House — New Hope",
   description:
-    "A new house in New Hope by CRE Development — stacked-stone fireplaces, an arched door and a vaulted timber great room.",
+    "Photography of a newly built stone-and-timber house in New Hope, PA, by CRE Development, with stacked-stone fireplaces, an arched door and a vaulted timber great room, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "New construction with traditional materials: a stone chimney wall, a cedar-lined vault and an arched entry.",
+    "OM Media photographed this New Hope house for CRE Development in October 2024.",
+    "The photos show the stone-and-siding exterior, rich material details, a finished lower level, a navy paneled room and a vaulted great room with a wood ceiling and a stacked-stone fireplace.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A New Stone-and-Timber House — New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "A New Stone-and-Timber House — New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "A New Stone-and-Timber House — New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "A New Stone-and-Timber House — New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "A New Stone-and-Timber House — New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "A New Stone-and-Timber House — New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "A New Stone-and-Timber House — New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "A New Stone-and-Timber House — New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone-and-siding house with a dark roof on an open lawn"),
+    image("main", "02-photo-02.jpg", "Side view of the new house and its landscaped yard"),
+    image("main", "03-photo-03.jpg", "Close-up of a stone tile surface"),
+    image("main", "04-photo-04.jpg", "Close-up of a marble countertop over wood cabinetry with black pulls"),
+    image("main", "05-photo-05.jpg", "Finished lower level with carpet and a wood staircase"),
+    image("main", "06-photo-06.jpg", "Glass-enclosed shower with light tile"),
+    image("main", "07-photo-07.jpg", "Room with a navy paneled accent wall and ceiling fan"),
+    image("main", "08-photo-08.jpg", "Vaulted great room with a wood ceiling, arched windows and a stacked-stone fireplace"),
   ],
 };

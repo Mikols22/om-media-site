@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "528-ellis-rd-havertown",
   title: "528 Ellis Rd, Havertown",
   description:
-    "528 Ellis Rd in Havertown — listing photography for Cary Simons, October 2024.",
+    "Real estate photography of 528 Ellis Rd, a home with a covered rear deck and a warm wood kitchen in Havertown, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in October 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 528 Ellis Rd in October 2024.",
+    "The photos show the home in autumn color, a family room with leather sofas, a kitchen with wood cabinets and an island, a covered deck, comfortable bedrooms and a walk-in closet.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "528 Ellis Rd, Havertown — photo 1"),
-    image("main", "02-photo-02.jpg", "528 Ellis Rd, Havertown — photo 2"),
-    image("main", "03-photo-03.jpg", "528 Ellis Rd, Havertown — photo 3"),
-    image("main", "04-photo-04.jpg", "528 Ellis Rd, Havertown — photo 4"),
-    image("main", "05-photo-05.jpg", "528 Ellis Rd, Havertown — photo 5"),
-    image("main", "06-photo-06.jpg", "528 Ellis Rd, Havertown — photo 6"),
-    image("main", "07-photo-07.jpg", "528 Ellis Rd, Havertown — photo 7"),
-    image("main", "08-photo-08.jpg", "528 Ellis Rd, Havertown — photo 8"),
+    image("main", "01-photo-01.jpg", "Front of the home on a corner lot with autumn foliage"),
+    image("main", "02-photo-02.jpg", "Family room with brown leather sofas and a patterned rug"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets, a gray island and pendant lights"),
+    image("main", "04-photo-04.jpg", "Covered wood deck with rocking chairs and a dining area"),
+    image("main", "05-photo-05.jpg", "Laundry area with a stainless refrigerator and front-loading machines by a dark door"),
+    image("main", "06-photo-06.jpg", "Bedroom with a wood dresser, ceiling fan and floral bedding"),
+    image("main", "07-photo-07.jpg", "Bedroom with gray bedding and a bright window"),
+    image("main", "08-photo-08.jpg", "Walk-in closet with hanging clothes and shelves"),
   ],
 };

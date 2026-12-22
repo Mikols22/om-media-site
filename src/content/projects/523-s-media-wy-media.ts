@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "523-s-media-wy-media",
   title: "523 S Media Wy, Media",
   description:
-    "523 S Media Wy in Media — listing photography for Martin Millner, December 2024.",
+    "Real estate photography of 523 S Media Wy, a newer two-story home with a front porch in Media, PA, listed by Martin Millner and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Martin Millner's listing in December 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 523 S Media Wy in December 2024.",
+    "The photos show a two-story home with a covered front porch, a white kitchen with wall ovens and a gas cooktop, a bright bath and hallways, and drone views over the neighborhood.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "523 S Media Wy, Media — photo 1"),
-    image("main", "02-photo-02.jpg", "523 S Media Wy, Media — photo 2"),
-    image("main", "03-photo-03.jpg", "523 S Media Wy, Media — photo 3"),
-    image("main", "04-photo-04.jpg", "523 S Media Wy, Media — photo 4"),
-    image("main", "05-photo-05.jpg", "523 S Media Wy, Media — photo 5"),
-    image("main", "06-photo-06.jpg", "523 S Media Wy, Media — photo 6"),
-    image("main", "07-photo-07.jpg", "523 S Media Wy, Media — photo 7"),
-    image("main", "08-photo-08.jpg", "523 S Media Wy, Media — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-story home with a covered front porch and landscaping"),
+    image("main", "02-photo-02.jpg", "White kitchen with double wall ovens, a gas cooktop and range hood"),
+    image("main", "03-photo-03.jpg", "Bathroom with white tile and a glass shower"),
+    image("main", "04-photo-04.jpg", "Bright room with neutral carpet and white walls"),
+    image("main", "05-photo-05.jpg", "Upstairs hallway with a white stair railing"),
+    image("main", "06-photo-06.jpg", "Front view of the home under a blue sky"),
+    image("main", "07-photo-07.jpg", "Aerial view of the home and its rear deck"),
+    image("main", "08-photo-08.jpg", "Aerial view of the street and surrounding neighborhood"),
   ],
 };

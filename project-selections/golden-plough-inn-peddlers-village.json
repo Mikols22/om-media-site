@@ -14,9 +14,10 @@
     "Hotel photography",
     "Interior photography"
   ],
-  "description": "Guest rooms at the inn at Peddler's Village — beamed ceilings, soaking tubs and fireside sitting areas.",
+  "description": "Hospitality photography of guest rooms at the inn at Peddler's Village in New Hope, PA, with beamed ceilings, canopy beds, soaking tubs and fireside sitting areas, photographed by OM Media.",
   "intro": [
-    "Romantic, cottage-style rooms photographed for the village's inn: four-posters under timber beams, rose-petal baths and quiet corners."
+    "OM Media photographed guest rooms at the inn at Peddler's Village in October 2024.",
+    "The photos show beamed ceilings, four-poster canopy beds, freestanding soaking tubs dressed with rose petals, a fireside lounge and an elegant dining room."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Guest Rooms — Peddler's Village — photo 1"
+          "alt": "Guest room with a beamed ceiling, white bedding and a sitting area"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "Guest Rooms — Peddler's Village — photo 2"
+          "alt": "Guest room with a dark four-poster canopy bed"
         },
         {
           "n": 19,
           "name": "photo-03",
-          "alt": "Guest Rooms — Peddler's Village — photo 3"
+          "alt": "Bathroom with a soaking tub and rose petals on the floor"
         },
         {
           "n": 28,
           "name": "photo-04",
-          "alt": "Guest Rooms — Peddler's Village — photo 4"
+          "alt": "Close-up of a filled tub scattered with red rose petals"
         },
         {
           "n": 37,
           "name": "photo-05",
-          "alt": "Guest Rooms — Peddler's Village — photo 5"
+          "alt": "Freestanding soaking tub with rose petals"
         },
         {
           "n": 46,
           "name": "photo-06",
-          "alt": "Guest Rooms — Peddler's Village — photo 6"
+          "alt": "Soaking tub with a floor-mounted faucet and rose petals"
         },
         {
           "n": 55,
           "name": "photo-07",
-          "alt": "Guest Rooms — Peddler's Village — photo 7"
+          "alt": "Lounge with a fireplace, wood paneling and upholstered seating"
         },
         {
           "n": 64,
           "name": "photo-08",
-          "alt": "Guest Rooms — Peddler's Village — photo 8"
+          "alt": "Dining room set with white tablecloths and chairs"
         }
       ]
     }

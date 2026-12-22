@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "16 Susanna Way in Newtown — listing photography for Cary Simons, September 2024.",
+  "description": "Real estate photography of 16 Susanna Way, a stone-front colonial with a two-car garage in Newtown, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in September 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 16 Susanna Way in September 2024.",
+    "The photos show a stone-front colonial on a green lawn, a home office, a dining room with a chandelier and built-in hutch, a breakfast area, a soaking-tub bath and a sunny yellow bedroom."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "16 Susanna Way, Newtown — photo 1"
+          "alt": "Stone-front colonial with a two-car garage and lawn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "16 Susanna Way, Newtown — photo 2"
+          "alt": "Home office with a desk and patterned curtains"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "16 Susanna Way, Newtown — photo 3"
+          "alt": "Dining room with blue walls, a chandelier and a hutch"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "16 Susanna Way, Newtown — photo 4"
+          "alt": "Powder room with a pedestal sink"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "16 Susanna Way, Newtown — photo 5"
+          "alt": "Breakfast area with a wood table and French doors"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "16 Susanna Way, Newtown — photo 6"
+          "alt": "Bathroom with a soaking tub beneath a window"
         },
         {
           "n": 24,
           "name": "photo-07",
-          "alt": "16 Susanna Way, Newtown — photo 7"
+          "alt": "Bedroom with yellow walls and a ceiling fan"
         },
         {
           "n": 28,
           "name": "photo-08",
-          "alt": "16 Susanna Way, Newtown — photo 8"
+          "alt": "Rear of the home with a lawn"
         }
       ]
     }

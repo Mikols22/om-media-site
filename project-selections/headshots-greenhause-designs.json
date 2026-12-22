@@ -14,9 +14,10 @@
     "Headshots",
     "Portrait photography"
   ],
-  "description": "Headshots for the Greenhause Designs team against the studio's timber backdrop.",
+  "description": "Headshot photography for the Greenhause Designs team in Doylestown, PA, shot against the studio's timber backdrop and on white by OM Media.",
   "intro": [
-    "Friendly, consistent team portraits made in one session so the whole team page matches."
+    "OM Media photographed headshots for Greenhause Designs in June 2024.",
+    "The set includes warm, smiling portraits against a vertical timber backdrop and clean versions on white."
   ],
   "shoots": [
     {
@@ -31,22 +32,22 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Team Headshots — Greenhause Designs — photo 1"
+          "alt": "Smiling headshot against a vertical timber backdrop"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "Team Headshots — Greenhause Designs — photo 2"
+          "alt": "Smiling headshot with a timber backdrop"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "Team Headshots — Greenhause Designs — photo 3"
+          "alt": "Headshot in a light shirt against timber slats"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "Team Headshots — Greenhause Designs — photo 4"
+          "alt": "Smiling headshot on a white background"
         }
       ]
     }

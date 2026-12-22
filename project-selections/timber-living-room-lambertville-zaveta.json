@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A house in Lambertville by Zaveta Custom Homes — timber beams, a soaring living room and calm bedrooms.",
+  "description": "Photography of a timber-beamed house in Lambertville, NJ, built by Zaveta Custom Homes, with a soaring living room, open dining and kitchen spaces and calm bedrooms, photographed by OM Media.",
   "intro": [
-    "A newer house with heavy timber inside: exposed beams over the dining table and a tall living room."
+    "OM Media photographed this Lambertville house for Zaveta Custom Homes in October 2024.",
+    "The photos show the home in its wooded setting, a soaring timber-beamed living room, a dining area with a chandelier, a kitchen with bar seating, a stone accent wall, a marble shower and serene bedrooms."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Timber-Beamed House — Lambertville — photo 1"
+          "alt": "House set among trees beside a pond"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A Timber-Beamed House — Lambertville — photo 2"
+          "alt": "Living room with timber beams, a stone fireplace and leather seating"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "A Timber-Beamed House — Lambertville — photo 3"
+          "alt": "Dining area with a chandelier and timber trim"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "A Timber-Beamed House — Lambertville — photo 4"
+          "alt": "Kitchen with an island, white bar stools and pendant lights"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "A Timber-Beamed House — Lambertville — photo 5"
+          "alt": "Stone accent wall with a framed portrait and sconces"
         },
         {
           "n": 19,
           "name": "photo-06",
-          "alt": "A Timber-Beamed House — Lambertville — photo 6"
+          "alt": "Shower with marble walls and a glass door"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "A Timber-Beamed House — Lambertville — photo 7"
+          "alt": "Bedroom with a chandelier, wood bed and window seat"
         },
         {
           "n": 26,
           "name": "photo-08",
-          "alt": "A Timber-Beamed House — Lambertville — photo 8"
+          "alt": "Bedroom with soft gray bedding and an upholstered headboard"
         }
       ]
     }

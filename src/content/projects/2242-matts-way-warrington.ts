@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2242-matts-way-warrington",
   title: "2242 Matts Way, Warrington",
   description:
-    "2242 Matts Way in Warrington — listing photography for Kurt Marhefka, October 2024.",
+    "Real estate photography of 2242 Matts Way, a townhome with a stylish living room and a screened porch in Warrington, PA, listed by Kurt Marhefka and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Kurt Marhefka's listing in October 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2242 Matts Way in October 2024.",
+    "The photos show a townhome row with autumn color, a living room with teal chairs and a fireplace, an open kitchen, a home office, a spa-style bath, a navy accent bedroom and a screened porch.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2242 Matts Way, Warrington — photo 1"),
-    image("main", "02-photo-02.jpg", "2242 Matts Way, Warrington — photo 2"),
-    image("main", "03-photo-03.jpg", "2242 Matts Way, Warrington — photo 3"),
-    image("main", "04-photo-04.jpg", "2242 Matts Way, Warrington — photo 4"),
-    image("main", "05-photo-05.jpg", "2242 Matts Way, Warrington — photo 5"),
-    image("main", "06-photo-06.jpg", "2242 Matts Way, Warrington — photo 6"),
-    image("main", "07-photo-07.jpg", "2242 Matts Way, Warrington — photo 7"),
-    image("main", "08-photo-08.jpg", "2242 Matts Way, Warrington — photo 8"),
+    image("main", "01-photo-01.jpg", "Row of townhomes with an autumn tree out front"),
+    image("main", "02-photo-02.jpg", "Living room with a fireplace, teal armchairs and white built-ins"),
+    image("main", "03-photo-03.jpg", "Kitchen with stainless appliances and a patterned upholstered dining set"),
+    image("main", "04-photo-04.jpg", "Home office with a desk, monitors and sliding doors"),
+    image("main", "05-photo-05.jpg", "Powder room with a pedestal sink and round mirror"),
+    image("main", "06-photo-06.jpg", "Bathroom with a soaking tub and a frameless glass shower"),
+    image("main", "07-photo-07.jpg", "Bedroom with a navy accent wall and striped bedding"),
+    image("main", "08-photo-08.jpg", "Screened porch with green chairs and potted plants"),
   ],
 };

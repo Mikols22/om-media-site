@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "711-lippincott-ave-moorestown",
   title: "711 Lippincott Ave, Moorestown",
   description:
-    "711 Lippincott Ave in Moorestown — listing photography for Cary Simons, July 2024.",
+    "Real estate photography of 711 Lippincott Ave, a home with a brick patio, rear deck and parklike lawn in Moorestown, NJ, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in July 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 711 Lippincott Ave at twilight in July 2024.",
+    "The photos show a long curved drive, a deck with umbrella dining, a brick-paved courtyard with glowing windows and a deep green lawn framed by mature trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "711 Lippincott Ave, Moorestown — photo 1"),
-    image("main", "02-photo-02.jpg", "711 Lippincott Ave, Moorestown — photo 2"),
-    image("main", "03-photo-03.jpg", "711 Lippincott Ave, Moorestown — photo 3"),
-    image("main", "04-photo-04.jpg", "711 Lippincott Ave, Moorestown — photo 4"),
-    image("main", "05-photo-05.jpg", "711 Lippincott Ave, Moorestown — photo 5"),
-    image("main", "06-photo-06.jpg", "711 Lippincott Ave, Moorestown — photo 6"),
-    image("main", "07-photo-07.jpg", "711 Lippincott Ave, Moorestown — photo 7"),
-    image("main", "08-photo-08.jpg", "711 Lippincott Ave, Moorestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Curved driveway with landscaped beds at dusk"),
+    image("main", "02-photo-02.jpg", "Driveway leading to the home beneath tall trees"),
+    image("main", "03-photo-03.jpg", "Rear deck with umbrella dining beside the house"),
+    image("main", "04-photo-04.jpg", "Brick-paved courtyard with lights glowing in the windows"),
+    image("main", "05-photo-05.jpg", "Wide green lawn with a lit garden bed at twilight"),
+    image("main", "06-photo-06.jpg", "Curved driveway with shrubs at twilight"),
+    image("main", "07-photo-07.jpg", "Lawn and trees with the house glowing in the distance"),
+    image("main", "08-photo-08.jpg", "Deck with patio furniture and an umbrella at dusk"),
   ],
 };

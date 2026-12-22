@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A garden room papered in birds and branches, and a black pool house in the woods, designed by Armitage Interiors.",
+  "description": "Photography of a bird-and-branch wallpapered garden room and a black pool house in the woods in Newtown, PA, designed by Armitage Interiors and photographed by OM Media.",
   "intro": [
-    "Two small buildings with big personality: a sunroom wrapped in a hand-painted bird wallpaper, and a dark-clad pool house with a wall of glass onto the water."
+    "OM Media photographed this Newtown garden room and pool house for Armitage Interiors in November 2024.",
+    "The photos show a black pool house among autumn trees, a banquette dining nook, botanical wallpaper on walls and ceiling, a patterned stone floor and bright, layered seating areas."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Garden Room and Pool House — Newtown — photo 1"
+          "alt": "Black pool house with an open glass wall set among autumn trees"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A Garden Room and Pool House — Newtown — photo 2"
+          "alt": "Banquette dining nook with a round table and window"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "A Garden Room and Pool House — Newtown — photo 3"
+          "alt": "Garden room with botanical wallpaper and upholstered chairs"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "A Garden Room and Pool House — Newtown — photo 4"
+          "alt": "Decorative wall panel with stacked tile insets"
         },
         {
           "n": 21,
           "name": "photo-05",
-          "alt": "A Garden Room and Pool House — Newtown — photo 5"
+          "alt": "Close-up of a brass bird sculpture on a shelf"
         },
         {
           "n": 26,
           "name": "photo-06",
-          "alt": "A Garden Room and Pool House — Newtown — photo 6"
+          "alt": "Patterned stone floor with a bird inlay"
         },
         {
           "n": 31,
           "name": "photo-07",
-          "alt": "A Garden Room and Pool House — Newtown — photo 7"
+          "alt": "Garden room with a banquette, round table and wallpapered walls"
         },
         {
           "n": 36,
           "name": "photo-08",
-          "alt": "A Garden Room and Pool House — Newtown — photo 8"
+          "alt": "Garden room with wallpapered ceiling, sofa and armchairs"
         }
       ]
     }

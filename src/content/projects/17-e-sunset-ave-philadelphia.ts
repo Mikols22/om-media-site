@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "17-e-sunset-ave-philadelphia",
   title: "17 E Sunset Ave, Philadelphia",
   description:
-    "17 E Sunset Ave in Philadelphia — listing photography for Team Whetzel, October 2024.",
+    "Real estate photography of 17 E Sunset Ave, a brick home with a pool, patio and landscaped grounds in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Team Whetzel's listing in October 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 17 E Sunset Ave in October 2024.",
+    "The photos show a brick home with a hip roof and circular drive, a long reflecting pool, an outdoor dining terrace, a swimming pool beside an elevated deck and mature, manicured gardens.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "17 E Sunset Ave, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "17 E Sunset Ave, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "17 E Sunset Ave, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "17 E Sunset Ave, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "17 E Sunset Ave, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "17 E Sunset Ave, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "17 E Sunset Ave, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "17 E Sunset Ave, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick home with a hip roof and a manicured front lawn"),
+    image("main", "02-photo-02.jpg", "Rear of the home with a long reflecting pool and lawn"),
+    image("main", "03-photo-03.jpg", "Wide lawn and gardens behind the brick house"),
+    image("main", "04-photo-04.jpg", "Outdoor dining terrace beneath a covered porch"),
+    image("main", "05-photo-05.jpg", "Lawn and gardens with a raised deck beside the pool"),
+    image("main", "06-photo-06.jpg", "Swimming pool with an elevated deck and lounge area"),
+    image("main", "07-photo-07.jpg", "Brick garage and the driveway lined with trees"),
+    image("main", "08-photo-08.jpg", "Front of the home with a circular drive and landscaping"),
   ],
 };

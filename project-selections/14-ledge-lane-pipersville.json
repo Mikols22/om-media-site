@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "14 Ledge Lane in Pipersville — listing photography for Georgi Sensing, February 2025.",
+  "description": "Real estate photography of 14 Ledge Lane, a cottage-style home with a yellow front door and wooded grounds in Pipersville, PA, listed by Georgi Sensing and photographed by OM Media.",
   "intro": [
-    "Photographed for Georgi Sensing's listing in February 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 14 Ledge Lane in February 2025.",
+    "The photos show a cottage with a cheerful yellow door, a kitchen with wood cabinetry and a white island, a vaulted wood-ceiling dining room, sunny bedrooms and a detached garage set among the trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "14 Ledge Lane, Pipersville — photo 1"
+          "alt": "Front of a cottage-style home with a bright yellow front door and wooded lot"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "14 Ledge Lane, Pipersville — photo 2"
+          "alt": "Kitchen with white cabinetry, stainless appliances and a window over the sink"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "14 Ledge Lane, Pipersville — photo 3"
+          "alt": "Kitchen with warm wood cabinets, an island and pendant lighting"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "14 Ledge Lane, Pipersville — photo 4"
+          "alt": "Dining area beneath a vaulted wood ceiling with a wood table and chairs"
         },
         {
           "n": 25,
           "name": "photo-05",
-          "alt": "14 Ledge Lane, Pipersville — photo 5"
+          "alt": "Bedroom with a wood bed, red pillows and a wall of windows"
         },
         {
           "n": 31,
           "name": "photo-06",
-          "alt": "14 Ledge Lane, Pipersville — photo 6"
+          "alt": "Sitting room with large windows, a patterned rug and wood floors"
         },
         {
           "n": 37,
           "name": "photo-07",
-          "alt": "14 Ledge Lane, Pipersville — photo 7"
+          "alt": "Wooded backyard with tall trees and a deck"
         },
         {
           "n": 43,
           "name": "photo-08",
-          "alt": "14 Ledge Lane, Pipersville — photo 8"
+          "alt": "Detached garage with a red door set among the trees"
         }
       ]
     }

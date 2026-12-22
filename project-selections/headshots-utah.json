@@ -10,9 +10,10 @@
     "Headshots",
     "Portrait photography"
   ],
-  "description": "Outdoor portraits in Utah with the mountains behind.",
+  "description": "Outdoor portrait photography in Taylorsville, Utah, with green golf-course lawns and mountain views behind, photographed by OM Media.",
   "intro": [
-    "An out-of-state job: portraits made outside so the Wasatch mountains form the backdrop."
+    "OM Media photographed these outdoor portraits in Taylorsville, Utah, in October 2024.",
+    "The set includes a sharp business portrait against greenery, a wide mountain landscape and relaxed group portraits on the grass."
   ],
   "shoots": [
     {
@@ -27,22 +28,22 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Portraits — Taylorsville, Utah — photo 1"
+          "alt": "Smiling business portrait in a gray blazer in front of green foliage"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "Portraits — Taylorsville, Utah — photo 2"
+          "alt": "Wide view of a green lawn and trees with mountains behind"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "Portraits — Taylorsville, Utah — photo 3"
+          "alt": "Two men posing together on a lawn with mountains in the distance"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "Portraits — Taylorsville, Utah — photo 4"
+          "alt": "Small group posing together on the grass with trees behind"
         }
       ]
     }

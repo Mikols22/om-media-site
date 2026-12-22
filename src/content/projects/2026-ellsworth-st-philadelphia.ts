@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2026-ellsworth-st-philadelphia",
   title: "2026 Ellsworth St, Philadelphia",
   description:
-    "2026 Ellsworth St in Philadelphia — listing photography for Juliana Martell, February 2025.",
+    "Real estate photography of 2026 Ellsworth St, a brick rowhome in Philadelphia with a renovated white kitchen and a private back patio, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in February 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2026 Ellsworth St in February 2025.",
+    "The photos show a classic brick façade, a dining room with a wood table, a white kitchen with stainless appliances, soft gray bedrooms and a private rear patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2026 Ellsworth St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "2026 Ellsworth St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "2026 Ellsworth St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "2026 Ellsworth St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "2026 Ellsworth St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "2026 Ellsworth St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "2026 Ellsworth St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "2026 Ellsworth St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick rowhome façade on a Philadelphia street"),
+    image("main", "02-photo-02.jpg", "Dining room with a round wood table and gray-blue walls beside the stairs"),
+    image("main", "03-photo-03.jpg", "White kitchen with stainless appliances and a tile backsplash"),
+    image("main", "04-photo-04.jpg", "Rear yard and the backs of neighboring rowhomes"),
+    image("main", "05-photo-05.jpg", "Bedroom with a ceiling fan and gray walls"),
+    image("main", "06-photo-06.jpg", "Hallway with gray walls and a glimpse of the stairs"),
+    image("main", "07-photo-07.jpg", "Bedroom with a navy-and-white bed and mirrored closet doors"),
+    image("main", "08-photo-08.jpg", "Enclosed rear patio with stucco walls"),
   ],
 };

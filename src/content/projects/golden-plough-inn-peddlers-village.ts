@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "golden-plough-inn-peddlers-village",
   title: "Guest Rooms — Peddler's Village",
   description:
-    "Guest rooms at the inn at Peddler's Village — beamed ceilings, soaking tubs and fireside sitting areas.",
+    "Hospitality photography of guest rooms at the inn at Peddler's Village in New Hope, PA, with beamed ceilings, canopy beds, soaking tubs and fireside sitting areas, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Romantic, cottage-style rooms photographed for the village's inn: four-posters under timber beams, rose-petal baths and quiet corners.",
+    "OM Media photographed guest rooms at the inn at Peddler's Village in October 2024.",
+    "The photos show beamed ceilings, four-poster canopy beds, freestanding soaking tubs dressed with rose petals, a fireside lounge and an elegant dining room.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Guest Rooms — Peddler's Village — photo 1"),
-    image("main", "02-photo-02.jpg", "Guest Rooms — Peddler's Village — photo 2"),
-    image("main", "03-photo-03.jpg", "Guest Rooms — Peddler's Village — photo 3"),
-    image("main", "04-photo-04.jpg", "Guest Rooms — Peddler's Village — photo 4"),
-    image("main", "05-photo-05.jpg", "Guest Rooms — Peddler's Village — photo 5"),
-    image("main", "06-photo-06.jpg", "Guest Rooms — Peddler's Village — photo 6"),
-    image("main", "07-photo-07.jpg", "Guest Rooms — Peddler's Village — photo 7"),
-    image("main", "08-photo-08.jpg", "Guest Rooms — Peddler's Village — photo 8"),
+    image("main", "01-photo-01.jpg", "Guest room with a beamed ceiling, white bedding and a sitting area"),
+    image("main", "02-photo-02.jpg", "Guest room with a dark four-poster canopy bed"),
+    image("main", "03-photo-03.jpg", "Bathroom with a soaking tub and rose petals on the floor"),
+    image("main", "04-photo-04.jpg", "Close-up of a filled tub scattered with red rose petals"),
+    image("main", "05-photo-05.jpg", "Freestanding soaking tub with rose petals"),
+    image("main", "06-photo-06.jpg", "Soaking tub with a floor-mounted faucet and rose petals"),
+    image("main", "07-photo-07.jpg", "Lounge with a fireplace, wood paneling and upholstered seating"),
+    image("main", "08-photo-08.jpg", "Dining room set with white tablecloths and chairs"),
   ],
 };

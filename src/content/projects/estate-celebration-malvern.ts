@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "estate-celebration-malvern",
-  title: "An Estate Celebration — Malvern",
+  title: "A Summer Garden Celebration — Malvern",
   description:
-    "A summer celebration on a Malvern estate — the couple, the guests, the pool party and the details.",
+    "Event and lifestyle photography of a summer celebration on a stone estate in Malvern, PA, with the couple, guests and a pool party, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,19 +36,20 @@ export const project: Project = {
 
 
   intro: [
-    "A full day of event coverage at a private estate: portraits among the flowers, family by the pool and the party into the evening.",
+    "OM Media photographed this Malvern estate celebration in August 2024.",
+    "The photos capture the couple in white beneath a floral arch, family moments on the lawn, guests gathered on the terrace and a lively pool party.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "An Estate Celebration — Malvern — photo 1"),
-    image("main", "02-photo-02.jpg", "An Estate Celebration — Malvern — photo 2"),
-    image("main", "03-photo-03.jpg", "An Estate Celebration — Malvern — photo 3"),
-    image("main", "04-photo-04.jpg", "An Estate Celebration — Malvern — photo 4"),
-    image("main", "05-photo-05.jpg", "An Estate Celebration — Malvern — photo 5"),
-    image("main", "06-photo-06.jpg", "An Estate Celebration — Malvern — photo 6"),
-    image("main", "07-photo-07.jpg", "An Estate Celebration — Malvern — photo 7"),
-    image("main", "08-photo-08.jpg", "An Estate Celebration — Malvern — photo 8"),
-    image("main", "09-photo-09.jpg", "An Estate Celebration — Malvern — photo 9"),
-    image("main", "10-photo-10.jpg", "An Estate Celebration — Malvern — photo 10"),
+    image("main", "01-photo-01.jpg", "Couple dressed in white beneath a floral arch"),
+    image("main", "02-photo-02.jpg", "Couple sharing a tender moment with a young child"),
+    image("main", "03-photo-03.jpg", "Couple standing at the arched front door of a stone home"),
+    image("main", "04-photo-04.jpg", "Couple walking across the lawn in front of the estate"),
+    image("main", "05-photo-05.jpg", "Guests gathered together on the terrace"),
+    image("main", "06-photo-06.jpg", "Couple greeting guests beneath a floral arch"),
+    image("main", "07-photo-07.jpg", "Couple sharing a kiss and showing a ring"),
+    image("main", "08-photo-08.jpg", "Couple in white posing on the front walk"),
+    image("main", "09-photo-09.jpg", "Family group gathered beneath the floral arch"),
+    image("main", "10-photo-10.jpg", "Guests floating on an inflatable in the pool"),
   ],
 };

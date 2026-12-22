@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "232 Atlee Rd in Wayne — listing photography for Lavinia Smerconish, January 2025.",
+  "description": "Real estate photography of 232 Atlee Rd, a home with crisp white interiors and a stylish fireplace sitting room in Wayne, PA, listed by Lavinia Smerconish and photographed by OM Media.",
   "intro": [
-    "Photographed for Lavinia Smerconish's listing in January 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 232 Atlee Rd in January 2025.",
+    "The photos show a sitting room with wingback chairs by the fireplace, a walk-in closet with a round window, colorful bedrooms and an attic room finished with bold buffalo-check wallpaper."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "232 Atlee Rd, Wayne — photo 1"
+          "alt": "Sitting room with two wingback chairs beside a white fireplace"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "232 Atlee Rd, Wayne — photo 2"
+          "alt": "Walk-in closet with white shelving, a pink pendant light and round window"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "232 Atlee Rd, Wayne — photo 3"
+          "alt": "Bedroom with a black headboard, red pillows and a gray throw"
         },
         {
           "n": 5,
           "name": "photo-04",
-          "alt": "232 Atlee Rd, Wayne — photo 4"
+          "alt": "Bedroom with a fireplace and a bed with red and gray pillows"
         },
         {
           "n": 6,
           "name": "photo-05",
-          "alt": "232 Atlee Rd, Wayne — photo 5"
+          "alt": "Built-in shelves and a short stair in a white-paneled room"
         },
         {
           "n": 7,
           "name": "photo-06",
-          "alt": "232 Atlee Rd, Wayne — photo 6"
+          "alt": "Bedroom with a black four-poster bed and plaid bedding"
         },
         {
           "n": 9,
           "name": "photo-07",
-          "alt": "232 Atlee Rd, Wayne — photo 7"
+          "alt": "Attic room with black-and-white buffalo-check walls and a window bench"
         },
         {
           "n": 10,
           "name": "photo-08",
-          "alt": "232 Atlee Rd, Wayne — photo 8"
+          "alt": "Attic room with buffalo-check walls, a bench and an exercise bar"
         }
       ]
     }

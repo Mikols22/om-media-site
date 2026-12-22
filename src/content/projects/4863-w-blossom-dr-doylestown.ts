@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "4863-w-blossom-dr-doylestown",
   title: "4863 W Blossom Dr, Doylestown",
   description:
-    "4863 W Blossom Dr in Doylestown — listing photography for Laurie Dau, December 2024.",
+    "Real estate photography of 4863 W Blossom Dr, a brick-front colonial with a covered porch in Doylestown, PA, listed by Laurie Dau and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Laurie Dau's listing in December 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 4863 W Blossom Dr in December 2024.",
+    "The photos show a brick-front colonial with a wraparound porch, a family room with a stone fireplace and leather seating, a cozy reading room and a kitchen with white cabinets and a stainless range.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "4863 W Blossom Dr, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "4863 W Blossom Dr, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "4863 W Blossom Dr, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "4863 W Blossom Dr, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "4863 W Blossom Dr, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "4863 W Blossom Dr, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "4863 W Blossom Dr, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "4863 W Blossom Dr, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick-front colonial home with a covered front porch"),
+    image("main", "02-photo-02.jpg", "Covered front porch with white railings looking out to the street"),
+    image("main", "03-photo-03.jpg", "Sitting room with leather chairs, a patterned rug and white doors"),
+    image("main", "04-photo-04.jpg", "Family room with a stone fireplace, leather sofas and patterned rug"),
+    image("main", "05-photo-05.jpg", "Powder room with a pedestal sink and framed artwork"),
+    image("main", "06-photo-06.jpg", "Reading room with a leather armchair, lamp and wall clock"),
+    image("main", "07-photo-07.jpg", "Kitchen with white cabinets, a stainless range and wood hutch"),
+    image("main", "08-photo-08.jpg", "Front of the home at dusk with lights glowing in the windows"),
   ],
 };

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-october-2024",
-  "title": "A Home in Philadelphia — October 2024",
+  "title": "A Sleek City Residence with a Lap Pool — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in October 2024.",
+  "description": "Real estate photography of a modern Philadelphia residence with floor-to-ceiling windows, a marble bath and building amenities including a fitness center and an indoor lap pool, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia residence in October 2024.",
+    "The photos show a glass-walled entry, an open living space with floor-to-ceiling windows, a dark-wood kitchen with stone counters, a marble bath, a fitness center and an indoor lap pool."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Glass-walled building entry with planters and a covered walkway"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Open living area with floor-to-ceiling windows and wood floors"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Kitchen with dark cabinets, stone counters and pendant lights"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Bathroom with a glass shower and dark vanity"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Marble bathroom with a soaking tub and shower"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Hallway with white walls leading to a kitchen"
         },
         {
           "n": 24,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Fitness center with weight machines and large windows"
         },
         {
           "n": 28,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Indoor lap pool with lane lines"
         }
       ]
     }

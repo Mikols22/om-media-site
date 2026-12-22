@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2986 Antler Dr in Doylestown — listing photography for Marissa Holmes, October 2024.",
+  "description": "Real estate photography of 2986 Antler Dr, a home with a stone fireplace family room and a wooded backyard in Doylestown, PA, listed by Marissa Holmes and photographed by OM Media.",
   "intro": [
-    "Photographed for Marissa Holmes's listing in October 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2986 Antler Dr in October 2024.",
+    "The photos show a long driveway in a leafy setting, a dining room with a wood table, a family room with a stone fireplace, refreshed bathrooms and a backyard patio among tall trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2986 Antler Dr, Doylestown — photo 1"
+          "alt": "Long driveway leading to the home under tall trees"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "2986 Antler Dr, Doylestown — photo 2"
+          "alt": "Dining room with a wood table and chandelier"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "2986 Antler Dr, Doylestown — photo 3"
+          "alt": "Family room with a stone fireplace wall and ceiling fan"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "2986 Antler Dr, Doylestown — photo 4"
+          "alt": "Bright room with neutral carpet and a bench"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "2986 Antler Dr, Doylestown — photo 5"
+          "alt": "Bathroom with a dark vanity and framed mirror"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "2986 Antler Dr, Doylestown — photo 6"
+          "alt": "Bathroom with a white double vanity"
         },
         {
           "n": 36,
           "name": "photo-07",
-          "alt": "2986 Antler Dr, Doylestown — photo 7"
+          "alt": "Backyard patio with seating among trees"
         },
         {
           "n": 42,
           "name": "photo-08",
-          "alt": "2986 Antler Dr, Doylestown — photo 8"
+          "alt": "Rear of the home with a wide lawn and trees"
         }
       ]
     }

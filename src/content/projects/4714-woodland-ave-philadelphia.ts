@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "4714-woodland-ave-philadelphia",
   title: "4714 Woodland Ave, Philadelphia",
   description:
-    "4714 Woodland Ave in Philadelphia — listing photography for Juliana Martell, June 2024.",
+    "Real estate photography of 4714 Woodland Ave, a brick building in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in June 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 4714 Woodland Ave in June 2024.",
+    "The photos show the brick façade with a gated entry, bright living spaces with plants and color, a bedroom with a green bedspread, a kitchen and a green rear yard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "4714 Woodland Ave, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "4714 Woodland Ave, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "4714 Woodland Ave, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "4714 Woodland Ave, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "4714 Woodland Ave, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "4714 Woodland Ave, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "4714 Woodland Ave, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "4714 Woodland Ave, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick building façade with an iron railing and steps"),
+    image("main", "02-photo-02.jpg", "Living room with a green sofa, plants and wood floors"),
+    image("main", "03-photo-03.jpg", "Bedroom with a green bedspread, plants and a pink lantern"),
+    image("main", "04-photo-04.jpg", "Kitchen with open shelving and a tile floor"),
+    image("main", "05-photo-05.jpg", "Open living and kitchen area with wood floors"),
+    image("main", "06-photo-06.jpg", "Overgrown rear yard with greenery"),
+    image("main", "07-photo-07.jpg", "Side view of the brick building"),
+    image("main", "08-photo-08.jpg", "Front of the building and sidewalk"),
   ],
 };

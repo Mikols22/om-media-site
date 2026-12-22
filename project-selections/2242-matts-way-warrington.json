@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2242 Matts Way in Warrington — listing photography for Kurt Marhefka, October 2024.",
+  "description": "Real estate photography of 2242 Matts Way, a townhome with a stylish living room and a screened porch in Warrington, PA, listed by Kurt Marhefka and photographed by OM Media.",
   "intro": [
-    "Photographed for Kurt Marhefka's listing in October 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2242 Matts Way in October 2024.",
+    "The photos show a townhome row with autumn color, a living room with teal chairs and a fireplace, an open kitchen, a home office, a spa-style bath, a navy accent bedroom and a screened porch."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2242 Matts Way, Warrington — photo 1"
+          "alt": "Row of townhomes with an autumn tree out front"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "2242 Matts Way, Warrington — photo 2"
+          "alt": "Living room with a fireplace, teal armchairs and white built-ins"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "2242 Matts Way, Warrington — photo 3"
+          "alt": "Kitchen with stainless appliances and a patterned upholstered dining set"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "2242 Matts Way, Warrington — photo 4"
+          "alt": "Home office with a desk, monitors and sliding doors"
         },
         {
           "n": 21,
           "name": "photo-05",
-          "alt": "2242 Matts Way, Warrington — photo 5"
+          "alt": "Powder room with a pedestal sink and round mirror"
         },
         {
           "n": 26,
           "name": "photo-06",
-          "alt": "2242 Matts Way, Warrington — photo 6"
+          "alt": "Bathroom with a soaking tub and a frameless glass shower"
         },
         {
           "n": 31,
           "name": "photo-07",
-          "alt": "2242 Matts Way, Warrington — photo 7"
+          "alt": "Bedroom with a navy accent wall and striped bedding"
         },
         {
           "n": 36,
           "name": "photo-08",
-          "alt": "2242 Matts Way, Warrington — photo 8"
+          "alt": "Screened porch with green chairs and potted plants"
         }
       ]
     }

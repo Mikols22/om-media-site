@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "26 Orchid Ln in Cherry Hill — listing photography for Juliana Martell, June 2024.",
+  "description": "Real estate photography of 26 Orchid Ln, a brick split-level with a rear deck in Cherry Hill, NJ, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in June 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 26 Orchid Ln in June 2024.",
+    "The photos show a brick split-level home, a living room with hardwood floors and modern seating, a kitchen with wood cabinets, cozy bedrooms and a large deck overlooking the yard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "26 Orchid Ln, Cherry Hill — photo 1"
+          "alt": "Brick split-level home under a blue sky"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "26 Orchid Ln, Cherry Hill — photo 2"
+          "alt": "Living room with hardwood floors and modern curved chairs"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "26 Orchid Ln, Cherry Hill — photo 3"
+          "alt": "Kitchen with wood cabinets and a tile floor"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "26 Orchid Ln, Cherry Hill — photo 4"
+          "alt": "Bedroom with a gray sofa and patterned rug"
         },
         {
           "n": 22,
           "name": "photo-05",
-          "alt": "26 Orchid Ln, Cherry Hill — photo 5"
+          "alt": "Bathroom with a white toilet and sink"
         },
         {
           "n": 27,
           "name": "photo-06",
-          "alt": "26 Orchid Ln, Cherry Hill — photo 6"
+          "alt": "Den with a TV and pink sofa"
         },
         {
           "n": 32,
           "name": "photo-07",
-          "alt": "26 Orchid Ln, Cherry Hill — photo 7"
+          "alt": "Large rear deck with white railings"
         },
         {
           "n": 37,
           "name": "photo-08",
-          "alt": "26 Orchid Ln, Cherry Hill — photo 8"
+          "alt": "Rear of the home and yard"
         }
       ]
     }

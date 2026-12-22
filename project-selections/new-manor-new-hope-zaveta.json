@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A new manor house in New Hope by Zaveta Custom Homes, photographed as it neared completion.",
+  "description": "Construction photography of a new manor house in New Hope, PA, built by Zaveta Custom Homes, photographed by OM Media as it neared completion.",
   "intro": [
-    "The stone-and-white house on its new drive, and the bright rooms inside before furnishing."
+    "OM Media photographed this New Hope manor for Zaveta Custom Homes in November 2024, as the build neared completion.",
+    "The photos show the stately white home on its open hillside, a white kitchen with a large island and chandelier, framed attic spaces and a wide-open lower level with wood floors."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A New Manor — New Hope — photo 1"
+          "alt": "Large white manor house with dormers on a newly graded lot"
         },
         {
           "n": 19,
           "name": "photo-02",
-          "alt": "A New Manor — New Hope — photo 2"
+          "alt": "Aerial view of the manor on an open, rolling hillside"
         },
         {
           "n": 38,
           "name": "photo-03",
-          "alt": "A New Manor — New Hope — photo 3"
+          "alt": "White kitchen with a large island and chandelier under construction"
         },
         {
           "n": 56,
           "name": "photo-04",
-          "alt": "A New Manor — New Hope — photo 4"
+          "alt": "Framed attic space with exposed wood studs and sheathing"
         },
         {
           "n": 74,
           "name": "photo-05",
-          "alt": "A New Manor — New Hope — photo 5"
+          "alt": "Kitchen with white cabinetry, an island and glass-front uppers"
         },
         {
           "n": 92,
           "name": "photo-06",
-          "alt": "A New Manor — New Hope — photo 6"
+          "alt": "Aerial view of the site during construction"
         },
         {
           "n": 111,
           "name": "photo-07",
-          "alt": "A New Manor — New Hope — photo 7"
+          "alt": "Open lower level with wood floors, wrapped posts and recessed lighting"
         },
         {
           "n": 129,
           "name": "photo-08",
-          "alt": "A New Manor — New Hope — photo 8"
+          "alt": "Spacious lower level with wood floors and a staircase"
         }
       ]
     }

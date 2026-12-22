@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "623 Covington Ct in Sewell — listing photography for Juliana Martell, January 2025.",
+  "description": "Real estate photography of 623 Covington Ct, a light-blue townhome with a private patio and a fireplace living room in Sewell, NJ, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in January 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 623 Covington Ct in January 2025.",
+    "The photos show a light-blue townhome exterior, a covered patio, a living room with a fireplace and sliding doors, a kitchen with white appliances and bright bedrooms."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "623 Covington Ct, Sewell — photo 1"
+          "alt": "Light-blue townhome exterior with a tall evergreen"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "623 Covington Ct, Sewell — photo 2"
+          "alt": "Covered patio beside a sliding glass door"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "623 Covington Ct, Sewell — photo 3"
+          "alt": "Living room with a fireplace, sofa and sliding glass door"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "623 Covington Ct, Sewell — photo 4"
+          "alt": "Living and dining area with a fireplace and wood furniture"
         },
         {
           "n": 13,
           "name": "photo-05",
-          "alt": "623 Covington Ct, Sewell — photo 5"
+          "alt": "Kitchen with white cabinets, wood trim and white appliances"
         },
         {
           "n": 16,
           "name": "photo-06",
-          "alt": "623 Covington Ct, Sewell — photo 6"
+          "alt": "Bedroom with a wood dresser and a bright window"
         },
         {
           "n": 19,
           "name": "photo-07",
-          "alt": "623 Covington Ct, Sewell — photo 7"
+          "alt": "Bathroom with a white vanity and shower curtain"
         },
         {
           "n": 22,
           "name": "photo-08",
-          "alt": "623 Covington Ct, Sewell — photo 8"
+          "alt": "Empty room with white closet doors and neutral carpet"
         }
       ]
     }

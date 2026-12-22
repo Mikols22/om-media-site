@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "33 N Franklin St in Doylestown — listing photography for Clinton Polchan, June 2024.",
+  "description": "Real estate photography of 33 N Franklin St, a historic home with a two-story porch and detached garage in Doylestown, PA, listed by Clinton Polchan and photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in June 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 33 N Franklin St in June 2024.",
+    "The photos show a historic home with a wraparound porch and gardens, a kitchen with wood cabinets, a red-walled living room, a bedroom with an iron bed, a covered front porch and a detached two-car garage."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "33 N Franklin St, Doylestown — photo 1"
+          "alt": "Historic home with a two-story porch and landscaped yard"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "33 N Franklin St, Doylestown — photo 2"
+          "alt": "Kitchen with wood cabinets, stainless appliances and a breakfast table"
         },
         {
           "n": 19,
           "name": "photo-03",
-          "alt": "33 N Franklin St, Doylestown — photo 3"
+          "alt": "Living room with a red accent wall and leather sofa"
         },
         {
           "n": 28,
           "name": "photo-04",
-          "alt": "33 N Franklin St, Doylestown — photo 4"
+          "alt": "Bedroom with an iron bed and dark dresser"
         },
         {
           "n": 38,
           "name": "photo-05",
-          "alt": "33 N Franklin St, Doylestown — photo 5"
+          "alt": "Arched doorway into a family room"
         },
         {
           "n": 47,
           "name": "photo-06",
-          "alt": "33 N Franklin St, Doylestown — photo 6"
+          "alt": "Wall-mounted thermostat panel"
         },
         {
           "n": 56,
           "name": "photo-07",
-          "alt": "33 N Franklin St, Doylestown — photo 7"
+          "alt": "Covered front porch with green trim and a black door"
         },
         {
           "n": 65,
           "name": "photo-08",
-          "alt": "33 N Franklin St, Doylestown — photo 8"
+          "alt": "Detached two-car garage with green doors"
         }
       ]
     }

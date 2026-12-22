@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "4712 Woodland Ave in Philadelphia — listing photography for Juliana Martell, June 2024.",
+  "description": "Real estate photography of 4712 Woodland Ave, a brick building in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in June 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 4712 Woodland Ave in June 2024.",
+    "The photos show the brick façade, a bright open living area with wood floors, a loft-style sleeping area, a kitchen with wood cabinets and refreshed bathrooms."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "4712 Woodland Ave, Philadelphia — photo 1"
+          "alt": "Brick building façade with a railing and steps"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "4712 Woodland Ave, Philadelphia — photo 2"
+          "alt": "Bathroom with a white toilet and dark shower curtain"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "4712 Woodland Ave, Philadelphia — photo 3"
+          "alt": "Open living area with a dining table and wood floors"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "4712 Woodland Ave, Philadelphia — photo 4"
+          "alt": "Room with a loft bed and colorful rug"
         },
         {
           "n": 25,
           "name": "photo-05",
-          "alt": "4712 Woodland Ave, Philadelphia — photo 5"
+          "alt": "Kitchen with wood cabinets and a tile floor"
         },
         {
           "n": 31,
           "name": "photo-06",
-          "alt": "4712 Woodland Ave, Philadelphia — photo 6"
+          "alt": "Room with a green curtain and wood floors"
         },
         {
           "n": 37,
           "name": "photo-07",
-          "alt": "4712 Woodland Ave, Philadelphia — photo 7"
+          "alt": "Bathroom with a white vanity and storage shelf"
         },
         {
           "n": 43,
           "name": "photo-08",
-          "alt": "4712 Woodland Ave, Philadelphia — photo 8"
+          "alt": "Side view of the brick building"
         }
       ]
     }

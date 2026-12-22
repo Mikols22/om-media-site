@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "lake-harmony-rental",
   title: "A Mountain Rental — Lake Harmony",
   description:
-    "A ski-country rental at Lake Harmony in the Poconos, with drone views over the slopes.",
+    "Photography of a ski-country vacation rental and its surroundings at Lake Harmony in the Poconos, PA, for Pocono Mountain Rentals, including drone views over the snowy slopes, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Shot in winter so the ski runs read from the air; inside, the rental's rooms are photographed for its booking listing.",
+    "OM Media photographed this Lake Harmony rental for Pocono Mountain Rentals in February 2025.",
+    "The photos show aerial views of the ski slopes and the frozen lake, snowy winter roads and the local landmarks and signs that guests pass nearby.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Mountain Rental — Lake Harmony — photo 1"),
-    image("main", "02-photo-02.jpg", "A Mountain Rental — Lake Harmony — photo 2"),
-    image("main", "03-photo-03.jpg", "A Mountain Rental — Lake Harmony — photo 3"),
-    image("main", "04-photo-04.jpg", "A Mountain Rental — Lake Harmony — photo 4"),
-    image("main", "05-photo-05.jpg", "A Mountain Rental — Lake Harmony — photo 5"),
-    image("main", "06-photo-06.jpg", "A Mountain Rental — Lake Harmony — photo 6"),
-    image("main", "07-photo-07.jpg", "A Mountain Rental — Lake Harmony — photo 7"),
-    image("main", "08-photo-08.jpg", "A Mountain Rental — Lake Harmony — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of snow-covered ski slopes beside a frozen lake"),
+    image("main", "02-photo-02.jpg", "Snowy frozen lake with homes along the shoreline"),
+    image("main", "03-photo-03.jpg", "Winding snow-covered road through the trees"),
+    image("main", "04-photo-04.jpg", "Roadside sign in a wooded winter setting"),
+    image("main", "05-photo-05.jpg", "Small building beside a snowy parking area"),
+    image("main", "06-photo-06.jpg", "Stone-and-brick sign pillar with snow on the ground"),
+    image("main", "07-photo-07.jpg", "Roadside sign among evergreens in winter"),
+    image("main", "08-photo-08.jpg", "Wooden community sign in a snowy wooded area"),
   ],
 };

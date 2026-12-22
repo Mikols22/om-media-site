@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "9012 Crefeld St in Philadelphia — listing photography for Team Whetzel, October 2024.",
+  "description": "Real estate photography of 9012 Crefeld St, a stately stone home on wooded grounds in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in October 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 9012 Crefeld St in May 2023 and October 2024.",
+    "The photos show a stone manor set among mature trees and lawns, garden terraces and paths, a dining room with a fireplace and coral walls, a kitchen with a large range, a bright bedroom and the house glowing at dusk."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "9012 Crefeld St, Philadelphia — photo 1"
+          "alt": "Stone home framed by autumn trees"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "9012 Crefeld St, Philadelphia — photo 2"
+          "alt": "Side of the house beside tall trees"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "9012 Crefeld St, Philadelphia — photo 3"
+          "alt": "Front of the house across a sweeping lawn"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "9012 Crefeld St, Philadelphia — photo 4"
+          "alt": "Garden view toward the house with fall foliage"
         },
         {
           "n": 13,
           "name": "photo-05",
-          "alt": "9012 Crefeld St, Philadelphia — photo 5"
+          "alt": "Wooded grounds with a stone path"
         },
         {
           "n": 16,
           "name": "photo-06",
-          "alt": "9012 Crefeld St, Philadelphia — photo 6"
+          "alt": "Mature trees and lawn on the grounds"
         },
         {
           "n": 19,
           "name": "photo-07",
-          "alt": "9012 Crefeld St, Philadelphia — photo 7"
+          "alt": "Stone terrace with outdoor seating beneath trees"
         },
         {
           "n": 22,
           "name": "photo-08",
-          "alt": "9012 Crefeld St, Philadelphia — photo 8"
+          "alt": "Garden walk leading to the house"
         }
       ]
     },
@@ -83,42 +84,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "9012 Crefeld St, Philadelphia — photo 1"
+          "alt": "Front of the house across a bright green lawn"
         },
         {
           "n": 14,
           "name": "photo-02",
-          "alt": "9012 Crefeld St, Philadelphia — photo 2"
+          "alt": "Dining room with coral walls, a fireplace and patterned rug"
         },
         {
           "n": 28,
           "name": "photo-03",
-          "alt": "9012 Crefeld St, Philadelphia — photo 3"
+          "alt": "Kitchen with a large range set into a tiled alcove"
         },
         {
           "n": 41,
           "name": "photo-04",
-          "alt": "9012 Crefeld St, Philadelphia — photo 4"
+          "alt": "Bedroom with a bright window and wood floors"
         },
         {
           "n": 54,
           "name": "photo-05",
-          "alt": "9012 Crefeld St, Philadelphia — photo 5"
+          "alt": "Powder room with a pedestal sink and mirror"
         },
         {
           "n": 67,
           "name": "photo-06",
-          "alt": "9012 Crefeld St, Philadelphia — photo 6"
+          "alt": "Front façade with a circular drive and landscaping"
         },
         {
           "n": 81,
           "name": "photo-07",
-          "alt": "9012 Crefeld St, Philadelphia — photo 7"
+          "alt": "Lawn and mature trees beside the house"
         },
         {
           "n": 94,
           "name": "photo-08",
-          "alt": "9012 Crefeld St, Philadelphia — photo 8"
+          "alt": "The house lit up at dusk above a garden pond"
         }
       ]
     }

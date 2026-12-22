@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "235-concord-pl-pennington",
   title: "235 Concord Pl, Pennington",
   description:
-    "235 Concord Pl in Pennington — listing photography for Tara DiBianca-Coldwell Banker Hearthside, September 2024.",
+    "Real estate photography of 235 Concord Pl, a brick-front home with hardwood floors throughout in Pennington, NJ, listed by Tara DiBianca of Coldwell Banker Hearthside and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Tara DiBianca-Coldwell Banker Hearthside's listing in September 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 235 Concord Pl in September 2024.",
+    "The photos show a brick-front home with an attached garage, an open entry, a kitchen with wood cabinets, bright rooms with hardwood floors, a laundry room and a bath with a jetted tub.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "235 Concord Pl, Pennington — photo 1"),
-    image("main", "02-photo-02.jpg", "235 Concord Pl, Pennington — photo 2"),
-    image("main", "03-photo-03.jpg", "235 Concord Pl, Pennington — photo 3"),
-    image("main", "04-photo-04.jpg", "235 Concord Pl, Pennington — photo 4"),
-    image("main", "05-photo-05.jpg", "235 Concord Pl, Pennington — photo 5"),
-    image("main", "06-photo-06.jpg", "235 Concord Pl, Pennington — photo 6"),
-    image("main", "07-photo-07.jpg", "235 Concord Pl, Pennington — photo 7"),
-    image("main", "08-photo-08.jpg", "235 Concord Pl, Pennington — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick-front home with an attached garage and green lawn"),
+    image("main", "02-photo-02.jpg", "Entry with a staircase, white doors and hardwood floors"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets and a ceiling fan"),
+    image("main", "04-photo-04.jpg", "Breakfast area with sliding doors and an island"),
+    image("main", "05-photo-05.jpg", "Laundry room with a washer and dryer"),
+    image("main", "06-photo-06.jpg", "Empty room with hardwood floors and bright windows"),
+    image("main", "07-photo-07.jpg", "Bathroom with a corner tub and dark vanity"),
+    image("main", "08-photo-08.jpg", "Rear of the home with a lawn and trees"),
   ],
 };

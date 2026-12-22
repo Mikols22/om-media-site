@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "5646 Timberly Ln in Pipersville — listing photography for Stacy Hilman, August 2024.",
+  "description": "Real estate photography of 5646 Timberly Ln, a blue-gray colonial with a stone patio and game room in Pipersville, PA, listed by Stacy Hilman and photographed by OM Media.",
   "intro": [
-    "Photographed for Stacy Hilman's listing in August 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 5646 Timberly Ln in August 2024.",
+    "The photos show a blue-gray colonial on a landscaped lot, a bright living room, a family room with a brick fireplace, a spa-style bath, an eat-in kitchen, a game room with a pool table and a stone patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "5646 Timberly Ln, Pipersville — photo 1"
+          "alt": "Blue-gray colonial with landscaped beds and a green lawn"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "5646 Timberly Ln, Pipersville — photo 2"
+          "alt": "Living room with a gray sofa and wood floors"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "5646 Timberly Ln, Pipersville — photo 3"
+          "alt": "Family room with a vaulted ceiling and brick fireplace"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "5646 Timberly Ln, Pipersville — photo 4"
+          "alt": "Bathroom with a dark vanity, blue walls and a soaking tub"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "5646 Timberly Ln, Pipersville — photo 5"
+          "alt": "Stone patio with outdoor seating and lawn"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "5646 Timberly Ln, Pipersville — photo 6"
+          "alt": "Kitchen and dining area with pendant lights and an entertainment wall"
         },
         {
           "n": 50,
           "name": "photo-07",
-          "alt": "5646 Timberly Ln, Pipersville — photo 7"
+          "alt": "Game room with a pool table and light blue walls"
         },
         {
           "n": 58,
           "name": "photo-08",
-          "alt": "5646 Timberly Ln, Pipersville — photo 8"
+          "alt": "Rear of the home with a patio umbrella and gardens"
         }
       ]
     }

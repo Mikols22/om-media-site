@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "7 Bouvant Dr in Princeton — listing photography for Yael Zakut, January 2025.",
+  "description": "Real estate photography of 7 Bouvant Dr, a contemporary home with a sunken living room and an in-ground pool in Princeton, NJ, listed by Yael Zakut and photographed by OM Media.",
   "intro": [
-    "Photographed for Yael Zakut's listing in January 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 7 Bouvant Dr in January 2025.",
+    "The photos show a gray contemporary home on a wooded lot, a sunroom-style entry, a sunken living room with a sleek fireplace, bright rooms with wood floors and a backyard pool under winter covers."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "7 Bouvant Dr, Princeton — photo 1"
+          "alt": "Contemporary gray home with angled rooflines on a snowy wooded lot"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "7 Bouvant Dr, Princeton — photo 2"
+          "alt": "Glass-roofed entry hall with white tile floor"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "7 Bouvant Dr, Princeton — photo 3"
+          "alt": "Open staircase with wood treads and white walls"
         },
         {
           "n": 30,
           "name": "photo-04",
-          "alt": "7 Bouvant Dr, Princeton — photo 4"
+          "alt": "Sunken living room with a modern fireplace and wood floors"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "7 Bouvant Dr, Princeton — photo 5"
+          "alt": "Bright room with a wood-paneled fireplace wall and a ceiling fan"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "7 Bouvant Dr, Princeton — photo 6"
+          "alt": "Room with a skylight and white walls"
         },
         {
           "n": 59,
           "name": "photo-07",
-          "alt": "7 Bouvant Dr, Princeton — photo 7"
+          "alt": "Bathroom with a white vanity and a glass shower"
         },
         {
           "n": 69,
           "name": "photo-08",
-          "alt": "7 Bouvant Dr, Princeton — photo 8"
+          "alt": "Rear of the home with a covered pool in a snowy yard"
         }
       ]
     }

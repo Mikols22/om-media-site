@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-jersey-city-october-2024",
-  "title": "A Home in Jersey City — October 2024",
+  "title": "A Modern Townhome with a Private Patio — Jersey City",
   "type": "Commercial",
   "locality": "Jersey City, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Jersey City, photographed in October 2024.",
+  "description": "Real estate photography of a modern multi-level townhome with a private paver patio in Jersey City, NJ, photographed by OM Media.",
   "intro": [
-    "Residential photography in Jersey City: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Jersey City townhome in October 2024.",
+    "The photos show a contemporary façade, a tiled bath, rich wood floors, a kitchen with cherry cabinets, a skylit open living space and a private patio framed by trees."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Jersey City — photo 1"
+          "alt": "Modern multi-story townhome façade with a garage and balconies"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A home in Jersey City — photo 2"
+          "alt": "Bathroom with beige tile, a dark vanity and a tub"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "A home in Jersey City — photo 3"
+          "alt": "Empty room with dark wood floors and white walls"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "A home in Jersey City — photo 4"
+          "alt": "Kitchen with cherry cabinets, stainless appliances and a skylight"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "A home in Jersey City — photo 5"
+          "alt": "Hallway with dark wood floors and white doors"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "A home in Jersey City — photo 6"
+          "alt": "Private paver patio with a fence and shade trees"
         },
         {
           "n": 41,
           "name": "photo-07",
-          "alt": "A home in Jersey City — photo 7"
+          "alt": "Garage space with tile flooring"
         },
         {
           "n": 48,
           "name": "photo-08",
-          "alt": "A home in Jersey City — photo 8"
+          "alt": "Open kitchen and living area with skylights and wood floors"
         }
       ]
     }

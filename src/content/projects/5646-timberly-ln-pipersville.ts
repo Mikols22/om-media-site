@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "5646-timberly-ln-pipersville",
   title: "5646 Timberly Ln, Pipersville",
   description:
-    "5646 Timberly Ln in Pipersville — listing photography for Stacy Hilman, August 2024.",
+    "Real estate photography of 5646 Timberly Ln, a blue-gray colonial with a stone patio and game room in Pipersville, PA, listed by Stacy Hilman and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stacy Hilman's listing in August 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 5646 Timberly Ln in August 2024.",
+    "The photos show a blue-gray colonial on a landscaped lot, a bright living room, a family room with a brick fireplace, a spa-style bath, an eat-in kitchen, a game room with a pool table and a stone patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "5646 Timberly Ln, Pipersville — photo 1"),
-    image("main", "02-photo-02.jpg", "5646 Timberly Ln, Pipersville — photo 2"),
-    image("main", "03-photo-03.jpg", "5646 Timberly Ln, Pipersville — photo 3"),
-    image("main", "04-photo-04.jpg", "5646 Timberly Ln, Pipersville — photo 4"),
-    image("main", "05-photo-05.jpg", "5646 Timberly Ln, Pipersville — photo 5"),
-    image("main", "06-photo-06.jpg", "5646 Timberly Ln, Pipersville — photo 6"),
-    image("main", "07-photo-07.jpg", "5646 Timberly Ln, Pipersville — photo 7"),
-    image("main", "08-photo-08.jpg", "5646 Timberly Ln, Pipersville — photo 8"),
+    image("main", "01-photo-01.jpg", "Blue-gray colonial with landscaped beds and a green lawn"),
+    image("main", "02-photo-02.jpg", "Living room with a gray sofa and wood floors"),
+    image("main", "03-photo-03.jpg", "Family room with a vaulted ceiling and brick fireplace"),
+    image("main", "04-photo-04.jpg", "Bathroom with a dark vanity, blue walls and a soaking tub"),
+    image("main", "05-photo-05.jpg", "Stone patio with outdoor seating and lawn"),
+    image("main", "06-photo-06.jpg", "Kitchen and dining area with pendant lights and an entertainment wall"),
+    image("main", "07-photo-07.jpg", "Game room with a pool table and light blue walls"),
+    image("main", "08-photo-08.jpg", "Rear of the home with a patio umbrella and gardens"),
   ],
 };

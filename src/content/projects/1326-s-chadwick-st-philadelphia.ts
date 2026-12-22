@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1326-s-chadwick-st-philadelphia",
   title: "1326 S Chadwick St, Philadelphia",
   description:
-    "1326 S Chadwick St in Philadelphia — listing photography for Juliana Martell, June 2024.",
+    "Real estate photography of 1326 S Chadwick St, a modern townhome with a roof deck and skyline views in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in June 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1326 S Chadwick St in June 2024.",
+    "The photos show a modern townhome façade, an open living room with wood floors and a sleek staircase, a stone-tiled bath, a navy nursery, a roof deck with city skyline views and a kitchen with an island.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1326 S Chadwick St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1326 S Chadwick St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1326 S Chadwick St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1326 S Chadwick St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1326 S Chadwick St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1326 S Chadwick St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1326 S Chadwick St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1326 S Chadwick St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Row of modern townhomes on a city street"),
+    image("main", "02-photo-02.jpg", "Living room with wood floors and a modern staircase"),
+    image("main", "03-photo-03.jpg", "Bathroom with stone tile and a glass shower"),
+    image("main", "04-photo-04.jpg", "Nursery with a navy accent wall and white crib"),
+    image("main", "05-photo-05.jpg", "Roof deck with views of the city skyline"),
+    image("main", "06-photo-06.jpg", "Walk-in closet with hanging clothes and shoes"),
+    image("main", "07-photo-07.jpg", "Finished lower level with a patterned rug"),
+    image("main", "08-photo-08.jpg", "Kitchen with wood cabinets, stainless appliances and an island"),
   ],
 };

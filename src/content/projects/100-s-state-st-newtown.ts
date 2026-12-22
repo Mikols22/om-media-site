@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "100-s-state-st-newtown",
   title: "100 S State St, Newtown",
   description:
-    "100 S State St in Newtown — listing photography for Madeline Jones, September 2024.",
+    "Real estate photography of 100 S State St and its historic surroundings in Newtown, PA, listed by Madeline Jones and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Madeline Jones's listing in September 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 100 S State St in September 2024.",
+    "The photos capture Newtown's historic streetscape — brick and clapboard homes, classic front doors and porches, flag-lined walks and old-fashioned street lamps.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "100 S State St, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "100 S State St, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "100 S State St, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "100 S State St, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "100 S State St, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "100 S State St, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "100 S State St, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "100 S State St, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Historic brick home with a front porch on a tree-lined street"),
+    image("main", "02-photo-02.jpg", "Gray clapboard home with a front walk and lamppost"),
+    image("main", "03-photo-03.jpg", "Black front door with a wreath framed by white trim and stone steps"),
+    image("main", "04-photo-04.jpg", "Brick cottage with a white gabled porch"),
+    image("main", "05-photo-05.jpg", "White cottage beneath a large tree"),
+    image("main", "06-photo-06.jpg", "Old-fashioned street lamp on a brick sidewalk at golden hour"),
+    image("main", "07-photo-07.jpg", "Porch with an American flag and white railings"),
+    image("main", "08-photo-08.jpg", "Brick walkway beside a historic building with an American flag and sign"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "176 S New Middletown Rd suite 100 in Media — listing photography for Juliana Martell, June 2024.",
+  "description": "Real estate photography of 176 S New Middletown Rd, Suite 100, a ground-floor professional office suite in Media, PA, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in June 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Media office suite in June 2024.",
+    "The photos show the brick office building and parking lot, a carpeted hallway, a workstation area and bright treatment rooms with wood-look floors."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "176 S New Middletown Rd suite 100, Media — photo 1"
+          "alt": "Brick office building with a parking lot"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "176 S New Middletown Rd suite 100, Media — photo 2"
+          "alt": "Carpeted hallway with a wall-mounted screen"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "176 S New Middletown Rd suite 100, Media — photo 3"
+          "alt": "Open workstation area with desks and computers"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "176 S New Middletown Rd suite 100, Media — photo 4"
+          "alt": "Open treatment room with padded tables and exercise equipment"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "176 S New Middletown Rd suite 100, Media — photo 5"
+          "alt": "Treatment room with a padded table"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "176 S New Middletown Rd suite 100, Media — photo 6"
+          "alt": "Room with a padded table and wall fan"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "176 S New Middletown Rd suite 100, Media — photo 7"
+          "alt": "Treatment room with a chair and wall charts"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "176 S New Middletown Rd suite 100, Media — photo 8"
+          "alt": "Accessible restroom with grab bars"
         }
       ]
     }

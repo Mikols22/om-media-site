@@ -15,9 +15,10 @@
     "Headshots",
     "Portrait photography"
   ],
-  "description": "Studio headshots for National Floor Covering Company, shot on a timber backdrop.",
+  "description": "Professional headshot photography for National Floor Covering Company in Doylestown, PA, shot on a timber backdrop and clean white background by OM Media.",
   "intro": [
-    "Relaxed, smiling portraits made against the studio's timber backdrop for the company's website and sales materials."
+    "OM Media photographed headshots for National Floor Covering Company in November 2024.",
+    "The set includes warm, approachable portraits on a vertical timber backdrop and crisp versions on white."
   ],
   "shoots": [
     {
@@ -32,22 +33,22 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Headshots — National Floor Covering Company — photo 1"
+          "alt": "Smiling headshot in a navy shirt against a dark timber backdrop"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "Headshots — National Floor Covering Company — photo 2"
+          "alt": "Headshot in a navy shirt in front of vertical wood slats"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "Headshots — National Floor Covering Company — photo 3"
+          "alt": "Headshot in a navy shirt on a white background"
         },
         {
           "n": 5,
           "name": "photo-04",
-          "alt": "Headshots — National Floor Covering Company — photo 4"
+          "alt": "Wide headshot in a navy shirt on a clean white background"
         }
       ]
     }

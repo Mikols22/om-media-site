@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2024 Green St in Philadelphia — listing photography for Cary Simons, February 2025.",
+  "description": "Real estate photography of 2024 Green St, a red-brick rowhome with a rooftop deck and city views in Philadelphia, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in February 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2024 Green St in August 2024 and February 2025.",
+    "The photos show a classic brick façade with arched doorways and marble steps, freshly painted rooms with light wood floors, a renovated kitchen and bath, a rear deck and a roof deck with skyline views."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2024 Green St, Philadelphia — photo 1"
+          "alt": "Bright front room with light wood floors, pale blue walls and tall windows"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "2024 Green St, Philadelphia — photo 2"
+          "alt": "Empty living space with a ceiling fan and tall windows"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "2024 Green St, Philadelphia — photo 3"
+          "alt": "Galley kitchen with wood cabinets and stainless appliances"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "2024 Green St, Philadelphia — photo 4"
+          "alt": "Bedroom with pale blue walls and light wood flooring"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "2024 Green St, Philadelphia — photo 5"
+          "alt": "Laundry nook with a front-loading washer and dryer"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "2024 Green St, Philadelphia — photo 6"
+          "alt": "Walk-in closet lined with white shelving"
         },
         {
           "n": 39,
           "name": "photo-07",
-          "alt": "2024 Green St, Philadelphia — photo 7"
+          "alt": "Covered rear deck with wood railings and brick walls"
         },
         {
           "n": 45,
           "name": "photo-08",
-          "alt": "2024 Green St, Philadelphia — photo 8"
+          "alt": "Rear deck with wood railings under a leafy tree"
         }
       ]
     },
@@ -83,42 +84,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2024 Green St, Philadelphia — photo 1"
+          "alt": "Red-brick rowhome façade with arched doorways and white stone steps"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "2024 Green St, Philadelphia — photo 2"
+          "alt": "Light-filled room with a window and light wood floors"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "2024 Green St, Philadelphia — photo 3"
+          "alt": "Kitchen with white cabinets and a dark countertop"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "2024 Green St, Philadelphia — photo 4"
+          "alt": "Bathroom with a round mirror and a white tub-shower"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "2024 Green St, Philadelphia — photo 5"
+          "alt": "Bedroom with a ceiling fan and two bright windows"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "2024 Green St, Philadelphia — photo 6"
+          "alt": "Roof deck with white railings and views of the city skyline"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "2024 Green St, Philadelphia — photo 7"
+          "alt": "Unfinished space with exposed wood framing"
         },
         {
           "n": 21,
           "name": "photo-08",
-          "alt": "2024 Green St, Philadelphia — photo 8"
+          "alt": "Street view of the brick façade and stone steps on a tree-lined block"
         }
       ]
     }

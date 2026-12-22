@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A warm modern interior in Villanova by Stephanie Kraus Designs — oak, plaster and moody dining.",
+  "description": "Interior design photography of a warm modern home in Villanova, PA, by Stephanie Kraus Designs, featuring oak, plaster and a moody dining room, photographed by OM Media.",
   "intro": [
-    "Oak cabinetry, a deep-toned dining room and carefully styled details."
+    "OM Media photographed this Villanova interior for Stephanie Kraus Designs in October 2024.",
+    "The photos show an oak kitchen with bar seating, an open living area, a dramatic navy room with a stone sink, a calm bedroom and a styled tabletop detail."
   ],
   "shoots": [
     {
@@ -31,32 +32,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Warm Modern Interior — Villanova — photo 1"
+          "alt": "Kitchen with an oak island, bar stools and a blue-gray wall"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A Warm Modern Interior — Villanova — photo 2"
+          "alt": "Oak kitchen island with a faucet and pendant light"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "A Warm Modern Interior — Villanova — photo 3"
+          "alt": "Open living area with a fireplace and wood beams"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "A Warm Modern Interior — Villanova — photo 4"
+          "alt": "Navy powder room with a stone vessel sink and pendant"
         },
         {
           "n": 9,
           "name": "photo-05",
-          "alt": "A Warm Modern Interior — Villanova — photo 5"
+          "alt": "Bedroom with soft neutral bedding and a nightstand"
         },
         {
           "n": 11,
           "name": "photo-06",
-          "alt": "A Warm Modern Interior — Villanova — photo 6"
+          "alt": "Wood pepper mill and a dish of olives on a white board"
         }
       ]
     }

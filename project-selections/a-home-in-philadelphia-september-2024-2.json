@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-september-2024-2",
-  "title": "A Home in Philadelphia — September 2024 (2)",
+  "title": "A Welcoming Home with Warm Wood Floors — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in September 2024.",
+  "description": "Real estate photography of a Philadelphia home with an open living room, wood floors and an eat-in kitchen, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia home in September 2024.",
+    "The photos show an open living and dining area with wood floors, light-filled bedrooms, a kitchen with wood cabinets and a gas range, a dining nook and a private rear yard."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Living room with a gray sofa, glass coffee table and wood floors"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Open living space with a ceiling fan and wood floors"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Bedroom with a ceiling fan and wood floors"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Hallway with a stair railing and wall art"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Unfinished basement with stone walls and utilities"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Rear yard with a block wall and lattice fence"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Kitchen with wood cabinets and a white gas range"
         },
         {
           "n": 29,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Dining nook with a round table and four chairs"
         }
       ]
     }

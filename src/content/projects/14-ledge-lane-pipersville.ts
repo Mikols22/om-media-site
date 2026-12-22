@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "14-ledge-lane-pipersville",
   title: "14 Ledge Lane, Pipersville",
   description:
-    "14 Ledge Lane in Pipersville — listing photography for Georgi Sensing, February 2025.",
+    "Real estate photography of 14 Ledge Lane, a cottage-style home with a yellow front door and wooded grounds in Pipersville, PA, listed by Georgi Sensing and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Georgi Sensing's listing in February 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 14 Ledge Lane in February 2025.",
+    "The photos show a cottage with a cheerful yellow door, a kitchen with wood cabinetry and a white island, a vaulted wood-ceiling dining room, sunny bedrooms and a detached garage set among the trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "14 Ledge Lane, Pipersville — photo 1"),
-    image("main", "02-photo-02.jpg", "14 Ledge Lane, Pipersville — photo 2"),
-    image("main", "03-photo-03.jpg", "14 Ledge Lane, Pipersville — photo 3"),
-    image("main", "04-photo-04.jpg", "14 Ledge Lane, Pipersville — photo 4"),
-    image("main", "05-photo-05.jpg", "14 Ledge Lane, Pipersville — photo 5"),
-    image("main", "06-photo-06.jpg", "14 Ledge Lane, Pipersville — photo 6"),
-    image("main", "07-photo-07.jpg", "14 Ledge Lane, Pipersville — photo 7"),
-    image("main", "08-photo-08.jpg", "14 Ledge Lane, Pipersville — photo 8"),
+    image("main", "01-photo-01.jpg", "Front of a cottage-style home with a bright yellow front door and wooded lot"),
+    image("main", "02-photo-02.jpg", "Kitchen with white cabinetry, stainless appliances and a window over the sink"),
+    image("main", "03-photo-03.jpg", "Kitchen with warm wood cabinets, an island and pendant lighting"),
+    image("main", "04-photo-04.jpg", "Dining area beneath a vaulted wood ceiling with a wood table and chairs"),
+    image("main", "05-photo-05.jpg", "Bedroom with a wood bed, red pillows and a wall of windows"),
+    image("main", "06-photo-06.jpg", "Sitting room with large windows, a patterned rug and wood floors"),
+    image("main", "07-photo-07.jpg", "Wooded backyard with tall trees and a deck"),
+    image("main", "08-photo-08.jpg", "Detached garage with a red door set among the trees"),
   ],
 };

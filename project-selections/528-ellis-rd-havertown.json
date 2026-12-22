@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "528 Ellis Rd in Havertown — listing photography for Cary Simons, October 2024.",
+  "description": "Real estate photography of 528 Ellis Rd, a home with a covered rear deck and a warm wood kitchen in Havertown, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in October 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 528 Ellis Rd in October 2024.",
+    "The photos show the home in autumn color, a family room with leather sofas, a kitchen with wood cabinets and an island, a covered deck, comfortable bedrooms and a walk-in closet."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "528 Ellis Rd, Havertown — photo 1"
+          "alt": "Front of the home on a corner lot with autumn foliage"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "528 Ellis Rd, Havertown — photo 2"
+          "alt": "Family room with brown leather sofas and a patterned rug"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "528 Ellis Rd, Havertown — photo 3"
+          "alt": "Kitchen with wood cabinets, a gray island and pendant lights"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "528 Ellis Rd, Havertown — photo 4"
+          "alt": "Covered wood deck with rocking chairs and a dining area"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "528 Ellis Rd, Havertown — photo 5"
+          "alt": "Laundry area with a stainless refrigerator and front-loading machines by a dark door"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "528 Ellis Rd, Havertown — photo 6"
+          "alt": "Bedroom with a wood dresser, ceiling fan and floral bedding"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "528 Ellis Rd, Havertown — photo 7"
+          "alt": "Bedroom with gray bedding and a bright window"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "528 Ellis Rd, Havertown — photo 8"
+          "alt": "Walk-in closet with hanging clothes and shelves"
         }
       ]
     }

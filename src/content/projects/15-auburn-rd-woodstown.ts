@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "15-auburn-rd-woodstown",
   title: "15 Auburn Rd, Woodstown",
   description:
-    "15 Auburn Rd in Woodstown — listing photography for Juliana Martell, August 2024.",
+    "Real estate photography of 15 Auburn Rd, a colonial with a red front door and fenced yard in Woodstown, NJ, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in August 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 15 Auburn Rd in August 2024.",
+    "The photos show a colonial with a red door and porch columns, wood-floored living spaces, a kitchen with stainless appliances and a breakfast bar, refreshed baths and a fenced backyard with a shed.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "15 Auburn Rd, Woodstown — photo 1"),
-    image("main", "02-photo-02.jpg", "15 Auburn Rd, Woodstown — photo 2"),
-    image("main", "03-photo-03.jpg", "15 Auburn Rd, Woodstown — photo 3"),
-    image("main", "04-photo-04.jpg", "15 Auburn Rd, Woodstown — photo 4"),
-    image("main", "05-photo-05.jpg", "15 Auburn Rd, Woodstown — photo 5"),
-    image("main", "06-photo-06.jpg", "15 Auburn Rd, Woodstown — photo 6"),
-    image("main", "07-photo-07.jpg", "15 Auburn Rd, Woodstown — photo 7"),
-    image("main", "08-photo-08.jpg", "15 Auburn Rd, Woodstown — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home with a red front door and columned porch"),
+    image("main", "02-photo-02.jpg", "Living room with wood floors and gray and white walls"),
+    image("main", "03-photo-03.jpg", "Kitchen with stainless appliances and a breakfast bar"),
+    image("main", "04-photo-04.jpg", "Kitchen with wood cabinets, an island and pale blue walls"),
+    image("main", "05-photo-05.jpg", "Bathroom with a white vanity and shower"),
+    image("main", "06-photo-06.jpg", "Powder room with a red wall and wood vanity"),
+    image("main", "07-photo-07.jpg", "Fenced backyard with a shed and lawn"),
+    image("main", "08-photo-08.jpg", "Backyard lawn bordered by trees and a fence"),
   ],
 };

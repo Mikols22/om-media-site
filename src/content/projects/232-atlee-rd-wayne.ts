@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "232-atlee-rd-wayne",
   title: "232 Atlee Rd, Wayne",
   description:
-    "232 Atlee Rd in Wayne — listing photography for Lavinia Smerconish, January 2025.",
+    "Real estate photography of 232 Atlee Rd, a home with crisp white interiors and a stylish fireplace sitting room in Wayne, PA, listed by Lavinia Smerconish and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Lavinia Smerconish's listing in January 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 232 Atlee Rd in January 2025.",
+    "The photos show a sitting room with wingback chairs by the fireplace, a walk-in closet with a round window, colorful bedrooms and an attic room finished with bold buffalo-check wallpaper.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "232 Atlee Rd, Wayne — photo 1"),
-    image("main", "02-photo-02.jpg", "232 Atlee Rd, Wayne — photo 2"),
-    image("main", "03-photo-03.jpg", "232 Atlee Rd, Wayne — photo 3"),
-    image("main", "04-photo-04.jpg", "232 Atlee Rd, Wayne — photo 4"),
-    image("main", "05-photo-05.jpg", "232 Atlee Rd, Wayne — photo 5"),
-    image("main", "06-photo-06.jpg", "232 Atlee Rd, Wayne — photo 6"),
-    image("main", "07-photo-07.jpg", "232 Atlee Rd, Wayne — photo 7"),
-    image("main", "08-photo-08.jpg", "232 Atlee Rd, Wayne — photo 8"),
+    image("main", "01-photo-01.jpg", "Sitting room with two wingback chairs beside a white fireplace"),
+    image("main", "02-photo-02.jpg", "Walk-in closet with white shelving, a pink pendant light and round window"),
+    image("main", "03-photo-03.jpg", "Bedroom with a black headboard, red pillows and a gray throw"),
+    image("main", "04-photo-04.jpg", "Bedroom with a fireplace and a bed with red and gray pillows"),
+    image("main", "05-photo-05.jpg", "Built-in shelves and a short stair in a white-paneled room"),
+    image("main", "06-photo-06.jpg", "Bedroom with a black four-poster bed and plaid bedding"),
+    image("main", "07-photo-07.jpg", "Attic room with black-and-white buffalo-check walls and a window bench"),
+    image("main", "08-photo-08.jpg", "Attic room with buffalo-check walls, a bench and an exercise bar"),
   ],
 };

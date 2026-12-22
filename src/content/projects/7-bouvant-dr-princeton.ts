@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "7-bouvant-dr-princeton",
   title: "7 Bouvant Dr, Princeton",
   description:
-    "7 Bouvant Dr in Princeton — listing photography for Yael Zakut, January 2025.",
+    "Real estate photography of 7 Bouvant Dr, a contemporary home with a sunken living room and an in-ground pool in Princeton, NJ, listed by Yael Zakut and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Yael Zakut's listing in January 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 7 Bouvant Dr in January 2025.",
+    "The photos show a gray contemporary home on a wooded lot, a sunroom-style entry, a sunken living room with a sleek fireplace, bright rooms with wood floors and a backyard pool under winter covers.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "7 Bouvant Dr, Princeton — photo 1"),
-    image("main", "02-photo-02.jpg", "7 Bouvant Dr, Princeton — photo 2"),
-    image("main", "03-photo-03.jpg", "7 Bouvant Dr, Princeton — photo 3"),
-    image("main", "04-photo-04.jpg", "7 Bouvant Dr, Princeton — photo 4"),
-    image("main", "05-photo-05.jpg", "7 Bouvant Dr, Princeton — photo 5"),
-    image("main", "06-photo-06.jpg", "7 Bouvant Dr, Princeton — photo 6"),
-    image("main", "07-photo-07.jpg", "7 Bouvant Dr, Princeton — photo 7"),
-    image("main", "08-photo-08.jpg", "7 Bouvant Dr, Princeton — photo 8"),
+    image("main", "01-photo-01.jpg", "Contemporary gray home with angled rooflines on a snowy wooded lot"),
+    image("main", "02-photo-02.jpg", "Glass-roofed entry hall with white tile floor"),
+    image("main", "03-photo-03.jpg", "Open staircase with wood treads and white walls"),
+    image("main", "04-photo-04.jpg", "Sunken living room with a modern fireplace and wood floors"),
+    image("main", "05-photo-05.jpg", "Bright room with a wood-paneled fireplace wall and a ceiling fan"),
+    image("main", "06-photo-06.jpg", "Room with a skylight and white walls"),
+    image("main", "07-photo-07.jpg", "Bathroom with a white vanity and a glass shower"),
+    image("main", "08-photo-08.jpg", "Rear of the home with a covered pool in a snowy yard"),
   ],
 };

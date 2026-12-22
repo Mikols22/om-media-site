@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "155-buckshire-dr-holland",
   title: "155 Buckshire Dr, Holland",
   description:
-    "155 Buckshire Dr in Holland — listing photography for Kurt Marhefka, September 2024.",
+    "Real estate photography of 155 Buckshire Dr, a Cape Cod home with a stone-accented porch and a large backyard in Holland, PA, listed by Kurt Marhefka and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Kurt Marhefka's listing in September 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 155 Buckshire Dr in September 2024.",
+    "The photos show a Cape Cod with dormers and a stone-columned entry, a white kitchen with an island, an open dining room, comfortable bedrooms, a brick fireplace family room and a sweeping backyard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "155 Buckshire Dr, Holland — photo 1"),
-    image("main", "02-photo-02.jpg", "155 Buckshire Dr, Holland — photo 2"),
-    image("main", "03-photo-03.jpg", "155 Buckshire Dr, Holland — photo 3"),
-    image("main", "04-photo-04.jpg", "155 Buckshire Dr, Holland — photo 4"),
-    image("main", "05-photo-05.jpg", "155 Buckshire Dr, Holland — photo 5"),
-    image("main", "06-photo-06.jpg", "155 Buckshire Dr, Holland — photo 6"),
-    image("main", "07-photo-07.jpg", "155 Buckshire Dr, Holland — photo 7"),
-    image("main", "08-photo-08.jpg", "155 Buckshire Dr, Holland — photo 8"),
+    image("main", "01-photo-01.jpg", "Cape Cod home with dormers and a green lawn"),
+    image("main", "02-photo-02.jpg", "Covered front entry with stone columns and a black door"),
+    image("main", "03-photo-03.jpg", "White kitchen with an island and breakfast seating"),
+    image("main", "04-photo-04.jpg", "Wide backyard and the rear of the home"),
+    image("main", "05-photo-05.jpg", "Bedroom with a wood bed and dresser"),
+    image("main", "06-photo-06.jpg", "Bedroom with pink walls and a floral bedspread"),
+    image("main", "07-photo-07.jpg", "Open kitchen and dining area with a wood table and pendant lights"),
+    image("main", "08-photo-08.jpg", "Family room with a brick fireplace and wood floors"),
   ],
 };

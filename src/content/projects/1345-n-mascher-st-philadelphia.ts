@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1345-n-mascher-st-philadelphia",
   title: "1345 N Mascher St, Philadelphia",
   description:
-    "1345 N Mascher St in Philadelphia — listing photography for Juliana Martell, May 2024.",
+    "Real estate photography of 1345 N Mascher St, a renovated rowhome with a blue front door in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in May 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1345 N Mascher St in May 2024.",
+    "The photos show a rowhome with a blue door, an open living and dining space with wood floors, a modern staircase, crisp white baths and a white kitchen with stainless appliances.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1345 N Mascher St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1345 N Mascher St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1345 N Mascher St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1345 N Mascher St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1345 N Mascher St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1345 N Mascher St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1345 N Mascher St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1345 N Mascher St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Rowhome façade with a blue front door"),
+    image("main", "02-photo-02.jpg", "Open living and dining area with a modern stair railing"),
+    image("main", "03-photo-03.jpg", "Staircase with dark treads and white walls"),
+    image("main", "04-photo-04.jpg", "Bathroom with white tile and a glass shower"),
+    image("main", "05-photo-05.jpg", "Bathroom with a white vanity and toilet"),
+    image("main", "06-photo-06.jpg", "Bathroom with a white tub and tile"),
+    image("main", "07-photo-07.jpg", "White kitchen with stainless appliances and a staircase"),
+    image("main", "08-photo-08.jpg", "Living room with a blue sofa and colorful rug"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "902-bayard-st-bristol",
   title: "902 Bayard St, Bristol",
   description:
-    "902 Bayard St in Bristol — listing photography for Martin Millner, September 2024.",
+    "Real estate photography of 902 Bayard St, a brick ranch with hardwood floors and a wide yard in Bristol, PA, listed by Martin Millner and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Martin Millner's listing in September 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 902 Bayard St in September 2024.",
+    "The photos show a brick ranch on a broad lawn, sunny rooms with hardwood floors and arched doorways, a kitchen with wood cabinets, a retro pink-and-turquoise bath and a wood-paneled laundry room.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "902 Bayard St, Bristol — photo 1"),
-    image("main", "02-photo-02.jpg", "902 Bayard St, Bristol — photo 2"),
-    image("main", "03-photo-03.jpg", "902 Bayard St, Bristol — photo 3"),
-    image("main", "04-photo-04.jpg", "902 Bayard St, Bristol — photo 4"),
-    image("main", "05-photo-05.jpg", "902 Bayard St, Bristol — photo 5"),
-    image("main", "06-photo-06.jpg", "902 Bayard St, Bristol — photo 6"),
-    image("main", "07-photo-07.jpg", "902 Bayard St, Bristol — photo 7"),
-    image("main", "08-photo-08.jpg", "902 Bayard St, Bristol — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick ranch home with a wide front lawn under a blue sky"),
+    image("main", "02-photo-02.jpg", "Living room with hardwood floors and a picture window"),
+    image("main", "03-photo-03.jpg", "Room with an arched doorway and hardwood floors"),
+    image("main", "04-photo-04.jpg", "Kitchen with wood cabinets and white appliances"),
+    image("main", "05-photo-05.jpg", "Bedroom with pale blue walls and hardwood floors"),
+    image("main", "06-photo-06.jpg", "Retro bathroom with pink tile and turquoise walls"),
+    image("main", "07-photo-07.jpg", "Wood-paneled laundry room with a washer and dryer"),
+    image("main", "08-photo-08.jpg", "Side yard and the back of the house on a sunny day"),
   ],
 };

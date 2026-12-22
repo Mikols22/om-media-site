@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "130-cleveland-rd-princeton",
   title: "130 Cleveland Rd, Princeton",
   description:
-    "130 Cleveland Rd in Princeton — listing photography for Yael Zakut, June 2024.",
+    "Real estate photography of 130 Cleveland Rd, a yellow colonial with a renovated white-and-blue kitchen and a red barn in Princeton, NJ, listed by Yael Zakut and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Yael Zakut's listing in June 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 130 Cleveland Rd in June 2024.",
+    "The photos show a classic yellow colonial with a brick walk, a white kitchen with a blue island, a bright living room, a serene primary bedroom, lush gardens and a red barn on the property.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "130 Cleveland Rd, Princeton — photo 1"),
-    image("main", "02-photo-02.jpg", "130 Cleveland Rd, Princeton — photo 2"),
-    image("main", "03-photo-03.jpg", "130 Cleveland Rd, Princeton — photo 3"),
-    image("main", "04-photo-04.jpg", "130 Cleveland Rd, Princeton — photo 4"),
-    image("main", "05-photo-05.jpg", "130 Cleveland Rd, Princeton — photo 5"),
-    image("main", "06-photo-06.jpg", "130 Cleveland Rd, Princeton — photo 6"),
-    image("main", "07-photo-07.jpg", "130 Cleveland Rd, Princeton — photo 7"),
-    image("main", "08-photo-08.jpg", "130 Cleveland Rd, Princeton — photo 8"),
+    image("main", "01-photo-01.jpg", "Yellow colonial home with a brick front walk and mature trees"),
+    image("main", "02-photo-02.jpg", "White kitchen with a blue island and pendant lights"),
+    image("main", "03-photo-03.jpg", "Living room with white sofas, built-ins and a TV"),
+    image("main", "04-photo-04.jpg", "Bedroom with a ceiling fan and white bedding"),
+    image("main", "05-photo-05.jpg", "Kitchen with white cabinets, stainless appliances and a blue island"),
+    image("main", "06-photo-06.jpg", "Kitchen sink beneath windows looking out to greenery"),
+    image("main", "07-photo-07.jpg", "Lush backyard garden with a lawn and trees"),
+    image("main", "08-photo-08.jpg", "Red barn on a green lawn"),
   ],
 };

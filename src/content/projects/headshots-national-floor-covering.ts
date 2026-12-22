@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "headshots-national-floor-covering",
   title: "Headshots — National Floor Covering Company",
   description:
-    "Studio headshots for National Floor Covering Company, shot on a timber backdrop.",
+    "Professional headshot photography for National Floor Covering Company in Doylestown, PA, shot on a timber backdrop and clean white background by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,13 +42,14 @@ export const project: Project = {
   ],
 
   intro: [
-    "Relaxed, smiling portraits made against the studio's timber backdrop for the company's website and sales materials.",
+    "OM Media photographed headshots for National Floor Covering Company in November 2024.",
+    "The set includes warm, approachable portraits on a vertical timber backdrop and crisp versions on white.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Headshots — National Floor Covering Company — photo 1"),
-    image("main", "02-photo-02.jpg", "Headshots — National Floor Covering Company — photo 2"),
-    image("main", "03-photo-03.jpg", "Headshots — National Floor Covering Company — photo 3"),
-    image("main", "04-photo-04.jpg", "Headshots — National Floor Covering Company — photo 4"),
+    image("main", "01-photo-01.jpg", "Smiling headshot in a navy shirt against a dark timber backdrop"),
+    image("main", "02-photo-02.jpg", "Headshot in a navy shirt in front of vertical wood slats"),
+    image("main", "03-photo-03.jpg", "Headshot in a navy shirt on a white background"),
+    image("main", "04-photo-04.jpg", "Wide headshot in a navy shirt on a clean white background"),
   ],
 };

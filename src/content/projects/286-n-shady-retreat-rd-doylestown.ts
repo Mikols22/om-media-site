@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "286-n-shady-retreat-rd-doylestown",
   title: "286 N Shady Retreat Rd, Doylestown",
   description:
-    "286 N Shady Retreat Rd in Doylestown — listing photography for Clinton Polchan, December 2024.",
+    "Real estate photography of 286 N Shady Retreat Rd, a ranch home on a wooded lot in Doylestown, PA, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in December 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 286 N Shady Retreat Rd in December 2024.",
+    "The photos show a kitchen with warm wood cabinets, a bright family room, a vintage-tiled bath, a full basement and a ranch home on a wooded lot under fresh snow, including a drone view.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "286 N Shady Retreat Rd, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "286 N Shady Retreat Rd, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "286 N Shady Retreat Rd, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "286 N Shady Retreat Rd, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "286 N Shady Retreat Rd, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "286 N Shady Retreat Rd, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "286 N Shady Retreat Rd, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "286 N Shady Retreat Rd, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Kitchen with wood cabinets, white appliances and a chandelier"),
+    image("main", "02-photo-02.jpg", "Bright family room with yellow walls and large windows"),
+    image("main", "03-photo-03.jpg", "Bathroom with green tile, a wood vanity and a view into the kitchen"),
+    image("main", "04-photo-04.jpg", "Unfinished basement with exposed beams and utilities"),
+    image("main", "05-photo-05.jpg", "Side of the home with a stone chimney in a snowy yard"),
+    image("main", "06-photo-06.jpg", "Rear of the ranch home with a deck in a snowy wooded yard"),
+    image("main", "07-photo-07.jpg", "Home set among tall trees with snow on the ground"),
+    image("main", "08-photo-08.jpg", "Overhead drone view of the wooded lot"),
   ],
 };

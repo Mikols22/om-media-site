@@ -14,9 +14,10 @@
     "Headshots",
     "Portrait photography"
   ],
-  "description": "Bright, informal headshots for the team at Associated Design Studio.",
+  "description": "Bright, informal headshot photography for the team at Associated Design Studio in Doylestown, PA, photographed by OM Media.",
   "intro": [
-    "A design studio wanted portraits with some warmth in them, so these lean light and relaxed — white backgrounds and natural expressions rather than the formal corporate look."
+    "OM Media photographed headshots for Associated Design Studio in May and October 2024.",
+    "The set includes natural-light portraits against wood, greenery and white walls, a black-and-white option, and clean studio headshots on white."
   ],
   "shoots": [
     {
@@ -31,27 +32,27 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Headshots — Associated Design Studio — photo 1"
+          "alt": "Smiling headshot in a white top against a dark wood background"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "Headshots — Associated Design Studio — photo 2"
+          "alt": "Smiling headshot in a blue patterned top against white"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "Headshots — Associated Design Studio — photo 3"
+          "alt": "Black-and-white portrait with arms crossed"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "Headshots — Associated Design Studio — photo 4"
+          "alt": "Smiling headshot in a white top in soft natural light"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "Headshots — Associated Design Studio — photo 5"
+          "alt": "Smiling headshot in front of green leaves"
         }
       ]
     },
@@ -67,27 +68,27 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "Headshots — Associated Design Studio — photo 1"
+          "alt": "Smiling headshot in a lavender top on white"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "Headshots — Associated Design Studio — photo 2"
+          "alt": "Headshot in a lavender top on a white background"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "Headshots — Associated Design Studio — photo 3"
+          "alt": "Studio headshot in a black blouse on white"
         },
         {
           "n": 6,
           "name": "photo-04",
-          "alt": "Headshots — Associated Design Studio — photo 4"
+          "alt": "Smiling studio headshot in a black blouse on white"
         },
         {
           "n": 8,
           "name": "photo-05",
-          "alt": "Headshots — Associated Design Studio — photo 5"
+          "alt": "Wide studio headshot in a black blouse on a white background"
         }
       ]
     }

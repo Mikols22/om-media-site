@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-chalfont-september-2024",
-  "title": "A Home in Chalfont — September 2024",
+  "title": "A Country Home in Rolling Woods — Chalfont",
   "type": "Commercial",
   "locality": "Chalfont, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Chalfont, photographed in September 2024.",
+  "description": "Real estate photography of a white country home surrounded by rolling wooded land in Chalfont, PA, with sweeping drone views, photographed by OM Media.",
   "intro": [
-    "Residential photography in Chalfont: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Chalfont home in September 2024.",
+    "The photos show aerial views over rolling green woods and fields, the white home on its open lawn, a stone outdoor fireplace and the property at golden hour."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Chalfont — photo 1"
+          "alt": "Aerial view of rolling wooded countryside"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "A home in Chalfont — photo 2"
+          "alt": "Aerial view of the home among trees and open lawn"
         },
         {
           "n": 23,
           "name": "photo-03",
-          "alt": "A home in Chalfont — photo 3"
+          "alt": "Aerial view of the property and neighboring fields"
         },
         {
           "n": 34,
           "name": "photo-04",
-          "alt": "A home in Chalfont — photo 4"
+          "alt": "Aerial view of the white home and lawn at sunset"
         },
         {
           "n": 44,
           "name": "photo-05",
-          "alt": "A home in Chalfont — photo 5"
+          "alt": "Aerial view of the home in a wide wooded landscape at dusk"
         },
         {
           "n": 55,
           "name": "photo-06",
-          "alt": "A home in Chalfont — photo 6"
+          "alt": "Stone outdoor fireplace among evergreens"
         },
         {
           "n": 66,
           "name": "photo-07",
-          "alt": "A home in Chalfont — photo 7"
+          "alt": "Rear of the house across a wide lawn"
         },
         {
           "n": 77,
           "name": "photo-08",
-          "alt": "A home in Chalfont — photo 8"
+          "alt": "Side view of the home and lawn framed by trees"
         }
       ]
     }

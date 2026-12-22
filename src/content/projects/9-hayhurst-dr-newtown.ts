@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "9-hayhurst-dr-newtown",
   title: "9 Hayhurst Dr, Newtown",
   description:
-    "9 Hayhurst Dr in Newtown — listing photography for Lorraine Eastman, October 2024.",
+    "Real estate photography of 9 Hayhurst Dr, a home on open farmland with a gazebo and sweeping fall views in Newtown, PA, listed by Lorraine Eastman and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Lorraine Eastman's listing in October 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 9 Hayhurst Dr in October 2024.",
+    "The photos show a country lane setting, a kitchen with open shelving and a stainless range, a bright living room, a wood-lined sauna, a garden gazebo and drone views over autumn fields.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "9 Hayhurst Dr, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "9 Hayhurst Dr, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "9 Hayhurst Dr, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "9 Hayhurst Dr, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "9 Hayhurst Dr, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "9 Hayhurst Dr, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "9 Hayhurst Dr, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "9 Hayhurst Dr, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Home set back from a country lane with a split-rail fence"),
+    image("main", "02-photo-02.jpg", "Kitchen corner with green cabinets and open wood shelving"),
+    image("main", "03-photo-03.jpg", "Kitchen with a stainless range, open shelves and wood floors"),
+    image("main", "04-photo-04.jpg", "Bright living room with teal chairs and a white fireplace"),
+    image("main", "05-photo-05.jpg", "Wood-lined sauna with a bench"),
+    image("main", "06-photo-06.jpg", "Gazebo on a lawn overlooking open fields"),
+    image("main", "07-photo-07.jpg", "Row of golden autumn trees beside a path"),
+    image("main", "08-photo-08.jpg", "Aerial view of the property and surrounding autumn countryside"),
   ],
 };

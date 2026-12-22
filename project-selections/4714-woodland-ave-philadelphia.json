@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "4714 Woodland Ave in Philadelphia — listing photography for Juliana Martell, June 2024.",
+  "description": "Real estate photography of 4714 Woodland Ave, a brick building in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in June 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 4714 Woodland Ave in June 2024.",
+    "The photos show the brick façade with a gated entry, bright living spaces with plants and color, a bedroom with a green bedspread, a kitchen and a green rear yard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "4714 Woodland Ave, Philadelphia — photo 1"
+          "alt": "Brick building façade with an iron railing and steps"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "4714 Woodland Ave, Philadelphia — photo 2"
+          "alt": "Living room with a green sofa, plants and wood floors"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "4714 Woodland Ave, Philadelphia — photo 3"
+          "alt": "Bedroom with a green bedspread, plants and a pink lantern"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "4714 Woodland Ave, Philadelphia — photo 4"
+          "alt": "Kitchen with open shelving and a tile floor"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "4714 Woodland Ave, Philadelphia — photo 5"
+          "alt": "Open living and kitchen area with wood floors"
         },
         {
           "n": 34,
           "name": "photo-06",
-          "alt": "4714 Woodland Ave, Philadelphia — photo 6"
+          "alt": "Overgrown rear yard with greenery"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "4714 Woodland Ave, Philadelphia — photo 7"
+          "alt": "Side view of the brick building"
         },
         {
           "n": 47,
           "name": "photo-08",
-          "alt": "4714 Woodland Ave, Philadelphia — photo 8"
+          "alt": "Front of the building and sidewalk"
         }
       ]
     }

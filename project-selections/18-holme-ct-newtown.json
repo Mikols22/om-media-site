@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "18 Holme Ct in Newtown — listing photography for Mesina Rutstein, January 2025.",
+  "description": "Real estate photography of 18 Holme Ct, a home with a grand double staircase in Newtown, PA, listed by Mesina Rutstein and photographed by OM Media.",
   "intro": [
-    "Photographed for Mesina Rutstein's listing in January 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 18 Holme Ct in January 2025.",
+    "The photos show a sweeping double staircase in a two-story foyer, a formal living room, a dining room with a chandelier, an open kitchen with an island and a wood-paneled home office."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "18 Holme Ct, Newtown — photo 1"
+          "alt": "Two-story foyer with a curved staircase and a grand piano"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "18 Holme Ct, Newtown — photo 2"
+          "alt": "Grand double staircase rising from a bright entry hall"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "18 Holme Ct, Newtown — photo 3"
+          "alt": "Formal living room with sofas, a coffee table and tall windows"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "18 Holme Ct, Newtown — photo 4"
+          "alt": "Kitchen and breakfast area with wood cabinets and a chandelier"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "18 Holme Ct, Newtown — photo 5"
+          "alt": "Dining room with a chandelier, wood table and upholstered chairs"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "18 Holme Ct, Newtown — photo 6"
+          "alt": "Formal dining room with dark walls, wainscoting and a chandelier"
         },
         {
           "n": 21,
           "name": "photo-07",
-          "alt": "18 Holme Ct, Newtown — photo 7"
+          "alt": "Open kitchen with a large island and bar seating"
         },
         {
           "n": 24,
           "name": "photo-08",
-          "alt": "18 Holme Ct, Newtown — photo 8"
+          "alt": "Home office with dark wood built-in bookshelves and a desk"
         }
       ]
     }

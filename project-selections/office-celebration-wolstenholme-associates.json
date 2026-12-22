@@ -14,9 +14,10 @@
   "services": [
     "Event photography"
   ],
-  "description": "An outdoor celebration for Wolstenholme Associates in Doylestown.",
+  "description": "Event photography of an outdoor office celebration for Wolstenholme Associates in Doylestown, PA, photographed by OM Media.",
   "intro": [
-    "A relaxed evening event in the firm's garden — guests, food and conversation photographed as it happened."
+    "OM Media photographed this Wolstenholme Associates celebration in Doylestown in October 2024.",
+    "The photos capture guests gathered under trees and umbrellas, a well-stocked bar, lawn games and the firm's stone building with its balcony."
   ],
   "shoots": [
     {
@@ -31,32 +32,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "An Office Celebration — Wolstenholme Associates — photo 1"
+          "alt": "Group of guests posing together outdoors"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "An Office Celebration — Wolstenholme Associates — photo 2"
+          "alt": "Guests gathered in a garden under trees"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "An Office Celebration — Wolstenholme Associates — photo 3"
+          "alt": "Guests at a cocktail table beneath a blue umbrella"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "An Office Celebration — Wolstenholme Associates — photo 4"
+          "alt": "Bar with bottles, glasses and a bartender"
         },
         {
           "n": 5,
           "name": "photo-05",
-          "alt": "An Office Celebration — Wolstenholme Associates — photo 5"
+          "alt": "Guest playing a lawn game beside a stone building"
         },
         {
           "n": 6,
           "name": "photo-06",
-          "alt": "An Office Celebration — Wolstenholme Associates — photo 6"
+          "alt": "Stone building with a balcony and green trim"
         }
       ]
     }

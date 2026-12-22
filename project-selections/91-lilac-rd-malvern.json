@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "91 Lilac Rd in Malvern — listing photography for Mark Hildebrand, September 2024.",
+  "description": "Real estate photography of 91 Lilac Rd, a home with a white marble-look kitchen and a community pool in Malvern, PA, listed by Mark Hildebrand and photographed by OM Media.",
   "intro": [
-    "Photographed for Mark Hildebrand's listing in September 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 91 Lilac Rd in September 2024.",
+    "The photos show a home with a landscaped front, a living room with an arched window, a white kitchen with a large island, a cheerful nursery, a double-vanity bath and a sparkling community pool."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "91 Lilac Rd, Malvern — photo 1"
+          "alt": "Home with a landscaped front yard under a blue sky"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "91 Lilac Rd, Malvern — photo 2"
+          "alt": "Living room with an arched window and comfortable seating"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "91 Lilac Rd, Malvern — photo 3"
+          "alt": "White kitchen with a large island and wall ovens"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "91 Lilac Rd, Malvern — photo 4"
+          "alt": "Powder room with a pedestal sink and oval mirror"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "91 Lilac Rd, Malvern — photo 5"
+          "alt": "Unfinished basement with storage and play space"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "91 Lilac Rd, Malvern — photo 6"
+          "alt": "Nursery with a white crib and armchair"
         },
         {
           "n": 30,
           "name": "photo-07",
-          "alt": "91 Lilac Rd, Malvern — photo 7"
+          "alt": "Bathroom with a double vanity and soaking tub"
         },
         {
           "n": 35,
           "name": "photo-08",
-          "alt": "91 Lilac Rd, Malvern — photo 8"
+          "alt": "Outdoor swimming pool with lounge chairs"
         }
       ]
     }

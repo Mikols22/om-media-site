@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "headshots-show-the-bows",
   title: "Headshots — Show The Bows",
   description:
-    "Portraits for the founders of Show The Bows, shot together and individually.",
+    "Headshot photography for the founders of Show The Bows in Doylestown, PA, photographed together and individually by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,13 +42,14 @@ export const project: Project = {
   ],
 
   intro: [
-    "A small business run by two people needs them photographed both ways — side by side for the brand story and alone for everything else.",
+    "OM Media photographed the Show The Bows founders in September 2024.",
+    "The set includes a bright joint portrait and individual headshots against a clean white wall with flowering branches.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Headshots — Show The Bows — photo 1"),
-    image("main", "02-photo-02.jpg", "Headshots — Show The Bows — photo 2"),
-    image("main", "03-photo-03.jpg", "Headshots — Show The Bows — photo 3"),
-    image("main", "04-photo-04.jpg", "Headshots — Show The Bows — photo 4"),
+    image("main", "01-photo-01.jpg", "Two founders posing together smiling against a white wall with flowers"),
+    image("main", "02-photo-02.jpg", "Smiling headshot in a black top beside purple flowers"),
+    image("main", "03-photo-03.jpg", "Headshot in a black top against a white wall with flowers"),
+    image("main", "04-photo-04.jpg", "Smiling headshot in a white blouse beside purple flowers"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "111 Winstead Dr in Westampton — listing photography for Tara DiBianca-Coldwell Banker Hearthside, August 2024.",
+  "description": "Real estate photography of 111 Winstead Dr, a townhome with a bright living room and private patio in Westampton, NJ, listed by Tara DiBianca of Coldwell Banker Hearthside and photographed by OM Media.",
   "intro": [
-    "Photographed for Tara DiBianca-Coldwell Banker Hearthside's listing in August 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 111 Winstead Dr in August 2024.",
+    "The photos show a townhome with a shady front lawn, a bright living room with a fireplace, an open dining area, comfortable bedrooms, refreshed baths and a fenced patio under the trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "111 Winstead Dr, Westampton — photo 1"
+          "alt": "Townhome exterior with a shade tree and driveway"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "111 Winstead Dr, Westampton — photo 2"
+          "alt": "Living room with a fireplace, gray sofa and shelving"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "111 Winstead Dr, Westampton — photo 3"
+          "alt": "Dining area with a white table and wood-look floors"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "111 Winstead Dr, Westampton — photo 4"
+          "alt": "Bedroom with a ceiling fan and white closet doors"
         },
         {
           "n": 13,
           "name": "photo-05",
-          "alt": "111 Winstead Dr, Westampton — photo 5"
+          "alt": "Bathroom with a wood vanity and sage-green walls"
         },
         {
           "n": 16,
           "name": "photo-06",
-          "alt": "111 Winstead Dr, Westampton — photo 6"
+          "alt": "Powder room with a pedestal sink"
         },
         {
           "n": 19,
           "name": "photo-07",
-          "alt": "111 Winstead Dr, Westampton — photo 7"
+          "alt": "Rear of the townhome with a fenced patio"
         },
         {
           "n": 22,
           "name": "photo-08",
-          "alt": "111 Winstead Dr, Westampton — photo 8"
+          "alt": "Fenced patio with seating beneath tall trees"
         }
       ]
     }

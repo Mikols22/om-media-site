@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2302 April Dr in Jamison — listing photography for Lisa Povlow, October 2024.",
+  "description": "Real estate photography of 2302 April Dr, a stone-front colonial on a wooded lot with a patio and fire pit in Jamison, PA, listed by Lisa Povlow and photographed by OM Media.",
   "intro": [
-    "Photographed for Lisa Povlow's listing in October 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2302 April Dr in October 2024.",
+    "The photos show a stone-front colonial surrounded by autumn woods, a patio with seating, a two-story foyer with a curved staircase, a sunlit breakfast room, a soaking-tub bath and a spacious basement."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2302 April Dr, Jamison — photo 1"
+          "alt": "Stone-front colonial home on a green lawn"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "2302 April Dr, Jamison — photo 2"
+          "alt": "Aerial view of the home among autumn trees"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "2302 April Dr, Jamison — photo 3"
+          "alt": "Backyard patio with outdoor seating and lawn"
         },
         {
           "n": 27,
           "name": "photo-04",
-          "alt": "2302 April Dr, Jamison — photo 4"
+          "alt": "Two-story foyer with a staircase and chandelier"
         },
         {
           "n": 36,
           "name": "photo-05",
-          "alt": "2302 April Dr, Jamison — photo 5"
+          "alt": "Breakfast room with a table and walls of windows"
         },
         {
           "n": 45,
           "name": "photo-06",
-          "alt": "2302 April Dr, Jamison — photo 6"
+          "alt": "Upstairs landing with a curved railing"
         },
         {
           "n": 53,
           "name": "photo-07",
-          "alt": "2302 April Dr, Jamison — photo 7"
+          "alt": "Bathroom with a soaking tub and wood vanity"
         },
         {
           "n": 62,
           "name": "photo-08",
-          "alt": "2302 April Dr, Jamison — photo 8"
+          "alt": "Unfinished basement with open space and storage"
         }
       ]
     }

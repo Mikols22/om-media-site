@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-ivyland-may-2024",
-  "title": "A Home in Ivyland — May 2024",
+  "title": "A Bright Modern Townhome — Ivyland",
   "type": "Commercial",
   "locality": "Ivyland, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Ivyland, photographed in May 2024.",
+  "description": "Real estate photography of a bright modern townhome with a white kitchen and open living spaces in Ivyland, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Ivyland: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Ivyland townhome in May 2024.",
+    "The photos show a townhome row with garages, a light-filled staircase, a white kitchen with a long island and bar seating, a dark-tiled bath, a living room with a fireplace and green open space nearby."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Ivyland — photo 1"
+          "alt": "Row of townhomes with attached garages"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A home in Ivyland — photo 2"
+          "alt": "Staircase with light carpet and white railing"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "A home in Ivyland — photo 3"
+          "alt": "White kitchen with stainless appliances and an island"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "A home in Ivyland — photo 4"
+          "alt": "Kitchen island with bar seating and pendant lights"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "A home in Ivyland — photo 5"
+          "alt": "Bathroom with a soaking tub and dark-tiled shower"
         },
         {
           "n": 33,
           "name": "photo-06",
-          "alt": "A home in Ivyland — photo 6"
+          "alt": "Staircase leading to a living room with a TV"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "A home in Ivyland — photo 7"
+          "alt": "Living room with a fireplace and wall-mounted TV"
         },
         {
           "n": 46,
           "name": "photo-08",
-          "alt": "A home in Ivyland — photo 8"
+          "alt": "Wide green lawn with a large tree"
         }
       ]
     }

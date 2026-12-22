@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "C1 ZONING*** in Jamison — listing photography for Lisa Povlow, July 2024.",
+  "description": "Real estate photography of a commercial property with C1 zoning in Jamison, PA, including office space and drone views of the site, listed by Lisa Povlow and photographed by OM Media.",
   "intro": [
-    "Photographed for Lisa Povlow's listing in July 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Jamison commercial property in July 2024.",
+    "The photos show aerial views of the site and nearby roads, an office with a conference table, a kitchen, a dining hall, a brick building and the lot."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Commercial Property — Jamison — photo 1"
+          "alt": "Aerial view of the commercial area and surrounding roads"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A Commercial Property — Jamison — photo 2"
+          "alt": "Aerial view along the main road and nearby buildings"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "A Commercial Property — Jamison — photo 3"
+          "alt": "Office with a conference table and wood floors"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "A Commercial Property — Jamison — photo 4"
+          "alt": "Hallway and kitchen area with wood cabinets"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "A Commercial Property — Jamison — photo 5"
+          "alt": "Dining hall with tables, chairs and a beamed ceiling"
         },
         {
           "n": 29,
           "name": "photo-06",
-          "alt": "A Commercial Property — Jamison — photo 6"
+          "alt": "Aerial view of the property beside open fields"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "A Commercial Property — Jamison — photo 7"
+          "alt": "Brick building with a covered entry and lawn"
         },
         {
           "n": 40,
           "name": "photo-08",
-          "alt": "A Commercial Property — Jamison — photo 8"
+          "alt": "Aerial view of the parking lot with vehicles"
         }
       ]
     }

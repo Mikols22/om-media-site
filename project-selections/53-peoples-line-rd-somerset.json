@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "53 Peoples Line Rd in Somerset — listing photography for Janet Stefandl-Compass, August 2024.",
+  "description": "Real estate photography of 53 Peoples Line Rd, a white colonial with a pool and pergola in Somerset, NJ, listed by Janet Stefandl of Compass and photographed by OM Media.",
   "intro": [
-    "Photographed for Janet Stefandl-Compass's listing in August 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 53 Peoples Line Rd in August 2024.",
+    "The photos show a white colonial on a broad lawn, a two-story family room with a dark accent wall, a finished lower level, bright bedrooms and a backyard with a pergola and in-ground pool."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "53 Peoples Line Rd, Somerset — photo 1"
+          "alt": "White colonial home with a manicured front lawn"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "53 Peoples Line Rd, Somerset — photo 2"
+          "alt": "Bathroom with a white vanity and black faucet"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "53 Peoples Line Rd, Somerset — photo 3"
+          "alt": "Two-story family room with a dark accent wall and wood floors"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "53 Peoples Line Rd, Somerset — photo 4"
+          "alt": "Finished lower level with carpet and a staircase"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "53 Peoples Line Rd, Somerset — photo 5"
+          "alt": "Open basement recreation space with carpet"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "53 Peoples Line Rd, Somerset — photo 6"
+          "alt": "Bedroom with light blue walls and a window"
         },
         {
           "n": 35,
           "name": "photo-07",
-          "alt": "53 Peoples Line Rd, Somerset — photo 7"
+          "alt": "Pergola and paver patio beside an in-ground pool"
         },
         {
           "n": 41,
           "name": "photo-08",
-          "alt": "53 Peoples Line Rd, Somerset — photo 8"
+          "alt": "Side of the home with an attached garage and driveway"
         }
       ]
     }

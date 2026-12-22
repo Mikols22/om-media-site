@@ -1,6 +1,6 @@
 {
   "slug": "living-room-bath-jamison",
-  "title": "A Living Room and Bath — Jamison",
+  "title": "A Bright White Living Room and Kitchen — Jamison",
   "type": "Commercial",
   "locality": "Jamison, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A white living room with arched windows and a renovated bath in Jamison.",
+  "description": "Interior photography of a bright white living room with arched windows, an open white kitchen and a renovated bath in Jamison, PA, photographed by OM Media.",
   "intro": [
-    "Bright, simple rooms with a homeowner at ease in them."
+    "OM Media photographed this Jamison interior in June 2024.",
+    "The photos show a living room with arched windows and a fireplace, a white kitchen with a dark island and brass pendants, layered neutral seating and a warm renovated bath."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Living Room and Bath — Jamison — photo 1"
+          "alt": "White living room with a fireplace, arched windows and lanterns"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A Living Room and Bath — Jamison — photo 2"
+          "alt": "White kitchen with a dark island and brass pendant lights"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "A Living Room and Bath — Jamison — photo 3"
+          "alt": "Living room seating with a leather ottoman"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "A Living Room and Bath — Jamison — photo 4"
+          "alt": "Kitchen island with bar stools and brass pendants"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "A Living Room and Bath — Jamison — photo 5"
+          "alt": "Arched window wall above a fireplace and dining table"
         },
         {
           "n": 19,
           "name": "photo-06",
-          "alt": "A Living Room and Bath — Jamison — photo 6"
+          "alt": "White kitchen with a dark island and yellow pendant lights"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "A Living Room and Bath — Jamison — photo 7"
+          "alt": "Woven armchair beside a bright window"
         },
         {
           "n": 26,
           "name": "photo-08",
-          "alt": "A Living Room and Bath — Jamison — photo 8"
+          "alt": "Bathroom with a dark vanity and warm lighting"
         }
       ]
     }

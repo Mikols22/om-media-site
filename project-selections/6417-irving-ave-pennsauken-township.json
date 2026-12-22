@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6417 Irving Ave in Pennsauken Township — listing photography for Charlie Rushing, February 2025.",
+  "description": "Real estate photography of 6417 Irving Ave, a two-story home on a corner lot in Pennsauken Township, NJ, listed by Charlie Rushing and photographed by OM Media.",
   "intro": [
-    "Photographed for Charlie Rushing's listing in February 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 6417 Irving Ave in February 2025.",
+    "The photos show the home's front and corner-lot views, a sitting room with built-in shelving, comfortable bedrooms, two bathrooms and an eat-in kitchen."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "6417 Irving Ave, Pennsauken Township — photo 1"
+          "alt": "Front of a two-story home with mature trees under a blue sky"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "6417 Irving Ave, Pennsauken Township — photo 2"
+          "alt": "Street-corner view of the home and its front yard"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "6417 Irving Ave, Pennsauken Township — photo 3"
+          "alt": "Bathroom with a pedestal sink and a patterned shower curtain"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "6417 Irving Ave, Pennsauken Township — photo 4"
+          "alt": "Sitting room with wood built-in shelving and a rug"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "6417 Irving Ave, Pennsauken Township — photo 5"
+          "alt": "Bedroom with a ceiling fan and soft bedding"
         },
         {
           "n": 18,
           "name": "photo-06",
-          "alt": "6417 Irving Ave, Pennsauken Township — photo 6"
+          "alt": "Room with blue curtains and a wood dresser"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "6417 Irving Ave, Pennsauken Township — photo 7"
+          "alt": "Bathroom with green walls, a vanity and shelving"
         },
         {
           "n": 25,
           "name": "photo-08",
-          "alt": "6417 Irving Ave, Pennsauken Township — photo 8"
+          "alt": "Dining area with a table and chairs near the kitchen"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "100 S State St in Newtown — listing photography for Madeline Jones, September 2024.",
+  "description": "Real estate photography of 100 S State St and its historic surroundings in Newtown, PA, listed by Madeline Jones and photographed by OM Media.",
   "intro": [
-    "Photographed for Madeline Jones's listing in September 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 100 S State St in September 2024.",
+    "The photos capture Newtown's historic streetscape — brick and clapboard homes, classic front doors and porches, flag-lined walks and old-fashioned street lamps."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "100 S State St, Newtown — photo 1"
+          "alt": "Historic brick home with a front porch on a tree-lined street"
         },
         {
           "n": 21,
           "name": "photo-02",
-          "alt": "100 S State St, Newtown — photo 2"
+          "alt": "Gray clapboard home with a front walk and lamppost"
         },
         {
           "n": 40,
           "name": "photo-03",
-          "alt": "100 S State St, Newtown — photo 3"
+          "alt": "Black front door with a wreath framed by white trim and stone steps"
         },
         {
           "n": 60,
           "name": "photo-04",
-          "alt": "100 S State St, Newtown — photo 4"
+          "alt": "Brick cottage with a white gabled porch"
         },
         {
           "n": 79,
           "name": "photo-05",
-          "alt": "100 S State St, Newtown — photo 5"
+          "alt": "White cottage beneath a large tree"
         },
         {
           "n": 99,
           "name": "photo-06",
-          "alt": "100 S State St, Newtown — photo 6"
+          "alt": "Old-fashioned street lamp on a brick sidewalk at golden hour"
         },
         {
           "n": 118,
           "name": "photo-07",
-          "alt": "100 S State St, Newtown — photo 7"
+          "alt": "Porch with an American flag and white railings"
         },
         {
           "n": 138,
           "name": "photo-08",
-          "alt": "100 S State St, Newtown — photo 8"
+          "alt": "Brick walkway beside a historic building with an American flag and sign"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "155 Buckshire Dr in Holland — listing photography for Kurt Marhefka, September 2024.",
+  "description": "Real estate photography of 155 Buckshire Dr, a Cape Cod home with a stone-accented porch and a large backyard in Holland, PA, listed by Kurt Marhefka and photographed by OM Media.",
   "intro": [
-    "Photographed for Kurt Marhefka's listing in September 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 155 Buckshire Dr in September 2024.",
+    "The photos show a Cape Cod with dormers and a stone-columned entry, a white kitchen with an island, an open dining room, comfortable bedrooms, a brick fireplace family room and a sweeping backyard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "155 Buckshire Dr, Holland — photo 1"
+          "alt": "Cape Cod home with dormers and a green lawn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "155 Buckshire Dr, Holland — photo 2"
+          "alt": "Covered front entry with stone columns and a black door"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "155 Buckshire Dr, Holland — photo 3"
+          "alt": "White kitchen with an island and breakfast seating"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "155 Buckshire Dr, Holland — photo 4"
+          "alt": "Wide backyard and the rear of the home"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "155 Buckshire Dr, Holland — photo 5"
+          "alt": "Bedroom with a wood bed and dresser"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "155 Buckshire Dr, Holland — photo 6"
+          "alt": "Bedroom with pink walls and a floral bedspread"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "155 Buckshire Dr, Holland — photo 7"
+          "alt": "Open kitchen and dining area with a wood table and pendant lights"
         },
         {
           "n": 28,
           "name": "photo-08",
-          "alt": "155 Buckshire Dr, Holland — photo 8"
+          "alt": "Family room with a brick fireplace and wood floors"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "timber-living-room-lambertville-zaveta",
   title: "A Timber-Beamed House — Lambertville",
   description:
-    "A house in Lambertville by Zaveta Custom Homes — timber beams, a soaring living room and calm bedrooms.",
+    "Photography of a timber-beamed house in Lambertville, NJ, built by Zaveta Custom Homes, with a soaring living room, open dining and kitchen spaces and calm bedrooms, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "A newer house with heavy timber inside: exposed beams over the dining table and a tall living room.",
+    "OM Media photographed this Lambertville house for Zaveta Custom Homes in October 2024.",
+    "The photos show the home in its wooded setting, a soaring timber-beamed living room, a dining area with a chandelier, a kitchen with bar seating, a stone accent wall, a marble shower and serene bedrooms.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Timber-Beamed House — Lambertville — photo 1"),
-    image("main", "02-photo-02.jpg", "A Timber-Beamed House — Lambertville — photo 2"),
-    image("main", "03-photo-03.jpg", "A Timber-Beamed House — Lambertville — photo 3"),
-    image("main", "04-photo-04.jpg", "A Timber-Beamed House — Lambertville — photo 4"),
-    image("main", "05-photo-05.jpg", "A Timber-Beamed House — Lambertville — photo 5"),
-    image("main", "06-photo-06.jpg", "A Timber-Beamed House — Lambertville — photo 6"),
-    image("main", "07-photo-07.jpg", "A Timber-Beamed House — Lambertville — photo 7"),
-    image("main", "08-photo-08.jpg", "A Timber-Beamed House — Lambertville — photo 8"),
+    image("main", "01-photo-01.jpg", "House set among trees beside a pond"),
+    image("main", "02-photo-02.jpg", "Living room with timber beams, a stone fireplace and leather seating"),
+    image("main", "03-photo-03.jpg", "Dining area with a chandelier and timber trim"),
+    image("main", "04-photo-04.jpg", "Kitchen with an island, white bar stools and pendant lights"),
+    image("main", "05-photo-05.jpg", "Stone accent wall with a framed portrait and sconces"),
+    image("main", "06-photo-06.jpg", "Shower with marble walls and a glass door"),
+    image("main", "07-photo-07.jpg", "Bedroom with a chandelier, wood bed and window seat"),
+    image("main", "08-photo-08.jpg", "Bedroom with soft gray bedding and an upholstered headboard"),
   ],
 };

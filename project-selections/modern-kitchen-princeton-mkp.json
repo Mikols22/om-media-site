@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A modern kitchen and living room in Princeton by MKP Interiors — walnut, marble and a wall of glass.",
+  "description": "Interior design photography of a modern kitchen and living room in Princeton, NJ, by MKP Interiors, featuring walnut, marble and a wall of glass, photographed by OM Media.",
   "intro": [
-    "Warm walnut and white marble under a skylit ceiling, with a soft modern living room beyond."
+    "OM Media photographed this Princeton home for MKP Interiors in May 2024.",
+    "The photos show a white kitchen with a walnut island, a living room with a wall of glass and a modern fireplace, a wood-ceilinged stair, a marble bath and a double-vanity bath."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Modern Kitchen — Princeton — photo 1"
+          "alt": "White kitchen with a walnut island and modern fireplace"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A Modern Kitchen — Princeton — photo 2"
+          "alt": "Powder room with a round mirror and walnut vanity"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "A Modern Kitchen — Princeton — photo 3"
+          "alt": "Living room with a wall of windows and gray sofas"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "A Modern Kitchen — Princeton — photo 4"
+          "alt": "Living room with a modern fireplace and white sofas"
         },
         {
           "n": 5,
           "name": "photo-05",
-          "alt": "A Modern Kitchen — Princeton — photo 5"
+          "alt": "Open staircase beneath a wood ceiling"
         },
         {
           "n": 6,
           "name": "photo-06",
-          "alt": "A Modern Kitchen — Princeton — photo 6"
+          "alt": "Marble vanity with a round mirror"
         },
         {
           "n": 7,
           "name": "photo-07",
-          "alt": "A Modern Kitchen — Princeton — photo 7"
+          "alt": "Bathroom with a glass shower and walnut vanity"
         },
         {
           "n": 8,
           "name": "photo-08",
-          "alt": "A Modern Kitchen — Princeton — photo 8"
+          "alt": "Double vanity with two mirrors and wood cabinetry"
         }
       ]
     }

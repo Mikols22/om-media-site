@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3904-liz-cir-doylestown",
   title: "3904 Liz Cir, Doylestown",
   description:
-    "3904 Liz Cir in Doylestown — listing photography for Clinton Polchan, August 2024.",
+    "Real estate photography of 3904 Liz Cir, a colonial with an open kitchen and backyard patio in Doylestown, PA, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in August 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3904 Liz Cir in August 2024.",
+    "The photos show a colonial with a two-car garage, a formal dining room with wainscoting, a kitchen with a breakfast area, a sage-green primary bedroom, an open landing, a finished lower level and a patio with lawn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3904 Liz Cir, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "3904 Liz Cir, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "3904 Liz Cir, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "3904 Liz Cir, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "3904 Liz Cir, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "3904 Liz Cir, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "3904 Liz Cir, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "3904 Liz Cir, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home with a two-car garage and landscaping"),
+    image("main", "02-photo-02.jpg", "Dining room with wainscoting, a chandelier and wood table"),
+    image("main", "03-photo-03.jpg", "Kitchen with white cabinets and a round breakfast table"),
+    image("main", "04-photo-04.jpg", "Primary bedroom with sage-green walls and a dark wood bed"),
+    image("main", "05-photo-05.jpg", "Upstairs landing with a wood railing"),
+    image("main", "06-photo-06.jpg", "Finished lower level with a bar and wood floors"),
+    image("main", "07-photo-07.jpg", "Bedroom with a cat tree and white walls"),
+    image("main", "08-photo-08.jpg", "Backyard patio with a red umbrella and lawn"),
   ],
 };

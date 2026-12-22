@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "navy-kitchen-lambertville",
-  title: "A Navy Kitchen — Lambertville",
+  title: "A Crisp Navy-and-White Kitchen — Lambertville",
   description:
-    "A navy and white kitchen in Lambertville — open shelving, a big range and a breakfast bar.",
+    "Interior photography of a navy and white kitchen in Lambertville, NJ, with open shelving, a large range and a breakfast bar, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,15 +36,16 @@ export const project: Project = {
 
 
   intro: [
-    "A small kitchen with a strong colour, photographed for the designer.",
+    "OM Media photographed this Lambertville kitchen in June 2024.",
+    "The photos show navy lower cabinets with white uppers, open shelving, a stainless range, wood floors and a breakfast bar with stools.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Navy Kitchen — Lambertville — photo 1"),
-    image("main", "02-photo-02.jpg", "A Navy Kitchen — Lambertville — photo 2"),
-    image("main", "03-photo-03.jpg", "A Navy Kitchen — Lambertville — photo 3"),
-    image("main", "04-photo-04.jpg", "A Navy Kitchen — Lambertville — photo 4"),
-    image("main", "05-photo-05.jpg", "A Navy Kitchen — Lambertville — photo 5"),
-    image("main", "06-photo-06.jpg", "A Navy Kitchen — Lambertville — photo 6"),
+    image("main", "01-photo-01.jpg", "Navy and white kitchen with a stainless range and wood floors"),
+    image("main", "02-photo-02.jpg", "Kitchen with a navy island and bar stools"),
+    image("main", "03-photo-03.jpg", "Breakfast bar with stools beside navy cabinetry"),
+    image("main", "04-photo-04.jpg", "Navy island with a white countertop and stools"),
+    image("main", "05-photo-05.jpg", "Kitchen corner with open shelving and navy cabinets"),
+    image("main", "06-photo-06.jpg", "Kitchen with navy lower cabinets and a stainless range"),
   ],
 };

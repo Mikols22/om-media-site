@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "headshots-greenhause-designs",
   title: "Team Headshots — Greenhause Designs",
   description:
-    "Headshots for the Greenhause Designs team against the studio's timber backdrop.",
+    "Headshot photography for the Greenhause Designs team in Doylestown, PA, shot against the studio's timber backdrop and on white by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,13 +42,14 @@ export const project: Project = {
   ],
 
   intro: [
-    "Friendly, consistent team portraits made in one session so the whole team page matches.",
+    "OM Media photographed headshots for Greenhause Designs in June 2024.",
+    "The set includes warm, smiling portraits against a vertical timber backdrop and clean versions on white.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Team Headshots — Greenhause Designs — photo 1"),
-    image("main", "02-photo-02.jpg", "Team Headshots — Greenhause Designs — photo 2"),
-    image("main", "03-photo-03.jpg", "Team Headshots — Greenhause Designs — photo 3"),
-    image("main", "04-photo-04.jpg", "Team Headshots — Greenhause Designs — photo 4"),
+    image("main", "01-photo-01.jpg", "Smiling headshot against a vertical timber backdrop"),
+    image("main", "02-photo-02.jpg", "Smiling headshot with a timber backdrop"),
+    image("main", "03-photo-03.jpg", "Headshot in a light shirt against timber slats"),
+    image("main", "04-photo-04.jpg", "Smiling headshot on a white background"),
   ],
 };

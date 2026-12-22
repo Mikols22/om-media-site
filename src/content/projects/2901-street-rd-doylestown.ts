@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2901-street-rd-doylestown",
   title: "2901 Street Rd, Doylestown",
   description:
-    "2901 Street Rd in Doylestown — listing photography for Louise Williamson, September 2024.",
+    "Real estate photography of 2901 Street Rd, a home on landscaped grounds with a fireplace living room in Doylestown, PA, listed by Louise Williamson and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Louise Williamson's listing in September 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2901 Street Rd in September 2024.",
+    "The photos show the home beneath mature trees, an entry with a white staircase, a kitchen with wood cabinets, a living room with a fireplace and patterned rug, cozy bedrooms and drone views over the green grounds.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2901 Street Rd, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "2901 Street Rd, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "2901 Street Rd, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "2901 Street Rd, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "2901 Street Rd, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "2901 Street Rd, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "2901 Street Rd, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "2901 Street Rd, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Home and garage set beneath mature trees"),
+    image("main", "02-photo-02.jpg", "Entry with a white staircase and closet"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets and white appliances"),
+    image("main", "04-photo-04.jpg", "Living room with a fireplace and blue patterned rug"),
+    image("main", "05-photo-05.jpg", "Bedroom with a leather recliner and patterned rug"),
+    image("main", "06-photo-06.jpg", "Bedroom with a sleigh bed and white bedding"),
+    image("main", "07-photo-07.jpg", "Home with a picket fence and mature tree"),
+    image("main", "08-photo-08.jpg", "Overhead aerial view of the lush green grounds"),
   ],
 };

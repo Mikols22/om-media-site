@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1302-lansdale-ave-lansdale",
   title: "1302 Lansdale Ave, Lansdale",
   description:
-    "1302 Lansdale Ave in Lansdale — listing photography for Katy Keyes, July 2024.",
+    "Real estate photography of 1302 Lansdale Ave, a ranch home on a broad lawn in Lansdale, PA, listed by Katy Keyes and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Katy Keyes's listing in July 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1302 Lansdale Ave in July 2024.",
+    "The photos show a ranch home on a wide green lot, a living room with exposed beams, comfortable bedrooms with hardwood floors, a home office, an eat-in kitchen and a full basement workshop.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1302 Lansdale Ave, Lansdale — photo 1"),
-    image("main", "02-photo-02.jpg", "1302 Lansdale Ave, Lansdale — photo 2"),
-    image("main", "03-photo-03.jpg", "1302 Lansdale Ave, Lansdale — photo 3"),
-    image("main", "04-photo-04.jpg", "1302 Lansdale Ave, Lansdale — photo 4"),
-    image("main", "05-photo-05.jpg", "1302 Lansdale Ave, Lansdale — photo 5"),
-    image("main", "06-photo-06.jpg", "1302 Lansdale Ave, Lansdale — photo 6"),
-    image("main", "07-photo-07.jpg", "1302 Lansdale Ave, Lansdale — photo 7"),
-    image("main", "08-photo-08.jpg", "1302 Lansdale Ave, Lansdale — photo 8"),
+    image("main", "01-photo-01.jpg", "Ranch home on a broad green lawn"),
+    image("main", "02-photo-02.jpg", "Living room with exposed ceiling beams and wood floors"),
+    image("main", "03-photo-03.jpg", "Bedroom with purple curtains and hardwood floors"),
+    image("main", "04-photo-04.jpg", "Home office with a desk and file cabinet"),
+    image("main", "05-photo-05.jpg", "Dining area with a wood table and chandelier"),
+    image("main", "06-photo-06.jpg", "Room with a rocking chair and hardwood floors"),
+    image("main", "07-photo-07.jpg", "Basement workshop with shelving and a staircase"),
+    image("main", "08-photo-08.jpg", "Corner view of the home and driveway"),
   ],
 };

@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "living-room-bath-jamison",
-  title: "A Living Room and Bath — Jamison",
+  title: "A Bright White Living Room and Kitchen — Jamison",
   description:
-    "A white living room with arched windows and a renovated bath in Jamison.",
+    "Interior photography of a bright white living room with arched windows, an open white kitchen and a renovated bath in Jamison, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Bright, simple rooms with a homeowner at ease in them.",
+    "OM Media photographed this Jamison interior in June 2024.",
+    "The photos show a living room with arched windows and a fireplace, a white kitchen with a dark island and brass pendants, layered neutral seating and a warm renovated bath.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Living Room and Bath — Jamison — photo 1"),
-    image("main", "02-photo-02.jpg", "A Living Room and Bath — Jamison — photo 2"),
-    image("main", "03-photo-03.jpg", "A Living Room and Bath — Jamison — photo 3"),
-    image("main", "04-photo-04.jpg", "A Living Room and Bath — Jamison — photo 4"),
-    image("main", "05-photo-05.jpg", "A Living Room and Bath — Jamison — photo 5"),
-    image("main", "06-photo-06.jpg", "A Living Room and Bath — Jamison — photo 6"),
-    image("main", "07-photo-07.jpg", "A Living Room and Bath — Jamison — photo 7"),
-    image("main", "08-photo-08.jpg", "A Living Room and Bath — Jamison — photo 8"),
+    image("main", "01-photo-01.jpg", "White living room with a fireplace, arched windows and lanterns"),
+    image("main", "02-photo-02.jpg", "White kitchen with a dark island and brass pendant lights"),
+    image("main", "03-photo-03.jpg", "Living room seating with a leather ottoman"),
+    image("main", "04-photo-04.jpg", "Kitchen island with bar stools and brass pendants"),
+    image("main", "05-photo-05.jpg", "Arched window wall above a fireplace and dining table"),
+    image("main", "06-photo-06.jpg", "White kitchen with a dark island and yellow pendant lights"),
+    image("main", "07-photo-07.jpg", "Woven armchair beside a bright window"),
+    image("main", "08-photo-08.jpg", "Bathroom with a dark vanity and warm lighting"),
   ],
 };

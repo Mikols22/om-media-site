@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-september-2024",
-  "title": "A Home in Philadelphia — September 2024",
+  "title": "A Warm Fireside Condo — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in September 2024.",
+  "description": "Real estate photography of a bright condominium in a brick building in Philadelphia, PA, with a fireplace living room and wood floors, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia condo in September 2024.",
+    "The photos show a cozy living room with a fireplace, a bedroom with tall windows, a kitchen with cherry cabinets and granite counters, refreshed baths and the handsome brick building outside."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Living room with a fireplace, leather chairs and wood floors"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Bedroom with gray bedding and tall white windows"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Powder room with an oval mirror and pedestal sink"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Kitchen with cherry cabinets, granite counters and a double sink"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Dining area with a dark wood table and wood floors"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Bathroom with a white vanity and towels"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Entry with a white door and stair railing"
         },
         {
           "n": 21,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Brick multi-story building on a city corner"
         }
       ]
     }

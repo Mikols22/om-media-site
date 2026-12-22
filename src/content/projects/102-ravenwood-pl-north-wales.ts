@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "102-ravenwood-pl-north-wales",
   title: "102 Ravenwood Pl, North Wales",
   description:
-    "102 Ravenwood Pl in North Wales — listing photography for Ali Jankowski, June 2024.",
+    "Real estate photography of 102 Ravenwood Pl, a home with an open kitchen and a backyard patio in North Wales, PA, listed by Ali Jankowski and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Ali Jankowski's listing in June 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 102 Ravenwood Pl in June 2024.",
+    "The photos show the home on a green lawn, a wood staircase, an open kitchen with stainless appliances, a walk-in closet, a loft with an arched window and a patio with seating.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "102 Ravenwood Pl, North Wales — photo 1"),
-    image("main", "02-photo-02.jpg", "102 Ravenwood Pl, North Wales — photo 2"),
-    image("main", "03-photo-03.jpg", "102 Ravenwood Pl, North Wales — photo 3"),
-    image("main", "04-photo-04.jpg", "102 Ravenwood Pl, North Wales — photo 4"),
-    image("main", "05-photo-05.jpg", "102 Ravenwood Pl, North Wales — photo 5"),
-    image("main", "06-photo-06.jpg", "102 Ravenwood Pl, North Wales — photo 6"),
-    image("main", "07-photo-07.jpg", "102 Ravenwood Pl, North Wales — photo 7"),
-    image("main", "08-photo-08.jpg", "102 Ravenwood Pl, North Wales — photo 8"),
+    image("main", "01-photo-01.jpg", "Home with a green lawn and mature trees"),
+    image("main", "02-photo-02.jpg", "Entry with a wood staircase and framed art"),
+    image("main", "03-photo-03.jpg", "Kitchen with stainless appliances and an island"),
+    image("main", "04-photo-04.jpg", "Hallway with a staircase and framed artwork"),
+    image("main", "05-photo-05.jpg", "Walk-in closet with hanging clothes"),
+    image("main", "06-photo-06.jpg", "Loft with an arched window and carpet"),
+    image("main", "07-photo-07.jpg", "Backyard patio with seating and a fire pit"),
+    image("main", "08-photo-08.jpg", "Bathroom with a white vanity and framed art"),
   ],
 };

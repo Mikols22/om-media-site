@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "646 Rose Hollow Dr in Yardley — listing photography for Mary Mazza, January 2025.",
+  "description": "Real estate photography of 646 Rose Hollow Dr, a gray-sided home with a cozy fireplace living room in Yardley, PA, listed by Mary Mazza and photographed by OM Media.",
   "intro": [
-    "Photographed for Mary Mazza's listing in January 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 646 Rose Hollow Dr in January 2025.",
+    "The photos show a welcoming entry with a red front door, a living room with a fireplace, a kitchen with cream cabinets and granite counters, a home office, comfortable bedrooms and an organized garage."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "646 Rose Hollow Dr, Yardley — photo 1"
+          "alt": "Entry with a red front door, tile floor and a sitting area"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "646 Rose Hollow Dr, Yardley — photo 2"
+          "alt": "Living room with a lit fireplace, sofas and a wall-mounted TV"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "646 Rose Hollow Dr, Yardley — photo 3"
+          "alt": "Kitchen with cream cabinets, dark granite counters and a stainless range"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "646 Rose Hollow Dr, Yardley — photo 4"
+          "alt": "Home office with a multi-monitor desk setup and a chandelier"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "646 Rose Hollow Dr, Yardley — photo 5"
+          "alt": "Bedroom with a patchwork quilt and bright windows"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "646 Rose Hollow Dr, Yardley — photo 6"
+          "alt": "Bedroom with a wood dresser and a view into a blue room"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "646 Rose Hollow Dr, Yardley — photo 7"
+          "alt": "Garage with storage shelving and a white overhead door"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "646 Rose Hollow Dr, Yardley — photo 8"
+          "alt": "Rear of the gray-sided home with a white picket fence"
         }
       ]
     }

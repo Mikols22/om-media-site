@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "102 Ravenwood Pl in North Wales — listing photography for Ali Jankowski, June 2024.",
+  "description": "Real estate photography of 102 Ravenwood Pl, a home with an open kitchen and a backyard patio in North Wales, PA, listed by Ali Jankowski and photographed by OM Media.",
   "intro": [
-    "Photographed for Ali Jankowski's listing in June 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 102 Ravenwood Pl in June 2024.",
+    "The photos show the home on a green lawn, a wood staircase, an open kitchen with stainless appliances, a walk-in closet, a loft with an arched window and a patio with seating."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "102 Ravenwood Pl, North Wales — photo 1"
+          "alt": "Home with a green lawn and mature trees"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "102 Ravenwood Pl, North Wales — photo 2"
+          "alt": "Entry with a wood staircase and framed art"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "102 Ravenwood Pl, North Wales — photo 3"
+          "alt": "Kitchen with stainless appliances and an island"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "102 Ravenwood Pl, North Wales — photo 4"
+          "alt": "Hallway with a staircase and framed artwork"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "102 Ravenwood Pl, North Wales — photo 5"
+          "alt": "Walk-in closet with hanging clothes"
         },
         {
           "n": 28,
           "name": "photo-06",
-          "alt": "102 Ravenwood Pl, North Wales — photo 6"
+          "alt": "Loft with an arched window and carpet"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "102 Ravenwood Pl, North Wales — photo 7"
+          "alt": "Backyard patio with seating and a fire pit"
         },
         {
           "n": 39,
           "name": "photo-08",
-          "alt": "102 Ravenwood Pl, North Wales — photo 8"
+          "alt": "Bathroom with a white vanity and framed art"
         }
       ]
     }

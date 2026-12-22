@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2026 Ellsworth St in Philadelphia — listing photography for Juliana Martell, February 2025.",
+  "description": "Real estate photography of 2026 Ellsworth St, a brick rowhome in Philadelphia with a renovated white kitchen and a private back patio, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in February 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2026 Ellsworth St in February 2025.",
+    "The photos show a classic brick façade, a dining room with a wood table, a white kitchen with stainless appliances, soft gray bedrooms and a private rear patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2026 Ellsworth St, Philadelphia — photo 1"
+          "alt": "Brick rowhome façade on a Philadelphia street"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "2026 Ellsworth St, Philadelphia — photo 2"
+          "alt": "Dining room with a round wood table and gray-blue walls beside the stairs"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "2026 Ellsworth St, Philadelphia — photo 3"
+          "alt": "White kitchen with stainless appliances and a tile backsplash"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "2026 Ellsworth St, Philadelphia — photo 4"
+          "alt": "Rear yard and the backs of neighboring rowhomes"
         },
         {
           "n": 31,
           "name": "photo-05",
-          "alt": "2026 Ellsworth St, Philadelphia — photo 5"
+          "alt": "Bedroom with a ceiling fan and gray walls"
         },
         {
           "n": 38,
           "name": "photo-06",
-          "alt": "2026 Ellsworth St, Philadelphia — photo 6"
+          "alt": "Hallway with gray walls and a glimpse of the stairs"
         },
         {
           "n": 46,
           "name": "photo-07",
-          "alt": "2026 Ellsworth St, Philadelphia — photo 7"
+          "alt": "Bedroom with a navy-and-white bed and mirrored closet doors"
         },
         {
           "n": 53,
           "name": "photo-08",
-          "alt": "2026 Ellsworth St, Philadelphia — photo 8"
+          "alt": "Enclosed rear patio with stucco walls"
         }
       ]
     }

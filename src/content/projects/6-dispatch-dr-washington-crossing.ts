@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "6-dispatch-dr-washington-crossing",
   title: "6 Dispatch Dr, Washington Crossing",
   description:
-    "6 Dispatch Dr in Washington Crossing — listing photography for Martin Millner, February 2025.",
+    "Real estate photography of 6 Dispatch Dr, a brick-front townhome in Washington Crossing, PA, listed by Martin Millner and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Martin Millner's listing in February 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 6 Dispatch Dr in February 2025.",
+    "The photos show a brick-front townhome with an attached garage, a dining room with a chandelier, a kitchen with granite counters, bright neutral rooms and a dual-sink bathroom.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "6 Dispatch Dr, Washington Crossing — photo 1"),
-    image("main", "02-photo-02.jpg", "6 Dispatch Dr, Washington Crossing — photo 2"),
-    image("main", "03-photo-03.jpg", "6 Dispatch Dr, Washington Crossing — photo 3"),
-    image("main", "04-photo-04.jpg", "6 Dispatch Dr, Washington Crossing — photo 4"),
-    image("main", "05-photo-05.jpg", "6 Dispatch Dr, Washington Crossing — photo 5"),
-    image("main", "06-photo-06.jpg", "6 Dispatch Dr, Washington Crossing — photo 6"),
-    image("main", "07-photo-07.jpg", "6 Dispatch Dr, Washington Crossing — photo 7"),
-    image("main", "08-photo-08.jpg", "6 Dispatch Dr, Washington Crossing — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick-front townhome with an attached garage on a sunny day"),
+    image("main", "02-photo-02.jpg", "Dining room with a chandelier and neutral walls"),
+    image("main", "03-photo-03.jpg", "Kitchen with granite countertops and white cabinets"),
+    image("main", "04-photo-04.jpg", "Open hallway and stair railing with neutral walls"),
+    image("main", "05-photo-05.jpg", "Empty room with neutral carpet and a bright window"),
+    image("main", "06-photo-06.jpg", "Bathroom with a double vanity and large mirror"),
+    image("main", "07-photo-07.jpg", "Unfinished utility space with insulated walls"),
+    image("main", "08-photo-08.jpg", "Row of brick-front townhomes with driveways"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "321 Olive Ave in Horsham — listing photography for Ali Jankowski, October 2024.",
+  "description": "Real estate photography of 321 Olive Ave, a Cape Cod home with a renovated kitchen and a landscaped backyard in Horsham, PA, listed by Ali Jankowski and photographed by OM Media.",
   "intro": [
-    "Photographed for Ali Jankowski's listing in October 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 321 Olive Ave in October 2024.",
+    "The photos show a Cape Cod with a curving walk, a bright white kitchen, sage-green living spaces, a rear deck and a fenced backyard with a lawn and patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "321 Olive Ave, Horsham — photo 1"
+          "alt": "Cape Cod home with a curving stone walk and front lawn"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "321 Olive Ave, Horsham — photo 2"
+          "alt": "Bright white kitchen with stainless appliances and an island"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "321 Olive Ave, Horsham — photo 3"
+          "alt": "Living room with sage-green walls, a ceiling fan and wood floors"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "321 Olive Ave, Horsham — photo 4"
+          "alt": "Room with a ceiling fan and wood-look flooring"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "321 Olive Ave, Horsham — photo 5"
+          "alt": "Rear deck with seating beneath autumn trees"
         },
         {
           "n": 29,
           "name": "photo-06",
-          "alt": "321 Olive Ave, Horsham — photo 6"
+          "alt": "Fenced side yard with autumn leaves"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "321 Olive Ave, Horsham — photo 7"
+          "alt": "Rear of the home with a deck and stairs to the yard"
         },
         {
           "n": 40,
           "name": "photo-08",
-          "alt": "321 Olive Ave, Horsham — photo 8"
+          "alt": "Fenced backyard with a green lawn, patio and plantings"
         }
       ]
     }

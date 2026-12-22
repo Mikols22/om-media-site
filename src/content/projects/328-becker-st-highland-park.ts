@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "328-becker-st-highland-park",
   title: "328 Becker St, Highland Park",
   description:
-    "328 Becker St in Highland Park — listing photography for Tara DiBianca-Coldwell Banker Hearthside, June 2024.",
+    "Real estate photography of 328 Becker St, a classic two-story home with an enclosed porch in Highland Park, NJ, listed by Tara DiBianca of Coldwell Banker Hearthside and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Tara DiBianca-Coldwell Banker Hearthside's listing in June 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 328 Becker St in June 2024.",
+    "The photos show a home with a front porch and landscaping, a bright enclosed sunporch, a dining room with a chandelier, soft blue bedrooms, a home office and a backyard deck.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "328 Becker St, Highland Park — photo 1"),
-    image("main", "02-photo-02.jpg", "328 Becker St, Highland Park — photo 2"),
-    image("main", "03-photo-03.jpg", "328 Becker St, Highland Park — photo 3"),
-    image("main", "04-photo-04.jpg", "328 Becker St, Highland Park — photo 4"),
-    image("main", "05-photo-05.jpg", "328 Becker St, Highland Park — photo 5"),
-    image("main", "06-photo-06.jpg", "328 Becker St, Highland Park — photo 6"),
-    image("main", "07-photo-07.jpg", "328 Becker St, Highland Park — photo 7"),
-    image("main", "08-photo-08.jpg", "328 Becker St, Highland Park — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-story home with a front porch and landscaping"),
+    image("main", "02-photo-02.jpg", "Enclosed sunporch with a wall of windows and a chair"),
+    image("main", "03-photo-03.jpg", "Dining room with a wood table and chandelier"),
+    image("main", "04-photo-04.jpg", "Bedroom with light blue walls and white bedding"),
+    image("main", "05-photo-05.jpg", "Nursery with a white crib and gray curtains"),
+    image("main", "06-photo-06.jpg", "Home office with a desk and shelving"),
+    image("main", "07-photo-07.jpg", "Rear of the home with a deck and yard"),
+    image("main", "08-photo-08.jpg", "Side entry with a white door and steps"),
   ],
 };

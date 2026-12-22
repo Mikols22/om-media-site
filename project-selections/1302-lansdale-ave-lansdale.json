@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1302 Lansdale Ave in Lansdale — listing photography for Katy Keyes, July 2024.",
+  "description": "Real estate photography of 1302 Lansdale Ave, a ranch home on a broad lawn in Lansdale, PA, listed by Katy Keyes and photographed by OM Media.",
   "intro": [
-    "Photographed for Katy Keyes's listing in July 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1302 Lansdale Ave in July 2024.",
+    "The photos show a ranch home on a wide green lot, a living room with exposed beams, comfortable bedrooms with hardwood floors, a home office, an eat-in kitchen and a full basement workshop."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1302 Lansdale Ave, Lansdale — photo 1"
+          "alt": "Ranch home on a broad green lawn"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "1302 Lansdale Ave, Lansdale — photo 2"
+          "alt": "Living room with exposed ceiling beams and wood floors"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "1302 Lansdale Ave, Lansdale — photo 3"
+          "alt": "Bedroom with purple curtains and hardwood floors"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "1302 Lansdale Ave, Lansdale — photo 4"
+          "alt": "Home office with a desk and file cabinet"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "1302 Lansdale Ave, Lansdale — photo 5"
+          "alt": "Dining area with a wood table and chandelier"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "1302 Lansdale Ave, Lansdale — photo 6"
+          "alt": "Room with a rocking chair and hardwood floors"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "1302 Lansdale Ave, Lansdale — photo 7"
+          "alt": "Basement workshop with shelving and a staircase"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "1302 Lansdale Ave, Lansdale — photo 8"
+          "alt": "Corner view of the home and driveway"
         }
       ]
     }

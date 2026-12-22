@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "272 W Ashland St in Doylestown — listing photography for Clinton Polchan, August 2024.",
+  "description": "Real estate photography of 272 W Ashland St, a brick townhome in Doylestown, PA, with a bright white kitchen and drone views over the borough, listed by Clinton Polchan and photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in August 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 272 W Ashland St in August 2024.",
+    "The photos show a brick townhome façade, a sitting room with built-ins, a wood-paneled elevator, a white kitchen with stainless appliances, a light living room, a walk-in closet and an aerial view of Doylestown."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "272 W Ashland St, Doylestown — photo 1"
+          "alt": "Row of brick townhomes with black shutters"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "272 W Ashland St, Doylestown — photo 2"
+          "alt": "Sitting room with a wood hutch, armchairs and a patterned rug"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "272 W Ashland St, Doylestown — photo 3"
+          "alt": "Elevator with warm wood paneling"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "272 W Ashland St, Doylestown — photo 4"
+          "alt": "White kitchen with stainless appliances and a large island"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "272 W Ashland St, Doylestown — photo 5"
+          "alt": "Living room with white sofas and wood floors"
         },
         {
           "n": 29,
           "name": "photo-06",
-          "alt": "272 W Ashland St, Doylestown — photo 6"
+          "alt": "Walk-in closet with shelves and hanging clothes"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "272 W Ashland St, Doylestown — photo 7"
+          "alt": "Bathroom with light blue walls and a dark vanity"
         },
         {
           "n": 40,
           "name": "photo-08",
-          "alt": "272 W Ashland St, Doylestown — photo 8"
+          "alt": "Aerial view over the tree-lined streets of Doylestown"
         }
       ]
     }

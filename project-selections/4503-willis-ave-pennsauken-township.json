@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "4503 Willis Ave in Pennsauken Township — listing photography for Charlie Rushing, February 2025.",
+  "description": "Real estate photography of 4503 Willis Ave, a two-story home with an enclosed porch in Pennsauken Township, NJ, listed by Charlie Rushing and photographed by OM Media.",
   "intro": [
-    "Photographed for Charlie Rushing's listing in February 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 4503 Willis Ave in February 2025.",
+    "The photos show a bright living room, a staircase with wood railings, bedrooms with natural light, a room with exposed ceiling beams and a fenced backyard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "4503 Willis Ave, Pennsauken Township — photo 1"
+          "alt": "Front of a two-story home with an enclosed front porch"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "4503 Willis Ave, Pennsauken Township — photo 2"
+          "alt": "Living room with a sectional sofa, white walls and a large window"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "4503 Willis Ave, Pennsauken Township — photo 3"
+          "alt": "Staircase with a wood handrail and white walls"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "4503 Willis Ave, Pennsauken Township — photo 4"
+          "alt": "Bedroom with purple curtains and a red patterned bedspread"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "4503 Willis Ave, Pennsauken Township — photo 5"
+          "alt": "Bright bedroom with white walls and a window"
         },
         {
           "n": 18,
           "name": "photo-06",
-          "alt": "4503 Willis Ave, Pennsauken Township — photo 6"
+          "alt": "Bathroom with a colorful sunset shower curtain and a wood-framed mirror"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "4503 Willis Ave, Pennsauken Township — photo 7"
+          "alt": "Room with dark exposed ceiling beams and wood floors"
         },
         {
           "n": 25,
           "name": "photo-08",
-          "alt": "4503 Willis Ave, Pennsauken Township — photo 8"
+          "alt": "Backyard and the rear of the home with a fenced lot"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "130 Cleveland Rd in Princeton — listing photography for Yael Zakut, June 2024.",
+  "description": "Real estate photography of 130 Cleveland Rd, a yellow colonial with a renovated white-and-blue kitchen and a red barn in Princeton, NJ, listed by Yael Zakut and photographed by OM Media.",
   "intro": [
-    "Photographed for Yael Zakut's listing in June 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 130 Cleveland Rd in June 2024.",
+    "The photos show a classic yellow colonial with a brick walk, a white kitchen with a blue island, a bright living room, a serene primary bedroom, lush gardens and a red barn on the property."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "130 Cleveland Rd, Princeton — photo 1"
+          "alt": "Yellow colonial home with a brick front walk and mature trees"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "130 Cleveland Rd, Princeton — photo 2"
+          "alt": "White kitchen with a blue island and pendant lights"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "130 Cleveland Rd, Princeton — photo 3"
+          "alt": "Living room with white sofas, built-ins and a TV"
         },
         {
           "n": 32,
           "name": "photo-04",
-          "alt": "130 Cleveland Rd, Princeton — photo 4"
+          "alt": "Bedroom with a ceiling fan and white bedding"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "130 Cleveland Rd, Princeton — photo 5"
+          "alt": "Kitchen with white cabinets, stainless appliances and a blue island"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "130 Cleveland Rd, Princeton — photo 6"
+          "alt": "Kitchen sink beneath windows looking out to greenery"
         },
         {
           "n": 60,
           "name": "photo-07",
-          "alt": "130 Cleveland Rd, Princeton — photo 7"
+          "alt": "Lush backyard garden with a lawn and trees"
         },
         {
           "n": 70,
           "name": "photo-08",
-          "alt": "130 Cleveland Rd, Princeton — photo 8"
+          "alt": "Red barn on a green lawn"
         }
       ]
     }

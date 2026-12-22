@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "new-manor-new-hope-zaveta",
   title: "A New Manor — New Hope",
   description:
-    "A new manor house in New Hope by Zaveta Custom Homes, photographed as it neared completion.",
+    "Construction photography of a new manor house in New Hope, PA, built by Zaveta Custom Homes, photographed by OM Media as it neared completion.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "The stone-and-white house on its new drive, and the bright rooms inside before furnishing.",
+    "OM Media photographed this New Hope manor for Zaveta Custom Homes in November 2024, as the build neared completion.",
+    "The photos show the stately white home on its open hillside, a white kitchen with a large island and chandelier, framed attic spaces and a wide-open lower level with wood floors.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A New Manor — New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "A New Manor — New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "A New Manor — New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "A New Manor — New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "A New Manor — New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "A New Manor — New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "A New Manor — New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "A New Manor — New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Large white manor house with dormers on a newly graded lot"),
+    image("main", "02-photo-02.jpg", "Aerial view of the manor on an open, rolling hillside"),
+    image("main", "03-photo-03.jpg", "White kitchen with a large island and chandelier under construction"),
+    image("main", "04-photo-04.jpg", "Framed attic space with exposed wood studs and sheathing"),
+    image("main", "05-photo-05.jpg", "Kitchen with white cabinetry, an island and glass-front uppers"),
+    image("main", "06-photo-06.jpg", "Aerial view of the site during construction"),
+    image("main", "07-photo-07.jpg", "Open lower level with wood floors, wrapped posts and recessed lighting"),
+    image("main", "08-photo-08.jpg", "Spacious lower level with wood floors and a staircase"),
   ],
 };

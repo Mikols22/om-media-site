@@ -1,6 +1,6 @@
 {
   "slug": "restaurant-fountainville",
-  "title": "A Bar and Restaurant — Fountainville",
+  "title": "A Lively Bar and Restaurant — Fountainville",
   "type": "Commercial",
   "locality": "Doylestown, PA",
   "industries": [
@@ -11,9 +11,10 @@
     "Food photography",
     "Restaurant photography"
   ],
-  "description": "A busy bar and restaurant on Swamp Road, photographed across two visits — the room full, the drinks and the regulars.",
+  "description": "Hospitality photography of Casa Toro, a lively bar and restaurant on Swamp Road in the Fountainville area of Doylestown, PA, photographed by OM Media across two visits.",
   "intro": [
-    "Some places sell themselves on atmosphere more than the menu. These shoots were made with the room full, catching the crowd, the bar and the cocktails as they came out."
+    "OM Media photographed this Swamp Road bar and restaurant in May 2022 and June 2024.",
+    "The photos capture a packed, festive dining room, a colorful bar, Cinco de Mayo celebrations, margaritas, smiling regulars and the restaurant's patio out front."
   ],
   "shoots": [
     {
@@ -28,42 +29,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Bar and Restaurant — Fountainville — photo 1"
+          "alt": "Busy dining room with colorful papel picado banners"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "A Bar and Restaurant — Fountainville — photo 2"
+          "alt": "Colorful Cinco de Mayo photo backdrop"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "A Bar and Restaurant — Fountainville — photo 3"
+          "alt": "Bar with colorful lights and bottles"
         },
         {
           "n": 30,
           "name": "photo-04",
-          "alt": "A Bar and Restaurant — Fountainville — photo 4"
+          "alt": "Hostess stand area with decor"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "A Bar and Restaurant — Fountainville — photo 5"
+          "alt": "Guests laughing at a table"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "A Bar and Restaurant — Fountainville — photo 6"
+          "alt": "Bartender serving guests"
         },
         {
           "n": 59,
           "name": "photo-07",
-          "alt": "A Bar and Restaurant — Fountainville — photo 7"
+          "alt": "Cinco de Mayo decorated display"
         },
         {
           "n": 69,
           "name": "photo-08",
-          "alt": "A Bar and Restaurant — Fountainville — photo 8"
+          "alt": "Server and guests at the bar"
         }
       ]
     },
@@ -79,42 +80,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Bar and Restaurant — Fountainville — photo 1"
+          "alt": "Restaurant exterior with a patio and signage"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "A Bar and Restaurant — Fountainville — photo 2"
+          "alt": "Margaritas lined up on the bar"
         },
         {
           "n": 24,
           "name": "photo-03",
-          "alt": "A Bar and Restaurant — Fountainville — photo 3"
+          "alt": "Group of friends smiling at a table"
         },
         {
           "n": 35,
           "name": "photo-04",
-          "alt": "A Bar and Restaurant — Fountainville — photo 4"
+          "alt": "Plants and decor near the bar"
         },
         {
           "n": 46,
           "name": "photo-05",
-          "alt": "A Bar and Restaurant — Fountainville — photo 5"
+          "alt": "Tequila bottles displayed on the bar"
         },
         {
           "n": 57,
           "name": "photo-06",
-          "alt": "A Bar and Restaurant — Fountainville — photo 6"
+          "alt": "Dining room full of guests under string lights"
         },
         {
           "n": 69,
           "name": "photo-07",
-          "alt": "A Bar and Restaurant — Fountainville — photo 7"
+          "alt": "Woman holding a smiling child in the dining room"
         },
         {
           "n": 80,
           "name": "photo-08",
-          "alt": "A Bar and Restaurant — Fountainville — photo 8"
+          "alt": "Restaurant sign with a Mexican flag on the patio"
         }
       ]
     }

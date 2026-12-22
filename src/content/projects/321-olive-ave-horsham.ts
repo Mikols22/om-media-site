@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "321-olive-ave-horsham",
   title: "321 Olive Ave, Horsham",
   description:
-    "321 Olive Ave in Horsham — listing photography for Ali Jankowski, October 2024.",
+    "Real estate photography of 321 Olive Ave, a Cape Cod home with a renovated kitchen and a landscaped backyard in Horsham, PA, listed by Ali Jankowski and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Ali Jankowski's listing in October 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 321 Olive Ave in October 2024.",
+    "The photos show a Cape Cod with a curving walk, a bright white kitchen, sage-green living spaces, a rear deck and a fenced backyard with a lawn and patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "321 Olive Ave, Horsham — photo 1"),
-    image("main", "02-photo-02.jpg", "321 Olive Ave, Horsham — photo 2"),
-    image("main", "03-photo-03.jpg", "321 Olive Ave, Horsham — photo 3"),
-    image("main", "04-photo-04.jpg", "321 Olive Ave, Horsham — photo 4"),
-    image("main", "05-photo-05.jpg", "321 Olive Ave, Horsham — photo 5"),
-    image("main", "06-photo-06.jpg", "321 Olive Ave, Horsham — photo 6"),
-    image("main", "07-photo-07.jpg", "321 Olive Ave, Horsham — photo 7"),
-    image("main", "08-photo-08.jpg", "321 Olive Ave, Horsham — photo 8"),
+    image("main", "01-photo-01.jpg", "Cape Cod home with a curving stone walk and front lawn"),
+    image("main", "02-photo-02.jpg", "Bright white kitchen with stainless appliances and an island"),
+    image("main", "03-photo-03.jpg", "Living room with sage-green walls, a ceiling fan and wood floors"),
+    image("main", "04-photo-04.jpg", "Room with a ceiling fan and wood-look flooring"),
+    image("main", "05-photo-05.jpg", "Rear deck with seating beneath autumn trees"),
+    image("main", "06-photo-06.jpg", "Fenced side yard with autumn leaves"),
+    image("main", "07-photo-07.jpg", "Rear of the home with a deck and stairs to the yard"),
+    image("main", "08-photo-08.jpg", "Fenced backyard with a green lawn, patio and plantings"),
   ],
 };

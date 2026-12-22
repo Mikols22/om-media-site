@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A shore house in Avalon by McLaughlin Construction — a timber-trussed great room under a beadboard vault.",
+  "description": "Photography of a shore house in Avalon, NJ, built by McLaughlin Construction, with a timber-trussed great room under a beadboard vault, ocean views and a plunge pool, photographed by OM Media.",
   "intro": [
-    "Shingle outside, and inside a big open room under exposed trusses, finished in white and natural wood."
+    "OM Media photographed this Avalon shore house for McLaughlin Construction in June 2024.",
+    "The photos show the white shingle exterior, a soaring beadboard ceiling, a navy kitchen island, a sunny dining area, an ocean-view great room and a backyard pool."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Vaulted Shore House — Avalon — photo 1"
+          "alt": "White shore house with a front porch under blue sky"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A Vaulted Shore House — Avalon — photo 2"
+          "alt": "Beadboard vaulted ceiling with tall windows and a pendant"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "A Vaulted Shore House — Avalon — photo 3"
+          "alt": "Kitchen with a navy island and white cabinetry"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "A Vaulted Shore House — Avalon — photo 4"
+          "alt": "Staircase with wood treads and a cable railing"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "A Vaulted Shore House — Avalon — photo 5"
+          "alt": "Dining area with a round table and lantern chandelier"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "A Vaulted Shore House — Avalon — photo 6"
+          "alt": "Great room with timber trusses, white sofas and ocean views"
         },
         {
           "n": 36,
           "name": "photo-07",
-          "alt": "A Vaulted Shore House — Avalon — photo 7"
+          "alt": "Backyard plunge pool with stone surround"
         },
         {
           "n": 42,
           "name": "photo-08",
-          "alt": "A Vaulted Shore House — Avalon — photo 8"
+          "alt": "Laundry room with stacked washer and dryer"
         }
       ]
     }

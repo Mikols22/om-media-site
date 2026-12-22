@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "white-bath-yardley-gemmi",
-  title: "A White Bath — Yardley",
+  title: "A Bright White Shiplap Bath — Yardley",
   description:
-    "A white bath in Yardley by Gemmi Construction — shiplap, a glass shower and nickel fittings.",
+    "Photography of a renovated white bathroom in Yardley, PA, built by Gemmi Construction, with shiplap walls, a glass shower and nickel fittings, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "A crisp, simple bath, photographed in detail down to the trim.",
+    "OM Media photographed this Yardley bath for Gemmi Construction in November 2024.",
+    "The photos highlight shiplap walls, a frameless glass shower, white cabinetry, honed stone and hexagon tile, crisp millwork and black hardware.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A White Bath — Yardley — photo 1"),
-    image("main", "02-photo-02.jpg", "A White Bath — Yardley — photo 2"),
-    image("main", "03-photo-03.jpg", "A White Bath — Yardley — photo 3"),
-    image("main", "04-photo-04.jpg", "A White Bath — Yardley — photo 4"),
-    image("main", "05-photo-05.jpg", "A White Bath — Yardley — photo 5"),
-    image("main", "06-photo-06.jpg", "A White Bath — Yardley — photo 6"),
-    image("main", "07-photo-07.jpg", "A White Bath — Yardley — photo 7"),
-    image("main", "08-photo-08.jpg", "A White Bath — Yardley — photo 8"),
+    image("main", "01-photo-01.jpg", "White bathroom with a double vanity and a frameless glass shower"),
+    image("main", "02-photo-02.jpg", "Glass shower beside a window with a small stool"),
+    image("main", "03-photo-03.jpg", "Shower with glass panels and light stone tile"),
+    image("main", "04-photo-04.jpg", "Close-up of a stone countertop against hexagon tile"),
+    image("main", "05-photo-05.jpg", "Close-up of white crown molding and a shower head"),
+    image("main", "06-photo-06.jpg", "Close-up of black cabinet pulls on white cabinetry"),
+    image("main", "07-photo-07.jpg", "Tall white linen cabinet with a towel"),
+    image("main", "08-photo-08.jpg", "Decorative wall clock on white shiplap"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1345 N Mascher St in Philadelphia — listing photography for Juliana Martell, May 2024.",
+  "description": "Real estate photography of 1345 N Mascher St, a renovated rowhome with a blue front door in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in May 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1345 N Mascher St in May 2024.",
+    "The photos show a rowhome with a blue door, an open living and dining space with wood floors, a modern staircase, crisp white baths and a white kitchen with stainless appliances."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1345 N Mascher St, Philadelphia — photo 1"
+          "alt": "Rowhome façade with a blue front door"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "1345 N Mascher St, Philadelphia — photo 2"
+          "alt": "Open living and dining area with a modern stair railing"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "1345 N Mascher St, Philadelphia — photo 3"
+          "alt": "Staircase with dark treads and white walls"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "1345 N Mascher St, Philadelphia — photo 4"
+          "alt": "Bathroom with white tile and a glass shower"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "1345 N Mascher St, Philadelphia — photo 5"
+          "alt": "Bathroom with a white vanity and toilet"
         },
         {
           "n": 34,
           "name": "photo-06",
-          "alt": "1345 N Mascher St, Philadelphia — photo 6"
+          "alt": "Bathroom with a white tub and tile"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "1345 N Mascher St, Philadelphia — photo 7"
+          "alt": "White kitchen with stainless appliances and a staircase"
         },
         {
           "n": 47,
           "name": "photo-08",
-          "alt": "1345 N Mascher St, Philadelphia — photo 8"
+          "alt": "Living room with a blue sofa and colorful rug"
         }
       ]
     }

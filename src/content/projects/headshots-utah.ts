@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "headshots-utah",
   title: "Portraits — Taylorsville, Utah",
   description:
-    "Outdoor portraits in Utah with the mountains behind.",
+    "Outdoor portrait photography in Taylorsville, Utah, with green golf-course lawns and mountain views behind, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,13 +36,14 @@ export const project: Project = {
 
 
   intro: [
-    "An out-of-state job: portraits made outside so the Wasatch mountains form the backdrop.",
+    "OM Media photographed these outdoor portraits in Taylorsville, Utah, in October 2024.",
+    "The set includes a sharp business portrait against greenery, a wide mountain landscape and relaxed group portraits on the grass.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Portraits — Taylorsville, Utah — photo 1"),
-    image("main", "02-photo-02.jpg", "Portraits — Taylorsville, Utah — photo 2"),
-    image("main", "03-photo-03.jpg", "Portraits — Taylorsville, Utah — photo 3"),
-    image("main", "04-photo-04.jpg", "Portraits — Taylorsville, Utah — photo 4"),
+    image("main", "01-photo-01.jpg", "Smiling business portrait in a gray blazer in front of green foliage"),
+    image("main", "02-photo-02.jpg", "Wide view of a green lawn and trees with mountains behind"),
+    image("main", "03-photo-03.jpg", "Two men posing together on a lawn with mountains in the distance"),
+    image("main", "04-photo-04.jpg", "Small group posing together on the grass with trees behind"),
   ],
 };

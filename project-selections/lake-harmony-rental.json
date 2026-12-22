@@ -14,9 +14,10 @@
     "Hotel photography",
     "Interior photography"
   ],
-  "description": "A ski-country rental at Lake Harmony in the Poconos, with drone views over the slopes.",
+  "description": "Photography of a ski-country vacation rental and its surroundings at Lake Harmony in the Poconos, PA, for Pocono Mountain Rentals, including drone views over the snowy slopes, photographed by OM Media.",
   "intro": [
-    "Shot in winter so the ski runs read from the air; inside, the rental's rooms are photographed for its booking listing."
+    "OM Media photographed this Lake Harmony rental for Pocono Mountain Rentals in February 2025.",
+    "The photos show aerial views of the ski slopes and the frozen lake, snowy winter roads and the local landmarks and signs that guests pass nearby."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Mountain Rental — Lake Harmony — photo 1"
+          "alt": "Aerial view of snow-covered ski slopes beside a frozen lake"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A Mountain Rental — Lake Harmony — photo 2"
+          "alt": "Snowy frozen lake with homes along the shoreline"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "A Mountain Rental — Lake Harmony — photo 3"
+          "alt": "Winding snow-covered road through the trees"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "A Mountain Rental — Lake Harmony — photo 4"
+          "alt": "Roadside sign in a wooded winter setting"
         },
         {
           "n": 9,
           "name": "photo-05",
-          "alt": "A Mountain Rental — Lake Harmony — photo 5"
+          "alt": "Small building beside a snowy parking area"
         },
         {
           "n": 11,
           "name": "photo-06",
-          "alt": "A Mountain Rental — Lake Harmony — photo 6"
+          "alt": "Stone-and-brick sign pillar with snow on the ground"
         },
         {
           "n": 14,
           "name": "photo-07",
-          "alt": "A Mountain Rental — Lake Harmony — photo 7"
+          "alt": "Roadside sign among evergreens in winter"
         },
         {
           "n": 15,
           "name": "photo-08",
-          "alt": "A Mountain Rental — Lake Harmony — photo 8"
+          "alt": "Wooden community sign in a snowy wooded area"
         }
       ]
     }

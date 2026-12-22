@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-jenkintown-january-2025",
-  "title": "A Home in Jenkintown — January 2025",
+  "title": "A Colorful Home with a Sunroom — Jenkintown",
   "type": "Commercial",
   "locality": "Jenkintown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Jenkintown, photographed in January 2025.",
+  "description": "Real estate photography of a home with a bright sunroom, wood-paneled stair hall and checkerboard-floor kitchen in Jenkintown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Jenkintown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Jenkintown home in January 2025.",
+    "The photos show a light-filled sunroom with a pink rug and blue sofa, a warm wood-paneled stairway, a kitchen with checkerboard floors and stainless appliances, a navy dressing room and a red-sided exterior."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Jenkintown — photo 1"
+          "alt": "Front of the home with mature evergreens and a winter lawn"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A home in Jenkintown — photo 2"
+          "alt": "Sunroom with a wall of windows, a blue sofa and a pink patterned rug"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "A home in Jenkintown — photo 3"
+          "alt": "Wood-paneled stair hall with a modern railing and colorful artwork"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "A home in Jenkintown — photo 4"
+          "alt": "Kitchen with white cabinets, stainless appliances and a checkerboard floor"
         },
         {
           "n": 22,
           "name": "photo-05",
-          "alt": "A home in Jenkintown — photo 5"
+          "alt": "Dressing room with navy built-ins, a window seat and hanging clothes"
         },
         {
           "n": 27,
           "name": "photo-06",
-          "alt": "A home in Jenkintown — photo 6"
+          "alt": "Bathroom with a glass shower and wood vanity"
         },
         {
           "n": 33,
           "name": "photo-07",
-          "alt": "A home in Jenkintown — photo 7"
+          "alt": "Rear of the red-sided home with a bank of windows"
         },
         {
           "n": 38,
           "name": "photo-08",
-          "alt": "A home in Jenkintown — photo 8"
+          "alt": "Closet with hanging clothes and a green dresser"
         }
       ]
     }

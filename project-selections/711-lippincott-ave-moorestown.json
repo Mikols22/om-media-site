@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "711 Lippincott Ave in Moorestown — listing photography for Cary Simons, July 2024.",
+  "description": "Real estate photography of 711 Lippincott Ave, a home with a brick patio, rear deck and parklike lawn in Moorestown, NJ, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in July 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 711 Lippincott Ave at twilight in July 2024.",
+    "The photos show a long curved drive, a deck with umbrella dining, a brick-paved courtyard with glowing windows and a deep green lawn framed by mature trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "711 Lippincott Ave, Moorestown — photo 1"
+          "alt": "Curved driveway with landscaped beds at dusk"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "711 Lippincott Ave, Moorestown — photo 2"
+          "alt": "Driveway leading to the home beneath tall trees"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "711 Lippincott Ave, Moorestown — photo 3"
+          "alt": "Rear deck with umbrella dining beside the house"
         },
         {
           "n": 8,
           "name": "photo-04",
-          "alt": "711 Lippincott Ave, Moorestown — photo 4"
+          "alt": "Brick-paved courtyard with lights glowing in the windows"
         },
         {
           "n": 10,
           "name": "photo-05",
-          "alt": "711 Lippincott Ave, Moorestown — photo 5"
+          "alt": "Wide green lawn with a lit garden bed at twilight"
         },
         {
           "n": 12,
           "name": "photo-06",
-          "alt": "711 Lippincott Ave, Moorestown — photo 6"
+          "alt": "Curved driveway with shrubs at twilight"
         },
         {
           "n": 15,
           "name": "photo-07",
-          "alt": "711 Lippincott Ave, Moorestown — photo 7"
+          "alt": "Lawn and trees with the house glowing in the distance"
         },
         {
           "n": 17,
           "name": "photo-08",
-          "alt": "711 Lippincott Ave, Moorestown — photo 8"
+          "alt": "Deck with patio furniture and an umbrella at dusk"
         }
       ]
     }

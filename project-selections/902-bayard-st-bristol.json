@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "902 Bayard St in Bristol — listing photography for Martin Millner, September 2024.",
+  "description": "Real estate photography of 902 Bayard St, a brick ranch with hardwood floors and a wide yard in Bristol, PA, listed by Martin Millner and photographed by OM Media.",
   "intro": [
-    "Photographed for Martin Millner's listing in September 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 902 Bayard St in September 2024.",
+    "The photos show a brick ranch on a broad lawn, sunny rooms with hardwood floors and arched doorways, a kitchen with wood cabinets, a retro pink-and-turquoise bath and a wood-paneled laundry room."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "902 Bayard St, Bristol — photo 1"
+          "alt": "Brick ranch home with a wide front lawn under a blue sky"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "902 Bayard St, Bristol — photo 2"
+          "alt": "Living room with hardwood floors and a picture window"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "902 Bayard St, Bristol — photo 3"
+          "alt": "Room with an arched doorway and hardwood floors"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "902 Bayard St, Bristol — photo 4"
+          "alt": "Kitchen with wood cabinets and white appliances"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "902 Bayard St, Bristol — photo 5"
+          "alt": "Bedroom with pale blue walls and hardwood floors"
         },
         {
           "n": 14,
           "name": "photo-06",
-          "alt": "902 Bayard St, Bristol — photo 6"
+          "alt": "Retro bathroom with pink tile and turquoise walls"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "902 Bayard St, Bristol — photo 7"
+          "alt": "Wood-paneled laundry room with a washer and dryer"
         },
         {
           "n": 19,
           "name": "photo-08",
-          "alt": "902 Bayard St, Bristol — photo 8"
+          "alt": "Side yard and the back of the house on a sunny day"
         }
       ]
     }

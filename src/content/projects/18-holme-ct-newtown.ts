@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "18-holme-ct-newtown",
   title: "18 Holme Ct, Newtown",
   description:
-    "18 Holme Ct in Newtown — listing photography for Mesina Rutstein, January 2025.",
+    "Real estate photography of 18 Holme Ct, a home with a grand double staircase in Newtown, PA, listed by Mesina Rutstein and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Mesina Rutstein's listing in January 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 18 Holme Ct in January 2025.",
+    "The photos show a sweeping double staircase in a two-story foyer, a formal living room, a dining room with a chandelier, an open kitchen with an island and a wood-paneled home office.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "18 Holme Ct, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "18 Holme Ct, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "18 Holme Ct, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "18 Holme Ct, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "18 Holme Ct, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "18 Holme Ct, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "18 Holme Ct, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "18 Holme Ct, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-story foyer with a curved staircase and a grand piano"),
+    image("main", "02-photo-02.jpg", "Grand double staircase rising from a bright entry hall"),
+    image("main", "03-photo-03.jpg", "Formal living room with sofas, a coffee table and tall windows"),
+    image("main", "04-photo-04.jpg", "Kitchen and breakfast area with wood cabinets and a chandelier"),
+    image("main", "05-photo-05.jpg", "Dining room with a chandelier, wood table and upholstered chairs"),
+    image("main", "06-photo-06.jpg", "Formal dining room with dark walls, wainscoting and a chandelier"),
+    image("main", "07-photo-07.jpg", "Open kitchen with a large island and bar seating"),
+    image("main", "08-photo-08.jpg", "Home office with dark wood built-in bookshelves and a desk"),
   ],
 };

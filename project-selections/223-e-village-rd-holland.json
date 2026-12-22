@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "223 E Village Rd in Holland — listing photography for Cary Simons, January 2025.",
+  "description": "Real estate photography of 223 E Village Rd, a condominium with a private balcony in Holland, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in January 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 223 E Village Rd in January 2025.",
+    "The photos show the brick-and-siding building on a snowy day, a balcony looking out over the grounds, bright rooms with blue carpet, a kitchen with wood cabinets and a bathroom with a glass-block window."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "223 E Village Rd, Holland — photo 1"
+          "alt": "Condominium building with brick and siding on a snowy day"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "223 E Village Rd, Holland — photo 2"
+          "alt": "Balcony railing overlooking snowy grounds and trees"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "223 E Village Rd, Holland — photo 3"
+          "alt": "Living area with white walls and blue carpet"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "223 E Village Rd, Holland — photo 4"
+          "alt": "Kitchen with wood cabinets and white appliances"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "223 E Village Rd, Holland — photo 5"
+          "alt": "Kitchen and dining area with wood cabinets and a window"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "223 E Village Rd, Holland — photo 6"
+          "alt": "Bathroom with dark wood cabinets and beige tile"
         },
         {
           "n": 20,
           "name": "photo-07",
-          "alt": "223 E Village Rd, Holland — photo 7"
+          "alt": "Empty room with white walls, blue carpet and a closet"
         },
         {
           "n": 23,
           "name": "photo-08",
-          "alt": "223 E Village Rd, Holland — photo 8"
+          "alt": "Staircase with a teal door and glass-block window"
         }
       ]
     }

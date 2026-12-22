@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "9 Hayhurst Dr in Newtown — listing photography for Lorraine Eastman, October 2024.",
+  "description": "Real estate photography of 9 Hayhurst Dr, a home on open farmland with a gazebo and sweeping fall views in Newtown, PA, listed by Lorraine Eastman and photographed by OM Media.",
   "intro": [
-    "Photographed for Lorraine Eastman's listing in October 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 9 Hayhurst Dr in October 2024.",
+    "The photos show a country lane setting, a kitchen with open shelving and a stainless range, a bright living room, a wood-lined sauna, a garden gazebo and drone views over autumn fields."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "9 Hayhurst Dr, Newtown — photo 1"
+          "alt": "Home set back from a country lane with a split-rail fence"
         },
         {
           "n": 25,
           "name": "photo-02",
-          "alt": "9 Hayhurst Dr, Newtown — photo 2"
+          "alt": "Kitchen corner with green cabinets and open wood shelving"
         },
         {
           "n": 49,
           "name": "photo-03",
-          "alt": "9 Hayhurst Dr, Newtown — photo 3"
+          "alt": "Kitchen with a stainless range, open shelves and wood floors"
         },
         {
           "n": 73,
           "name": "photo-04",
-          "alt": "9 Hayhurst Dr, Newtown — photo 4"
+          "alt": "Bright living room with teal chairs and a white fireplace"
         },
         {
           "n": 96,
           "name": "photo-05",
-          "alt": "9 Hayhurst Dr, Newtown — photo 5"
+          "alt": "Wood-lined sauna with a bench"
         },
         {
           "n": 120,
           "name": "photo-06",
-          "alt": "9 Hayhurst Dr, Newtown — photo 6"
+          "alt": "Gazebo on a lawn overlooking open fields"
         },
         {
           "n": 144,
           "name": "photo-07",
-          "alt": "9 Hayhurst Dr, Newtown — photo 7"
+          "alt": "Row of golden autumn trees beside a path"
         },
         {
           "n": 168,
           "name": "photo-08",
-          "alt": "9 Hayhurst Dr, Newtown — photo 8"
+          "alt": "Aerial view of the property and surrounding autumn countryside"
         }
       ]
     }

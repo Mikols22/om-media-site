@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "176-s-new-middletown-rd-suite-100-media",
   title: "176 S New Middletown Rd suite 100, Media",
   description:
-    "176 S New Middletown Rd suite 100 in Media — listing photography for Juliana Martell, June 2024.",
+    "Real estate photography of 176 S New Middletown Rd, Suite 100, a ground-floor professional office suite in Media, PA, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in June 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Media office suite in June 2024.",
+    "The photos show the brick office building and parking lot, a carpeted hallway, a workstation area and bright treatment rooms with wood-look floors.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "176 S New Middletown Rd suite 100, Media — photo 1"),
-    image("main", "02-photo-02.jpg", "176 S New Middletown Rd suite 100, Media — photo 2"),
-    image("main", "03-photo-03.jpg", "176 S New Middletown Rd suite 100, Media — photo 3"),
-    image("main", "04-photo-04.jpg", "176 S New Middletown Rd suite 100, Media — photo 4"),
-    image("main", "05-photo-05.jpg", "176 S New Middletown Rd suite 100, Media — photo 5"),
-    image("main", "06-photo-06.jpg", "176 S New Middletown Rd suite 100, Media — photo 6"),
-    image("main", "07-photo-07.jpg", "176 S New Middletown Rd suite 100, Media — photo 7"),
-    image("main", "08-photo-08.jpg", "176 S New Middletown Rd suite 100, Media — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick office building with a parking lot"),
+    image("main", "02-photo-02.jpg", "Carpeted hallway with a wall-mounted screen"),
+    image("main", "03-photo-03.jpg", "Open workstation area with desks and computers"),
+    image("main", "04-photo-04.jpg", "Open treatment room with padded tables and exercise equipment"),
+    image("main", "05-photo-05.jpg", "Treatment room with a padded table"),
+    image("main", "06-photo-06.jpg", "Room with a padded table and wall fan"),
+    image("main", "07-photo-07.jpg", "Treatment room with a chair and wall charts"),
+    image("main", "08-photo-08.jpg", "Accessible restroom with grab bars"),
   ],
 };

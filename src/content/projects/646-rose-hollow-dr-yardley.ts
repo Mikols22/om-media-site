@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "646-rose-hollow-dr-yardley",
   title: "646 Rose Hollow Dr, Yardley",
   description:
-    "646 Rose Hollow Dr in Yardley — listing photography for Mary Mazza, January 2025.",
+    "Real estate photography of 646 Rose Hollow Dr, a gray-sided home with a cozy fireplace living room in Yardley, PA, listed by Mary Mazza and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Mary Mazza's listing in January 2025: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 646 Rose Hollow Dr in January 2025.",
+    "The photos show a welcoming entry with a red front door, a living room with a fireplace, a kitchen with cream cabinets and granite counters, a home office, comfortable bedrooms and an organized garage.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "646 Rose Hollow Dr, Yardley — photo 1"),
-    image("main", "02-photo-02.jpg", "646 Rose Hollow Dr, Yardley — photo 2"),
-    image("main", "03-photo-03.jpg", "646 Rose Hollow Dr, Yardley — photo 3"),
-    image("main", "04-photo-04.jpg", "646 Rose Hollow Dr, Yardley — photo 4"),
-    image("main", "05-photo-05.jpg", "646 Rose Hollow Dr, Yardley — photo 5"),
-    image("main", "06-photo-06.jpg", "646 Rose Hollow Dr, Yardley — photo 6"),
-    image("main", "07-photo-07.jpg", "646 Rose Hollow Dr, Yardley — photo 7"),
-    image("main", "08-photo-08.jpg", "646 Rose Hollow Dr, Yardley — photo 8"),
+    image("main", "01-photo-01.jpg", "Entry with a red front door, tile floor and a sitting area"),
+    image("main", "02-photo-02.jpg", "Living room with a lit fireplace, sofas and a wall-mounted TV"),
+    image("main", "03-photo-03.jpg", "Kitchen with cream cabinets, dark granite counters and a stainless range"),
+    image("main", "04-photo-04.jpg", "Home office with a multi-monitor desk setup and a chandelier"),
+    image("main", "05-photo-05.jpg", "Bedroom with a patchwork quilt and bright windows"),
+    image("main", "06-photo-06.jpg", "Bedroom with a wood dresser and a view into a blue room"),
+    image("main", "07-photo-07.jpg", "Garage with storage shelving and a white overhead door"),
+    image("main", "08-photo-08.jpg", "Rear of the gray-sided home with a white picket fence"),
   ],
 };

@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "modern-house-villas",
-  title: "A Modern House — Villas",
+  title: "A Modern Bayside House — Villas",
   description:
-    "A modern bayside house in Villas, NJ, designed by OSK Architecture and built by D.L. Miner Construction — timber ceilings, a glass stair and decks over the water.",
+    "Architectural photography of a modern bayside house in Villas, NJ, designed by OSK Architecture and built by D.L. Miner Construction, with timber ceilings, a glass stair and decks over the water, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -53,25 +53,26 @@ export const project: Project = {
   ],
 
   intro: [
-    "Clean modern lines on the Delaware Bay: dark cladding outside, warm timber and glass inside, and decks that look straight out to the water.",
+    "OM Media photographed this Villas house in June and August 2024.",
+    "The photos show its crisp modern exterior, a floating glass-railed stair, an open living room with timber ceilings and a hanging fireplace, a mint-green kitchen with herringbone wood, and decks with sweeping bay views.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Modern House — Villas — photo 1"),
-    image("main", "02-photo-02.jpg", "A Modern House — Villas — photo 2"),
-    image("main", "03-photo-03.jpg", "A Modern House — Villas — photo 3"),
-    image("main", "04-photo-04.jpg", "A Modern House — Villas — photo 4"),
-    image("main", "05-photo-05.jpg", "A Modern House — Villas — photo 5"),
-    image("main", "06-photo-06.jpg", "A Modern House — Villas — photo 6"),
-    image("main", "07-photo-07.jpg", "A Modern House — Villas — photo 7"),
-    image("main", "08-photo-08.jpg", "A Modern House — Villas — photo 8"),
-    image("s1537249", "01-photo-01.jpg", "A Modern House — Villas — photo 1"),
-    image("s1537249", "02-photo-02.jpg", "A Modern House — Villas — photo 2"),
-    image("s1537249", "03-photo-03.jpg", "A Modern House — Villas — photo 3"),
-    image("s1537249", "04-photo-04.jpg", "A Modern House — Villas — photo 4"),
-    image("s1537249", "05-photo-05.jpg", "A Modern House — Villas — photo 5"),
-    image("s1537249", "06-photo-06.jpg", "A Modern House — Villas — photo 6"),
-    image("s1537249", "07-photo-07.jpg", "A Modern House — Villas — photo 7"),
-    image("s1537249", "08-photo-08.jpg", "A Modern House — Villas — photo 8"),
+    image("main", "01-photo-01.jpg", "Modern two-story house with dark siding and a landscaped yard"),
+    image("main", "02-photo-02.jpg", "Black-framed glass entry door with stairs"),
+    image("main", "03-photo-03.jpg", "Floating staircase with glass and metal railings"),
+    image("main", "04-photo-04.jpg", "Stair landing with a glass railing and pendant light"),
+    image("main", "05-photo-05.jpg", "Open living room with a timber ceiling and hanging fireplace"),
+    image("main", "06-photo-06.jpg", "Living room with a wall of windows and a timber ceiling"),
+    image("main", "07-photo-07.jpg", "Living area opening to a deck through glass doors"),
+    image("main", "08-photo-08.jpg", "Deck dining area with views of the bay"),
+    image("s1537249", "01-photo-01.jpg", "Aerial view over the neighborhood toward the water"),
+    image("s1537249", "02-photo-02.jpg", "Glass door leading to a bathroom"),
+    image("s1537249", "03-photo-03.jpg", "Stairwell with a pendant light and timber details"),
+    image("s1537249", "04-photo-04.jpg", "Sitting area with large windows and a wood ceiling"),
+    image("s1537249", "05-photo-05.jpg", "Kitchen with mint-green cabinets and a herringbone wood wall"),
+    image("s1537249", "06-photo-06.jpg", "Covered deck with dining seating and a bay view"),
+    image("s1537249", "07-photo-07.jpg", "Upper deck with seating looking out to the water"),
+    image("s1537249", "08-photo-08.jpg", "Exterior of the house among dune grasses and trees"),
   ],
 };

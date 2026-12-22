@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "modern-kitchen-princeton-mkp",
   title: "A Modern Kitchen — Princeton",
   description:
-    "A modern kitchen and living room in Princeton by MKP Interiors — walnut, marble and a wall of glass.",
+    "Interior design photography of a modern kitchen and living room in Princeton, NJ, by MKP Interiors, featuring walnut, marble and a wall of glass, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Warm walnut and white marble under a skylit ceiling, with a soft modern living room beyond.",
+    "OM Media photographed this Princeton home for MKP Interiors in May 2024.",
+    "The photos show a white kitchen with a walnut island, a living room with a wall of glass and a modern fireplace, a wood-ceilinged stair, a marble bath and a double-vanity bath.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Modern Kitchen — Princeton — photo 1"),
-    image("main", "02-photo-02.jpg", "A Modern Kitchen — Princeton — photo 2"),
-    image("main", "03-photo-03.jpg", "A Modern Kitchen — Princeton — photo 3"),
-    image("main", "04-photo-04.jpg", "A Modern Kitchen — Princeton — photo 4"),
-    image("main", "05-photo-05.jpg", "A Modern Kitchen — Princeton — photo 5"),
-    image("main", "06-photo-06.jpg", "A Modern Kitchen — Princeton — photo 6"),
-    image("main", "07-photo-07.jpg", "A Modern Kitchen — Princeton — photo 7"),
-    image("main", "08-photo-08.jpg", "A Modern Kitchen — Princeton — photo 8"),
+    image("main", "01-photo-01.jpg", "White kitchen with a walnut island and modern fireplace"),
+    image("main", "02-photo-02.jpg", "Powder room with a round mirror and walnut vanity"),
+    image("main", "03-photo-03.jpg", "Living room with a wall of windows and gray sofas"),
+    image("main", "04-photo-04.jpg", "Living room with a modern fireplace and white sofas"),
+    image("main", "05-photo-05.jpg", "Open staircase beneath a wood ceiling"),
+    image("main", "06-photo-06.jpg", "Marble vanity with a round mirror"),
+    image("main", "07-photo-07.jpg", "Bathroom with a glass shower and walnut vanity"),
+    image("main", "08-photo-08.jpg", "Double vanity with two mirrors and wood cabinetry"),
   ],
 };

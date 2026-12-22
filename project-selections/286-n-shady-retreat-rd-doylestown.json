@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "286 N Shady Retreat Rd in Doylestown — listing photography for Clinton Polchan, December 2024.",
+  "description": "Real estate photography of 286 N Shady Retreat Rd, a ranch home on a wooded lot in Doylestown, PA, listed by Clinton Polchan and photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in December 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 286 N Shady Retreat Rd in December 2024.",
+    "The photos show a kitchen with warm wood cabinets, a bright family room, a vintage-tiled bath, a full basement and a ranch home on a wooded lot under fresh snow, including a drone view."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "286 N Shady Retreat Rd, Doylestown — photo 1"
+          "alt": "Kitchen with wood cabinets, white appliances and a chandelier"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "286 N Shady Retreat Rd, Doylestown — photo 2"
+          "alt": "Bright family room with yellow walls and large windows"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "286 N Shady Retreat Rd, Doylestown — photo 3"
+          "alt": "Bathroom with green tile, a wood vanity and a view into the kitchen"
         },
         {
           "n": 27,
           "name": "photo-04",
-          "alt": "286 N Shady Retreat Rd, Doylestown — photo 4"
+          "alt": "Unfinished basement with exposed beams and utilities"
         },
         {
           "n": 36,
           "name": "photo-05",
-          "alt": "286 N Shady Retreat Rd, Doylestown — photo 5"
+          "alt": "Side of the home with a stone chimney in a snowy yard"
         },
         {
           "n": 45,
           "name": "photo-06",
-          "alt": "286 N Shady Retreat Rd, Doylestown — photo 6"
+          "alt": "Rear of the ranch home with a deck in a snowy wooded yard"
         },
         {
           "n": 53,
           "name": "photo-07",
-          "alt": "286 N Shady Retreat Rd, Doylestown — photo 7"
+          "alt": "Home set among tall trees with snow on the ground"
         },
         {
           "n": 62,
           "name": "photo-08",
-          "alt": "286 N Shady Retreat Rd, Doylestown — photo 8"
+          "alt": "Overhead drone view of the wooded lot"
         }
       ]
     }
