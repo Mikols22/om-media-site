@@ -29,6 +29,17 @@ export const serviceLines: ServiceLine[] = [
       "Hospitality photography, video and social media content for hotels, resorts, restaurants, inns and private clubs — Bucks County, New York and worldwide.",
   },
   {
+    // Dec 2026: the old Squarespace site had a golf page with packages and a
+    // course film; this is its replacement. The offer page — /golf stays the
+    // portfolio, and they link to each other. Packages show deliverables but
+    // never prices: every club is quoted after a discovery call.
+    slug: "golf-course-photography",
+    name: "Golf Courses & Country Clubs",
+    tagline: "Course aerials, clubhouse photography and membership films for private clubs and resorts.",
+    summary:
+      "Golf course and country club photography, drone flyovers and video — hole-by-hole aerials, clubhouse and amenity photography, member lifestyle and tournament content, offered as Spotlight, Showcase and Full Club packages.",
+  },
+  {
     slug: "social-media-management",
     name: "Social Media Management",
     tagline: "Consistent, on-brand content that keeps your audience engaged.",

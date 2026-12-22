@@ -10,7 +10,7 @@ export const storyBlocks = [
     featured: false,
   },
   {
-    text: "Our team's dedication to the craft has landed our work in Dwell and The New York Times, alongside projects for artists like Dierks Bentley and The O'Jays.",
+    text: "Our team's dedication to the craft has landed our work in Dwell, The New York Times and Architectural Digest, alongside projects for artists like Dierks Bentley and The O'Jays.",
     featured: true,
   },
   {

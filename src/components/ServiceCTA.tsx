@@ -4,10 +4,15 @@ export default function ServiceCTA({
   title,
   description,
   note,
+  href = "/contact",
+  label = "Get In Touch",
 }: {
   title: string;
   description?: string;
   note?: string;
+  /** Defaults to the contact form; golf points it at /call. */
+  href?: string;
+  label?: string;
 }) {
   return (
     <div className="border-t border-white/10 px-6 py-20 text-center lg:px-12 lg:py-28">
@@ -19,10 +24,10 @@ export default function ServiceCTA({
         <p className="mx-auto mt-4 max-w-xl text-neutral-400">{description}</p>
       )}
       <Link
-        href="/contact"
+        href={href}
         className="mt-8 inline-block bg-white px-9 py-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-black transition-colors duration-300 hover:bg-neutral-200"
       >
-        Get In Touch
+        {label}
       </Link>
       {note && <p className="mt-6 text-sm text-neutral-500">{note}</p>}
       </div>

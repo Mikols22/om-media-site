@@ -15,6 +15,12 @@ const hospitality = (file: string) =>
     `/images/portfolio/hospitality/${file}`,
   );
 
+const golf = (file: string) =>
+  getAssetUrl(
+    `Galleries/golf-courses/${file}`,
+    `/images/portfolio/golf-courses/${file}`,
+  );
+
 const architecture = (n: number) => {
   const num = String(n).padStart(2, "0");
   return getAssetUrl(
@@ -35,6 +41,12 @@ const socialPost =
 export type ServiceGalleryImage = { src: string; alt: string };
 
 export const serviceGalleries: Record<string, ServiceGalleryImage[]> = {
+  // Course, clubhouse, members — the three things a club is selling.
+  "golf-course-photography": [
+    { src: golf("lookaway-hole-17.jpg"), alt: "Overhead drone view of the 17th green and sand bunkers at Lookaway Golf Club" },
+    { src: golf("rehoboth-clubhouse.jpg"), alt: "Aerial of the waterfront clubhouse and pool at Rehoboth Beach Country Club" },
+    { src: golf("doylestown-couple-drinks.jpg"), alt: "Members with drinks in Adirondack chairs overlooking the course at Doylestown Country Club" },
+  ],
   // Range across subjects — the pitch is "one shoot, many kinds of asset".
   "content-creation": [
     { src: hospitality("mirival-bourbon.jpg"), alt: "Styled cocktail photography for a resort bar" },

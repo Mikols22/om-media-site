@@ -1736,6 +1736,8 @@ import { project as renovatedTwinLanghorne } from "@/content/projects/renovated-
 import { project as renovationGladwyneColonial } from "@/content/projects/renovation-gladwyne-colonial";
 import { project as renovationPipersvilleFreedom } from "@/content/projects/renovation-pipersville-freedom";
 import { project as residenceInnNewRocCity } from "@/content/projects/residence-inn-new-roc-city";
+import { project as home2SuitesPoughkeepsie } from "@/content/projects/home2-suites-poughkeepsie";
+import { project as hamptonInnHaverhill } from "@/content/projects/hampton-inn-haverhill";
 import { project as restaurantFountainville } from "@/content/projects/restaurant-fountainville";
 import { project as restaurantNewtown } from "@/content/projects/restaurant-newtown";
 import { project as restaurantPlainsboro } from "@/content/projects/restaurant-plainsboro";
@@ -3566,6 +3568,8 @@ export const projects: Project[] = [
   renovationGladwyneColonial,
   renovationPipersvilleFreedom,
   residenceInnNewRocCity,
+  home2SuitesPoughkeepsie,
+  hamptonInnHaverhill,
   restaurantFountainville,
   restaurantNewtown,
   restaurantPlainsboro,

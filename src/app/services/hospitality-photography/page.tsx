@@ -3,12 +3,11 @@ import Image from "next/image";
 import Link from "next/link";
 import BlogVideo from "@/components/BlogVideo";
 import ServiceCTA from "@/components/ServiceCTA";
-import ServiceGallery from "@/components/ServiceGallery";
-import ServiceHero from "@/components/ServiceHero";
+import HospitalityMosaic from "@/components/HospitalityMosaic";
+import ServiceVideoHero from "@/components/ServiceVideoHero";
 import { getProject } from "@/content/projects";
 import type { Project } from "@/content/projects/types";
-import { serviceGalleries } from "@/content/serviceGalleries";
-import { getAssetUrl } from "@/lib/assets";
+import { hospitalityMosaic } from "@/content/hospitalityGallery";
 import { buildBreadcrumbSchema } from "@/lib/breadcrumbSchema";
 import { buildFaqSchema } from "@/lib/faqSchema";
 import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
@@ -46,6 +45,16 @@ export const metadata: Metadata = {
  * existing mention on the site. No turnaround, deliverable counts or prices:
  * Oscar quotes those in conversation and does not publish rates.
  */
+
+/**
+ * Hero film: ~71s of muted B-roll cut from OM Media's film for The Pridwin
+ * on Shelter Island — bay and pool aerials, the lobby, library, plated food,
+ * cocktails, guest rooms and the sunset — with the title card and the
+ * close-ups of staff removed, and the letterbox cropped (1920×816).
+ * Committed under public/media like the golf hero.
+ */
+const HERO_VIDEO = "/media/hospitality-hero.mp4";
+const HERO_POSTER = "/media/hospitality-hero-poster.jpg";
 
 const SEGMENTS: {
   heading: string;
@@ -193,7 +202,7 @@ function ProjectCard({ project }: { project: Project }) {
 
 export default function HospitalityPhotographyPage() {
   return (
-    <main className="min-h-screen bg-black pt-24 lg:pt-[120px]">
+    <main className="min-h-screen bg-black">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
@@ -214,25 +223,14 @@ export default function HospitalityPhotographyPage() {
         }}
       />
 
-      <ServiceHero
+      <ServiceVideoHero
+        videoSrc={HERO_VIDEO}
+        posterSrc={HERO_POSTER}
+        posterAlt="Drone view over the bay at sunrise near The Pridwin, Shelter Island, NY"
         eyebrow="Hospitality Photography & Video"
         title="Make Them Want to Stay"
         intro="Photography, film and social content for hotels, resorts, restaurants, inns and private clubs — from Bucks County to Louisville, Times Square, the Hamptons and Costa Rica."
-        media={
-          <div className="relative aspect-[4/5] overflow-hidden rounded-sm bg-neutral-900">
-            <Image
-              src={getAssetUrl(
-                "Galleries/projects/tempo-by-hilton-louisville/main/01-rooftop-sunset.jpg",
-                "/images/projects/tempo-by-hilton-louisville/main/01-rooftop-sunset.jpg",
-              )}
-              alt="Rooftop terrace at Tempo by Hilton Louisville at sunset, photographed by OM Media"
-              fill
-              priority
-              sizes="(min-width: 1024px) 40vw, 100vw"
-              className="object-cover"
-            />
-          </div>
-        }
+        secondaryCta={{ href: "#gallery", label: "See the Work" }}
       />
 
       <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
@@ -258,7 +256,22 @@ export default function HospitalityPhotographyPage() {
         </div>
       </div>
 
-      <ServiceGallery images={serviceGalleries["hospitality-photography"]} />
+      <section
+        id="gallery"
+        className="scroll-mt-28 border-t border-white/10 px-3 py-20 lg:px-6 lg:py-28"
+      >
+        <div className="mx-auto mb-10 max-w-6xl px-3 lg:mb-14 lg:px-6">
+          <p className="text-sm uppercase tracking-[0.2em] text-neutral-500">
+            Selected work
+          </p>
+          <h2 className="mt-4 text-3xl font-bold tracking-tight text-white lg:text-4xl">
+            Hotels, tables and clubs we&apos;ve shot
+          </h2>
+        </div>
+        <div className="mx-auto max-w-[1600px]">
+          <HospitalityMosaic tiles={hospitalityMosaic} />
+        </div>
+      </section>
 
       <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
         <div className="mx-auto max-w-6xl">
