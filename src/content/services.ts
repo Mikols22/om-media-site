@@ -29,15 +29,26 @@ export const serviceLines: ServiceLine[] = [
       "Hospitality photography, video and social media content for hotels, resorts, restaurants, inns and private clubs — Bucks County, New York and worldwide.",
   },
   {
-    // Dec 2026. The page Oscar sends to builder and developer leads: Ryan
-    // Homes / NV Homes, Larken and the custom builders. /multifamily stays the
-    // community portfolio; this is the offer, and they link to each other.
-    slug: "builders-and-developers",
-    name: "Builders & Developers",
-    tagline: "Community aerials, model homes, construction progress and lifestyle films that sell homes before they're finished.",
+    // Dec 2026. Large-scale developers and production builders (Larken, Ryan
+    // Homes, NV Homes) — the page Oscar sends to developer leads.
+    // /multifamily stays the community portfolio. Luxury custom builders have
+    // their own page below; keep the two audiences apart.
+    slug: "developers",
+    name: "Developers",
+    tagline: "Community aerials, model homes, amenities and lifestyle films that sell communities before they're finished.",
     summary:
-      "Photography, drone and video for home builders and real estate developers — new communities, model homes, amenities, multifamily, construction progress and lifestyle films, for Ryan Homes, NV Homes, Larken Associates and custom builders across Pennsylvania and New Jersey.",
+      "Photography, drone and film for real estate developers and production home builders — new communities, model homes, amenities, multifamily and mixed-use, for Ryan Homes, NV Homes and Larken Associates across Pennsylvania and New Jersey.",
   },
+  {
+    // Dec 2026. Luxury custom home builders (Zaveta, Fairhaven, Worthington &
+    // Shagen, McLaughlin) — the companion to /services/developers.
+    slug: "custom-home-builders",
+    name: "Custom Home Builders",
+    tagline: "Finished estates, craftsmanship details and the build behind them, photographed and filmed.",
+    summary:
+      "Photography, drone and film for luxury custom home builders — finished homes, interiors and details, construction progress, testimonial films and social media, for Zaveta Custom Homes, Fairhaven Custom Homes, Worthington & Shagen and McLaughlin Construction.",
+  },
+
   {
     // Dec 2026: the old Squarespace site had a golf page with packages and a
     // course film; this is its replacement. The offer page — /golf stays the

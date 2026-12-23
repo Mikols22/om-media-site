@@ -13,12 +13,12 @@ import { buildFaqSchema } from "@/lib/faqSchema";
 import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
 import { ogCard } from "@/lib/ogImage";
 
-const PATH = "/services/builders-and-developers";
+const PATH = "/services/developers";
 
 const title =
-  "Home Builder & Real Estate Developer Photography, Drone & Video | OM Media";
+  "Real Estate Developer & Production Builder Photography, Drone & Video | OM Media";
 const description =
-  "Photography, drone and video for home builders and real estate developers — new communities, model homes, amenities, multifamily, construction progress and lifestyle films. Trusted by Ryan Homes, NV Homes and Larken Associates across Pennsylvania and New Jersey.";
+  "Photography, drone and film for real estate developers and production home builders — new communities, model homes, amenities, multifamily and mixed-use, build-out aerials and lifestyle films. Trusted by Ryan Homes, NV Homes and Larken Associates across Pennsylvania and New Jersey.";
 
 export const metadata: Metadata = {
   title,
@@ -29,18 +29,20 @@ export const metadata: Metadata = {
     description,
     type: "website",
     images: ogCard(
-      "Builders & developers",
-      "Communities, models and construction — photographed and filmed.",
+      "Developers",
+      "Communities, models and amenities — photographed and filmed.",
     ),
   },
 };
 
 /**
- * The offer page for home builders and developers, and the page Oscar sends
- * to builder leads by email — so it leads with the film and the gallery and
- * names real clients. Every builder named here has a published project or
- * film on the site. Toll Brothers and other national builders are the
- * audience, not clients: never name one here until there is work to show.
+ * The offer page for large-scale real estate developers and production home
+ * builders — the page Oscar sends to developer leads by email, so it leads
+ * with the film and the gallery and names real clients. Luxury custom home
+ * builders have their own page (/services/custom-home-builders); keep their
+ * work off this one. Every client named here has a published project or film
+ * on the site. Toll Brothers and other national builders are the audience,
+ * not clients: never name one here until there is work to show.
  * No prices or turnaround promises — quoted after a discovery call.
  */
 
@@ -51,8 +53,8 @@ export const metadata: Metadata = {
  * plan at the open and the Ryan Homes / Kings Meadow end cards are removed.
  * Committed under public/media like the golf and hospitality heroes.
  */
-const HERO_VIDEO = "/media/builders-hero.mp4";
-const HERO_POSTER = "/media/builders-hero-poster.jpg";
+const HERO_VIDEO = "/media/developers-hero.mp4";
+const HERO_POSTER = "/media/developers-hero-poster.jpg";
 
 const SEGMENTS: {
   heading: string;
@@ -61,33 +63,33 @@ const SEGMENTS: {
 }[] = [
   {
     heading: "National & production builders",
-    body: "Model homes, townhome communities and sales offices for Ryan Homes, and a twins-and-towns community at Stone Harbor Lakes for NV Homes — plus the Kings Meadow lifestyle film that opens this page.",
-    projects: ["model-home-west-chester-ryan-homes", "townhome-community-williamstown", "offices-cherry-hill-ryan-homes"],
+    body: "Townhome communities for Ryan Homes, the Kings Meadow lifestyle film that opens this page, and a twins-and-towns community film at Stone Harbor Lakes for NV Homes.",
+    projects: ["townhome-community-williamstown"],
   },
   {
-    heading: "Developers, multifamily & mixed-use",
-    body: "Apartment communities, townhomes, clubhouses, lofts, shopping centres and office parks for Larken Associates across New Jersey and the Lehigh Valley, from twilight aerials to leasing-office interiors.",
-    projects: ["trailside-village-easton", "an-apartment-community-hillsborough", "pinnacle-bethlehem-larken"],
+    heading: "Multifamily communities",
+    body: "Apartment and townhome communities for Larken Associates across New Jersey and the Lehigh Valley — twilight aerials, pools and clubhouses, leasing offices and model apartments, phase after phase.",
+    projects: ["trailside-village-easton", "an-apartment-community-hillsborough", "apartment-community-readington-larken"],
   },
   {
-    heading: "New construction & community amenities",
-    body: "New-construction homes in West Chester and Moorestown and the Mansfield Meadows clubhouse and pool — photographed for the developer as each phase is finished and ready to sell.",
-    projects: ["new-construction-west-chester", "mansfield-meadows-clubhouse", "new-construction-moorestown"],
+    heading: "Mixed-use & commercial",
+    body: "Downtown lofts and The Pinnacle in Bethlehem, shopping centres, office parks and industrial space — photographed and flown for leasing and investor decks.",
+    projects: ["pinnacle-bethlehem-larken", "shopping-center-allentown-larken", "industrial-park-flemington-larken"],
   },
   {
-    heading: "Custom builders",
-    body: "Ongoing work for Zaveta Custom Homes, McLaughlin Construction, D.L. Miner, Worthington & Shagen, Gemmi Construction, Janiczek Homes and Leeds Builders — finished homes and the build that got them there.",
-    projects: ["new-build-washington-crossing", "shore-builds-ocean-city", "black-farmhouse-hatfield"],
+    heading: "New communities & amenities",
+    body: "New-construction homes in West Chester and Moorestown, the Mansfield Meadows clubhouse and pool, and an apartment community in Cherry Hill — photographed as each phase is finished and ready to sell.",
+    projects: ["new-construction-west-chester", "mansfield-meadows-clubhouse", "apartment-community-cherry-hill"],
   },
 ];
 
 const CAPABILITIES = [
   "Community and site aerials, from first lots to final phase",
   "Model home photography, interiors and twilight exteriors",
-  "Quick move-in and spec home listings, shot to your brand standard",
+  "Quick move-in home listings, shot to your brand standard",
   "Amenity, clubhouse and pool photography",
-  "Multifamily and leasing-office photography",
-  "Construction progress and time-lapse documentation",
+  "Multifamily, leasing-office and model-apartment photography",
+  "Build-out aerials and construction progress, phase by phase",
   "Lifestyle films with talent, for websites and paid social",
   "Short-form reels and ongoing social media content",
 ];
@@ -129,7 +131,7 @@ const FAQS = [
   {
     question: "Do you document construction progress?",
     answer:
-      "Yes. We photograph and fly builds from site work and framing through to the finished home, including long-running progress and time-lapse coverage for custom builders.",
+      "Yes. We fly and photograph communities from site work and the first lots through each phase of the build-out, so sales and investors can see the community taking shape.",
   },
   {
     question: "Do you shoot lifestyle video with talent?",
@@ -171,7 +173,7 @@ const AREAS_SERVED = [
 
 const localBusinessSchema = buildLocalBusinessSchema({
   path: PATH,
-  serviceName: "Home Builder & Real Estate Developer Photography & Video",
+  serviceName: "Real Estate Developer & Production Builder Photography & Video",
   description,
   areaServed: AREAS_SERVED,
 });
@@ -197,7 +199,7 @@ function ProjectCard({ project }: { project: Project }) {
   );
 }
 
-export default function BuildersAndDevelopersPage() {
+export default function DevelopersPage() {
   return (
     <main className="min-h-screen bg-black">
       <script
@@ -214,7 +216,7 @@ export default function BuildersAndDevelopersPage() {
           __html: JSON.stringify(
             buildBreadcrumbSchema([
               { name: "Services", path: "/services" },
-              { name: "Builders & Developers", path: PATH },
+              { name: "Developers", path: PATH },
             ]),
           ),
         }}
@@ -224,9 +226,9 @@ export default function BuildersAndDevelopersPage() {
         videoSrc={HERO_VIDEO}
         posterSrc={HERO_POSTER}
         posterAlt="Aerial over a new Ryan Homes community at Kings Meadow"
-        eyebrow="Builder & Developer Photography & Video"
+        eyebrow="Developer & Production Builder Photography & Video"
         title="Sell the Community Before It's Finished"
-        intro="Community aerials, model homes, construction progress and lifestyle films for home builders and real estate developers — Ryan Homes, NV Homes, Larken Associates and the custom builders of Pennsylvania and New Jersey."
+        intro="Community aerials, model homes, amenities and lifestyle films for real estate developers and production home builders — Ryan Homes, NV Homes and Larken Associates across Pennsylvania and New Jersey."
         secondaryCta={{ href: "#gallery", label: "See the Work" }}
       />
 
@@ -247,8 +249,9 @@ export default function BuildersAndDevelopersPage() {
             </p>
             <p>
               We are a production company first. The same team photographs
-              the homes, flies the site, films the lifestyle content and
-              documents the build, so you work with one partner for all of it.
+              the models, flies the site, films the lifestyle content and
+              comes back for every phase, so you work with one partner from
+              the first lots to the last.
             </p>
           </div>
         </div>
@@ -274,7 +277,7 @@ export default function BuildersAndDevelopersPage() {
       <div className="border-t border-white/10 px-6 py-20 lg:px-12 lg:py-28">
         <div className="mx-auto max-w-6xl">
           <h2 className="text-3xl font-bold tracking-tight text-white lg:text-4xl">
-            What we produce for builders
+            What we produce for developers
           </h2>
           <ul className="mt-6 grid max-w-3xl grid-cols-1 gap-x-8 gap-y-3 text-neutral-400 sm:grid-cols-2">
             {CAPABILITIES.map((item) => (
@@ -386,8 +389,8 @@ export default function BuildersAndDevelopersPage() {
               </Link>
             </li>
             <li>
-              <Link href="/services/real-estate-photography" className="text-white hover:opacity-70">
-                Real estate and listing photography &rarr;
+              <Link href="/services/custom-home-builders" className="text-white hover:opacity-70">
+                Photography and film for luxury custom home builders &rarr;
               </Link>
             </li>
             <li>
@@ -397,7 +400,7 @@ export default function BuildersAndDevelopersPage() {
             </li>
             <li>
               <Link href="/services/social-media-management" className="text-white hover:opacity-70">
-                Social media management for builders &rarr;
+                Social media management for developers &rarr;
               </Link>
             </li>
           </ul>
