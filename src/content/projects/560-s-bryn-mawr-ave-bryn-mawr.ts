@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "560-s-bryn-mawr-ave-bryn-mawr",
   title: "560 S Bryn Mawr Ave, Bryn Mawr",
   description:
-    "560 S Bryn Mawr Ave in Bryn Mawr — listing photography for Melanie Stecura, February 2024.",
+    "Real estate photography of 560 S Bryn Mawr Ave, a stone manor with a cobblestone courtyard and beamed great room in Bryn Mawr, PA, listed by Melanie Stecura and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -49,22 +49,23 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Melanie Stecura's listing in February 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 560 S Bryn Mawr Ave in January and February 2024.",
+    "The photos show a stone manor at sunset, an arched stone gateway and cobblestone courtyard, rich wood paneling, a great room with a carved timber ceiling and stone fireplace, and elegant bedrooms and baths.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "560 S Bryn Mawr Ave, Bryn Mawr — photo 1"),
-    image("main", "02-photo-02.jpg", "560 S Bryn Mawr Ave, Bryn Mawr — photo 2"),
-    image("main", "03-photo-03.jpg", "560 S Bryn Mawr Ave, Bryn Mawr — photo 3"),
-    image("main", "04-photo-04.jpg", "560 S Bryn Mawr Ave, Bryn Mawr — photo 4"),
-    image("main", "05-photo-05.jpg", "560 S Bryn Mawr Ave, Bryn Mawr — photo 5"),
-    image("s1271083", "01-photo-01.jpg", "560 S Bryn Mawr Ave, Bryn Mawr — photo 1"),
-    image("s1271083", "02-photo-02.jpg", "560 S Bryn Mawr Ave, Bryn Mawr — photo 2"),
-    image("s1271083", "03-photo-03.jpg", "560 S Bryn Mawr Ave, Bryn Mawr — photo 3"),
-    image("s1271083", "04-photo-04.jpg", "560 S Bryn Mawr Ave, Bryn Mawr — photo 4"),
-    image("s1271083", "05-photo-05.jpg", "560 S Bryn Mawr Ave, Bryn Mawr — photo 5"),
-    image("s1271083", "06-photo-06.jpg", "560 S Bryn Mawr Ave, Bryn Mawr — photo 6"),
-    image("s1271083", "07-photo-07.jpg", "560 S Bryn Mawr Ave, Bryn Mawr — photo 7"),
-    image("s1271083", "08-photo-08.jpg", "560 S Bryn Mawr Ave, Bryn Mawr — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone manor across a lawn at sunset"),
+    image("main", "02-photo-02.jpg", "Stone manor with gardens and pathway lights"),
+    image("main", "03-photo-03.jpg", "Arched stone gateway with a brick drive"),
+    image("main", "04-photo-04.jpg", "Cobblestone courtyard at dusk"),
+    image("main", "05-photo-05.jpg", "Grounds and trees at sunset"),
+    image("s1271083", "01-photo-01.jpg", "Entry with wood doors and an antique sideboard"),
+    image("s1271083", "02-photo-02.jpg", "Hallway with wood wainscoting"),
+    image("s1271083", "03-photo-03.jpg", "Great room with a timber ceiling and stone fireplace"),
+    image("s1271083", "04-photo-04.jpg", "Great room with a carved timber ceiling and seating"),
+    image("s1271083", "05-photo-05.jpg", "Room with a wood ceiling and steps up to a doorway"),
+    image("s1271083", "06-photo-06.jpg", "Powder room with patterned wallpaper and pedestal sink"),
+    image("s1271083", "07-photo-07.jpg", "Bedroom with dark walls and a window seat"),
+    image("s1271083", "08-photo-08.jpg", "Family room with a wood ceiling and an American flag"),
   ],
 };

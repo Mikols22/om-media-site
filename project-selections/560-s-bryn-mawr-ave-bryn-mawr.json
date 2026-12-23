@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "560 S Bryn Mawr Ave in Bryn Mawr — listing photography for Melanie Stecura, February 2024.",
+  "description": "Real estate photography of 560 S Bryn Mawr Ave, a stone manor with a cobblestone courtyard and beamed great room in Bryn Mawr, PA, listed by Melanie Stecura and photographed by OM Media.",
   "intro": [
-    "Photographed for Melanie Stecura's listing in February 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 560 S Bryn Mawr Ave in January and February 2024.",
+    "The photos show a stone manor at sunset, an arched stone gateway and cobblestone courtyard, rich wood paneling, a great room with a carved timber ceiling and stone fireplace, and elegant bedrooms and baths."
   ],
   "shoots": [
     {
@@ -32,27 +33,27 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "560 S Bryn Mawr Ave, Bryn Mawr — photo 1"
+          "alt": "Stone manor across a lawn at sunset"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "560 S Bryn Mawr Ave, Bryn Mawr — photo 2"
+          "alt": "Stone manor with gardens and pathway lights"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "560 S Bryn Mawr Ave, Bryn Mawr — photo 3"
+          "alt": "Arched stone gateway with a brick drive"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "560 S Bryn Mawr Ave, Bryn Mawr — photo 4"
+          "alt": "Cobblestone courtyard at dusk"
         },
         {
           "n": 5,
           "name": "photo-05",
-          "alt": "560 S Bryn Mawr Ave, Bryn Mawr — photo 5"
+          "alt": "Grounds and trees at sunset"
         }
       ]
     },
@@ -68,42 +69,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "560 S Bryn Mawr Ave, Bryn Mawr — photo 1"
+          "alt": "Entry with wood doors and an antique sideboard"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "560 S Bryn Mawr Ave, Bryn Mawr — photo 2"
+          "alt": "Hallway with wood wainscoting"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "560 S Bryn Mawr Ave, Bryn Mawr — photo 3"
+          "alt": "Great room with a timber ceiling and stone fireplace"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "560 S Bryn Mawr Ave, Bryn Mawr — photo 4"
+          "alt": "Great room with a carved timber ceiling and seating"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "560 S Bryn Mawr Ave, Bryn Mawr — photo 5"
+          "alt": "Room with a wood ceiling and steps up to a doorway"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "560 S Bryn Mawr Ave, Bryn Mawr — photo 6"
+          "alt": "Powder room with patterned wallpaper and pedestal sink"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "560 S Bryn Mawr Ave, Bryn Mawr — photo 7"
+          "alt": "Bedroom with dark walls and a window seat"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "560 S Bryn Mawr Ave, Bryn Mawr — photo 8"
+          "alt": "Family room with a wood ceiling and an American flag"
         }
       ]
     }

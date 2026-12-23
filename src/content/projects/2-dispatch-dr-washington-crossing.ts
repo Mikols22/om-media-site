@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2-dispatch-dr-washington-crossing",
   title: "2 Dispatch Dr, Washington Crossing",
   description:
-    "2 Dispatch Dr in Washington Crossing — listing photography for Gina Spaziano, April 2024.",
+    "Real estate photography of 2 Dispatch Dr, a home with a white kitchen and a walk-in closet in Washington Crossing, PA, listed by Gina Spaziano and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Gina Spaziano's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2 Dispatch Dr in April 2024.",
+    "The photos show a home with a red front door, a dining area under a lantern chandelier, a living room with a fireplace, a white kitchen with stainless appliances, comfortable bedrooms and a walk-in closet.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2 Dispatch Dr, Washington Crossing — photo 1"),
-    image("main", "02-photo-02.jpg", "2 Dispatch Dr, Washington Crossing — photo 2"),
-    image("main", "03-photo-03.jpg", "2 Dispatch Dr, Washington Crossing — photo 3"),
-    image("main", "04-photo-04.jpg", "2 Dispatch Dr, Washington Crossing — photo 4"),
-    image("main", "05-photo-05.jpg", "2 Dispatch Dr, Washington Crossing — photo 5"),
-    image("main", "06-photo-06.jpg", "2 Dispatch Dr, Washington Crossing — photo 6"),
-    image("main", "07-photo-07.jpg", "2 Dispatch Dr, Washington Crossing — photo 7"),
-    image("main", "08-photo-08.jpg", "2 Dispatch Dr, Washington Crossing — photo 8"),
+    image("main", "01-photo-01.jpg", "Home with a red front door and front lawn"),
+    image("main", "02-photo-02.jpg", "Dining area with a lantern chandelier and wood table"),
+    image("main", "03-photo-03.jpg", "Living room with a fireplace and staircase"),
+    image("main", "04-photo-04.jpg", "White kitchen with stainless appliances"),
+    image("main", "05-photo-05.jpg", "Bedroom with a sitting chair and artwork"),
+    image("main", "06-photo-06.jpg", "Bedroom with a dark wood bed and ceiling fan"),
+    image("main", "07-photo-07.jpg", "Walk-in closet with organized shelving"),
+    image("main", "08-photo-08.jpg", "Brick and siding home with a garage"),
   ],
 };

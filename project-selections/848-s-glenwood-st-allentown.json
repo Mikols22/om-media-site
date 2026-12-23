@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "848 S Glenwood St in Allentown — listing photography for Bernadette Rabel, April 2024.",
+  "description": "Real estate photography of 848 S Glenwood St, a home with a colorful open living area and blossoming spring trees in Allentown, PA, listed by Bernadette Rabel and photographed by OM Media.",
   "intro": [
-    "Photographed for Bernadette Rabel's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 848 S Glenwood St in April 2024.",
+    "The photos show a home with a sunny living room and staircase, a kitchen with wood cabinets and a white breakfast bar, a blue-sofa family room, a light bedroom and pink-blossom trees on a green lawn."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "848 S Glenwood St, Allentown — photo 1"
+          "alt": "Home with a lawn and mature trees"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "848 S Glenwood St, Allentown — photo 2"
+          "alt": "Bright living room with a green sofa and staircase"
         },
         {
           "n": 19,
           "name": "photo-03",
-          "alt": "848 S Glenwood St, Allentown — photo 3"
+          "alt": "Kitchen with wood cabinets and a white breakfast bar with stools"
         },
         {
           "n": 28,
           "name": "photo-04",
-          "alt": "848 S Glenwood St, Allentown — photo 4"
+          "alt": "Family room with a blue sofa and wood floors"
         },
         {
           "n": 36,
           "name": "photo-05",
-          "alt": "848 S Glenwood St, Allentown — photo 5"
+          "alt": "Bedroom with a wood bench and white walls"
         },
         {
           "n": 45,
           "name": "photo-06",
-          "alt": "848 S Glenwood St, Allentown — photo 6"
+          "alt": "Room with a wood cabinet and artwork"
         },
         {
           "n": 54,
           "name": "photo-07",
-          "alt": "848 S Glenwood St, Allentown — photo 7"
+          "alt": "Pink flowering trees in front of the home"
         },
         {
           "n": 63,
           "name": "photo-08",
-          "alt": "848 S Glenwood St, Allentown — photo 8"
+          "alt": "Home and front lawn on a spring day"
         }
       ]
     }

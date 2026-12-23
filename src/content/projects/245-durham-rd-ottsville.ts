@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "245-durham-rd-ottsville",
   title: "245 Durham Rd, Ottsville",
   description:
-    "245 Durham Rd in Ottsville — listing photography for Cary Simons, November 2023.",
+    "Real estate photography of 245 Durham Rd, a historic mixed-use building with a restaurant, bar and living quarters in Ottsville, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in November 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 245 Durham Rd in November 2023.",
+    "The photos show a classic white building on a village corner, a covered porch with dining tables, a warm wood-trimmed dining room and bar, a commercial kitchen and bright residential rooms.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "245 Durham Rd, Ottsville — photo 1"),
-    image("main", "02-photo-02.jpg", "245 Durham Rd, Ottsville — photo 2"),
-    image("main", "03-photo-03.jpg", "245 Durham Rd, Ottsville — photo 3"),
-    image("main", "04-photo-04.jpg", "245 Durham Rd, Ottsville — photo 4"),
-    image("main", "05-photo-05.jpg", "245 Durham Rd, Ottsville — photo 5"),
-    image("main", "06-photo-06.jpg", "245 Durham Rd, Ottsville — photo 6"),
-    image("main", "07-photo-07.jpg", "245 Durham Rd, Ottsville — photo 7"),
-    image("main", "08-photo-08.jpg", "245 Durham Rd, Ottsville — photo 8"),
+    image("main", "01-photo-01.jpg", "Historic white building on a village corner"),
+    image("main", "02-photo-02.jpg", "Covered porch with outdoor dining tables and a red door"),
+    image("main", "03-photo-03.jpg", "Dining room with wood tables and pendant lights"),
+    image("main", "04-photo-04.jpg", "Wood bar with stools and a coffered ceiling"),
+    image("main", "05-photo-05.jpg", "Commercial kitchen with stainless equipment"),
+    image("main", "06-photo-06.jpg", "Side of the building with evergreens and parking"),
+    image("main", "07-photo-07.jpg", "Kitchen with white cabinets and a red counter"),
+    image("main", "08-photo-08.jpg", "Bedroom with a window and red bedding"),
   ],
 };

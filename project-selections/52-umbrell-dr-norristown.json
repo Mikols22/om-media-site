@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "52 Umbrell Dr in Norristown — listing photography for Cary Simons, April 2024.",
+  "description": "Real estate photography of 52 Umbrell Dr, a two-story home in a new community near local shops and landmarks in Norristown, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 52 Umbrell Dr in April 2024.",
+    "The photos show a two-story home with a garage, a bright bathroom, a cozy living room, a white staircase with wood floors and nearby streetscapes and historic buildings."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "52 Umbrell Dr, Norristown — photo 1"
+          "alt": "Two-story home with a two-car garage"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "52 Umbrell Dr, Norristown — photo 2"
+          "alt": "Row of homes behind a green lawn"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "52 Umbrell Dr, Norristown — photo 3"
+          "alt": "Bathroom with a white vanity and round mirror"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "52 Umbrell Dr, Norristown — photo 4"
+          "alt": "Living room with a gray sofa and leather chair"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "52 Umbrell Dr, Norristown — photo 5"
+          "alt": "Historic white home on a nearby street"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "52 Umbrell Dr, Norristown — photo 6"
+          "alt": "Storefront with blue shutters on a nearby street"
         },
         {
           "n": 50,
           "name": "photo-07",
-          "alt": "52 Umbrell Dr, Norristown — photo 7"
+          "alt": "Ornate historic building on a nearby street"
         },
         {
           "n": 58,
           "name": "photo-08",
-          "alt": "52 Umbrell Dr, Norristown — photo 8"
+          "alt": "White staircase with wood floors"
         }
       ]
     }

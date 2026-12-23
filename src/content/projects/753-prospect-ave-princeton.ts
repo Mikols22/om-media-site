@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "753-prospect-ave-princeton",
   title: "753 Prospect Ave, Princeton",
   description:
-    "753 Prospect Ave in Princeton — listing photography for Yael Zakut, March 2024.",
+    "Real estate photography of 753 Prospect Ave, a brick colonial with water views in Princeton, NJ, listed by Yael Zakut and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Yael Zakut's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 753 Prospect Ave in March 2024.",
+    "The photos show a brick colonial with black shutters, a living room with a fireplace and water views, a bright sitting area, a refreshed bath, a roomy garage and a lawn running down to the water's edge.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "753 Prospect Ave, Princeton — photo 1"),
-    image("main", "02-photo-02.jpg", "753 Prospect Ave, Princeton — photo 2"),
-    image("main", "03-photo-03.jpg", "753 Prospect Ave, Princeton — photo 3"),
-    image("main", "04-photo-04.jpg", "753 Prospect Ave, Princeton — photo 4"),
-    image("main", "05-photo-05.jpg", "753 Prospect Ave, Princeton — photo 5"),
-    image("main", "06-photo-06.jpg", "753 Prospect Ave, Princeton — photo 6"),
-    image("main", "07-photo-07.jpg", "753 Prospect Ave, Princeton — photo 7"),
-    image("main", "08-photo-08.jpg", "753 Prospect Ave, Princeton — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick colonial with black shutters and a front lawn"),
+    image("main", "02-photo-02.jpg", "Living room with a fireplace and water views"),
+    image("main", "03-photo-03.jpg", "Sitting area with soft chairs and windows"),
+    image("main", "04-photo-04.jpg", "Bathroom with a tub and curved shower rod"),
+    image("main", "05-photo-05.jpg", "Vanity with a dark cabinet and wide mirror"),
+    image("main", "06-photo-06.jpg", "Spacious garage with storage"),
+    image("main", "07-photo-07.jpg", "Lawn sloping down to the water"),
+    image("main", "08-photo-08.jpg", "Tranquil water view lined with trees"),
   ],
 };

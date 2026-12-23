@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "612-ye-greate-st-greenwich",
   title: "612 Ye Greate St, Greenwich",
   description:
-    "612 Ye Greate St in Greenwich — listing photography for Juliana Martell, March 2024.",
+    "Real estate photography of 612 Ye Greate St, a historic cottage with a library and knotty-pine study in Greenwich, NJ, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 612 Ye Greate St in March 2024.",
+    "The photos show a cottage on a green lawn, a dining room with a rocking chair, a library lined with bookshelves, bedrooms with painted wood paneling, a screened porch and a warm knotty-pine study.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "612 Ye Greate St, Greenwich — photo 1"),
-    image("main", "02-photo-02.jpg", "612 Ye Greate St, Greenwich — photo 2"),
-    image("main", "03-photo-03.jpg", "612 Ye Greate St, Greenwich — photo 3"),
-    image("main", "04-photo-04.jpg", "612 Ye Greate St, Greenwich — photo 4"),
-    image("main", "05-photo-05.jpg", "612 Ye Greate St, Greenwich — photo 5"),
-    image("main", "06-photo-06.jpg", "612 Ye Greate St, Greenwich — photo 6"),
-    image("main", "07-photo-07.jpg", "612 Ye Greate St, Greenwich — photo 7"),
-    image("main", "08-photo-08.jpg", "612 Ye Greate St, Greenwich — photo 8"),
+    image("main", "01-photo-01.jpg", "Gray cottage on a green lawn"),
+    image("main", "02-photo-02.jpg", "Side view of the home among trees"),
+    image("main", "03-photo-03.jpg", "Dining room with a wood table and rocking chair"),
+    image("main", "04-photo-04.jpg", "Library lined with bookshelves"),
+    image("main", "05-photo-05.jpg", "Bedroom with green paneling and a quilt"),
+    image("main", "06-photo-06.jpg", "Bedroom with painted wood doors"),
+    image("main", "07-photo-07.jpg", "Rear of the home with a screened porch"),
+    image("main", "08-photo-08.jpg", "Knotty-pine study with built-in drawers"),
   ],
 };

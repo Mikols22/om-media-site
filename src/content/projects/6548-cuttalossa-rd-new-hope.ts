@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "6548-cuttalossa-rd-new-hope",
   title: "6548 Cuttalossa Rd, New Hope",
   description:
-    "6548 Cuttalossa Rd in New Hope — listing photography for Louise Williamson, April 2024.",
+    "Real estate photography of 6548 Cuttalossa Rd, a wooded hillside home with a timber-beamed living space in New Hope, PA, listed by Louise Williamson and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Louise Williamson's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 6548 Cuttalossa Rd in April 2024.",
+    "The photos show a home tucked into lush woods, a kitchen with wood cabinets and a center island, a dramatic room with exposed timber beams and quiet wooded paths and lawns.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "6548 Cuttalossa Rd, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "6548 Cuttalossa Rd, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "6548 Cuttalossa Rd, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "6548 Cuttalossa Rd, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "6548 Cuttalossa Rd, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "6548 Cuttalossa Rd, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "6548 Cuttalossa Rd, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "6548 Cuttalossa Rd, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Hillside home surrounded by trees"),
+    image("main", "02-photo-02.jpg", "Green lawn and gardens around the property"),
+    image("main", "03-photo-03.jpg", "Kitchen with dark wood cabinets and white appliances"),
+    image("main", "04-photo-04.jpg", "Kitchen with wood cabinets and a white island"),
+    image("main", "05-photo-05.jpg", "Wooded garden with lush greenery"),
+    image("main", "06-photo-06.jpg", "Living space with exposed timber beams and wide windows"),
+    image("main", "07-photo-07.jpg", "Path through tall green trees"),
+    image("main", "08-photo-08.jpg", "Open lawn at the edge of the woods"),
   ],
 };

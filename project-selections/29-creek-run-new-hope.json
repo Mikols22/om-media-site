@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "29 Creek Run in New Hope — listing photography for Caryn Black, February 2024.",
+  "description": "Real estate photography of 29 Creek Run, a brick-and-stone home with a home gym and countryside views in New Hope, PA, listed by Caryn Black and photographed by OM Media.",
   "intro": [
-    "Photographed for Caryn Black's listing in February 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 29 Creek Run in February 2024.",
+    "The photos show a brick and stone home, a living room with a fireplace, a white kitchen, a home gym, a spacious primary suite, a carriage-style garage and aerial views over rolling countryside."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "29 Creek Run, New Hope — photo 1"
+          "alt": "Brick and stone home with landscaping"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "29 Creek Run, New Hope — photo 2"
+          "alt": "Living room with a fireplace and neutral furnishings"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "29 Creek Run, New Hope — photo 3"
+          "alt": "White kitchen with pendant lights"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "29 Creek Run, New Hope — photo 4"
+          "alt": "Home gym with equipment and framed art"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "29 Creek Run, New Hope — photo 5"
+          "alt": "Sitting area in the primary suite"
         },
         {
           "n": 33,
           "name": "photo-06",
-          "alt": "29 Creek Run, New Hope — photo 6"
+          "alt": "Bedroom with a tufted headboard"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "29 Creek Run, New Hope — photo 7"
+          "alt": "Rear of the home with a carriage-style garage"
         },
         {
           "n": 46,
           "name": "photo-08",
-          "alt": "29 Creek Run, New Hope — photo 8"
+          "alt": "Aerial view of the community and countryside"
         }
       ]
     }

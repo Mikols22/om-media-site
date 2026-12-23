@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "369-beech-st-warminster",
   title: "369 Beech St, Warminster",
   description:
-    "369 Beech St in Warminster — listing photography for Clinton Polchan, March 2024.",
+    "Real estate photography of 369 Beech St, a cape-style home with a covered porch and a large yard in Warminster, PA, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 369 Beech St in April 2024.",
+    "The photos show a home with mature evergreens, a bright living room, a kitchen with white cabinets, a vintage pink-tiled bath, a lower level ready for finishing and a covered wood porch over the yard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "369 Beech St, Warminster — photo 1"),
-    image("main", "02-photo-02.jpg", "369 Beech St, Warminster — photo 2"),
-    image("main", "03-photo-03.jpg", "369 Beech St, Warminster — photo 3"),
-    image("main", "04-photo-04.jpg", "369 Beech St, Warminster — photo 4"),
-    image("main", "05-photo-05.jpg", "369 Beech St, Warminster — photo 5"),
-    image("main", "06-photo-06.jpg", "369 Beech St, Warminster — photo 6"),
-    image("main", "07-photo-07.jpg", "369 Beech St, Warminster — photo 7"),
-    image("main", "08-photo-08.jpg", "369 Beech St, Warminster — photo 8"),
+    image("main", "01-photo-01.jpg", "Home with mature evergreens and a front lawn"),
+    image("main", "02-photo-02.jpg", "Bright living room with gray furnishings"),
+    image("main", "03-photo-03.jpg", "Kitchen with white cabinets and dark counters"),
+    image("main", "04-photo-04.jpg", "Bathroom with a pedestal sink and window"),
+    image("main", "05-photo-05.jpg", "Vintage pink-tiled bathroom with a pedestal sink"),
+    image("main", "06-photo-06.jpg", "Spacious lower level with exposed joists"),
+    image("main", "07-photo-07.jpg", "Covered wood porch overlooking the yard"),
+    image("main", "08-photo-08.jpg", "Side yard with trees and lawn"),
   ],
 };

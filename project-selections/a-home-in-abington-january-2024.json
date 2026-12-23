@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-abington-january-2024",
-  "title": "A Home in Abington — January 2024",
+  "title": "A Bright, Updated Cape — Abington",
   "type": "Commercial",
   "locality": "Abington, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Abington, photographed in January 2024.",
+  "description": "Real estate photography of a bright, updated Cape Cod-style home with a modern kitchen in Abington, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Abington: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Abington home in January 2024.",
+    "The photos show a home with dormers and a snowy lawn, an open dining room, a white kitchen with a navy island and stainless appliances, a cozy bedroom with blue curtains, a finished upper level and a fenced yard."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Abington — photo 1"
+          "alt": "Home with dormers and a light dusting of snow"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A home in Abington — photo 2"
+          "alt": "Dining room with a wood table and open living space"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "A home in Abington — photo 3"
+          "alt": "Kitchen with a navy island and round dining table"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "A home in Abington — photo 4"
+          "alt": "White kitchen with stainless appliances"
         },
         {
           "n": 21,
           "name": "photo-05",
-          "alt": "A home in Abington — photo 5"
+          "alt": "Bedroom with blue curtains and a window seat"
         },
         {
           "n": 26,
           "name": "photo-06",
-          "alt": "A home in Abington — photo 6"
+          "alt": "Upper-level room with a stair rail and wood floors"
         },
         {
           "n": 31,
           "name": "photo-07",
-          "alt": "A home in Abington — photo 7"
+          "alt": "Home on a corner with a white picket fence"
         },
         {
           "n": 36,
           "name": "photo-08",
-          "alt": "A home in Abington — photo 8"
+          "alt": "Side yard with a white fence and shrubs"
         }
       ]
     }

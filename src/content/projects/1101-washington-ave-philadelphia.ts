@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1101-washington-ave-philadelphia",
   title: "1101 Washington Ave, Philadelphia",
   description:
-    "1101 Washington Ave in Philadelphia — listing photography for Melanie Stecura, April 2024.",
+    "Real estate photography of 1101 Washington Ave, a brick warehouse converted into loft residences with a fitness center and skyline views in Philadelphia, PA, listed by Melanie Stecura and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -49,25 +49,26 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Melanie Stecura's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1101 Washington Ave in September 2021 and April 2024.",
+    "The photos show the brick loft building, units with exposed beams and brick, tall factory windows and modern kitchens, a fitness center and rooftop views across the city.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1101 Washington Ave, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1101 Washington Ave, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1101 Washington Ave, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1101 Washington Ave, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1101 Washington Ave, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1101 Washington Ave, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1101 Washington Ave, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1101 Washington Ave, Philadelphia — photo 8"),
-    image("s361291", "01-photo-01.jpg", "1101 Washington Ave, Philadelphia — photo 1"),
-    image("s361291", "02-photo-02.jpg", "1101 Washington Ave, Philadelphia — photo 2"),
-    image("s361291", "03-photo-03.jpg", "1101 Washington Ave, Philadelphia — photo 3"),
-    image("s361291", "04-photo-04.jpg", "1101 Washington Ave, Philadelphia — photo 4"),
-    image("s361291", "05-photo-05.jpg", "1101 Washington Ave, Philadelphia — photo 5"),
-    image("s361291", "06-photo-06.jpg", "1101 Washington Ave, Philadelphia — photo 6"),
-    image("s361291", "07-photo-07.jpg", "1101 Washington Ave, Philadelphia — photo 7"),
-    image("s361291", "08-photo-08.jpg", "1101 Washington Ave, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick loft building on Washington Avenue"),
+    image("main", "02-photo-02.jpg", "Loft kitchen with exposed beams and a wood breakfast bar"),
+    image("main", "03-photo-03.jpg", "Loft living area with a stair rail and tall windows"),
+    image("main", "04-photo-04.jpg", "Loft with exposed beams and a staircase"),
+    image("main", "05-photo-05.jpg", "Bathroom with white tile and a floating vanity"),
+    image("main", "06-photo-06.jpg", "Bedroom with white closet doors and wood floors"),
+    image("main", "07-photo-07.jpg", "Metal staircase in a loft unit"),
+    image("main", "08-photo-08.jpg", "Fitness center with treadmills and weights"),
+    image("s361291", "01-photo-01.jpg", "Brick building on a sunny corner"),
+    image("s361291", "02-photo-02.jpg", "Bathroom with a glass shower and white tile"),
+    image("s361291", "03-photo-03.jpg", "Living room with exposed brick and factory windows"),
+    image("s361291", "04-photo-04.jpg", "Brick building with a modern rooftop addition"),
+    image("s361291", "05-photo-05.jpg", "Bedroom with tall windows and exposed ductwork"),
+    image("s361291", "06-photo-06.jpg", "Kitchen with a wood island and exposed brick"),
+    image("s361291", "07-photo-07.jpg", "Open loft living area with tall ceilings"),
+    image("s361291", "08-photo-08.jpg", "Rooftop view across the Philadelphia skyline"),
   ],
 };

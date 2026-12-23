@@ -15,9 +15,10 @@
     "Headshots",
     "Portrait photography"
   ],
-  "description": "Headshots for the Lutter team against a warm timber-slat backdrop in the studio.",
+  "description": "Professional team headshots for Lutter, Inc., photographed by OM Media in Doylestown, PA, on timber-slat, gray and white backdrops.",
   "intro": [
-    "A darker, warmer backdrop — vertical timber slats — gives these portraits a different feel from the usual white or grey, and suits a company that wanted to look approachable."
+    "OM Media photographed headshots for the Lutter, Inc. team in May 2024.",
+    "The portraits are bright and approachable, shot against a warm timber-slat wall, soft gray backdrops and a clean white background."
   ],
   "shoots": [
     {
@@ -32,32 +33,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Team Headshots — Lutter, Inc. — photo 1"
+          "alt": "Smiling man in a navy suit against a timber-slat backdrop"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "Team Headshots — Lutter, Inc. — photo 2"
+          "alt": "Smiling man in a suit and light blue shirt against a dark backdrop"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "Team Headshots — Lutter, Inc. — photo 3"
+          "alt": "Smiling woman in a white top against a soft gray backdrop"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "Team Headshots — Lutter, Inc. — photo 4"
+          "alt": "Smiling man in a navy suit against a gray backdrop"
         },
         {
           "n": 33,
           "name": "photo-05",
-          "alt": "Team Headshots — Lutter, Inc. — photo 5"
+          "alt": "Smiling man with a beard in a gray blazer against a gray backdrop"
         },
         {
           "n": 41,
           "name": "photo-06",
-          "alt": "Team Headshots — Lutter, Inc. — photo 6"
+          "alt": "Woman in a dark blazer against a white background"
         }
       ]
     }

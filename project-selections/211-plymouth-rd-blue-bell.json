@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "211 Plymouth Rd in Blue Bell — listing photography for Ryan Cortez, February 2024.",
+  "description": "Real estate photography of 211 Plymouth Rd, a home with open shelving, a family room and spa-style baths in Blue Bell, PA, listed by Ryan Cortez and photographed by OM Media.",
   "intro": [
-    "Photographed for Ryan Cortez's listing in February 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 211 Plymouth Rd in February 2024.",
+    "The photos show a white staircase, a living room with leather chairs, a family room with long floating shelves, a bath with a freestanding tub and refreshed baths with white tile and glass showers."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "211 Plymouth Rd, Blue Bell — photo 1"
+          "alt": "Entry with a white staircase and wood treads"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "211 Plymouth Rd, Blue Bell — photo 2"
+          "alt": "Living room with leather chairs and a dark accent wall"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "211 Plymouth Rd, Blue Bell — photo 3"
+          "alt": "Family room with long floating shelves"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "211 Plymouth Rd, Blue Bell — photo 4"
+          "alt": "Living room with a sectional and large windows"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "211 Plymouth Rd, Blue Bell — photo 5"
+          "alt": "Bathroom with a wood vanity and framed mirror"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "211 Plymouth Rd, Blue Bell — photo 6"
+          "alt": "Bathroom with a freestanding tub and dark vanity"
         },
         {
           "n": 35,
           "name": "photo-07",
-          "alt": "211 Plymouth Rd, Blue Bell — photo 7"
+          "alt": "Bathroom with white subway tile and a shower curtain"
         },
         {
           "n": 41,
           "name": "photo-08",
-          "alt": "211 Plymouth Rd, Blue Bell — photo 8"
+          "alt": "Bathroom with a navy vanity and glass shower"
         }
       ]
     }

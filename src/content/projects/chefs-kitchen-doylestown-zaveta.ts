@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "chefs-kitchen-doylestown-zaveta",
   title: "A Chef's Kitchen — Doylestown",
   description:
-    "A white chef's kitchen in Doylestown by Zaveta Custom Homes.",
+    "Interior photography of a white chef's kitchen in Doylestown, PA, built by Zaveta Custom Homes and photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "A big working kitchen with a pro range and a deep island, photographed bright.",
+    "OM Media photographed this Zaveta Custom Homes kitchen in March 2024.",
+    "The photos show crisp white cabinetry with glass-front uppers, a large island with seating, warm wood floors, a professional range, a built-in beverage station and a farmhouse sink beneath a window.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Chef's Kitchen — Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "A Chef's Kitchen — Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "A Chef's Kitchen — Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "A Chef's Kitchen — Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "A Chef's Kitchen — Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "A Chef's Kitchen — Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "A Chef's Kitchen — Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "A Chef's Kitchen — Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "White chef's kitchen with a large island and wood floors"),
+    image("main", "02-photo-02.jpg", "Kitchen island with seating beneath pendant lights"),
+    image("main", "03-photo-03.jpg", "Breakfast table and island with glass-front cabinets beyond"),
+    image("main", "04-photo-04.jpg", "Professional range set into white cabinetry"),
+    image("main", "05-photo-05.jpg", "Built-in beverage station with a wine fridge"),
+    image("main", "06-photo-06.jpg", "Wood-topped island beside white cabinetry"),
+    image("main", "07-photo-07.jpg", "Farmhouse sink beneath a window with a pendant light"),
+    image("main", "08-photo-08.jpg", "White cabinetry with a black faucet and brass pendant"),
   ],
 };

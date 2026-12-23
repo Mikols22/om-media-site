@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "15-kingswood-dr-new-hope",
   title: "15 Kingswood Dr, New Hope",
   description:
-    "15 Kingswood Dr in New Hope — listing photography for Louise Williamson, February 2024.",
+    "Real estate photography of 15 Kingswood Dr, a brick colonial with a grand entry and wooded backyard in New Hope, PA, listed by Louise Williamson and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Louise Williamson's listing in February 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 15 Kingswood Dr in February 2024.",
+    "The photos show a brick home with an arched entry, a living room with a fireplace and staircase, a family room with built-ins, a sitting area with a blue accent wall, a bath with a soaking tub and a wooded lot.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "15 Kingswood Dr, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "15 Kingswood Dr, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "15 Kingswood Dr, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "15 Kingswood Dr, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "15 Kingswood Dr, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "15 Kingswood Dr, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "15 Kingswood Dr, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "15 Kingswood Dr, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Arched front entry with columns and double doors"),
+    image("main", "02-photo-02.jpg", "Living room with a fireplace and staircase"),
+    image("main", "03-photo-03.jpg", "Family room with built-ins and a red leather chair"),
+    image("main", "04-photo-04.jpg", "Sitting area with a blue accent wall"),
+    image("main", "05-photo-05.jpg", "Upstairs landing with wood railings"),
+    image("main", "06-photo-06.jpg", "Bathroom with a navy double vanity and soaking tub"),
+    image("main", "07-photo-07.jpg", "Brick home with a deck and landscaping"),
+    image("main", "08-photo-08.jpg", "Wooded backyard"),
   ],
 };

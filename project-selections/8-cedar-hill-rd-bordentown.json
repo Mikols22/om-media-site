@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "8 Cedar Hill Rd in Bordentown — listing photography for Yael Zakut, March 2024.",
+  "description": "Real estate photography of 8 Cedar Hill Rd, a split-level home with a garden patio and deck in Bordentown, NJ, listed by Yael Zakut and photographed by OM Media.",
   "intro": [
-    "Photographed for Yael Zakut's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 8 Cedar Hill Rd in March 2024.",
+    "The photos show a home with landscaped beds, an open living and dining area, a cheerful bath with floating shelves, a bedroom with golden accents, ample storage and a backyard with a garden path, deck and umbrella-shaded table."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "8 Cedar Hill Rd, Bordentown — photo 1"
+          "alt": "Split-level home with landscaped front beds"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "8 Cedar Hill Rd, Bordentown — photo 2"
+          "alt": "Living area with a staircase rail and television"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "8 Cedar Hill Rd, Bordentown — photo 3"
+          "alt": "Dining area with a chandelier and white cabinetry"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "8 Cedar Hill Rd, Bordentown — photo 4"
+          "alt": "Bathroom with a patterned shower curtain, round mirror and floating shelves with plants"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "8 Cedar Hill Rd, Bordentown — photo 5"
+          "alt": "Bedroom with a gold throw"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "8 Cedar Hill Rd, Bordentown — photo 6"
+          "alt": "Storage area with shelving and bins"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "8 Cedar Hill Rd, Bordentown — photo 7"
+          "alt": "Backyard with a stepping-stone garden path"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "8 Cedar Hill Rd, Bordentown — photo 8"
+          "alt": "Deck with a patio umbrella and table"
         }
       ]
     }

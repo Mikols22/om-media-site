@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "753 Prospect Ave in Princeton — listing photography for Yael Zakut, March 2024.",
+  "description": "Real estate photography of 753 Prospect Ave, a brick colonial with water views in Princeton, NJ, listed by Yael Zakut and photographed by OM Media.",
   "intro": [
-    "Photographed for Yael Zakut's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 753 Prospect Ave in March 2024.",
+    "The photos show a brick colonial with black shutters, a living room with a fireplace and water views, a bright sitting area, a refreshed bath, a roomy garage and a lawn running down to the water's edge."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "753 Prospect Ave, Princeton — photo 1"
+          "alt": "Brick colonial with black shutters and a front lawn"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "753 Prospect Ave, Princeton — photo 2"
+          "alt": "Living room with a fireplace and water views"
         },
         {
           "n": 19,
           "name": "photo-03",
-          "alt": "753 Prospect Ave, Princeton — photo 3"
+          "alt": "Sitting area with soft chairs and windows"
         },
         {
           "n": 28,
           "name": "photo-04",
-          "alt": "753 Prospect Ave, Princeton — photo 4"
+          "alt": "Bathroom with a tub and curved shower rod"
         },
         {
           "n": 36,
           "name": "photo-05",
-          "alt": "753 Prospect Ave, Princeton — photo 5"
+          "alt": "Vanity with a dark cabinet and wide mirror"
         },
         {
           "n": 45,
           "name": "photo-06",
-          "alt": "753 Prospect Ave, Princeton — photo 6"
+          "alt": "Spacious garage with storage"
         },
         {
           "n": 54,
           "name": "photo-07",
-          "alt": "753 Prospect Ave, Princeton — photo 7"
+          "alt": "Lawn sloping down to the water"
         },
         {
           "n": 63,
           "name": "photo-08",
-          "alt": "753 Prospect Ave, Princeton — photo 8"
+          "alt": "Tranquil water view lined with trees"
         }
       ]
     }

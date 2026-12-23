@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6084 High Meadow Dr in Pipersville — listing photography for Clinton Polchan, December 2023.",
+  "description": "Real estate photography of 6084 High Meadow Dr, a ranch home with refreshed rooms on a green lot in Pipersville, PA, listed by Clinton Polchan and photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in December 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 6084 High Meadow Dr in December 2023.",
+    "The photos show a ranch home beneath a large tree, bright rooms with wood floors and a ceiling fan, a laundry room with white cabinets, refreshed baths and a spacious lower level."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "6084 High Meadow Dr, Pipersville — photo 1"
+          "alt": "Ranch home on a lawn beneath a large tree"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "6084 High Meadow Dr, Pipersville — photo 2"
+          "alt": "Bright room with wood floors and white doors"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "6084 High Meadow Dr, Pipersville — photo 3"
+          "alt": "Room with a ceiling fan and wood floors"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "6084 High Meadow Dr, Pipersville — photo 4"
+          "alt": "Laundry area with white cabinets"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "6084 High Meadow Dr, Pipersville — photo 5"
+          "alt": "Bathroom with a white tub"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "6084 High Meadow Dr, Pipersville — photo 6"
+          "alt": "Bathroom with a white vanity and shower curtain"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "6084 High Meadow Dr, Pipersville — photo 7"
+          "alt": "Spacious lower level with exposed beams"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "6084 High Meadow Dr, Pipersville — photo 8"
+          "alt": "Side of the home with landscaping"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6548 Cuttalossa Rd in New Hope — listing photography for Louise Williamson, April 2024.",
+  "description": "Real estate photography of 6548 Cuttalossa Rd, a wooded hillside home with a timber-beamed living space in New Hope, PA, listed by Louise Williamson and photographed by OM Media.",
   "intro": [
-    "Photographed for Louise Williamson's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 6548 Cuttalossa Rd in April 2024.",
+    "The photos show a home tucked into lush woods, a kitchen with wood cabinets and a center island, a dramatic room with exposed timber beams and quiet wooded paths and lawns."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "6548 Cuttalossa Rd, New Hope — photo 1"
+          "alt": "Hillside home surrounded by trees"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "6548 Cuttalossa Rd, New Hope — photo 2"
+          "alt": "Green lawn and gardens around the property"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "6548 Cuttalossa Rd, New Hope — photo 3"
+          "alt": "Kitchen with dark wood cabinets and white appliances"
         },
         {
           "n": 30,
           "name": "photo-04",
-          "alt": "6548 Cuttalossa Rd, New Hope — photo 4"
+          "alt": "Kitchen with wood cabinets and a white island"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "6548 Cuttalossa Rd, New Hope — photo 5"
+          "alt": "Wooded garden with lush greenery"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "6548 Cuttalossa Rd, New Hope — photo 6"
+          "alt": "Living space with exposed timber beams and wide windows"
         },
         {
           "n": 59,
           "name": "photo-07",
-          "alt": "6548 Cuttalossa Rd, New Hope — photo 7"
+          "alt": "Path through tall green trees"
         },
         {
           "n": 69,
           "name": "photo-08",
-          "alt": "6548 Cuttalossa Rd, New Hope — photo 8"
+          "alt": "Open lawn at the edge of the woods"
         }
       ]
     }

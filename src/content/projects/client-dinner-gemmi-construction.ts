@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "client-dinner-gemmi-construction",
   title: "A Client Dinner — Gemmi Construction",
   description:
-    "A client dinner hosted by Gemmi Construction at Baci Ristorante in Doylestown.",
+    "Event photography of a Gemmi Construction client dinner at Baci Ristorante in Doylestown, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Gemmi brought clients and trade partners together over dinner in Baci's stone-walled room. The coverage moves from arrivals and portraits to the table and the toasts.",
+    "OM Media photographed this Gemmi Construction client dinner in February 2024.",
+    "The photos capture guests gathered under string lights against stone walls, relaxed conversation and smiling portraits throughout the evening.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Client Dinner — Gemmi Construction — photo 1"),
-    image("main", "02-photo-02.jpg", "A Client Dinner — Gemmi Construction — photo 2"),
-    image("main", "03-photo-03.jpg", "A Client Dinner — Gemmi Construction — photo 3"),
-    image("main", "04-photo-04.jpg", "A Client Dinner — Gemmi Construction — photo 4"),
-    image("main", "05-photo-05.jpg", "A Client Dinner — Gemmi Construction — photo 5"),
-    image("main", "06-photo-06.jpg", "A Client Dinner — Gemmi Construction — photo 6"),
-    image("main", "07-photo-07.jpg", "A Client Dinner — Gemmi Construction — photo 7"),
-    image("main", "08-photo-08.jpg", "A Client Dinner — Gemmi Construction — photo 8"),
+    image("main", "01-photo-01.jpg", "Guests dining under string lights against a stone wall"),
+    image("main", "02-photo-02.jpg", "Guests chatting and smiling at the dinner"),
+    image("main", "03-photo-03.jpg", "Group of guests posing together"),
+    image("main", "04-photo-04.jpg", "Two guests posing in front of a stone wall"),
+    image("main", "05-photo-05.jpg", "Guests talking at a table"),
+    image("main", "06-photo-06.jpg", "Two guests smiling at the bar"),
+    image("main", "07-photo-07.jpg", "Two guests posing together"),
+    image("main", "08-photo-08.jpg", "Guest smiling in front of a stone wall"),
   ],
 };

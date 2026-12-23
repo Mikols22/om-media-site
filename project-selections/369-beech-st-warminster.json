@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "369 Beech St in Warminster — listing photography for Clinton Polchan, March 2024.",
+  "description": "Real estate photography of 369 Beech St, a cape-style home with a covered porch and a large yard in Warminster, PA, listed by Clinton Polchan and photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 369 Beech St in April 2024.",
+    "The photos show a home with mature evergreens, a bright living room, a kitchen with white cabinets, a vintage pink-tiled bath, a lower level ready for finishing and a covered wood porch over the yard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "369 Beech St, Warminster — photo 1"
+          "alt": "Home with mature evergreens and a front lawn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "369 Beech St, Warminster — photo 2"
+          "alt": "Bright living room with gray furnishings"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "369 Beech St, Warminster — photo 3"
+          "alt": "Kitchen with white cabinets and dark counters"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "369 Beech St, Warminster — photo 4"
+          "alt": "Bathroom with a pedestal sink and window"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "369 Beech St, Warminster — photo 5"
+          "alt": "Vintage pink-tiled bathroom with a pedestal sink"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "369 Beech St, Warminster — photo 6"
+          "alt": "Spacious lower level with exposed joists"
         },
         {
           "n": 24,
           "name": "photo-07",
-          "alt": "369 Beech St, Warminster — photo 7"
+          "alt": "Covered wood porch overlooking the yard"
         },
         {
           "n": 28,
           "name": "photo-08",
-          "alt": "369 Beech St, Warminster — photo 8"
+          "alt": "Side yard with trees and lawn"
         }
       ]
     }

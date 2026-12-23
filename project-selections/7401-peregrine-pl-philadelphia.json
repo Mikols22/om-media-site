@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "7401 Peregrine Pl in Philadelphia — listing photography for Juliana Martell, January 2024.",
+  "description": "Real estate photography of 7401 Peregrine Pl, a brick home with a garage and nearby open green space in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in January 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 7401 Peregrine Pl in January 2024.",
+    "The photos show a brick home on a corner, a side yard, a spacious living area, a dining room with a wood table, a bath, a green-walled laundry and family room, and a wide open field nearby."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "7401 Peregrine Pl, Philadelphia — photo 1"
+          "alt": "Brick home with a garage on a corner"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "7401 Peregrine Pl, Philadelphia — photo 2"
+          "alt": "Side yard beside the brick home"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "7401 Peregrine Pl, Philadelphia — photo 3"
+          "alt": "Living area with a television and play space"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "7401 Peregrine Pl, Philadelphia — photo 4"
+          "alt": "Dining room with a wood table and hutch"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "7401 Peregrine Pl, Philadelphia — photo 5"
+          "alt": "Bathroom with an ocean mural"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "7401 Peregrine Pl, Philadelphia — photo 6"
+          "alt": "Laundry area with green walls"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "7401 Peregrine Pl, Philadelphia — photo 7"
+          "alt": "Family room with green walls"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "7401 Peregrine Pl, Philadelphia — photo 8"
+          "alt": "Open grassy field near the home"
         }
       ]
     }

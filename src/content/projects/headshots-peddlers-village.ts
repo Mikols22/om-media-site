@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "headshots-peddlers-village",
   title: "Headshots — Peddler's Village",
   description:
-    "Executive headshots for Peddler's Village, shot in the Doylestown studio.",
+    "Executive and culinary headshots for Peddler's Village, photographed by OM Media in the Doylestown, PA studio.",
   type: "Commercial",
 
   shoots: [
@@ -42,13 +42,14 @@ export const project: Project = {
   ],
 
   intro: [
-    "Classic dark-background portraits for the Peddler's Village leadership — the kind of picture that runs in a press release or an annual report.",
+    "OM Media photographed headshots for Peddler's Village in February 2024.",
+    "The portraits are warm and polished, with executives in suits and a chef in whites against dark studio backdrops.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Headshots — Peddler's Village — photo 1"),
-    image("main", "02-photo-02.jpg", "Headshots — Peddler's Village — photo 2"),
-    image("main", "03-photo-03.jpg", "Headshots — Peddler's Village — photo 3"),
-    image("main", "04-photo-04.jpg", "Headshots — Peddler's Village — photo 4"),
+    image("main", "01-photo-01.jpg", "Smiling man in a suit against a dark backdrop"),
+    image("main", "02-photo-02.jpg", "Smiling man in a navy suit against a dark backdrop"),
+    image("main", "03-photo-03.jpg", "Smiling man in a black sweater against a dark backdrop"),
+    image("main", "04-photo-04.jpg", "Smiling chef in white chef's whites"),
   ],
 };

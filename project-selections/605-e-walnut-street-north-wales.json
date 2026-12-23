@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "605 E Walnut Street in North Wales — listing photography for Katy Keyes, April 2024.",
+  "description": "Real estate photography of 605 E Walnut Street, a refreshed brick twin with a new kitchen and bright rooms in North Wales, PA, listed by Katy Keyes and photographed by OM Media.",
   "intro": [
-    "Photographed for Katy Keyes's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 605 E Walnut Street in April 2024.",
+    "The photos show a brick home with a front porch, bright rooms with wood-look floors, a white staircase, an updated kitchen with stainless appliances and a fenced backyard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "605 E Walnut Street, North Wales — photo 1"
+          "alt": "Brick home with a front porch"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "605 E Walnut Street, North Wales — photo 2"
+          "alt": "Bright room with wood-look floors and windows"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "605 E Walnut Street, North Wales — photo 3"
+          "alt": "Room with a white staircase and chandelier"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "605 E Walnut Street, North Wales — photo 4"
+          "alt": "Kitchen with white cabinets and stainless appliances"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "605 E Walnut Street, North Wales — photo 5"
+          "alt": "Bathroom with a dark vanity and white fixtures"
         },
         {
           "n": 14,
           "name": "photo-06",
-          "alt": "605 E Walnut Street, North Wales — photo 6"
+          "alt": "Bedroom with a ceiling fan and windows"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "605 E Walnut Street, North Wales — photo 7"
+          "alt": "Upstairs hallway with white doors"
         },
         {
           "n": 19,
           "name": "photo-08",
-          "alt": "605 E Walnut Street, North Wales — photo 8"
+          "alt": "Rear of the home with a fenced yard"
         }
       ]
     }

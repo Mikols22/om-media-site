@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2 Dispatch Dr in Washington Crossing — listing photography for Gina Spaziano, April 2024.",
+  "description": "Real estate photography of 2 Dispatch Dr, a home with a white kitchen and a walk-in closet in Washington Crossing, PA, listed by Gina Spaziano and photographed by OM Media.",
   "intro": [
-    "Photographed for Gina Spaziano's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2 Dispatch Dr in April 2024.",
+    "The photos show a home with a red front door, a dining area under a lantern chandelier, a living room with a fireplace, a white kitchen with stainless appliances, comfortable bedrooms and a walk-in closet."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2 Dispatch Dr, Washington Crossing — photo 1"
+          "alt": "Home with a red front door and front lawn"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "2 Dispatch Dr, Washington Crossing — photo 2"
+          "alt": "Dining area with a lantern chandelier and wood table"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "2 Dispatch Dr, Washington Crossing — photo 3"
+          "alt": "Living room with a fireplace and staircase"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "2 Dispatch Dr, Washington Crossing — photo 4"
+          "alt": "White kitchen with stainless appliances"
         },
         {
           "n": 21,
           "name": "photo-05",
-          "alt": "2 Dispatch Dr, Washington Crossing — photo 5"
+          "alt": "Bedroom with a sitting chair and artwork"
         },
         {
           "n": 26,
           "name": "photo-06",
-          "alt": "2 Dispatch Dr, Washington Crossing — photo 6"
+          "alt": "Bedroom with a dark wood bed and ceiling fan"
         },
         {
           "n": 31,
           "name": "photo-07",
-          "alt": "2 Dispatch Dr, Washington Crossing — photo 7"
+          "alt": "Walk-in closet with organized shelving"
         },
         {
           "n": 36,
           "name": "photo-08",
-          "alt": "2 Dispatch Dr, Washington Crossing — photo 8"
+          "alt": "Brick and siding home with a garage"
         }
       ]
     }

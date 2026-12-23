@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "525 S 13th St in Philadelphia — listing photography for Juliana Martell, March 2024.",
+  "description": "Real estate photography of 525 S 13th St, a brick townhome with a shared courtyard in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 525 S 13th St in March 2024.",
+    "The photos show a brick townhome on a city corner, a living room with leather sofas, a bath with a navy vanity, a sunny bedroom and a shared courtyard and parking area behind the building."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "525 S 13th St, Philadelphia — photo 1"
+          "alt": "Brick townhomes on a city corner"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "525 S 13th St, Philadelphia — photo 2"
+          "alt": "Living room with leather sofas and a ceiling fan"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "525 S 13th St, Philadelphia — photo 3"
+          "alt": "Living room with a large television and patterned rug"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "525 S 13th St, Philadelphia — photo 4"
+          "alt": "Bathroom with a navy vanity"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "525 S 13th St, Philadelphia — photo 5"
+          "alt": "Bedroom with a window and wood floors"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "525 S 13th St, Philadelphia — photo 6"
+          "alt": "Shared courtyard behind the building"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "525 S 13th St, Philadelphia — photo 7"
+          "alt": "Parking area beside brick townhomes"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "525 S 13th St, Philadelphia — photo 8"
+          "alt": "Entrance gate beside a brick wall"
         }
       ]
     }

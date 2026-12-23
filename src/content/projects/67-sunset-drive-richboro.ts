@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "67-sunset-drive-richboro",
   title: "67 Sunset Drive, Richboro",
   description:
-    "67 Sunset Drive in Richboro — listing photography for Beth Danese, February 2024.",
+    "Real estate photography of 67 Sunset Drive, a home with a fireplace, home office and stone patio with a pond in Richboro, PA, listed by Beth Danese and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Beth Danese's listing in February 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 67 Sunset Drive in February 2024.",
+    "The photos show a home beneath mature trees, a living room with a fireplace and leather sectional, a breakfast nook, a home office, a refreshed bath and a backyard with a flagstone patio and a garden pond.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "67 Sunset Drive, Richboro — photo 1"),
-    image("main", "02-photo-02.jpg", "67 Sunset Drive, Richboro — photo 2"),
-    image("main", "03-photo-03.jpg", "67 Sunset Drive, Richboro — photo 3"),
-    image("main", "04-photo-04.jpg", "67 Sunset Drive, Richboro — photo 4"),
-    image("main", "05-photo-05.jpg", "67 Sunset Drive, Richboro — photo 5"),
-    image("main", "06-photo-06.jpg", "67 Sunset Drive, Richboro — photo 6"),
-    image("main", "07-photo-07.jpg", "67 Sunset Drive, Richboro — photo 7"),
-    image("main", "08-photo-08.jpg", "67 Sunset Drive, Richboro — photo 8"),
+    image("main", "01-photo-01.jpg", "Home with mature trees and a front lawn"),
+    image("main", "02-photo-02.jpg", "Living room with a fireplace and leather sectional"),
+    image("main", "03-photo-03.jpg", "Breakfast nook beside the kitchen"),
+    image("main", "04-photo-04.jpg", "Home office with French doors"),
+    image("main", "05-photo-05.jpg", "Bathroom with a wood vanity and framed mirror"),
+    image("main", "06-photo-06.jpg", "Office with a desk beneath a window"),
+    image("main", "07-photo-07.jpg", "Flagstone patio behind the home"),
+    image("main", "08-photo-08.jpg", "Garden pond and patio under a large tree"),
   ],
 };

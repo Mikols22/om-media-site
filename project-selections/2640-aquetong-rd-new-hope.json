@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2640 Aquetong Rd in New Hope — listing photography for Michael Cosdon, April 2024.",
+  "description": "Real estate photography of 2640 Aquetong Rd, a stone home with art-filled rooms and blooming wooded grounds in New Hope, PA, listed by Michael Cosdon and photographed by OM Media.",
   "intro": [
-    "Photographed for Michael Cosdon's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2640 Aquetong Rd in April 2024.",
+    "The photos show a stone home with a winding drive, bright art-filled living spaces, a bedroom with a vaulted ceiling and aerial views of gardens and blossoming trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "2640 Aquetong Rd, New Hope — photo 1"
+          "alt": "Garden fountain surrounded by greenery"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "2640 Aquetong Rd, New Hope — photo 2"
+          "alt": "Living room with a fireplace and gallery wall"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "2640 Aquetong Rd, New Hope — photo 3"
+          "alt": "Bright room with framed art and large windows"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "2640 Aquetong Rd, New Hope — photo 4"
+          "alt": "Bedroom with a ceiling fan and a garden view"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "2640 Aquetong Rd, New Hope — photo 5"
+          "alt": "Winding driveway leading to the stone home"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "2640 Aquetong Rd, New Hope — photo 6"
+          "alt": "Stone home with a curved front walk and trees"
         },
         {
           "n": 50,
           "name": "photo-07",
-          "alt": "2640 Aquetong Rd, New Hope — photo 7"
+          "alt": "Aerial view of gardens and blossoming trees"
         },
         {
           "n": 58,
           "name": "photo-08",
-          "alt": "2640 Aquetong Rd, New Hope — photo 8"
+          "alt": "Aerial view of the home among spring trees"
         }
       ]
     }

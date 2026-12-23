@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1838 Bowler St in Philadelphia — listing photography for Mary Mazza, March 2024.",
+  "description": "Real estate photography of 1838 Bowler St, a stone-front twin with a garage in Philadelphia, PA, listed by Mary Mazza and photographed by OM Media.",
   "intro": [
-    "Photographed for Mary Mazza's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1838 Bowler St in March 2024.",
+    "The photos show a stone-front home, a living room with a mirrored wall, a dining area, a kitchen with cream cabinets, a bedroom with a sleigh bed and a rear garage."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1838 Bowler St, Philadelphia — photo 1"
+          "alt": "Stone-front twin on a sunny street"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "1838 Bowler St, Philadelphia — photo 2"
+          "alt": "Living room with a mirrored wall and wood floors"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "1838 Bowler St, Philadelphia — photo 3"
+          "alt": "Dining area with a wood table"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "1838 Bowler St, Philadelphia — photo 4"
+          "alt": "Room with a wood armoire and ceiling fan"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "1838 Bowler St, Philadelphia — photo 5"
+          "alt": "Kitchen with cream cabinets and a dining table"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "1838 Bowler St, Philadelphia — photo 6"
+          "alt": "Bedroom with a wood sleigh bed"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "1838 Bowler St, Philadelphia — photo 7"
+          "alt": "Bathroom with a white vanity"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "1838 Bowler St, Philadelphia — photo 8"
+          "alt": "Rear of the home with a garage"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "67 Sunset Drive in Richboro — listing photography for Beth Danese, February 2024.",
+  "description": "Real estate photography of 67 Sunset Drive, a home with a fireplace, home office and stone patio with a pond in Richboro, PA, listed by Beth Danese and photographed by OM Media.",
   "intro": [
-    "Photographed for Beth Danese's listing in February 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 67 Sunset Drive in February 2024.",
+    "The photos show a home beneath mature trees, a living room with a fireplace and leather sectional, a breakfast nook, a home office, a refreshed bath and a backyard with a flagstone patio and a garden pond."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "67 Sunset Drive, Richboro — photo 1"
+          "alt": "Home with mature trees and a front lawn"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "67 Sunset Drive, Richboro — photo 2"
+          "alt": "Living room with a fireplace and leather sectional"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "67 Sunset Drive, Richboro — photo 3"
+          "alt": "Breakfast nook beside the kitchen"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "67 Sunset Drive, Richboro — photo 4"
+          "alt": "Home office with French doors"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "67 Sunset Drive, Richboro — photo 5"
+          "alt": "Bathroom with a wood vanity and framed mirror"
         },
         {
           "n": 14,
           "name": "photo-06",
-          "alt": "67 Sunset Drive, Richboro — photo 6"
+          "alt": "Office with a desk beneath a window"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "67 Sunset Drive, Richboro — photo 7"
+          "alt": "Flagstone patio behind the home"
         },
         {
           "n": 19,
           "name": "photo-08",
-          "alt": "67 Sunset Drive, Richboro — photo 8"
+          "alt": "Garden pond and patio under a large tree"
         }
       ]
     }

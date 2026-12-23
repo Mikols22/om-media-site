@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "6948-ely-rd-new-hope",
   title: "6948 Ely Rd, New Hope",
   description:
-    "6948 Ely Rd in New Hope — listing photography for Laurie Madaus, November 2023.",
+    "Real estate photography of 6948 Ely Rd, a white cottage with a stone fireplace and manicured gardens in New Hope, PA, listed by Laurie Madaus and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Laurie Madaus's listing in November 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 6948 Ely Rd in November 2023.",
+    "The photos show a white cottage framed by fall foliage, a living room with a stone fireplace, rich wood floors, a cozy bedroom and boxwood gardens glowing at dusk.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "6948 Ely Rd, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "6948 Ely Rd, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "6948 Ely Rd, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "6948 Ely Rd, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "6948 Ely Rd, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "6948 Ely Rd, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "6948 Ely Rd, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "6948 Ely Rd, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "White cottage surrounded by fall foliage"),
+    image("main", "02-photo-02.jpg", "Living room with a stone fireplace and pendant lights"),
+    image("main", "03-photo-03.jpg", "Floor register set into polished wood floors"),
+    image("main", "04-photo-04.jpg", "Bedroom with wood floors"),
+    image("main", "05-photo-05.jpg", "Cottage with boxwood gardens"),
+    image("main", "06-photo-06.jpg", "Cottage on a lawn among autumn trees"),
+    image("main", "07-photo-07.jpg", "Grounds and gardens in fall color"),
+    image("main", "08-photo-08.jpg", "Cottage glowing at dusk among autumn trees"),
   ],
 };

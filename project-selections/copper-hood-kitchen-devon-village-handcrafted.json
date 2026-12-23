@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A kitchen with a copper hood and a walnut bar cabinet in Devon by Village Handcrafted Cabinetry.",
+  "description": "Interior photography of a kitchen with a copper range hood and walnut bar cabinet in Devon, PA, by Village Handcrafted Cabinetry, photographed by OM Media.",
   "intro": [
-    "Painted white cabinets around a copper range hood, with a warm walnut bar unit and glass-front display."
+    "OM Media photographed this Village Handcrafted Cabinetry kitchen in January 2024.",
+    "The photos show a hammered copper hood above a professional range, crisp white cabinetry, a large island, a warm walnut bar cabinet with glass doors and a sunny breakfast area."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Copper-Hood Kitchen — Devon — photo 1"
+          "alt": "White kitchen with a copper hood and wood floors"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A Copper-Hood Kitchen — Devon — photo 2"
+          "alt": "Copper hood above a professional range"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "A Copper-Hood Kitchen — Devon — photo 3"
+          "alt": "Copper hood framed by white cabinetry"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "A Copper-Hood Kitchen — Devon — photo 4"
+          "alt": "Close-up of a walnut drawer"
         },
         {
           "n": 8,
           "name": "photo-05",
-          "alt": "A Copper-Hood Kitchen — Devon — photo 5"
+          "alt": "White island with a window view"
         },
         {
           "n": 10,
           "name": "photo-06",
-          "alt": "A Copper-Hood Kitchen — Devon — photo 6"
+          "alt": "Walnut bar cabinet with glass doors"
         },
         {
           "n": 12,
           "name": "photo-07",
-          "alt": "A Copper-Hood Kitchen — Devon — photo 7"
+          "alt": "Breakfast area with a chandelier beside the walnut cabinet"
         },
         {
           "n": 14,
           "name": "photo-08",
-          "alt": "A Copper-Hood Kitchen — Devon — photo 8"
+          "alt": "Built-in refrigerator with white panels"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2101 Market St #3902 in Philadelphia — listing photography for Jason Kravitz, December 2023.",
+  "description": "Real estate photography of 2101 Market St #3902, a high-rise condominium with floor-to-ceiling windows and skyline views in Philadelphia, PA, listed by Jason Kravitz and photographed by OM Media.",
   "intro": [
-    "Photographed for Jason Kravitz's listing in December 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2101 Market St #3902 in December 2023.",
+    "The photos show a glass tower, an open unit with warm wood floors and walls of windows, a modern kitchen, bright bedrooms with city views, a sleek bath and a sweeping view over the Philadelphia skyline."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2101 Market St #3902, Philadelphia — photo 1"
+          "alt": "Glass high-rise tower on Market Street"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "2101 Market St #3902, Philadelphia — photo 2"
+          "alt": "Open living area with wood floors and floor-to-ceiling windows"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "2101 Market St #3902, Philadelphia — photo 3"
+          "alt": "Living space with wood floors and city views"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "2101 Market St #3902, Philadelphia — photo 4"
+          "alt": "Modern kitchen with an island beside the windows"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "2101 Market St #3902, Philadelphia — photo 5"
+          "alt": "Bedroom with floor-to-ceiling windows"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "2101 Market St #3902, Philadelphia — photo 6"
+          "alt": "Bedroom with a city view"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "2101 Market St #3902, Philadelphia — photo 7"
+          "alt": "Bathroom with a glass shower"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "2101 Market St #3902, Philadelphia — photo 8"
+          "alt": "View over the Philadelphia skyline"
         }
       ]
     }

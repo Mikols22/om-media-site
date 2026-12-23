@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "525-s-13th-st-philadelphia",
   title: "525 S 13th St, Philadelphia",
   description:
-    "525 S 13th St in Philadelphia — listing photography for Juliana Martell, March 2024.",
+    "Real estate photography of 525 S 13th St, a brick townhome with a shared courtyard in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 525 S 13th St in March 2024.",
+    "The photos show a brick townhome on a city corner, a living room with leather sofas, a bath with a navy vanity, a sunny bedroom and a shared courtyard and parking area behind the building.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "525 S 13th St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "525 S 13th St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "525 S 13th St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "525 S 13th St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "525 S 13th St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "525 S 13th St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "525 S 13th St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "525 S 13th St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick townhomes on a city corner"),
+    image("main", "02-photo-02.jpg", "Living room with leather sofas and a ceiling fan"),
+    image("main", "03-photo-03.jpg", "Living room with a large television and patterned rug"),
+    image("main", "04-photo-04.jpg", "Bathroom with a navy vanity"),
+    image("main", "05-photo-05.jpg", "Bedroom with a window and wood floors"),
+    image("main", "06-photo-06.jpg", "Shared courtyard behind the building"),
+    image("main", "07-photo-07.jpg", "Parking area beside brick townhomes"),
+    image("main", "08-photo-08.jpg", "Entrance gate beside a brick wall"),
   ],
 };

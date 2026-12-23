@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2018 Walnut St in Philadelphia — listing photography for Melanie Stecura, March 2024.",
+  "description": "Real estate photography of 2018 Walnut St, a condominium in a full-service building near Rittenhouse in Philadelphia, PA, listed by Melanie Stecura and photographed by OM Media.",
   "intro": [
-    "Photographed for Melanie Stecura's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2018 Walnut St in March 2024.",
+    "The photos show the building's canopied entrance and bright lobby, a unit with tall windows and city views, built-in bookshelves, a kitchen with a green tile backsplash and a gallery-like hallway."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2018 Walnut St, Philadelphia — photo 1"
+          "alt": "Canopied entrance of the building on Walnut Street"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "2018 Walnut St, Philadelphia — photo 2"
+          "alt": "Bright lobby with a long black runner"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "2018 Walnut St, Philadelphia — photo 3"
+          "alt": "Living area with bookshelves and city-view windows"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "2018 Walnut St, Philadelphia — photo 4"
+          "alt": "Living room with bookshelves and artwork"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "2018 Walnut St, Philadelphia — photo 5"
+          "alt": "Dining area with built-in shelving and a bay of windows"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "2018 Walnut St, Philadelphia — photo 6"
+          "alt": "Bathroom with a pedestal sink and wood wainscoting"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "2018 Walnut St, Philadelphia — photo 7"
+          "alt": "Kitchen with dark cabinets and a green tile backsplash"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "2018 Walnut St, Philadelphia — photo 8"
+          "alt": "Building hallway with framed art"
         }
       ]
     }

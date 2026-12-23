@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "7 Sutphin Pines in Yardley — listing photography for Martin Millner, February 2024.",
+  "description": "Real estate photography of 7 Sutphin Pines, a colonial-style townhome with a brick patio in Yardley, PA, listed by Martin Millner and photographed by OM Media.",
   "intro": [
-    "Photographed for Martin Millner's listing in February 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 7 Sutphin Pines in February 2024.",
+    "The photos show a townhome with a red front door, a white kitchen with patterned wallpaper, a bright bath, a hallway with built-in bookshelves, a wood staircase and a private brick patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "7 Sutphin Pines, Yardley — photo 1"
+          "alt": "Townhome with black shutters and a front door"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "7 Sutphin Pines, Yardley — photo 2"
+          "alt": "Townhome front entry with a lantern"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "7 Sutphin Pines, Yardley — photo 3"
+          "alt": "White kitchen with patterned wallpaper"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "7 Sutphin Pines, Yardley — photo 4"
+          "alt": "Bathroom with a glass shower door"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "7 Sutphin Pines, Yardley — photo 5"
+          "alt": "Powder room with botanical wallpaper"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "7 Sutphin Pines, Yardley — photo 6"
+          "alt": "Hallway with built-in bookshelves"
         },
         {
           "n": 23,
           "name": "photo-07",
-          "alt": "7 Sutphin Pines, Yardley — photo 7"
+          "alt": "Wood staircase with white railings"
         },
         {
           "n": 27,
           "name": "photo-08",
-          "alt": "7 Sutphin Pines, Yardley — photo 8"
+          "alt": "Brick patio surrounded by shrubs"
         }
       ]
     }

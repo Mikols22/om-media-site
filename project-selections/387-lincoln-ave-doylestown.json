@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "387 Lincoln Ave in Doylestown — listing photography for Amy Emery, May 2024.",
+  "description": "Real estate photography of 387 Lincoln Ave, a cedar-shingle home with a covered porch and wooded grounds in Doylestown, PA, listed by Amy Emery and photographed by OM Media.",
   "intro": [
-    "Photographed for Amy Emery's listing in May 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 387 Lincoln Ave in May 2024.",
+    "The photos show a shingled home with a white front porch, warm wood floors and beamed ceilings, a brick fireplace with built-in shelves and a deep green lot seen from the air."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "387 Lincoln Ave, Doylestown — photo 1"
+          "alt": "Cedar-shingle home with a white covered porch and flowering shrubs"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "387 Lincoln Ave, Doylestown — photo 2"
+          "alt": "Aerial view of the home surrounded by mature trees"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "387 Lincoln Ave, Doylestown — photo 3"
+          "alt": "Kitchen with wood beams, plank floors and a wood island"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "387 Lincoln Ave, Doylestown — photo 4"
+          "alt": "Sunny room with hardwood floors and wood-trimmed windows"
         },
         {
           "n": 29,
           "name": "photo-05",
-          "alt": "387 Lincoln Ave, Doylestown — photo 5"
+          "alt": "Brick fireplace flanked by built-in shelves"
         },
         {
           "n": 36,
           "name": "photo-06",
-          "alt": "387 Lincoln Ave, Doylestown — photo 6"
+          "alt": "Wood staircase with turned balusters"
         },
         {
           "n": 43,
           "name": "photo-07",
-          "alt": "387 Lincoln Ave, Doylestown — photo 7"
+          "alt": "Green lawn edged by tall trees"
         },
         {
           "n": 50,
           "name": "photo-08",
-          "alt": "387 Lincoln Ave, Doylestown — photo 8"
+          "alt": "Aerial view of the home nestled among gardens and woods"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1943 Kater St in Philadelphia — listing photography for Cary Simons, March 2024.",
+  "description": "Real estate photography of 1943 Kater St, a brick rowhome with a bright kitchen and home office in Philadelphia, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1943 Kater St in March 2024.",
+    "The photos show a brick rowhome on a city block, a living room with a cream sectional, a kitchen with stainless appliances and a breakfast bar, a calm bedroom, a navy home office and in-unit laundry."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1943 Kater St, Philadelphia — photo 1"
+          "alt": "Brick rowhome on a city street"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "1943 Kater St, Philadelphia — photo 2"
+          "alt": "Front entry of the brick home"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "1943 Kater St, Philadelphia — photo 3"
+          "alt": "Living room with a cream sectional and wood floors"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "1943 Kater St, Philadelphia — photo 4"
+          "alt": "Kitchen with cream cabinets and a stainless range"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "1943 Kater St, Philadelphia — photo 5"
+          "alt": "Kitchen with a breakfast bar and pendant lights"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "1943 Kater St, Philadelphia — photo 6"
+          "alt": "Bedroom with a quilt and white closet doors"
         },
         {
           "n": 21,
           "name": "photo-07",
-          "alt": "1943 Kater St, Philadelphia — photo 7"
+          "alt": "Home office with navy walls and a wood desk"
         },
         {
           "n": 24,
           "name": "photo-08",
-          "alt": "1943 Kater St, Philadelphia — photo 8"
+          "alt": "Stacked washer and dryer"
         }
       ]
     }

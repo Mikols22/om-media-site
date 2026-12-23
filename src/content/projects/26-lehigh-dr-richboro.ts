@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "26-lehigh-dr-richboro",
   title: "26 Lehigh Dr, Richboro",
   description:
-    "26 Lehigh Dr in Richboro — listing photography for Mary Mazza, February 2024.",
+    "Real estate photography of 26 Lehigh Dr, a colonial with a covered front porch and wide backyard in Richboro, PA, listed by Mary Mazza and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Mary Mazza's listing in February 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 26 Lehigh Dr in February 2024.",
+    "The photos show a colonial with a white-railed porch, a welcoming entry hall, a breakfast nook in the kitchen, a cozy bedroom and a spacious backyard lawn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "26 Lehigh Dr, Richboro — photo 1"),
-    image("main", "02-photo-02.jpg", "26 Lehigh Dr, Richboro — photo 2"),
-    image("main", "03-photo-03.jpg", "26 Lehigh Dr, Richboro — photo 3"),
-    image("main", "04-photo-04.jpg", "26 Lehigh Dr, Richboro — photo 4"),
-    image("main", "05-photo-05.jpg", "26 Lehigh Dr, Richboro — photo 5"),
-    image("main", "06-photo-06.jpg", "26 Lehigh Dr, Richboro — photo 6"),
-    image("main", "07-photo-07.jpg", "26 Lehigh Dr, Richboro — photo 7"),
-    image("main", "08-photo-08.jpg", "26 Lehigh Dr, Richboro — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home with a white-railed front porch"),
+    image("main", "02-photo-02.jpg", "Entry hall with a runner and wood doors"),
+    image("main", "03-photo-03.jpg", "Hallway leading to a bedroom"),
+    image("main", "04-photo-04.jpg", "Kitchen with a round breakfast table"),
+    image("main", "05-photo-05.jpg", "Bedroom with a decorative border and window"),
+    image("main", "06-photo-06.jpg", "Hallway with a white door"),
+    image("main", "07-photo-07.jpg", "Rear of the home across a wide lawn"),
+    image("main", "08-photo-08.jpg", "Backyard lawn with evergreens"),
   ],
 };

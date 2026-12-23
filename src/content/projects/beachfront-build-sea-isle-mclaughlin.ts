@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "beachfront-build-sea-isle-mclaughlin",
   title: "A Beachfront Build — Sea Isle City",
   description:
-    "A beachfront house in Sea Isle City by McLaughlin Construction, from the build to the ocean views from its decks.",
+    "Construction photography of a beachfront home in Sea Isle City, NJ, built by McLaughlin Construction and photographed by OM Media from framing to finished ocean views.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Progress and portraits for the builder: the house going up between its neighbours, the finished decks over the beach and the team.",
+    "OM Media photographed this McLaughlin Construction beachfront build in April 2024.",
+    "The photos follow the house from timber framing and site work to bright white interiors, a shingled exterior and a wide view of the beach and ocean.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Beachfront Build — Sea Isle City — photo 1"),
-    image("main", "02-photo-02.jpg", "A Beachfront Build — Sea Isle City — photo 2"),
-    image("main", "03-photo-03.jpg", "A Beachfront Build — Sea Isle City — photo 3"),
-    image("main", "04-photo-04.jpg", "A Beachfront Build — Sea Isle City — photo 4"),
-    image("main", "05-photo-05.jpg", "A Beachfront Build — Sea Isle City — photo 5"),
-    image("main", "06-photo-06.jpg", "A Beachfront Build — Sea Isle City — photo 6"),
-    image("main", "07-photo-07.jpg", "A Beachfront Build — Sea Isle City — photo 7"),
-    image("main", "08-photo-08.jpg", "A Beachfront Build — Sea Isle City — photo 8"),
+    image("main", "01-photo-01.jpg", "Portrait of the builder in a white polo shirt"),
+    image("main", "02-photo-02.jpg", "Bright white room with a glass doorway"),
+    image("main", "03-photo-03.jpg", "Open white living space with exposed beams"),
+    image("main", "04-photo-04.jpg", "Shingled exterior with white trim and a glass door"),
+    image("main", "05-photo-05.jpg", "Hallway with wood floors leading to a deck"),
+    image("main", "06-photo-06.jpg", "Beach and ocean under a blue sky"),
+    image("main", "07-photo-07.jpg", "Timber framing inside the house during construction"),
+    image("main", "08-photo-08.jpg", "Construction site beside neighboring beach homes"),
   ],
 };

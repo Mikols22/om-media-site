@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1101 Washington Ave in Philadelphia — listing photography for Melanie Stecura, April 2024.",
+  "description": "Real estate photography of 1101 Washington Ave, a brick warehouse converted into loft residences with a fitness center and skyline views in Philadelphia, PA, listed by Melanie Stecura and photographed by OM Media.",
   "intro": [
-    "Photographed for Melanie Stecura's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1101 Washington Ave in September 2021 and April 2024.",
+    "The photos show the brick loft building, units with exposed beams and brick, tall factory windows and modern kitchens, a fitness center and rooftop views across the city."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1101 Washington Ave, Philadelphia — photo 1"
+          "alt": "Brick loft building on Washington Avenue"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "1101 Washington Ave, Philadelphia — photo 2"
+          "alt": "Loft kitchen with exposed beams and a wood breakfast bar"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "1101 Washington Ave, Philadelphia — photo 3"
+          "alt": "Loft living area with a stair rail and tall windows"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "1101 Washington Ave, Philadelphia — photo 4"
+          "alt": "Loft with exposed beams and a staircase"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "1101 Washington Ave, Philadelphia — photo 5"
+          "alt": "Bathroom with white tile and a floating vanity"
         },
         {
           "n": 28,
           "name": "photo-06",
-          "alt": "1101 Washington Ave, Philadelphia — photo 6"
+          "alt": "Bedroom with white closet doors and wood floors"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "1101 Washington Ave, Philadelphia — photo 7"
+          "alt": "Metal staircase in a loft unit"
         },
         {
           "n": 39,
           "name": "photo-08",
-          "alt": "1101 Washington Ave, Philadelphia — photo 8"
+          "alt": "Fitness center with treadmills and weights"
         }
       ]
     },
@@ -83,42 +84,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1101 Washington Ave, Philadelphia — photo 1"
+          "alt": "Brick building on a sunny corner"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "1101 Washington Ave, Philadelphia — photo 2"
+          "alt": "Bathroom with a glass shower and white tile"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "1101 Washington Ave, Philadelphia — photo 3"
+          "alt": "Living room with exposed brick and factory windows"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "1101 Washington Ave, Philadelphia — photo 4"
+          "alt": "Brick building with a modern rooftop addition"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "1101 Washington Ave, Philadelphia — photo 5"
+          "alt": "Bedroom with tall windows and exposed ductwork"
         },
         {
           "n": 28,
           "name": "photo-06",
-          "alt": "1101 Washington Ave, Philadelphia — photo 6"
+          "alt": "Kitchen with a wood island and exposed brick"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "1101 Washington Ave, Philadelphia — photo 7"
+          "alt": "Open loft living area with tall ceilings"
         },
         {
           "n": 39,
           "name": "photo-08",
-          "alt": "1101 Washington Ave, Philadelphia — photo 8"
+          "alt": "Rooftop view across the Philadelphia skyline"
         }
       ]
     }

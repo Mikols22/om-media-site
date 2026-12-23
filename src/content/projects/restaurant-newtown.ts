@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "restaurant-newtown",
   title: "A Restaurant and Bar — Newtown",
   description:
-    "A restaurant on State Street in Newtown, decked out for the holidays — the bar, cocktails and desserts.",
+    "Holiday food and interior photography of a restaurant and bar on State Street in Newtown, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "A winter shoot timed for the holiday menu: the long bar in its seasonal dress, festive cocktails and a run of plated desserts.",
+    "OM Media photographed this Newtown restaurant in December 2023.",
+    "The photos show a festive bar decked with wreaths, elegantly plated dishes and desserts, and the restaurant's welcoming storefront on State Street.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Restaurant and Bar — Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "A Restaurant and Bar — Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "A Restaurant and Bar — Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "A Restaurant and Bar — Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "A Restaurant and Bar — Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "A Restaurant and Bar — Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "A Restaurant and Bar — Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "A Restaurant and Bar — Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Bar with high stools and holiday wreaths"),
+    image("main", "02-photo-02.jpg", "Wreath on a window beside the bar"),
+    image("main", "03-photo-03.jpg", "Plated bites on a dark board"),
+    image("main", "04-photo-04.jpg", "Beet and citrus salad on a dark plate"),
+    image("main", "05-photo-05.jpg", "Sliced meat with orange and greens"),
+    image("main", "06-photo-06.jpg", "Dessert topped with crumble in a dark dish"),
+    image("main", "07-photo-07.jpg", "Restaurant storefront with holiday greenery"),
+    image("main", "08-photo-08.jpg", "Entrance with evergreens and a lamppost"),
   ],
 };

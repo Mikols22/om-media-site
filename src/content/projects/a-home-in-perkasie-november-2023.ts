@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-perkasie-november-2023",
-  title: "A Home in Perkasie — November 2023",
+  title: "A Wooded Retreat with a Red Front Door — Perkasie",
   description:
-    "A home in Perkasie, photographed in November 2023.",
+    "Real estate photography of a wooded retreat with a red front door and beamed interiors in Perkasie, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Perkasie: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Perkasie home in November 2023.",
+    "The photos show the home set among autumn woods, a red front door, a beamed kitchen, open rooms with dark wood floors, a spiral staircase, a bath with bold patterned wallpaper and a covered porch.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Perkasie — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Perkasie — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Perkasie — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Perkasie — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Perkasie — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Perkasie — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Perkasie — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Perkasie — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the home among autumn woods"),
+    image("main", "02-photo-02.jpg", "Entry with a red front door"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood beams and dark floors"),
+    image("main", "04-photo-04.jpg", "Open room with dark wood floors"),
+    image("main", "05-photo-05.jpg", "Room with a spiral staircase"),
+    image("main", "06-photo-06.jpg", "Bathroom with bold patterned wallpaper"),
+    image("main", "07-photo-07.jpg", "Covered porch with red accents"),
+    image("main", "08-photo-08.jpg", "Aerial view of the property in the woods"),
   ],
 };

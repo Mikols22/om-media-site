@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "203 Victoria Ct in Doylestown — listing photography for Kurt Marhefka, January 2024.",
+  "description": "Real estate photography of 203 Victoria Ct, a townhome with a fireplace and rear deck in Doylestown, PA, listed by Kurt Marhefka and photographed by OM Media.",
   "intro": [
-    "Photographed for Kurt Marhefka's listing in January 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 203 Victoria Ct in February 2024.",
+    "The photos show a townhome with a garage, a covered front entry, a living room with a fireplace, a kitchen with wood cabinets and a dining nook, a bath, a laundry room, a lower level and a rear deck."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "203 Victoria Ct, Doylestown — photo 1"
+          "alt": "Townhome row with a garage and front lawn"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "203 Victoria Ct, Doylestown — photo 2"
+          "alt": "Covered front entry with a red door"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "203 Victoria Ct, Doylestown — photo 3"
+          "alt": "Living room with a fireplace and ceiling fan"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "203 Victoria Ct, Doylestown — photo 4"
+          "alt": "Kitchen with wood cabinets and a dining nook"
         },
         {
           "n": 13,
           "name": "photo-05",
-          "alt": "203 Victoria Ct, Doylestown — photo 5"
+          "alt": "Bathroom with a wood vanity"
         },
         {
           "n": 16,
           "name": "photo-06",
-          "alt": "203 Victoria Ct, Doylestown — photo 6"
+          "alt": "Laundry room with washer and dryer"
         },
         {
           "n": 19,
           "name": "photo-07",
-          "alt": "203 Victoria Ct, Doylestown — photo 7"
+          "alt": "Lower level with open storage"
         },
         {
           "n": 22,
           "name": "photo-08",
-          "alt": "203 Victoria Ct, Doylestown — photo 8"
+          "alt": "Rear of the townhomes with decks"
         }
       ]
     }

@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A beachfront house in Sea Isle City by McLaughlin Construction, from the build to the ocean views from its decks.",
+  "description": "Construction photography of a beachfront home in Sea Isle City, NJ, built by McLaughlin Construction and photographed by OM Media from framing to finished ocean views.",
   "intro": [
-    "Progress and portraits for the builder: the house going up between its neighbours, the finished decks over the beach and the team."
+    "OM Media photographed this McLaughlin Construction beachfront build in April 2024.",
+    "The photos follow the house from timber framing and site work to bright white interiors, a shingled exterior and a wide view of the beach and ocean."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Beachfront Build — Sea Isle City — photo 1"
+          "alt": "Portrait of the builder in a white polo shirt"
         },
         {
           "n": 27,
           "name": "photo-02",
-          "alt": "A Beachfront Build — Sea Isle City — photo 2"
+          "alt": "Bright white room with a glass doorway"
         },
         {
           "n": 52,
           "name": "photo-03",
-          "alt": "A Beachfront Build — Sea Isle City — photo 3"
+          "alt": "Open white living space with exposed beams"
         },
         {
           "n": 78,
           "name": "photo-04",
-          "alt": "A Beachfront Build — Sea Isle City — photo 4"
+          "alt": "Shingled exterior with white trim and a glass door"
         },
         {
           "n": 104,
           "name": "photo-05",
-          "alt": "A Beachfront Build — Sea Isle City — photo 5"
+          "alt": "Hallway with wood floors leading to a deck"
         },
         {
           "n": 130,
           "name": "photo-06",
-          "alt": "A Beachfront Build — Sea Isle City — photo 6"
+          "alt": "Beach and ocean under a blue sky"
         },
         {
           "n": 155,
           "name": "photo-07",
-          "alt": "A Beachfront Build — Sea Isle City — photo 7"
+          "alt": "Timber framing inside the house during construction"
         },
         {
           "n": 181,
           "name": "photo-08",
-          "alt": "A Beachfront Build — Sea Isle City — photo 8"
+          "alt": "Construction site beside neighboring beach homes"
         }
       ]
     }

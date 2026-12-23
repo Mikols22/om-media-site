@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "245 Durham Rd in Ottsville — listing photography for Cary Simons, November 2023.",
+  "description": "Real estate photography of 245 Durham Rd, a historic mixed-use building with a restaurant, bar and living quarters in Ottsville, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in November 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 245 Durham Rd in November 2023.",
+    "The photos show a classic white building on a village corner, a covered porch with dining tables, a warm wood-trimmed dining room and bar, a commercial kitchen and bright residential rooms."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "245 Durham Rd, Ottsville — photo 1"
+          "alt": "Historic white building on a village corner"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "245 Durham Rd, Ottsville — photo 2"
+          "alt": "Covered porch with outdoor dining tables and a red door"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "245 Durham Rd, Ottsville — photo 3"
+          "alt": "Dining room with wood tables and pendant lights"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "245 Durham Rd, Ottsville — photo 4"
+          "alt": "Wood bar with stools and a coffered ceiling"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "245 Durham Rd, Ottsville — photo 5"
+          "alt": "Commercial kitchen with stainless equipment"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "245 Durham Rd, Ottsville — photo 6"
+          "alt": "Side of the building with evergreens and parking"
         },
         {
           "n": 35,
           "name": "photo-07",
-          "alt": "245 Durham Rd, Ottsville — photo 7"
+          "alt": "Kitchen with white cabinets and a red counter"
         },
         {
           "n": 41,
           "name": "photo-08",
-          "alt": "245 Durham Rd, Ottsville — photo 8"
+          "alt": "Bedroom with a window and red bedding"
         }
       ]
     }

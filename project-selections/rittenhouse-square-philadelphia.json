@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "Rittenhouse Square in Philadelphia — listing photography for Alon Seltzer, April 2024.",
+  "description": "Real estate and neighborhood photography of Rittenhouse Square in Philadelphia, PA, for listing agent Alon Seltzer, photographed by OM Media.",
   "intro": [
-    "Photographed for Alon Seltzer's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed Rittenhouse Square in October 2022 and April 2024.",
+    "The photos capture the park's leafy paths and lawns, its sidewalk cafés and the elegant high-rise residences that surround the square, including The Dorchester."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Rittenhouse Square, Philadelphia — photo 1"
+          "alt": "Philadelphia skyline rising above the treetops of Rittenhouse Square"
         },
         {
           "n": 13,
           "name": "photo-02",
-          "alt": "Rittenhouse Square, Philadelphia — photo 2"
+          "alt": "Park lawn with flowering trees and city buildings beyond"
         },
         {
           "n": 26,
           "name": "photo-03",
-          "alt": "Rittenhouse Square, Philadelphia — photo 3"
+          "alt": "Tree-lined path through the square"
         },
         {
           "n": 38,
           "name": "photo-04",
-          "alt": "Rittenhouse Square, Philadelphia — photo 4"
+          "alt": "People relaxing on a park bench"
         },
         {
           "n": 51,
           "name": "photo-05",
-          "alt": "Rittenhouse Square, Philadelphia — photo 5"
+          "alt": "Visitors gathered in the shade of the park"
         },
         {
           "n": 63,
           "name": "photo-06",
-          "alt": "Rittenhouse Square, Philadelphia — photo 6"
+          "alt": "Sidewalk café with a burgundy awning and outdoor seating"
         },
         {
           "n": 76,
           "name": "photo-07",
-          "alt": "Rittenhouse Square, Philadelphia — photo 7"
+          "alt": "Shaded walkway beneath tall trees"
         },
         {
           "n": 88,
           "name": "photo-08",
-          "alt": "Rittenhouse Square, Philadelphia — photo 8"
+          "alt": "People relaxing on the lawn beside flowering beds"
         }
       ]
     },
@@ -83,42 +84,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Rittenhouse Square, Philadelphia — photo 1"
+          "alt": "Grand building entrance with a canopy and classic facade"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "Rittenhouse Square, Philadelphia — photo 2"
+          "alt": "Historic high-rise apartment building against a blue sky"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "Rittenhouse Square, Philadelphia — photo 3"
+          "alt": "Modern residential tower beside green trees"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "Rittenhouse Square, Philadelphia — photo 4"
+          "alt": "Building entrance with a dark canopy"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "Rittenhouse Square, Philadelphia — photo 5"
+          "alt": "Tall residential tower overlooking the square"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "Rittenhouse Square, Philadelphia — photo 6"
+          "alt": "Entrance canopy of The Dorchester on a city street"
         },
         {
           "n": 20,
           "name": "photo-07",
-          "alt": "Rittenhouse Square, Philadelphia — photo 7"
+          "alt": "Brick high-rise on a corner"
         },
         {
           "n": 23,
           "name": "photo-08",
-          "alt": "Rittenhouse Square, Philadelphia — photo 8"
+          "alt": "Street entrance with a canopy and a tree-lined sidewalk"
         }
       ]
     }

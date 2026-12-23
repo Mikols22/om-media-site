@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "679A Rose Hollow Dr in Yardley — listing photography for Mary Mazza, April 2024.",
+  "description": "Real estate photography of 679A Rose Hollow Dr, a bright townhome with a red front door and a sunny dining area in Yardley, PA, listed by Mary Mazza and photographed by OM Media.",
   "intro": [
-    "Photographed for Mary Mazza's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 679A Rose Hollow Dr in April 2024.",
+    "The photos show a cheerful red front door, a sunlit dining area, a kitchen with wood cabinets, a crisp bedroom, a laundry room and a townhome exterior with a garage."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "679A Rose Hollow Dr, Yardley — photo 1"
+          "alt": "Entry hall with a red front door"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "679A Rose Hollow Dr, Yardley — photo 2"
+          "alt": "Dining area with a round table and bright windows"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "679A Rose Hollow Dr, Yardley — photo 3"
+          "alt": "Kitchen with wood cabinets and granite counters"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "679A Rose Hollow Dr, Yardley — photo 4"
+          "alt": "Bedroom with blue-patterned bedding"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "679A Rose Hollow Dr, Yardley — photo 5"
+          "alt": "Bathroom with a white vanity"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "679A Rose Hollow Dr, Yardley — photo 6"
+          "alt": "Laundry room with white washer and dryer"
         },
         {
           "n": 20,
           "name": "photo-07",
-          "alt": "679A Rose Hollow Dr, Yardley — photo 7"
+          "alt": "Side yard with shrubs beside the townhome"
         },
         {
           "n": 23,
           "name": "photo-08",
-          "alt": "679A Rose Hollow Dr, Yardley — photo 8"
+          "alt": "Townhome exterior with a garage and driveway"
         }
       ]
     }

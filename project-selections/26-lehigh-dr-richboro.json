@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "26 Lehigh Dr in Richboro — listing photography for Mary Mazza, February 2024.",
+  "description": "Real estate photography of 26 Lehigh Dr, a colonial with a covered front porch and wide backyard in Richboro, PA, listed by Mary Mazza and photographed by OM Media.",
   "intro": [
-    "Photographed for Mary Mazza's listing in February 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 26 Lehigh Dr in February 2024.",
+    "The photos show a colonial with a white-railed porch, a welcoming entry hall, a breakfast nook in the kitchen, a cozy bedroom and a spacious backyard lawn."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "26 Lehigh Dr, Richboro — photo 1"
+          "alt": "Colonial home with a white-railed front porch"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "26 Lehigh Dr, Richboro — photo 2"
+          "alt": "Entry hall with a runner and wood doors"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "26 Lehigh Dr, Richboro — photo 3"
+          "alt": "Hallway leading to a bedroom"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "26 Lehigh Dr, Richboro — photo 4"
+          "alt": "Kitchen with a round breakfast table"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "26 Lehigh Dr, Richboro — photo 5"
+          "alt": "Bedroom with a decorative border and window"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "26 Lehigh Dr, Richboro — photo 6"
+          "alt": "Hallway with a white door"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "26 Lehigh Dr, Richboro — photo 7"
+          "alt": "Rear of the home across a wide lawn"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "26 Lehigh Dr, Richboro — photo 8"
+          "alt": "Backyard lawn with evergreens"
         }
       ]
     }

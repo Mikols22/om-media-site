@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1943-kater-st-philadelphia",
   title: "1943 Kater St, Philadelphia",
   description:
-    "1943 Kater St in Philadelphia — listing photography for Cary Simons, March 2024.",
+    "Real estate photography of 1943 Kater St, a brick rowhome with a bright kitchen and home office in Philadelphia, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1943 Kater St in March 2024.",
+    "The photos show a brick rowhome on a city block, a living room with a cream sectional, a kitchen with stainless appliances and a breakfast bar, a calm bedroom, a navy home office and in-unit laundry.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1943 Kater St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1943 Kater St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1943 Kater St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1943 Kater St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1943 Kater St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1943 Kater St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1943 Kater St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1943 Kater St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick rowhome on a city street"),
+    image("main", "02-photo-02.jpg", "Front entry of the brick home"),
+    image("main", "03-photo-03.jpg", "Living room with a cream sectional and wood floors"),
+    image("main", "04-photo-04.jpg", "Kitchen with cream cabinets and a stainless range"),
+    image("main", "05-photo-05.jpg", "Kitchen with a breakfast bar and pendant lights"),
+    image("main", "06-photo-06.jpg", "Bedroom with a quilt and white closet doors"),
+    image("main", "07-photo-07.jpg", "Home office with navy walls and a wood desk"),
+    image("main", "08-photo-08.jpg", "Stacked washer and dryer"),
   ],
 };

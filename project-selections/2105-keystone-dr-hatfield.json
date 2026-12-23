@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2105 Keystone Dr in Hatfield — listing photography for Ali Jankowski, February 2024.",
+  "description": "Real estate photography of 2105 Keystone Dr, a brick colonial with a two-story family room and in-ground pool in Hatfield, PA, listed by Ali Jankowski and photographed by OM Media.",
   "intro": [
-    "Photographed for Ali Jankowski's listing in February 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2105 Keystone Dr in February 2024.",
+    "The photos show a brick-front colonial, a living room with blue walls, a kitchen with wood cabinets and stainless appliances, a two-story family room with a fireplace, a bath with a soaking tub and glass shower, and a stone-edged pool."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2105 Keystone Dr, Hatfield — photo 1"
+          "alt": "Brick-front colonial with a broad lawn"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "2105 Keystone Dr, Hatfield — photo 2"
+          "alt": "Living room with blue walls and striped chairs"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "2105 Keystone Dr, Hatfield — photo 3"
+          "alt": "Kitchen with wood cabinets and stainless appliances"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "2105 Keystone Dr, Hatfield — photo 4"
+          "alt": "Two-story family room with tall windows and a fireplace"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "2105 Keystone Dr, Hatfield — photo 5"
+          "alt": "Bathroom with a soaking tub and glass shower"
         },
         {
           "n": 34,
           "name": "photo-06",
-          "alt": "2105 Keystone Dr, Hatfield — photo 6"
+          "alt": "Vanity with framed mirrors and shuttered window"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "2105 Keystone Dr, Hatfield — photo 7"
+          "alt": "Stone patio with views over the neighborhood"
         },
         {
           "n": 47,
           "name": "photo-08",
-          "alt": "2105 Keystone Dr, Hatfield — photo 8"
+          "alt": "In-ground pool with a stone waterfall"
         }
       ]
     }

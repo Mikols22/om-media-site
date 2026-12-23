@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "5552 Meetinghouse Rd in Pipersville — listing photography for Ali Jankowski, April 2024.",
+  "description": "Real estate photography of 5552 Meetinghouse Rd, a stone farmhouse with beamed interiors and a pool on rolling acreage in Pipersville, PA, listed by Ali Jankowski and photographed by OM Media.",
   "intro": [
-    "Photographed for Ali Jankowski's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 5552 Meetinghouse Rd in April 2024.",
+    "The photos show a fieldstone farmhouse, a kitchen with warm wood cabinetry, living spaces with exposed wood beams, a pool and aerial views over open fields and countryside."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "5552 Meetinghouse Rd, Pipersville — photo 1"
+          "alt": "Fieldstone farmhouse with a front walk and lawn"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "5552 Meetinghouse Rd, Pipersville — photo 2"
+          "alt": "Kitchen with wood cabinets and stainless appliances"
         },
         {
           "n": 22,
           "name": "photo-03",
-          "alt": "5552 Meetinghouse Rd, Pipersville — photo 3"
+          "alt": "Living room with exposed beams and blue sofas"
         },
         {
           "n": 33,
           "name": "photo-04",
-          "alt": "5552 Meetinghouse Rd, Pipersville — photo 4"
+          "alt": "Bedroom with wood beams and a window"
         },
         {
           "n": 44,
           "name": "photo-05",
-          "alt": "5552 Meetinghouse Rd, Pipersville — photo 5"
+          "alt": "Covered pool beside the stone house"
         },
         {
           "n": 55,
           "name": "photo-06",
-          "alt": "5552 Meetinghouse Rd, Pipersville — photo 6"
+          "alt": "Aerial view of the property and rolling fields"
         },
         {
           "n": 65,
           "name": "photo-07",
-          "alt": "5552 Meetinghouse Rd, Pipersville — photo 7"
+          "alt": "Aerial view of the home and pool among lawns"
         },
         {
           "n": 76,
           "name": "photo-08",
-          "alt": "5552 Meetinghouse Rd, Pipersville — photo 8"
+          "alt": "Aerial view of open countryside around the home"
         }
       ]
     }

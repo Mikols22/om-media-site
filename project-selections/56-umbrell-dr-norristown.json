@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "56 Umbrell Dr in Norristown — listing photography for Cary Simons, May 2024.",
+  "description": "Real estate photography of 56 Umbrell Dr, a two-story home with an open kitchen, loft and large deck in Norristown, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in May 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 56 Umbrell Dr in May 2024.",
+    "The photos show a home with a two-car garage, an open kitchen and dining area with a staircase, a deck overlooking green lawns, a sunny loft and a calm blue-accented bedroom."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "56 Umbrell Dr, Norristown — photo 1"
+          "alt": "Two-story home with a two-car garage and green lawn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "56 Umbrell Dr, Norristown — photo 2"
+          "alt": "Open dining area and kitchen with a staircase and dark wood floors"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "56 Umbrell Dr, Norristown — photo 3"
+          "alt": "Deck with patio seating overlooking the neighborhood"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "56 Umbrell Dr, Norristown — photo 4"
+          "alt": "Kitchen with a white island and a breakfast area by the windows"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "56 Umbrell Dr, Norristown — photo 5"
+          "alt": "Loft sitting area with a railing overlooking the floor below"
         },
         {
           "n": 23,
           "name": "photo-06",
-          "alt": "56 Umbrell Dr, Norristown — photo 6"
+          "alt": "Bedroom with a blue throw and a large window"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "56 Umbrell Dr, Norristown — photo 7"
+          "alt": "Bathroom with a glass shower and granite vanity"
         },
         {
           "n": 32,
           "name": "photo-08",
-          "alt": "56 Umbrell Dr, Norristown — photo 8"
+          "alt": "Side view of the home across a wide lawn"
         }
       ]
     }

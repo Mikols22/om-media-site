@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "7292-mill-spring-dr-ambler",
   title: "7292 Mill Spring Dr, Ambler",
   description:
-    "7292 Mill Spring Dr in Ambler — listing photography for Wendie Steffens, April 2024.",
+    "Real estate photography of 7292 Mill Spring Dr, a white home with a pool and an open kitchen on a large lot in Ambler, PA, listed by Wendie Steffens and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Wendie Steffens's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 7292 Mill Spring Dr in April 2024.",
+    "The photos show a white home on a sweeping lawn, a kitchen with a navy accent wall and a long island, a spa-like bath with a soaking tub, a bedroom suite and a backyard pool.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "7292 Mill Spring Dr, Ambler — photo 1"),
-    image("main", "02-photo-02.jpg", "7292 Mill Spring Dr, Ambler — photo 2"),
-    image("main", "03-photo-03.jpg", "7292 Mill Spring Dr, Ambler — photo 3"),
-    image("main", "04-photo-04.jpg", "7292 Mill Spring Dr, Ambler — photo 4"),
-    image("main", "05-photo-05.jpg", "7292 Mill Spring Dr, Ambler — photo 5"),
-    image("main", "06-photo-06.jpg", "7292 Mill Spring Dr, Ambler — photo 6"),
-    image("main", "07-photo-07.jpg", "7292 Mill Spring Dr, Ambler — photo 7"),
-    image("main", "08-photo-08.jpg", "7292 Mill Spring Dr, Ambler — photo 8"),
+    image("main", "01-photo-01.jpg", "White home set back on a large lawn"),
+    image("main", "02-photo-02.jpg", "Aerial view of the property among trees"),
+    image("main", "03-photo-03.jpg", "Entry with a staircase and colorful artwork"),
+    image("main", "04-photo-04.jpg", "Kitchen with a navy accent wall and island seating"),
+    image("main", "05-photo-05.jpg", "Bathroom with a freestanding tub beneath an arched window"),
+    image("main", "06-photo-06.jpg", "Bedroom with soft bedding and windows"),
+    image("main", "07-photo-07.jpg", "Backyard pool with lounge chairs and trees"),
+    image("main", "08-photo-08.jpg", "Rear of the white home with large windows"),
   ],
 };

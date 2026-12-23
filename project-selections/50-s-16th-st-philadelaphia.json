@@ -1,6 +1,6 @@
 {
   "slug": "50-s-16th-st-philadelaphia",
-  "title": "50 S. 16th St., Philadelaphia",
+  "title": "50 S. 16th St., Philadelphia",
   "type": "Real Estate",
   "address": "50 S. 16th St., Philadelaphia, PA",
   "locality": "Philadelaphia, PA",
@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "50 S. 16th St. in Philadelaphia — listing photography for Reda Akbil-Compass, March 2024.",
+  "description": "Real estate photography of a high-rise condominium at 50 S. 16th St. with skyline views in Center City Philadelphia, PA, listed by Reda Akbil of Compass and photographed by OM Media.",
   "intro": [
-    "Photographed for Reda Akbil-Compass's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 50 S. 16th St. in March 2024.",
+    "The photos show the tower against the city skyline, an open unit with dark wood floors and floor-to-ceiling windows, a marble bath and the building's polished lobby, lounge and amenity spaces."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "50 S. 16th St., Philadelaphia — photo 1"
+          "alt": "High-rise tower in the Philadelphia skyline"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "50 S. 16th St., Philadelaphia — photo 2"
+          "alt": "Open kitchen and pantry with city-view windows"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "50 S. 16th St., Philadelaphia — photo 3"
+          "alt": "Living area with dark wood floors and floor-to-ceiling windows"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "50 S. 16th St., Philadelaphia — photo 4"
+          "alt": "Laundry closet with a stacked washer and dryer"
         },
         {
           "n": 25,
           "name": "photo-05",
-          "alt": "50 S. 16th St., Philadelaphia — photo 5"
+          "alt": "Marble bathroom with a glass shower"
         },
         {
           "n": 31,
           "name": "photo-06",
-          "alt": "50 S. 16th St., Philadelaphia — photo 6"
+          "alt": "Building corridor with a decorative ceiling"
         },
         {
           "n": 37,
           "name": "photo-07",
-          "alt": "50 S. 16th St., Philadelaphia — photo 7"
+          "alt": "Amenity lounge with a television and modern furnishings"
         },
         {
           "n": 43,
           "name": "photo-08",
-          "alt": "50 S. 16th St., Philadelaphia — photo 8"
+          "alt": "Bright studio space with a guitar and desk"
         }
       ]
     }

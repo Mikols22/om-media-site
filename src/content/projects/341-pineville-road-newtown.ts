@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "341-pineville-road-newtown",
   title: "341 Pineville Road, Newtown",
   description:
-    "341 Pineville Road in Newtown — listing photography for Christine Manion, November 2023.",
+    "Real estate photography of 341 Pineville Road, a home with a vaulted open living space and a large backyard in Newtown, PA, listed by Christine Manion and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Christine Manion's listing in November 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 341 Pineville Road in November 2023.",
+    "The photos show a vaulted open living area with brass chandeliers, a white kitchen, a bright bedroom, a bath with gold sconces and aerial views of the home, yard and play set.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "341 Pineville Road, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "341 Pineville Road, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "341 Pineville Road, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "341 Pineville Road, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "341 Pineville Road, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "341 Pineville Road, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "341 Pineville Road, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "341 Pineville Road, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Vaulted living area with brass chandeliers"),
+    image("main", "02-photo-02.jpg", "White kitchen with black appliances"),
+    image("main", "03-photo-03.jpg", "Open living space from the upper landing"),
+    image("main", "04-photo-04.jpg", "Bedroom with a white dresser"),
+    image("main", "05-photo-05.jpg", "Bathroom with gold sconces"),
+    image("main", "06-photo-06.jpg", "Backyard with a play set and evergreens"),
+    image("main", "07-photo-07.jpg", "Aerial view of the home and driveway"),
+    image("main", "08-photo-08.jpg", "Aerial view of the backyard and play set"),
   ],
 };

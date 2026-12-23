@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "211 Shivers Run Ct in Mullica Hill — listing photography for Juliana Martell, March 2024.",
+  "description": "Real estate photography of 211 Shivers Run Ct, a two-story colonial with a grand entry and three-car garage in Mullica Hill, NJ, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 211 Shivers Run Ct in March 2024.",
+    "The photos show a cream colonial with a two-story entry, a bright home office, an open upstairs hall with white railings, sunny bedrooms, a side-entry garage and the neighborhood's stone entrance sign."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "211 Shivers Run Ct, Mullica Hill — photo 1"
+          "alt": "Cream colonial with a landscaped front lawn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "211 Shivers Run Ct, Mullica Hill — photo 2"
+          "alt": "Two-story entry with dark wood floors and tall windows"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "211 Shivers Run Ct, Mullica Hill — photo 3"
+          "alt": "Home office with a desk and window"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "211 Shivers Run Ct, Mullica Hill — photo 4"
+          "alt": "Upstairs hallway with white railings"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "211 Shivers Run Ct, Mullica Hill — photo 5"
+          "alt": "Hallway leading to a bright room"
         },
         {
           "n": 23,
           "name": "photo-06",
-          "alt": "211 Shivers Run Ct, Mullica Hill — photo 6"
+          "alt": "Bright bedroom with two windows"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "211 Shivers Run Ct, Mullica Hill — photo 7"
+          "alt": "Side of the home with a three-car garage"
         },
         {
           "n": 32,
           "name": "photo-08",
-          "alt": "211 Shivers Run Ct, Mullica Hill — photo 8"
+          "alt": "Stone community entrance sign with landscaping"
         }
       ]
     }

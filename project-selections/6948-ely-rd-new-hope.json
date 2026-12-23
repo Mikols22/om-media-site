@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6948 Ely Rd in New Hope — listing photography for Laurie Madaus, November 2023.",
+  "description": "Real estate photography of 6948 Ely Rd, a white cottage with a stone fireplace and manicured gardens in New Hope, PA, listed by Laurie Madaus and photographed by OM Media.",
   "intro": [
-    "Photographed for Laurie Madaus's listing in November 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 6948 Ely Rd in November 2023.",
+    "The photos show a white cottage framed by fall foliage, a living room with a stone fireplace, rich wood floors, a cozy bedroom and boxwood gardens glowing at dusk."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "6948 Ely Rd, New Hope — photo 1"
+          "alt": "White cottage surrounded by fall foliage"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "6948 Ely Rd, New Hope — photo 2"
+          "alt": "Living room with a stone fireplace and pendant lights"
         },
         {
           "n": 19,
           "name": "photo-03",
-          "alt": "6948 Ely Rd, New Hope — photo 3"
+          "alt": "Floor register set into polished wood floors"
         },
         {
           "n": 28,
           "name": "photo-04",
-          "alt": "6948 Ely Rd, New Hope — photo 4"
+          "alt": "Bedroom with wood floors"
         },
         {
           "n": 37,
           "name": "photo-05",
-          "alt": "6948 Ely Rd, New Hope — photo 5"
+          "alt": "Cottage with boxwood gardens"
         },
         {
           "n": 46,
           "name": "photo-06",
-          "alt": "6948 Ely Rd, New Hope — photo 6"
+          "alt": "Cottage on a lawn among autumn trees"
         },
         {
           "n": 55,
           "name": "photo-07",
-          "alt": "6948 Ely Rd, New Hope — photo 7"
+          "alt": "Grounds and gardens in fall color"
         },
         {
           "n": 64,
           "name": "photo-08",
-          "alt": "6948 Ely Rd, New Hope — photo 8"
+          "alt": "Cottage glowing at dusk among autumn trees"
         }
       ]
     }

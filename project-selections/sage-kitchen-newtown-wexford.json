@@ -27,9 +27,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A sage-green kitchen in Newtown built by Gemmi Construction with cabinetry by Village Handcrafted and design by Bare Root Designs.",
+  "description": "Interior photography of a sage-green kitchen in Newtown, PA, built by Gemmi Construction with cabinetry by Village Handcrafted and design by Bare Root Designs, photographed by OM Media.",
   "intro": [
-    "Green-painted cabinetry with brass grilles, a quartzite island and a plaster hood, photographed twice."
+    "OM Media photographed this Newtown kitchen in June 2023 and April 2024.",
+    "The photos show sage-green cabinetry around a large wood-and-marble island, an arched window nook, a brass range hood, a lattice-front pantry and a coordinating built-in bar."
   ],
   "shoots": [
     {
@@ -44,32 +45,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Sage Kitchen — Newtown — photo 1"
+          "alt": "Sage-green kitchen with a marble island and brass lantern pendants"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A Sage Kitchen — Newtown — photo 2"
+          "alt": "Wood island with marble top beside sage cabinetry"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "A Sage Kitchen — Newtown — photo 3"
+          "alt": "Doorway view into a dark-floored butler's pantry"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "A Sage Kitchen — Newtown — photo 4"
+          "alt": "Arched window above a sage-green counter"
         },
         {
           "n": 5,
           "name": "photo-05",
-          "alt": "A Sage Kitchen — Newtown — photo 5"
+          "alt": "Lattice-front cabinet doors with brass details"
         },
         {
           "n": 6,
           "name": "photo-06",
-          "alt": "A Sage Kitchen — Newtown — photo 6"
+          "alt": "Butler's pantry with sage cabinetry"
         }
       ]
     },
@@ -85,42 +86,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Sage Kitchen — Newtown — photo 1"
+          "alt": "Wide view of the sage kitchen and island"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A Sage Kitchen — Newtown — photo 2"
+          "alt": "Window seat nook with sage built-ins"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "A Sage Kitchen — Newtown — photo 3"
+          "alt": "Kitchen island facing sage cabinets and a window"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "A Sage Kitchen — Newtown — photo 4"
+          "alt": "Sage cabinets beside a doorway"
         },
         {
           "n": 10,
           "name": "photo-05",
-          "alt": "A Sage Kitchen — Newtown — photo 5"
+          "alt": "Range with a brass hood and white backsplash"
         },
         {
           "n": 12,
           "name": "photo-06",
-          "alt": "A Sage Kitchen — Newtown — photo 6"
+          "alt": "Arched window over a sage counter"
         },
         {
           "n": 14,
           "name": "photo-07",
-          "alt": "A Sage Kitchen — Newtown — photo 7"
+          "alt": "Pantry with sage cabinetry and dark floors"
         },
         {
           "n": 16,
           "name": "photo-08",
-          "alt": "A Sage Kitchen — Newtown — photo 8"
+          "alt": "Brass range hood above a white range"
         }
       ]
     }

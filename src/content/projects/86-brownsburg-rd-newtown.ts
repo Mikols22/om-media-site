@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "86-brownsburg-rd-newtown",
   title: "86 Brownsburg Rd, Newtown",
   description:
-    "86 Brownsburg Rd in Newtown — listing photography for Ali Jankowski, November 2023.",
+    "Real estate photography of 86 Brownsburg Rd and its surroundings of golf greens, ponds and rolling countryside in Newtown, PA, listed by Ali Jankowski and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Ali Jankowski's listing in November 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 86 Brownsburg Rd in November 2023.",
+    "The aerial photos show the area's golf greens, a tree-lined pond and rolling autumn countryside, along with a bedroom inside the home.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "86 Brownsburg Rd, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "86 Brownsburg Rd, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "86 Brownsburg Rd, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "86 Brownsburg Rd, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "86 Brownsburg Rd, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "86 Brownsburg Rd, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "86 Brownsburg Rd, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "86 Brownsburg Rd, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of golf greens and countryside"),
+    image("main", "02-photo-02.jpg", "Aerial view of a golf course among trees"),
+    image("main", "03-photo-03.jpg", "Aerial view of fairways and a winding river"),
+    image("main", "04-photo-04.jpg", "Aerial view of autumn trees and open lawns"),
+    image("main", "05-photo-05.jpg", "Pond lined with autumn trees"),
+    image("main", "06-photo-06.jpg", "Aerial view of rolling hills in autumn"),
+    image("main", "07-photo-07.jpg", "Park path through green lawns"),
+    image("main", "08-photo-08.jpg", "Bedroom with a teal carpet and ceiling fan"),
   ],
 };

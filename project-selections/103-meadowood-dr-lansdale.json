@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "103 Meadowood Dr in Lansdale — listing photography for Katy Keyes, May 2024.",
+  "description": "Real estate photography of 103 Meadowood Dr, a freshly refreshed home with bright white rooms and a large wooded yard in Lansdale, PA, listed by Katy Keyes and photographed by OM Media.",
   "intro": [
-    "Photographed for Katy Keyes's listing in May 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 103 Meadowood Dr in May 2024.",
+    "The photos show a home set back on a deep lawn, bright white rooms with new wood-look floors and recessed lighting, a fireplace and a big green backyard ringed by trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "103 Meadowood Dr, Lansdale — photo 1"
+          "alt": "Home set back behind a wide lawn and mature trees"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "103 Meadowood Dr, Lansdale — photo 2"
+          "alt": "Bright open room with wood-look flooring and recessed lights"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "103 Meadowood Dr, Lansdale — photo 3"
+          "alt": "White room with windows and a ceiling light"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "103 Meadowood Dr, Lansdale — photo 4"
+          "alt": "Room with a glass door to the yard"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "103 Meadowood Dr, Lansdale — photo 5"
+          "alt": "Living room with a white fireplace"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "103 Meadowood Dr, Lansdale — photo 6"
+          "alt": "Entry area with stairs and windows"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "103 Meadowood Dr, Lansdale — photo 7"
+          "alt": "Backyard with a large lawn and tall trees"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "103 Meadowood Dr, Lansdale — photo 8"
+          "alt": "Lawn stretching toward the rear of the home"
         }
       ]
     }

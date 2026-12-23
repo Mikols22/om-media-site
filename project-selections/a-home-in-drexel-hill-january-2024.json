@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-drexel-hill-january-2024",
-  "title": "A Home in Drexel Hill — January 2024",
+  "title": "A Classic Stone Colonial — Drexel Hill",
   "type": "Commercial",
   "locality": "Drexel Hill, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Drexel Hill, photographed in January 2024.",
+  "description": "Real estate photography of a classic stone colonial with a red-counter kitchen in Drexel Hill, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Drexel Hill: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Drexel Hill home in January 2024.",
+    "The photos show a stone colonial with a front walk, a formal dining room, a wood staircase, a kitchen with red counters and wood cabinets, cozy bedrooms and a teal-accented bath."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Drexel Hill — photo 1"
+          "alt": "Stone colonial with a front walk and shrubs"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A home in Drexel Hill — photo 2"
+          "alt": "Dining room with a set table and chandelier"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "A home in Drexel Hill — photo 3"
+          "alt": "Entry with a wood staircase"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "A home in Drexel Hill — photo 4"
+          "alt": "Kitchen with wood cabinets and red counters"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "A home in Drexel Hill — photo 5"
+          "alt": "Bedroom with a ceiling fan and wood furniture"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "A home in Drexel Hill — photo 6"
+          "alt": "Bathroom with a teal wall and dark vanity"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "A home in Drexel Hill — photo 7"
+          "alt": "Bedroom with lavender walls"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "A home in Drexel Hill — photo 8"
+          "alt": "Rear of the home and lawn"
         }
       ]
     }

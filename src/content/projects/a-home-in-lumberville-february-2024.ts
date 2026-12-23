@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-lumberville-february-2024",
-  title: "A Home in Lumberville — February 2024",
+  title: "A Stone Hillside Retreat in the Snow — Lumberville",
   description:
-    "A home in Lumberville, photographed in February 2024.",
+    "Winter real estate photography of a stone hillside home overlooking wooded valleys in Lumberville, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,15 +36,16 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Lumberville: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Lumberville home in February 2024.",
+    "The photos show a stone-and-glass home with decks set into a snowy hillside, a creek running through the woods and aerial views across rolling wooded hills.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Lumberville — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Lumberville — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Lumberville — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Lumberville — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Lumberville — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Lumberville — photo 6"),
+    image("main", "01-photo-01.jpg", "Stone home with wide decks on a snowy hillside"),
+    image("main", "02-photo-02.jpg", "Stone home with a gabled entry and snowy steps"),
+    image("main", "03-photo-03.jpg", "Snow-covered woods around the property"),
+    image("main", "04-photo-04.jpg", "Creek winding through snowy woods"),
+    image("main", "05-photo-05.jpg", "Sun shining through snowy trees"),
+    image("main", "06-photo-06.jpg", "Aerial view of snow-dusted wooded hills"),
   ],
 };

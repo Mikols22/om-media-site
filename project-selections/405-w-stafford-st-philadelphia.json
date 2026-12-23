@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "405 W Stafford St in Philadelphia — listing photography for Juliana Martell, December 2023.",
+  "description": "Real estate photography of 405 W Stafford St, a home with colorful rooms and an enclosed front porch in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in December 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 405 W Stafford St in December 2023.",
+    "The photos show a living room with a bright yellow accent wall, a kitchen with wood cabinets, a teal-walled bedroom, a white staircase and an enclosed front porch on a leafy autumn street."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "405 W Stafford St, Philadelphia — photo 1"
+          "alt": "Living room with a yellow accent wall"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "405 W Stafford St, Philadelphia — photo 2"
+          "alt": "Kitchen with wood cabinets"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "405 W Stafford St, Philadelphia — photo 3"
+          "alt": "Bedroom with teal walls"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "405 W Stafford St, Philadelphia — photo 4"
+          "alt": "White staircase with wood railing"
         },
         {
           "n": 9,
           "name": "photo-05",
-          "alt": "405 W Stafford St, Philadelphia — photo 5"
+          "alt": "Bedroom with purple curtains"
         },
         {
           "n": 11,
           "name": "photo-06",
-          "alt": "405 W Stafford St, Philadelphia — photo 6"
+          "alt": "Enclosed front porch with a red door"
         },
         {
           "n": 13,
           "name": "photo-07",
-          "alt": "405 W Stafford St, Philadelphia — photo 7"
+          "alt": "Historic homes along the street"
         },
         {
           "n": 15,
           "name": "photo-08",
-          "alt": "405 W Stafford St, Philadelphia — photo 8"
+          "alt": "Home on a tree-lined street in autumn"
         }
       ]
     }

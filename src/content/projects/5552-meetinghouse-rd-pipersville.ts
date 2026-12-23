@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "5552-meetinghouse-rd-pipersville",
   title: "5552 Meetinghouse Rd, Pipersville",
   description:
-    "5552 Meetinghouse Rd in Pipersville — listing photography for Ali Jankowski, April 2024.",
+    "Real estate photography of 5552 Meetinghouse Rd, a stone farmhouse with beamed interiors and a pool on rolling acreage in Pipersville, PA, listed by Ali Jankowski and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Ali Jankowski's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 5552 Meetinghouse Rd in April 2024.",
+    "The photos show a fieldstone farmhouse, a kitchen with warm wood cabinetry, living spaces with exposed wood beams, a pool and aerial views over open fields and countryside.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "5552 Meetinghouse Rd, Pipersville — photo 1"),
-    image("main", "02-photo-02.jpg", "5552 Meetinghouse Rd, Pipersville — photo 2"),
-    image("main", "03-photo-03.jpg", "5552 Meetinghouse Rd, Pipersville — photo 3"),
-    image("main", "04-photo-04.jpg", "5552 Meetinghouse Rd, Pipersville — photo 4"),
-    image("main", "05-photo-05.jpg", "5552 Meetinghouse Rd, Pipersville — photo 5"),
-    image("main", "06-photo-06.jpg", "5552 Meetinghouse Rd, Pipersville — photo 6"),
-    image("main", "07-photo-07.jpg", "5552 Meetinghouse Rd, Pipersville — photo 7"),
-    image("main", "08-photo-08.jpg", "5552 Meetinghouse Rd, Pipersville — photo 8"),
+    image("main", "01-photo-01.jpg", "Fieldstone farmhouse with a front walk and lawn"),
+    image("main", "02-photo-02.jpg", "Kitchen with wood cabinets and stainless appliances"),
+    image("main", "03-photo-03.jpg", "Living room with exposed beams and blue sofas"),
+    image("main", "04-photo-04.jpg", "Bedroom with wood beams and a window"),
+    image("main", "05-photo-05.jpg", "Covered pool beside the stone house"),
+    image("main", "06-photo-06.jpg", "Aerial view of the property and rolling fields"),
+    image("main", "07-photo-07.jpg", "Aerial view of the home and pool among lawns"),
+    image("main", "08-photo-08.jpg", "Aerial view of open countryside around the home"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "rittenhouse-square-philadelphia",
   title: "Rittenhouse Square, Philadelphia",
   description:
-    "Rittenhouse Square in Philadelphia — listing photography for Alon Seltzer, April 2024.",
+    "Real estate and neighborhood photography of Rittenhouse Square in Philadelphia, PA, for listing agent Alon Seltzer, photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -49,25 +49,26 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Alon Seltzer's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed Rittenhouse Square in October 2022 and April 2024.",
+    "The photos capture the park's leafy paths and lawns, its sidewalk cafés and the elegant high-rise residences that surround the square, including The Dorchester.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Rittenhouse Square, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "Rittenhouse Square, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "Rittenhouse Square, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "Rittenhouse Square, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "Rittenhouse Square, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "Rittenhouse Square, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "Rittenhouse Square, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "Rittenhouse Square, Philadelphia — photo 8"),
-    image("s767572", "01-photo-01.jpg", "Rittenhouse Square, Philadelphia — photo 1"),
-    image("s767572", "02-photo-02.jpg", "Rittenhouse Square, Philadelphia — photo 2"),
-    image("s767572", "03-photo-03.jpg", "Rittenhouse Square, Philadelphia — photo 3"),
-    image("s767572", "04-photo-04.jpg", "Rittenhouse Square, Philadelphia — photo 4"),
-    image("s767572", "05-photo-05.jpg", "Rittenhouse Square, Philadelphia — photo 5"),
-    image("s767572", "06-photo-06.jpg", "Rittenhouse Square, Philadelphia — photo 6"),
-    image("s767572", "07-photo-07.jpg", "Rittenhouse Square, Philadelphia — photo 7"),
-    image("s767572", "08-photo-08.jpg", "Rittenhouse Square, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Philadelphia skyline rising above the treetops of Rittenhouse Square"),
+    image("main", "02-photo-02.jpg", "Park lawn with flowering trees and city buildings beyond"),
+    image("main", "03-photo-03.jpg", "Tree-lined path through the square"),
+    image("main", "04-photo-04.jpg", "People relaxing on a park bench"),
+    image("main", "05-photo-05.jpg", "Visitors gathered in the shade of the park"),
+    image("main", "06-photo-06.jpg", "Sidewalk café with a burgundy awning and outdoor seating"),
+    image("main", "07-photo-07.jpg", "Shaded walkway beneath tall trees"),
+    image("main", "08-photo-08.jpg", "People relaxing on the lawn beside flowering beds"),
+    image("s767572", "01-photo-01.jpg", "Grand building entrance with a canopy and classic facade"),
+    image("s767572", "02-photo-02.jpg", "Historic high-rise apartment building against a blue sky"),
+    image("s767572", "03-photo-03.jpg", "Modern residential tower beside green trees"),
+    image("s767572", "04-photo-04.jpg", "Building entrance with a dark canopy"),
+    image("s767572", "05-photo-05.jpg", "Tall residential tower overlooking the square"),
+    image("s767572", "06-photo-06.jpg", "Entrance canopy of The Dorchester on a city street"),
+    image("s767572", "07-photo-07.jpg", "Brick high-rise on a corner"),
+    image("s767572", "08-photo-08.jpg", "Street entrance with a canopy and a tree-lined sidewalk"),
   ],
 };

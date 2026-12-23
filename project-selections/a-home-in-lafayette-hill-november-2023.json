@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-lafayette-hill-november-2023",
-  "title": "A Home in Lafayette Hill — November 2023",
+  "title": "A Warm Traditional Home with a Home Gym — Lafayette Hill",
   "type": "Commercial",
   "locality": "Lafayette Hill, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Lafayette Hill, photographed in November 2023.",
+  "description": "Real estate photography of a warm traditional home with a home gym and sunroom in Lafayette Hill, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Lafayette Hill: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Lafayette Hill home in November 2023.",
+    "The photos show a checkerboard-floored entry, a kitchen with wood cabinets and a professional range, comfortable bedrooms, a home gym, a sunroom and the home set among fall trees."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Lafayette Hill — photo 1"
+          "alt": "Entry with a checkerboard floor and round mirror"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "A home in Lafayette Hill — photo 2"
+          "alt": "Bedroom with a ceiling fan and wood floors"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "A home in Lafayette Hill — photo 3"
+          "alt": "Kitchen with a navy island and stools"
         },
         {
           "n": 26,
           "name": "photo-04",
-          "alt": "A home in Lafayette Hill — photo 4"
+          "alt": "Kitchen with wood cabinets and a stainless range hood"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "A home in Lafayette Hill — photo 5"
+          "alt": "Bedroom with a carved wood bed"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "A home in Lafayette Hill — photo 6"
+          "alt": "Home gym with a treadmill and bike"
         },
         {
           "n": 51,
           "name": "photo-07",
-          "alt": "A home in Lafayette Hill — photo 7"
+          "alt": "Sunroom with seating and a ceiling fan"
         },
         {
           "n": 59,
           "name": "photo-08",
-          "alt": "A home in Lafayette Hill — photo 8"
+          "alt": "Home and driveway among fall trees"
         }
       ]
     }

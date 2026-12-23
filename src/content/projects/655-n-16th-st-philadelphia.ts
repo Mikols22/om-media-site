@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "655-n-16th-st-philadelphia",
   title: "655 N 16th St, Philadelphia",
   description:
-    "655 N 16th St in Philadelphia — listing photography for Cary Simons, February 2024.",
+    "Real estate photography of 655 N 16th St, a condominium in a converted historic brick building in Philadelphia, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in February 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 655 N 16th St in February 2024.",
+    "The photos show a stately brick building with a wood entry, a kitchen with dark cabinets and white counters, bright rooms with wood floors and tall windows, a tiled bath, in-unit laundry and a parking area.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "655 N 16th St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "655 N 16th St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "655 N 16th St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "655 N 16th St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "655 N 16th St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "655 N 16th St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "655 N 16th St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "655 N 16th St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Historic brick building with tall windows"),
+    image("main", "02-photo-02.jpg", "Wood entry doors beside a brick facade"),
+    image("main", "03-photo-03.jpg", "Kitchen with dark cabinets and white counters"),
+    image("main", "04-photo-04.jpg", "Open living area with wood floors and the kitchen beyond"),
+    image("main", "05-photo-05.jpg", "Bright room with tall windows"),
+    image("main", "06-photo-06.jpg", "Bathroom with a tiled tub and framed mirror"),
+    image("main", "07-photo-07.jpg", "Stacked washer and dryer"),
+    image("main", "08-photo-08.jpg", "Parking area beside the building"),
   ],
 };

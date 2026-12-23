@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-drexel-hill-january-2024",
-  title: "A Home in Drexel Hill — January 2024",
+  title: "A Classic Stone Colonial — Drexel Hill",
   description:
-    "A home in Drexel Hill, photographed in January 2024.",
+    "Real estate photography of a classic stone colonial with a red-counter kitchen in Drexel Hill, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Drexel Hill: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Drexel Hill home in January 2024.",
+    "The photos show a stone colonial with a front walk, a formal dining room, a wood staircase, a kitchen with red counters and wood cabinets, cozy bedrooms and a teal-accented bath.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Drexel Hill — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Drexel Hill — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Drexel Hill — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Drexel Hill — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Drexel Hill — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Drexel Hill — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Drexel Hill — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Drexel Hill — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone colonial with a front walk and shrubs"),
+    image("main", "02-photo-02.jpg", "Dining room with a set table and chandelier"),
+    image("main", "03-photo-03.jpg", "Entry with a wood staircase"),
+    image("main", "04-photo-04.jpg", "Kitchen with wood cabinets and red counters"),
+    image("main", "05-photo-05.jpg", "Bedroom with a ceiling fan and wood furniture"),
+    image("main", "06-photo-06.jpg", "Bathroom with a teal wall and dark vanity"),
+    image("main", "07-photo-07.jpg", "Bedroom with lavender walls"),
+    image("main", "08-photo-08.jpg", "Rear of the home and lawn"),
   ],
 };

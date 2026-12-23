@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "Meadow Rd in West Windsor Township — listing photography for Janet Stefandl-Compass, March 2024.",
+  "description": "Aerial real estate photography of wooded land on Meadow Rd in West Windsor Township, NJ, listed by Janet Stefandl of Compass and photographed by OM Media.",
   "intro": [
-    "Photographed for Janet Stefandl-Compass's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed the Meadow Rd property in March 2024.",
+    "The drone photos show the wooded acreage, its clearings and access path, and how the land sits among nearby roads, fields and neighborhoods."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Meadow Rd, West Windsor Township — photo 1"
+          "alt": "Aerial view of wooded land with a cleared path"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "Meadow Rd, West Windsor Township — photo 2"
+          "alt": "Aerial view of the property beside a road"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "Meadow Rd, West Windsor Township — photo 3"
+          "alt": "Aerial view of woodland near nearby buildings"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "Meadow Rd, West Windsor Township — photo 4"
+          "alt": "Aerial view looking across the wooded parcel"
         },
         {
           "n": 9,
           "name": "photo-05",
-          "alt": "Meadow Rd, West Windsor Township — photo 5"
+          "alt": "Overhead view of trees and clearings"
         },
         {
           "n": 11,
           "name": "photo-06",
-          "alt": "Meadow Rd, West Windsor Township — photo 6"
+          "alt": "Aerial view of the parcel's edge and tree line"
         },
         {
           "n": 13,
           "name": "photo-07",
-          "alt": "Meadow Rd, West Windsor Township — photo 7"
+          "alt": "Wide aerial view of the land and surrounding area"
         },
         {
           "n": 15,
           "name": "photo-08",
-          "alt": "Meadow Rd, West Windsor Township — photo 8"
+          "alt": "Cleared path through the woods"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-lumberville-november-2023",
-  "title": "A Home in Lumberville — November 2023",
+  "title": "A Red Cottage with a Glass Garden Room — Lumberville",
   "type": "Commercial",
   "locality": "Lumberville, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Lumberville, photographed in November 2023.",
+  "description": "Real estate photography of a red cottage with a stone bar and glass garden room in Lumberville, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Lumberville: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Lumberville home in November 2023.",
+    "The photos show a red cottage set among autumn trees, a stone-walled bar with a live-edge counter, a glass garden room, a built-in wine rack, a cheerful teal-trimmed outbuilding and a hillside garden."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Lumberville — photo 1"
+          "alt": "Aerial view of the property among autumn trees"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "A home in Lumberville — photo 2"
+          "alt": "Red cottage with white trim and fall shrubs"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "A home in Lumberville — photo 3"
+          "alt": "Stone-walled bar with a live-edge counter and neon sign"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "A home in Lumberville — photo 4"
+          "alt": "Glass garden room with black-framed doors"
         },
         {
           "n": 42,
           "name": "photo-05",
-          "alt": "A home in Lumberville — photo 5"
+          "alt": "Built-in wooden wine rack"
         },
         {
           "n": 52,
           "name": "photo-06",
-          "alt": "A home in Lumberville — photo 6"
+          "alt": "Red and teal outbuilding beside a stone wall"
         },
         {
           "n": 62,
           "name": "photo-07",
-          "alt": "A home in Lumberville — photo 7"
+          "alt": "Bright room with a staircase and wood floors"
         },
         {
           "n": 72,
           "name": "photo-08",
-          "alt": "A home in Lumberville — photo 8"
+          "alt": "Hillside garden with a stone wall in autumn"
         }
       ]
     }

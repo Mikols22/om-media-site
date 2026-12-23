@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "405-w-stafford-st-philadelphia",
   title: "405 W Stafford St, Philadelphia",
   description:
-    "405 W Stafford St in Philadelphia — listing photography for Juliana Martell, December 2023.",
+    "Real estate photography of 405 W Stafford St, a home with colorful rooms and an enclosed front porch in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in December 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 405 W Stafford St in December 2023.",
+    "The photos show a living room with a bright yellow accent wall, a kitchen with wood cabinets, a teal-walled bedroom, a white staircase and an enclosed front porch on a leafy autumn street.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "405 W Stafford St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "405 W Stafford St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "405 W Stafford St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "405 W Stafford St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "405 W Stafford St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "405 W Stafford St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "405 W Stafford St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "405 W Stafford St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Living room with a yellow accent wall"),
+    image("main", "02-photo-02.jpg", "Kitchen with wood cabinets"),
+    image("main", "03-photo-03.jpg", "Bedroom with teal walls"),
+    image("main", "04-photo-04.jpg", "White staircase with wood railing"),
+    image("main", "05-photo-05.jpg", "Bedroom with purple curtains"),
+    image("main", "06-photo-06.jpg", "Enclosed front porch with a red door"),
+    image("main", "07-photo-07.jpg", "Historic homes along the street"),
+    image("main", "08-photo-08.jpg", "Home on a tree-lined street in autumn"),
   ],
 };

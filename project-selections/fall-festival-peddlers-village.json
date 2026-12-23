@@ -14,9 +14,10 @@
   "services": [
     "Event photography"
   ],
-  "description": "The autumn festival at Peddler's Village — crowds, vendors and the village in season.",
+  "description": "Event photography of the autumn festival at Peddler's Village in New Hope, PA, photographed by OM Media.",
   "intro": [
-    "Peddler's Village packs out for its fall weekends, and these photographs were made for the village to promote the next one: the crowds on the paths, the stalls and the colour."
+    "OM Media photographed the Peddler's Village fall festival in November 2023.",
+    "The photos capture crowds lining the shops, artisans at work, stilt-walking performers, families playing on the lawn and a band performing in the village."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Fall Festival — Peddler's Village — photo 1"
+          "alt": "Crowd lined up outside a Peddler's Village shop"
         },
         {
           "n": 16,
           "name": "photo-02",
-          "alt": "Fall Festival — Peddler's Village — photo 2"
+          "alt": "Artisan at work during the festival"
         },
         {
           "n": 31,
           "name": "photo-03",
-          "alt": "Fall Festival — Peddler's Village — photo 3"
+          "alt": "Families strolling along a brick path"
         },
         {
           "n": 46,
           "name": "photo-04",
-          "alt": "Fall Festival — Peddler's Village — photo 4"
+          "alt": "Festival-goers crowding the village walkways"
         },
         {
           "n": 62,
           "name": "photo-05",
-          "alt": "Fall Festival — Peddler's Village — photo 5"
+          "alt": "Stilt walker greeting the crowd"
         },
         {
           "n": 77,
           "name": "photo-06",
-          "alt": "Fall Festival — Peddler's Village — photo 6"
+          "alt": "Stilt walker performing on the lawn beside American flags"
         },
         {
           "n": 92,
           "name": "photo-07",
-          "alt": "Fall Festival — Peddler's Village — photo 7"
+          "alt": "Children playing on the lawn"
         },
         {
           "n": 107,
           "name": "photo-08",
-          "alt": "Fall Festival — Peddler's Village — photo 8"
+          "alt": "Band in blue jackets performing outdoors"
         }
       ]
     }

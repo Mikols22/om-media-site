@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1012 S Randolph St in Philadelphia — listing photography for Melanie Stecura, December 2023.",
+  "description": "Real estate photography of 1012 S Randolph St, a modern brick townhome with a sleek kitchen in Philadelphia, PA, listed by Melanie Stecura and photographed by OM Media.",
   "intro": [
-    "Photographed for Melanie Stecura's listing in December 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1012 S Randolph St in December 2023.",
+    "The photos show a brick-and-panel facade, an open living space with wood floors, a dark-cabinet kitchen with white counters, a floating staircase with metal railings and a private walkway behind the home."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1012 S Randolph St, Philadelphia — photo 1"
+          "alt": "Modern brick townhome with a black front door"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "1012 S Randolph St, Philadelphia — photo 2"
+          "alt": "Open living space with wood floors and a dark kitchen"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "1012 S Randolph St, Philadelphia — photo 3"
+          "alt": "Bathroom with a white tub and wide mirror"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "1012 S Randolph St, Philadelphia — photo 4"
+          "alt": "Staircase with wood treads and metal railings"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "1012 S Randolph St, Philadelphia — photo 5"
+          "alt": "Bright room with a window"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "1012 S Randolph St, Philadelphia — photo 6"
+          "alt": "Kitchen with dark cabinets and white counters"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "1012 S Randolph St, Philadelphia — photo 7"
+          "alt": "Private walkway beside the brick home"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "1012 S Randolph St, Philadelphia — photo 8"
+          "alt": "Alley walkway between modern townhomes"
         }
       ]
     }

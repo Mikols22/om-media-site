@@ -15,9 +15,10 @@
     "Headshots",
     "Portrait photography"
   ],
-  "description": "Headshots and a group portrait for the Wolstenholme Associates architecture team, shot against stone.",
+  "description": "Professional headshots and a team portrait for Wolstenholme Associates, an architecture firm in Doylestown, PA, photographed by OM Media against a natural stone wall.",
   "intro": [
-    "Individual portraits and a team group shot made outside against a stone wall — a backdrop that suits an architecture practice better than a studio sweep."
+    "OM Media photographed headshots for the Wolstenholme Associates team in May 2024.",
+    "The set pairs relaxed individual portraits with a group photo of the team, all shot against a textured fieldstone wall."
   ],
   "shoots": [
     {
@@ -32,22 +33,22 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Team Headshots — Wolstenholme Associates — photo 1"
+          "alt": "Smiling woman in an olive top against a stone wall"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "Team Headshots — Wolstenholme Associates — photo 2"
+          "alt": "Smiling woman in a black top against a stone wall"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "Team Headshots — Wolstenholme Associates — photo 3"
+          "alt": "Team portrait of the Wolstenholme Associates staff in front of a stone wall"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "Team Headshots — Wolstenholme Associates — photo 4"
+          "alt": "Smaller group portrait of team members against a stone wall"
         }
       ]
     }

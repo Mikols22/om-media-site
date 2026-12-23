@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "50-s-16th-st-philadelaphia",
-  title: "50 S. 16th St., Philadelaphia",
+  title: "50 S. 16th St., Philadelphia",
   description:
-    "50 S. 16th St. in Philadelaphia — listing photography for Reda Akbil-Compass, March 2024.",
+    "Real estate photography of a high-rise condominium at 50 S. 16th St. with skyline views in Center City Philadelphia, PA, listed by Reda Akbil of Compass and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Reda Akbil-Compass's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 50 S. 16th St. in March 2024.",
+    "The photos show the tower against the city skyline, an open unit with dark wood floors and floor-to-ceiling windows, a marble bath and the building's polished lobby, lounge and amenity spaces.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "50 S. 16th St., Philadelaphia — photo 1"),
-    image("main", "02-photo-02.jpg", "50 S. 16th St., Philadelaphia — photo 2"),
-    image("main", "03-photo-03.jpg", "50 S. 16th St., Philadelaphia — photo 3"),
-    image("main", "04-photo-04.jpg", "50 S. 16th St., Philadelaphia — photo 4"),
-    image("main", "05-photo-05.jpg", "50 S. 16th St., Philadelaphia — photo 5"),
-    image("main", "06-photo-06.jpg", "50 S. 16th St., Philadelaphia — photo 6"),
-    image("main", "07-photo-07.jpg", "50 S. 16th St., Philadelaphia — photo 7"),
-    image("main", "08-photo-08.jpg", "50 S. 16th St., Philadelaphia — photo 8"),
+    image("main", "01-photo-01.jpg", "High-rise tower in the Philadelphia skyline"),
+    image("main", "02-photo-02.jpg", "Open kitchen and pantry with city-view windows"),
+    image("main", "03-photo-03.jpg", "Living area with dark wood floors and floor-to-ceiling windows"),
+    image("main", "04-photo-04.jpg", "Laundry closet with a stacked washer and dryer"),
+    image("main", "05-photo-05.jpg", "Marble bathroom with a glass shower"),
+    image("main", "06-photo-06.jpg", "Building corridor with a decorative ceiling"),
+    image("main", "07-photo-07.jpg", "Amenity lounge with a television and modern furnishings"),
+    image("main", "08-photo-08.jpg", "Bright studio space with a guitar and desk"),
   ],
 };

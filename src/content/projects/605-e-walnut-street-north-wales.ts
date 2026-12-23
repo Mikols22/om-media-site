@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "605-e-walnut-street-north-wales",
   title: "605 E Walnut Street, North Wales",
   description:
-    "605 E Walnut Street in North Wales — listing photography for Katy Keyes, April 2024.",
+    "Real estate photography of 605 E Walnut Street, a refreshed brick twin with a new kitchen and bright rooms in North Wales, PA, listed by Katy Keyes and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Katy Keyes's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 605 E Walnut Street in April 2024.",
+    "The photos show a brick home with a front porch, bright rooms with wood-look floors, a white staircase, an updated kitchen with stainless appliances and a fenced backyard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "605 E Walnut Street, North Wales — photo 1"),
-    image("main", "02-photo-02.jpg", "605 E Walnut Street, North Wales — photo 2"),
-    image("main", "03-photo-03.jpg", "605 E Walnut Street, North Wales — photo 3"),
-    image("main", "04-photo-04.jpg", "605 E Walnut Street, North Wales — photo 4"),
-    image("main", "05-photo-05.jpg", "605 E Walnut Street, North Wales — photo 5"),
-    image("main", "06-photo-06.jpg", "605 E Walnut Street, North Wales — photo 6"),
-    image("main", "07-photo-07.jpg", "605 E Walnut Street, North Wales — photo 7"),
-    image("main", "08-photo-08.jpg", "605 E Walnut Street, North Wales — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick home with a front porch"),
+    image("main", "02-photo-02.jpg", "Bright room with wood-look floors and windows"),
+    image("main", "03-photo-03.jpg", "Room with a white staircase and chandelier"),
+    image("main", "04-photo-04.jpg", "Kitchen with white cabinets and stainless appliances"),
+    image("main", "05-photo-05.jpg", "Bathroom with a dark vanity and white fixtures"),
+    image("main", "06-photo-06.jpg", "Bedroom with a ceiling fan and windows"),
+    image("main", "07-photo-07.jpg", "Upstairs hallway with white doors"),
+    image("main", "08-photo-08.jpg", "Rear of the home with a fenced yard"),
   ],
 };

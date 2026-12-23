@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "612 Ye Greate St in Greenwich — listing photography for Juliana Martell, March 2024.",
+  "description": "Real estate photography of 612 Ye Greate St, a historic cottage with a library and knotty-pine study in Greenwich, NJ, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 612 Ye Greate St in March 2024.",
+    "The photos show a cottage on a green lawn, a dining room with a rocking chair, a library lined with bookshelves, bedrooms with painted wood paneling, a screened porch and a warm knotty-pine study."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "612 Ye Greate St, Greenwich — photo 1"
+          "alt": "Gray cottage on a green lawn"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "612 Ye Greate St, Greenwich — photo 2"
+          "alt": "Side view of the home among trees"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "612 Ye Greate St, Greenwich — photo 3"
+          "alt": "Dining room with a wood table and rocking chair"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "612 Ye Greate St, Greenwich — photo 4"
+          "alt": "Library lined with bookshelves"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "612 Ye Greate St, Greenwich — photo 5"
+          "alt": "Bedroom with green paneling and a quilt"
         },
         {
           "n": 18,
           "name": "photo-06",
-          "alt": "612 Ye Greate St, Greenwich — photo 6"
+          "alt": "Bedroom with painted wood doors"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "612 Ye Greate St, Greenwich — photo 7"
+          "alt": "Rear of the home with a screened porch"
         },
         {
           "n": 25,
           "name": "photo-08",
-          "alt": "612 Ye Greate St, Greenwich — photo 8"
+          "alt": "Knotty-pine study with built-in drawers"
         }
       ]
     }

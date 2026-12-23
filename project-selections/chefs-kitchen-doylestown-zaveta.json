@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A white chef's kitchen in Doylestown by Zaveta Custom Homes.",
+  "description": "Interior photography of a white chef's kitchen in Doylestown, PA, built by Zaveta Custom Homes and photographed by OM Media.",
   "intro": [
-    "A big working kitchen with a pro range and a deep island, photographed bright."
+    "OM Media photographed this Zaveta Custom Homes kitchen in March 2024.",
+    "The photos show crisp white cabinetry with glass-front uppers, a large island with seating, warm wood floors, a professional range, a built-in beverage station and a farmhouse sink beneath a window."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Chef's Kitchen — Doylestown — photo 1"
+          "alt": "White chef's kitchen with a large island and wood floors"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A Chef's Kitchen — Doylestown — photo 2"
+          "alt": "Kitchen island with seating beneath pendant lights"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "A Chef's Kitchen — Doylestown — photo 3"
+          "alt": "Breakfast table and island with glass-front cabinets beyond"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "A Chef's Kitchen — Doylestown — photo 4"
+          "alt": "Professional range set into white cabinetry"
         },
         {
           "n": 6,
           "name": "photo-05",
-          "alt": "A Chef's Kitchen — Doylestown — photo 5"
+          "alt": "Built-in beverage station with a wine fridge"
         },
         {
           "n": 7,
           "name": "photo-06",
-          "alt": "A Chef's Kitchen — Doylestown — photo 6"
+          "alt": "Wood-topped island beside white cabinetry"
         },
         {
           "n": 8,
           "name": "photo-07",
-          "alt": "A Chef's Kitchen — Doylestown — photo 7"
+          "alt": "Farmhouse sink beneath a window with a pendant light"
         },
         {
           "n": 9,
           "name": "photo-08",
-          "alt": "A Chef's Kitchen — Doylestown — photo 8"
+          "alt": "White cabinetry with a black faucet and brass pendant"
         }
       ]
     }

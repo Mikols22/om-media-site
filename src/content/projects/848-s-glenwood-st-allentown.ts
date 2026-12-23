@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "848-s-glenwood-st-allentown",
   title: "848 S Glenwood St, Allentown",
   description:
-    "848 S Glenwood St in Allentown — listing photography for Bernadette Rabel, April 2024.",
+    "Real estate photography of 848 S Glenwood St, a home with a colorful open living area and blossoming spring trees in Allentown, PA, listed by Bernadette Rabel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Bernadette Rabel's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 848 S Glenwood St in April 2024.",
+    "The photos show a home with a sunny living room and staircase, a kitchen with wood cabinets and a white breakfast bar, a blue-sofa family room, a light bedroom and pink-blossom trees on a green lawn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "848 S Glenwood St, Allentown — photo 1"),
-    image("main", "02-photo-02.jpg", "848 S Glenwood St, Allentown — photo 2"),
-    image("main", "03-photo-03.jpg", "848 S Glenwood St, Allentown — photo 3"),
-    image("main", "04-photo-04.jpg", "848 S Glenwood St, Allentown — photo 4"),
-    image("main", "05-photo-05.jpg", "848 S Glenwood St, Allentown — photo 5"),
-    image("main", "06-photo-06.jpg", "848 S Glenwood St, Allentown — photo 6"),
-    image("main", "07-photo-07.jpg", "848 S Glenwood St, Allentown — photo 7"),
-    image("main", "08-photo-08.jpg", "848 S Glenwood St, Allentown — photo 8"),
+    image("main", "01-photo-01.jpg", "Home with a lawn and mature trees"),
+    image("main", "02-photo-02.jpg", "Bright living room with a green sofa and staircase"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets and a white breakfast bar with stools"),
+    image("main", "04-photo-04.jpg", "Family room with a blue sofa and wood floors"),
+    image("main", "05-photo-05.jpg", "Bedroom with a wood bench and white walls"),
+    image("main", "06-photo-06.jpg", "Room with a wood cabinet and artwork"),
+    image("main", "07-photo-07.jpg", "Pink flowering trees in front of the home"),
+    image("main", "08-photo-08.jpg", "Home and front lawn on a spring day"),
   ],
 };

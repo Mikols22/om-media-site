@@ -15,9 +15,10 @@
   "services": [
     "Event photography"
   ],
-  "description": "A client dinner hosted by Gemmi Construction at Baci Ristorante in Doylestown.",
+  "description": "Event photography of a Gemmi Construction client dinner at Baci Ristorante in Doylestown, PA, photographed by OM Media.",
   "intro": [
-    "Gemmi brought clients and trade partners together over dinner in Baci's stone-walled room. The coverage moves from arrivals and portraits to the table and the toasts."
+    "OM Media photographed this Gemmi Construction client dinner in February 2024.",
+    "The photos capture guests gathered under string lights against stone walls, relaxed conversation and smiling portraits throughout the evening."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Client Dinner — Gemmi Construction — photo 1"
+          "alt": "Guests dining under string lights against a stone wall"
         },
         {
           "n": 18,
           "name": "photo-02",
-          "alt": "A Client Dinner — Gemmi Construction — photo 2"
+          "alt": "Guests chatting and smiling at the dinner"
         },
         {
           "n": 36,
           "name": "photo-03",
-          "alt": "A Client Dinner — Gemmi Construction — photo 3"
+          "alt": "Group of guests posing together"
         },
         {
           "n": 53,
           "name": "photo-04",
-          "alt": "A Client Dinner — Gemmi Construction — photo 4"
+          "alt": "Two guests posing in front of a stone wall"
         },
         {
           "n": 70,
           "name": "photo-05",
-          "alt": "A Client Dinner — Gemmi Construction — photo 5"
+          "alt": "Guests talking at a table"
         },
         {
           "n": 87,
           "name": "photo-06",
-          "alt": "A Client Dinner — Gemmi Construction — photo 6"
+          "alt": "Two guests smiling at the bar"
         },
         {
           "n": 105,
           "name": "photo-07",
-          "alt": "A Client Dinner — Gemmi Construction — photo 7"
+          "alt": "Two guests posing together"
         },
         {
           "n": 122,
           "name": "photo-08",
-          "alt": "A Client Dinner — Gemmi Construction — photo 8"
+          "alt": "Guest smiling in front of a stone wall"
         }
       ]
     }

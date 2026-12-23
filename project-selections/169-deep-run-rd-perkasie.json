@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "169 Deep Run Rd in Perkasie — listing photography for Ali Jankowski, April 2024.",
+  "description": "Real estate photography of 169 Deep Run Rd, a ranch home with colorful rooms on a wide tree-lined lot in Perkasie, PA, listed by Ali Jankowski and photographed by OM Media.",
   "intro": [
-    "Photographed for Ali Jankowski's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 169 Deep Run Rd in April 2024.",
+    "The photos show a ranch home on a broad lawn, a family room with a brick fireplace, a sunny yellow kitchen, a mint-green bedroom, a home office and a spacious yard framed by mature trees and a split-rail fence."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "169 Deep Run Rd, Perkasie — photo 1"
+          "alt": "Ranch home on a wide lawn with tall trees"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "169 Deep Run Rd, Perkasie — photo 2"
+          "alt": "Family room with a brick fireplace and teal sofa"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "169 Deep Run Rd, Perkasie — photo 3"
+          "alt": "Kitchen with yellow walls and white cabinets"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "169 Deep Run Rd, Perkasie — photo 4"
+          "alt": "Kitchen with yellow walls opening to the living area"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "169 Deep Run Rd, Perkasie — photo 5"
+          "alt": "Mint-green bedroom with a plaid rug"
         },
         {
           "n": 23,
           "name": "photo-06",
-          "alt": "169 Deep Run Rd, Perkasie — photo 6"
+          "alt": "Home office with a desk and window"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "169 Deep Run Rd, Perkasie — photo 7"
+          "alt": "Backyard lawn with a split-rail fence and trees"
         },
         {
           "n": 32,
           "name": "photo-08",
-          "alt": "169 Deep Run Rd, Perkasie — photo 8"
+          "alt": "Spacious yard lined with mature trees"
         }
       ]
     }

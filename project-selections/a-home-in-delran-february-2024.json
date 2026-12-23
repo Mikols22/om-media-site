@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-delran-february-2024",
-  "title": "A Home in Delran — February 2024",
+  "title": "A Bright Townhome — Delran",
   "type": "Commercial",
   "locality": "Delran, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Delran, photographed in February 2024.",
+  "description": "Real estate photography of a bright townhome with rich wood floors and a white kitchen in Delran, NJ, photographed by OM Media.",
   "intro": [
-    "Residential photography in Delran: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Delran home in February 2024.",
+    "The photos show a townhome with a garage, open living spaces with dark wood floors, a white kitchen, bedrooms with ceiling fans, a laundry room and a fenced backyard."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Delran — photo 1"
+          "alt": "Townhome with a garage under a blue sky"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A home in Delran — photo 2"
+          "alt": "Living room with dark wood floors and a staircase"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "A home in Delran — photo 3"
+          "alt": "Dining area with a chandelier and patio door"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "A home in Delran — photo 4"
+          "alt": "White kitchen with dark counters"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "A home in Delran — photo 5"
+          "alt": "Bedroom with a ceiling fan and wood floors"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "A home in Delran — photo 6"
+          "alt": "Bedroom with a window and blue curtains"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "A home in Delran — photo 7"
+          "alt": "Laundry room with washer and dryer"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "A home in Delran — photo 8"
+          "alt": "Backyard with a large tree and fence"
         }
       ]
     }

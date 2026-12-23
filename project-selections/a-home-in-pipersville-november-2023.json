@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-pipersville-november-2023",
-  "title": "A Home in Pipersville — November 2023",
+  "title": "A Country Colonial with a Barn and Pond — Pipersville",
   "type": "Commercial",
   "locality": "Pipersville, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Pipersville, photographed in November 2023.",
+  "description": "Real estate photography of a country colonial with a barn and pond in Pipersville, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Pipersville: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Pipersville home in November 2023.",
+    "The photos show a long colonial among mature trees, a beamed room with a brick fireplace, a navy-papered bath, bright rooms with warm colors, a weathered barn and a pond seen from the air."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Pipersville — photo 1"
+          "alt": "Country colonial among mature trees"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A home in Pipersville — photo 2"
+          "alt": "Room with green beams and a brick fireplace"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "A home in Pipersville — photo 3"
+          "alt": "Bathroom with navy wallpaper"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "A home in Pipersville — photo 4"
+          "alt": "Room with rose walls and wood floors"
         },
         {
           "n": 29,
           "name": "photo-05",
-          "alt": "A home in Pipersville — photo 5"
+          "alt": "Upstairs room with yellow walls"
         },
         {
           "n": 36,
           "name": "photo-06",
-          "alt": "A home in Pipersville — photo 6"
+          "alt": "Weathered wood barn beside a fence"
         },
         {
           "n": 43,
           "name": "photo-07",
-          "alt": "A home in Pipersville — photo 7"
+          "alt": "Aerial view of the pond and fields"
         },
         {
           "n": 50,
           "name": "photo-08",
-          "alt": "A home in Pipersville — photo 8"
+          "alt": "Colonial home with fall foliage"
         }
       ]
     }

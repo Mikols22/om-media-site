@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "211-shivers-run-ct-mullica-hill",
   title: "211 Shivers Run Ct, Mullica Hill",
   description:
-    "211 Shivers Run Ct in Mullica Hill — listing photography for Juliana Martell, March 2024.",
+    "Real estate photography of 211 Shivers Run Ct, a two-story colonial with a grand entry and three-car garage in Mullica Hill, NJ, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 211 Shivers Run Ct in March 2024.",
+    "The photos show a cream colonial with a two-story entry, a bright home office, an open upstairs hall with white railings, sunny bedrooms, a side-entry garage and the neighborhood's stone entrance sign.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "211 Shivers Run Ct, Mullica Hill — photo 1"),
-    image("main", "02-photo-02.jpg", "211 Shivers Run Ct, Mullica Hill — photo 2"),
-    image("main", "03-photo-03.jpg", "211 Shivers Run Ct, Mullica Hill — photo 3"),
-    image("main", "04-photo-04.jpg", "211 Shivers Run Ct, Mullica Hill — photo 4"),
-    image("main", "05-photo-05.jpg", "211 Shivers Run Ct, Mullica Hill — photo 5"),
-    image("main", "06-photo-06.jpg", "211 Shivers Run Ct, Mullica Hill — photo 6"),
-    image("main", "07-photo-07.jpg", "211 Shivers Run Ct, Mullica Hill — photo 7"),
-    image("main", "08-photo-08.jpg", "211 Shivers Run Ct, Mullica Hill — photo 8"),
+    image("main", "01-photo-01.jpg", "Cream colonial with a landscaped front lawn"),
+    image("main", "02-photo-02.jpg", "Two-story entry with dark wood floors and tall windows"),
+    image("main", "03-photo-03.jpg", "Home office with a desk and window"),
+    image("main", "04-photo-04.jpg", "Upstairs hallway with white railings"),
+    image("main", "05-photo-05.jpg", "Hallway leading to a bright room"),
+    image("main", "06-photo-06.jpg", "Bright bedroom with two windows"),
+    image("main", "07-photo-07.jpg", "Side of the home with a three-car garage"),
+    image("main", "08-photo-08.jpg", "Stone community entrance sign with landscaping"),
   ],
 };

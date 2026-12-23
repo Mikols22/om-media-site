@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "211-plymouth-rd-blue-bell",
   title: "211 Plymouth Rd, Blue Bell",
   description:
-    "211 Plymouth Rd in Blue Bell — listing photography for Ryan Cortez, February 2024.",
+    "Real estate photography of 211 Plymouth Rd, a home with open shelving, a family room and spa-style baths in Blue Bell, PA, listed by Ryan Cortez and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Ryan Cortez's listing in February 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 211 Plymouth Rd in February 2024.",
+    "The photos show a white staircase, a living room with leather chairs, a family room with long floating shelves, a bath with a freestanding tub and refreshed baths with white tile and glass showers.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "211 Plymouth Rd, Blue Bell — photo 1"),
-    image("main", "02-photo-02.jpg", "211 Plymouth Rd, Blue Bell — photo 2"),
-    image("main", "03-photo-03.jpg", "211 Plymouth Rd, Blue Bell — photo 3"),
-    image("main", "04-photo-04.jpg", "211 Plymouth Rd, Blue Bell — photo 4"),
-    image("main", "05-photo-05.jpg", "211 Plymouth Rd, Blue Bell — photo 5"),
-    image("main", "06-photo-06.jpg", "211 Plymouth Rd, Blue Bell — photo 6"),
-    image("main", "07-photo-07.jpg", "211 Plymouth Rd, Blue Bell — photo 7"),
-    image("main", "08-photo-08.jpg", "211 Plymouth Rd, Blue Bell — photo 8"),
+    image("main", "01-photo-01.jpg", "Entry with a white staircase and wood treads"),
+    image("main", "02-photo-02.jpg", "Living room with leather chairs and a dark accent wall"),
+    image("main", "03-photo-03.jpg", "Family room with long floating shelves"),
+    image("main", "04-photo-04.jpg", "Living room with a sectional and large windows"),
+    image("main", "05-photo-05.jpg", "Bathroom with a wood vanity and framed mirror"),
+    image("main", "06-photo-06.jpg", "Bathroom with a freestanding tub and dark vanity"),
+    image("main", "07-photo-07.jpg", "Bathroom with white subway tile and a shower curtain"),
+    image("main", "08-photo-08.jpg", "Bathroom with a navy vanity and glass shower"),
   ],
 };

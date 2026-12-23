@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2 Puritan Ct in Princeton — listing photography for Yael Zakut, April 2024.",
+  "description": "Real estate photography of 2 Puritan Ct, a light-filled modern home with a stone patio on a wooded lot in Princeton, NJ, listed by Yael Zakut and photographed by OM Media.",
   "intro": [
-    "Photographed for Yael Zakut's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2 Puritan Ct in April 2024.",
+    "The photos show a home set among woods, airy rooms with wide windows, two fireplaces, a stylish bar nook, a refreshed bath and a stone patio with a covered pavilion."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2 Puritan Ct, Princeton — photo 1"
+          "alt": "Aerial view of the home on a wooded lot"
         },
         {
           "n": 14,
           "name": "photo-02",
-          "alt": "2 Puritan Ct, Princeton — photo 2"
+          "alt": "Bright room with a wall of windows and wood floors"
         },
         {
           "n": 27,
           "name": "photo-03",
-          "alt": "2 Puritan Ct, Princeton — photo 3"
+          "alt": "Living room with a fireplace and built-in shelves"
         },
         {
           "n": 40,
           "name": "photo-04",
-          "alt": "2 Puritan Ct, Princeton — photo 4"
+          "alt": "Room with sage walls and a white fireplace"
         },
         {
           "n": 52,
           "name": "photo-05",
-          "alt": "2 Puritan Ct, Princeton — photo 5"
+          "alt": "Bar nook with open shelving and a brass faucet"
         },
         {
           "n": 65,
           "name": "photo-06",
-          "alt": "2 Puritan Ct, Princeton — photo 6"
+          "alt": "Bathroom with a double vanity and mirrors"
         },
         {
           "n": 78,
           "name": "photo-07",
-          "alt": "2 Puritan Ct, Princeton — photo 7"
+          "alt": "Rear of the home with a stone patio and covered pavilion"
         },
         {
           "n": 91,
           "name": "photo-08",
-          "alt": "2 Puritan Ct, Princeton — photo 8"
+          "alt": "White home with patio seating and a lawn"
         }
       ]
     }

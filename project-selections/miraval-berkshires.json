@@ -14,9 +14,10 @@
     "Hotel photography",
     "Interior photography"
   ],
-  "description": "Guest rooms and suites at Miraval Berkshires resort in Lenox, Massachusetts.",
+  "description": "Hospitality photography of Miraval Berkshires resort in Lenox, MA — guest rooms, suites and grounds — photographed by OM Media.",
   "intro": [
-    "A wellness resort in the hills: suites with fireplaces, soft-toned living rooms and views out over the grounds."
+    "OM Media photographed Miraval Berkshires in October 2023.",
+    "The photos show the resort's white buildings at dusk and in snow, serene guest rooms and suites with soft gray tones and fireplaces, a yurt and the resort boutique."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Miraval Berkshires — photo 1"
+          "alt": "Resort building and sign at dusk"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "Miraval Berkshires — photo 2"
+          "alt": "Aerial view of the resort in snow"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "Miraval Berkshires — photo 3"
+          "alt": "Guest room with a television and soft gray tones"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "Miraval Berkshires — photo 4"
+          "alt": "Suite with a sitting area and bed"
         },
         {
           "n": 29,
           "name": "photo-05",
-          "alt": "Miraval Berkshires — photo 5"
+          "alt": "Suite living room with a fireplace"
         },
         {
           "n": 36,
           "name": "photo-06",
-          "alt": "Miraval Berkshires — photo 6"
+          "alt": "White guest building with a stone path"
         },
         {
           "n": 43,
           "name": "photo-07",
-          "alt": "Miraval Berkshires — photo 7"
+          "alt": "Interior of a yurt with a round skylight"
         },
         {
           "n": 50,
           "name": "photo-08",
-          "alt": "Miraval Berkshires — photo 8"
+          "alt": "Resort boutique entrance"
         }
       ]
     }

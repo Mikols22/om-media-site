@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "133 Stony Meadow Ln in Madison Township — listing photography for Bernadette Rabel, May 2024.",
+  "description": "Real estate photography of 133 Stony Meadow Ln, a brick home with an outdoor kitchen and pool on a wooded hillside in Madison Township, PA, listed by Bernadette Rabel and photographed by OM Media.",
   "intro": [
-    "Photographed for Bernadette Rabel's listing in May 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 133 Stony Meadow Ln in May 2024.",
+    "The photos show a brick-front home on a wide lawn, a formal dining room with a china cabinet, a vaulted family room with arched windows and a fireplace, a stone outdoor kitchen and aerial views over the pool and hills."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "133 Stony Meadow Ln, Madison Township — photo 1"
+          "alt": "Brick-front home with a broad lawn and landscaped beds"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "133 Stony Meadow Ln, Madison Township — photo 2"
+          "alt": "Formal dining room with a carved table and china cabinet"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "133 Stony Meadow Ln, Madison Township — photo 3"
+          "alt": "Vaulted family room with arched windows and a fireplace"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "133 Stony Meadow Ln, Madison Township — photo 4"
+          "alt": "Bathroom with a granite vanity and blue trim"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "133 Stony Meadow Ln, Madison Township — photo 5"
+          "alt": "Bedroom with a dark wood dresser and ceiling fan"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "133 Stony Meadow Ln, Madison Township — photo 6"
+          "alt": "Brick outdoor kitchen on a patio beside the home"
         },
         {
           "n": 50,
           "name": "photo-07",
-          "alt": "133 Stony Meadow Ln, Madison Township — photo 7"
+          "alt": "Aerial view of the property among rolling wooded hills"
         },
         {
           "n": 58,
           "name": "photo-08",
-          "alt": "133 Stony Meadow Ln, Madison Township — photo 8"
+          "alt": "Aerial view of the backyard pool and patio"
         }
       ]
     }

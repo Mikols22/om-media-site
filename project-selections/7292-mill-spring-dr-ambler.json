@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "7292 Mill Spring Dr in Ambler — listing photography for Wendie Steffens, April 2024.",
+  "description": "Real estate photography of 7292 Mill Spring Dr, a white home with a pool and an open kitchen on a large lot in Ambler, PA, listed by Wendie Steffens and photographed by OM Media.",
   "intro": [
-    "Photographed for Wendie Steffens's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 7292 Mill Spring Dr in April 2024.",
+    "The photos show a white home on a sweeping lawn, a kitchen with a navy accent wall and a long island, a spa-like bath with a soaking tub, a bedroom suite and a backyard pool."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "7292 Mill Spring Dr, Ambler — photo 1"
+          "alt": "White home set back on a large lawn"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "7292 Mill Spring Dr, Ambler — photo 2"
+          "alt": "Aerial view of the property among trees"
         },
         {
           "n": 22,
           "name": "photo-03",
-          "alt": "7292 Mill Spring Dr, Ambler — photo 3"
+          "alt": "Entry with a staircase and colorful artwork"
         },
         {
           "n": 32,
           "name": "photo-04",
-          "alt": "7292 Mill Spring Dr, Ambler — photo 4"
+          "alt": "Kitchen with a navy accent wall and island seating"
         },
         {
           "n": 43,
           "name": "photo-05",
-          "alt": "7292 Mill Spring Dr, Ambler — photo 5"
+          "alt": "Bathroom with a freestanding tub beneath an arched window"
         },
         {
           "n": 53,
           "name": "photo-06",
-          "alt": "7292 Mill Spring Dr, Ambler — photo 6"
+          "alt": "Bedroom with soft bedding and windows"
         },
         {
           "n": 64,
           "name": "photo-07",
-          "alt": "7292 Mill Spring Dr, Ambler — photo 7"
+          "alt": "Backyard pool with lounge chairs and trees"
         },
         {
           "n": 74,
           "name": "photo-08",
-          "alt": "7292 Mill Spring Dr, Ambler — photo 8"
+          "alt": "Rear of the white home with large windows"
         }
       ]
     }

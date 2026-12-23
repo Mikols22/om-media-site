@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6648 Lansdowne Ave in Philadelphia — listing photography for Juliana Martell, May 2024.",
+  "description": "Real estate photography of 6648 Lansdowne Ave, a corner rowhome with bright refreshed rooms in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in May 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 6648 Lansdowne Ave in May 2024.",
+    "The photos show a corner rowhome with a stucco exterior, a kitchen with a butcher-block counter, sunny rooms with wood-look floors and large windows, and bedrooms with ceiling fans."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "6648 Lansdowne Ave, Philadelphia — photo 1"
+          "alt": "Corner rowhome on a city street"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "6648 Lansdowne Ave, Philadelphia — photo 2"
+          "alt": "Kitchen with a butcher-block counter and windows"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "6648 Lansdowne Ave, Philadelphia — photo 3"
+          "alt": "Bright room with gray walls and wood-look floors"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "6648 Lansdowne Ave, Philadelphia — photo 4"
+          "alt": "Sunny room with large windows and wood-look floors"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "6648 Lansdowne Ave, Philadelphia — photo 5"
+          "alt": "Room with a ceiling fan and windows to the street"
         },
         {
           "n": 24,
           "name": "photo-06",
-          "alt": "6648 Lansdowne Ave, Philadelphia — photo 6"
+          "alt": "Kitchen area with wood cabinets and a window"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "6648 Lansdowne Ave, Philadelphia — photo 7"
+          "alt": "Bedroom with a red carpet and ceiling fan"
         },
         {
           "n": 33,
           "name": "photo-08",
-          "alt": "6648 Lansdowne Ave, Philadelphia — photo 8"
+          "alt": "Bedroom with wood closet doors and street-view windows"
         }
       ]
     }

@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "townhouse-holland-cre",
-  title: "A Townhouse — Holland",
+  title: "A Bright, Refreshed Townhouse — Holland",
   description:
-    "A renovated townhouse in Holland by CRE Development.",
+    "Photography of a renovated townhouse in Holland, PA, by CRE Development, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "A full refresh of a two-storey townhouse: new floors, kitchen and baths, and a fenced patio garden.",
+    "OM Media photographed this CRE Development townhouse in March 2024.",
+    "The photos show a front porch, an open living and dining area with wood floors, a white staircase, a cozy bedroom, bright closets and baths and a fenced rear patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Townhouse — Holland — photo 1"),
-    image("main", "02-photo-02.jpg", "A Townhouse — Holland — photo 2"),
-    image("main", "03-photo-03.jpg", "A Townhouse — Holland — photo 3"),
-    image("main", "04-photo-04.jpg", "A Townhouse — Holland — photo 4"),
-    image("main", "05-photo-05.jpg", "A Townhouse — Holland — photo 5"),
-    image("main", "06-photo-06.jpg", "A Townhouse — Holland — photo 6"),
-    image("main", "07-photo-07.jpg", "A Townhouse — Holland — photo 7"),
-    image("main", "08-photo-08.jpg", "A Townhouse — Holland — photo 8"),
+    image("main", "01-photo-01.jpg", "Townhouse with a covered front porch"),
+    image("main", "02-photo-02.jpg", "Living and dining area with wood floors"),
+    image("main", "03-photo-03.jpg", "Living room with a gray sectional and dining table"),
+    image("main", "04-photo-04.jpg", "White staircase beside the living room"),
+    image("main", "05-photo-05.jpg", "Bedroom with a plaid comforter"),
+    image("main", "06-photo-06.jpg", "Room with white closet doors and a bright window"),
+    image("main", "07-photo-07.jpg", "Bathroom with a white vanity"),
+    image("main", "08-photo-08.jpg", "Rear of the townhouse with a fenced patio"),
   ],
 };

@@ -15,9 +15,10 @@
     "Headshots",
     "Portrait photography"
   ],
-  "description": "Executive headshots for Peddler's Village, shot in the Doylestown studio.",
+  "description": "Executive and culinary headshots for Peddler's Village, photographed by OM Media in the Doylestown, PA studio.",
   "intro": [
-    "Classic dark-background portraits for the Peddler's Village leadership — the kind of picture that runs in a press release or an annual report."
+    "OM Media photographed headshots for Peddler's Village in February 2024.",
+    "The portraits are warm and polished, with executives in suits and a chef in whites against dark studio backdrops."
   ],
   "shoots": [
     {
@@ -32,22 +33,22 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Headshots — Peddler's Village — photo 1"
+          "alt": "Smiling man in a suit against a dark backdrop"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "Headshots — Peddler's Village — photo 2"
+          "alt": "Smiling man in a navy suit against a dark backdrop"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "Headshots — Peddler's Village — photo 3"
+          "alt": "Smiling man in a black sweater against a dark backdrop"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "Headshots — Peddler's Village — photo 4"
+          "alt": "Smiling chef in white chef's whites"
         }
       ]
     }

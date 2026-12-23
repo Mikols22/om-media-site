@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "31-co-rd-518-princeton",
   title: "31 Co Rd 518, Princeton",
   description:
-    "31 Co Rd 518 in Princeton — listing photography for Amanda Botwood, February 2024.",
+    "Real estate photography of 31 Co Rd 518, a colonial with an updated white kitchen on a wooded lot in Princeton, NJ, listed by Amanda Botwood and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Amanda Botwood's listing in February 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 31 Co Rd 518 in February 2024.",
+    "The photos show a gray colonial with a covered porch, a white kitchen with an island and stainless appliances, a formal dining room, light-filled bedrooms, a lower level with wood beams and a drive through the trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "31 Co Rd 518, Princeton — photo 1"),
-    image("main", "02-photo-02.jpg", "31 Co Rd 518, Princeton — photo 2"),
-    image("main", "03-photo-03.jpg", "31 Co Rd 518, Princeton — photo 3"),
-    image("main", "04-photo-04.jpg", "31 Co Rd 518, Princeton — photo 4"),
-    image("main", "05-photo-05.jpg", "31 Co Rd 518, Princeton — photo 5"),
-    image("main", "06-photo-06.jpg", "31 Co Rd 518, Princeton — photo 6"),
-    image("main", "07-photo-07.jpg", "31 Co Rd 518, Princeton — photo 7"),
-    image("main", "08-photo-08.jpg", "31 Co Rd 518, Princeton — photo 8"),
+    image("main", "01-photo-01.jpg", "Gray colonial with a covered front porch"),
+    image("main", "02-photo-02.jpg", "White kitchen with a breakfast table and chandelier"),
+    image("main", "03-photo-03.jpg", "White kitchen with stainless appliances"),
+    image("main", "04-photo-04.jpg", "Dining room with a wood hutch and chandelier"),
+    image("main", "05-photo-05.jpg", "Bedroom with teal bedding and blue walls"),
+    image("main", "06-photo-06.jpg", "Bedroom with a four-poster bed"),
+    image("main", "07-photo-07.jpg", "Lower level with exposed wood beams"),
+    image("main", "08-photo-08.jpg", "Driveway winding through the woods"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "31-cottonwood-dr-southampton",
   title: "31 Cottonwood Dr, Southampton",
   description:
-    "31 Cottonwood Dr in Southampton — listing photography for Clinton Polchan, April 2024.",
+    "Real estate photography of 31 Cottonwood Dr, a two-story home with a bright kitchen and a rear deck in Southampton, PA, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 31 Cottonwood Dr in April 2024.",
+    "The photos show a two-story home with a spring lawn, a white kitchen with stainless appliances, warm-toned rooms with wood floors, a white staircase and a multi-level rear deck.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "31 Cottonwood Dr, Southampton — photo 1"),
-    image("main", "02-photo-02.jpg", "31 Cottonwood Dr, Southampton — photo 2"),
-    image("main", "03-photo-03.jpg", "31 Cottonwood Dr, Southampton — photo 3"),
-    image("main", "04-photo-04.jpg", "31 Cottonwood Dr, Southampton — photo 4"),
-    image("main", "05-photo-05.jpg", "31 Cottonwood Dr, Southampton — photo 5"),
-    image("main", "06-photo-06.jpg", "31 Cottonwood Dr, Southampton — photo 6"),
-    image("main", "07-photo-07.jpg", "31 Cottonwood Dr, Southampton — photo 7"),
-    image("main", "08-photo-08.jpg", "31 Cottonwood Dr, Southampton — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-story home with a driveway and flowering tree"),
+    image("main", "02-photo-02.jpg", "Open room with a chandelier and wood floors"),
+    image("main", "03-photo-03.jpg", "White kitchen with stainless appliances"),
+    image("main", "04-photo-04.jpg", "Room with peach walls and a window"),
+    image("main", "05-photo-05.jpg", "Room with peach walls, wood floors and a ceiling fan"),
+    image("main", "06-photo-06.jpg", "White staircase in a bright room"),
+    image("main", "07-photo-07.jpg", "Rear of the home with a multi-level deck"),
+    image("main", "08-photo-08.jpg", "Living room with a white sofa and ceiling fan"),
   ],
 };

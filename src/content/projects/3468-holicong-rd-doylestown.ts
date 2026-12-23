@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3468-holicong-rd-doylestown",
   title: "3468 Holicong Rd, Doylestown",
   description:
-    "3468 Holicong Rd in Doylestown — listing photography for Revi Haviv, May 2024.",
+    "Real estate photography of 3468 Holicong Rd, a home with a pergola patio, stone courtyard and in-ground pool on rolling green acreage in Doylestown, PA, listed by Revi Haviv and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Revi Haviv's listing in May 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3468 Holicong Rd in May 2024.",
+    "The photos show a tall home with a large rear deck, a vine-covered pergola, an arched stone entry passage, a curving pool and a fire-pit patio set within rolling countryside.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3468 Holicong Rd, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "3468 Holicong Rd, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "3468 Holicong Rd, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "3468 Holicong Rd, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "3468 Holicong Rd, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "3468 Holicong Rd, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "3468 Holicong Rd, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "3468 Holicong Rd, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Home with a long driveway framed by hedges and trees"),
+    image("main", "02-photo-02.jpg", "Aerial view of rolling green fields and woodland"),
+    image("main", "03-photo-03.jpg", "Rear of the home with a multi-level deck above a lawn"),
+    image("main", "04-photo-04.jpg", "Pergola patio with cushioned chairs among greenery"),
+    image("main", "05-photo-05.jpg", "Arched stone passage with a flagstone floor opening onto the lawn"),
+    image("main", "06-photo-06.jpg", "In-ground pool with lounge chairs and a patio umbrella"),
+    image("main", "07-photo-07.jpg", "Home and deck seen across a manicured lawn"),
+    image("main", "08-photo-08.jpg", "Stone patio with Adirondack chairs around a fire pit"),
   ],
 };

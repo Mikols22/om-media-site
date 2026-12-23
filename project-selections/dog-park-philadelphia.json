@@ -10,9 +10,10 @@
     "Lifestyle photography",
     "Portrait photography"
   ],
-  "description": "A neighbourhood dog park in Philadelphia in autumn, photographed with its regulars.",
+  "description": "Lifestyle photography of a neighborhood dog park in Philadelphia, PA, in autumn, photographed by OM Media.",
   "intro": [
-    "Lifestyle coverage of a dog park — the dogs, their owners and the park itself under autumn trees."
+    "OM Media photographed this Philadelphia dog park in November 2023.",
+    "The photos capture dogs playing on green turf among fall trees, the park's paths and benches, and owners spending time with their pets."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Dog Park — Philadelphia — photo 1"
+          "alt": "Dogs playing on turf beneath autumn trees"
         },
         {
           "n": 16,
           "name": "photo-02",
-          "alt": "A Dog Park — Philadelphia — photo 2"
+          "alt": "Owner with a small white dog on the turf"
         },
         {
           "n": 31,
           "name": "photo-03",
-          "alt": "A Dog Park — Philadelphia — photo 3"
+          "alt": "Dogs running across the park"
         },
         {
           "n": 46,
           "name": "photo-04",
-          "alt": "A Dog Park — Philadelphia — photo 4"
+          "alt": "Path beside the park fence"
         },
         {
           "n": 60,
           "name": "photo-05",
-          "alt": "A Dog Park — Philadelphia — photo 5"
+          "alt": "Fluffy white dog in a green sweater"
         },
         {
           "n": 75,
           "name": "photo-06",
-          "alt": "A Dog Park — Philadelphia — photo 6"
+          "alt": "Owner and dog on a bench"
         },
         {
           "n": 90,
           "name": "photo-07",
-          "alt": "A Dog Park — Philadelphia — photo 7"
+          "alt": "Smiling owner holding a dog"
         },
         {
           "n": 105,
           "name": "photo-08",
-          "alt": "A Dog Park — Philadelphia — photo 8"
+          "alt": "Small dog standing on the turf"
         }
       ]
     }

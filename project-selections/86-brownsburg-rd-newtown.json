@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "86 Brownsburg Rd in Newtown — listing photography for Ali Jankowski, November 2023.",
+  "description": "Real estate photography of 86 Brownsburg Rd and its surroundings of golf greens, ponds and rolling countryside in Newtown, PA, listed by Ali Jankowski and photographed by OM Media.",
   "intro": [
-    "Photographed for Ali Jankowski's listing in November 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 86 Brownsburg Rd in November 2023.",
+    "The aerial photos show the area's golf greens, a tree-lined pond and rolling autumn countryside, along with a bedroom inside the home."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "86 Brownsburg Rd, Newtown — photo 1"
+          "alt": "Aerial view of golf greens and countryside"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "86 Brownsburg Rd, Newtown — photo 2"
+          "alt": "Aerial view of a golf course among trees"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "86 Brownsburg Rd, Newtown — photo 3"
+          "alt": "Aerial view of fairways and a winding river"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "86 Brownsburg Rd, Newtown — photo 4"
+          "alt": "Aerial view of autumn trees and open lawns"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "86 Brownsburg Rd, Newtown — photo 5"
+          "alt": "Pond lined with autumn trees"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "86 Brownsburg Rd, Newtown — photo 6"
+          "alt": "Aerial view of rolling hills in autumn"
         },
         {
           "n": 41,
           "name": "photo-07",
-          "alt": "86 Brownsburg Rd, Newtown — photo 7"
+          "alt": "Park path through green lawns"
         },
         {
           "n": 48,
           "name": "photo-08",
-          "alt": "86 Brownsburg Rd, Newtown — photo 8"
+          "alt": "Bedroom with a teal carpet and ceiling fan"
         }
       ]
     }

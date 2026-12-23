@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2101-market-st-3902-philadelphia",
   title: "2101 Market St #3902, Philadelphia",
   description:
-    "2101 Market St #3902 in Philadelphia — listing photography for Jason Kravitz, December 2023.",
+    "Real estate photography of 2101 Market St #3902, a high-rise condominium with floor-to-ceiling windows and skyline views in Philadelphia, PA, listed by Jason Kravitz and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jason Kravitz's listing in December 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2101 Market St #3902 in December 2023.",
+    "The photos show a glass tower, an open unit with warm wood floors and walls of windows, a modern kitchen, bright bedrooms with city views, a sleek bath and a sweeping view over the Philadelphia skyline.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2101 Market St #3902, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "2101 Market St #3902, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "2101 Market St #3902, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "2101 Market St #3902, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "2101 Market St #3902, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "2101 Market St #3902, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "2101 Market St #3902, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "2101 Market St #3902, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Glass high-rise tower on Market Street"),
+    image("main", "02-photo-02.jpg", "Open living area with wood floors and floor-to-ceiling windows"),
+    image("main", "03-photo-03.jpg", "Living space with wood floors and city views"),
+    image("main", "04-photo-04.jpg", "Modern kitchen with an island beside the windows"),
+    image("main", "05-photo-05.jpg", "Bedroom with floor-to-ceiling windows"),
+    image("main", "06-photo-06.jpg", "Bedroom with a city view"),
+    image("main", "07-photo-07.jpg", "Bathroom with a glass shower"),
+    image("main", "08-photo-08.jpg", "View over the Philadelphia skyline"),
   ],
 };

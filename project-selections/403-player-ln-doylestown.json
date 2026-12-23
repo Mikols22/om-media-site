@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "403 Player Ln in Doylestown — listing photography for Stacy Hilman, February 2024.",
+  "description": "Real estate photography of 403 Player Ln, a colonial with a pergola patio and in-ground pool in Doylestown, PA, listed by Stacy Hilman and photographed by OM Media.",
   "intro": [
-    "Photographed for Stacy Hilman's listing in February 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 403 Player Ln in February 2024.",
+    "The photos show a colonial on a wide lawn, a dining room with a wood hutch, a bath with a round mirror, a bedroom with a ceiling fan, a bath with a soaking tub, a kitchen with wood cabinets and a backyard with a pergola patio and pool."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "403 Player Ln, Doylestown — photo 1"
+          "alt": "Colonial home on a wide lawn"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "403 Player Ln, Doylestown — photo 2"
+          "alt": "Dining room with a wood table and hutch"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "403 Player Ln, Doylestown — photo 3"
+          "alt": "Bathroom with a round mirror and white vanity"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "403 Player Ln, Doylestown — photo 4"
+          "alt": "Bedroom with a ceiling fan and red bedding"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "403 Player Ln, Doylestown — photo 5"
+          "alt": "Bathroom with a soaking tub and shuttered windows"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "403 Player Ln, Doylestown — photo 6"
+          "alt": "Kitchen with wood cabinets beneath a window"
         },
         {
           "n": 39,
           "name": "photo-07",
-          "alt": "403 Player Ln, Doylestown — photo 7"
+          "alt": "Patio with a pergola and dining set"
         },
         {
           "n": 45,
           "name": "photo-08",
-          "alt": "403 Player Ln, Doylestown — photo 8"
+          "alt": "In-ground pool surrounded by evergreens"
         }
       ]
     }

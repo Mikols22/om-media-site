@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3735 Palisades Dr in Philadelphia — listing photography for Cary Simons, May 2024.",
+  "description": "Real estate photography of 3735 Palisades Dr, a home with an open living area and a private backyard in Philadelphia, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in May 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3735 Palisades Dr in May 2024.",
+    "The photos show a home on a leafy street, a living room with a blue sofa and hardwood floors, a dining area, a kitchen with wood cabinets, a bright bedroom and a reading nook with built-in shelves."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3735 Palisades Dr, Philadelphia — photo 1"
+          "alt": "Home on a leafy residential street"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "3735 Palisades Dr, Philadelphia — photo 2"
+          "alt": "Living room with a blue sofa and hardwood floors"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "3735 Palisades Dr, Philadelphia — photo 3"
+          "alt": "Dining area with a wood table beside the stairs"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "3735 Palisades Dr, Philadelphia — photo 4"
+          "alt": "Kitchen with wood cabinets and white appliances"
         },
         {
           "n": 13,
           "name": "photo-05",
-          "alt": "3735 Palisades Dr, Philadelphia — photo 5"
+          "alt": "Bedroom with a white bedframe and ceiling fan"
         },
         {
           "n": 16,
           "name": "photo-06",
-          "alt": "3735 Palisades Dr, Philadelphia — photo 6"
+          "alt": "Reading nook with built-in bookshelves and a white chair"
         },
         {
           "n": 19,
           "name": "photo-07",
-          "alt": "3735 Palisades Dr, Philadelphia — photo 7"
+          "alt": "Rear of the home with a patio"
         },
         {
           "n": 22,
           "name": "photo-08",
-          "alt": "3735 Palisades Dr, Philadelphia — photo 8"
+          "alt": "Home and backyard lawn beside neighboring houses"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-doylestown-november-2023",
-  "title": "A Home in Doylestown — November 2023",
+  "title": "A Brick Colonial in Autumn — Doylestown",
   "type": "Commercial",
   "locality": "Doylestown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Doylestown, photographed in November 2023.",
+  "description": "Real estate photography of a brick colonial with autumn gardens in Doylestown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Doylestown home in November 2023.",
+    "The photos show a brick colonial with fall mums, a formal dining room with a chandelier, a staircase with a wood rail, a bath with a vanity, a cozy bedroom, organized storage and the neighborhood's flag-lined entrance."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Doylestown — photo 1"
+          "alt": "Brick colonial with fall mums along the walk"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A home in Doylestown — photo 2"
+          "alt": "Bathroom with a tub and red towel"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "A home in Doylestown — photo 3"
+          "alt": "Dining room with a chandelier and wood table"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "A home in Doylestown — photo 4"
+          "alt": "Entry with a staircase and chandelier"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "A home in Doylestown — photo 5"
+          "alt": "Bathroom with a makeup vanity"
         },
         {
           "n": 34,
           "name": "photo-06",
-          "alt": "A home in Doylestown — photo 6"
+          "alt": "Bedroom with a blue chair and window"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "A home in Doylestown — photo 7"
+          "alt": "Storage room with shelving"
         },
         {
           "n": 47,
           "name": "photo-08",
-          "alt": "A home in Doylestown — photo 8"
+          "alt": "Neighborhood entrance with an American flag and flowers"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "meadow-rd-west-windsor-township",
   title: "Meadow Rd, West Windsor Township",
   description:
-    "Meadow Rd in West Windsor Township — listing photography for Janet Stefandl-Compass, March 2024.",
+    "Aerial real estate photography of wooded land on Meadow Rd in West Windsor Township, NJ, listed by Janet Stefandl of Compass and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Janet Stefandl-Compass's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed the Meadow Rd property in March 2024.",
+    "The drone photos show the wooded acreage, its clearings and access path, and how the land sits among nearby roads, fields and neighborhoods.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Meadow Rd, West Windsor Township — photo 1"),
-    image("main", "02-photo-02.jpg", "Meadow Rd, West Windsor Township — photo 2"),
-    image("main", "03-photo-03.jpg", "Meadow Rd, West Windsor Township — photo 3"),
-    image("main", "04-photo-04.jpg", "Meadow Rd, West Windsor Township — photo 4"),
-    image("main", "05-photo-05.jpg", "Meadow Rd, West Windsor Township — photo 5"),
-    image("main", "06-photo-06.jpg", "Meadow Rd, West Windsor Township — photo 6"),
-    image("main", "07-photo-07.jpg", "Meadow Rd, West Windsor Township — photo 7"),
-    image("main", "08-photo-08.jpg", "Meadow Rd, West Windsor Township — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of wooded land with a cleared path"),
+    image("main", "02-photo-02.jpg", "Aerial view of the property beside a road"),
+    image("main", "03-photo-03.jpg", "Aerial view of woodland near nearby buildings"),
+    image("main", "04-photo-04.jpg", "Aerial view looking across the wooded parcel"),
+    image("main", "05-photo-05.jpg", "Overhead view of trees and clearings"),
+    image("main", "06-photo-06.jpg", "Aerial view of the parcel's edge and tree line"),
+    image("main", "07-photo-07.jpg", "Wide aerial view of the land and surrounding area"),
+    image("main", "08-photo-08.jpg", "Cleared path through the woods"),
   ],
 };

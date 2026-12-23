@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "52-umbrell-dr-norristown",
   title: "52 Umbrell Dr, Norristown",
   description:
-    "52 Umbrell Dr in Norristown — listing photography for Cary Simons, April 2024.",
+    "Real estate photography of 52 Umbrell Dr, a two-story home in a new community near local shops and landmarks in Norristown, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 52 Umbrell Dr in April 2024.",
+    "The photos show a two-story home with a garage, a bright bathroom, a cozy living room, a white staircase with wood floors and nearby streetscapes and historic buildings.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "52 Umbrell Dr, Norristown — photo 1"),
-    image("main", "02-photo-02.jpg", "52 Umbrell Dr, Norristown — photo 2"),
-    image("main", "03-photo-03.jpg", "52 Umbrell Dr, Norristown — photo 3"),
-    image("main", "04-photo-04.jpg", "52 Umbrell Dr, Norristown — photo 4"),
-    image("main", "05-photo-05.jpg", "52 Umbrell Dr, Norristown — photo 5"),
-    image("main", "06-photo-06.jpg", "52 Umbrell Dr, Norristown — photo 6"),
-    image("main", "07-photo-07.jpg", "52 Umbrell Dr, Norristown — photo 7"),
-    image("main", "08-photo-08.jpg", "52 Umbrell Dr, Norristown — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-story home with a two-car garage"),
+    image("main", "02-photo-02.jpg", "Row of homes behind a green lawn"),
+    image("main", "03-photo-03.jpg", "Bathroom with a white vanity and round mirror"),
+    image("main", "04-photo-04.jpg", "Living room with a gray sofa and leather chair"),
+    image("main", "05-photo-05.jpg", "Historic white home on a nearby street"),
+    image("main", "06-photo-06.jpg", "Storefront with blue shutters on a nearby street"),
+    image("main", "07-photo-07.jpg", "Ornate historic building on a nearby street"),
+    image("main", "08-photo-08.jpg", "White staircase with wood floors"),
   ],
 };

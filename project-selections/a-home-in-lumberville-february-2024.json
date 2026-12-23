@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-lumberville-february-2024",
-  "title": "A Home in Lumberville — February 2024",
+  "title": "A Stone Hillside Retreat in the Snow — Lumberville",
   "type": "Commercial",
   "locality": "Lumberville, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Lumberville, photographed in February 2024.",
+  "description": "Winter real estate photography of a stone hillside home overlooking wooded valleys in Lumberville, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Lumberville: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Lumberville home in February 2024.",
+    "The photos show a stone-and-glass home with decks set into a snowy hillside, a creek running through the woods and aerial views across rolling wooded hills."
   ],
   "shoots": [
     {
@@ -27,32 +28,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Lumberville — photo 1"
+          "alt": "Stone home with wide decks on a snowy hillside"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A home in Lumberville — photo 2"
+          "alt": "Stone home with a gabled entry and snowy steps"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "A home in Lumberville — photo 3"
+          "alt": "Snow-covered woods around the property"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "A home in Lumberville — photo 4"
+          "alt": "Creek winding through snowy woods"
         },
         {
           "n": 5,
           "name": "photo-05",
-          "alt": "A home in Lumberville — photo 5"
+          "alt": "Sun shining through snowy trees"
         },
         {
           "n": 6,
           "name": "photo-06",
-          "alt": "A home in Lumberville — photo 6"
+          "alt": "Aerial view of snow-dusted wooded hills"
         }
       ]
     }

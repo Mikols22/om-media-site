@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "a-white-kitchen-jamison",
   title: "A Bright Kitchen with Brass Accents — Jamison",
   description:
-    "A white kitchen with brass pendants in Jamison.",
+    "Interior photography of a bright white kitchen with brass pendants and an airy great room in Jamison, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,19 +36,20 @@ export const project: Project = {
 
 
   intro: [
-    "A bright kitchen with arched openings and brass lights, photographed in soft daylight.",
+    "OM Media photographed this Jamison home in May 2024.",
+    "The photos show a white kitchen with yellow-and-brass pendants and a large island, a great room with a stone fireplace beneath an arched window, and calm, light-filled sitting and bedroom spaces.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Bright Kitchen with Brass Accents — Jamison — photo 1"),
-    image("main", "02-photo-02.jpg", "A Bright Kitchen with Brass Accents — Jamison — photo 2"),
-    image("main", "03-photo-03.jpg", "A Bright Kitchen with Brass Accents — Jamison — photo 3"),
-    image("main", "04-photo-04.jpg", "A Bright Kitchen with Brass Accents — Jamison — photo 4"),
-    image("main", "05-photo-05.jpg", "A Bright Kitchen with Brass Accents — Jamison — photo 5"),
-    image("main", "06-photo-06.jpg", "A Bright Kitchen with Brass Accents — Jamison — photo 6"),
-    image("main", "07-photo-07.jpg", "A Bright Kitchen with Brass Accents — Jamison — photo 7"),
-    image("main", "08-photo-08.jpg", "A Bright Kitchen with Brass Accents — Jamison — photo 8"),
-    image("main", "09-photo-09.jpg", "A Bright Kitchen with Brass Accents — Jamison — photo 9"),
-    image("main", "10-photo-10.jpg", "A Bright Kitchen with Brass Accents — Jamison — photo 10"),
+    image("main", "01-photo-01.jpg", "White kitchen with yellow brass pendants over a large island"),
+    image("main", "02-photo-02.jpg", "Family room with a television, windows and lounge chairs"),
+    image("main", "03-photo-03.jpg", "White cabinetry with glass-front uppers"),
+    image("main", "04-photo-04.jpg", "Woven chairs beside a window"),
+    image("main", "05-photo-05.jpg", "Great room with a fireplace beneath a tall arched window"),
+    image("main", "06-photo-06.jpg", "Woven chair and wood side table beside a window"),
+    image("main", "07-photo-07.jpg", "Counter stools at a white kitchen island"),
+    image("main", "08-photo-08.jpg", "Sitting area with a chandelier and built-in shelves"),
+    image("main", "09-photo-09.jpg", "Bedroom with a tufted bench and soft neutral bedding"),
+    image("main", "10-photo-10.jpg", "Sitting room with a sculptural chandelier and a desk by the window"),
   ],
 };

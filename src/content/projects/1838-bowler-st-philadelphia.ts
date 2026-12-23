@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1838-bowler-st-philadelphia",
   title: "1838 Bowler St, Philadelphia",
   description:
-    "1838 Bowler St in Philadelphia — listing photography for Mary Mazza, March 2024.",
+    "Real estate photography of 1838 Bowler St, a stone-front twin with a garage in Philadelphia, PA, listed by Mary Mazza and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Mary Mazza's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1838 Bowler St in March 2024.",
+    "The photos show a stone-front home, a living room with a mirrored wall, a dining area, a kitchen with cream cabinets, a bedroom with a sleigh bed and a rear garage.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1838 Bowler St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1838 Bowler St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1838 Bowler St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1838 Bowler St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1838 Bowler St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1838 Bowler St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1838 Bowler St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1838 Bowler St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone-front twin on a sunny street"),
+    image("main", "02-photo-02.jpg", "Living room with a mirrored wall and wood floors"),
+    image("main", "03-photo-03.jpg", "Dining area with a wood table"),
+    image("main", "04-photo-04.jpg", "Room with a wood armoire and ceiling fan"),
+    image("main", "05-photo-05.jpg", "Kitchen with cream cabinets and a dining table"),
+    image("main", "06-photo-06.jpg", "Bedroom with a wood sleigh bed"),
+    image("main", "07-photo-07.jpg", "Bathroom with a white vanity"),
+    image("main", "08-photo-08.jpg", "Rear of the home with a garage"),
   ],
 };

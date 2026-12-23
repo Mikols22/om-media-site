@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "headshots-lutter-inc",
   title: "Team Headshots — Lutter, Inc.",
   description:
-    "Headshots for the Lutter team against a warm timber-slat backdrop in the studio.",
+    "Professional team headshots for Lutter, Inc., photographed by OM Media in Doylestown, PA, on timber-slat, gray and white backdrops.",
   type: "Commercial",
 
   shoots: [
@@ -42,15 +42,16 @@ export const project: Project = {
   ],
 
   intro: [
-    "A darker, warmer backdrop — vertical timber slats — gives these portraits a different feel from the usual white or grey, and suits a company that wanted to look approachable.",
+    "OM Media photographed headshots for the Lutter, Inc. team in May 2024.",
+    "The portraits are bright and approachable, shot against a warm timber-slat wall, soft gray backdrops and a clean white background.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Team Headshots — Lutter, Inc. — photo 1"),
-    image("main", "02-photo-02.jpg", "Team Headshots — Lutter, Inc. — photo 2"),
-    image("main", "03-photo-03.jpg", "Team Headshots — Lutter, Inc. — photo 3"),
-    image("main", "04-photo-04.jpg", "Team Headshots — Lutter, Inc. — photo 4"),
-    image("main", "05-photo-05.jpg", "Team Headshots — Lutter, Inc. — photo 5"),
-    image("main", "06-photo-06.jpg", "Team Headshots — Lutter, Inc. — photo 6"),
+    image("main", "01-photo-01.jpg", "Smiling man in a navy suit against a timber-slat backdrop"),
+    image("main", "02-photo-02.jpg", "Smiling man in a suit and light blue shirt against a dark backdrop"),
+    image("main", "03-photo-03.jpg", "Smiling woman in a white top against a soft gray backdrop"),
+    image("main", "04-photo-04.jpg", "Smiling man in a navy suit against a gray backdrop"),
+    image("main", "05-photo-05.jpg", "Smiling man with a beard in a gray blazer against a gray backdrop"),
+    image("main", "06-photo-06.jpg", "Woman in a dark blazer against a white background"),
   ],
 };

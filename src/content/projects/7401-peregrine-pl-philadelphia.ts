@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "7401-peregrine-pl-philadelphia",
   title: "7401 Peregrine Pl, Philadelphia",
   description:
-    "7401 Peregrine Pl in Philadelphia — listing photography for Juliana Martell, January 2024.",
+    "Real estate photography of 7401 Peregrine Pl, a brick home with a garage and nearby open green space in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in January 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 7401 Peregrine Pl in January 2024.",
+    "The photos show a brick home on a corner, a side yard, a spacious living area, a dining room with a wood table, a bath, a green-walled laundry and family room, and a wide open field nearby.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "7401 Peregrine Pl, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "7401 Peregrine Pl, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "7401 Peregrine Pl, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "7401 Peregrine Pl, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "7401 Peregrine Pl, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "7401 Peregrine Pl, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "7401 Peregrine Pl, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "7401 Peregrine Pl, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick home with a garage on a corner"),
+    image("main", "02-photo-02.jpg", "Side yard beside the brick home"),
+    image("main", "03-photo-03.jpg", "Living area with a television and play space"),
+    image("main", "04-photo-04.jpg", "Dining room with a wood table and hutch"),
+    image("main", "05-photo-05.jpg", "Bathroom with an ocean mural"),
+    image("main", "06-photo-06.jpg", "Laundry area with green walls"),
+    image("main", "07-photo-07.jpg", "Family room with green walls"),
+    image("main", "08-photo-08.jpg", "Open grassy field near the home"),
   ],
 };

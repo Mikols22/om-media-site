@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-february-2024",
-  "title": "A Home in Philadelphia — February 2024",
+  "title": "A Colorful Brick Rowhome — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in February 2024.",
+  "description": "Real estate photography of a colorful brick rowhome with a roof deck in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia home in February 2024.",
+    "The photos show a classic brick rowhome, a roof deck with city views, an elegant bedroom, a bold red powder room, a teal dining room, a paneled wood door and a finished lower level with a built-in bar."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Brick rowhomes along a city street"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Roof deck with views over the neighborhood"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Bedroom with antique furniture and green walls"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Powder room with red walls and a gilded mirror"
         },
         {
           "n": 33,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Balcony overlooking brick homes and trees"
         },
         {
           "n": 41,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Dining room with teal walls and a chandelier"
         },
         {
           "n": 49,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Tall paneled wood door"
         },
         {
           "n": 57,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Lower level with a wood bar and seating"
         }
       ]
     }

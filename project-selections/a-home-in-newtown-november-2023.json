@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-newtown-november-2023",
-  "title": "A Home in Newtown — November 2023",
+  "title": "A Modern White Farmhouse — Newtown",
   "type": "Commercial",
   "locality": "Newtown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Newtown, photographed in November 2023.",
+  "description": "Real estate photography of a modern white farmhouse with black windows and a floating staircase in Newtown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Newtown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Newtown home in November 2023.",
+    "The photos show a white home with dormers and stone walls, crisp white rooms with black-framed windows, a kitchen with dark cabinetry, a floating staircase and doors opening to green lawns."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Newtown — photo 1"
+          "alt": "White home with dormers above stone walls"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A home in Newtown — photo 2"
+          "alt": "Entry with paneled doors and a black-framed window"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "A home in Newtown — photo 3"
+          "alt": "Kitchen with dark cabinetry and a large island"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "A home in Newtown — photo 4"
+          "alt": "Floating staircase beside black-framed windows"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "A home in Newtown — photo 5"
+          "alt": "Room with black-framed doors to the lawn"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "A home in Newtown — photo 6"
+          "alt": "Bright upstairs room with a window"
         },
         {
           "n": 39,
           "name": "photo-07",
-          "alt": "A home in Newtown — photo 7"
+          "alt": "Hallway with a window"
         },
         {
           "n": 45,
           "name": "photo-08",
-          "alt": "A home in Newtown — photo 8"
+          "alt": "Home with dormers under a blue sky"
         }
       ]
     }

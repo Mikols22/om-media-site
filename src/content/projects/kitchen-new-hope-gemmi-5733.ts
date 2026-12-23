@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "kitchen-new-hope-gemmi-5733",
   title: "A Blue-and-White Kitchen — New Hope",
   description:
-    "A renovated kitchen in New Hope by Gemmi Construction — blue cabinetry, a white island and a range wall, photographed before the holidays and after.",
+    "Interior photography of a renovated New Hope, PA kitchen by Gemmi Construction, with blue cabinetry, a white island and a professional range wall, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -49,25 +49,26 @@ export const project: Project = {
   ],
 
   intro: [
-    "Shot twice: once styled for the holidays, then again in spring for the finished portfolio. Blue-painted cabinets, open shelves and a long island.",
+    "OM Media photographed this Gemmi Construction kitchen in December 2023 and March 2024.",
+    "The photos show blue built-in cabinetry, a white island with stools, a stainless range and double ovens, a bar with glass-front storage and the space before the renovation dressed for the holidays.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Blue-and-White Kitchen — New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "A Blue-and-White Kitchen — New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "A Blue-and-White Kitchen — New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "A Blue-and-White Kitchen — New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "A Blue-and-White Kitchen — New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "A Blue-and-White Kitchen — New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "A Blue-and-White Kitchen — New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "A Blue-and-White Kitchen — New Hope — photo 8"),
-    image("s1206843", "01-photo-01.jpg", "A Blue-and-White Kitchen — New Hope — photo 1"),
-    image("s1206843", "02-photo-02.jpg", "A Blue-and-White Kitchen — New Hope — photo 2"),
-    image("s1206843", "03-photo-03.jpg", "A Blue-and-White Kitchen — New Hope — photo 3"),
-    image("s1206843", "04-photo-04.jpg", "A Blue-and-White Kitchen — New Hope — photo 4"),
-    image("s1206843", "05-photo-05.jpg", "A Blue-and-White Kitchen — New Hope — photo 5"),
-    image("s1206843", "06-photo-06.jpg", "A Blue-and-White Kitchen — New Hope — photo 6"),
-    image("s1206843", "07-photo-07.jpg", "A Blue-and-White Kitchen — New Hope — photo 7"),
-    image("s1206843", "08-photo-08.jpg", "A Blue-and-White Kitchen — New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Kitchen with blue built-ins and a white island"),
+    image("main", "02-photo-02.jpg", "Blue cabinetry wall with open shelves"),
+    image("main", "03-photo-03.jpg", "Blue cabinets beside a white island and stools"),
+    image("main", "04-photo-04.jpg", "Stainless range beneath white cabinetry"),
+    image("main", "05-photo-05.jpg", "Island with stools and white cabinetry"),
+    image("main", "06-photo-06.jpg", "Professional range and double wall ovens"),
+    image("main", "07-photo-07.jpg", "Bar with glass-front cabinets and wine storage"),
+    image("main", "08-photo-08.jpg", "Kitchen with cherry cabinets and red holiday flowers"),
+    image("s1206843", "01-photo-01.jpg", "Kitchen with cherry cabinets and a range"),
+    image("s1206843", "02-photo-02.jpg", "Range with a stainless hood and holiday greenery"),
+    image("s1206843", "03-photo-03.jpg", "Breakfast area with red flowers and an antler chandelier"),
+    image("s1206843", "04-photo-04.jpg", "Tiled backsplash with a decorative bird mural"),
+    image("s1206843", "05-photo-05.jpg", "Glass-front cabinet with glassware"),
+    image("s1206843", "06-photo-06.jpg", "Decorative bottles on a counter"),
+    image("s1206843", "07-photo-07.jpg", "Cherry island with red holiday flowers"),
+    image("s1206843", "08-photo-08.jpg", "Decorated Christmas tree in the home"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "169-deep-run-rd-perkasie",
   title: "169 Deep Run Rd, Perkasie",
   description:
-    "169 Deep Run Rd in Perkasie — listing photography for Ali Jankowski, April 2024.",
+    "Real estate photography of 169 Deep Run Rd, a ranch home with colorful rooms on a wide tree-lined lot in Perkasie, PA, listed by Ali Jankowski and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Ali Jankowski's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 169 Deep Run Rd in April 2024.",
+    "The photos show a ranch home on a broad lawn, a family room with a brick fireplace, a sunny yellow kitchen, a mint-green bedroom, a home office and a spacious yard framed by mature trees and a split-rail fence.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "169 Deep Run Rd, Perkasie — photo 1"),
-    image("main", "02-photo-02.jpg", "169 Deep Run Rd, Perkasie — photo 2"),
-    image("main", "03-photo-03.jpg", "169 Deep Run Rd, Perkasie — photo 3"),
-    image("main", "04-photo-04.jpg", "169 Deep Run Rd, Perkasie — photo 4"),
-    image("main", "05-photo-05.jpg", "169 Deep Run Rd, Perkasie — photo 5"),
-    image("main", "06-photo-06.jpg", "169 Deep Run Rd, Perkasie — photo 6"),
-    image("main", "07-photo-07.jpg", "169 Deep Run Rd, Perkasie — photo 7"),
-    image("main", "08-photo-08.jpg", "169 Deep Run Rd, Perkasie — photo 8"),
+    image("main", "01-photo-01.jpg", "Ranch home on a wide lawn with tall trees"),
+    image("main", "02-photo-02.jpg", "Family room with a brick fireplace and teal sofa"),
+    image("main", "03-photo-03.jpg", "Kitchen with yellow walls and white cabinets"),
+    image("main", "04-photo-04.jpg", "Kitchen with yellow walls opening to the living area"),
+    image("main", "05-photo-05.jpg", "Mint-green bedroom with a plaid rug"),
+    image("main", "06-photo-06.jpg", "Home office with a desk and window"),
+    image("main", "07-photo-07.jpg", "Backyard lawn with a split-rail fence and trees"),
+    image("main", "08-photo-08.jpg", "Spacious yard lined with mature trees"),
   ],
 };

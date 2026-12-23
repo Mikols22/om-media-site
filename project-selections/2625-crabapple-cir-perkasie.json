@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2625 Crabapple Cir in Perkasie — listing photography for Ali Jankowski, March 2024.",
+  "description": "Real estate photography of 2625 Crabapple Cir, a two-story home with a reclaimed-wood accent wall and a community playground in Perkasie, PA, listed by Ali Jankowski and photographed by OM Media.",
   "intro": [
-    "Photographed for Ali Jankowski's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2625 Crabapple Cir in March 2024.",
+    "The photos show a two-story home with a garage, a cozy dining room, a living room with a wood-plank accent wall, a sweet nursery, a blue bath, a deck with a grill and a nearby playground."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2625 Crabapple Cir, Perkasie — photo 1"
+          "alt": "Two-story home with a garage and driveway"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "2625 Crabapple Cir, Perkasie — photo 2"
+          "alt": "Dining room with a wood table and wall clock"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "2625 Crabapple Cir, Perkasie — photo 3"
+          "alt": "Living room with a wood-plank accent wall"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "2625 Crabapple Cir, Perkasie — photo 4"
+          "alt": "Dining area with wood chairs and a window"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "2625 Crabapple Cir, Perkasie — photo 5"
+          "alt": "Nursery with a white crib and soft curtains"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "2625 Crabapple Cir, Perkasie — photo 6"
+          "alt": "Bathroom with blue walls and a white vanity"
         },
         {
           "n": 29,
           "name": "photo-07",
-          "alt": "2625 Crabapple Cir, Perkasie — photo 7"
+          "alt": "Deck with a grill and wooded backyard"
         },
         {
           "n": 34,
           "name": "photo-08",
-          "alt": "2625 Crabapple Cir, Perkasie — photo 8"
+          "alt": "Community playground near the home"
         }
       ]
     }

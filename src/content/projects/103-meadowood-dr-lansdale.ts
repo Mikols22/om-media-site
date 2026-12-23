@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "103-meadowood-dr-lansdale",
   title: "103 Meadowood Dr, Lansdale",
   description:
-    "103 Meadowood Dr in Lansdale — listing photography for Katy Keyes, May 2024.",
+    "Real estate photography of 103 Meadowood Dr, a freshly refreshed home with bright white rooms and a large wooded yard in Lansdale, PA, listed by Katy Keyes and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Katy Keyes's listing in May 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 103 Meadowood Dr in May 2024.",
+    "The photos show a home set back on a deep lawn, bright white rooms with new wood-look floors and recessed lighting, a fireplace and a big green backyard ringed by trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "103 Meadowood Dr, Lansdale — photo 1"),
-    image("main", "02-photo-02.jpg", "103 Meadowood Dr, Lansdale — photo 2"),
-    image("main", "03-photo-03.jpg", "103 Meadowood Dr, Lansdale — photo 3"),
-    image("main", "04-photo-04.jpg", "103 Meadowood Dr, Lansdale — photo 4"),
-    image("main", "05-photo-05.jpg", "103 Meadowood Dr, Lansdale — photo 5"),
-    image("main", "06-photo-06.jpg", "103 Meadowood Dr, Lansdale — photo 6"),
-    image("main", "07-photo-07.jpg", "103 Meadowood Dr, Lansdale — photo 7"),
-    image("main", "08-photo-08.jpg", "103 Meadowood Dr, Lansdale — photo 8"),
+    image("main", "01-photo-01.jpg", "Home set back behind a wide lawn and mature trees"),
+    image("main", "02-photo-02.jpg", "Bright open room with wood-look flooring and recessed lights"),
+    image("main", "03-photo-03.jpg", "White room with windows and a ceiling light"),
+    image("main", "04-photo-04.jpg", "Room with a glass door to the yard"),
+    image("main", "05-photo-05.jpg", "Living room with a white fireplace"),
+    image("main", "06-photo-06.jpg", "Entry area with stairs and windows"),
+    image("main", "07-photo-07.jpg", "Backyard with a large lawn and tall trees"),
+    image("main", "08-photo-08.jpg", "Lawn stretching toward the rear of the home"),
   ],
 };

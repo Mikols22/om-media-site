@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-telford-february-2024",
-  "title": "A Home in Telford — February 2024",
+  "title": "Snowy Aerial Views — Telford",
   "type": "Commercial",
   "locality": "Telford, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Telford, photographed in February 2024.",
+  "description": "Winter aerial photography over Telford, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Telford: the house from outside, the main rooms and the finishes."
+    "OM Media photographed these aerial views over Telford in February 2024.",
+    "The drone photos show snow-covered rooftops, roads and business parks spreading across the area under soft winter light."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Telford — photo 1"
+          "alt": "Snowy aerial view over Telford"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A home in Telford — photo 2"
+          "alt": "Aerial view of snow-covered streets and buildings"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "A home in Telford — photo 3"
+          "alt": "Aerial view of business buildings in the snow"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "A home in Telford — photo 4"
+          "alt": "Wide winter aerial over the town"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "A home in Telford — photo 5"
+          "alt": "Aerial view of roads and rooftops in the snow"
         },
         {
           "n": 24,
           "name": "photo-06",
-          "alt": "A home in Telford — photo 6"
+          "alt": "Aerial view of commercial buildings in winter"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "A home in Telford — photo 7"
+          "alt": "Aerial view of buildings and a snowy lot"
         },
         {
           "n": 33,
           "name": "photo-08",
-          "alt": "A home in Telford — photo 8"
+          "alt": "Wide aerial view of Telford in winter"
         }
       ]
     }

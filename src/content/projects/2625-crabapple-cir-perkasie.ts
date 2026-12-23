@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2625-crabapple-cir-perkasie",
   title: "2625 Crabapple Cir, Perkasie",
   description:
-    "2625 Crabapple Cir in Perkasie — listing photography for Ali Jankowski, March 2024.",
+    "Real estate photography of 2625 Crabapple Cir, a two-story home with a reclaimed-wood accent wall and a community playground in Perkasie, PA, listed by Ali Jankowski and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Ali Jankowski's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2625 Crabapple Cir in March 2024.",
+    "The photos show a two-story home with a garage, a cozy dining room, a living room with a wood-plank accent wall, a sweet nursery, a blue bath, a deck with a grill and a nearby playground.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2625 Crabapple Cir, Perkasie — photo 1"),
-    image("main", "02-photo-02.jpg", "2625 Crabapple Cir, Perkasie — photo 2"),
-    image("main", "03-photo-03.jpg", "2625 Crabapple Cir, Perkasie — photo 3"),
-    image("main", "04-photo-04.jpg", "2625 Crabapple Cir, Perkasie — photo 4"),
-    image("main", "05-photo-05.jpg", "2625 Crabapple Cir, Perkasie — photo 5"),
-    image("main", "06-photo-06.jpg", "2625 Crabapple Cir, Perkasie — photo 6"),
-    image("main", "07-photo-07.jpg", "2625 Crabapple Cir, Perkasie — photo 7"),
-    image("main", "08-photo-08.jpg", "2625 Crabapple Cir, Perkasie — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-story home with a garage and driveway"),
+    image("main", "02-photo-02.jpg", "Dining room with a wood table and wall clock"),
+    image("main", "03-photo-03.jpg", "Living room with a wood-plank accent wall"),
+    image("main", "04-photo-04.jpg", "Dining area with wood chairs and a window"),
+    image("main", "05-photo-05.jpg", "Nursery with a white crib and soft curtains"),
+    image("main", "06-photo-06.jpg", "Bathroom with blue walls and a white vanity"),
+    image("main", "07-photo-07.jpg", "Deck with a grill and wooded backyard"),
+    image("main", "08-photo-08.jpg", "Community playground near the home"),
   ],
 };

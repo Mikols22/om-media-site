@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "341 Pineville Road in Newtown — listing photography for Christine Manion, November 2023.",
+  "description": "Real estate photography of 341 Pineville Road, a home with a vaulted open living space and a large backyard in Newtown, PA, listed by Christine Manion and photographed by OM Media.",
   "intro": [
-    "Photographed for Christine Manion's listing in November 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 341 Pineville Road in November 2023.",
+    "The photos show a vaulted open living area with brass chandeliers, a white kitchen, a bright bedroom, a bath with gold sconces and aerial views of the home, yard and play set."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "341 Pineville Road, Newtown — photo 1"
+          "alt": "Vaulted living area with brass chandeliers"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "341 Pineville Road, Newtown — photo 2"
+          "alt": "White kitchen with black appliances"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "341 Pineville Road, Newtown — photo 3"
+          "alt": "Open living space from the upper landing"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "341 Pineville Road, Newtown — photo 4"
+          "alt": "Bedroom with a white dresser"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "341 Pineville Road, Newtown — photo 5"
+          "alt": "Bathroom with gold sconces"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "341 Pineville Road, Newtown — photo 6"
+          "alt": "Backyard with a play set and evergreens"
         },
         {
           "n": 21,
           "name": "photo-07",
-          "alt": "341 Pineville Road, Newtown — photo 7"
+          "alt": "Aerial view of the home and driveway"
         },
         {
           "n": 24,
           "name": "photo-08",
-          "alt": "341 Pineville Road, Newtown — photo 8"
+          "alt": "Aerial view of the backyard and play set"
         }
       ]
     }

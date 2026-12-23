@@ -10,9 +10,10 @@
     "Lifestyle photography",
     "Portrait photography"
   ],
-  "description": "Lifestyle pictures made in new Doylestown homes — a family in the kitchen and a homeowner at the front door.",
+  "description": "Lifestyle photography made in new homes in Doylestown, PA, photographed by OM Media.",
   "intro": [
-    "A builder's finished houses look better with people in them. These sessions put the owners back in their homes for the marketing pictures."
+    "OM Media photographed these Doylestown lifestyle sessions in January 2022 and November 2023.",
+    "The photos show a homeowner hanging a holiday wreath at a brick colonial's front door, a family gathered around a kitchen island and close details of crisp white millwork and fixtures."
   ],
   "shoots": [
     {
@@ -27,32 +28,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Home Lifestyle — Doylestown — photo 1"
+          "alt": "Homeowner at the front door of a brick home"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "Home Lifestyle — Doylestown — photo 2"
+          "alt": "Homeowner on the front steps beneath a flag"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "Home Lifestyle — Doylestown — photo 3"
+          "alt": "Brick colonial surrounded by trees"
         },
         {
           "n": 5,
           "name": "photo-04",
-          "alt": "Home Lifestyle — Doylestown — photo 4"
+          "alt": "Brick colonial with a landscaped front walk"
         },
         {
           "n": 6,
           "name": "photo-05",
-          "alt": "Home Lifestyle — Doylestown — photo 5"
+          "alt": "Homeowner hanging a wreath on the front door"
         },
         {
           "n": 7,
           "name": "photo-06",
-          "alt": "Home Lifestyle — Doylestown — photo 6"
+          "alt": "Homeowner adjusting a holiday wreath"
         }
       ]
     },
@@ -68,32 +69,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Home Lifestyle — Doylestown — photo 1"
+          "alt": "Family gathered at a white kitchen island"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "Home Lifestyle — Doylestown — photo 2"
+          "alt": "Black faucet against a window view"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "Home Lifestyle — Doylestown — photo 3"
+          "alt": "White cabinet door detail"
         },
         {
           "n": 24,
           "name": "photo-04",
-          "alt": "Home Lifestyle — Doylestown — photo 4"
+          "alt": "Wood counter stool against a white wall"
         },
         {
           "n": 31,
           "name": "photo-05",
-          "alt": "Home Lifestyle — Doylestown — photo 5"
+          "alt": "Close-up of white trim detail"
         },
         {
           "n": 39,
           "name": "photo-06",
-          "alt": "Home Lifestyle — Doylestown — photo 6"
+          "alt": "White kitchen cabinetry"
         }
       ]
     }

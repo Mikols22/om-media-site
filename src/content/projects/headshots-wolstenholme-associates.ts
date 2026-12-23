@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "headshots-wolstenholme-associates",
   title: "Team Headshots — Wolstenholme Associates",
   description:
-    "Headshots and a group portrait for the Wolstenholme Associates architecture team, shot against stone.",
+    "Professional headshots and a team portrait for Wolstenholme Associates, an architecture firm in Doylestown, PA, photographed by OM Media against a natural stone wall.",
   type: "Commercial",
 
   shoots: [
@@ -42,13 +42,14 @@ export const project: Project = {
   ],
 
   intro: [
-    "Individual portraits and a team group shot made outside against a stone wall — a backdrop that suits an architecture practice better than a studio sweep.",
+    "OM Media photographed headshots for the Wolstenholme Associates team in May 2024.",
+    "The set pairs relaxed individual portraits with a group photo of the team, all shot against a textured fieldstone wall.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Team Headshots — Wolstenholme Associates — photo 1"),
-    image("main", "02-photo-02.jpg", "Team Headshots — Wolstenholme Associates — photo 2"),
-    image("main", "03-photo-03.jpg", "Team Headshots — Wolstenholme Associates — photo 3"),
-    image("main", "04-photo-04.jpg", "Team Headshots — Wolstenholme Associates — photo 4"),
+    image("main", "01-photo-01.jpg", "Smiling woman in an olive top against a stone wall"),
+    image("main", "02-photo-02.jpg", "Smiling woman in a black top against a stone wall"),
+    image("main", "03-photo-03.jpg", "Team portrait of the Wolstenholme Associates staff in front of a stone wall"),
+    image("main", "04-photo-04.jpg", "Smaller group portrait of team members against a stone wall"),
   ],
 };

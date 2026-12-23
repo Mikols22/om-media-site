@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2105-keystone-dr-hatfield",
   title: "2105 Keystone Dr, Hatfield",
   description:
-    "2105 Keystone Dr in Hatfield — listing photography for Ali Jankowski, February 2024.",
+    "Real estate photography of 2105 Keystone Dr, a brick colonial with a two-story family room and in-ground pool in Hatfield, PA, listed by Ali Jankowski and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Ali Jankowski's listing in February 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2105 Keystone Dr in February 2024.",
+    "The photos show a brick-front colonial, a living room with blue walls, a kitchen with wood cabinets and stainless appliances, a two-story family room with a fireplace, a bath with a soaking tub and glass shower, and a stone-edged pool.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2105 Keystone Dr, Hatfield — photo 1"),
-    image("main", "02-photo-02.jpg", "2105 Keystone Dr, Hatfield — photo 2"),
-    image("main", "03-photo-03.jpg", "2105 Keystone Dr, Hatfield — photo 3"),
-    image("main", "04-photo-04.jpg", "2105 Keystone Dr, Hatfield — photo 4"),
-    image("main", "05-photo-05.jpg", "2105 Keystone Dr, Hatfield — photo 5"),
-    image("main", "06-photo-06.jpg", "2105 Keystone Dr, Hatfield — photo 6"),
-    image("main", "07-photo-07.jpg", "2105 Keystone Dr, Hatfield — photo 7"),
-    image("main", "08-photo-08.jpg", "2105 Keystone Dr, Hatfield — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick-front colonial with a broad lawn"),
+    image("main", "02-photo-02.jpg", "Living room with blue walls and striped chairs"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets and stainless appliances"),
+    image("main", "04-photo-04.jpg", "Two-story family room with tall windows and a fireplace"),
+    image("main", "05-photo-05.jpg", "Bathroom with a soaking tub and glass shower"),
+    image("main", "06-photo-06.jpg", "Vanity with framed mirrors and shuttered window"),
+    image("main", "07-photo-07.jpg", "Stone patio with views over the neighborhood"),
+    image("main", "08-photo-08.jpg", "In-ground pool with a stone waterfall"),
   ],
 };

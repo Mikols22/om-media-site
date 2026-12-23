@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2640-aquetong-rd-new-hope",
   title: "2640 Aquetong Rd, New Hope",
   description:
-    "2640 Aquetong Rd in New Hope — listing photography for Michael Cosdon, April 2024.",
+    "Real estate photography of 2640 Aquetong Rd, a stone home with art-filled rooms and blooming wooded grounds in New Hope, PA, listed by Michael Cosdon and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Michael Cosdon's listing in April 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2640 Aquetong Rd in April 2024.",
+    "The photos show a stone home with a winding drive, bright art-filled living spaces, a bedroom with a vaulted ceiling and aerial views of gardens and blossoming trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2640 Aquetong Rd, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "2640 Aquetong Rd, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "2640 Aquetong Rd, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "2640 Aquetong Rd, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "2640 Aquetong Rd, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "2640 Aquetong Rd, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "2640 Aquetong Rd, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "2640 Aquetong Rd, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Garden fountain surrounded by greenery"),
+    image("main", "02-photo-02.jpg", "Living room with a fireplace and gallery wall"),
+    image("main", "03-photo-03.jpg", "Bright room with framed art and large windows"),
+    image("main", "04-photo-04.jpg", "Bedroom with a ceiling fan and a garden view"),
+    image("main", "05-photo-05.jpg", "Winding driveway leading to the stone home"),
+    image("main", "06-photo-06.jpg", "Stone home with a curved front walk and trees"),
+    image("main", "07-photo-07.jpg", "Aerial view of gardens and blossoming trees"),
+    image("main", "08-photo-08.jpg", "Aerial view of the home among spring trees"),
   ],
 };

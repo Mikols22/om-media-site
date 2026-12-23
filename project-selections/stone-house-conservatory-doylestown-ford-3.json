@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A stone house with a glass conservatory in Doylestown by Ford 3 Architects.",
+  "description": "Architectural photography of a stone house with a glass conservatory in Doylestown, PA, designed by Ford 3 Architects and photographed by OM Media.",
   "intro": [
-    "An old stone house with a new steel-and-glass conservatory in the garden, and a reworked kitchen inside."
+    "OM Media photographed this Ford 3 Architects project in November 2023.",
+    "The photos show a fieldstone home with a Victorian-style glass conservatory, ornate roof cresting, a stone garage with carriage doors, a flagstone terrace and paneled wood doors."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Stone House and Conservatory — Doylestown — photo 1"
+          "alt": "Stone house with a glass conservatory on the lawn"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "A Stone House and Conservatory — Doylestown — photo 2"
+          "alt": "Glass conservatory beside the stone house"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "A Stone House and Conservatory — Doylestown — photo 3"
+          "alt": "Stone garage with dark carriage doors"
         },
         {
           "n": 26,
           "name": "photo-04",
-          "alt": "A Stone House and Conservatory — Doylestown — photo 4"
+          "alt": "Plants inside the conservatory"
         },
         {
           "n": 35,
           "name": "photo-05",
-          "alt": "A Stone House and Conservatory — Doylestown — photo 5"
+          "alt": "Conservatory roof with ornate cresting against the sky"
         },
         {
           "n": 43,
           "name": "photo-06",
-          "alt": "A Stone House and Conservatory — Doylestown — photo 6"
+          "alt": "Flagstone terrace beside the stone house"
         },
         {
           "n": 52,
           "name": "photo-07",
-          "alt": "A Stone House and Conservatory — Doylestown — photo 7"
+          "alt": "Paneled wood double doors"
         },
         {
           "n": 60,
           "name": "photo-08",
-          "alt": "A Stone House and Conservatory — Doylestown — photo 8"
+          "alt": "Stone house along the driveway"
         }
       ]
     }

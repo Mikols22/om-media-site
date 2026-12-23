@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2018-walnut-st-philadelphia",
   title: "2018 Walnut St, Philadelphia",
   description:
-    "2018 Walnut St in Philadelphia — listing photography for Melanie Stecura, March 2024.",
+    "Real estate photography of 2018 Walnut St, a condominium in a full-service building near Rittenhouse in Philadelphia, PA, listed by Melanie Stecura and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Melanie Stecura's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2018 Walnut St in March 2024.",
+    "The photos show the building's canopied entrance and bright lobby, a unit with tall windows and city views, built-in bookshelves, a kitchen with a green tile backsplash and a gallery-like hallway.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2018 Walnut St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "2018 Walnut St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "2018 Walnut St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "2018 Walnut St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "2018 Walnut St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "2018 Walnut St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "2018 Walnut St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "2018 Walnut St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Canopied entrance of the building on Walnut Street"),
+    image("main", "02-photo-02.jpg", "Bright lobby with a long black runner"),
+    image("main", "03-photo-03.jpg", "Living area with bookshelves and city-view windows"),
+    image("main", "04-photo-04.jpg", "Living room with bookshelves and artwork"),
+    image("main", "05-photo-05.jpg", "Dining area with built-in shelving and a bay of windows"),
+    image("main", "06-photo-06.jpg", "Bathroom with a pedestal sink and wood wainscoting"),
+    image("main", "07-photo-07.jpg", "Kitchen with dark cabinets and a green tile backsplash"),
+    image("main", "08-photo-08.jpg", "Building hallway with framed art"),
   ],
 };

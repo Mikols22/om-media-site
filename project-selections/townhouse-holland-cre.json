@@ -1,6 +1,6 @@
 {
   "slug": "townhouse-holland-cre",
-  "title": "A Townhouse — Holland",
+  "title": "A Bright, Refreshed Townhouse — Holland",
   "type": "Commercial",
   "locality": "Holland, PA",
   "client": {
@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A renovated townhouse in Holland by CRE Development.",
+  "description": "Photography of a renovated townhouse in Holland, PA, by CRE Development, photographed by OM Media.",
   "intro": [
-    "A full refresh of a two-storey townhouse: new floors, kitchen and baths, and a fenced patio garden."
+    "OM Media photographed this CRE Development townhouse in March 2024.",
+    "The photos show a front porch, an open living and dining area with wood floors, a white staircase, a cozy bedroom, bright closets and baths and a fenced rear patio."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Townhouse — Holland — photo 1"
+          "alt": "Townhouse with a covered front porch"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A Townhouse — Holland — photo 2"
+          "alt": "Living and dining area with wood floors"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "A Townhouse — Holland — photo 3"
+          "alt": "Living room with a gray sectional and dining table"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "A Townhouse — Holland — photo 4"
+          "alt": "White staircase beside the living room"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "A Townhouse — Holland — photo 5"
+          "alt": "Bedroom with a plaid comforter"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "A Townhouse — Holland — photo 6"
+          "alt": "Room with white closet doors and a bright window"
         },
         {
           "n": 20,
           "name": "photo-07",
-          "alt": "A Townhouse — Holland — photo 7"
+          "alt": "Bathroom with a white vanity"
         },
         {
           "n": 23,
           "name": "photo-08",
-          "alt": "A Townhouse — Holland — photo 8"
+          "alt": "Rear of the townhouse with a fenced patio"
         }
       ]
     }

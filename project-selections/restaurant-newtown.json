@@ -11,9 +11,10 @@
     "Food photography",
     "Restaurant photography"
   ],
-  "description": "A restaurant on State Street in Newtown, decked out for the holidays — the bar, cocktails and desserts.",
+  "description": "Holiday food and interior photography of a restaurant and bar on State Street in Newtown, PA, photographed by OM Media.",
   "intro": [
-    "A winter shoot timed for the holiday menu: the long bar in its seasonal dress, festive cocktails and a run of plated desserts."
+    "OM Media photographed this Newtown restaurant in December 2023.",
+    "The photos show a festive bar decked with wreaths, elegantly plated dishes and desserts, and the restaurant's welcoming storefront on State Street."
   ],
   "shoots": [
     {
@@ -28,42 +29,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Restaurant and Bar — Newtown — photo 1"
+          "alt": "Bar with high stools and holiday wreaths"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A Restaurant and Bar — Newtown — photo 2"
+          "alt": "Wreath on a window beside the bar"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "A Restaurant and Bar — Newtown — photo 3"
+          "alt": "Plated bites on a dark board"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "A Restaurant and Bar — Newtown — photo 4"
+          "alt": "Beet and citrus salad on a dark plate"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "A Restaurant and Bar — Newtown — photo 5"
+          "alt": "Sliced meat with orange and greens"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "A Restaurant and Bar — Newtown — photo 6"
+          "alt": "Dessert topped with crumble in a dark dish"
         },
         {
           "n": 21,
           "name": "photo-07",
-          "alt": "A Restaurant and Bar — Newtown — photo 7"
+          "alt": "Restaurant storefront with holiday greenery"
         },
         {
           "n": 24,
           "name": "photo-08",
-          "alt": "A Restaurant and Bar — Newtown — photo 8"
+          "alt": "Entrance with evergreens and a lamppost"
         }
       ]
     }

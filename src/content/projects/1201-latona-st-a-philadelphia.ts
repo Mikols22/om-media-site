@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1201-latona-st-a-philadelphia",
   title: "1201 Latona St #A, Philadelphia",
   description:
-    "1201 Latona St #A in Philadelphia — listing photography for Melanie Stecura, March 2024.",
+    "Real estate photography of 1201 Latona St #A, a modern townhome with a spa-style bath and private roof deck in Philadelphia, PA, listed by Melanie Stecura and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Melanie Stecura's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1201 Latona St #A in March 2024.",
+    "The photos show a contemporary townhome with an open living room, a kitchen with stainless appliances, a modern staircase with black railings, a bath with a soaking tub and glass shower, and a roof deck with city views.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1201 Latona St #A, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1201 Latona St #A, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1201 Latona St #A, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1201 Latona St #A, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1201 Latona St #A, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1201 Latona St #A, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1201 Latona St #A, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1201 Latona St #A, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Contemporary townhome on a city corner"),
+    image("main", "02-photo-02.jpg", "Living room with a white sofa and large windows"),
+    image("main", "03-photo-03.jpg", "Kitchen with stainless appliances beside a modern staircase"),
+    image("main", "04-photo-04.jpg", "Lower level with shelving and a staircase"),
+    image("main", "05-photo-05.jpg", "Powder room with a dark vanity"),
+    image("main", "06-photo-06.jpg", "Staircase with black metal railings"),
+    image("main", "07-photo-07.jpg", "Bathroom with a soaking tub and glass shower"),
+    image("main", "08-photo-08.jpg", "Roof deck with seating and city views"),
   ],
 };

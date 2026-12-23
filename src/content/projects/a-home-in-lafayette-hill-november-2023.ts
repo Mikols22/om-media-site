@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-lafayette-hill-november-2023",
-  title: "A Home in Lafayette Hill — November 2023",
+  title: "A Warm Traditional Home with a Home Gym — Lafayette Hill",
   description:
-    "A home in Lafayette Hill, photographed in November 2023.",
+    "Real estate photography of a warm traditional home with a home gym and sunroom in Lafayette Hill, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Lafayette Hill: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Lafayette Hill home in November 2023.",
+    "The photos show a checkerboard-floored entry, a kitchen with wood cabinets and a professional range, comfortable bedrooms, a home gym, a sunroom and the home set among fall trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Lafayette Hill — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Lafayette Hill — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Lafayette Hill — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Lafayette Hill — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Lafayette Hill — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Lafayette Hill — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Lafayette Hill — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Lafayette Hill — photo 8"),
+    image("main", "01-photo-01.jpg", "Entry with a checkerboard floor and round mirror"),
+    image("main", "02-photo-02.jpg", "Bedroom with a ceiling fan and wood floors"),
+    image("main", "03-photo-03.jpg", "Kitchen with a navy island and stools"),
+    image("main", "04-photo-04.jpg", "Kitchen with wood cabinets and a stainless range hood"),
+    image("main", "05-photo-05.jpg", "Bedroom with a carved wood bed"),
+    image("main", "06-photo-06.jpg", "Home gym with a treadmill and bike"),
+    image("main", "07-photo-07.jpg", "Sunroom with seating and a ceiling fan"),
+    image("main", "08-photo-08.jpg", "Home and driveway among fall trees"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "miraval-berkshires",
   title: "Miraval Berkshires",
   description:
-    "Guest rooms and suites at Miraval Berkshires resort in Lenox, Massachusetts.",
+    "Hospitality photography of Miraval Berkshires resort in Lenox, MA — guest rooms, suites and grounds — photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "A wellness resort in the hills: suites with fireplaces, soft-toned living rooms and views out over the grounds.",
+    "OM Media photographed Miraval Berkshires in October 2023.",
+    "The photos show the resort's white buildings at dusk and in snow, serene guest rooms and suites with soft gray tones and fireplaces, a yurt and the resort boutique.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Miraval Berkshires — photo 1"),
-    image("main", "02-photo-02.jpg", "Miraval Berkshires — photo 2"),
-    image("main", "03-photo-03.jpg", "Miraval Berkshires — photo 3"),
-    image("main", "04-photo-04.jpg", "Miraval Berkshires — photo 4"),
-    image("main", "05-photo-05.jpg", "Miraval Berkshires — photo 5"),
-    image("main", "06-photo-06.jpg", "Miraval Berkshires — photo 6"),
-    image("main", "07-photo-07.jpg", "Miraval Berkshires — photo 7"),
-    image("main", "08-photo-08.jpg", "Miraval Berkshires — photo 8"),
+    image("main", "01-photo-01.jpg", "Resort building and sign at dusk"),
+    image("main", "02-photo-02.jpg", "Aerial view of the resort in snow"),
+    image("main", "03-photo-03.jpg", "Guest room with a television and soft gray tones"),
+    image("main", "04-photo-04.jpg", "Suite with a sitting area and bed"),
+    image("main", "05-photo-05.jpg", "Suite living room with a fireplace"),
+    image("main", "06-photo-06.jpg", "White guest building with a stone path"),
+    image("main", "07-photo-07.jpg", "Interior of a yurt with a round skylight"),
+    image("main", "08-photo-08.jpg", "Resort boutique entrance"),
   ],
 };

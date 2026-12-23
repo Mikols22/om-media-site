@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "197 Station Dr in Dublin — listing photography for Cary Simons, March 2024.",
+  "description": "Real estate photography of 197 Station Dr, a townhome near local parks and shops in Dublin, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 197 Station Dr in March 2024.",
+    "The photos show a corner townhome, a bright dining and living area, a carpeted staircase, a bath with a tiled shower, and nearby community spots including a park and a shopping center."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "197 Station Dr, Dublin — photo 1"
+          "alt": "Townhome row on a sunny street corner"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "197 Station Dr, Dublin — photo 2"
+          "alt": "Dining area with a round mirror and bright windows"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "197 Station Dr, Dublin — photo 3"
+          "alt": "Carpeted staircase in the entry"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "197 Station Dr, Dublin — photo 4"
+          "alt": "Bathroom with a white vanity and tiled shower"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "197 Station Dr, Dublin — photo 5"
+          "alt": "Nearby community building with a brick sign"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "197 Station Dr, Dublin — photo 6"
+          "alt": "Park sign beside a lake"
         },
         {
           "n": 38,
           "name": "photo-07",
-          "alt": "197 Station Dr, Dublin — photo 7"
+          "alt": "Shopping center sign near the neighborhood"
         },
         {
           "n": 44,
           "name": "photo-08",
-          "alt": "197 Station Dr, Dublin — photo 8"
+          "alt": "Front entry of the townhome"
         }
       ]
     }

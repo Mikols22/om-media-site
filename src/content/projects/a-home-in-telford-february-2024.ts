@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-telford-february-2024",
-  title: "A Home in Telford — February 2024",
+  title: "Snowy Aerial Views — Telford",
   description:
-    "A home in Telford, photographed in February 2024.",
+    "Winter aerial photography over Telford, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Telford: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed these aerial views over Telford in February 2024.",
+    "The drone photos show snow-covered rooftops, roads and business parks spreading across the area under soft winter light.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Telford — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Telford — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Telford — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Telford — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Telford — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Telford — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Telford — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Telford — photo 8"),
+    image("main", "01-photo-01.jpg", "Snowy aerial view over Telford"),
+    image("main", "02-photo-02.jpg", "Aerial view of snow-covered streets and buildings"),
+    image("main", "03-photo-03.jpg", "Aerial view of business buildings in the snow"),
+    image("main", "04-photo-04.jpg", "Wide winter aerial over the town"),
+    image("main", "05-photo-05.jpg", "Aerial view of roads and rooftops in the snow"),
+    image("main", "06-photo-06.jpg", "Aerial view of commercial buildings in winter"),
+    image("main", "07-photo-07.jpg", "Aerial view of buildings and a snowy lot"),
+    image("main", "08-photo-08.jpg", "Wide aerial view of Telford in winter"),
   ],
 };

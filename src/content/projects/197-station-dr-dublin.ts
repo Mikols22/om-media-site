@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "197-station-dr-dublin",
   title: "197 Station Dr, Dublin",
   description:
-    "197 Station Dr in Dublin — listing photography for Cary Simons, March 2024.",
+    "Real estate photography of 197 Station Dr, a townhome near local parks and shops in Dublin, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 197 Station Dr in March 2024.",
+    "The photos show a corner townhome, a bright dining and living area, a carpeted staircase, a bath with a tiled shower, and nearby community spots including a park and a shopping center.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "197 Station Dr, Dublin — photo 1"),
-    image("main", "02-photo-02.jpg", "197 Station Dr, Dublin — photo 2"),
-    image("main", "03-photo-03.jpg", "197 Station Dr, Dublin — photo 3"),
-    image("main", "04-photo-04.jpg", "197 Station Dr, Dublin — photo 4"),
-    image("main", "05-photo-05.jpg", "197 Station Dr, Dublin — photo 5"),
-    image("main", "06-photo-06.jpg", "197 Station Dr, Dublin — photo 6"),
-    image("main", "07-photo-07.jpg", "197 Station Dr, Dublin — photo 7"),
-    image("main", "08-photo-08.jpg", "197 Station Dr, Dublin — photo 8"),
+    image("main", "01-photo-01.jpg", "Townhome row on a sunny street corner"),
+    image("main", "02-photo-02.jpg", "Dining area with a round mirror and bright windows"),
+    image("main", "03-photo-03.jpg", "Carpeted staircase in the entry"),
+    image("main", "04-photo-04.jpg", "Bathroom with a white vanity and tiled shower"),
+    image("main", "05-photo-05.jpg", "Nearby community building with a brick sign"),
+    image("main", "06-photo-06.jpg", "Park sign beside a lake"),
+    image("main", "07-photo-07.jpg", "Shopping center sign near the neighborhood"),
+    image("main", "08-photo-08.jpg", "Front entry of the townhome"),
   ],
 };

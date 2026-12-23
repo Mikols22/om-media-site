@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "387-lincoln-ave-doylestown",
   title: "387 Lincoln Ave, Doylestown",
   description:
-    "387 Lincoln Ave in Doylestown — listing photography for Amy Emery, May 2024.",
+    "Real estate photography of 387 Lincoln Ave, a cedar-shingle home with a covered porch and wooded grounds in Doylestown, PA, listed by Amy Emery and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Amy Emery's listing in May 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 387 Lincoln Ave in May 2024.",
+    "The photos show a shingled home with a white front porch, warm wood floors and beamed ceilings, a brick fireplace with built-in shelves and a deep green lot seen from the air.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "387 Lincoln Ave, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "387 Lincoln Ave, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "387 Lincoln Ave, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "387 Lincoln Ave, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "387 Lincoln Ave, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "387 Lincoln Ave, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "387 Lincoln Ave, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "387 Lincoln Ave, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Cedar-shingle home with a white covered porch and flowering shrubs"),
+    image("main", "02-photo-02.jpg", "Aerial view of the home surrounded by mature trees"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood beams, plank floors and a wood island"),
+    image("main", "04-photo-04.jpg", "Sunny room with hardwood floors and wood-trimmed windows"),
+    image("main", "05-photo-05.jpg", "Brick fireplace flanked by built-in shelves"),
+    image("main", "06-photo-06.jpg", "Wood staircase with turned balusters"),
+    image("main", "07-photo-07.jpg", "Green lawn edged by tall trees"),
+    image("main", "08-photo-08.jpg", "Aerial view of the home nestled among gardens and woods"),
   ],
 };

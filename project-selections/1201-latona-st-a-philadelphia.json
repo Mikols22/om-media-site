@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1201 Latona St #A in Philadelphia — listing photography for Melanie Stecura, March 2024.",
+  "description": "Real estate photography of 1201 Latona St #A, a modern townhome with a spa-style bath and private roof deck in Philadelphia, PA, listed by Melanie Stecura and photographed by OM Media.",
   "intro": [
-    "Photographed for Melanie Stecura's listing in March 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1201 Latona St #A in March 2024.",
+    "The photos show a contemporary townhome with an open living room, a kitchen with stainless appliances, a modern staircase with black railings, a bath with a soaking tub and glass shower, and a roof deck with city views."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1201 Latona St #A, Philadelphia — photo 1"
+          "alt": "Contemporary townhome on a city corner"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "1201 Latona St #A, Philadelphia — photo 2"
+          "alt": "Living room with a white sofa and large windows"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "1201 Latona St #A, Philadelphia — photo 3"
+          "alt": "Kitchen with stainless appliances beside a modern staircase"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "1201 Latona St #A, Philadelphia — photo 4"
+          "alt": "Lower level with shelving and a staircase"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "1201 Latona St #A, Philadelphia — photo 5"
+          "alt": "Powder room with a dark vanity"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "1201 Latona St #A, Philadelphia — photo 6"
+          "alt": "Staircase with black metal railings"
         },
         {
           "n": 21,
           "name": "photo-07",
-          "alt": "1201 Latona St #A, Philadelphia — photo 7"
+          "alt": "Bathroom with a soaking tub and glass shower"
         },
         {
           "n": 24,
           "name": "photo-08",
-          "alt": "1201 Latona St #A, Philadelphia — photo 8"
+          "alt": "Roof deck with seating and city views"
         }
       ]
     }

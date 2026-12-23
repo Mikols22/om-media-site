@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "29-creek-run-new-hope",
   title: "29 Creek Run, New Hope",
   description:
-    "29 Creek Run in New Hope — listing photography for Caryn Black, February 2024.",
+    "Real estate photography of 29 Creek Run, a brick-and-stone home with a home gym and countryside views in New Hope, PA, listed by Caryn Black and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Caryn Black's listing in February 2024: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 29 Creek Run in February 2024.",
+    "The photos show a brick and stone home, a living room with a fireplace, a white kitchen, a home gym, a spacious primary suite, a carriage-style garage and aerial views over rolling countryside.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "29 Creek Run, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "29 Creek Run, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "29 Creek Run, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "29 Creek Run, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "29 Creek Run, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "29 Creek Run, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "29 Creek Run, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "29 Creek Run, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick and stone home with landscaping"),
+    image("main", "02-photo-02.jpg", "Living room with a fireplace and neutral furnishings"),
+    image("main", "03-photo-03.jpg", "White kitchen with pendant lights"),
+    image("main", "04-photo-04.jpg", "Home gym with equipment and framed art"),
+    image("main", "05-photo-05.jpg", "Sitting area in the primary suite"),
+    image("main", "06-photo-06.jpg", "Bedroom with a tufted headboard"),
+    image("main", "07-photo-07.jpg", "Rear of the home with a carriage-style garage"),
+    image("main", "08-photo-08.jpg", "Aerial view of the community and countryside"),
   ],
 };

@@ -10,9 +10,10 @@
   "services": [
     "Interior photography"
   ],
-  "description": "A white kitchen with brass pendants in Jamison.",
+  "description": "Interior photography of a bright white kitchen with brass pendants and an airy great room in Jamison, PA, photographed by OM Media.",
   "intro": [
-    "A bright kitchen with arched openings and brass lights, photographed in soft daylight."
+    "OM Media photographed this Jamison home in May 2024.",
+    "The photos show a white kitchen with yellow-and-brass pendants and a large island, a great room with a stone fireplace beneath an arched window, and calm, light-filled sitting and bedroom spaces."
   ],
   "shoots": [
     {
@@ -24,52 +25,52 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Bright Kitchen with Brass Accents — Jamison — photo 1"
+          "alt": "White kitchen with yellow brass pendants over a large island"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A Bright Kitchen with Brass Accents — Jamison — photo 2"
+          "alt": "Family room with a television, windows and lounge chairs"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "A Bright Kitchen with Brass Accents — Jamison — photo 3"
+          "alt": "White cabinetry with glass-front uppers"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "A Bright Kitchen with Brass Accents — Jamison — photo 4"
+          "alt": "Woven chairs beside a window"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "A Bright Kitchen with Brass Accents — Jamison — photo 5"
+          "alt": "Great room with a fireplace beneath a tall arched window"
         },
         {
           "n": 29,
           "name": "photo-06",
-          "alt": "A Bright Kitchen with Brass Accents — Jamison — photo 6"
+          "alt": "Woven chair and wood side table beside a window"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "A Bright Kitchen with Brass Accents — Jamison — photo 7"
+          "alt": "Counter stools at a white kitchen island"
         },
         {
           "n": 40,
           "name": "photo-08",
-          "alt": "A Bright Kitchen with Brass Accents — Jamison — photo 8"
+          "alt": "Sitting area with a chandelier and built-in shelves"
         },
         {
           "n": 45,
           "name": "photo-09",
-          "alt": "A Bright Kitchen with Brass Accents — Jamison — photo 9"
+          "alt": "Bedroom with a tufted bench and soft neutral bedding"
         },
         {
           "n": 51,
           "name": "photo-10",
-          "alt": "A Bright Kitchen with Brass Accents — Jamison — photo 10"
+          "alt": "Sitting room with a sculptural chandelier and a desk by the window"
         }
       ]
     }
