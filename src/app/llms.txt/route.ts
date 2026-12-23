@@ -38,11 +38,15 @@ export function GET() {
 
   const body = `# OM Media
 
-> ${name} is a photography, video and social media production company in ${addressLocality}, ${addressRegion}, working with real estate, hospitality, golf, interior design and food & beverage clients. Founded 2017.
+> ${name} is a photography, video and social media production company in ${addressLocality}, ${addressRegion}, working with real estate, home builders and developers, hospitality, golf, interior design and food & beverage clients. Founded 2017.
 
-OM Media produces listing and architectural photography, hospitality and golf
-campaigns, brand and content shoots, social media management, and podcast
-production. The studio is in ${addressLocality}, with a second location in
+OM Media produces listing and architectural photography; community, model-home
+and construction photography and film for real estate developers (Ryan Homes,
+NV Homes, Larken Associates) and luxury custom home builders (Zaveta Custom
+Homes, Fairhaven Custom Homes, Worthington & Shagen); hospitality and golf
+campaigns; brand and content shoots; social media management; and podcast
+production. Its photography of clients' projects has been published in
+Architectural Digest, Dwell, The New York Times and Bucks County Magazine. The studio is in ${addressLocality}, with a second location in
 Haddonfield, NJ, and the team travels for projects.
 
 ## Contact
@@ -55,7 +59,7 @@ Haddonfield, NJ, and the team travels for projects.
 
 ## Service area
 
-${LOCAL_SERVICE_AREAS.join(", ")}. Hospitality and golf work travels nationally and internationally.
+${LOCAL_SERVICE_AREAS.join(", ")}. Developer, hospitality and golf work travels nationally and internationally.
 
 ## Services
 

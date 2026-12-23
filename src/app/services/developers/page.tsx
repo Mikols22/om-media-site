@@ -11,13 +11,19 @@ import type { Project } from "@/content/projects/types";
 import { buildBreadcrumbSchema } from "@/lib/breadcrumbSchema";
 import { buildFaqSchema } from "@/lib/faqSchema";
 import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
+import { buildServiceSchema } from "@/lib/serviceSchema";
 import { ogCard } from "@/lib/ogImage";
+import { buildVideoSchema } from "@/lib/videoSchema";
 
 const PATH = "/services/developers";
 
 const title =
-  "Real Estate Developer & Production Builder Photography, Drone & Video | OM Media";
+  "Real Estate Developer Photography & Video | OM Media";
+// Search snippet: kept under ~160 characters so Google shows it whole.
 const description =
+  "Drone, photography and lifestyle film for real estate developers and production builders — Ryan Homes, NV Homes and Larken Associates across PA and NJ.";
+// Fuller summary for structured data, where length isn't truncated.
+const summary =
   "Photography, drone and film for real estate developers and production home builders — new communities, model homes, amenities, multifamily and mixed-use, build-out aerials and lifestyle films. Trusted by Ryan Homes, NV Homes and Larken Associates across Pennsylvania and New Jersey.";
 
 export const metadata: Metadata = {
@@ -174,8 +180,17 @@ const AREAS_SERVED = [
 const localBusinessSchema = buildLocalBusinessSchema({
   path: PATH,
   serviceName: "Real Estate Developer & Production Builder Photography & Video",
-  description,
+  description: summary,
   areaServed: AREAS_SERVED,
+});
+
+const serviceSchema = buildServiceSchema({
+  path: PATH,
+  name: "Real Estate Developer & Production Builder Photography & Video",
+  serviceType: "Real estate developer photography and video",
+  description: summary,
+  areaServed: AREAS_SERVED,
+  audience: "Real estate developers and production home builders",
 });
 
 function ProjectCard({ project }: { project: Project }) {
@@ -206,6 +221,21 @@ export default function DevelopersPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
+      />
+      {FILMS.map((film) => (
+        <script
+          key={film.youTubeId}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(
+              buildVideoSchema({ youTubeId: film.youTubeId, title: film.title, description: film.label }),
+            ),
+          }}
+        />
+      ))}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(buildFaqSchema(FAQS)) }}

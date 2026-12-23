@@ -11,6 +11,7 @@ import { serviceGalleries } from "@/content/serviceGalleries";
 import { buildBreadcrumbSchema } from "@/lib/breadcrumbSchema";
 import { buildFaqSchema } from "@/lib/faqSchema";
 import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
+import { buildServiceSchema } from "@/lib/serviceSchema";
 import { ogCard } from "@/lib/ogImage";
 
 const PATH = "/services/golf-course-photography";
@@ -19,8 +20,12 @@ const PATH = "/services/golf-course-photography";
 // so this page leads with country clubs, drone and packages to avoid the two
 // competing for the same search.
 const title =
-  "Golf Course & Country Club Photography, Drone & Video Packages | OM Media";
+  "Country Club & Golf Course Photography Packages | OM Media";
+// Search snippet: kept under ~160 characters so Google shows it whole.
 const description =
+  "Golf course and country club photography, drone flyovers and membership films — Lookaway, Doylestown, Fairmount and Rehoboth Beach. Packages quoted per club.";
+// Fuller summary for structured data, where length isn't truncated.
+const summary =
   "Golf course and country club photography, hole-by-hole drone flyovers and membership films by OM Media — Lookaway, Doylestown, Fairmount and Rehoboth Beach Country Club. Spotlight, Showcase and Full Club packages, quoted per club.";
 
 export const metadata: Metadata = {
@@ -185,8 +190,17 @@ const FAQS = [
 const localBusinessSchema = buildLocalBusinessSchema({
   path: PATH,
   serviceName: "Golf Course & Country Club Photography & Video",
-  description,
+  description: summary,
   areaServed: GOLF_SERVICE_AREAS,
+});
+
+const serviceSchema = buildServiceSchema({
+  path: PATH,
+  name: "Golf Course & Country Club Photography & Video",
+  serviceType: "Golf course photography and video",
+  description: summary,
+  areaServed: GOLF_SERVICE_AREAS,
+  audience: "Private golf clubs, country clubs and golf resorts",
 });
 
 function ProjectCard({ project }: { project: Project }) {
@@ -268,6 +282,10 @@ export default function GolfCoursePhotographyPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
       />
       <script
         type="application/ld+json"

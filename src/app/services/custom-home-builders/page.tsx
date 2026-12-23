@@ -12,13 +12,19 @@ import type { Project } from "@/content/projects/types";
 import { buildBreadcrumbSchema } from "@/lib/breadcrumbSchema";
 import { buildFaqSchema } from "@/lib/faqSchema";
 import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
+import { buildServiceSchema } from "@/lib/serviceSchema";
 import { ogCard } from "@/lib/ogImage";
+import { buildVideoSchema } from "@/lib/videoSchema";
 
 const PATH = "/services/custom-home-builders";
 
 const title =
-  "Luxury Custom Home Builder Photography, Drone & Video | OM Media";
+  "Custom Home Builder Photography & Video | OM Media";
+// Search snippet: kept under ~160 characters so Google shows it whole.
 const description =
+  "Photography, drone and film for luxury custom home builders — Zaveta, Fairhaven, Worthington & Shagen and McLaughlin. Bucks County, the Main Line and the Shore.";
+// Fuller summary for structured data, where length isn't truncated.
+const summary =
   "Photography, drone and film for luxury custom home builders — finished estates, twilight and aerials, interiors and craftsmanship details, construction progress, testimonial films and social media. For Zaveta Custom Homes, Fairhaven Custom Homes, Worthington & Shagen, McLaughlin Construction and more across Bucks County, Philadelphia and the Jersey Shore.";
 
 export const metadata: Metadata = {
@@ -175,8 +181,17 @@ const AREAS_SERVED = [
 const localBusinessSchema = buildLocalBusinessSchema({
   path: PATH,
   serviceName: "Luxury Custom Home Builder Photography & Video",
-  description,
+  description: summary,
   areaServed: AREAS_SERVED,
+});
+
+const serviceSchema = buildServiceSchema({
+  path: PATH,
+  name: "Luxury Custom Home Builder Photography & Video",
+  serviceType: "Custom home builder photography and video",
+  description: summary,
+  areaServed: AREAS_SERVED,
+  audience: "Luxury custom home builders",
 });
 
 function ProjectCard({ project }: { project: Project }) {
@@ -207,6 +222,21 @@ export default function CustomHomeBuildersPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
+      />
+      {FILMS.map((film) => (
+        <script
+          key={film.youTubeId}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(
+              buildVideoSchema({ youTubeId: film.youTubeId, title: film.title, description: film.label }),
+            ),
+          }}
+        />
+      ))}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(buildFaqSchema(FAQS)) }}

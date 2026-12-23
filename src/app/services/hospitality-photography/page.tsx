@@ -11,13 +11,19 @@ import { hospitalityMosaic } from "@/content/hospitalityGallery";
 import { buildBreadcrumbSchema } from "@/lib/breadcrumbSchema";
 import { buildFaqSchema } from "@/lib/faqSchema";
 import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
+import { buildServiceSchema } from "@/lib/serviceSchema";
 import { ogCard } from "@/lib/ogImage";
+import { buildVideoSchema } from "@/lib/videoSchema";
 
 const PATH = "/services/hospitality-photography";
 
 const title =
-  "Hospitality Photography & Video for Hotels, Restaurants & Resorts | OM Media";
+  "Hotel & Resort Photography and Video | OM Media";
+// Search snippet: kept under ~160 characters so Google shows it whole.
 const description =
+  "Hotel, resort, restaurant and private club photography and film — trusted by Hilton, Hyatt, Marriott, Miraval and The Pridwin. Bucks County, PA; worldwide.";
+// Fuller summary for structured data, where length isn't truncated.
+const summary =
   "Hotel, resort, restaurant and private club photography, video and social media content by OM Media — trusted by Hyatt, Hilton, Marriott, Miraval and The Pridwin. Based in Bucks County, PA; travelling worldwide.";
 
 export const metadata: Metadata = {
@@ -175,8 +181,17 @@ const AREAS_SERVED = [
 const localBusinessSchema = buildLocalBusinessSchema({
   path: PATH,
   serviceName: "Hospitality Photography & Video",
-  description,
+  description: summary,
   areaServed: AREAS_SERVED,
+});
+
+const serviceSchema = buildServiceSchema({
+  path: PATH,
+  name: "Hospitality Photography & Video",
+  serviceType: "Hotel and restaurant photography and video",
+  description: summary,
+  areaServed: AREAS_SERVED,
+  audience: "Hotels, resorts, restaurants, inns and private clubs",
 });
 
 function ProjectCard({ project }: { project: Project }) {
@@ -207,6 +222,21 @@ export default function HospitalityPhotographyPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
+      />
+      {FILMS.map((film) => (
+        <script
+          key={film.youTubeId}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(
+              buildVideoSchema({ youTubeId: film.youTubeId, title: film.title, description: film.label }),
+            ),
+          }}
+        />
+      ))}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(buildFaqSchema(FAQS)) }}
