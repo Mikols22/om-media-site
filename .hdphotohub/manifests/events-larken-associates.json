@@ -3,6 +3,58 @@
   "b2Prefix": "Galleries/projects/events-larken-associates",
   "shoots": [
     {
+      "id": "crm-2026-12",
+      "label": "December 2026",
+      "date": "2026-12-17",
+      "source": {
+        "system": "crm",
+        "projectId": "cmtuicuq70001jz04ez9wqob5",
+        "exportPath": "~/Developer/OM Media CRM Build/om-media-crm/.website-export/project-cmtuicuq70001jz04ez9wqob5.json"
+      },
+      "select": [
+        {
+          "n": 104,
+          "name": "photo-01"
+        },
+        {
+          "n": 99,
+          "name": "photo-02"
+        },
+        {
+          "n": 24,
+          "name": "photo-03"
+        },
+        {
+          "n": 52,
+          "name": "photo-04"
+        },
+        {
+          "n": 107,
+          "name": "photo-05"
+        },
+        {
+          "n": 129,
+          "name": "photo-06"
+        },
+        {
+          "n": 155,
+          "name": "photo-07"
+        },
+        {
+          "n": 221,
+          "name": "photo-08"
+        },
+        {
+          "n": 208,
+          "name": "photo-09"
+        },
+        {
+          "n": 246,
+          "name": "photo-10"
+        }
+      ]
+    },
+    {
       "id": "main",
       "label": "December 2025",
       "date": "2025-12-18",
