@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A white manor house in Newtown by Zaveta Custom Homes — a long kitchen, a wine wall and a pool over the fields.",
+  "description": "Photography of a white manor house in Newtown, PA, by Zaveta Custom Homes, with a long white kitchen, a moody lounge and a pool and pool house overlooking open fields, photographed by OM Media.",
   "intro": [
-    "A bright, crisp house with a glass wine display and a pool looking out across open country."
+    "OM Media photographed this Newtown manor for Zaveta Custom Homes in September 2023.",
+    "The photos show a white kitchen with a long island and pendant lights, brushed-gold hardware, a dark lounge with a chandelier, a glass shower, a pool with a pool house and aerial views over the fields."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A White Manor and Pool — Newtown — photo 1"
+          "alt": "White kitchen with a long island, bar stools and pendant lights"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "A White Manor and Pool — Newtown — photo 2"
+          "alt": "Close-up of a stainless range beside gold cabinet hardware"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "A White Manor and Pool — Newtown — photo 3"
+          "alt": "Dark lounge with a chandelier and large windows"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "A White Manor and Pool — Newtown — photo 4"
+          "alt": "Glass-enclosed shower with white tile"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "A White Manor and Pool — Newtown — photo 5"
+          "alt": "Swimming pool and pool house under a blue sky"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "A White Manor and Pool — Newtown — photo 6"
+          "alt": "Pool house entrance with white trim"
         },
         {
           "n": 50,
           "name": "photo-07",
-          "alt": "A White Manor and Pool — Newtown — photo 7"
+          "alt": "Aerial view of the manor across wide lawns"
         },
         {
           "n": 58,
           "name": "photo-08",
-          "alt": "A White Manor and Pool — Newtown — photo 8"
+          "alt": "Aerial view of the grounds and surrounding fields"
         }
       ]
     }

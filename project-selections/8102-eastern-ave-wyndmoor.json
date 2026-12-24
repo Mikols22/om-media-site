@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "8102 Eastern Ave in Wyndmoor — listing photography for Rebecca Morley, August 2023.",
+  "description": "Real estate photography of 8102 Eastern Ave, a charming home with a covered porch, a balcony deck and a garden pergola in Wyndmoor, PA, listed by Rebecca Morley and photographed by OM Media.",
   "intro": [
-    "Photographed for Rebecca Morley's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 8102 Eastern Ave in August and June 2023.",
+    "The photos show a covered front porch with rocking chairs, rooms with warm wood floors, a dining room with a chandelier, a white-tiled bath, a balcony deck, a pergola patio and a cherry kitchen."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "8102 Eastern Ave, Wyndmoor — photo 1"
+          "alt": "Covered front porch with rocking chairs"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "8102 Eastern Ave, Wyndmoor — photo 2"
+          "alt": "Living room with wood floors and a staircase"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "8102 Eastern Ave, Wyndmoor — photo 3"
+          "alt": "Dining room with a chandelier and kitchen beyond"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "8102 Eastern Ave, Wyndmoor — photo 4"
+          "alt": "Sitting room with a sofa and patterned rug"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "8102 Eastern Ave, Wyndmoor — photo 5"
+          "alt": "Bathroom with white subway tile"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "8102 Eastern Ave, Wyndmoor — photo 6"
+          "alt": "Balcony deck with white railings and seating"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "8102 Eastern Ave, Wyndmoor — photo 7"
+          "alt": "Bathroom with a pedestal sink"
         },
         {
           "n": 21,
           "name": "photo-08",
-          "alt": "8102 Eastern Ave, Wyndmoor — photo 8"
+          "alt": "Garden with a wooden bench"
         }
       ]
     },
@@ -83,42 +84,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "8102 Eastern Ave, Wyndmoor — photo 1"
+          "alt": "Rear of the home among trees"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "8102 Eastern Ave, Wyndmoor — photo 2"
+          "alt": "Side of the home with landscaping"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "8102 Eastern Ave, Wyndmoor — photo 3"
+          "alt": "Pergola patio with a bistro table"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "8102 Eastern Ave, Wyndmoor — photo 4"
+          "alt": "Living room with a fireplace and grey sofa"
         },
         {
           "n": 22,
           "name": "photo-05",
-          "alt": "8102 Eastern Ave, Wyndmoor — photo 5"
+          "alt": "Kitchen with cherry cabinets and stainless appliances"
         },
         {
           "n": 27,
           "name": "photo-06",
-          "alt": "8102 Eastern Ave, Wyndmoor — photo 6"
+          "alt": "Bedroom with a ceiling fan and colourful rug"
         },
         {
           "n": 32,
           "name": "photo-07",
-          "alt": "8102 Eastern Ave, Wyndmoor — photo 7"
+          "alt": "Breakfast nook with a ceiling fan"
         },
         {
           "n": 37,
           "name": "photo-08",
-          "alt": "8102 Eastern Ave, Wyndmoor — photo 8"
+          "alt": "Home office with a desk and window seat"
         }
       ]
     }

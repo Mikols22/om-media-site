@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "penn-law-school-ford-3",
   title: "Penn Carey Law — Ford 3 Architects",
   description:
-    "Renovated spaces at Penn Carey Law in Philadelphia, designed by Ford 3 Architects.",
+    "Architectural photography of renovated spaces at Penn Carey Law in Philadelphia, PA, designed by Ford 3 Architects and photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "A university renovation: the restored brick and limestone front, panelled entrance halls and new open study spaces with exposed services overhead.",
+    "OM Media photographed Penn Carey Law for Ford 3 Architects in September 2023.",
+    "The photos show the brick building with its Penn Carey Law signage, carved wood entry doors, bright offices with large windows and a purple accent wall, and a kitchenette with a teal backsplash.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Penn Carey Law — Ford 3 Architects — photo 1"),
-    image("main", "02-photo-02.jpg", "Penn Carey Law — Ford 3 Architects — photo 2"),
-    image("main", "03-photo-03.jpg", "Penn Carey Law — Ford 3 Architects — photo 3"),
-    image("main", "04-photo-04.jpg", "Penn Carey Law — Ford 3 Architects — photo 4"),
-    image("main", "05-photo-05.jpg", "Penn Carey Law — Ford 3 Architects — photo 5"),
-    image("main", "06-photo-06.jpg", "Penn Carey Law — Ford 3 Architects — photo 6"),
-    image("main", "07-photo-07.jpg", "Penn Carey Law — Ford 3 Architects — photo 7"),
-    image("main", "08-photo-08.jpg", "Penn Carey Law — Ford 3 Architects — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick building exterior with Penn Carey Law signage"),
+    image("main", "02-photo-02.jpg", "Carved wooden doors in the building"),
+    image("main", "03-photo-03.jpg", "Wood-panelled entrance with glass doors"),
+    image("main", "04-photo-04.jpg", "Penn Carey Law lettering on a stone wall"),
+    image("main", "05-photo-05.jpg", "Close-up of Penn Carey Law signage and crest"),
+    image("main", "06-photo-06.jpg", "Office with a purple accent wall and large window"),
+    image("main", "07-photo-07.jpg", "Office with a pink chair and window"),
+    image("main", "08-photo-08.jpg", "Kitchenette with a teal backsplash and stainless appliances"),
   ],
 };

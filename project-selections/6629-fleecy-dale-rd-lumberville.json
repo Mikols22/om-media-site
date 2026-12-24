@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6629 Fleecy Dale Rd in Lumberville — listing photography for Linda Danese, October 2023.",
+  "description": "Real estate photography of 6629 Fleecy Dale Rd, a red-shuttered colonial with a beamed living room and sweeping river-valley views in Lumberville, PA, listed by Linda Danese and photographed by OM Media.",
   "intro": [
-    "Photographed for Linda Danese's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 6629 Fleecy Dale Rd in October 2023.",
+    "The photos show a classic colonial facade with red shutters, a wood-cabinet kitchen, a living room under exposed ceiling beams, a winding staircase and aerial views over autumn woods and the Delaware River."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "6629 Fleecy Dale Rd, Lumberville — photo 1"
+          "alt": "Front of a colonial home with red shutters and window boxes, framed by autumn trees"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "6629 Fleecy Dale Rd, Lumberville — photo 2"
+          "alt": "Side view of the home and detached garage among fall foliage"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "6629 Fleecy Dale Rd, Lumberville — photo 3"
+          "alt": "Kitchen with wood cabinets, black appliances and a built-in glass-front hutch"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "6629 Fleecy Dale Rd, Lumberville — photo 4"
+          "alt": "Living room with exposed wooden ceiling beams, blue window valances and a grey sofa"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "6629 Fleecy Dale Rd, Lumberville — photo 5"
+          "alt": "Powder room with a white vanity, oval mirror and yellow walls"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "6629 Fleecy Dale Rd, Lumberville — photo 6"
+          "alt": "Winding staircase with dark treads and white risers seen from above"
         },
         {
           "n": 38,
           "name": "photo-07",
-          "alt": "6629 Fleecy Dale Rd, Lumberville — photo 7"
+          "alt": "Aerial view of a rocky hillside covered in autumn colour"
         },
         {
           "n": 44,
           "name": "photo-08",
-          "alt": "6629 Fleecy Dale Rd, Lumberville — photo 8"
+          "alt": "Aerial view of the Delaware River valley with fall foliage stretching to the horizon"
         }
       ]
     }

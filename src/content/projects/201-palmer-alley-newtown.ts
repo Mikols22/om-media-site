@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "201-palmer-alley-newtown",
   title: "201 Palmer Alley, Newtown",
   description:
-    "201 Palmer Alley in Newtown — listing photography for Dave Marcolla, August 2023.",
+    "Real estate photography of 201 Palmer Alley, a brick townhome with a modern fireplace and a private courtyard in Newtown, PA, listed by Dave Marcolla and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dave Marcolla's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 201 Palmer Alley in August 2023.",
+    "The photos show a brick townhome with a chimney, an entry with a sunburst mirror, an open kitchen and living room, a cream kitchen, rooms with linear fireplaces, a bedroom with a four-poster bed and a courtyard patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "201 Palmer Alley, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "201 Palmer Alley, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "201 Palmer Alley, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "201 Palmer Alley, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "201 Palmer Alley, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "201 Palmer Alley, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "201 Palmer Alley, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "201 Palmer Alley, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick townhome with a chimney and white trim"),
+    image("main", "02-photo-02.jpg", "Entry with a sunburst mirror and console"),
+    image("main", "03-photo-03.jpg", "Open kitchen and living room with pendant lights"),
+    image("main", "04-photo-04.jpg", "Cream kitchen cabinets with dark counters"),
+    image("main", "05-photo-05.jpg", "Room with a linear fireplace and carpet"),
+    image("main", "06-photo-06.jpg", "Bedroom with a four-poster bed"),
+    image("main", "07-photo-07.jpg", "Courtyard patio with outdoor seating"),
+    image("main", "08-photo-08.jpg", "Sitting area with armchairs and a linear fireplace"),
   ],
 };

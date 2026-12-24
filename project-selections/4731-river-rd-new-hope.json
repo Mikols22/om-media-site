@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "4731 River Rd in New Hope — listing photography for Ali Jankowski, October 2023.",
+  "description": "Real estate photography of 4731 River Rd, a blue ranch home with a pavilion and Delaware River views in New Hope, PA, listed by Ali Jankowski and photographed by OM Media.",
   "intro": [
-    "Photographed for Ali Jankowski's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 4731 River Rd in October 2023.",
+    "The photos show an aerial view of the blue ranch home, a bright white living room and kitchen, a modern bathroom, a timber pavilion, the towpath along the canal and a calm stretch of the Delaware River."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "4731 River Rd, New Hope — photo 1"
+          "alt": "Aerial view of a blue ranch home with a driveway and trees"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "4731 River Rd, New Hope — photo 2"
+          "alt": "Bright white living room and kitchen with wood floors"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "4731 River Rd, New Hope — photo 3"
+          "alt": "Modern bathroom with a dark vanity and window"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "4731 River Rd, New Hope — photo 4"
+          "alt": "Blue home with a large patio"
         },
         {
           "n": 21,
           "name": "photo-05",
-          "alt": "4731 River Rd, New Hope — photo 5"
+          "alt": "Timber pavilion with a peaked roof"
         },
         {
           "n": 26,
           "name": "photo-06",
-          "alt": "4731 River Rd, New Hope — photo 6"
+          "alt": "Canal towpath beside the property"
         },
         {
           "n": 31,
           "name": "photo-07",
-          "alt": "4731 River Rd, New Hope — photo 7"
+          "alt": "Tree-lined towpath in late summer"
         },
         {
           "n": 36,
           "name": "photo-08",
-          "alt": "4731 River Rd, New Hope — photo 8"
+          "alt": "Delaware River with chairs on the shore under a blue sky"
         }
       ]
     }

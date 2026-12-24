@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "721 Edgewood Rd in Riegelsville — listing photography for Beth Danese, September 2023.",
+  "description": "Real estate photography of 721 Edgewood Rd, a brick ranch home with a farmhouse kitchen and an in-ground pool in Riegelsville, PA, listed by Beth Danese and photographed by OM Media.",
   "intro": [
-    "Photographed for Beth Danese's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 721 Edgewood Rd in September 2023.",
+    "The photos show a brick ranch on a green lawn, a living room with a fireplace, a dining room with a wagon-wheel chandelier, a white kitchen with butcher-block counters, a bright sunroom and a pool with a patio and grill."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "721 Edgewood Rd, Riegelsville — photo 1"
+          "alt": "Brick ranch home with a front lawn and trees"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "721 Edgewood Rd, Riegelsville — photo 2"
+          "alt": "Living room with a fireplace and leather sofa"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "721 Edgewood Rd, Riegelsville — photo 3"
+          "alt": "Bedroom with grey curtains and white bedding"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "721 Edgewood Rd, Riegelsville — photo 4"
+          "alt": "Dining room with a wagon-wheel chandelier"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "721 Edgewood Rd, Riegelsville — photo 5"
+          "alt": "White kitchen with butcher-block counters"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "721 Edgewood Rd, Riegelsville — photo 6"
+          "alt": "Sunroom with a white ceiling and windows"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "721 Edgewood Rd, Riegelsville — photo 7"
+          "alt": "Patio with a teal umbrella and grill"
         },
         {
           "n": 21,
           "name": "photo-08",
-          "alt": "721 Edgewood Rd, Riegelsville — photo 8"
+          "alt": "In-ground pool with a patio and lawn"
         }
       ]
     }

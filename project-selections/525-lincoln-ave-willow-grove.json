@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "525 Lincoln Ave in Willow Grove — listing photography for Cary Simons, September 2023.",
+  "description": "Real estate photography of 525 Lincoln Ave, a stone-and-stucco bungalow with original wood trim and a big tree-shaded lawn in Willow Grove, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 525 Lincoln Ave in September 2023.",
+    "The photos show a bungalow with a stone front porch, a sweeping lawn under mature trees, rooms with warm original wood trim and hardwood floors, a white kitchen and a bathroom with a tub."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "525 Lincoln Ave, Willow Grove — photo 1"
+          "alt": "Bungalow with a stone front porch and green lawn"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "525 Lincoln Ave, Willow Grove — photo 2"
+          "alt": "Side view of the home among tall trees"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "525 Lincoln Ave, Willow Grove — photo 3"
+          "alt": "Large backyard lawn shaded by mature trees"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "525 Lincoln Ave, Willow Grove — photo 4"
+          "alt": "Room with original wood trim, hardwood floors and sliding doors"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "525 Lincoln Ave, Willow Grove — photo 5"
+          "alt": "White kitchen with stainless appliances and wood-trimmed doorway"
         },
         {
           "n": 14,
           "name": "photo-06",
-          "alt": "525 Lincoln Ave, Willow Grove — photo 6"
+          "alt": "Attic room with angled ceilings and a round window"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "525 Lincoln Ave, Willow Grove — photo 7"
+          "alt": "Bathroom with a tub, curtain and white vanity"
         },
         {
           "n": 19,
           "name": "photo-08",
-          "alt": "525 Lincoln Ave, Willow Grove — photo 8"
+          "alt": "Bedroom with a radiator and wood-trimmed window"
         }
       ]
     }

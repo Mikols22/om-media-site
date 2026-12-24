@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "72 Fitzer Rd in Frenchtown — listing photography for Devon LeCompte, August 2023.",
+  "description": "Real estate photography of 72 Fitzer Rd, a white farmhouse with a red barn and pasture in Frenchtown, NJ, listed by Devon LeCompte and photographed by OM Media.",
   "intro": [
-    "Photographed for Devon LeCompte's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 72 Fitzer Rd in August 2023.",
+    "The photos show a white farmhouse among trees, rooms with warm wood floors and floral wallpaper, a vintage kitchen, a fenced pasture, a red outhouse and an aerial view of the red barn and fields."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "72 Fitzer Rd, Frenchtown — photo 1"
+          "alt": "White farmhouse among trees"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "72 Fitzer Rd, Frenchtown — photo 2"
+          "alt": "Room with wood floors and a red door"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "72 Fitzer Rd, Frenchtown — photo 3"
+          "alt": "Vintage kitchen seen through a doorway"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "72 Fitzer Rd, Frenchtown — photo 4"
+          "alt": "Bedroom with floral wallpaper and a wooden bed"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "72 Fitzer Rd, Frenchtown — photo 5"
+          "alt": "Fenced pasture with a red shed"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "72 Fitzer Rd, Frenchtown — photo 6"
+          "alt": "Small red outbuilding on a mowed path"
         },
         {
           "n": 60,
           "name": "photo-07",
-          "alt": "72 Fitzer Rd, Frenchtown — photo 7"
+          "alt": "Aerial view of the red barn and green fields"
         },
         {
           "n": 70,
           "name": "photo-08",
-          "alt": "72 Fitzer Rd, Frenchtown — photo 8"
+          "alt": "Side of the farmhouse and lawn"
         }
       ]
     }

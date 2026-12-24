@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "42 W Bluebell Ln in Mt Laurel Township — listing photography for Allen Kravitz, August 2023.",
+  "description": "Real estate photography of 42 W Bluebell Ln, a brick condo with a cosy living room and lake views nearby in Mt Laurel Township, NJ, listed by Allen Kravitz and photographed by OM Media.",
   "intro": [
-    "Photographed for Allen Kravitz's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 42 W Bluebell Ln in August 2023.",
+    "The photos show a brick building among trees, a living room with leather seating, a white kitchen, a bathroom, a bedroom with dark bedding, a laundry area and a nearby lake framed by trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "42 W Bluebell Ln, Mt Laurel Township — photo 1"
+          "alt": "Brick building with an exterior stair among trees"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "42 W Bluebell Ln, Mt Laurel Township — photo 2"
+          "alt": "Living room with leather sofas and wood furniture"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "42 W Bluebell Ln, Mt Laurel Township — photo 3"
+          "alt": "Living room with a ceiling fan and television"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "42 W Bluebell Ln, Mt Laurel Township — photo 4"
+          "alt": "White kitchen with a black range"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "42 W Bluebell Ln, Mt Laurel Township — photo 5"
+          "alt": "Bathroom with a white vanity"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "42 W Bluebell Ln, Mt Laurel Township — photo 6"
+          "alt": "Bedroom with dark bedding and red art"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "42 W Bluebell Ln, Mt Laurel Township — photo 7"
+          "alt": "Laundry area with a washer and dryer"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "42 W Bluebell Ln, Mt Laurel Township — photo 8"
+          "alt": "Lake framed by trees under a blue sky"
         }
       ]
     }

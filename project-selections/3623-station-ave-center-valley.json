@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3623 Station Ave in Center Valley — listing photography for Katie Werner, September 2023.",
+  "description": "Real estate photography of 3623 Station Ave, a classic brick home with bright, freshly painted rooms in Center Valley, PA, listed by Katie Werner and photographed by OM Media.",
   "intro": [
-    "Photographed for Katie Werner's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3623 Station Ave in September 2023.",
+    "The photos show a tall red-brick home, airy rooms with soft blue walls and hardwood floors, a room with a dark accent wall and the street corner at Station Avenue."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3623 Station Ave, Center Valley — photo 1"
+          "alt": "Red-brick home with a white side addition"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "3623 Station Ave, Center Valley — photo 2"
+          "alt": "Room with blue walls, a ceiling fan and an arched doorway"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "3623 Station Ave, Center Valley — photo 3"
+          "alt": "Hallway with white doors"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "3623 Station Ave, Center Valley — photo 4"
+          "alt": "Hallway with a white panelled door"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "3623 Station Ave, Center Valley — photo 5"
+          "alt": "Room with pale blue walls and hardwood floors"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "3623 Station Ave, Center Valley — photo 6"
+          "alt": "Room with a navy accent wall and white windows"
         },
         {
           "n": 42,
           "name": "photo-07",
-          "alt": "3623 Station Ave, Center Valley — photo 7"
+          "alt": "Rear of the brick home with a white-sided addition"
         },
         {
           "n": 49,
           "name": "photo-08",
-          "alt": "3623 Station Ave, Center Valley — photo 8"
+          "alt": "Station Avenue street sign at the corner near the home"
         }
       ]
     }

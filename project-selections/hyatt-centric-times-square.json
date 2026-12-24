@@ -14,9 +14,10 @@
     "Hotel photography",
     "Interior photography"
   ],
-  "description": "Rooms, suites and event spaces at Hyatt Centric Times Square, across two shoots.",
+  "description": "Hotel photography of rooms, suites, dining and event spaces at Hyatt Centric Times Square in New York, NY, photographed by OM Media across two shoots.",
   "intro": [
-    "A Midtown hotel photographed twice: guest rooms with their city views, the bathrooms, the meeting rooms and the lobby café."
+    "OM Media photographed Hyatt Centric Times Square in October 2023 and August 2022.",
+    "The photos show guest rooms with city views, dark-tiled bathrooms, the lobby bar and market, grab-and-go food, a suite living room and a long boardroom table set for meetings."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Hyatt Centric Times Square — photo 1"
+          "alt": "Guest room with a white bed and floor-to-ceiling window"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "Hyatt Centric Times Square — photo 2"
+          "alt": "Bathroom with a glass shower and dark vanity"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "Hyatt Centric Times Square — photo 3"
+          "alt": "Bathroom with black tile and a white tub"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "Hyatt Centric Times Square — photo 4"
+          "alt": "Desk area with a colourful wall graphic"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "Hyatt Centric Times Square — photo 5"
+          "alt": "Bedside with a wood headboard and lamp"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "Hyatt Centric Times Square — photo 6"
+          "alt": "Lobby bar with tables and moody lighting"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "Hyatt Centric Times Square — photo 7"
+          "alt": "Hotel market and lounge with seating"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "Hyatt Centric Times Square — photo 8"
+          "alt": "Grab-and-go pastries and canned drinks"
         }
       ]
     },
@@ -82,42 +83,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Hyatt Centric Times Square — photo 1"
+          "alt": "Suite living area with a desk and armchair"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "Hyatt Centric Times Square — photo 2"
+          "alt": "King room with a blue rug and city-view window"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "Hyatt Centric Times Square — photo 3"
+          "alt": "Guest room with a wall of windows facing city towers"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "Hyatt Centric Times Square — photo 4"
+          "alt": "Bathroom with a long vanity and dark tile"
         },
         {
           "n": 30,
           "name": "photo-05",
-          "alt": "Hyatt Centric Times Square — photo 5"
+          "alt": "Room key card on a counter"
         },
         {
           "n": 37,
           "name": "photo-06",
-          "alt": "Hyatt Centric Times Square — photo 6"
+          "alt": "Long meeting room table set for an event"
         },
         {
           "n": 45,
           "name": "photo-07",
-          "alt": "Hyatt Centric Times Square — photo 7"
+          "alt": "Boardroom with a wooden table and screen"
         },
         {
           "n": 52,
           "name": "photo-08",
-          "alt": "Hyatt Centric Times Square — photo 8"
+          "alt": "Suite living room with a leather sofa and skyline view"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-august-2023-2",
-  "title": "A Home in Philadelphia — August 2023 (2)",
+  "title": "A Victorian with Rich Original Woodwork — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in August 2023.",
+  "description": "Photography of a Victorian home with rich original woodwork, a blue-walled dining room and a cosy living room in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia home in August 2023.",
+    "The photos show a living room with a teal sofa and carved wood staircase, a wood-panelled vestibule, a dining room with blue walls and dark wainscoting, a closet, a blue bedroom, a family room with a wood mantel and a bathroom."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Living room with a teal sofa and carved wood staircase"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Wood-panelled vestibule with a front door"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Dining room with a wood table and kitchen beyond"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Dining room with blue walls and dark wainscoting"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Closet with colourful shirts and wood door"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Bedroom with blue walls and a patterned quilt"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Family room with a wood mantel and television"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Bathroom with a tiled tub and wood door"
         }
       ]
     }

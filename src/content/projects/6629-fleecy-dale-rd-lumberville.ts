@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "6629-fleecy-dale-rd-lumberville",
   title: "6629 Fleecy Dale Rd, Lumberville",
   description:
-    "6629 Fleecy Dale Rd in Lumberville — listing photography for Linda Danese, October 2023.",
+    "Real estate photography of 6629 Fleecy Dale Rd, a red-shuttered colonial with a beamed living room and sweeping river-valley views in Lumberville, PA, listed by Linda Danese and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Linda Danese's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 6629 Fleecy Dale Rd in October 2023.",
+    "The photos show a classic colonial facade with red shutters, a wood-cabinet kitchen, a living room under exposed ceiling beams, a winding staircase and aerial views over autumn woods and the Delaware River.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "6629 Fleecy Dale Rd, Lumberville — photo 1"),
-    image("main", "02-photo-02.jpg", "6629 Fleecy Dale Rd, Lumberville — photo 2"),
-    image("main", "03-photo-03.jpg", "6629 Fleecy Dale Rd, Lumberville — photo 3"),
-    image("main", "04-photo-04.jpg", "6629 Fleecy Dale Rd, Lumberville — photo 4"),
-    image("main", "05-photo-05.jpg", "6629 Fleecy Dale Rd, Lumberville — photo 5"),
-    image("main", "06-photo-06.jpg", "6629 Fleecy Dale Rd, Lumberville — photo 6"),
-    image("main", "07-photo-07.jpg", "6629 Fleecy Dale Rd, Lumberville — photo 7"),
-    image("main", "08-photo-08.jpg", "6629 Fleecy Dale Rd, Lumberville — photo 8"),
+    image("main", "01-photo-01.jpg", "Front of a colonial home with red shutters and window boxes, framed by autumn trees"),
+    image("main", "02-photo-02.jpg", "Side view of the home and detached garage among fall foliage"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets, black appliances and a built-in glass-front hutch"),
+    image("main", "04-photo-04.jpg", "Living room with exposed wooden ceiling beams, blue window valances and a grey sofa"),
+    image("main", "05-photo-05.jpg", "Powder room with a white vanity, oval mirror and yellow walls"),
+    image("main", "06-photo-06.jpg", "Winding staircase with dark treads and white risers seen from above"),
+    image("main", "07-photo-07.jpg", "Aerial view of a rocky hillside covered in autumn colour"),
+    image("main", "08-photo-08.jpg", "Aerial view of the Delaware River valley with fall foliage stretching to the horizon"),
   ],
 };

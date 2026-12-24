@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1127 Longwood Dr in Quakertown — listing photography for Clinton Polchan, September 2023.",
+  "description": "Real estate photography of 1127 Longwood Dr, a family home with a white kitchen, a sunroom and a big backyard in Quakertown, PA, listed by Clinton Polchan and photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1127 Longwood Dr in September 2023.",
+    "The photos show a two-storey foyer with a wood staircase, a white kitchen with a dining area, a sunroom under a vaulted ceiling, a bathroom, a two-car garage and a wide green backyard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1127 Longwood Dr, Quakertown — photo 1"
+          "alt": "Two-storey foyer with a wood staircase"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "1127 Longwood Dr, Quakertown — photo 2"
+          "alt": "White kitchen and dining area with a chandelier"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "1127 Longwood Dr, Quakertown — photo 3"
+          "alt": "White kitchen with a tile backsplash and stainless appliances"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "1127 Longwood Dr, Quakertown — photo 4"
+          "alt": "Sunroom with a vaulted ceiling and red sofa"
         },
         {
           "n": 21,
           "name": "photo-05",
-          "alt": "1127 Longwood Dr, Quakertown — photo 5"
+          "alt": "Room with closet doors and decor"
         },
         {
           "n": 26,
           "name": "photo-06",
-          "alt": "1127 Longwood Dr, Quakertown — photo 6"
+          "alt": "Bathroom with a wood vanity and red valance"
         },
         {
           "n": 31,
           "name": "photo-07",
-          "alt": "1127 Longwood Dr, Quakertown — photo 7"
+          "alt": "Two-car garage with a wood-look door"
         },
         {
           "n": 36,
           "name": "photo-08",
-          "alt": "1127 Longwood Dr, Quakertown — photo 8"
+          "alt": "Wide backyard lawn with a play set"
         }
       ]
     }

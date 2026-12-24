@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "917-acadia-dr-turnersville",
   title: "917 Acadia Dr, Turnersville",
   description:
-    "917 Acadia Dr in Turnersville — listing photography for Juliana Martell, October 2023.",
+    "Real estate photography of 917 Acadia Dr, a brick-front colonial with a game room and a backyard deck in Turnersville, NJ, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 917 Acadia Dr in October 2023.",
+    "The photos show a brick-and-siding colonial, a living room with a fireplace and piano, a wood kitchen, a game room with a pool table, a modern bathroom and a deck off the back of the home.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "917 Acadia Dr, Turnersville — photo 1"),
-    image("main", "02-photo-02.jpg", "917 Acadia Dr, Turnersville — photo 2"),
-    image("main", "03-photo-03.jpg", "917 Acadia Dr, Turnersville — photo 3"),
-    image("main", "04-photo-04.jpg", "917 Acadia Dr, Turnersville — photo 4"),
-    image("main", "05-photo-05.jpg", "917 Acadia Dr, Turnersville — photo 5"),
-    image("main", "06-photo-06.jpg", "917 Acadia Dr, Turnersville — photo 6"),
-    image("main", "07-photo-07.jpg", "917 Acadia Dr, Turnersville — photo 7"),
-    image("main", "08-photo-08.jpg", "917 Acadia Dr, Turnersville — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick-front colonial with a garage and front lawn"),
+    image("main", "02-photo-02.jpg", "Living room with a fireplace, piano and hardwood floors"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets and a ceiling light"),
+    image("main", "04-photo-04.jpg", "Game room with a pool table and red carpet"),
+    image("main", "05-photo-05.jpg", "Laundry room with teal walls and white machines"),
+    image("main", "06-photo-06.jpg", "Bathroom with a dark vanity and grey walls"),
+    image("main", "07-photo-07.jpg", "Bedroom with a ceiling fan and window"),
+    image("main", "08-photo-08.jpg", "Back deck and patio behind the white-sided home"),
   ],
 };

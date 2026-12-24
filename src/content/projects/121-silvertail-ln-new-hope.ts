@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "121-silvertail-ln-new-hope",
   title: "121 Silvertail Ln, New Hope",
   description:
-    "121 Silvertail Ln in New Hope — listing photography for Sarah Peters, August 2023.",
+    "Real estate photography of 121 Silvertail Ln, a stone-and-siding home with a screened porch and wooded valley views in New Hope, PA, listed by Sarah Peters and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Sarah Peters's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 121 Silvertail Ln in August 2023.",
+    "The photos show the home on a landscaped lot, an aerial view over the wooded valley, a burgundy front door set in stone, a living room with a tray ceiling, a screened porch, a maple kitchen and a paver patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "121 Silvertail Ln, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "121 Silvertail Ln, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "121 Silvertail Ln, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "121 Silvertail Ln, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "121 Silvertail Ln, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "121 Silvertail Ln, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "121 Silvertail Ln, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "121 Silvertail Ln, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone-and-siding home on a landscaped lot"),
+    image("main", "02-photo-02.jpg", "Aerial view of the neighbourhood and wooded valley"),
+    image("main", "03-photo-03.jpg", "Burgundy front door set in a stone entry"),
+    image("main", "04-photo-04.jpg", "Living room with a tray ceiling and leather sofas"),
+    image("main", "05-photo-05.jpg", "Screened porch with a dining set overlooking trees"),
+    image("main", "06-photo-06.jpg", "Powder room with a round mirror and pedestal sink"),
+    image("main", "07-photo-07.jpg", "Maple kitchen with a dining table"),
+    image("main", "08-photo-08.jpg", "Rear of the home with a paver patio"),
   ],
 };

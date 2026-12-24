@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A shopping centre and office building in Springfield, NJ, by Larken Associates.",
+  "description": "Commercial photography of a shopping centre and office building in Springfield, NJ, for Larken Associates, photographed by OM Media from the ground and the air.",
   "intro": [
-    "Retail and office frontage, photographed for the leasing team."
+    "OM Media photographed this Springfield shopping centre for Larken Associates in October 2023.",
+    "The photos show the retail storefronts and parking field, a pylon sign at the entrance, a Sherwin-Williams storefront and aerial views of the adjoining office building."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Shopping Centre — Springfield — photo 1"
+          "alt": "Shopping centre storefronts behind a full parking lot"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A Shopping Centre — Springfield — photo 2"
+          "alt": "Row of retail storefronts with parked cars"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A Shopping Centre — Springfield — photo 3"
+          "alt": "Storefronts including a Dollar Tree under a sunny sky"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A Shopping Centre — Springfield — photo 4"
+          "alt": "Retail row with green awnings and parking spaces"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "A Shopping Centre — Springfield — photo 5"
+          "alt": "Pylon sign at the shopping centre entrance"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "A Shopping Centre — Springfield — photo 6"
+          "alt": "Sherwin-Williams Paints storefront"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "A Shopping Centre — Springfield — photo 7"
+          "alt": "Aerial view of the shopping centre and its parking lot"
         },
         {
           "n": 29,
           "name": "photo-08",
-          "alt": "A Shopping Centre — Springfield — photo 8"
+          "alt": "Aerial view of a multi-storey office building surrounded by trees"
         }
       ]
     }

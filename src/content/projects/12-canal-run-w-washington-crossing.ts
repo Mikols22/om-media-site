@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "12-canal-run-w-washington-crossing",
   title: "12 Canal Run W, Washington Crossing",
   description:
-    "12 Canal Run W in Washington Crossing — listing photography for Dave Marcolla, October 2023.",
+    "Real estate photography of 12 Canal Run W, a two-storey colonial with a formal dining room and a white kitchen in Washington Crossing, PA, listed by Dave Marcolla and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dave Marcolla's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 12 Canal Run W in October 2023.",
+    "The photos show a colonial on a broad lawn, a dining room with a chandelier and china cabinet, a white kitchen with stainless appliances, a family room with built-in shelves and a backyard deck.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "12 Canal Run W, Washington Crossing — photo 1"),
-    image("main", "02-photo-02.jpg", "12 Canal Run W, Washington Crossing — photo 2"),
-    image("main", "03-photo-03.jpg", "12 Canal Run W, Washington Crossing — photo 3"),
-    image("main", "04-photo-04.jpg", "12 Canal Run W, Washington Crossing — photo 4"),
-    image("main", "05-photo-05.jpg", "12 Canal Run W, Washington Crossing — photo 5"),
-    image("main", "06-photo-06.jpg", "12 Canal Run W, Washington Crossing — photo 6"),
-    image("main", "07-photo-07.jpg", "12 Canal Run W, Washington Crossing — photo 7"),
-    image("main", "08-photo-08.jpg", "12 Canal Run W, Washington Crossing — photo 8"),
+    image("main", "01-photo-01.jpg", "Front of a colonial home across a wide lawn"),
+    image("main", "02-photo-02.jpg", "Dining room with a wood table, chandelier and china cabinet"),
+    image("main", "03-photo-03.jpg", "White kitchen with a stainless refrigerator and double wall ovens"),
+    image("main", "04-photo-04.jpg", "Family room with built-in shelving, a rocking chair and leather seating"),
+    image("main", "05-photo-05.jpg", "Bathroom with a white tub and window"),
+    image("main", "06-photo-06.jpg", "Bathroom vanity with blue walls and a framed print"),
+    image("main", "07-photo-07.jpg", "Two-car garage with workbenches and storage"),
+    image("main", "08-photo-08.jpg", "Back of the home with a deck overlooking the lawn"),
   ],
 };

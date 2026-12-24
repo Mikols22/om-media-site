@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A white kitchen, laundry and den in Newtown by Kate Lee Designs.",
+  "description": "Interior design photography of a white kitchen, laundry room and den in Newtown, PA, designed by Kate Lee Designs and photographed by OM Media.",
   "intro": [
-    "Practical rooms made beautiful: a white kitchen with natural oak, a laundry with storage and a leather-chaired den."
+    "OM Media photographed this Newtown project for Kate Lee Designs in September 2023.",
+    "The photos show a white kitchen with a natural-wood island, a laundry room with oak cabinets, a den with a white sectional and patterned pillows, brushed-gold faucets on marble and a built-in white bar."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Kitchen and Laundry — Newtown — photo 1"
+          "alt": "White kitchen with a natural-wood island and bar stools"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A Kitchen and Laundry — Newtown — photo 2"
+          "alt": "Kitchen counter with a plant and white cabinets"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "A Kitchen and Laundry — Newtown — photo 3"
+          "alt": "Laundry room with oak cabinets and front-loading machines"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "A Kitchen and Laundry — Newtown — photo 4"
+          "alt": "Den with a white sectional, patterned pillows and open shelving"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "A Kitchen and Laundry — Newtown — photo 5"
+          "alt": "Brushed-gold faucet on a marble counter"
         },
         {
           "n": 28,
           "name": "photo-06",
-          "alt": "A Kitchen and Laundry — Newtown — photo 6"
+          "alt": "Grey console cabinet beneath a framed green artwork"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "A Kitchen and Laundry — Newtown — photo 7"
+          "alt": "Built-in white bar with open shelves"
         },
         {
           "n": 39,
           "name": "photo-08",
-          "alt": "A Kitchen and Laundry — Newtown — photo 8"
+          "alt": "White vase of greenery on a marble counter"
         }
       ]
     }

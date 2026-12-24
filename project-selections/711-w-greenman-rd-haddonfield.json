@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "711 W Greenman Rd in Haddonfield — listing photography for Caryn Black, September 2023.",
+  "description": "Real estate photography of 711 W Greenman Rd, a brick colonial with a fireplace living room and a fenced backyard in Haddonfield, NJ, listed by Caryn Black and photographed by OM Media.",
   "intro": [
-    "Photographed for Caryn Black's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 711 W Greenman Rd in September 2023.",
+    "The photos show a brick colonial on a landscaped lot, a living room with a fireplace, a dining room with a farmhouse table, a white kitchen, a bright nursery and a fenced green yard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "711 W Greenman Rd, Haddonfield — photo 1"
+          "alt": "Brick colonial with a front walkway and landscaping"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "711 W Greenman Rd, Haddonfield — photo 2"
+          "alt": "Rear of the home with a patio and lawn"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "711 W Greenman Rd, Haddonfield — photo 3"
+          "alt": "Living room with a fireplace and white sofa"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "711 W Greenman Rd, Haddonfield — photo 4"
+          "alt": "Dining room with a farmhouse table and wood floors"
         },
         {
           "n": 30,
           "name": "photo-05",
-          "alt": "711 W Greenman Rd, Haddonfield — photo 5"
+          "alt": "Kitchen and breakfast area with white cabinets"
         },
         {
           "n": 37,
           "name": "photo-06",
-          "alt": "711 W Greenman Rd, Haddonfield — photo 6"
+          "alt": "Bedroom with a crib and white bedding"
         },
         {
           "n": 45,
           "name": "photo-07",
-          "alt": "711 W Greenman Rd, Haddonfield — photo 7"
+          "alt": "Laundry area in the lower level"
         },
         {
           "n": 52,
           "name": "photo-08",
-          "alt": "711 W Greenman Rd, Haddonfield — photo 8"
+          "alt": "Fenced backyard lawn"
         }
       ]
     }

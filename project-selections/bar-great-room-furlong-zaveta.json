@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A house in Furlong by Zaveta Custom Homes — a blue-topped bar, a stone fireplace and a sweeping stair.",
+  "description": "Interior and exterior photography of a custom home in Furlong, PA, by Zaveta Custom Homes, with a large kitchen island, a sweeping staircase and a stone outdoor fireplace, photographed by OM Media.",
   "intro": [
-    "Rich materials throughout: a bar with a blue counter, timber built-ins and a stone hearth."
+    "OM Media photographed this Furlong home for Zaveta Custom Homes in October 2023.",
+    "The photos show a sweeping open staircase, a white kitchen with a large wood island and professional range, a stone outdoor fireplace and the home's rear elevation above landscaped gardens."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Bar and Great Room — Furlong — photo 1"
+          "alt": "Tall entry with an open staircase"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A Bar and Great Room — Furlong — photo 2"
+          "alt": "White kitchen with a large wood island and bar stools"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "A Bar and Great Room — Furlong — photo 3"
+          "alt": "Staircase with dark treads and white balusters"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "A Bar and Great Room — Furlong — photo 4"
+          "alt": "Kitchen range with a stainless hood and white cabinets"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "A Bar and Great Room — Furlong — photo 5"
+          "alt": "Staircase rising through the two-storey entry"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "A Bar and Great Room — Furlong — photo 6"
+          "alt": "Stone outdoor fireplace with a gravel patio"
         },
         {
           "n": 41,
           "name": "photo-07",
-          "alt": "A Bar and Great Room — Furlong — photo 7"
+          "alt": "Rear of the home above a pool and gardens"
         },
         {
           "n": 48,
           "name": "photo-08",
-          "alt": "A Bar and Great Room — Furlong — photo 8"
+          "alt": "Side of the home with landscaped beds"
         }
       ]
     }

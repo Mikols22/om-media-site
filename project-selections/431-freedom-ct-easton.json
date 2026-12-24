@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "431 Freedom Ct in Easton — listing photography for Devon LeCompte, September 2023.",
+  "description": "Real estate photography of 431 Freedom Ct, a new-construction home with a white kitchen and bright open rooms in Easton, PA, listed by Devon LeCompte and photographed by OM Media.",
   "intro": [
-    "Photographed for Devon LeCompte's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 431 Freedom Ct in September 2023.",
+    "The photos show a new farmhouse-style home, a white kitchen with an island and stainless appliances, a mudroom bench, a white-tiled bathroom and bright bedrooms with ceiling fans and plank floors."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "431 Freedom Ct, Easton — photo 1"
+          "alt": "New farmhouse-style home with a front porch"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "431 Freedom Ct, Easton — photo 2"
+          "alt": "White kitchen with an island and pendant light"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "431 Freedom Ct, Easton — photo 3"
+          "alt": "White kitchen with a stainless range"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "431 Freedom Ct, Easton — photo 4"
+          "alt": "Mudroom with a built-in bench and hooks"
         },
         {
           "n": 13,
           "name": "photo-05",
-          "alt": "431 Freedom Ct, Easton — photo 5"
+          "alt": "Bathroom with white subway tile and a window"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "431 Freedom Ct, Easton — photo 6"
+          "alt": "Bedroom with a ceiling fan and plank floors"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "431 Freedom Ct, Easton — photo 7"
+          "alt": "Bedroom with a ceiling fan and window"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "431 Freedom Ct, Easton — photo 8"
+          "alt": "Side door of the home with grey siding"
         }
       ]
     }

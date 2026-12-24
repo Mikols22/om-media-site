@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "5342-old-easton-rd-doylestown",
   title: "5342 Old Easton Rd, Doylestown",
   description:
-    "5342 Old Easton Rd in Doylestown — listing photography for Marissa Holmes, October 2023.",
+    "Real estate photography of 5342 Old Easton Rd, a new white farmhouse-style home with an open staircase and a large kitchen island in Doylestown, PA, listed by Marissa Holmes and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -49,22 +49,23 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Marissa Holmes's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 5342 Old Easton Rd in October 2023, with construction-stage exterior views from October 2022.",
+    "The photos show a white farmhouse-style exterior with a front porch, an open staircase, a kitchen with a wood island and pendant lights, light wood floors, a double-sink bathroom and a walk-in closet.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "5342 Old Easton Rd, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "5342 Old Easton Rd, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "5342 Old Easton Rd, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "5342 Old Easton Rd, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "5342 Old Easton Rd, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "5342 Old Easton Rd, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "5342 Old Easton Rd, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "5342 Old Easton Rd, Doylestown — photo 8"),
-    image("s753282", "01-photo-01.jpg", "5342 Old Easton Rd, Doylestown — photo 1"),
-    image("s753282", "02-photo-02.jpg", "5342 Old Easton Rd, Doylestown — photo 2"),
-    image("s753282", "03-photo-03.jpg", "5342 Old Easton Rd, Doylestown — photo 3"),
-    image("s753282", "04-photo-04.jpg", "5342 Old Easton Rd, Doylestown — photo 4"),
-    image("s753282", "05-photo-05.jpg", "5342 Old Easton Rd, Doylestown — photo 5"),
+    image("main", "01-photo-01.jpg", "Front of a new white farmhouse-style home with a covered porch"),
+    image("main", "02-photo-02.jpg", "Entry with an open staircase and light wood floors"),
+    image("main", "03-photo-03.jpg", "Kitchen with a wood island, white cabinets and pendant lights"),
+    image("main", "04-photo-04.jpg", "Bright living area with large windows and light wood floors"),
+    image("main", "05-photo-05.jpg", "Bathroom with a double-sink dark wood vanity"),
+    image("main", "06-photo-06.jpg", "Bedroom with a ceiling fan and large windows"),
+    image("main", "07-photo-07.jpg", "Walk-in closet with white shelving"),
+    image("main", "08-photo-08.jpg", "Side view of the finished home on a green lawn"),
+    image("s753282", "01-photo-01.jpg", "Construction-stage view of the home with a red-trimmed porch"),
+    image("s753282", "02-photo-02.jpg", "Construction-stage view of the side of the home"),
+    image("s753282", "03-photo-03.jpg", "Construction-stage view of the rear of the home"),
+    image("s753282", "04-photo-04.jpg", "Construction-stage view of the home and garage"),
+    image("s753282", "05-photo-05.jpg", "Construction-stage view of the front porch and gables"),
   ],
 };

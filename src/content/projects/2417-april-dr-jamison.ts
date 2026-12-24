@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2417-april-dr-jamison",
   title: "2417 April Dr, Jamison",
   description:
-    "2417 April Dr in Jamison — listing photography for Stacy Hilman, September 2023.",
+    "Real estate photography of 2417 April Dr, a white colonial with a chef's kitchen, a home gym and a covered patio in Jamison, PA, listed by Stacy Hilman and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stacy Hilman's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2417 April Dr in September 2023.",
+    "The photos show a white colonial on a manicured lawn, a bright living room, a white kitchen with a professional range and pot filler, a family room under a vaulted beamed ceiling, a home gym and a covered patio overlooking the yard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2417 April Dr, Jamison — photo 1"),
-    image("main", "02-photo-02.jpg", "2417 April Dr, Jamison — photo 2"),
-    image("main", "03-photo-03.jpg", "2417 April Dr, Jamison — photo 3"),
-    image("main", "04-photo-04.jpg", "2417 April Dr, Jamison — photo 4"),
-    image("main", "05-photo-05.jpg", "2417 April Dr, Jamison — photo 5"),
-    image("main", "06-photo-06.jpg", "2417 April Dr, Jamison — photo 6"),
-    image("main", "07-photo-07.jpg", "2417 April Dr, Jamison — photo 7"),
-    image("main", "08-photo-08.jpg", "2417 April Dr, Jamison — photo 8"),
+    image("main", "01-photo-01.jpg", "White colonial with a manicured front lawn"),
+    image("main", "02-photo-02.jpg", "Living room with white walls and comfortable seating"),
+    image("main", "03-photo-03.jpg", "White kitchen with a professional range, pot filler and tile backsplash"),
+    image("main", "04-photo-04.jpg", "Family room with a vaulted beamed ceiling and fireplace"),
+    image("main", "05-photo-05.jpg", "Home gym with equipment and rubber flooring"),
+    image("main", "06-photo-06.jpg", "Bedroom with a large window and seating area"),
+    image("main", "07-photo-07.jpg", "Covered patio with outdoor sofas overlooking the yard"),
+    image("main", "08-photo-08.jpg", "Paver patio with a fire pit and seating"),
   ],
 };

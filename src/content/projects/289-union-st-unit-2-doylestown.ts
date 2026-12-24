@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "289-union-st-unit-2-doylestown",
   title: "289 Union St unit 2, Doylestown",
   description:
-    "289 Union St unit 2 in Doylestown — listing photography for Clinton Polchan, October 2023.",
+    "Real estate photography of 289 Union St unit 2, a freshly painted townhome with a green backyard in Doylestown, PA, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 289 Union St unit 2 in October 2023.",
+    "The photos show a grey-sided home on a leafy street, a private lawn and patio, a bright bathroom, an unfinished lower level ready to customize and clean white rooms with hardwood floors.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "289 Union St unit 2, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "289 Union St unit 2, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "289 Union St unit 2, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "289 Union St unit 2, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "289 Union St unit 2, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "289 Union St unit 2, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "289 Union St unit 2, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "289 Union St unit 2, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Front of a grey-sided townhome with a walkway and trees"),
+    image("main", "02-photo-02.jpg", "Driveway and side lawn of the home"),
+    image("main", "03-photo-03.jpg", "Backyard lawn with a concrete patio"),
+    image("main", "04-photo-04.jpg", "Unfinished lower level with exposed ceiling joists"),
+    image("main", "05-photo-05.jpg", "Bathroom with a white tub, grab bar and vanity"),
+    image("main", "06-photo-06.jpg", "Empty room with fresh white walls and grey flooring"),
+    image("main", "07-photo-07.jpg", "Bright bedroom with hardwood floors and a ceiling light"),
+    image("main", "08-photo-08.jpg", "Hallway with white doors and hardwood floors"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "100 Haws Ln in Flourtown — listing photography for Rebecca Morley, September 2023.",
+  "description": "Real estate photography of 100 Haws Ln, a brick cape-style home with a sunroom and a landscaped patio in Flourtown, PA, listed by Rebecca Morley and photographed by OM Media.",
   "intro": [
-    "Photographed for Rebecca Morley's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 100 Haws Ln in September 2023.",
+    "The photos show a brick home with dormers on a green lawn, an aerial view of the lot, a living room with a fireplace and leather sofa, a playroom, a laundry room, a sunroom and a stone patio garden."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "100 Haws Ln, Flourtown — photo 1"
+          "alt": "Brick home with dormers on a green lawn"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "100 Haws Ln, Flourtown — photo 2"
+          "alt": "Aerial view of the home among trees"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "100 Haws Ln, Flourtown — photo 3"
+          "alt": "Living room with a fireplace and leather sofa"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "100 Haws Ln, Flourtown — photo 4"
+          "alt": "Playroom with a ceiling fan and train table"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "100 Haws Ln, Flourtown — photo 5"
+          "alt": "Laundry room with machines and a door"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "100 Haws Ln, Flourtown — photo 6"
+          "alt": "Sunroom with windows and wood floors"
         },
         {
           "n": 35,
           "name": "photo-07",
-          "alt": "100 Haws Ln, Flourtown — photo 7"
+          "alt": "Front lawn and home on a sunny day"
         },
         {
           "n": 41,
           "name": "photo-08",
-          "alt": "100 Haws Ln, Flourtown — photo 8"
+          "alt": "Stone patio garden behind the home"
         }
       ]
     }

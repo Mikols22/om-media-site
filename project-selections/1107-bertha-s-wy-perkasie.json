@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1107 Bertha's Wy in Perkasie — listing photography for Caitlin Deppeler, August 2023.",
+  "description": "Real estate photography of 1107 Bertha's Wy, a family home with a white kitchen and countryside views in Perkasie, PA, listed by Caitlin Deppeler and photographed by OM Media.",
   "intro": [
-    "Photographed for Caitlin Deppeler's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1107 Bertha's Wy in August 2023.",
+    "The photos show aerial views over the neighbourhood and rolling farmland, a family room with a gallery wall, a white kitchen with pendant lights, a nursery, a bathroom with a corner tub and plants."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1107 Bertha's Wy, Perkasie — photo 1"
+          "alt": "Aerial view of the neighbourhood and surrounding farmland"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "1107 Bertha's Wy, Perkasie — photo 2"
+          "alt": "Family room with a gallery wall and leather sofa"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "1107 Bertha's Wy, Perkasie — photo 3"
+          "alt": "White kitchen with pendant lights and an island"
         },
         {
           "n": 26,
           "name": "photo-04",
-          "alt": "1107 Bertha's Wy, Perkasie — photo 4"
+          "alt": "Breakfast area with a chandelier and sliding doors"
         },
         {
           "n": 35,
           "name": "photo-05",
-          "alt": "1107 Bertha's Wy, Perkasie — photo 5"
+          "alt": "Nursery with a dark crib and window"
         },
         {
           "n": 43,
           "name": "photo-06",
-          "alt": "1107 Bertha's Wy, Perkasie — photo 6"
+          "alt": "Bathroom with a corner tub and plants"
         },
         {
           "n": 52,
           "name": "photo-07",
-          "alt": "1107 Bertha's Wy, Perkasie — photo 7"
+          "alt": "Aerial view of the community and green fields"
         },
         {
           "n": 60,
           "name": "photo-08",
-          "alt": "1107 Bertha's Wy, Perkasie — photo 8"
+          "alt": "Family room with framed photos and a staircase"
         }
       ]
     }

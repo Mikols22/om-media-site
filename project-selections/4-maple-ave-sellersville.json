@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "4 Maple Ave in Sellersville — listing photography for Clinton Polchan, August 2023.",
+  "description": "Real estate photography of 4 Maple Ave, a brick Victorian with double porches and an ornate front door in Sellersville, PA, listed by Clinton Polchan and photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 4 Maple Ave in August 2023.",
+    "The photos show a red-brick Victorian with two-storey porches, an arched double front door, a living room with aqua walls, an eat-in kitchen, bright bedrooms and the porches from the street."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "4 Maple Ave, Sellersville — photo 1"
+          "alt": "Brick Victorian with two-storey white porches"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "4 Maple Ave, Sellersville — photo 2"
+          "alt": "Porch with an arched double front door"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "4 Maple Ave, Sellersville — photo 3"
+          "alt": "Living room with aqua walls and a ceiling fan"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "4 Maple Ave, Sellersville — photo 4"
+          "alt": "Eat-in kitchen with wood cabinets"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "4 Maple Ave, Sellersville — photo 5"
+          "alt": "Bedroom with blue curtains"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "4 Maple Ave, Sellersville — photo 6"
+          "alt": "Bedroom with a rocking chair and closet"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "4 Maple Ave, Sellersville — photo 7"
+          "alt": "Bedroom with a patterned quilt and dresser"
         },
         {
           "n": 21,
           "name": "photo-08",
-          "alt": "4 Maple Ave, Sellersville — photo 8"
+          "alt": "Victorian porches seen from the street"
         }
       ]
     }

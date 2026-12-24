@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-perkasie-august-2023",
-  "title": "A Home in Perkasie — August 2023",
+  "title": "A Cape Cod Retreat with Tennis Court — Perkasie",
   "type": "Commercial",
   "locality": "Perkasie, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Perkasie, photographed in August 2023.",
+  "description": "Photography of a Cape Cod-style home with a fireplace living room, a game room and a tennis court in Perkasie, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Perkasie: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Perkasie home in August 2023.",
+    "The photos show a Cape Cod-style home with a three-car garage, a home office, a white kitchen with stainless appliances, a living room with a fireplace, a glass-enclosed shower, a tennis court and a lower-level game room with a pool table."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Perkasie — photo 1"
+          "alt": "Cape Cod-style home with dormers and a garage"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "A home in Perkasie — photo 2"
+          "alt": "Home office with a wood desk"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "A home in Perkasie — photo 3"
+          "alt": "White kitchen with a stainless refrigerator"
         },
         {
           "n": 26,
           "name": "photo-04",
-          "alt": "A home in Perkasie — photo 4"
+          "alt": "Living room with a fireplace and leather sofa"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "A home in Perkasie — photo 5"
+          "alt": "Bathroom with a glass shower and tub"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "A home in Perkasie — photo 6"
+          "alt": "Tennis court surrounded by trees"
         },
         {
           "n": 51,
           "name": "photo-07",
-          "alt": "A home in Perkasie — photo 7"
+          "alt": "Game room with a pool table and televisions"
         },
         {
           "n": 59,
           "name": "photo-08",
-          "alt": "A home in Perkasie — photo 8"
+          "alt": "Lower level with wall-mounted televisions"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-jamison-october-2023",
-  "title": "A Home in Jamison — October 2023",
+  "title": "A Freshly Renovated Space — Jamison",
   "type": "Commercial",
   "locality": "Jamison, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Jamison, photographed in October 2023.",
+  "description": "Photography of a freshly renovated building with bright white rooms and wood-look floors in Jamison, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Jamison: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Jamison property in October 2023.",
+    "The photos show a two-storey building with its own parking lot, a green lawn, and clean, newly finished white rooms with wood-look flooring and plenty of natural light."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Jamison — photo 1"
+          "alt": "Two-storey building with an exterior staircase and a parking lot"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A home in Jamison — photo 2"
+          "alt": "Green lawn and trees beside the property"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "A home in Jamison — photo 3"
+          "alt": "Bright white room with wood-look flooring and two windows"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "A home in Jamison — photo 4"
+          "alt": "Utility room with a sink and new mechanical equipment"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "A home in Jamison — photo 5"
+          "alt": "Empty room with white walls and a window"
         },
         {
           "n": 34,
           "name": "photo-06",
-          "alt": "A home in Jamison — photo 6"
+          "alt": "Room with a window and an open exterior door"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "A home in Jamison — photo 7"
+          "alt": "Bright room with a window and a door to an outside staircase"
         },
         {
           "n": 47,
           "name": "photo-08",
-          "alt": "A home in Jamison — photo 8"
+          "alt": "Wide view of the property, parking and outbuildings under a blue sky"
         }
       ]
     }

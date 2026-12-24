@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "6552-armitage-rd-new-hope",
   title: "6552 Armitage Rd, New Hope",
   description:
-    "6552 Armitage Rd in New Hope — listing photography for Dana Lansing, August 2023.",
+    "Real estate photography of 6552 Armitage Rd, a stone-walled country home with an in-ground pool and countryside views in New Hope, PA, listed by Dana Lansing and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dana Lansing's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 6552 Armitage Rd in August 2023.",
+    "The photos show the home behind stone garden walls, ivy-covered steps, a pool set against greenery, a kitchen with a farmhouse table, a bunk room, a bright bedroom with a beamed ceiling and an aerial view of the rolling land.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "6552 Armitage Rd, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "6552 Armitage Rd, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "6552 Armitage Rd, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "6552 Armitage Rd, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "6552 Armitage Rd, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "6552 Armitage Rd, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "6552 Armitage Rd, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "6552 Armitage Rd, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Country home behind stone garden walls"),
+    image("main", "02-photo-02.jpg", "Ivy-covered stone steps in the garden"),
+    image("main", "03-photo-03.jpg", "Side of the home with a dormer and driveway"),
+    image("main", "04-photo-04.jpg", "In-ground pool surrounded by greenery"),
+    image("main", "05-photo-05.jpg", "Kitchen with a farmhouse table and white beams"),
+    image("main", "06-photo-06.jpg", "Bunk room with built-in beds"),
+    image("main", "07-photo-07.jpg", "Bedroom with a white beamed ceiling"),
+    image("main", "08-photo-08.jpg", "Aerial view of the property and rolling fields"),
   ],
 };

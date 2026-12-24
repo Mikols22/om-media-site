@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "6535-greenhill-rd-lumberville",
   title: "6535 Greenhill Rd, Lumberville",
   description:
-    "6535 Greenhill Rd in Lumberville — listing photography for Lisa Povlow, September 2023.",
+    "Real estate photography of 6535 Greenhill Rd, a brick colonial with a wood-panelled study and open meadow views in Lumberville, PA, listed by Lisa Povlow and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Lisa Povlow's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 6535 Greenhill Rd in September 2023.",
+    "The photos show a brick colonial among mature trees, an entry with a grandfather clock and staircase, a modern grey kitchen, a knotty-pine study, a long barn interior with exposed beams and a sunlit meadow.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "6535 Greenhill Rd, Lumberville — photo 1"),
-    image("main", "02-photo-02.jpg", "6535 Greenhill Rd, Lumberville — photo 2"),
-    image("main", "03-photo-03.jpg", "6535 Greenhill Rd, Lumberville — photo 3"),
-    image("main", "04-photo-04.jpg", "6535 Greenhill Rd, Lumberville — photo 4"),
-    image("main", "05-photo-05.jpg", "6535 Greenhill Rd, Lumberville — photo 5"),
-    image("main", "06-photo-06.jpg", "6535 Greenhill Rd, Lumberville — photo 6"),
-    image("main", "07-photo-07.jpg", "6535 Greenhill Rd, Lumberville — photo 7"),
-    image("main", "08-photo-08.jpg", "6535 Greenhill Rd, Lumberville — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick colonial surrounded by mature trees"),
+    image("main", "02-photo-02.jpg", "Entry with a grandfather clock, fireplace and staircase"),
+    image("main", "03-photo-03.jpg", "Grey kitchen with an island and black appliances"),
+    image("main", "04-photo-04.jpg", "Bathroom with grey tile and a round mirror"),
+    image("main", "05-photo-05.jpg", "Knotty-pine study with a desk and window"),
+    image("main", "06-photo-06.jpg", "Lawn and tall trees around the property"),
+    image("main", "07-photo-07.jpg", "Long outbuilding with exposed wooden ceiling beams"),
+    image("main", "08-photo-08.jpg", "Sunlit meadow and fields at the edge of the property"),
   ],
 };

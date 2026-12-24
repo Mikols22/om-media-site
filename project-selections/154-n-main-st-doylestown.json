@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "154 N Main St in Doylestown — listing photography for Ryan Cortez, September 2023.",
+  "description": "Real estate photography of 154 N Main St, a historic stone building with stately offices and a brick-arched courtyard in Doylestown, PA, listed by Ryan Cortez and photographed by OM Media.",
   "intro": [
-    "Photographed for Ryan Cortez's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 154 N Main St in September 2023.",
+    "The photos show carved double entry doors, the stone building on Main Street, office rooms with chandeliers and beamed ceilings, a brick arcade courtyard and an aerial view of the surrounding town."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "154 N Main St, Doylestown — photo 1"
+          "alt": "Carved wooden double doors set in stone"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "154 N Main St, Doylestown — photo 2"
+          "alt": "Historic stone building along North Main Street"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "154 N Main St, Doylestown — photo 3"
+          "alt": "Office with a chandelier, red armchairs and a fireplace"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "154 N Main St, Doylestown — photo 4"
+          "alt": "Office with a beamed ceiling and conference table"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "154 N Main St, Doylestown — photo 5"
+          "alt": "Bright office with a desk and bookcase"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "154 N Main St, Doylestown — photo 6"
+          "alt": "Office with a chandelier, desk and window"
         },
         {
           "n": 60,
           "name": "photo-07",
-          "alt": "154 N Main St, Doylestown — photo 7"
+          "alt": "Brick arcade with arches beside a courtyard"
         },
         {
           "n": 70,
           "name": "photo-08",
-          "alt": "154 N Main St, Doylestown — photo 8"
+          "alt": "Aerial view of the building and downtown Doylestown"
         }
       ]
     }

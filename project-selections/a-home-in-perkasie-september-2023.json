@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-perkasie-september-2023",
-  "title": "A Home in Perkasie — September 2023",
+  "title": "A Modern Farmhouse with a Pool — Perkasie",
   "type": "Commercial",
   "locality": "Perkasie, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Perkasie, photographed in September 2023.",
+  "description": "Photography of a modern farmhouse-style home with a pool, a large kitchen island and a finished lower level in Perkasie, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Perkasie: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Perkasie home in September 2023.",
+    "The photos show a grey-and-white farmhouse-style home on a wide lawn, an in-ground pool facing open fields, a kitchen with a large island and lantern pendants, bright bedrooms, a modern bath and the pool lit up at dusk."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Perkasie — photo 1"
+          "alt": "Farmhouse-style home on a broad front lawn"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "A home in Perkasie — photo 2"
+          "alt": "Home and driveway from the side"
         },
         {
           "n": 24,
           "name": "photo-03",
-          "alt": "A home in Perkasie — photo 3"
+          "alt": "In-ground pool on a lawn facing open fields"
         },
         {
           "n": 35,
           "name": "photo-04",
-          "alt": "A home in Perkasie — photo 4"
+          "alt": "Kitchen with a large island, bar stools and lantern pendants"
         },
         {
           "n": 46,
           "name": "photo-05",
-          "alt": "A home in Perkasie — photo 5"
+          "alt": "Bedroom with wood floors and a television"
         },
         {
           "n": 57,
           "name": "photo-06",
-          "alt": "A home in Perkasie — photo 6"
+          "alt": "Bathroom with a dark vanity and white tile"
         },
         {
           "n": 69,
           "name": "photo-07",
-          "alt": "A home in Perkasie — photo 7"
+          "alt": "Finished lower level with a game table"
         },
         {
           "n": 80,
           "name": "photo-08",
-          "alt": "A home in Perkasie — photo 8"
+          "alt": "Home and pool glowing at dusk"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "500-e-court-st-doylestown",
   title: "500 E Court St, Doylestown",
   description:
-    "500 E Court St in Doylestown — listing photography for Cary Simons, August 2023.",
+    "Real estate photography of 500 E Court St, a shingle-style home with a sunny living room and a wood kitchen in Doylestown, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 500 E Court St in August 2023.",
+    "The photos show an aerial view of the grey shingle-style home among trees, a living room with a wall of windows, a wood kitchen, the backyard lawn, bedrooms with ceiling fans, a finished lower level and a workshop.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "500 E Court St, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "500 E Court St, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "500 E Court St, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "500 E Court St, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "500 E Court St, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "500 E Court St, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "500 E Court St, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "500 E Court St, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of a grey shingle-style home among trees"),
+    image("main", "02-photo-02.jpg", "Living room with a wall of windows and a leather sofa"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets and an island"),
+    image("main", "04-photo-04.jpg", "Rear of the home with a green lawn"),
+    image("main", "05-photo-05.jpg", "Bedroom with a ceiling fan and tray ceiling"),
+    image("main", "06-photo-06.jpg", "Bedroom with soft green walls and a ceiling fan"),
+    image("main", "07-photo-07.jpg", "Finished lower level with a sofa and television"),
+    image("main", "08-photo-08.jpg", "Workshop with shelving and tools"),
   ],
 };

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-califon-july-2023",
-  "title": "A Home in Califon — July 2023",
+  "title": "A Country Colonial with Horse Barn — Califon",
   "type": "Commercial",
   "locality": "Califon, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Califon, photographed in July 2023.",
+  "description": "Photography of a grey colonial with a horse barn, riding ring and green countryside views in Califon, NJ, photographed by OM Media.",
   "intro": [
-    "Residential photography in Califon: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Califon property in July 2023.",
+    "The photos show aerial views of the colonial among rolling hills, the grey home on its lawn, a fenced riding ring, a barn with white fencing and a detached two-car garage."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Califon — photo 1"
+          "alt": "Aerial view of the property among rolling hills"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A home in Califon — photo 2"
+          "alt": "Aerial view of the countryside around the home"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "A home in Califon — photo 3"
+          "alt": "Grey colonial with a lawn and split-rail fence"
         },
         {
           "n": 5,
           "name": "photo-04",
-          "alt": "A home in Califon — photo 4"
+          "alt": "Front of the grey colonial"
         },
         {
           "n": 6,
           "name": "photo-05",
-          "alt": "A home in Califon — photo 5"
+          "alt": "Fenced riding ring beside the barn"
         },
         {
           "n": 7,
           "name": "photo-06",
-          "alt": "A home in Califon — photo 6"
+          "alt": "Aerial view of the home among trees"
         },
         {
           "n": 9,
           "name": "photo-07",
-          "alt": "A home in Califon — photo 7"
+          "alt": "Barn with white fencing"
         },
         {
           "n": 10,
           "name": "photo-08",
-          "alt": "A home in Califon — photo 8"
+          "alt": "Detached two-car garage"
         }
       ]
     }

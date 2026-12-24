@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "white-manor-pool-newtown-zaveta",
   title: "A White Manor and Pool — Newtown",
   description:
-    "A white manor house in Newtown by Zaveta Custom Homes — a long kitchen, a wine wall and a pool over the fields.",
+    "Photography of a white manor house in Newtown, PA, by Zaveta Custom Homes, with a long white kitchen, a moody lounge and a pool and pool house overlooking open fields, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "A bright, crisp house with a glass wine display and a pool looking out across open country.",
+    "OM Media photographed this Newtown manor for Zaveta Custom Homes in September 2023.",
+    "The photos show a white kitchen with a long island and pendant lights, brushed-gold hardware, a dark lounge with a chandelier, a glass shower, a pool with a pool house and aerial views over the fields.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A White Manor and Pool — Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "A White Manor and Pool — Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "A White Manor and Pool — Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "A White Manor and Pool — Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "A White Manor and Pool — Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "A White Manor and Pool — Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "A White Manor and Pool — Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "A White Manor and Pool — Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "White kitchen with a long island, bar stools and pendant lights"),
+    image("main", "02-photo-02.jpg", "Close-up of a stainless range beside gold cabinet hardware"),
+    image("main", "03-photo-03.jpg", "Dark lounge with a chandelier and large windows"),
+    image("main", "04-photo-04.jpg", "Glass-enclosed shower with white tile"),
+    image("main", "05-photo-05.jpg", "Swimming pool and pool house under a blue sky"),
+    image("main", "06-photo-06.jpg", "Pool house entrance with white trim"),
+    image("main", "07-photo-07.jpg", "Aerial view of the manor across wide lawns"),
+    image("main", "08-photo-08.jpg", "Aerial view of the grounds and surrounding fields"),
   ],
 };

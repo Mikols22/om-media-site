@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "510 Laurel Hill Rd in Bangor — listing photography for Devon LeCompte, August 2023.",
+  "description": "Real estate photography of 510 Laurel Hill Rd, a country home with a horse barn and open acreage in Bangor, PA, listed by Devon LeCompte and photographed by OM Media.",
   "intro": [
-    "Photographed for Devon LeCompte's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 510 Laurel Hill Rd in August 2023.",
+    "The photos show the home across a wide lawn, a family room with a fireplace and hardwood floors, a bathroom with a blue wainscot, a timber horse barn with stalls and aerial views of the barns and pastures."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "510 Laurel Hill Rd, Bangor — photo 1"
+          "alt": "Two-storey home across a wide green lawn"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "510 Laurel Hill Rd, Bangor — photo 2"
+          "alt": "Family room with a fireplace, blue sofa and hardwood floors"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "510 Laurel Hill Rd, Bangor — photo 3"
+          "alt": "Upstairs hallway with a wood stair railing"
         },
         {
           "n": 24,
           "name": "photo-04",
-          "alt": "510 Laurel Hill Rd, Bangor — photo 4"
+          "alt": "Bathroom with blue wainscoting and a dark mirror"
         },
         {
           "n": 31,
           "name": "photo-05",
-          "alt": "510 Laurel Hill Rd, Bangor — photo 5"
+          "alt": "Horse barn aisle with green stall fronts"
         },
         {
           "n": 39,
           "name": "photo-06",
-          "alt": "510 Laurel Hill Rd, Bangor — photo 6"
+          "alt": "Aerial view of the home, barn and pasture"
         },
         {
           "n": 46,
           "name": "photo-07",
-          "alt": "510 Laurel Hill Rd, Bangor — photo 7"
+          "alt": "Aerial view of outbuildings among green fields"
         },
         {
           "n": 54,
           "name": "photo-08",
-          "alt": "510 Laurel Hill Rd, Bangor — photo 8"
+          "alt": "Bright bedroom with two windows and wood floors"
         }
       ]
     }

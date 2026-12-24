@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2226 Latona St in Philadelphia — listing photography for Caitlin Deppeler, August 2023.",
+  "description": "Real estate photography of 2226 Latona St, a modern rowhome with a walk-in closet and a private patio in Philadelphia, PA, listed by Caitlin Deppeler and photographed by OM Media.",
   "intro": [
-    "Photographed for Caitlin Deppeler's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2226 Latona St in August 2023.",
+    "The photos show the home on a street of brick rowhomes, aerial views of the block, a living room with mid-century furniture, a clean bath, a large walk-in closet, a rooftop deck and a fenced patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2226 Latona St, Philadelphia — photo 1"
+          "alt": "Street of brick and modern rowhomes"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "2226 Latona St, Philadelphia — photo 2"
+          "alt": "Aerial view of the rowhome block"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "2226 Latona St, Philadelphia — photo 3"
+          "alt": "Overhead aerial view of the rooftops"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "2226 Latona St, Philadelphia — photo 4"
+          "alt": "Living room with a mid-century credenza and white sofa"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "2226 Latona St, Philadelphia — photo 5"
+          "alt": "Bathroom with a white vanity"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "2226 Latona St, Philadelphia — photo 6"
+          "alt": "Walk-in closet with shelving and hanging clothes"
         },
         {
           "n": 41,
           "name": "photo-07",
-          "alt": "2226 Latona St, Philadelphia — photo 7"
+          "alt": "Rooftop deck with a city skyline view"
         },
         {
           "n": 48,
           "name": "photo-08",
-          "alt": "2226 Latona St, Philadelphia — photo 8"
+          "alt": "Fenced patio behind the home"
         }
       ]
     }

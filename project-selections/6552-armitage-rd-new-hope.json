@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6552 Armitage Rd in New Hope — listing photography for Dana Lansing, August 2023.",
+  "description": "Real estate photography of 6552 Armitage Rd, a stone-walled country home with an in-ground pool and countryside views in New Hope, PA, listed by Dana Lansing and photographed by OM Media.",
   "intro": [
-    "Photographed for Dana Lansing's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 6552 Armitage Rd in August 2023.",
+    "The photos show the home behind stone garden walls, ivy-covered steps, a pool set against greenery, a kitchen with a farmhouse table, a bunk room, a bright bedroom with a beamed ceiling and an aerial view of the rolling land."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "6552 Armitage Rd, New Hope — photo 1"
+          "alt": "Country home behind stone garden walls"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "6552 Armitage Rd, New Hope — photo 2"
+          "alt": "Ivy-covered stone steps in the garden"
         },
         {
           "n": 22,
           "name": "photo-03",
-          "alt": "6552 Armitage Rd, New Hope — photo 3"
+          "alt": "Side of the home with a dormer and driveway"
         },
         {
           "n": 33,
           "name": "photo-04",
-          "alt": "6552 Armitage Rd, New Hope — photo 4"
+          "alt": "In-ground pool surrounded by greenery"
         },
         {
           "n": 44,
           "name": "photo-05",
-          "alt": "6552 Armitage Rd, New Hope — photo 5"
+          "alt": "Kitchen with a farmhouse table and white beams"
         },
         {
           "n": 55,
           "name": "photo-06",
-          "alt": "6552 Armitage Rd, New Hope — photo 6"
+          "alt": "Bunk room with built-in beds"
         },
         {
           "n": 65,
           "name": "photo-07",
-          "alt": "6552 Armitage Rd, New Hope — photo 7"
+          "alt": "Bedroom with a white beamed ceiling"
         },
         {
           "n": 76,
           "name": "photo-08",
-          "alt": "6552 Armitage Rd, New Hope — photo 8"
+          "alt": "Aerial view of the property and rolling fields"
         }
       ]
     }

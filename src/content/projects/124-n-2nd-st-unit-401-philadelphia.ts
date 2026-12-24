@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "124-n-2nd-st-unit-401-philadelphia",
   title: "124 N 2nd St, Unit 401, Philadelphia",
   description:
-    "124 N 2nd St, Unit 401 in Philadelphia — listing photography for Valerie Patterson, August 2023.",
+    "Real estate photography of 124 N 2nd St, Unit 401, a sleek modern condo with a minimalist kitchen and a custom wood closet in Philadelphia, PA, listed by Valerie Patterson and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Valerie Patterson's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 124 N 2nd St, Unit 401 in August 2023.",
+    "The photos show a brick-and-glass building, a bright open room with light wood floors, a minimalist kitchen with grey glass cabinets, a black-and-white bath with a vessel sink and a walk-in closet with warm wood cabinetry.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "124 N 2nd St, Unit 401, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "124 N 2nd St, Unit 401, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "124 N 2nd St, Unit 401, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "124 N 2nd St, Unit 401, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "124 N 2nd St, Unit 401, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "124 N 2nd St, Unit 401, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "124 N 2nd St, Unit 401, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "124 N 2nd St, Unit 401, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick-and-glass condo building"),
+    image("main", "02-photo-02.jpg", "Bright open room with light wood floors"),
+    image("main", "03-photo-03.jpg", "Minimalist kitchen with grey glass cabinets"),
+    image("main", "04-photo-04.jpg", "Bathroom with a black counter and white vessel sink"),
+    image("main", "05-photo-05.jpg", "White bathroom vanity with a backlit mirror"),
+    image("main", "06-photo-06.jpg", "Shower with a recessed niche"),
+    image("main", "07-photo-07.jpg", "Walk-in closet with warm wood cabinetry"),
+    image("main", "08-photo-08.jpg", "Hallway with dark panelled walls"),
   ],
 };

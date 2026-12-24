@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "60 Charter Oak Ct in Doylestown — listing photography for Cary Simons, October 2023.",
+  "description": "Real estate photography of 60 Charter Oak Ct, a brick-front townhome with a rich wood kitchen and a covered patio in Doylestown, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 60 Charter Oak Ct in October 2023.",
+    "The photos show a brick-and-siding townhome, a dining room with a tray ceiling and chandelier, a cherry-wood kitchen with a gas range, a pergola-covered patio, a spa-style bath with a freestanding tub and a walking path at the community entrance."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "60 Charter Oak Ct, Doylestown — photo 1"
+          "alt": "Front of a brick-and-siding townhome with a two-car garage"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "60 Charter Oak Ct, Doylestown — photo 2"
+          "alt": "Dining room with a tray ceiling, chandelier and wood table"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "60 Charter Oak Ct, Doylestown — photo 3"
+          "alt": "Kitchen with cherry cabinets, granite counters and a stainless gas range"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "60 Charter Oak Ct, Doylestown — photo 4"
+          "alt": "Back deck with a dining table beside the home"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "60 Charter Oak Ct, Doylestown — photo 5"
+          "alt": "Covered patio under a wooden pergola with wicker seating"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "60 Charter Oak Ct, Doylestown — photo 6"
+          "alt": "Bathroom with a freestanding tub, round mirrors and wood vanity"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "60 Charter Oak Ct, Doylestown — photo 7"
+          "alt": "Bedroom with deep red walls, a ceiling fan and a white bed"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "60 Charter Oak Ct, Doylestown — photo 8"
+          "alt": "Brick community entrance sign beside a tree-lined walking path"
         }
       ]
     }

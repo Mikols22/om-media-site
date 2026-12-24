@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "academy-house-philadelphia",
   title: "Academy House, Philadelphia",
   description:
-    "Academy House in Philadelphia — listing photography for Katy Keyes, September 2023.",
+    "Real estate photography of a residence at Academy House, a high-rise with skyline views, a balcony and an indoor pool in Philadelphia, PA, listed by Katy Keyes and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Katy Keyes's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Academy House residence in September 2023.",
+    "The photos show a bright bathroom and powder room, a wood kitchen with stainless appliances, open rooms with floor-to-ceiling windows, a balcony overlooking city towers and the building's indoor pool and fitness room.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Academy House, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "Academy House, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "Academy House, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "Academy House, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "Academy House, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "Academy House, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "Academy House, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "Academy House, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Bathroom with a tiled wall and stacked laundry"),
+    image("main", "02-photo-02.jpg", "Powder room with a granite vanity and plant"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets and stainless appliances"),
+    image("main", "04-photo-04.jpg", "Empty room with a wall of windows"),
+    image("main", "05-photo-05.jpg", "Balcony with plants looking out to city high-rises"),
+    image("main", "06-photo-06.jpg", "Bright room with large black-framed windows"),
+    image("main", "07-photo-07.jpg", "Indoor swimming pool in the building"),
+    image("main", "08-photo-08.jpg", "Fitness room with equipment and a television"),
   ],
 };

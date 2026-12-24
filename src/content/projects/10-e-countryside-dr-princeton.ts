@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "10-e-countryside-dr-princeton",
   title: "10 E Countryside Dr, Princeton",
   description:
-    "10 E Countryside Dr in Princeton — listing photography for Yael Zakut, October 2023.",
+    "Real estate photography of 10 E Countryside Dr, a home with a fireplace living room and a wooded rear deck in Princeton, NJ, listed by Yael Zakut and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Yael Zakut's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 10 E Countryside Dr in October 2023.",
+    "The photos show the home among mature trees, a living room with a fireplace and garden views, a bright open room, a finished lower level and a deck overlooking the woods.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "10 E Countryside Dr, Princeton — photo 1"),
-    image("main", "02-photo-02.jpg", "10 E Countryside Dr, Princeton — photo 2"),
-    image("main", "03-photo-03.jpg", "10 E Countryside Dr, Princeton — photo 3"),
-    image("main", "04-photo-04.jpg", "10 E Countryside Dr, Princeton — photo 4"),
-    image("main", "05-photo-05.jpg", "10 E Countryside Dr, Princeton — photo 5"),
-    image("main", "06-photo-06.jpg", "10 E Countryside Dr, Princeton — photo 6"),
-    image("main", "07-photo-07.jpg", "10 E Countryside Dr, Princeton — photo 7"),
-    image("main", "08-photo-08.jpg", "10 E Countryside Dr, Princeton — photo 8"),
+    image("main", "01-photo-01.jpg", "Home and garage set among trees"),
+    image("main", "02-photo-02.jpg", "Wooded path beside the property"),
+    image("main", "03-photo-03.jpg", "Living room with a fireplace and sliding doors to the garden"),
+    image("main", "04-photo-04.jpg", "Bright room with a television and large windows"),
+    image("main", "05-photo-05.jpg", "Bathroom with a tub and white tile"),
+    image("main", "06-photo-06.jpg", "Finished lower level with carpet"),
+    image("main", "07-photo-07.jpg", "Deck with a table overlooking the woods"),
+    image("main", "08-photo-08.jpg", "Powder room with a pedestal sink"),
   ],
 };

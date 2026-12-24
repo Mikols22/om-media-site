@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "935 Moore St in Philadelphia — listing photography for Melanie Stecura, August 2023.",
+  "description": "Real estate photography of 935 Moore St, a renovated brick rowhome with an exposed-brick living room and a farmhouse sink in Philadelphia, PA, listed by Melanie Stecura and photographed by OM Media.",
   "intro": [
-    "Photographed for Melanie Stecura's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 935 Moore St in August 2023.",
+    "The photos show a brick rowhome with a blue front door, a living room with an exposed-brick wall and grey wainscot, a dining area, a kitchen with a farmhouse sink, a wrought-iron staircase and bright baths and bedrooms."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "935 Moore St, Philadelphia — photo 1"
+          "alt": "Brick rowhome with a blue front door"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "935 Moore St, Philadelphia — photo 2"
+          "alt": "Living room with an exposed-brick wall and grey wainscoting"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "935 Moore St, Philadelphia — photo 3"
+          "alt": "Dining area with a wood table and pendant light"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "935 Moore St, Philadelphia — photo 4"
+          "alt": "Kitchen with a farmhouse sink and window"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "935 Moore St, Philadelphia — photo 5"
+          "alt": "Staircase with wrought-iron railings"
         },
         {
           "n": 19,
           "name": "photo-06",
-          "alt": "935 Moore St, Philadelphia — photo 6"
+          "alt": "Bathroom with grey tile and a tub"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "935 Moore St, Philadelphia — photo 7"
+          "alt": "Bedroom with white closet doors and dark floors"
         },
         {
           "n": 26,
           "name": "photo-08",
-          "alt": "935 Moore St, Philadelphia — photo 8"
+          "alt": "Bathroom vanity with a mirror"
         }
       ]
     }

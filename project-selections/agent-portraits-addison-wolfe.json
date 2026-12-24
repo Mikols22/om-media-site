@@ -15,9 +15,10 @@
     "Headshots",
     "Portrait photography"
   ],
-  "description": "Personal-branding portraits for an Addison Wolfe Real Estate agent, in the studio and on location.",
+  "description": "Personal-branding portraits for an Addison Wolfe Real Estate agent in New Hope, PA, photographed by OM Media in the studio and on location.",
   "intro": [
-    "A mix of a clean studio headshot and environmental portraits on a staircase at home, giving the agent pictures for every use from the sign rider to social media."
+    "OM Media photographed these agent portraits for Addison Wolfe Real Estate in October 2023.",
+    "The photos include a smiling studio headshot on white, full-length portraits on a staircase in green and royal-blue blazers, and an outdoor portrait among greenery."
   ],
   "shoots": [
     {
@@ -32,22 +33,22 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Agent Portraits — Addison Wolfe Real Estate — photo 1"
+          "alt": "Smiling studio headshot of a blonde agent on a white background"
         },
         {
           "n": 23,
           "name": "photo-02",
-          "alt": "Agent Portraits — Addison Wolfe Real Estate — photo 2"
+          "alt": "Full-length portrait in a green blazer beside a white staircase"
         },
         {
           "n": 46,
           "name": "photo-03",
-          "alt": "Agent Portraits — Addison Wolfe Real Estate — photo 3"
+          "alt": "Portrait in a royal-blue blazer leaning on a staircase railing"
         },
         {
           "n": 68,
           "name": "photo-04",
-          "alt": "Agent Portraits — Addison Wolfe Real Estate — photo 4"
+          "alt": "Full-length outdoor portrait in black among leafy greenery"
         }
       ]
     }

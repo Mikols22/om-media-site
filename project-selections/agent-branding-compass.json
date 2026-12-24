@@ -15,9 +15,10 @@
     "Lifestyle photography",
     "Portrait photography"
   ],
-  "description": "Personal-branding portraits for a Compass agent, shot inside a contemporary listing in New Hope.",
+  "description": "Personal-branding portraits for a Compass real estate agent, photographed by OM Media inside a contemporary listing and on location in New Hope, PA.",
   "intro": [
-    "Rather than a studio, these portraits use a striking home as the set — the floating stair, the stone fireplace wall and the big windows."
+    "OM Media photographed these agent branding portraits for Compass in September 2023.",
+    "The photos show the agent in a bright contemporary interior with bold abstract art, in a yellow blazer, in a colourful dress among stone walls and gardens, and on a balcony overlooking green treetops."
   ],
   "shoots": [
     {
@@ -32,32 +33,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Agent Branding — Compass — photo 1"
+          "alt": "Full-length portrait in black by a white staircase"
         },
         {
           "n": 23,
           "name": "photo-02",
-          "alt": "Agent Branding — Compass — photo 2"
+          "alt": "Portrait in a yellow blazer in front of colourful abstract art"
         },
         {
           "n": 45,
           "name": "photo-03",
-          "alt": "Agent Branding — Compass — photo 3"
+          "alt": "Agent walking past a stone wall in a colourful dress"
         },
         {
           "n": 66,
           "name": "photo-04",
-          "alt": "Agent Branding — Compass — photo 4"
+          "alt": "Agent seated outdoors in a colourful dress, smiling"
         },
         {
           "n": 88,
           "name": "photo-05",
-          "alt": "Agent Branding — Compass — photo 5"
+          "alt": "Agent on a balcony in a white shirt overlooking trees"
         },
         {
           "n": 110,
           "name": "photo-06",
-          "alt": "Agent Branding — Compass — photo 6"
+          "alt": "Agent seated at a desk in front of blue abstract art"
         }
       ]
     }

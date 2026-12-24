@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-warwick-september-2023",
-  "title": "A Home in Warwick — September 2023",
+  "title": "A Light-Filled Craftsman Home — Warwick",
   "type": "Commercial",
   "locality": "Warwick, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Warwick, photographed in September 2023.",
+  "description": "Photography of a light-filled Craftsman-style home with a stone fireplace, built-in library shelves and a white kitchen in Warwick, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Warwick: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Warwick home in September 2023.",
+    "The photos show a Craftsman-style home with a two-car garage, a study with floor-to-ceiling white bookshelves, a stone fireplace, a white kitchen with a stainless hood, bright bedrooms and a back patio garden."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Warwick — photo 1"
+          "alt": "Craftsman-style home with stone accents and a two-car garage"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "A home in Warwick — photo 2"
+          "alt": "Study with floor-to-ceiling white bookshelves"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "A home in Warwick — photo 3"
+          "alt": "Living room with a stone fireplace and seasonal decor"
         },
         {
           "n": 24,
           "name": "photo-04",
-          "alt": "A home in Warwick — photo 4"
+          "alt": "White kitchen with a stainless hood and dark island"
         },
         {
           "n": 32,
           "name": "photo-05",
-          "alt": "A home in Warwick — photo 5"
+          "alt": "Bedroom with a sitting area and soft carpet"
         },
         {
           "n": 40,
           "name": "photo-06",
-          "alt": "A home in Warwick — photo 6"
+          "alt": "Bedroom with a wide window and white bedding"
         },
         {
           "n": 47,
           "name": "photo-07",
-          "alt": "A home in Warwick — photo 7"
+          "alt": "Back of the home with steps down to a patio garden"
         },
         {
           "n": 55,
           "name": "photo-08",
-          "alt": "A home in Warwick — photo 8"
+          "alt": "Room with French doors and a desk lamp"
         }
       ]
     }

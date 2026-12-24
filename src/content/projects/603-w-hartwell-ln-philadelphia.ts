@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "603-w-hartwell-ln-philadelphia",
   title: "603 W Hartwell Ln, Philadelphia",
   description:
-    "603 W Hartwell Ln in Philadelphia — listing photography for Franz Rabauer, August 2023.",
+    "Real estate photography of 603 W Hartwell Ln, a stone estate with a library living room and wooded grounds in Philadelphia, PA, listed by Franz Rabauer and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Franz Rabauer's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 603 W Hartwell Ln in August 2023.",
+    "The photos show aerial views of the stone estate among mature trees, a mudroom with a black-and-white floor, a living room with built-in bookshelves, a checkerboard-floored stair hall, a walk-in closet, a navy bedroom and a stone garden cottage.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "603 W Hartwell Ln, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "603 W Hartwell Ln, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "603 W Hartwell Ln, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "603 W Hartwell Ln, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "603 W Hartwell Ln, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "603 W Hartwell Ln, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "603 W Hartwell Ln, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "603 W Hartwell Ln, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the stone estate among mature trees"),
+    image("main", "02-photo-02.jpg", "Mudroom with built-in cabinets and a black-and-white floor"),
+    image("main", "03-photo-03.jpg", "Living room with built-in bookshelves and blue armchairs"),
+    image("main", "04-photo-04.jpg", "Stair hall with a checkerboard floor and colourful art"),
+    image("main", "05-photo-05.jpg", "Walk-in closet with hanging clothes"),
+    image("main", "06-photo-06.jpg", "Bedroom with navy walls and a patterned rug"),
+    image("main", "07-photo-07.jpg", "Stone garden cottage among greenery"),
+    image("main", "08-photo-08.jpg", "Aerial view of the estate at dusk"),
   ],
 };

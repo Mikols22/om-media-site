@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-august-2023",
-  "title": "A Home in Philadelphia — August 2023",
+  "title": "A Classic Porch-Front Rowhome — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in August 2023.",
+  "description": "Photography of a classic porch-front rowhome with bright rooms and a garden patio in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia home in August 2023.",
+    "The photos show a brick rowhome with a covered front porch, bright rooms with fresh white walls and tile floors, a kitchen with wood cabinets, a finished lower level and a backyard garden patio."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Brick rowhome with a covered front porch"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Front porch with green railings looking onto the street"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Room with a staircase and tile floors"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Bright hallway with white walls"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Kitchen with wood cabinets and a white range"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Bedroom with white closet doors"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Lower level with tile floors and a staircase"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Backyard garden patio with a table"
         }
       ]
     }

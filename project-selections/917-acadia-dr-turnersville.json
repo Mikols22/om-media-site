@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "917 Acadia Dr in Turnersville — listing photography for Juliana Martell, October 2023.",
+  "description": "Real estate photography of 917 Acadia Dr, a brick-front colonial with a game room and a backyard deck in Turnersville, NJ, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 917 Acadia Dr in October 2023.",
+    "The photos show a brick-and-siding colonial, a living room with a fireplace and piano, a wood kitchen, a game room with a pool table, a modern bathroom and a deck off the back of the home."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "917 Acadia Dr, Turnersville — photo 1"
+          "alt": "Brick-front colonial with a garage and front lawn"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "917 Acadia Dr, Turnersville — photo 2"
+          "alt": "Living room with a fireplace, piano and hardwood floors"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "917 Acadia Dr, Turnersville — photo 3"
+          "alt": "Kitchen with wood cabinets and a ceiling light"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "917 Acadia Dr, Turnersville — photo 4"
+          "alt": "Game room with a pool table and red carpet"
         },
         {
           "n": 13,
           "name": "photo-05",
-          "alt": "917 Acadia Dr, Turnersville — photo 5"
+          "alt": "Laundry room with teal walls and white machines"
         },
         {
           "n": 16,
           "name": "photo-06",
-          "alt": "917 Acadia Dr, Turnersville — photo 6"
+          "alt": "Bathroom with a dark vanity and grey walls"
         },
         {
           "n": 19,
           "name": "photo-07",
-          "alt": "917 Acadia Dr, Turnersville — photo 7"
+          "alt": "Bedroom with a ceiling fan and window"
         },
         {
           "n": 22,
           "name": "photo-08",
-          "alt": "917 Acadia Dr, Turnersville — photo 8"
+          "alt": "Back deck and patio behind the white-sided home"
         }
       ]
     }

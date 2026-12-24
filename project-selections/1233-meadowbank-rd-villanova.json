@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1233 Meadowbank Rd in Villanova — listing photography for Sarah West, September 2023.",
+  "description": "Real estate photography of 1233 Meadowbank Rd, a stone manor with a landscaped pool and a stone fireplace in Villanova, PA, listed by Sarah West and photographed by OM Media.",
   "intro": [
-    "Photographed for Sarah West's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1233 Meadowbank Rd in September 2023.",
+    "The photos show the stone home glowing at twilight, a free-form pool set in rock gardens and mature trees, a living room with a chandelier, a white kitchen, a stone fireplace and a finished lower level."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1233 Meadowbank Rd, Villanova — photo 1"
+          "alt": "Stone manor glowing with warm light at twilight"
         },
         {
           "n": 19,
           "name": "photo-02",
-          "alt": "1233 Meadowbank Rd, Villanova — photo 2"
+          "alt": "Stone home above a pool and landscaped grounds"
         },
         {
           "n": 38,
           "name": "photo-03",
-          "alt": "1233 Meadowbank Rd, Villanova — photo 3"
+          "alt": "Free-form swimming pool surrounded by rock gardens and trees"
         },
         {
           "n": 56,
           "name": "photo-04",
-          "alt": "1233 Meadowbank Rd, Villanova — photo 4"
+          "alt": "Living room with a chandelier and French doors"
         },
         {
           "n": 75,
           "name": "photo-05",
-          "alt": "1233 Meadowbank Rd, Villanova — photo 5"
+          "alt": "White kitchen with grey cabinetry and windows"
         },
         {
           "n": 93,
           "name": "photo-06",
-          "alt": "1233 Meadowbank Rd, Villanova — photo 6"
+          "alt": "Stone fireplace with a crackling fire"
         },
         {
           "n": 112,
           "name": "photo-07",
-          "alt": "1233 Meadowbank Rd, Villanova — photo 7"
+          "alt": "White staircase with dark treads"
         },
         {
           "n": 130,
           "name": "photo-08",
-          "alt": "1233 Meadowbank Rd, Villanova — photo 8"
+          "alt": "Finished lower level with carpet and white walls"
         }
       ]
     }

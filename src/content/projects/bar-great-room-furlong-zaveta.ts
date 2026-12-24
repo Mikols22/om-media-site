@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "bar-great-room-furlong-zaveta",
   title: "A Bar and Great Room — Furlong",
   description:
-    "A house in Furlong by Zaveta Custom Homes — a blue-topped bar, a stone fireplace and a sweeping stair.",
+    "Interior and exterior photography of a custom home in Furlong, PA, by Zaveta Custom Homes, with a large kitchen island, a sweeping staircase and a stone outdoor fireplace, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Rich materials throughout: a bar with a blue counter, timber built-ins and a stone hearth.",
+    "OM Media photographed this Furlong home for Zaveta Custom Homes in October 2023.",
+    "The photos show a sweeping open staircase, a white kitchen with a large wood island and professional range, a stone outdoor fireplace and the home's rear elevation above landscaped gardens.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Bar and Great Room — Furlong — photo 1"),
-    image("main", "02-photo-02.jpg", "A Bar and Great Room — Furlong — photo 2"),
-    image("main", "03-photo-03.jpg", "A Bar and Great Room — Furlong — photo 3"),
-    image("main", "04-photo-04.jpg", "A Bar and Great Room — Furlong — photo 4"),
-    image("main", "05-photo-05.jpg", "A Bar and Great Room — Furlong — photo 5"),
-    image("main", "06-photo-06.jpg", "A Bar and Great Room — Furlong — photo 6"),
-    image("main", "07-photo-07.jpg", "A Bar and Great Room — Furlong — photo 7"),
-    image("main", "08-photo-08.jpg", "A Bar and Great Room — Furlong — photo 8"),
+    image("main", "01-photo-01.jpg", "Tall entry with an open staircase"),
+    image("main", "02-photo-02.jpg", "White kitchen with a large wood island and bar stools"),
+    image("main", "03-photo-03.jpg", "Staircase with dark treads and white balusters"),
+    image("main", "04-photo-04.jpg", "Kitchen range with a stainless hood and white cabinets"),
+    image("main", "05-photo-05.jpg", "Staircase rising through the two-storey entry"),
+    image("main", "06-photo-06.jpg", "Stone outdoor fireplace with a gravel patio"),
+    image("main", "07-photo-07.jpg", "Rear of the home above a pool and gardens"),
+    image("main", "08-photo-08.jpg", "Side of the home with landscaped beds"),
   ],
 };

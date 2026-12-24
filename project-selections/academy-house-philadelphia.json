@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "Academy House in Philadelphia — listing photography for Katy Keyes, September 2023.",
+  "description": "Real estate photography of a residence at Academy House, a high-rise with skyline views, a balcony and an indoor pool in Philadelphia, PA, listed by Katy Keyes and photographed by OM Media.",
   "intro": [
-    "Photographed for Katy Keyes's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Academy House residence in September 2023.",
+    "The photos show a bright bathroom and powder room, a wood kitchen with stainless appliances, open rooms with floor-to-ceiling windows, a balcony overlooking city towers and the building's indoor pool and fitness room."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Academy House, Philadelphia — photo 1"
+          "alt": "Bathroom with a tiled wall and stacked laundry"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "Academy House, Philadelphia — photo 2"
+          "alt": "Powder room with a granite vanity and plant"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "Academy House, Philadelphia — photo 3"
+          "alt": "Kitchen with wood cabinets and stainless appliances"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "Academy House, Philadelphia — photo 4"
+          "alt": "Empty room with a wall of windows"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "Academy House, Philadelphia — photo 5"
+          "alt": "Balcony with plants looking out to city high-rises"
         },
         {
           "n": 19,
           "name": "photo-06",
-          "alt": "Academy House, Philadelphia — photo 6"
+          "alt": "Bright room with large black-framed windows"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "Academy House, Philadelphia — photo 7"
+          "alt": "Indoor swimming pool in the building"
         },
         {
           "n": 26,
           "name": "photo-08",
-          "alt": "Academy House, Philadelphia — photo 8"
+          "alt": "Fitness room with equipment and a television"
         }
       ]
     }

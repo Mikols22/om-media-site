@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-chalfont-august-2023",
-  title: "A Home in Chalfont — August 2023",
+  title: "A Storybook Garden Home — Chalfont",
   description:
-    "A home in Chalfont, photographed in August 2023.",
+    "Photography of a storybook brick home with lush gardens, a sunroom and a canopy bedroom in Chalfont, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Chalfont: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Chalfont home in August 2023.",
+    "The photos show a brick home on a green lawn, a garden path to a red door, a family room with wood floors and leather sofas, a bedroom with a black canopy bed, a sunroom wrapped in windows and an unfinished lower level.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Chalfont — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Chalfont — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Chalfont — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Chalfont — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Chalfont — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Chalfont — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Chalfont — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Chalfont — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick home on a green lawn among trees"),
+    image("main", "02-photo-02.jpg", "Garden path leading to a red door"),
+    image("main", "03-photo-03.jpg", "Family room with wood floors and leather sofas"),
+    image("main", "04-photo-04.jpg", "Kitchen corner with a white refrigerator"),
+    image("main", "05-photo-05.jpg", "Bedroom with a black canopy bed"),
+    image("main", "06-photo-06.jpg", "Bedroom with a white bed and wood floors"),
+    image("main", "07-photo-07.jpg", "Sunroom with white sofas and many windows"),
+    image("main", "08-photo-08.jpg", "Unfinished lower level with storage"),
   ],
 };

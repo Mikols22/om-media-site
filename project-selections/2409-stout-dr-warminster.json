@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2409 Stout Dr in Warminster — listing photography for Lisa Povlow, August 2023.",
+  "description": "Real estate photography of 2409 Stout Dr, a flexible commercial building with an open warehouse, offices and a drive-in bay in Warminster, PA, listed by Lisa Povlow and photographed by OM Media.",
   "intro": [
-    "Photographed for Lisa Povlow's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2409 Stout Dr in September 2023.",
+    "The photos show a high-ceilinged warehouse with a roll-up door, a storage mezzanine with shelving, carpeted offices, a restroom and the brick-and-block exterior with a loading bay."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2409 Stout Dr, Warminster — photo 1"
+          "alt": "Open warehouse space with high ceilings"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "2409 Stout Dr, Warminster — photo 2"
+          "alt": "Warehouse with a roll-up door and concrete floor"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "2409 Stout Dr, Warminster — photo 3"
+          "alt": "Storage area with shelving under a low ceiling"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "2409 Stout Dr, Warminster — photo 4"
+          "alt": "Carpeted office with drop ceiling lighting"
         },
         {
           "n": 9,
           "name": "photo-05",
-          "alt": "2409 Stout Dr, Warminster — photo 5"
+          "alt": "Office with blue carpet and a window"
         },
         {
           "n": 12,
           "name": "photo-06",
-          "alt": "2409 Stout Dr, Warminster — photo 6"
+          "alt": "Restroom with a white sink and toilet"
         },
         {
           "n": 13,
           "name": "photo-07",
-          "alt": "2409 Stout Dr, Warminster — photo 7"
+          "alt": "Office entrance with filing cabinets"
         },
         {
           "n": 15,
           "name": "photo-08",
-          "alt": "2409 Stout Dr, Warminster — photo 8"
+          "alt": "Brick-and-block building exterior with a loading door"
         }
       ]
     }

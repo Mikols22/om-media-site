@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "11 Shull Farm Rd in Erwinna — listing photography for Cary Simons, September 2023.",
+  "description": "Aerial real estate photography of 11 Shull Farm Rd, a sweeping parcel of rolling meadows and woodland in Erwinna, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 11 Shull Farm Rd from the air in September 2023.",
+    "The photos show broad green meadows, a winding drive and woodland turning to early autumn colour, with the Bucks County countryside stretching to the horizon."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "11 Shull Farm Rd, Erwinna — photo 1"
+          "alt": "Aerial view of rolling meadows and woods stretching to the horizon"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "11 Shull Farm Rd, Erwinna — photo 2"
+          "alt": "Aerial view of a green meadow with a winding drive"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "11 Shull Farm Rd, Erwinna — photo 3"
+          "alt": "Aerial view of a curving drive through fields"
         },
         {
           "n": 6,
           "name": "photo-04",
-          "alt": "11 Shull Farm Rd, Erwinna — photo 4"
+          "alt": "Wide aerial view of the land and distant hills"
         },
         {
           "n": 7,
           "name": "photo-05",
-          "alt": "11 Shull Farm Rd, Erwinna — photo 5"
+          "alt": "Aerial view of open fields bordered by woodland"
         },
         {
           "n": 9,
           "name": "photo-06",
-          "alt": "11 Shull Farm Rd, Erwinna — photo 6"
+          "alt": "Aerial view of meadows and early autumn trees"
         },
         {
           "n": 10,
           "name": "photo-07",
-          "alt": "11 Shull Farm Rd, Erwinna — photo 7"
+          "alt": "Aerial view of the property's fields and tree lines"
         },
         {
           "n": 12,
           "name": "photo-08",
-          "alt": "11 Shull Farm Rd, Erwinna — photo 8"
+          "alt": "Aerial panorama of the countryside around the land"
         }
       ]
     }

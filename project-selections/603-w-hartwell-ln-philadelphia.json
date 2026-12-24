@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "603 W Hartwell Ln in Philadelphia — listing photography for Franz Rabauer, August 2023.",
+  "description": "Real estate photography of 603 W Hartwell Ln, a stone estate with a library living room and wooded grounds in Philadelphia, PA, listed by Franz Rabauer and photographed by OM Media.",
   "intro": [
-    "Photographed for Franz Rabauer's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 603 W Hartwell Ln in August 2023.",
+    "The photos show aerial views of the stone estate among mature trees, a mudroom with a black-and-white floor, a living room with built-in bookshelves, a checkerboard-floored stair hall, a walk-in closet, a navy bedroom and a stone garden cottage."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "603 W Hartwell Ln, Philadelphia — photo 1"
+          "alt": "Aerial view of the stone estate among mature trees"
         },
         {
           "n": 25,
           "name": "photo-02",
-          "alt": "603 W Hartwell Ln, Philadelphia — photo 2"
+          "alt": "Mudroom with built-in cabinets and a black-and-white floor"
         },
         {
           "n": 49,
           "name": "photo-03",
-          "alt": "603 W Hartwell Ln, Philadelphia — photo 3"
+          "alt": "Living room with built-in bookshelves and blue armchairs"
         },
         {
           "n": 73,
           "name": "photo-04",
-          "alt": "603 W Hartwell Ln, Philadelphia — photo 4"
+          "alt": "Stair hall with a checkerboard floor and colourful art"
         },
         {
           "n": 96,
           "name": "photo-05",
-          "alt": "603 W Hartwell Ln, Philadelphia — photo 5"
+          "alt": "Walk-in closet with hanging clothes"
         },
         {
           "n": 120,
           "name": "photo-06",
-          "alt": "603 W Hartwell Ln, Philadelphia — photo 6"
+          "alt": "Bedroom with navy walls and a patterned rug"
         },
         {
           "n": 144,
           "name": "photo-07",
-          "alt": "603 W Hartwell Ln, Philadelphia — photo 7"
+          "alt": "Stone garden cottage among greenery"
         },
         {
           "n": 168,
           "name": "photo-08",
-          "alt": "603 W Hartwell Ln, Philadelphia — photo 8"
+          "alt": "Aerial view of the estate at dusk"
         }
       ]
     }

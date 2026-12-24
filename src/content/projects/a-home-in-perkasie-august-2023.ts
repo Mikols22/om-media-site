@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-perkasie-august-2023",
-  title: "A Home in Perkasie — August 2023",
+  title: "A Cape Cod Retreat with Tennis Court — Perkasie",
   description:
-    "A home in Perkasie, photographed in August 2023.",
+    "Photography of a Cape Cod-style home with a fireplace living room, a game room and a tennis court in Perkasie, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Perkasie: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Perkasie home in August 2023.",
+    "The photos show a Cape Cod-style home with a three-car garage, a home office, a white kitchen with stainless appliances, a living room with a fireplace, a glass-enclosed shower, a tennis court and a lower-level game room with a pool table.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Perkasie — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Perkasie — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Perkasie — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Perkasie — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Perkasie — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Perkasie — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Perkasie — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Perkasie — photo 8"),
+    image("main", "01-photo-01.jpg", "Cape Cod-style home with dormers and a garage"),
+    image("main", "02-photo-02.jpg", "Home office with a wood desk"),
+    image("main", "03-photo-03.jpg", "White kitchen with a stainless refrigerator"),
+    image("main", "04-photo-04.jpg", "Living room with a fireplace and leather sofa"),
+    image("main", "05-photo-05.jpg", "Bathroom with a glass shower and tub"),
+    image("main", "06-photo-06.jpg", "Tennis court surrounded by trees"),
+    image("main", "07-photo-07.jpg", "Game room with a pool table and televisions"),
+    image("main", "08-photo-08.jpg", "Lower level with wall-mounted televisions"),
   ],
 };

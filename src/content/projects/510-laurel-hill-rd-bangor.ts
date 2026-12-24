@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "510-laurel-hill-rd-bangor",
   title: "510 Laurel Hill Rd, Bangor",
   description:
-    "510 Laurel Hill Rd in Bangor — listing photography for Devon LeCompte, August 2023.",
+    "Real estate photography of 510 Laurel Hill Rd, a country home with a horse barn and open acreage in Bangor, PA, listed by Devon LeCompte and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Devon LeCompte's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 510 Laurel Hill Rd in August 2023.",
+    "The photos show the home across a wide lawn, a family room with a fireplace and hardwood floors, a bathroom with a blue wainscot, a timber horse barn with stalls and aerial views of the barns and pastures.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "510 Laurel Hill Rd, Bangor — photo 1"),
-    image("main", "02-photo-02.jpg", "510 Laurel Hill Rd, Bangor — photo 2"),
-    image("main", "03-photo-03.jpg", "510 Laurel Hill Rd, Bangor — photo 3"),
-    image("main", "04-photo-04.jpg", "510 Laurel Hill Rd, Bangor — photo 4"),
-    image("main", "05-photo-05.jpg", "510 Laurel Hill Rd, Bangor — photo 5"),
-    image("main", "06-photo-06.jpg", "510 Laurel Hill Rd, Bangor — photo 6"),
-    image("main", "07-photo-07.jpg", "510 Laurel Hill Rd, Bangor — photo 7"),
-    image("main", "08-photo-08.jpg", "510 Laurel Hill Rd, Bangor — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-storey home across a wide green lawn"),
+    image("main", "02-photo-02.jpg", "Family room with a fireplace, blue sofa and hardwood floors"),
+    image("main", "03-photo-03.jpg", "Upstairs hallway with a wood stair railing"),
+    image("main", "04-photo-04.jpg", "Bathroom with blue wainscoting and a dark mirror"),
+    image("main", "05-photo-05.jpg", "Horse barn aisle with green stall fronts"),
+    image("main", "06-photo-06.jpg", "Aerial view of the home, barn and pasture"),
+    image("main", "07-photo-07.jpg", "Aerial view of outbuildings among green fields"),
+    image("main", "08-photo-08.jpg", "Bright bedroom with two windows and wood floors"),
   ],
 };

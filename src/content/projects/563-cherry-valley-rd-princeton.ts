@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "563-cherry-valley-rd-princeton",
   title: "563 Cherry Valley Rd, Princeton",
   description:
-    "563 Cherry Valley Rd in Princeton — listing photography for Yael Zakut, October 2023.",
+    "Real estate photography of 563 Cherry Valley Rd, a farmhouse with exposed timber beams and a white kitchen island in Princeton, NJ, listed by Yael Zakut and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Yael Zakut's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 563 Cherry Valley Rd in October 2023.",
+    "The photos show a farmhouse set among trees, rooms framed by exposed timber posts and beams, a kitchen with a white island and dark counters, warm wood floors, a bathroom under rustic beams and a broad green lawn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "563 Cherry Valley Rd, Princeton — photo 1"),
-    image("main", "02-photo-02.jpg", "563 Cherry Valley Rd, Princeton — photo 2"),
-    image("main", "03-photo-03.jpg", "563 Cherry Valley Rd, Princeton — photo 3"),
-    image("main", "04-photo-04.jpg", "563 Cherry Valley Rd, Princeton — photo 4"),
-    image("main", "05-photo-05.jpg", "563 Cherry Valley Rd, Princeton — photo 5"),
-    image("main", "06-photo-06.jpg", "563 Cherry Valley Rd, Princeton — photo 6"),
-    image("main", "07-photo-07.jpg", "563 Cherry Valley Rd, Princeton — photo 7"),
-    image("main", "08-photo-08.jpg", "563 Cherry Valley Rd, Princeton — photo 8"),
+    image("main", "01-photo-01.jpg", "Farmhouse with a long driveway surrounded by trees"),
+    image("main", "02-photo-02.jpg", "Open living space with exposed timber beams and a modern stair railing"),
+    image("main", "03-photo-03.jpg", "Kitchen with a white island, dark countertops and timber beams"),
+    image("main", "04-photo-04.jpg", "Timber-framed hallway with wood posts and floors"),
+    image("main", "05-photo-05.jpg", "Bathroom with a wood vanity, white counter and exposed beams"),
+    image("main", "06-photo-06.jpg", "Room with timber posts and wood floors"),
+    image("main", "07-photo-07.jpg", "Bathroom vessel sink with red artwork on the wall"),
+    image("main", "08-photo-08.jpg", "Green backyard lawn bordered by trees and a shed"),
   ],
 };

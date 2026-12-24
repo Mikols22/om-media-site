@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2401 Lower State Rd in Doylestown — listing photography for Jeff Lavine, September 2023.",
+  "description": "Real estate photography of 2401 Lower State Rd, a home with a timber-frame staircase, a built-in study and a wooded lawn in Doylestown, PA, listed by Jeff Lavine and photographed by OM Media.",
   "intro": [
-    "Photographed for Jeff Lavine's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2401 Lower State Rd in September 2023.",
+    "The photos show a study with dark built-in cabinetry, a glass shower, a living room with French doors, a staircase with iron balusters, a rustic timber stair and loft, and a sunny lawn among trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2401 Lower State Rd, Doylestown — photo 1"
+          "alt": "Study with dark built-in cabinetry and a desk"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "2401 Lower State Rd, Doylestown — photo 2"
+          "alt": "Glass-enclosed shower with white tile"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "2401 Lower State Rd, Doylestown — photo 3"
+          "alt": "Living room with French doors and wood floors"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "2401 Lower State Rd, Doylestown — photo 4"
+          "alt": "White tub and shower surround"
         },
         {
           "n": 31,
           "name": "photo-05",
-          "alt": "2401 Lower State Rd, Doylestown — photo 5"
+          "alt": "Staircase with iron balusters and wood treads"
         },
         {
           "n": 38,
           "name": "photo-06",
-          "alt": "2401 Lower State Rd, Doylestown — photo 6"
+          "alt": "Rustic timber staircase with leather armchairs"
         },
         {
           "n": 46,
           "name": "photo-07",
-          "alt": "2401 Lower State Rd, Doylestown — photo 7"
+          "alt": "Sunny lawn and shed among tall trees"
         },
         {
           "n": 53,
           "name": "photo-08",
-          "alt": "2401 Lower State Rd, Doylestown — photo 8"
+          "alt": "Bedroom with a chandelier and wood floors"
         }
       ]
     }

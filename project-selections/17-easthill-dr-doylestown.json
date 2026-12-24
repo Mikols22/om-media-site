@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "17 Easthill Dr in Doylestown — listing photography for Amy Emery, July 2023.",
+  "description": "Real estate photography of 17 Easthill Dr, a Craftsman-style home with a pool and a stone-accented exterior in Doylestown, PA, listed by Amy Emery and photographed by OM Media.",
   "intro": [
-    "Photographed for Amy Emery's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 17 Easthill Dr in July 2023.",
+    "The photos show an aerial view of the neighbourhood, the Craftsman-style home with stone accents, a dining area with a driftwood chandelier, a staircase with built-ins, a black-tiled shower, a bright bedroom and a pool with a lounge area."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "17 Easthill Dr, Doylestown — photo 1"
+          "alt": "Aerial view of the home and wooded neighbourhood"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "17 Easthill Dr, Doylestown — photo 2"
+          "alt": "Craftsman-style home with stone accents and a garage"
         },
         {
           "n": 19,
           "name": "photo-03",
-          "alt": "17 Easthill Dr, Doylestown — photo 3"
+          "alt": "Dining area with a driftwood chandelier and wood table"
         },
         {
           "n": 28,
           "name": "photo-04",
-          "alt": "17 Easthill Dr, Doylestown — photo 4"
+          "alt": "Staircase with white built-ins"
         },
         {
           "n": 36,
           "name": "photo-05",
-          "alt": "17 Easthill Dr, Doylestown — photo 5"
+          "alt": "Bathroom with a black-tiled shower"
         },
         {
           "n": 45,
           "name": "photo-06",
-          "alt": "17 Easthill Dr, Doylestown — photo 6"
+          "alt": "Bedroom with a ceiling fan and upholstered bed"
         },
         {
           "n": 54,
           "name": "photo-07",
-          "alt": "17 Easthill Dr, Doylestown — photo 7"
+          "alt": "Pool with lounge chairs and umbrella"
         },
         {
           "n": 63,
           "name": "photo-08",
-          "alt": "17 Easthill Dr, Doylestown — photo 8"
+          "alt": "Aerial view of the home and pool"
         }
       ]
     }

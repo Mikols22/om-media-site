@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-philadelphia-october-2023",
-  title: "A Home in Philadelphia — October 2023",
+  title: "A Modern Home with a Rooftop Terrace — Philadelphia",
   description:
-    "A home in Philadelphia, photographed in October 2023.",
+    "Photography of a modern new-build home with a dark-cabinet kitchen and a turf rooftop terrace in Philadelphia, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Philadelphia home in October 2023.",
+    "The photos show a modern facade with a dark mansard top floor, an open kitchen with dark cabinets and white counters, a living room with blue accent chairs, a black-fixture bathroom and a rooftop terrace with artificial turf and seating.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Front of a modern multi-storey home with a dark mansard top floor"),
+    image("main", "02-photo-02.jpg", "Open kitchen and dining area with dark cabinets and a white island"),
+    image("main", "03-photo-03.jpg", "Kitchen with a gas range, dark cabinetry and blue velvet chairs"),
+    image("main", "04-photo-04.jpg", "Living room with a white sofa and blue accent chairs"),
+    image("main", "05-photo-05.jpg", "Bedroom with a dark accent wall and large windows"),
+    image("main", "06-photo-06.jpg", "Bathroom with black fixtures and white tile"),
+    image("main", "07-photo-07.jpg", "Rooftop terrace with artificial turf under a blue sky"),
+    image("main", "08-photo-08.jpg", "Rooftop seating area with a dining set and lounge chairs"),
   ],
 };

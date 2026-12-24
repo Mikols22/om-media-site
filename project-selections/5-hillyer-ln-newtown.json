@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "5 Hillyer Ln in Newtown — listing photography for Louise Williamson, September 2023.",
+  "description": "Real estate photography of 5 Hillyer Ln, a modern farmhouse-style home with an open living room and a custom walk-in closet in Newtown, PA, listed by Louise Williamson and photographed by OM Media.",
   "intro": [
-    "Photographed for Louise Williamson's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 5 Hillyer Ln in September 2023.",
+    "The photos show the home with a covered porch, an aerial view of the neighbourhood, a living room with arched windows, a white kitchen with a stainless hood, an open family room, a walk-in closet and a wide backyard lawn."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "5 Hillyer Ln, Newtown — photo 1"
+          "alt": "Farmhouse-style home with a covered porch"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "5 Hillyer Ln, Newtown — photo 2"
+          "alt": "Aerial view of the home and neighbourhood"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "5 Hillyer Ln, Newtown — photo 3"
+          "alt": "Living room with arched windows and a grey sectional"
         },
         {
           "n": 24,
           "name": "photo-04",
-          "alt": "5 Hillyer Ln, Newtown — photo 4"
+          "alt": "White kitchen with a stainless hood and glass pendants"
         },
         {
           "n": 32,
           "name": "photo-05",
-          "alt": "5 Hillyer Ln, Newtown — photo 5"
+          "alt": "Open family room with a railing and wood floors"
         },
         {
           "n": 40,
           "name": "photo-06",
-          "alt": "5 Hillyer Ln, Newtown — photo 6"
+          "alt": "Walk-in closet with hanging clothes"
         },
         {
           "n": 47,
           "name": "photo-07",
-          "alt": "5 Hillyer Ln, Newtown — photo 7"
+          "alt": "Lower-level storage and workshop"
         },
         {
           "n": 55,
           "name": "photo-08",
-          "alt": "5 Hillyer Ln, Newtown — photo 8"
+          "alt": "Wide backyard lawn bordered by trees"
         }
       ]
     }

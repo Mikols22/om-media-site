@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "living-room-new-hope-kate-lee",
   title: "A Neutral Living Room — New Hope",
   description:
-    "A soft, neutral living room and entry in New Hope by Kate Lee Designs.",
+    "Interior design photography of a soft, neutral living room, dining room and entry in New Hope, PA, designed by Kate Lee Designs and photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Layered creams and textures, a stone fireplace wall and a quiet front hall.",
+    "OM Media photographed this New Hope project for Kate Lee Designs in August 2023.",
+    "The photos show a white entry with a round table, a dining room with upholstered chairs, a living room with a coffered ceiling and stone fireplace, layered neutral textiles and a lower-level lounge with a navy bar.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Neutral Living Room — New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "A Neutral Living Room — New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "A Neutral Living Room — New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "A Neutral Living Room — New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "A Neutral Living Room — New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "A Neutral Living Room — New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "A Neutral Living Room — New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "A Neutral Living Room — New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "White entry with a round table and black-framed doors"),
+    image("main", "02-photo-02.jpg", "Dining room with upholstered chairs and a wood table"),
+    image("main", "03-photo-03.jpg", "Living room with a coffered ceiling and stone fireplace"),
+    image("main", "04-photo-04.jpg", "Corner of the living room with a grey armchair"),
+    image("main", "05-photo-05.jpg", "Sofa with patterned pillows and a round coffee table"),
+    image("main", "06-photo-06.jpg", "Neutral sectional with textured pillows"),
+    image("main", "07-photo-07.jpg", "Lower-level lounge with a navy bar and ceiling fan"),
+    image("main", "08-photo-08.jpg", "Console table with flowers beneath a television"),
   ],
 };

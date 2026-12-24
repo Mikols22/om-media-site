@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "7014-sladek-rd-new-hope",
   title: "7014 Sladek Rd, New Hope",
   description:
-    "7014 Sladek Rd in New Hope — listing photography for Valerie Patterson, September 2023.",
+    "Real estate photography of 7014 Sladek Rd, a colonial with a screened porch and a stone-walled great room on rolling land in New Hope, PA, listed by Valerie Patterson and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Valerie Patterson's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 7014 Sladek Rd in September 2023.",
+    "The photos show a colonial on a wide lawn, a wood kitchen, a screened porch overlooking the grounds, a curving wood staircase, a great room with a stone wall and aerial views of the countryside.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "7014 Sladek Rd, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "7014 Sladek Rd, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "7014 Sladek Rd, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "7014 Sladek Rd, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "7014 Sladek Rd, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "7014 Sladek Rd, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "7014 Sladek Rd, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "7014 Sladek Rd, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home on a wide green lawn"),
+    image("main", "02-photo-02.jpg", "Kitchen with wood cabinets and hardwood floors"),
+    image("main", "03-photo-03.jpg", "Screened porch with a ceiling fan overlooking the lawn"),
+    image("main", "04-photo-04.jpg", "Bright hallway with white walls"),
+    image("main", "05-photo-05.jpg", "Curving wooden staircase seen from above"),
+    image("main", "06-photo-06.jpg", "Great room with a stone wall and dining table"),
+    image("main", "07-photo-07.jpg", "Aerial view of the property and rolling countryside"),
+    image("main", "08-photo-08.jpg", "Aerial view of the grounds and surrounding trees"),
   ],
 };

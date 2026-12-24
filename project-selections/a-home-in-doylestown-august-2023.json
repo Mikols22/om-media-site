@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-doylestown-august-2023",
-  "title": "A Home in Doylestown — August 2023",
+  "title": "A Charming Country Home with Gardens — Doylestown",
   "type": "Commercial",
   "locality": "Doylestown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Doylestown, photographed in August 2023.",
+  "description": "Photography of a charming country home with landscaped gardens, a sunlit dining room and a detached garage in Doylestown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Doylestown home in August 2023.",
+    "The photos show the home on a terraced lawn among trees, a detached two-car garage, a sunlit kitchen and dining area, a bedroom, a family room with a wood stove, a staircase and landscaped garden beds."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Doylestown — photo 1"
+          "alt": "Home on a terraced lawn surrounded by trees"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "A home in Doylestown — photo 2"
+          "alt": "Detached two-car garage with wood doors"
         },
         {
           "n": 22,
           "name": "photo-03",
-          "alt": "A home in Doylestown — photo 3"
+          "alt": "Sunlit kitchen and dining area with a round table"
         },
         {
           "n": 33,
           "name": "photo-04",
-          "alt": "A home in Doylestown — photo 4"
+          "alt": "Bedroom with a desk and window"
         },
         {
           "n": 44,
           "name": "photo-05",
-          "alt": "A home in Doylestown — photo 5"
+          "alt": "Family room with a wood stove and carpet"
         },
         {
           "n": 55,
           "name": "photo-06",
-          "alt": "A home in Doylestown — photo 6"
+          "alt": "Rear of the home with a patio and garden"
         },
         {
           "n": 65,
           "name": "photo-07",
-          "alt": "A home in Doylestown — photo 7"
+          "alt": "Staircase with white balusters and wood rail"
         },
         {
           "n": 76,
           "name": "photo-08",
-          "alt": "A home in Doylestown — photo 8"
+          "alt": "Side of the home with landscaped beds and evergreens"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "4146 Stump Rd in Doylestown — listing photography for Neal Cohen, October 2023.",
+  "description": "Real estate photography of 4146 Stump Rd, a brick colonial with a bright white kitchen and a wide lawn in Doylestown, PA, listed by Neal Cohen and photographed by OM Media.",
   "intro": [
-    "Photographed for Neal Cohen's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 4146 Stump Rd in October 2023.",
+    "The photos show a brick-and-siding colonial with a covered front porch, a white kitchen with a large island and pendant lights, a sunny dining area, a renovated bathroom and a broad green backyard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "4146 Stump Rd, Doylestown — photo 1"
+          "alt": "Front of a brick colonial home across a wide green lawn"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "4146 Stump Rd, Doylestown — photo 2"
+          "alt": "Closer view of the front porch and brick facade"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "4146 Stump Rd, Doylestown — photo 3"
+          "alt": "Open kitchen and family room with a fireplace and sliding glass doors"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "4146 Stump Rd, Doylestown — photo 4"
+          "alt": "White kitchen with a large island, bar stools and pendant lights"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "4146 Stump Rd, Doylestown — photo 5"
+          "alt": "Dining area beside the kitchen with wood floors and large windows"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "4146 Stump Rd, Doylestown — photo 6"
+          "alt": "Bathroom with a white tub, wood vanity and tiled walls"
         },
         {
           "n": 21,
           "name": "photo-07",
-          "alt": "4146 Stump Rd, Doylestown — photo 7"
+          "alt": "Back of the home with a patio and green lawn"
         },
         {
           "n": 24,
           "name": "photo-08",
-          "alt": "4146 Stump Rd, Doylestown — photo 8"
+          "alt": "Wide backyard lawn under a blue sky with the house in the distance"
         }
       ]
     }

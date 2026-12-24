@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "217 Windsor Way in Doylestown — listing photography for Susan Langenstein, August 2023.",
+  "description": "Real estate photography of 217 Windsor Way, a stone-front colonial with a granite kitchen and an in-ground pool in Doylestown, PA, listed by Susan Langenstein and photographed by OM Media.",
   "intro": [
-    "Photographed for Susan Langenstein's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 217 Windsor Way in August 2023.",
+    "The photos show a stone-front colonial on a manicured lawn, a family room with a fireplace, a white kitchen with a granite island, a vaulted primary bedroom, a guest bedroom and a free-form pool with a flagstone surround."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "217 Windsor Way, Doylestown — photo 1"
+          "alt": "Colonial home on a manicured front lawn"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "217 Windsor Way, Doylestown — photo 2"
+          "alt": "Stone-front entrance framed by shrubs"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "217 Windsor Way, Doylestown — photo 3"
+          "alt": "Family room with a fireplace and sectional sofa"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "217 Windsor Way, Doylestown — photo 4"
+          "alt": "White kitchen with a granite island and chandelier"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "217 Windsor Way, Doylestown — photo 5"
+          "alt": "Vaulted primary bedroom with a fireplace"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "217 Windsor Way, Doylestown — photo 6"
+          "alt": "Bedroom with a leather armchair"
         },
         {
           "n": 39,
           "name": "photo-07",
-          "alt": "217 Windsor Way, Doylestown — photo 7"
+          "alt": "Free-form pool with a flagstone surround"
         },
         {
           "n": 45,
           "name": "photo-08",
-          "alt": "217 Windsor Way, Doylestown — photo 8"
+          "alt": "Pool and lawn behind the home"
         }
       ]
     }

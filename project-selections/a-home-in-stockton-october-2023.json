@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-stockton-october-2023",
-  "title": "A Home in Stockton — October 2023",
+  "title": "A Historic Stone Farmhouse — Stockton",
   "type": "Commercial",
   "locality": "Stockton, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Stockton, photographed in October 2023.",
+  "description": "Photography of a historic stone farmhouse with a barn, stone cottage and rolling countryside views in Stockton, NJ, photographed by OM Media.",
   "intro": [
-    "Residential photography in Stockton: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Stockton property in October 2023.",
+    "The photos show a fieldstone farmhouse and barn, a small stone cottage, a living room with a fireplace, a bright bathroom, a study and aerial views over the surrounding hills."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Stockton — photo 1"
+          "alt": "Barn with a stone base and wooden doors"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "A home in Stockton — photo 2"
+          "alt": "Fieldstone farmhouse with stone steps and a patio"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "A home in Stockton — photo 3"
+          "alt": "Small stone cottage among trees"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "A home in Stockton — photo 4"
+          "alt": "Living room with a fireplace and blue sofa"
         },
         {
           "n": 42,
           "name": "photo-05",
-          "alt": "A home in Stockton — photo 5"
+          "alt": "Bathroom with a tub and skylight"
         },
         {
           "n": 52,
           "name": "photo-06",
-          "alt": "A home in Stockton — photo 6"
+          "alt": "Study with a desk and wood floors"
         },
         {
           "n": 62,
           "name": "photo-07",
-          "alt": "A home in Stockton — photo 7"
+          "alt": "Aerial view of the property and surrounding woods"
         },
         {
           "n": 72,
           "name": "photo-08",
-          "alt": "A home in Stockton — photo 8"
+          "alt": "Aerial view of rolling countryside and farmland"
         }
       ]
     }

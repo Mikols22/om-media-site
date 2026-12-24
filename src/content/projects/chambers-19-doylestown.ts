@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "chambers-19-doylestown",
   title: "Chambers 19",
   description:
-    "Chambers 19 on Main Street in Doylestown — the bar, the dining room and the plates, across two shoots.",
+    "Restaurant and bar photography of Chambers 19 on Main Street in Doylestown, PA — plated food, cocktails, the bar and the dining room — photographed by OM Media across two shoots.",
   type: "Commercial",
 
   shoots: [
@@ -48,25 +48,26 @@ export const project: Project = {
   ],
 
   intro: [
-    "Two visits to the same restaurant: the first for the rooms and the long bar, the second for the menu — steaks, cocktails and shared plates shot for print and social.",
+    "OM Media photographed Chambers 19 in September 2023 and March 2022.",
+    "The photos show steak and fries, tacos, burgers and craft beer on rustic wood tables, a cocktail being poured, the brick building on Main Street, an aerial view of downtown Doylestown and the wood-panelled bar and dining rooms.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Chambers 19 — photo 1"),
-    image("main", "02-photo-02.jpg", "Chambers 19 — photo 2"),
-    image("main", "03-photo-03.jpg", "Chambers 19 — photo 3"),
-    image("main", "04-photo-04.jpg", "Chambers 19 — photo 4"),
-    image("main", "05-photo-05.jpg", "Chambers 19 — photo 5"),
-    image("main", "06-photo-06.jpg", "Chambers 19 — photo 6"),
-    image("main", "07-photo-07.jpg", "Chambers 19 — photo 7"),
-    image("main", "08-photo-08.jpg", "Chambers 19 — photo 8"),
-    image("s508390", "01-photo-01.jpg", "Chambers 19 — photo 1"),
-    image("s508390", "02-photo-02.jpg", "Chambers 19 — photo 2"),
-    image("s508390", "03-photo-03.jpg", "Chambers 19 — photo 3"),
-    image("s508390", "04-photo-04.jpg", "Chambers 19 — photo 4"),
-    image("s508390", "05-photo-05.jpg", "Chambers 19 — photo 5"),
-    image("s508390", "06-photo-06.jpg", "Chambers 19 — photo 6"),
-    image("s508390", "07-photo-07.jpg", "Chambers 19 — photo 7"),
-    image("s508390", "08-photo-08.jpg", "Chambers 19 — photo 8"),
+    image("main", "01-photo-01.jpg", "Steak, fries and drinks on a rustic wooden table"),
+    image("main", "02-photo-02.jpg", "Glass of white wine on the table"),
+    image("main", "03-photo-03.jpg", "Tacos and a salad with a glass of white wine"),
+    image("main", "04-photo-04.jpg", "Spread of plates with steak, nachos and red wine"),
+    image("main", "05-photo-05.jpg", "Burger with a pint of beer on a dark table"),
+    image("main", "06-photo-06.jpg", "Bartender pouring an orange cocktail into a coupe"),
+    image("main", "07-photo-07.jpg", "Overhead spread of dishes and drinks"),
+    image("main", "08-photo-08.jpg", "Hand holding a pulled-pork sandwich over fries"),
+    image("s508390", "01-photo-01.jpg", "Brick building on Main Street at golden hour"),
+    image("s508390", "02-photo-02.jpg", "Aerial view of downtown Doylestown at sunset"),
+    image("s508390", "03-photo-03.jpg", "Bar with stools and pendant lighting"),
+    image("s508390", "04-photo-04.jpg", "Dining room with booths and wood floors"),
+    image("s508390", "05-photo-05.jpg", "Bar area with high-top tables and televisions"),
+    image("s508390", "06-photo-06.jpg", "Window seating with a red curtain and street view"),
+    image("s508390", "07-photo-07.jpg", "Wood-panelled bar with a long counter"),
+    image("s508390", "08-photo-08.jpg", "Bar and dining room with televisions and wood ceiling"),
   ],
 };

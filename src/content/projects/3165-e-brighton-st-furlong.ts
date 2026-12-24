@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3165-e-brighton-st-furlong",
   title: "3165 E Brighton St, Furlong",
   description:
-    "3165 E Brighton St in Furlong — listing photography for Kurt Marhefka, September 2023.",
+    "Real estate photography of 3165 E Brighton St, a brick-front townhome with a wood kitchen and a rear deck in Furlong, PA, listed by Kurt Marhefka and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Kurt Marhefka's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3165 E Brighton St in September 2023.",
+    "The photos show a brick-front townhome with garages, a rear deck, a living room with leather seating and colourful decor, a wood kitchen with an island, bright bedrooms and a deck overlooking open fields.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3165 E Brighton St, Furlong — photo 1"),
-    image("main", "02-photo-02.jpg", "3165 E Brighton St, Furlong — photo 2"),
-    image("main", "03-photo-03.jpg", "3165 E Brighton St, Furlong — photo 3"),
-    image("main", "04-photo-04.jpg", "3165 E Brighton St, Furlong — photo 4"),
-    image("main", "05-photo-05.jpg", "3165 E Brighton St, Furlong — photo 5"),
-    image("main", "06-photo-06.jpg", "3165 E Brighton St, Furlong — photo 6"),
-    image("main", "07-photo-07.jpg", "3165 E Brighton St, Furlong — photo 7"),
-    image("main", "08-photo-08.jpg", "3165 E Brighton St, Furlong — photo 8"),
+    image("main", "01-photo-01.jpg", "Row of brick-front townhomes with garages"),
+    image("main", "02-photo-02.jpg", "Rear of the townhome with a deck"),
+    image("main", "03-photo-03.jpg", "Living room with leather seating and a tapestry"),
+    image("main", "04-photo-04.jpg", "Wood kitchen with an island and pendant lights"),
+    image("main", "05-photo-05.jpg", "Bedroom with a ceiling fan and white bed"),
+    image("main", "06-photo-06.jpg", "Bathroom with a wood double vanity"),
+    image("main", "07-photo-07.jpg", "Home office with a desk and patterned rug"),
+    image("main", "08-photo-08.jpg", "Deck with white railings overlooking open fields"),
   ],
 };

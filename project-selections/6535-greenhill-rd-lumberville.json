@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6535 Greenhill Rd in Lumberville — listing photography for Lisa Povlow, September 2023.",
+  "description": "Real estate photography of 6535 Greenhill Rd, a brick colonial with a wood-panelled study and open meadow views in Lumberville, PA, listed by Lisa Povlow and photographed by OM Media.",
   "intro": [
-    "Photographed for Lisa Povlow's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 6535 Greenhill Rd in September 2023.",
+    "The photos show a brick colonial among mature trees, an entry with a grandfather clock and staircase, a modern grey kitchen, a knotty-pine study, a long barn interior with exposed beams and a sunlit meadow."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "6535 Greenhill Rd, Lumberville — photo 1"
+          "alt": "Brick colonial surrounded by mature trees"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "6535 Greenhill Rd, Lumberville — photo 2"
+          "alt": "Entry with a grandfather clock, fireplace and staircase"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "6535 Greenhill Rd, Lumberville — photo 3"
+          "alt": "Grey kitchen with an island and black appliances"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "6535 Greenhill Rd, Lumberville — photo 4"
+          "alt": "Bathroom with grey tile and a round mirror"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "6535 Greenhill Rd, Lumberville — photo 5"
+          "alt": "Knotty-pine study with a desk and window"
         },
         {
           "n": 33,
           "name": "photo-06",
-          "alt": "6535 Greenhill Rd, Lumberville — photo 6"
+          "alt": "Lawn and tall trees around the property"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "6535 Greenhill Rd, Lumberville — photo 7"
+          "alt": "Long outbuilding with exposed wooden ceiling beams"
         },
         {
           "n": 46,
           "name": "photo-08",
-          "alt": "6535 Greenhill Rd, Lumberville — photo 8"
+          "alt": "Sunlit meadow and fields at the edge of the property"
         }
       ]
     }

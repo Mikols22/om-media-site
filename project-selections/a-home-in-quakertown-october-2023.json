@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-quakertown-october-2023",
-  "title": "A Home in Quakertown — October 2023",
+  "title": "A Freshly Refreshed Colonial — Quakertown",
   "type": "Commercial",
   "locality": "Quakertown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Quakertown, photographed in October 2023.",
+  "description": "Photography of a freshly refreshed colonial with a red front door, a white kitchen and a fenced backyard in Quakertown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Quakertown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Quakertown home in October 2023.",
+    "The photos show a colonial with a red front door, bright rooms with new grey plank floors, a white kitchen with stainless appliances, a clean bathroom and a fenced lawn with a shed."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Quakertown — photo 1"
+          "alt": "Colonial home with a red front door at golden hour"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Quakertown — photo 2"
+          "alt": "Living room with grey plank floors and white trim"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "A home in Quakertown — photo 3"
+          "alt": "Bright room with a laundry area and grey flooring"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "A home in Quakertown — photo 4"
+          "alt": "White kitchen with stainless appliances and grey floors"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "A home in Quakertown — photo 5"
+          "alt": "Bathroom with a white vanity and light fixture"
         },
         {
           "n": 19,
           "name": "photo-06",
-          "alt": "A home in Quakertown — photo 6"
+          "alt": "Hallway with grey walls and white doors"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "A home in Quakertown — photo 7"
+          "alt": "Side of the home with a laundry door and siding"
         },
         {
           "n": 26,
           "name": "photo-08",
-          "alt": "A home in Quakertown — photo 8"
+          "alt": "Fenced backyard lawn with a shed"
         }
       ]
     }

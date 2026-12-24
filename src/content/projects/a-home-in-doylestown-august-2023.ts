@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-doylestown-august-2023",
-  title: "A Home in Doylestown — August 2023",
+  title: "A Charming Country Home with Gardens — Doylestown",
   description:
-    "A home in Doylestown, photographed in August 2023.",
+    "Photography of a charming country home with landscaped gardens, a sunlit dining room and a detached garage in Doylestown, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Doylestown home in August 2023.",
+    "The photos show the home on a terraced lawn among trees, a detached two-car garage, a sunlit kitchen and dining area, a bedroom, a family room with a wood stove, a staircase and landscaped garden beds.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Home on a terraced lawn surrounded by trees"),
+    image("main", "02-photo-02.jpg", "Detached two-car garage with wood doors"),
+    image("main", "03-photo-03.jpg", "Sunlit kitchen and dining area with a round table"),
+    image("main", "04-photo-04.jpg", "Bedroom with a desk and window"),
+    image("main", "05-photo-05.jpg", "Family room with a wood stove and carpet"),
+    image("main", "06-photo-06.jpg", "Rear of the home with a patio and garden"),
+    image("main", "07-photo-07.jpg", "Staircase with white balusters and wood rail"),
+    image("main", "08-photo-08.jpg", "Side of the home with landscaped beds and evergreens"),
   ],
 };

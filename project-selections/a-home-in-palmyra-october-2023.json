@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-palmyra-october-2023",
-  "title": "A Home in Palmyra — October 2023",
+  "title": "A Charming Porch-Front Foursquare — Palmyra",
   "type": "Commercial",
   "locality": "Palmyra, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Palmyra, photographed in October 2023.",
+  "description": "Photography of a classic porch-front home with warm wood floors and a vaulted attic room in Palmyra, NJ, photographed by OM Media.",
   "intro": [
-    "Residential photography in Palmyra: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Palmyra home in October 2023.",
+    "The photos show a wraparound front porch, a living room with a fireplace and patterned rug, a wood kitchen with a checkerboard floor, a vaulted wood-panelled attic room and a screened backyard porch."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Palmyra — photo 1"
+          "alt": "Front of a classic foursquare home with a wide covered front porch and shrubs"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A home in Palmyra — photo 2"
+          "alt": "Living room with a fireplace, wood floors and a colourful patterned rug"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "A home in Palmyra — photo 3"
+          "alt": "Kitchen with wood cabinets, a breakfast bar and a checkerboard floor"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "A home in Palmyra — photo 4"
+          "alt": "Bathroom with a white shower curtain and soft green walls"
         },
         {
           "n": 13,
           "name": "photo-05",
-          "alt": "A home in Palmyra — photo 5"
+          "alt": "Bedroom with a wooden bed frame, dresser and patterned rug"
         },
         {
           "n": 16,
           "name": "photo-06",
-          "alt": "A home in Palmyra — photo 6"
+          "alt": "Attic room under a vaulted wood-panelled ceiling"
         },
         {
           "n": 20,
           "name": "photo-07",
-          "alt": "A home in Palmyra — photo 7"
+          "alt": "Backyard patio under a wooden pergola"
         },
         {
           "n": 22,
           "name": "photo-08",
-          "alt": "A home in Palmyra — photo 8"
+          "alt": "Screened porch in the backyard surrounded by trees"
         }
       ]
     }

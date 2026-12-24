@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "525-lincoln-ave-willow-grove",
   title: "525 Lincoln Ave, Willow Grove",
   description:
-    "525 Lincoln Ave in Willow Grove — listing photography for Cary Simons, September 2023.",
+    "Real estate photography of 525 Lincoln Ave, a stone-and-stucco bungalow with original wood trim and a big tree-shaded lawn in Willow Grove, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 525 Lincoln Ave in September 2023.",
+    "The photos show a bungalow with a stone front porch, a sweeping lawn under mature trees, rooms with warm original wood trim and hardwood floors, a white kitchen and a bathroom with a tub.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "525 Lincoln Ave, Willow Grove — photo 1"),
-    image("main", "02-photo-02.jpg", "525 Lincoln Ave, Willow Grove — photo 2"),
-    image("main", "03-photo-03.jpg", "525 Lincoln Ave, Willow Grove — photo 3"),
-    image("main", "04-photo-04.jpg", "525 Lincoln Ave, Willow Grove — photo 4"),
-    image("main", "05-photo-05.jpg", "525 Lincoln Ave, Willow Grove — photo 5"),
-    image("main", "06-photo-06.jpg", "525 Lincoln Ave, Willow Grove — photo 6"),
-    image("main", "07-photo-07.jpg", "525 Lincoln Ave, Willow Grove — photo 7"),
-    image("main", "08-photo-08.jpg", "525 Lincoln Ave, Willow Grove — photo 8"),
+    image("main", "01-photo-01.jpg", "Bungalow with a stone front porch and green lawn"),
+    image("main", "02-photo-02.jpg", "Side view of the home among tall trees"),
+    image("main", "03-photo-03.jpg", "Large backyard lawn shaded by mature trees"),
+    image("main", "04-photo-04.jpg", "Room with original wood trim, hardwood floors and sliding doors"),
+    image("main", "05-photo-05.jpg", "White kitchen with stainless appliances and wood-trimmed doorway"),
+    image("main", "06-photo-06.jpg", "Attic room with angled ceilings and a round window"),
+    image("main", "07-photo-07.jpg", "Bathroom with a tub, curtain and white vanity"),
+    image("main", "08-photo-08.jpg", "Bedroom with a radiator and wood-trimmed window"),
   ],
 };

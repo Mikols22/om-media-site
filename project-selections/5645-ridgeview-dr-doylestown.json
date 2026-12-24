@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "5645 Ridgeview Dr in Doylestown — listing photography for Ali Jankowski, September 2023.",
+  "description": "Real estate photography of 5645 Ridgeview Dr, a stone farmhouse with a blue roof, a white kitchen and countryside views in Doylestown, PA, listed by Ali Jankowski and photographed by OM Media.",
   "intro": [
-    "Photographed for Ali Jankowski's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 5645 Ridgeview Dr in September 2023.",
+    "The photos show a stone farmhouse with a blue standing-seam roof, a living room with a ceiling fan, a white kitchen, bright rooms and aerial views of the home among trees and open land."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "5645 Ridgeview Dr, Doylestown — photo 1"
+          "alt": "Farmhouse with a blue roof behind a green lawn"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "5645 Ridgeview Dr, Doylestown — photo 2"
+          "alt": "Living room with sofas and a ceiling fan"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "5645 Ridgeview Dr, Doylestown — photo 3"
+          "alt": "White kitchen with a farmhouse sink and window"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "5645 Ridgeview Dr, Doylestown — photo 4"
+          "alt": "Bright room with hardwood floors"
         },
         {
           "n": 25,
           "name": "photo-05",
-          "alt": "5645 Ridgeview Dr, Doylestown — photo 5"
+          "alt": "Bathroom with white fixtures"
         },
         {
           "n": 31,
           "name": "photo-06",
-          "alt": "5645 Ridgeview Dr, Doylestown — photo 6"
+          "alt": "Stone farmhouse with a blue roof and green lawn"
         },
         {
           "n": 37,
           "name": "photo-07",
-          "alt": "5645 Ridgeview Dr, Doylestown — photo 7"
+          "alt": "Aerial view of the home among trees and fields"
         },
         {
           "n": 43,
           "name": "photo-08",
-          "alt": "5645 Ridgeview Dr, Doylestown — photo 8"
+          "alt": "Aerial view of the farmhouse and driveway"
         }
       ]
     }

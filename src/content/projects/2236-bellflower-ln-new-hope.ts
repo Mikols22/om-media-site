@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2236-bellflower-ln-new-hope",
   title: "2236 Bellflower Ln, New Hope",
   description:
-    "2236 Bellflower Ln in New Hope — listing photography for Sarah Peters, September 2023.",
+    "Real estate photography of 2236 Bellflower Ln, a brick-front colonial with a library study and a soaking tub in New Hope, PA, listed by Sarah Peters and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Sarah Peters's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2236 Bellflower Ln in September 2023.",
+    "The photos show a study with floor-to-ceiling wood bookshelves, a two-storey foyer, a cream kitchen with granite counters, a sweeping staircase, a bedroom with a four-poster bed, a jetted tub and the brick-front exterior.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2236 Bellflower Ln, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "2236 Bellflower Ln, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "2236 Bellflower Ln, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "2236 Bellflower Ln, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "2236 Bellflower Ln, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "2236 Bellflower Ln, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "2236 Bellflower Ln, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "2236 Bellflower Ln, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Study with floor-to-ceiling wood bookshelves and a desk"),
+    image("main", "02-photo-02.jpg", "Foyer with columns, a staircase and hardwood floors"),
+    image("main", "03-photo-03.jpg", "Cream kitchen with granite counters and double ovens"),
+    image("main", "04-photo-04.jpg", "Staircase with wood railings seen from above"),
+    image("main", "05-photo-05.jpg", "Bedroom with a ceiling fan and carved four-poster bed"),
+    image("main", "06-photo-06.jpg", "Jetted tub beneath a window"),
+    image("main", "07-photo-07.jpg", "Brick-front colonial with landscaped beds"),
+    image("main", "08-photo-08.jpg", "Side and rear of the home with a stone chimney"),
   ],
 };

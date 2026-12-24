@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1127-longwood-dr-quakertown",
   title: "1127 Longwood Dr, Quakertown",
   description:
-    "1127 Longwood Dr in Quakertown — listing photography for Clinton Polchan, September 2023.",
+    "Real estate photography of 1127 Longwood Dr, a family home with a white kitchen, a sunroom and a big backyard in Quakertown, PA, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1127 Longwood Dr in September 2023.",
+    "The photos show a two-storey foyer with a wood staircase, a white kitchen with a dining area, a sunroom under a vaulted ceiling, a bathroom, a two-car garage and a wide green backyard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1127 Longwood Dr, Quakertown — photo 1"),
-    image("main", "02-photo-02.jpg", "1127 Longwood Dr, Quakertown — photo 2"),
-    image("main", "03-photo-03.jpg", "1127 Longwood Dr, Quakertown — photo 3"),
-    image("main", "04-photo-04.jpg", "1127 Longwood Dr, Quakertown — photo 4"),
-    image("main", "05-photo-05.jpg", "1127 Longwood Dr, Quakertown — photo 5"),
-    image("main", "06-photo-06.jpg", "1127 Longwood Dr, Quakertown — photo 6"),
-    image("main", "07-photo-07.jpg", "1127 Longwood Dr, Quakertown — photo 7"),
-    image("main", "08-photo-08.jpg", "1127 Longwood Dr, Quakertown — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-storey foyer with a wood staircase"),
+    image("main", "02-photo-02.jpg", "White kitchen and dining area with a chandelier"),
+    image("main", "03-photo-03.jpg", "White kitchen with a tile backsplash and stainless appliances"),
+    image("main", "04-photo-04.jpg", "Sunroom with a vaulted ceiling and red sofa"),
+    image("main", "05-photo-05.jpg", "Room with closet doors and decor"),
+    image("main", "06-photo-06.jpg", "Bathroom with a wood vanity and red valance"),
+    image("main", "07-photo-07.jpg", "Two-car garage with a wood-look door"),
+    image("main", "08-photo-08.jpg", "Wide backyard lawn with a play set"),
   ],
 };

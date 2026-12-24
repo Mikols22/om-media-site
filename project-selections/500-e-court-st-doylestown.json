@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "500 E Court St in Doylestown — listing photography for Cary Simons, August 2023.",
+  "description": "Real estate photography of 500 E Court St, a shingle-style home with a sunny living room and a wood kitchen in Doylestown, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 500 E Court St in August 2023.",
+    "The photos show an aerial view of the grey shingle-style home among trees, a living room with a wall of windows, a wood kitchen, the backyard lawn, bedrooms with ceiling fans, a finished lower level and a workshop."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "500 E Court St, Doylestown — photo 1"
+          "alt": "Aerial view of a grey shingle-style home among trees"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "500 E Court St, Doylestown — photo 2"
+          "alt": "Living room with a wall of windows and a leather sofa"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "500 E Court St, Doylestown — photo 3"
+          "alt": "Kitchen with wood cabinets and an island"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "500 E Court St, Doylestown — photo 4"
+          "alt": "Rear of the home with a green lawn"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "500 E Court St, Doylestown — photo 5"
+          "alt": "Bedroom with a ceiling fan and tray ceiling"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "500 E Court St, Doylestown — photo 6"
+          "alt": "Bedroom with soft green walls and a ceiling fan"
         },
         {
           "n": 60,
           "name": "photo-07",
-          "alt": "500 E Court St, Doylestown — photo 7"
+          "alt": "Finished lower level with a sofa and television"
         },
         {
           "n": 70,
           "name": "photo-08",
-          "alt": "500 E Court St, Doylestown — photo 8"
+          "alt": "Workshop with shelving and tools"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-perkasie-october-2023",
-  "title": "A Home in Perkasie — October 2023",
+  "title": "A Bright Renovated Colonial — Perkasie",
   "type": "Commercial",
   "locality": "Perkasie, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Perkasie, photographed in October 2023.",
+  "description": "Photography of a bright renovated colonial with a white kitchen and a sunroom in Perkasie, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Perkasie: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Perkasie home in October 2023.",
+    "The photos show a colonial with a brick lower level, open white rooms with grey plank floors, a white kitchen with a mosaic backsplash, a sunroom wrapped in windows and a wooded backyard."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Perkasie — photo 1"
+          "alt": "Colonial home with yellow siding and a brick lower level"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A home in Perkasie — photo 2"
+          "alt": "Bright room with white walls and grey plank floors"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "A home in Perkasie — photo 3"
+          "alt": "Open living space with a staircase"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "A home in Perkasie — photo 4"
+          "alt": "White kitchen with dark counters and a mosaic backsplash"
         },
         {
           "n": 9,
           "name": "photo-05",
-          "alt": "A home in Perkasie — photo 5"
+          "alt": "Room with a ceiling fan and windows"
         },
         {
           "n": 11,
           "name": "photo-06",
-          "alt": "A home in Perkasie — photo 6"
+          "alt": "Hallway with white doors"
         },
         {
           "n": 13,
           "name": "photo-07",
-          "alt": "A home in Perkasie — photo 7"
+          "alt": "Sunroom with windows on three sides and a ceiling fan"
         },
         {
           "n": 15,
           "name": "photo-08",
-          "alt": "A home in Perkasie — photo 8"
+          "alt": "Wooded backyard"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "124 N 2nd St, Unit 401 in Philadelphia — listing photography for Valerie Patterson, August 2023.",
+  "description": "Real estate photography of 124 N 2nd St, Unit 401, a sleek modern condo with a minimalist kitchen and a custom wood closet in Philadelphia, PA, listed by Valerie Patterson and photographed by OM Media.",
   "intro": [
-    "Photographed for Valerie Patterson's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 124 N 2nd St, Unit 401 in August 2023.",
+    "The photos show a brick-and-glass building, a bright open room with light wood floors, a minimalist kitchen with grey glass cabinets, a black-and-white bath with a vessel sink and a walk-in closet with warm wood cabinetry."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "124 N 2nd St, Unit 401, Philadelphia — photo 1"
+          "alt": "Brick-and-glass condo building"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "124 N 2nd St, Unit 401, Philadelphia — photo 2"
+          "alt": "Bright open room with light wood floors"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "124 N 2nd St, Unit 401, Philadelphia — photo 3"
+          "alt": "Minimalist kitchen with grey glass cabinets"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "124 N 2nd St, Unit 401, Philadelphia — photo 4"
+          "alt": "Bathroom with a black counter and white vessel sink"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "124 N 2nd St, Unit 401, Philadelphia — photo 5"
+          "alt": "White bathroom vanity with a backlit mirror"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "124 N 2nd St, Unit 401, Philadelphia — photo 6"
+          "alt": "Shower with a recessed niche"
         },
         {
           "n": 38,
           "name": "photo-07",
-          "alt": "124 N 2nd St, Unit 401, Philadelphia — photo 7"
+          "alt": "Walk-in closet with warm wood cabinetry"
         },
         {
           "n": 44,
           "name": "photo-08",
-          "alt": "124 N 2nd St, Unit 401, Philadelphia — photo 8"
+          "alt": "Hallway with dark panelled walls"
         }
       ]
     }

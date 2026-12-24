@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "estate-gardens-newtown-zaveta",
   title: "An Estate and Gardens — Newtown",
   description:
-    "An estate in Newtown by Zaveta Custom Homes — a courtyard, a pool with a spa and stone-stepped gardens.",
+    "Photography of an estate in Newtown, PA, by Zaveta Custom Homes, with a motor court, a stone-walled patio, a pool and spa and stepped gardens, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "The outdoor rooms are the story: a gravel court, a pool house, a raised spa and terraced gardens.",
+    "OM Media photographed this Newtown estate for Zaveta Custom Homes in September 2023.",
+    "The photos show the stone-and-siding home behind a circular drive, a multi-car garage, a covered patio with a fireplace and wood ceiling, a pool with a raised spa and stone-stepped garden terraces.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "An Estate and Gardens — Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "An Estate and Gardens — Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "An Estate and Gardens — Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "An Estate and Gardens — Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "An Estate and Gardens — Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "An Estate and Gardens — Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "An Estate and Gardens — Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "An Estate and Gardens — Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Estate home behind a circular gravel motor court"),
+    image("main", "02-photo-02.jpg", "Side of the home with a multi-car garage"),
+    image("main", "03-photo-03.jpg", "Covered patio with a wood ceiling, stone wall and television"),
+    image("main", "04-photo-04.jpg", "Swimming pool with lounge chairs and umbrellas"),
+    image("main", "05-photo-05.jpg", "Raised stone spa spilling into the pool"),
+    image("main", "06-photo-06.jpg", "Stone corner of the home with a window"),
+    image("main", "07-photo-07.jpg", "Stone gable with a wrought-iron balcony"),
+    image("main", "08-photo-08.jpg", "Garden terrace with stone steps and outdoor seating"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1238-callowhill-st-philadelphia",
   title: "1238 Callowhill St, Philadelphia",
   description:
-    "1238 Callowhill St in Philadelphia — listing photography for Franz Rabauer, October 2023.",
+    "Real estate photography of 1238 Callowhill St, a light-filled loft-style home with a spiral staircase and skylights in Philadelphia, PA, listed by Franz Rabauer and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,16 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Franz Rabauer's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1238 Callowhill St in October 2023.",
+    "The photos show bright white rooms full of art, a large walk-in wardrobe, a spiral staircase, a skylit bedroom and a living room with tall windows and hardwood floors.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1238 Callowhill St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1238 Callowhill St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1238 Callowhill St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1238 Callowhill St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1238 Callowhill St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1238 Callowhill St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1238 Callowhill St, Philadelphia — photo 7"),
+    image("main", "01-photo-01.jpg", "Bright entry room with white walls and wood floors"),
+    image("main", "02-photo-02.jpg", "Bedroom with a colourful bedspread and eclectic decor"),
+    image("main", "03-photo-03.jpg", "Large walk-in wardrobe lined with clothing and shoes"),
+    image("main", "04-photo-04.jpg", "Living area with a spiral staircase, patterned rug and tall windows"),
+    image("main", "05-photo-05.jpg", "Skylit bedroom with a blue bedspread and decorative vases"),
+    image("main", "06-photo-06.jpg", "Bathroom with a tub and colourful textiles"),
+    image("main", "07-photo-07.jpg", "Living room with sofas, tall windows and hardwood floors"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "100-haws-ln-flourtown",
   title: "100 Haws Ln, Flourtown",
   description:
-    "100 Haws Ln in Flourtown — listing photography for Rebecca Morley, September 2023.",
+    "Real estate photography of 100 Haws Ln, a brick cape-style home with a sunroom and a landscaped patio in Flourtown, PA, listed by Rebecca Morley and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Rebecca Morley's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 100 Haws Ln in September 2023.",
+    "The photos show a brick home with dormers on a green lawn, an aerial view of the lot, a living room with a fireplace and leather sofa, a playroom, a laundry room, a sunroom and a stone patio garden.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "100 Haws Ln, Flourtown — photo 1"),
-    image("main", "02-photo-02.jpg", "100 Haws Ln, Flourtown — photo 2"),
-    image("main", "03-photo-03.jpg", "100 Haws Ln, Flourtown — photo 3"),
-    image("main", "04-photo-04.jpg", "100 Haws Ln, Flourtown — photo 4"),
-    image("main", "05-photo-05.jpg", "100 Haws Ln, Flourtown — photo 5"),
-    image("main", "06-photo-06.jpg", "100 Haws Ln, Flourtown — photo 6"),
-    image("main", "07-photo-07.jpg", "100 Haws Ln, Flourtown — photo 7"),
-    image("main", "08-photo-08.jpg", "100 Haws Ln, Flourtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick home with dormers on a green lawn"),
+    image("main", "02-photo-02.jpg", "Aerial view of the home among trees"),
+    image("main", "03-photo-03.jpg", "Living room with a fireplace and leather sofa"),
+    image("main", "04-photo-04.jpg", "Playroom with a ceiling fan and train table"),
+    image("main", "05-photo-05.jpg", "Laundry room with machines and a door"),
+    image("main", "06-photo-06.jpg", "Sunroom with windows and wood floors"),
+    image("main", "07-photo-07.jpg", "Front lawn and home on a sunny day"),
+    image("main", "08-photo-08.jpg", "Stone patio garden behind the home"),
   ],
 };

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-july-2023",
-  "title": "A Home in Philadelphia — July 2023",
+  "title": "A Bright Corner Townhome — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in July 2023.",
+  "description": "Photography of a brick corner townhome with bright, airy interiors and a farmhouse dining table in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia home in July 2023.",
+    "The photos show the brick townhome on a leafy corner at sunset, a bright living room, a white kitchen with a breakfast bar, a dining room with a farmhouse table, airy bedrooms and a hexagon-tile detail."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Brick corner townhome at sunset"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Brick townhome on a leafy street corner"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Bright living room with large windows"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "White kitchen with a breakfast bar and stools"
         },
         {
           "n": 9,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Dining room with a farmhouse table"
         },
         {
           "n": 11,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Bedroom with grey bedding and patterned rug"
         },
         {
           "n": 13,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Bedroom with a white bed and large windows"
         },
         {
           "n": 15,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Hexagon tile floor detail"
         }
       ]
     }

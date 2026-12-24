@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "201 Palmer Alley in Newtown — listing photography for Dave Marcolla, August 2023.",
+  "description": "Real estate photography of 201 Palmer Alley, a brick townhome with a modern fireplace and a private courtyard in Newtown, PA, listed by Dave Marcolla and photographed by OM Media.",
   "intro": [
-    "Photographed for Dave Marcolla's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 201 Palmer Alley in August 2023.",
+    "The photos show a brick townhome with a chimney, an entry with a sunburst mirror, an open kitchen and living room, a cream kitchen, rooms with linear fireplaces, a bedroom with a four-poster bed and a courtyard patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "201 Palmer Alley, Newtown — photo 1"
+          "alt": "Brick townhome with a chimney and white trim"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "201 Palmer Alley, Newtown — photo 2"
+          "alt": "Entry with a sunburst mirror and console"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "201 Palmer Alley, Newtown — photo 3"
+          "alt": "Open kitchen and living room with pendant lights"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "201 Palmer Alley, Newtown — photo 4"
+          "alt": "Cream kitchen cabinets with dark counters"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "201 Palmer Alley, Newtown — photo 5"
+          "alt": "Room with a linear fireplace and carpet"
         },
         {
           "n": 28,
           "name": "photo-06",
-          "alt": "201 Palmer Alley, Newtown — photo 6"
+          "alt": "Bedroom with a four-poster bed"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "201 Palmer Alley, Newtown — photo 7"
+          "alt": "Courtyard patio with outdoor seating"
         },
         {
           "n": 39,
           "name": "photo-08",
-          "alt": "201 Palmer Alley, Newtown — photo 8"
+          "alt": "Sitting area with armchairs and a linear fireplace"
         }
       ]
     }

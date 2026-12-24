@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-perkasie-september-2023",
-  title: "A Home in Perkasie — September 2023",
+  title: "A Modern Farmhouse with a Pool — Perkasie",
   description:
-    "A home in Perkasie, photographed in September 2023.",
+    "Photography of a modern farmhouse-style home with a pool, a large kitchen island and a finished lower level in Perkasie, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Perkasie: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Perkasie home in September 2023.",
+    "The photos show a grey-and-white farmhouse-style home on a wide lawn, an in-ground pool facing open fields, a kitchen with a large island and lantern pendants, bright bedrooms, a modern bath and the pool lit up at dusk.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Perkasie — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Perkasie — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Perkasie — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Perkasie — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Perkasie — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Perkasie — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Perkasie — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Perkasie — photo 8"),
+    image("main", "01-photo-01.jpg", "Farmhouse-style home on a broad front lawn"),
+    image("main", "02-photo-02.jpg", "Home and driveway from the side"),
+    image("main", "03-photo-03.jpg", "In-ground pool on a lawn facing open fields"),
+    image("main", "04-photo-04.jpg", "Kitchen with a large island, bar stools and lantern pendants"),
+    image("main", "05-photo-05.jpg", "Bedroom with wood floors and a television"),
+    image("main", "06-photo-06.jpg", "Bathroom with a dark vanity and white tile"),
+    image("main", "07-photo-07.jpg", "Finished lower level with a game table"),
+    image("main", "08-photo-08.jpg", "Home and pool glowing at dusk"),
   ],
 };

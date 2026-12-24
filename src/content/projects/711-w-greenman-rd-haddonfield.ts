@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "711-w-greenman-rd-haddonfield",
   title: "711 W Greenman Rd, Haddonfield",
   description:
-    "711 W Greenman Rd in Haddonfield — listing photography for Caryn Black, September 2023.",
+    "Real estate photography of 711 W Greenman Rd, a brick colonial with a fireplace living room and a fenced backyard in Haddonfield, NJ, listed by Caryn Black and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Caryn Black's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 711 W Greenman Rd in September 2023.",
+    "The photos show a brick colonial on a landscaped lot, a living room with a fireplace, a dining room with a farmhouse table, a white kitchen, a bright nursery and a fenced green yard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "711 W Greenman Rd, Haddonfield — photo 1"),
-    image("main", "02-photo-02.jpg", "711 W Greenman Rd, Haddonfield — photo 2"),
-    image("main", "03-photo-03.jpg", "711 W Greenman Rd, Haddonfield — photo 3"),
-    image("main", "04-photo-04.jpg", "711 W Greenman Rd, Haddonfield — photo 4"),
-    image("main", "05-photo-05.jpg", "711 W Greenman Rd, Haddonfield — photo 5"),
-    image("main", "06-photo-06.jpg", "711 W Greenman Rd, Haddonfield — photo 6"),
-    image("main", "07-photo-07.jpg", "711 W Greenman Rd, Haddonfield — photo 7"),
-    image("main", "08-photo-08.jpg", "711 W Greenman Rd, Haddonfield — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick colonial with a front walkway and landscaping"),
+    image("main", "02-photo-02.jpg", "Rear of the home with a patio and lawn"),
+    image("main", "03-photo-03.jpg", "Living room with a fireplace and white sofa"),
+    image("main", "04-photo-04.jpg", "Dining room with a farmhouse table and wood floors"),
+    image("main", "05-photo-05.jpg", "Kitchen and breakfast area with white cabinets"),
+    image("main", "06-photo-06.jpg", "Bedroom with a crib and white bedding"),
+    image("main", "07-photo-07.jpg", "Laundry area in the lower level"),
+    image("main", "08-photo-08.jpg", "Fenced backyard lawn"),
   ],
 };

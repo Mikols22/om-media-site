@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1209 Marlborough St in Philadelphia — listing photography for Allen Kravitz, September 2023.",
+  "description": "Real estate photography of 1209 Marlborough St, a brick rowhome with a chef's kitchen and a bold agate-wallpapered powder room in Philadelphia, PA, listed by Allen Kravitz and photographed by OM Media.",
   "intro": [
-    "Photographed for Allen Kravitz's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1209 Marlborough St in September 2023.",
+    "The photos show the red-brick rowhome facade, a kitchen with a professional range and stainless hood, a powder room with striking blue agate wallpaper, a living room with a pink sofa, a modern bath and aerial views of the neighbourhood."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1209 Marlborough St, Philadelphia — photo 1"
+          "alt": "Red-brick rowhome facade on Marlborough Street"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "1209 Marlborough St, Philadelphia — photo 2"
+          "alt": "Kitchen with a professional range, stainless hood and window"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "1209 Marlborough St, Philadelphia — photo 3"
+          "alt": "Powder room with blue agate wallpaper and a white sink"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "1209 Marlborough St, Philadelphia — photo 4"
+          "alt": "Living room with a pink sofa and television"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "1209 Marlborough St, Philadelphia — photo 5"
+          "alt": "Modern bathroom with a white sink and black fixtures"
         },
         {
           "n": 34,
           "name": "photo-06",
-          "alt": "1209 Marlborough St, Philadelphia — photo 6"
+          "alt": "Bedroom with a round mirror and grey bedding"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "1209 Marlborough St, Philadelphia — photo 7"
+          "alt": "Overhead aerial view of the rowhome block"
         },
         {
           "n": 47,
           "name": "photo-08",
-          "alt": "1209 Marlborough St, Philadelphia — photo 8"
+          "alt": "Aerial view of the neighbourhood's brick rooftops"
         }
       ]
     }

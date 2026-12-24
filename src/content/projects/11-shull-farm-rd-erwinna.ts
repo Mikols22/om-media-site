@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "11-shull-farm-rd-erwinna",
   title: "11 Shull Farm Rd, Erwinna",
   description:
-    "11 Shull Farm Rd in Erwinna — listing photography for Cary Simons, September 2023.",
+    "Aerial real estate photography of 11 Shull Farm Rd, a sweeping parcel of rolling meadows and woodland in Erwinna, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 11 Shull Farm Rd from the air in September 2023.",
+    "The photos show broad green meadows, a winding drive and woodland turning to early autumn colour, with the Bucks County countryside stretching to the horizon.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "11 Shull Farm Rd, Erwinna — photo 1"),
-    image("main", "02-photo-02.jpg", "11 Shull Farm Rd, Erwinna — photo 2"),
-    image("main", "03-photo-03.jpg", "11 Shull Farm Rd, Erwinna — photo 3"),
-    image("main", "04-photo-04.jpg", "11 Shull Farm Rd, Erwinna — photo 4"),
-    image("main", "05-photo-05.jpg", "11 Shull Farm Rd, Erwinna — photo 5"),
-    image("main", "06-photo-06.jpg", "11 Shull Farm Rd, Erwinna — photo 6"),
-    image("main", "07-photo-07.jpg", "11 Shull Farm Rd, Erwinna — photo 7"),
-    image("main", "08-photo-08.jpg", "11 Shull Farm Rd, Erwinna — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of rolling meadows and woods stretching to the horizon"),
+    image("main", "02-photo-02.jpg", "Aerial view of a green meadow with a winding drive"),
+    image("main", "03-photo-03.jpg", "Aerial view of a curving drive through fields"),
+    image("main", "04-photo-04.jpg", "Wide aerial view of the land and distant hills"),
+    image("main", "05-photo-05.jpg", "Aerial view of open fields bordered by woodland"),
+    image("main", "06-photo-06.jpg", "Aerial view of meadows and early autumn trees"),
+    image("main", "07-photo-07.jpg", "Aerial view of the property's fields and tree lines"),
+    image("main", "08-photo-08.jpg", "Aerial panorama of the countryside around the land"),
   ],
 };

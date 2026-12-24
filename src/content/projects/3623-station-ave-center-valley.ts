@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3623-station-ave-center-valley",
   title: "3623 Station Ave, Center Valley",
   description:
-    "3623 Station Ave in Center Valley — listing photography for Katie Werner, September 2023.",
+    "Real estate photography of 3623 Station Ave, a classic brick home with bright, freshly painted rooms in Center Valley, PA, listed by Katie Werner and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Katie Werner's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3623 Station Ave in September 2023.",
+    "The photos show a tall red-brick home, airy rooms with soft blue walls and hardwood floors, a room with a dark accent wall and the street corner at Station Avenue.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3623 Station Ave, Center Valley — photo 1"),
-    image("main", "02-photo-02.jpg", "3623 Station Ave, Center Valley — photo 2"),
-    image("main", "03-photo-03.jpg", "3623 Station Ave, Center Valley — photo 3"),
-    image("main", "04-photo-04.jpg", "3623 Station Ave, Center Valley — photo 4"),
-    image("main", "05-photo-05.jpg", "3623 Station Ave, Center Valley — photo 5"),
-    image("main", "06-photo-06.jpg", "3623 Station Ave, Center Valley — photo 6"),
-    image("main", "07-photo-07.jpg", "3623 Station Ave, Center Valley — photo 7"),
-    image("main", "08-photo-08.jpg", "3623 Station Ave, Center Valley — photo 8"),
+    image("main", "01-photo-01.jpg", "Red-brick home with a white side addition"),
+    image("main", "02-photo-02.jpg", "Room with blue walls, a ceiling fan and an arched doorway"),
+    image("main", "03-photo-03.jpg", "Hallway with white doors"),
+    image("main", "04-photo-04.jpg", "Hallway with a white panelled door"),
+    image("main", "05-photo-05.jpg", "Room with pale blue walls and hardwood floors"),
+    image("main", "06-photo-06.jpg", "Room with a navy accent wall and white windows"),
+    image("main", "07-photo-07.jpg", "Rear of the brick home with a white-sided addition"),
+    image("main", "08-photo-08.jpg", "Station Avenue street sign at the corner near the home"),
   ],
 };

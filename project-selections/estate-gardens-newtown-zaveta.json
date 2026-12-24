@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "An estate in Newtown by Zaveta Custom Homes — a courtyard, a pool with a spa and stone-stepped gardens.",
+  "description": "Photography of an estate in Newtown, PA, by Zaveta Custom Homes, with a motor court, a stone-walled patio, a pool and spa and stepped gardens, photographed by OM Media.",
   "intro": [
-    "The outdoor rooms are the story: a gravel court, a pool house, a raised spa and terraced gardens."
+    "OM Media photographed this Newtown estate for Zaveta Custom Homes in September 2023.",
+    "The photos show the stone-and-siding home behind a circular drive, a multi-car garage, a covered patio with a fireplace and wood ceiling, a pool with a raised spa and stone-stepped garden terraces."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "An Estate and Gardens — Newtown — photo 1"
+          "alt": "Estate home behind a circular gravel motor court"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "An Estate and Gardens — Newtown — photo 2"
+          "alt": "Side of the home with a multi-car garage"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "An Estate and Gardens — Newtown — photo 3"
+          "alt": "Covered patio with a wood ceiling, stone wall and television"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "An Estate and Gardens — Newtown — photo 4"
+          "alt": "Swimming pool with lounge chairs and umbrellas"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "An Estate and Gardens — Newtown — photo 5"
+          "alt": "Raised stone spa spilling into the pool"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "An Estate and Gardens — Newtown — photo 6"
+          "alt": "Stone corner of the home with a window"
         },
         {
           "n": 38,
           "name": "photo-07",
-          "alt": "An Estate and Gardens — Newtown — photo 7"
+          "alt": "Stone gable with a wrought-iron balcony"
         },
         {
           "n": 44,
           "name": "photo-08",
-          "alt": "An Estate and Gardens — Newtown — photo 8"
+          "alt": "Garden terrace with stone steps and outdoor seating"
         }
       ]
     }

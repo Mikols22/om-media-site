@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6832 Chapel Rd in New Hope — listing photography for Stefan Dahlmark, October 2023.",
+  "description": "Real estate photography of 6832 Chapel Rd, a cape-style home with a custom walk-in closet and an in-ground pool in New Hope, PA, listed by Stefan Dahlmark and photographed by OM Media.",
   "intro": [
-    "Photographed for Stefan Dahlmark's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 6832 Chapel Rd in October 2023.",
+    "The photos show a cape-style home on a manicured lawn, French doors into a study, a wood-fitted walk-in closet, a white kitchen with a professional range, a vaulted bedroom and a backyard pool with a stone patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "6832 Chapel Rd, New Hope — photo 1"
+          "alt": "Cape-style home with dormers beside a curving driveway and lawn"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "6832 Chapel Rd, New Hope — photo 2"
+          "alt": "Entry hall with French doors, a white staircase and hardwood floors"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "6832 Chapel Rd, New Hope — photo 3"
+          "alt": "Walk-in closet with floor-to-ceiling wood shelving and drawers"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "6832 Chapel Rd, New Hope — photo 4"
+          "alt": "Living room with a white sofa, colourful art and a balcony above"
         },
         {
           "n": 30,
           "name": "photo-05",
-          "alt": "6832 Chapel Rd, New Hope — photo 5"
+          "alt": "Kitchen with dark wood cabinets, a stainless range and a tiled backsplash"
         },
         {
           "n": 37,
           "name": "photo-06",
-          "alt": "6832 Chapel Rd, New Hope — photo 6"
+          "alt": "Bedroom with a vaulted ceiling, ceiling fan and wooden bed"
         },
         {
           "n": 44,
           "name": "photo-07",
-          "alt": "6832 Chapel Rd, New Hope — photo 7"
+          "alt": "Staircase with white railings and a large dark artwork"
         },
         {
           "n": 51,
           "name": "photo-08",
-          "alt": "6832 Chapel Rd, New Hope — photo 8"
+          "alt": "In-ground swimming pool and patio behind the home"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "kitchen-laundry-newtown-kate-lee",
   title: "A Kitchen and Laundry — Newtown",
   description:
-    "A white kitchen, laundry and den in Newtown by Kate Lee Designs.",
+    "Interior design photography of a white kitchen, laundry room and den in Newtown, PA, designed by Kate Lee Designs and photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Practical rooms made beautiful: a white kitchen with natural oak, a laundry with storage and a leather-chaired den.",
+    "OM Media photographed this Newtown project for Kate Lee Designs in September 2023.",
+    "The photos show a white kitchen with a natural-wood island, a laundry room with oak cabinets, a den with a white sectional and patterned pillows, brushed-gold faucets on marble and a built-in white bar.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Kitchen and Laundry — Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "A Kitchen and Laundry — Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "A Kitchen and Laundry — Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "A Kitchen and Laundry — Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "A Kitchen and Laundry — Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "A Kitchen and Laundry — Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "A Kitchen and Laundry — Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "A Kitchen and Laundry — Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "White kitchen with a natural-wood island and bar stools"),
+    image("main", "02-photo-02.jpg", "Kitchen counter with a plant and white cabinets"),
+    image("main", "03-photo-03.jpg", "Laundry room with oak cabinets and front-loading machines"),
+    image("main", "04-photo-04.jpg", "Den with a white sectional, patterned pillows and open shelving"),
+    image("main", "05-photo-05.jpg", "Brushed-gold faucet on a marble counter"),
+    image("main", "06-photo-06.jpg", "Grey console cabinet beneath a framed green artwork"),
+    image("main", "07-photo-07.jpg", "Built-in white bar with open shelves"),
+    image("main", "08-photo-08.jpg", "White vase of greenery on a marble counter"),
   ],
 };

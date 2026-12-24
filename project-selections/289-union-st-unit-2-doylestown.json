@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "289 Union St unit 2 in Doylestown — listing photography for Clinton Polchan, October 2023.",
+  "description": "Real estate photography of 289 Union St unit 2, a freshly painted townhome with a green backyard in Doylestown, PA, listed by Clinton Polchan and photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 289 Union St unit 2 in October 2023.",
+    "The photos show a grey-sided home on a leafy street, a private lawn and patio, a bright bathroom, an unfinished lower level ready to customize and clean white rooms with hardwood floors."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "289 Union St unit 2, Doylestown — photo 1"
+          "alt": "Front of a grey-sided townhome with a walkway and trees"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "289 Union St unit 2, Doylestown — photo 2"
+          "alt": "Driveway and side lawn of the home"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "289 Union St unit 2, Doylestown — photo 3"
+          "alt": "Backyard lawn with a concrete patio"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "289 Union St unit 2, Doylestown — photo 4"
+          "alt": "Unfinished lower level with exposed ceiling joists"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "289 Union St unit 2, Doylestown — photo 5"
+          "alt": "Bathroom with a white tub, grab bar and vanity"
         },
         {
           "n": 14,
           "name": "photo-06",
-          "alt": "289 Union St unit 2, Doylestown — photo 6"
+          "alt": "Empty room with fresh white walls and grey flooring"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "289 Union St unit 2, Doylestown — photo 7"
+          "alt": "Bright bedroom with hardwood floors and a ceiling light"
         },
         {
           "n": 19,
           "name": "photo-08",
-          "alt": "289 Union St unit 2, Doylestown — photo 8"
+          "alt": "Hallway with white doors and hardwood floors"
         }
       ]
     }

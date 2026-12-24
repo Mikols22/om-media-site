@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-september-2023-2",
-  "title": "A Home in Philadelphia — September 2023 (2)",
+  "title": "A Gracious Stucco Colonial — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in September 2023.",
+  "description": "Photography of a gracious stucco colonial with a fireplace family room, a stone patio and a custom mudroom in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia home in September 2023.",
+    "The photos show a stucco colonial on a green lawn, a flagstone patio under mature trees, a family room with a fireplace and leather sofas, a white kitchen with a dark island, a bright stair landing and a mudroom with built-in lockers."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Stucco colonial on a green lawn with mature trees"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Flagstone patio with seating under leafy trees"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Family room with a fireplace, leather sofas and wood floors"
         },
         {
           "n": 29,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "White kitchen with a dark island and pendant lights"
         },
         {
           "n": 38,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Powder room with a pedestal sink"
         },
         {
           "n": 47,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Stair landing with white railings and windows"
         },
         {
           "n": 57,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Bathroom with a tub and radiator"
         },
         {
           "n": 66,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Mudroom with built-in lockers and a wood bench"
         }
       ]
     }

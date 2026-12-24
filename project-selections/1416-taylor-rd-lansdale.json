@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1416 Taylor Rd in Lansdale — listing photography for Cary Simons, October 2023.",
+  "description": "Real estate photography of 1416 Taylor Rd, a ranch home with bright open rooms, a white kitchen and a large leafy yard in Lansdale, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1416 Taylor Rd in October 2023.",
+    "The photos show the home set back under mature trees, bright rooms with fresh grey walls and carpet, a white kitchen, a back deck and a big green yard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1416 Taylor Rd, Lansdale — photo 1"
+          "alt": "Ranch home beneath mature trees with a long driveway"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "1416 Taylor Rd, Lansdale — photo 2"
+          "alt": "Bright open room with grey walls and carpet"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "1416 Taylor Rd, Lansdale — photo 3"
+          "alt": "Living room with a row of windows"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "1416 Taylor Rd, Lansdale — photo 4"
+          "alt": "White kitchen with white appliances"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "1416 Taylor Rd, Lansdale — photo 5"
+          "alt": "Bedroom with windows on two walls"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "1416 Taylor Rd, Lansdale — photo 6"
+          "alt": "Back deck along the rear of the home"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "1416 Taylor Rd, Lansdale — photo 7"
+          "alt": "Green backyard bordered by trees"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "1416 Taylor Rd, Lansdale — photo 8"
+          "alt": "Spacious lawn with trees under a blue sky"
         }
       ]
     }

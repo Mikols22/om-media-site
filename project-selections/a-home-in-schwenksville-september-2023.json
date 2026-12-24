@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-schwenksville-september-2023",
-  "title": "A Home in Schwenksville — September 2023",
+  "title": "A Classic Cape Cod Cottage — Schwenksville",
   "type": "Commercial",
   "locality": "Schwenksville, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Schwenksville, photographed in September 2023.",
+  "description": "Photography of a classic white Cape Cod cottage with red shutters and dormers in Schwenksville, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Schwenksville: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Schwenksville home in September 2023.",
+    "The photos show a white Cape Cod with dormer windows, red and dark shutters, a garden walkway, a bistro patio, a carriage-style garage door and a broad front lawn."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Schwenksville — photo 1"
+          "alt": "Side of the white home with red shutters and a bistro table"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A home in Schwenksville — photo 2"
+          "alt": "Garden walkway beside the home"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "A home in Schwenksville — photo 3"
+          "alt": "White Cape Cod with dormers and a front lawn"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "A home in Schwenksville — photo 4"
+          "alt": "White carriage-style garage door with an eagle ornament"
         },
         {
           "n": 5,
           "name": "photo-05",
-          "alt": "A home in Schwenksville — photo 5"
+          "alt": "Cape Cod home with red shutters among trees"
         },
         {
           "n": 6,
           "name": "photo-06",
-          "alt": "A home in Schwenksville — photo 6"
+          "alt": "Front of the cottage with two dormers and a lawn"
         },
         {
           "n": 7,
           "name": "photo-07",
-          "alt": "A home in Schwenksville — photo 7"
+          "alt": "Front entrance and dormers of the home"
         },
         {
           "n": 8,
           "name": "photo-08",
-          "alt": "A home in Schwenksville — photo 8"
+          "alt": "White Cape Cod with dark shutters and a chimney"
         }
       ]
     }

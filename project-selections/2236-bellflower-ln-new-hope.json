@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2236 Bellflower Ln in New Hope — listing photography for Sarah Peters, September 2023.",
+  "description": "Real estate photography of 2236 Bellflower Ln, a brick-front colonial with a library study and a soaking tub in New Hope, PA, listed by Sarah Peters and photographed by OM Media.",
   "intro": [
-    "Photographed for Sarah Peters's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2236 Bellflower Ln in September 2023.",
+    "The photos show a study with floor-to-ceiling wood bookshelves, a two-storey foyer, a cream kitchen with granite counters, a sweeping staircase, a bedroom with a four-poster bed, a jetted tub and the brick-front exterior."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2236 Bellflower Ln, New Hope — photo 1"
+          "alt": "Study with floor-to-ceiling wood bookshelves and a desk"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "2236 Bellflower Ln, New Hope — photo 2"
+          "alt": "Foyer with columns, a staircase and hardwood floors"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "2236 Bellflower Ln, New Hope — photo 3"
+          "alt": "Cream kitchen with granite counters and double ovens"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "2236 Bellflower Ln, New Hope — photo 4"
+          "alt": "Staircase with wood railings seen from above"
         },
         {
           "n": 31,
           "name": "photo-05",
-          "alt": "2236 Bellflower Ln, New Hope — photo 5"
+          "alt": "Bedroom with a ceiling fan and carved four-poster bed"
         },
         {
           "n": 38,
           "name": "photo-06",
-          "alt": "2236 Bellflower Ln, New Hope — photo 6"
+          "alt": "Jetted tub beneath a window"
         },
         {
           "n": 46,
           "name": "photo-07",
-          "alt": "2236 Bellflower Ln, New Hope — photo 7"
+          "alt": "Brick-front colonial with landscaped beds"
         },
         {
           "n": 53,
           "name": "photo-08",
-          "alt": "2236 Bellflower Ln, New Hope — photo 8"
+          "alt": "Side and rear of the home with a stone chimney"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-october-2023",
-  "title": "A Home in Philadelphia — October 2023",
+  "title": "A Modern Home with a Rooftop Terrace — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in October 2023.",
+  "description": "Photography of a modern new-build home with a dark-cabinet kitchen and a turf rooftop terrace in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia home in October 2023.",
+    "The photos show a modern facade with a dark mansard top floor, an open kitchen with dark cabinets and white counters, a living room with blue accent chairs, a black-fixture bathroom and a rooftop terrace with artificial turf and seating."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Front of a modern multi-storey home with a dark mansard top floor"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Open kitchen and dining area with dark cabinets and a white island"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Kitchen with a gas range, dark cabinetry and blue velvet chairs"
         },
         {
           "n": 24,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Living room with a white sofa and blue accent chairs"
         },
         {
           "n": 31,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Bedroom with a dark accent wall and large windows"
         },
         {
           "n": 39,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Bathroom with black fixtures and white tile"
         },
         {
           "n": 46,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Rooftop terrace with artificial turf under a blue sky"
         },
         {
           "n": 54,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Rooftop seating area with a dining set and lounge chairs"
         }
       ]
     }

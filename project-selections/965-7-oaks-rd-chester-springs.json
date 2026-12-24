@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "965 7 Oaks Rd in Chester Springs — listing photography for Franz Rabauer, August 2023.",
+  "description": "Real estate photography of 965 7 Oaks Rd, a stone-and-brick country home with beamed fireplace rooms on rolling acreage in Chester Springs, PA, listed by Franz Rabauer and photographed by OM Media.",
   "intro": [
-    "Photographed for Franz Rabauer's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 965 7 Oaks Rd in August 2023.",
+    "The photos show an aerial view of the green acreage, the stone-and-brick home, rooms with wide-plank floors and fireplaces, a beamed living room with a crackling fire, a winding staircase and a stone-walled lower level."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "965 7 Oaks Rd, Chester Springs — photo 1"
+          "alt": "Aerial view of the home on rolling green acreage"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "965 7 Oaks Rd, Chester Springs — photo 2"
+          "alt": "Stone-and-brick home with landscaped lawn"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "965 7 Oaks Rd, Chester Springs — photo 3"
+          "alt": "Room with a fireplace and wide-plank floors"
         },
         {
           "n": 29,
           "name": "photo-04",
-          "alt": "965 7 Oaks Rd, Chester Springs — photo 4"
+          "alt": "Beamed living room with a crackling fire"
         },
         {
           "n": 39,
           "name": "photo-05",
-          "alt": "965 7 Oaks Rd, Chester Springs — photo 5"
+          "alt": "Bright room with wide-plank floors"
         },
         {
           "n": 48,
           "name": "photo-06",
-          "alt": "965 7 Oaks Rd, Chester Springs — photo 6"
+          "alt": "Hallway with wood doors"
         },
         {
           "n": 58,
           "name": "photo-07",
-          "alt": "965 7 Oaks Rd, Chester Springs — photo 7"
+          "alt": "Narrow winding staircase"
         },
         {
           "n": 67,
           "name": "photo-08",
-          "alt": "965 7 Oaks Rd, Chester Springs — photo 8"
+          "alt": "Lower level with stone walls and exposed beams"
         }
       ]
     }

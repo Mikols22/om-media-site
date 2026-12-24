@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "10 E Countryside Dr in Princeton — listing photography for Yael Zakut, October 2023.",
+  "description": "Real estate photography of 10 E Countryside Dr, a home with a fireplace living room and a wooded rear deck in Princeton, NJ, listed by Yael Zakut and photographed by OM Media.",
   "intro": [
-    "Photographed for Yael Zakut's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 10 E Countryside Dr in October 2023.",
+    "The photos show the home among mature trees, a living room with a fireplace and garden views, a bright open room, a finished lower level and a deck overlooking the woods."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "10 E Countryside Dr, Princeton — photo 1"
+          "alt": "Home and garage set among trees"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "10 E Countryside Dr, Princeton — photo 2"
+          "alt": "Wooded path beside the property"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "10 E Countryside Dr, Princeton — photo 3"
+          "alt": "Living room with a fireplace and sliding doors to the garden"
         },
         {
           "n": 26,
           "name": "photo-04",
-          "alt": "10 E Countryside Dr, Princeton — photo 4"
+          "alt": "Bright room with a television and large windows"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "10 E Countryside Dr, Princeton — photo 5"
+          "alt": "Bathroom with a tub and white tile"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "10 E Countryside Dr, Princeton — photo 6"
+          "alt": "Finished lower level with carpet"
         },
         {
           "n": 51,
           "name": "photo-07",
-          "alt": "10 E Countryside Dr, Princeton — photo 7"
+          "alt": "Deck with a table overlooking the woods"
         },
         {
           "n": 59,
           "name": "photo-08",
-          "alt": "10 E Countryside Dr, Princeton — photo 8"
+          "alt": "Powder room with a pedestal sink"
         }
       ]
     }

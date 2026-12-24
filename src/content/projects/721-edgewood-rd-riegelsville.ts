@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "721-edgewood-rd-riegelsville",
   title: "721 Edgewood Rd, Riegelsville",
   description:
-    "721 Edgewood Rd in Riegelsville — listing photography for Beth Danese, September 2023.",
+    "Real estate photography of 721 Edgewood Rd, a brick ranch home with a farmhouse kitchen and an in-ground pool in Riegelsville, PA, listed by Beth Danese and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Beth Danese's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 721 Edgewood Rd in September 2023.",
+    "The photos show a brick ranch on a green lawn, a living room with a fireplace, a dining room with a wagon-wheel chandelier, a white kitchen with butcher-block counters, a bright sunroom and a pool with a patio and grill.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "721 Edgewood Rd, Riegelsville — photo 1"),
-    image("main", "02-photo-02.jpg", "721 Edgewood Rd, Riegelsville — photo 2"),
-    image("main", "03-photo-03.jpg", "721 Edgewood Rd, Riegelsville — photo 3"),
-    image("main", "04-photo-04.jpg", "721 Edgewood Rd, Riegelsville — photo 4"),
-    image("main", "05-photo-05.jpg", "721 Edgewood Rd, Riegelsville — photo 5"),
-    image("main", "06-photo-06.jpg", "721 Edgewood Rd, Riegelsville — photo 6"),
-    image("main", "07-photo-07.jpg", "721 Edgewood Rd, Riegelsville — photo 7"),
-    image("main", "08-photo-08.jpg", "721 Edgewood Rd, Riegelsville — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick ranch home with a front lawn and trees"),
+    image("main", "02-photo-02.jpg", "Living room with a fireplace and leather sofa"),
+    image("main", "03-photo-03.jpg", "Bedroom with grey curtains and white bedding"),
+    image("main", "04-photo-04.jpg", "Dining room with a wagon-wheel chandelier"),
+    image("main", "05-photo-05.jpg", "White kitchen with butcher-block counters"),
+    image("main", "06-photo-06.jpg", "Sunroom with a white ceiling and windows"),
+    image("main", "07-photo-07.jpg", "Patio with a teal umbrella and grill"),
+    image("main", "08-photo-08.jpg", "In-ground pool with a patio and lawn"),
   ],
 };

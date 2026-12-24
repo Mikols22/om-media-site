@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "office-new-brunswick-ford-3",
   title: "An Office — New Brunswick",
   description:
-    "An office and training space in New Brunswick for Ford 3 Architects.",
+    "Architectural photography of an office and training space in New Brunswick, NJ, designed by Ford 3 Architects and photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Open workstations, glazed meeting rooms and a classroom, photographed bright and empty.",
+    "OM Media photographed this New Brunswick office for Ford 3 Architects in August 2023.",
+    "The photos show open workstations with red accents, private offices, a corridor with wood-framed doors, a training classroom, a conference room and a reception area.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "An Office — New Brunswick — photo 1"),
-    image("main", "02-photo-02.jpg", "An Office — New Brunswick — photo 2"),
-    image("main", "03-photo-03.jpg", "An Office — New Brunswick — photo 3"),
-    image("main", "04-photo-04.jpg", "An Office — New Brunswick — photo 4"),
-    image("main", "05-photo-05.jpg", "An Office — New Brunswick — photo 5"),
-    image("main", "06-photo-06.jpg", "An Office — New Brunswick — photo 6"),
-    image("main", "07-photo-07.jpg", "An Office — New Brunswick — photo 7"),
-    image("main", "08-photo-08.jpg", "An Office — New Brunswick — photo 8"),
+    image("main", "01-photo-01.jpg", "Open office with grey cubicles and red accents"),
+    image("main", "02-photo-02.jpg", "Workstations with red panels and glass offices"),
+    image("main", "03-photo-03.jpg", "Office with a desk and grey cabinets"),
+    image("main", "04-photo-04.jpg", "Office with a light wood desk"),
+    image("main", "05-photo-05.jpg", "Corridor with wood-framed doors"),
+    image("main", "06-photo-06.jpg", "Training classroom with desks and chairs"),
+    image("main", "07-photo-07.jpg", "Conference room with a long table"),
+    image("main", "08-photo-08.jpg", "Reception and workstation area"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "4-maple-ave-sellersville",
   title: "4 Maple Ave, Sellersville",
   description:
-    "4 Maple Ave in Sellersville — listing photography for Clinton Polchan, August 2023.",
+    "Real estate photography of 4 Maple Ave, a brick Victorian with double porches and an ornate front door in Sellersville, PA, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 4 Maple Ave in August 2023.",
+    "The photos show a red-brick Victorian with two-storey porches, an arched double front door, a living room with aqua walls, an eat-in kitchen, bright bedrooms and the porches from the street.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "4 Maple Ave, Sellersville — photo 1"),
-    image("main", "02-photo-02.jpg", "4 Maple Ave, Sellersville — photo 2"),
-    image("main", "03-photo-03.jpg", "4 Maple Ave, Sellersville — photo 3"),
-    image("main", "04-photo-04.jpg", "4 Maple Ave, Sellersville — photo 4"),
-    image("main", "05-photo-05.jpg", "4 Maple Ave, Sellersville — photo 5"),
-    image("main", "06-photo-06.jpg", "4 Maple Ave, Sellersville — photo 6"),
-    image("main", "07-photo-07.jpg", "4 Maple Ave, Sellersville — photo 7"),
-    image("main", "08-photo-08.jpg", "4 Maple Ave, Sellersville — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick Victorian with two-storey white porches"),
+    image("main", "02-photo-02.jpg", "Porch with an arched double front door"),
+    image("main", "03-photo-03.jpg", "Living room with aqua walls and a ceiling fan"),
+    image("main", "04-photo-04.jpg", "Eat-in kitchen with wood cabinets"),
+    image("main", "05-photo-05.jpg", "Bedroom with blue curtains"),
+    image("main", "06-photo-06.jpg", "Bedroom with a rocking chair and closet"),
+    image("main", "07-photo-07.jpg", "Bedroom with a patterned quilt and dresser"),
+    image("main", "08-photo-08.jpg", "Victorian porches seen from the street"),
   ],
 };

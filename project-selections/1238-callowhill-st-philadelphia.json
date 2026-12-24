@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1238 Callowhill St in Philadelphia — listing photography for Franz Rabauer, October 2023.",
+  "description": "Real estate photography of 1238 Callowhill St, a light-filled loft-style home with a spiral staircase and skylights in Philadelphia, PA, listed by Franz Rabauer and photographed by OM Media.",
   "intro": [
-    "Photographed for Franz Rabauer's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1238 Callowhill St in October 2023.",
+    "The photos show bright white rooms full of art, a large walk-in wardrobe, a spiral staircase, a skylit bedroom and a living room with tall windows and hardwood floors."
   ],
   "shoots": [
     {
@@ -32,37 +33,37 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1238 Callowhill St, Philadelphia — photo 1"
+          "alt": "Bright entry room with white walls and wood floors"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "1238 Callowhill St, Philadelphia — photo 2"
+          "alt": "Bedroom with a colourful bedspread and eclectic decor"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "1238 Callowhill St, Philadelphia — photo 3"
+          "alt": "Large walk-in wardrobe lined with clothing and shoes"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "1238 Callowhill St, Philadelphia — photo 4"
+          "alt": "Living area with a spiral staircase, patterned rug and tall windows"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "1238 Callowhill St, Philadelphia — photo 5"
+          "alt": "Skylit bedroom with a blue bedspread and decorative vases"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "1238 Callowhill St, Philadelphia — photo 6"
+          "alt": "Bathroom with a tub and colourful textiles"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "1238 Callowhill St, Philadelphia — photo 7"
+          "alt": "Living room with sofas, tall windows and hardwood floors"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "shopping-centre-fairless-hills-larken",
   title: "A Shopping Centre — Fairless Hills",
   description:
-    "A shopping centre in Fairless Hills by Larken Associates, at ground level and from the air.",
+    "Commercial photography of a shopping centre in Fairless Hills, PA, for Larken Associates, photographed by OM Media at ground level and from the air.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "The storefronts and lot photographed in clear light for leasing brochures.",
+    "OM Media photographed this Fairless Hills shopping centre for Larken Associates in October 2023.",
+    "The photos show storefronts including Gabe's under blue standing-seam roofs, a long retail row and aerial views of the centre and its parking field.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Shopping Centre — Fairless Hills — photo 1"),
-    image("main", "02-photo-02.jpg", "A Shopping Centre — Fairless Hills — photo 2"),
-    image("main", "03-photo-03.jpg", "A Shopping Centre — Fairless Hills — photo 3"),
-    image("main", "04-photo-04.jpg", "A Shopping Centre — Fairless Hills — photo 4"),
-    image("main", "05-photo-05.jpg", "A Shopping Centre — Fairless Hills — photo 5"),
-    image("main", "06-photo-06.jpg", "A Shopping Centre — Fairless Hills — photo 6"),
-    image("main", "07-photo-07.jpg", "A Shopping Centre — Fairless Hills — photo 7"),
-    image("main", "08-photo-08.jpg", "A Shopping Centre — Fairless Hills — photo 8"),
+    image("main", "01-photo-01.jpg", "Storefront with a blue standing-seam roof and gabled entrance"),
+    image("main", "02-photo-02.jpg", "Gabe's storefront with a parked car in front"),
+    image("main", "03-photo-03.jpg", "Retail storefronts under a blue metal roofline"),
+    image("main", "04-photo-04.jpg", "Wide view of the shopping centre and parking lot"),
+    image("main", "05-photo-05.jpg", "Long retail row across an empty parking lot"),
+    image("main", "06-photo-06.jpg", "Aerial view of the centre and surrounding roads"),
+    image("main", "07-photo-07.jpg", "Aerial view of the full parking field and storefronts"),
+    image("main", "08-photo-08.jpg", "Aerial view of the retail building from across the lot"),
   ],
 };

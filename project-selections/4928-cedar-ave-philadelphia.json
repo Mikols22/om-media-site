@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "4928 Cedar Ave in Philadelphia — listing photography for Team Whetzel, August 2023.",
+  "description": "Real estate photography of 4928 Cedar Ave, a Victorian twin with a covered porch and a garden patio in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 4928 Cedar Ave in August 2023.",
+    "The photos show a brick Victorian with a wide front porch among trees, a porch with turquoise chairs, a garden patio with stone steps and planters, and the rear of the brick home."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "4928 Cedar Ave, Philadelphia — photo 1"
+          "alt": "Brick Victorian with a front porch among trees"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "4928 Cedar Ave, Philadelphia — photo 2"
+          "alt": "Victorian facade and porch from the street"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "4928 Cedar Ave, Philadelphia — photo 3"
+          "alt": "Porch with turquoise chairs and curtains"
         },
         {
           "n": 6,
           "name": "photo-04",
-          "alt": "4928 Cedar Ave, Philadelphia — photo 4"
+          "alt": "Garden patio with stone steps and planters"
         },
         {
           "n": 7,
           "name": "photo-05",
-          "alt": "4928 Cedar Ave, Philadelphia — photo 5"
+          "alt": "Side passage beside the brick home"
         },
         {
           "n": 9,
           "name": "photo-06",
-          "alt": "4928 Cedar Ave, Philadelphia — photo 6"
+          "alt": "Rear of the brick home with bay windows"
         },
         {
           "n": 10,
           "name": "photo-07",
-          "alt": "4928 Cedar Ave, Philadelphia — photo 7"
+          "alt": "Aerial view of the backyard garden"
         },
         {
           "n": 12,
           "name": "photo-08",
-          "alt": "4928 Cedar Ave, Philadelphia — photo 8"
+          "alt": "Covered porch with turquoise seating"
         }
       ]
     }

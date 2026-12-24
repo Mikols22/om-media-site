@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A shopping centre in Fairless Hills by Larken Associates, at ground level and from the air.",
+  "description": "Commercial photography of a shopping centre in Fairless Hills, PA, for Larken Associates, photographed by OM Media at ground level and from the air.",
   "intro": [
-    "The storefronts and lot photographed in clear light for leasing brochures."
+    "OM Media photographed this Fairless Hills shopping centre for Larken Associates in October 2023.",
+    "The photos show storefronts including Gabe's under blue standing-seam roofs, a long retail row and aerial views of the centre and its parking field."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Shopping Centre — Fairless Hills — photo 1"
+          "alt": "Storefront with a blue standing-seam roof and gabled entrance"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "A Shopping Centre — Fairless Hills — photo 2"
+          "alt": "Gabe's storefront with a parked car in front"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "A Shopping Centre — Fairless Hills — photo 3"
+          "alt": "Retail storefronts under a blue metal roofline"
         },
         {
           "n": 30,
           "name": "photo-04",
-          "alt": "A Shopping Centre — Fairless Hills — photo 4"
+          "alt": "Wide view of the shopping centre and parking lot"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "A Shopping Centre — Fairless Hills — photo 5"
+          "alt": "Long retail row across an empty parking lot"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "A Shopping Centre — Fairless Hills — photo 6"
+          "alt": "Aerial view of the centre and surrounding roads"
         },
         {
           "n": 59,
           "name": "photo-07",
-          "alt": "A Shopping Centre — Fairless Hills — photo 7"
+          "alt": "Aerial view of the full parking field and storefronts"
         },
         {
           "n": 69,
           "name": "photo-08",
-          "alt": "A Shopping Centre — Fairless Hills — photo 8"
+          "alt": "Aerial view of the retail building from across the lot"
         }
       ]
     }

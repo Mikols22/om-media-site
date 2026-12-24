@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-lambertville-september-2023",
-  "title": "A Home in Lambertville — September 2023",
+  "title": "A Lush Garden Cottage — Lambertville",
   "type": "Commercial",
   "locality": "Lambertville, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Lambertville, photographed in September 2023.",
+  "description": "Photography of a white cottage with a lush garden, a plant-filled porch and a secluded patio in Lambertville, NJ, photographed by OM Media.",
   "intro": [
-    "Residential photography in Lambertville: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Lambertville home in September 2023.",
+    "The photos show a white cottage behind a brick path, a front entrance framed by ferns and tropical plants, a covered porch with hanging ferns and wicker seating, and a private garden patio with an umbrella table and birdbath."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Lambertville — photo 1"
+          "alt": "White cottage behind a brick path and greenery"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A home in Lambertville — photo 2"
+          "alt": "Front entrance framed by ferns and tropical plants"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "A home in Lambertville — photo 3"
+          "alt": "Brick steps lined with lush potted plants"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "A home in Lambertville — photo 4"
+          "alt": "Covered porch with hanging ferns and wicker chairs"
         },
         {
           "n": 8,
           "name": "photo-05",
-          "alt": "A home in Lambertville — photo 5"
+          "alt": "Porch seating area surrounded by greenery"
         },
         {
           "n": 10,
           "name": "photo-06",
-          "alt": "A home in Lambertville — photo 6"
+          "alt": "Open French doors looking into the home"
         },
         {
           "n": 12,
           "name": "photo-07",
-          "alt": "A home in Lambertville — photo 7"
+          "alt": "Garden patio with an umbrella table among trees"
         },
         {
           "n": 14,
           "name": "photo-08",
-          "alt": "A home in Lambertville — photo 8"
+          "alt": "Garden with a birdbath and dense greenery"
         }
       ]
     }

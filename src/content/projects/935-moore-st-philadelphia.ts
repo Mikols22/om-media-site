@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "935-moore-st-philadelphia",
   title: "935 Moore St, Philadelphia",
   description:
-    "935 Moore St in Philadelphia — listing photography for Melanie Stecura, August 2023.",
+    "Real estate photography of 935 Moore St, a renovated brick rowhome with an exposed-brick living room and a farmhouse sink in Philadelphia, PA, listed by Melanie Stecura and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Melanie Stecura's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 935 Moore St in August 2023.",
+    "The photos show a brick rowhome with a blue front door, a living room with an exposed-brick wall and grey wainscot, a dining area, a kitchen with a farmhouse sink, a wrought-iron staircase and bright baths and bedrooms.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "935 Moore St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "935 Moore St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "935 Moore St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "935 Moore St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "935 Moore St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "935 Moore St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "935 Moore St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "935 Moore St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick rowhome with a blue front door"),
+    image("main", "02-photo-02.jpg", "Living room with an exposed-brick wall and grey wainscoting"),
+    image("main", "03-photo-03.jpg", "Dining area with a wood table and pendant light"),
+    image("main", "04-photo-04.jpg", "Kitchen with a farmhouse sink and window"),
+    image("main", "05-photo-05.jpg", "Staircase with wrought-iron railings"),
+    image("main", "06-photo-06.jpg", "Bathroom with grey tile and a tub"),
+    image("main", "07-photo-07.jpg", "Bedroom with white closet doors and dark floors"),
+    image("main", "08-photo-08.jpg", "Bathroom vanity with a mirror"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1209-marlborough-st-philadelphia",
   title: "1209 Marlborough St, Philadelphia",
   description:
-    "1209 Marlborough St in Philadelphia — listing photography for Allen Kravitz, September 2023.",
+    "Real estate photography of 1209 Marlborough St, a brick rowhome with a chef's kitchen and a bold agate-wallpapered powder room in Philadelphia, PA, listed by Allen Kravitz and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Allen Kravitz's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1209 Marlborough St in September 2023.",
+    "The photos show the red-brick rowhome facade, a kitchen with a professional range and stainless hood, a powder room with striking blue agate wallpaper, a living room with a pink sofa, a modern bath and aerial views of the neighbourhood.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1209 Marlborough St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1209 Marlborough St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1209 Marlborough St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1209 Marlborough St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1209 Marlborough St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1209 Marlborough St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1209 Marlborough St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1209 Marlborough St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Red-brick rowhome facade on Marlborough Street"),
+    image("main", "02-photo-02.jpg", "Kitchen with a professional range, stainless hood and window"),
+    image("main", "03-photo-03.jpg", "Powder room with blue agate wallpaper and a white sink"),
+    image("main", "04-photo-04.jpg", "Living room with a pink sofa and television"),
+    image("main", "05-photo-05.jpg", "Modern bathroom with a white sink and black fixtures"),
+    image("main", "06-photo-06.jpg", "Bedroom with a round mirror and grey bedding"),
+    image("main", "07-photo-07.jpg", "Overhead aerial view of the rowhome block"),
+    image("main", "08-photo-08.jpg", "Aerial view of the neighbourhood's brick rooftops"),
   ],
 };

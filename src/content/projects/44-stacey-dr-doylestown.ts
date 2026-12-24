@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "44-stacey-dr-doylestown",
   title: "44 Stacey Dr, Doylestown",
   description:
-    "44 Stacey Dr in Doylestown — listing photography for Clinton Polchan, October 2023.",
+    "Real estate photography of 44 Stacey Dr, a family home with a bright dining room and a patio garden in Doylestown, PA, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 44 Stacey Dr in October 2023.",
+    "The photos show the home behind a green lawn, a dining room with a chandelier and garden view, a white kitchen with a mosaic backsplash, a playful kids' room and a stone patio with an umbrella table.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "44 Stacey Dr, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "44 Stacey Dr, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "44 Stacey Dr, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "44 Stacey Dr, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "44 Stacey Dr, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "44 Stacey Dr, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "44 Stacey Dr, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "44 Stacey Dr, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Home with a green front lawn and mature trees"),
+    image("main", "02-photo-02.jpg", "Dining room with a chandelier, wood table and large window"),
+    image("main", "03-photo-03.jpg", "White kitchen with a mosaic backsplash and stainless appliances"),
+    image("main", "04-photo-04.jpg", "Bathroom with a glass shower and dark vanity"),
+    image("main", "05-photo-05.jpg", "Upstairs hallway with a wood staircase railing"),
+    image("main", "06-photo-06.jpg", "Colourful kids' bedroom with bookshelves"),
+    image("main", "07-photo-07.jpg", "Entry with a burgundy front door and coat hooks"),
+    image("main", "08-photo-08.jpg", "Stone patio with an umbrella table and play set"),
   ],
 };

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-september-2023",
-  "title": "A Home in Philadelphia — September 2023",
+  "title": "A Stylish Loft Residence — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in September 2023.",
+  "description": "Photography of a stylish loft residence in a brick building with a walk-in closet and an airy living room in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia residence in September 2023.",
+    "The photos show a red-brick building on a tree-lined corner, tall black-framed windows, a navy accent wall with sconces, a custom walk-in closet, a bedroom with bold abstract art and a white curved sofa in the living room."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Red-brick building on a tree-lined street corner"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Hallway leading to a bright living space"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Tall black-framed windows looking onto trees"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Window seat with cushions and tall windows"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Room with a navy accent wall and wall sconces"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Walk-in closet with white shelving and hanging clothes"
         },
         {
           "n": 41,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Bedroom with a grey wall and colourful abstract art"
         },
         {
           "n": 48,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Living room with a curved white sofa and dining area"
         }
       ]
     }

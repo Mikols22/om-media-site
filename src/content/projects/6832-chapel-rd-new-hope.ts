@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "6832-chapel-rd-new-hope",
   title: "6832 Chapel Rd, New Hope",
   description:
-    "6832 Chapel Rd in New Hope — listing photography for Stefan Dahlmark, October 2023.",
+    "Real estate photography of 6832 Chapel Rd, a cape-style home with a custom walk-in closet and an in-ground pool in New Hope, PA, listed by Stefan Dahlmark and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stefan Dahlmark's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 6832 Chapel Rd in October 2023.",
+    "The photos show a cape-style home on a manicured lawn, French doors into a study, a wood-fitted walk-in closet, a white kitchen with a professional range, a vaulted bedroom and a backyard pool with a stone patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "6832 Chapel Rd, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "6832 Chapel Rd, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "6832 Chapel Rd, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "6832 Chapel Rd, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "6832 Chapel Rd, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "6832 Chapel Rd, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "6832 Chapel Rd, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "6832 Chapel Rd, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Cape-style home with dormers beside a curving driveway and lawn"),
+    image("main", "02-photo-02.jpg", "Entry hall with French doors, a white staircase and hardwood floors"),
+    image("main", "03-photo-03.jpg", "Walk-in closet with floor-to-ceiling wood shelving and drawers"),
+    image("main", "04-photo-04.jpg", "Living room with a white sofa, colourful art and a balcony above"),
+    image("main", "05-photo-05.jpg", "Kitchen with dark wood cabinets, a stainless range and a tiled backsplash"),
+    image("main", "06-photo-06.jpg", "Bedroom with a vaulted ceiling, ceiling fan and wooden bed"),
+    image("main", "07-photo-07.jpg", "Staircase with white railings and a large dark artwork"),
+    image("main", "08-photo-08.jpg", "In-ground swimming pool and patio behind the home"),
   ],
 };

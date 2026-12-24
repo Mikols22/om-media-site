@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-ambler-september-2023",
-  "title": "A Home in Ambler — September 2023",
+  "title": "A Renovated Stone Colonial — Ambler",
   "type": "Commercial",
   "locality": "Ambler, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Ambler, photographed in September 2023.",
+  "description": "Photography of a renovated stone colonial with a navy kitchen and fresh white interiors in Ambler, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Ambler: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Ambler home in September 2023.",
+    "The photos show a stone colonial with front steps among trees, rooms with dark wood floors and fireplaces, a kitchen with navy cabinets, a glass-enclosed shower, a vaulted attic room and aerial views of the property and garage."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Ambler — photo 1"
+          "alt": "Stone colonial with front steps among trees"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A home in Ambler — photo 2"
+          "alt": "Room with dark wood floors and a fireplace"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "A home in Ambler — photo 3"
+          "alt": "Kitchen with navy cabinets and butcher-block counters"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "A home in Ambler — photo 4"
+          "alt": "Room with a white fireplace and window"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "A home in Ambler — photo 5"
+          "alt": "Bathroom with a glass shower and white vanity"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "A home in Ambler — photo 6"
+          "alt": "Attic room under a vaulted ceiling"
         },
         {
           "n": 41,
           "name": "photo-07",
-          "alt": "A home in Ambler — photo 7"
+          "alt": "Aerial view of the home among trees"
         },
         {
           "n": 48,
           "name": "photo-08",
-          "alt": "A home in Ambler — photo 8"
+          "alt": "Rear of the home with a detached garage"
         }
       ]
     }

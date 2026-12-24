@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "4731-river-rd-new-hope",
   title: "4731 River Rd, New Hope",
   description:
-    "4731 River Rd in New Hope — listing photography for Ali Jankowski, October 2023.",
+    "Real estate photography of 4731 River Rd, a blue ranch home with a pavilion and Delaware River views in New Hope, PA, listed by Ali Jankowski and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Ali Jankowski's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 4731 River Rd in October 2023.",
+    "The photos show an aerial view of the blue ranch home, a bright white living room and kitchen, a modern bathroom, a timber pavilion, the towpath along the canal and a calm stretch of the Delaware River.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "4731 River Rd, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "4731 River Rd, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "4731 River Rd, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "4731 River Rd, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "4731 River Rd, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "4731 River Rd, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "4731 River Rd, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "4731 River Rd, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of a blue ranch home with a driveway and trees"),
+    image("main", "02-photo-02.jpg", "Bright white living room and kitchen with wood floors"),
+    image("main", "03-photo-03.jpg", "Modern bathroom with a dark vanity and window"),
+    image("main", "04-photo-04.jpg", "Blue home with a large patio"),
+    image("main", "05-photo-05.jpg", "Timber pavilion with a peaked roof"),
+    image("main", "06-photo-06.jpg", "Canal towpath beside the property"),
+    image("main", "07-photo-07.jpg", "Tree-lined towpath in late summer"),
+    image("main", "08-photo-08.jpg", "Delaware River with chairs on the shore under a blue sky"),
   ],
 };

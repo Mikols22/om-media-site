@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-chalfont-august-2023",
-  "title": "A Home in Chalfont — August 2023",
+  "title": "A Storybook Garden Home — Chalfont",
   "type": "Commercial",
   "locality": "Chalfont, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Chalfont, photographed in August 2023.",
+  "description": "Photography of a storybook brick home with lush gardens, a sunroom and a canopy bedroom in Chalfont, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Chalfont: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Chalfont home in August 2023.",
+    "The photos show a brick home on a green lawn, a garden path to a red door, a family room with wood floors and leather sofas, a bedroom with a black canopy bed, a sunroom wrapped in windows and an unfinished lower level."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Chalfont — photo 1"
+          "alt": "Brick home on a green lawn among trees"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A home in Chalfont — photo 2"
+          "alt": "Garden path leading to a red door"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "A home in Chalfont — photo 3"
+          "alt": "Family room with wood floors and leather sofas"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "A home in Chalfont — photo 4"
+          "alt": "Kitchen corner with a white refrigerator"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "A home in Chalfont — photo 5"
+          "alt": "Bedroom with a black canopy bed"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "A home in Chalfont — photo 6"
+          "alt": "Bedroom with a white bed and wood floors"
         },
         {
           "n": 41,
           "name": "photo-07",
-          "alt": "A home in Chalfont — photo 7"
+          "alt": "Sunroom with white sofas and many windows"
         },
         {
           "n": 48,
           "name": "photo-08",
-          "alt": "A home in Chalfont — photo 8"
+          "alt": "Unfinished lower level with storage"
         }
       ]
     }

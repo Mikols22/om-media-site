@@ -15,9 +15,10 @@
     "Food photography",
     "Restaurant photography"
   ],
-  "description": "Chambers 19 on Main Street in Doylestown — the bar, the dining room and the plates, across two shoots.",
+  "description": "Restaurant and bar photography of Chambers 19 on Main Street in Doylestown, PA — plated food, cocktails, the bar and the dining room — photographed by OM Media across two shoots.",
   "intro": [
-    "Two visits to the same restaurant: the first for the rooms and the long bar, the second for the menu — steaks, cocktails and shared plates shot for print and social."
+    "OM Media photographed Chambers 19 in September 2023 and March 2022.",
+    "The photos show steak and fries, tacos, burgers and craft beer on rustic wood tables, a cocktail being poured, the brick building on Main Street, an aerial view of downtown Doylestown and the wood-panelled bar and dining rooms."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Chambers 19 — photo 1"
+          "alt": "Steak, fries and drinks on a rustic wooden table"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "Chambers 19 — photo 2"
+          "alt": "Glass of white wine on the table"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "Chambers 19 — photo 3"
+          "alt": "Tacos and a salad with a glass of white wine"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "Chambers 19 — photo 4"
+          "alt": "Spread of plates with steak, nachos and red wine"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "Chambers 19 — photo 5"
+          "alt": "Burger with a pint of beer on a dark table"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "Chambers 19 — photo 6"
+          "alt": "Bartender pouring an orange cocktail into a coupe"
         },
         {
           "n": 38,
           "name": "photo-07",
-          "alt": "Chambers 19 — photo 7"
+          "alt": "Overhead spread of dishes and drinks"
         },
         {
           "n": 44,
           "name": "photo-08",
-          "alt": "Chambers 19 — photo 8"
+          "alt": "Hand holding a pulled-pork sandwich over fries"
         }
       ]
     },
@@ -83,42 +84,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Chambers 19 — photo 1"
+          "alt": "Brick building on Main Street at golden hour"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "Chambers 19 — photo 2"
+          "alt": "Aerial view of downtown Doylestown at sunset"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "Chambers 19 — photo 3"
+          "alt": "Bar with stools and pendant lighting"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "Chambers 19 — photo 4"
+          "alt": "Dining room with booths and wood floors"
         },
         {
           "n": 21,
           "name": "photo-05",
-          "alt": "Chambers 19 — photo 5"
+          "alt": "Bar area with high-top tables and televisions"
         },
         {
           "n": 26,
           "name": "photo-06",
-          "alt": "Chambers 19 — photo 6"
+          "alt": "Window seating with a red curtain and street view"
         },
         {
           "n": 31,
           "name": "photo-07",
-          "alt": "Chambers 19 — photo 7"
+          "alt": "Wood-panelled bar with a long counter"
         },
         {
           "n": 36,
           "name": "photo-08",
-          "alt": "Chambers 19 — photo 8"
+          "alt": "Bar and dining room with televisions and wood ceiling"
         }
       ]
     }

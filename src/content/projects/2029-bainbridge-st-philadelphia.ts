@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2029-bainbridge-st-philadelphia",
   title: "2029 Bainbridge St, Philadelphia",
   description:
-    "2029 Bainbridge St in Philadelphia — listing photography for Allen Kravitz, September 2023.",
+    "Real estate photography of 2029 Bainbridge St, a red-brick rowhome with wood floors and a roof deck in Philadelphia, PA, listed by Allen Kravitz and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -49,25 +49,26 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Allen Kravitz's listing in September 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2029 Bainbridge St in September 2023 and February 2022.",
+    "The photos show bright rooms with golden wood floors and fireplaces, a white galley kitchen, tiled bathrooms, a wooden roof deck, a carved staircase and the classic red-brick facade.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2029 Bainbridge St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "2029 Bainbridge St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "2029 Bainbridge St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "2029 Bainbridge St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "2029 Bainbridge St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "2029 Bainbridge St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "2029 Bainbridge St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "2029 Bainbridge St, Philadelphia — photo 8"),
-    image("s470975", "01-photo-01.jpg", "2029 Bainbridge St, Philadelphia — photo 1"),
-    image("s470975", "02-photo-02.jpg", "2029 Bainbridge St, Philadelphia — photo 2"),
-    image("s470975", "03-photo-03.jpg", "2029 Bainbridge St, Philadelphia — photo 3"),
-    image("s470975", "04-photo-04.jpg", "2029 Bainbridge St, Philadelphia — photo 4"),
-    image("s470975", "05-photo-05.jpg", "2029 Bainbridge St, Philadelphia — photo 5"),
-    image("s470975", "06-photo-06.jpg", "2029 Bainbridge St, Philadelphia — photo 6"),
-    image("s470975", "07-photo-07.jpg", "2029 Bainbridge St, Philadelphia — photo 7"),
-    image("s470975", "08-photo-08.jpg", "2029 Bainbridge St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Room with wood floors and a fireplace"),
+    image("main", "02-photo-02.jpg", "White galley kitchen with a gas range"),
+    image("main", "03-photo-03.jpg", "Room with wood floors and a wood-framed doorway"),
+    image("main", "04-photo-04.jpg", "Bathroom with grey-and-white tile and a pedestal sink"),
+    image("main", "05-photo-05.jpg", "Bright room with wood floors and a window"),
+    image("main", "06-photo-06.jpg", "Room with wood floors and a step up to a door"),
+    image("main", "07-photo-07.jpg", "Wooden roof deck under a blue sky"),
+    image("main", "08-photo-08.jpg", "Roof deck with a privacy fence"),
+    image("s470975", "01-photo-01.jpg", "Red-brick rowhome facade on Bainbridge Street"),
+    image("s470975", "02-photo-02.jpg", "Living area with a fireplace and built-in shelves"),
+    image("s470975", "03-photo-03.jpg", "White bathroom with a tub"),
+    image("s470975", "04-photo-04.jpg", "Room with a fireplace and white walls"),
+    image("s470975", "05-photo-05.jpg", "Kitchen with a gas range and white cabinets"),
+    image("s470975", "06-photo-06.jpg", "Carved wooden staircase newel post"),
+    image("s470975", "07-photo-07.jpg", "Rear brick wall with a window"),
+    image("s470975", "08-photo-08.jpg", "Narrow side passage beside the home"),
   ],
 };

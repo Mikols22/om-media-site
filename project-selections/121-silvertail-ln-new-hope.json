@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "121 Silvertail Ln in New Hope — listing photography for Sarah Peters, August 2023.",
+  "description": "Real estate photography of 121 Silvertail Ln, a stone-and-siding home with a screened porch and wooded valley views in New Hope, PA, listed by Sarah Peters and photographed by OM Media.",
   "intro": [
-    "Photographed for Sarah Peters's listing in August 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 121 Silvertail Ln in August 2023.",
+    "The photos show the home on a landscaped lot, an aerial view over the wooded valley, a burgundy front door set in stone, a living room with a tray ceiling, a screened porch, a maple kitchen and a paver patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "121 Silvertail Ln, New Hope — photo 1"
+          "alt": "Stone-and-siding home on a landscaped lot"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "121 Silvertail Ln, New Hope — photo 2"
+          "alt": "Aerial view of the neighbourhood and wooded valley"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "121 Silvertail Ln, New Hope — photo 3"
+          "alt": "Burgundy front door set in a stone entry"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "121 Silvertail Ln, New Hope — photo 4"
+          "alt": "Living room with a tray ceiling and leather sofas"
         },
         {
           "n": 30,
           "name": "photo-05",
-          "alt": "121 Silvertail Ln, New Hope — photo 5"
+          "alt": "Screened porch with a dining set overlooking trees"
         },
         {
           "n": 37,
           "name": "photo-06",
-          "alt": "121 Silvertail Ln, New Hope — photo 6"
+          "alt": "Powder room with a round mirror and pedestal sink"
         },
         {
           "n": 45,
           "name": "photo-07",
-          "alt": "121 Silvertail Ln, New Hope — photo 7"
+          "alt": "Maple kitchen with a dining table"
         },
         {
           "n": 52,
           "name": "photo-08",
-          "alt": "121 Silvertail Ln, New Hope — photo 8"
+          "alt": "Rear of the home with a paver patio"
         }
       ]
     }

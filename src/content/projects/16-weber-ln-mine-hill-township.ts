@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "16-weber-ln-mine-hill-township",
   title: "16 Weber Ln, Mine Hill Township",
   description:
-    "16 Weber Ln in Mine Hill Township — listing photography for Devon LeCompte, October 2023.",
+    "Real estate photography of 16 Weber Ln, a cosy cottage-style home with a wood-panelled sunroom and a large shaded yard in Mine Hill Township, NJ, listed by Devon LeCompte and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Devon LeCompte's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 16 Weber Ln in October 2023.",
+    "The photos show the home among tall trees, a living room with a decorative ceiling medallion, a wood kitchen, a bright bedroom, a wood-panelled sunroom and a backyard with a playhouse.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "16 Weber Ln, Mine Hill Township — photo 1"),
-    image("main", "02-photo-02.jpg", "16 Weber Ln, Mine Hill Township — photo 2"),
-    image("main", "03-photo-03.jpg", "16 Weber Ln, Mine Hill Township — photo 3"),
-    image("main", "04-photo-04.jpg", "16 Weber Ln, Mine Hill Township — photo 4"),
-    image("main", "05-photo-05.jpg", "16 Weber Ln, Mine Hill Township — photo 5"),
-    image("main", "06-photo-06.jpg", "16 Weber Ln, Mine Hill Township — photo 6"),
-    image("main", "07-photo-07.jpg", "16 Weber Ln, Mine Hill Township — photo 7"),
-    image("main", "08-photo-08.jpg", "16 Weber Ln, Mine Hill Township — photo 8"),
+    image("main", "01-photo-01.jpg", "Cottage-style home with a driveway beneath tall trees"),
+    image("main", "02-photo-02.jpg", "Living room with a ceiling medallion and burgundy curtains"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets and a white refrigerator"),
+    image("main", "04-photo-04.jpg", "Bedroom with a ceiling fan and white bedding"),
+    image("main", "05-photo-05.jpg", "Hallway with wood doors and a cabinet"),
+    image("main", "06-photo-06.jpg", "Wood-panelled sunroom with many windows"),
+    image("main", "07-photo-07.jpg", "Backyard with a playhouse under large trees"),
+    image("main", "08-photo-08.jpg", "Sunny lawn with trees and a neighbouring home"),
   ],
 };

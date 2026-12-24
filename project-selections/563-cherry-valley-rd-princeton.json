@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "563 Cherry Valley Rd in Princeton — listing photography for Yael Zakut, October 2023.",
+  "description": "Real estate photography of 563 Cherry Valley Rd, a farmhouse with exposed timber beams and a white kitchen island in Princeton, NJ, listed by Yael Zakut and photographed by OM Media.",
   "intro": [
-    "Photographed for Yael Zakut's listing in October 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 563 Cherry Valley Rd in October 2023.",
+    "The photos show a farmhouse set among trees, rooms framed by exposed timber posts and beams, a kitchen with a white island and dark counters, warm wood floors, a bathroom under rustic beams and a broad green lawn."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "563 Cherry Valley Rd, Princeton — photo 1"
+          "alt": "Farmhouse with a long driveway surrounded by trees"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "563 Cherry Valley Rd, Princeton — photo 2"
+          "alt": "Open living space with exposed timber beams and a modern stair railing"
         },
         {
           "n": 19,
           "name": "photo-03",
-          "alt": "563 Cherry Valley Rd, Princeton — photo 3"
+          "alt": "Kitchen with a white island, dark countertops and timber beams"
         },
         {
           "n": 28,
           "name": "photo-04",
-          "alt": "563 Cherry Valley Rd, Princeton — photo 4"
+          "alt": "Timber-framed hallway with wood posts and floors"
         },
         {
           "n": 36,
           "name": "photo-05",
-          "alt": "563 Cherry Valley Rd, Princeton — photo 5"
+          "alt": "Bathroom with a wood vanity, white counter and exposed beams"
         },
         {
           "n": 45,
           "name": "photo-06",
-          "alt": "563 Cherry Valley Rd, Princeton — photo 6"
+          "alt": "Room with timber posts and wood floors"
         },
         {
           "n": 54,
           "name": "photo-07",
-          "alt": "563 Cherry Valley Rd, Princeton — photo 7"
+          "alt": "Bathroom vessel sink with red artwork on the wall"
         },
         {
           "n": 63,
           "name": "photo-08",
-          "alt": "563 Cherry Valley Rd, Princeton — photo 8"
+          "alt": "Green backyard lawn bordered by trees and a shed"
         }
       ]
     }
