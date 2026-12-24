@@ -17,10 +17,16 @@ export const project: Project = {
   slug: "events-larken-associates",
   title: "Events — Larken Associates",
   description:
-    "Event photography for Larken Associates — holiday parties, the summer company picnic and team celebrations from 2024 to 2025.",
+    "Event photography for Larken Associates by OM Media — holiday parties in Bethlehem, PA with live music, giveaways and dancing, plus the summer company picnic, from 2024 to 2026.",
   type: "Commercial",
 
   shoots: [
+    {
+      id: "crm-2026-12",
+      label: "December 2026",
+      date: "2026-12-17",
+      source: { system: "crm", projectId: "cmtuicuq70001jz04ez9wqob5" },
+    },
     {
       id: "main",
       label: "December 2025",
@@ -54,11 +60,21 @@ export const project: Project = {
   ],
 
   intro: [
-    "OM Media has covered Larken Associates’ company events since 2024.",
-    "The sets move from festive holiday parties with live music and dancing to the summer picnic under the tent.",
+    "OM Media has covered Larken Associates’ company events since 2024, most recently the December 2026 holiday party in the Blast Furnace Room at SteelStacks in Bethlehem.",
+    "The sets move from the decorated hall, live band and gift giveaways to a packed dance floor, and from festive holiday parties to the summer picnic under the tent.",
   ],
 
   images: [
+    image("crm-2026-12", "01-photo-01.jpg", "Entrance to the Blast Furnace Room with a lit Christmas tree, poinsettias and gold balloons"),
+    image("crm-2026-12", "02-photo-02.jpg", "The decorated event hall with orange steel beams, hanging ornaments and cocktail tables before guests arrive"),
+    image("crm-2026-12", "03-photo-03.jpg", "A singer and guitarists from the live band performing at the holiday party"),
+    image("crm-2026-12", "04-photo-04.jpg", "Guests mingling with drinks beneath a green and gold balloon garland"),
+    image("crm-2026-12", "05-photo-05.jpg", "Stacks of wrapped holiday gifts in red and festive paper"),
+    image("crm-2026-12", "06-photo-06.jpg", "Plated hors d'oeuvres of steak over golden fries on a wooden buffet"),
+    image("crm-2026-12", "07-photo-07.jpg", "A group of colleagues in holiday attire posing together with drinks"),
+    image("crm-2026-12", "08-photo-08.jpg", "The whole Larken Associates team gathered for a group photo in the hall"),
+    image("crm-2026-12", "09-photo-09.jpg", "A guest receives a wrapped gift on stage during the holiday giveaway"),
+    image("crm-2026-12", "10-photo-10.jpg", "A crowded dance floor of guests dancing under the hanging ornaments"),
     image("main", "01-photo-01.jpg", "Holiday party in a warm venue with a stage"),
     image("main", "02-photo-02.jpg", "Guests chatting at a table"),
     image("main", "03-photo-03.jpg", "Guest dancing at the holiday party"),
