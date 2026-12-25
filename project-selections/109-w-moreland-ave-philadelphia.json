@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "109 W Moreland Ave in Philadelphia — listing photography for Team Whetzel, June 2023.",
+  "description": "Real estate photography of 109 W Moreland Ave, a stucco Tudor with arched porch, stone patio and expansive grounds in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Philadelphia listing in June 2023.",
+    "The photos show a stately home at the end of a fenced drive, an arched stone porch, stone steps through the garden and a large flagstone patio set for dining."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "109 W Moreland Ave, Philadelphia — photo 1"
+          "alt": "Home behind a white fence and long drive"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "109 W Moreland Ave, Philadelphia — photo 2"
+          "alt": "Driveway leading up to the house"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "109 W Moreland Ave, Philadelphia — photo 3"
+          "alt": "Stucco Tudor with arched porch"
         },
         {
           "n": 6,
           "name": "photo-04",
-          "alt": "109 W Moreland Ave, Philadelphia — photo 4"
+          "alt": "Stone steps rising through the garden"
         },
         {
           "n": 7,
           "name": "photo-05",
-          "alt": "109 W Moreland Ave, Philadelphia — photo 5"
+          "alt": "Flagstone patio with dining table"
         },
         {
           "n": 9,
           "name": "photo-06",
-          "alt": "109 W Moreland Ave, Philadelphia — photo 6"
+          "alt": "Side lawn and rear of the home"
         },
         {
           "n": 10,
           "name": "photo-07",
-          "alt": "109 W Moreland Ave, Philadelphia — photo 7"
+          "alt": "Patio dining beside the house"
         },
         {
           "n": 12,
           "name": "photo-08",
-          "alt": "109 W Moreland Ave, Philadelphia — photo 8"
+          "alt": "Fenced drive and front lawn"
         }
       ]
     }

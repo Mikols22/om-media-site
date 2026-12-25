@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3 Wonderview Way in Lebanon — listing photography for Stefan Dahlmark, May 2023.",
+  "description": "Real estate photography of 3 Wonderview Way, a colonial with a pergola patio, stone fireplace and spa bath on a hilltop lot in Lebanon, NJ, listed by Stefan Dahlmark and photographed by OM Media.",
   "intro": [
-    "Photographed for Stefan Dahlmark's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Lebanon listing in May 2023.",
+    "The photos show a dormered colonial with a wide porch, a pergola-covered patio, aerial views over rolling countryside, a kitchen with a stained-glass pendant, a stone fireplace in a two-storey room and a bath with a soaking tub."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3 Wonderview Way, Lebanon — photo 1"
+          "alt": "Colonial with dormers and wide front porch"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "3 Wonderview Way, Lebanon — photo 2"
+          "alt": "Pergola-covered patio with arched windows"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "3 Wonderview Way, Lebanon — photo 3"
+          "alt": "Aerial view of the home on rolling land"
         },
         {
           "n": 30,
           "name": "photo-04",
-          "alt": "3 Wonderview Way, Lebanon — photo 4"
+          "alt": "Kitchen with wood cabinets and stained-glass pendant"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "3 Wonderview Way, Lebanon — photo 5"
+          "alt": "Two-storey living room with stone fireplace"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "3 Wonderview Way, Lebanon — photo 6"
+          "alt": "Family room with blue sectional and TV"
         },
         {
           "n": 59,
           "name": "photo-07",
-          "alt": "3 Wonderview Way, Lebanon — photo 7"
+          "alt": "Bathroom with tiled shower and wood vanity"
         },
         {
           "n": 69,
           "name": "photo-08",
-          "alt": "3 Wonderview Way, Lebanon — photo 8"
+          "alt": "Bathroom with soaking tub and white cabinets"
         }
       ]
     }

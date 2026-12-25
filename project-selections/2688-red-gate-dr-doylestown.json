@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2688 Red Gate Dr in Doylestown — listing photography for Revi Haviv, July 2023.",
+  "description": "Real estate photography of 2688 Red Gate Dr, a stone farmhouse with exposed beams, a barn-style loft and walk-in fireplace in Doylestown, PA, listed by Revi Haviv and photographed by OM Media.",
   "intro": [
-    "Photographed for Revi Haviv's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Doylestown listing in July 2023.",
+    "The photos show a fieldstone house with a brick garden path, rustic timber interiors with stone walls, a vessel-sink bath and a grand stone fireplace."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2688 Red Gate Dr, Doylestown — photo 1"
+          "alt": "Stone house with a curving brick path through the garden"
         },
         {
           "n": 13,
           "name": "photo-02",
-          "alt": "2688 Red Gate Dr, Doylestown — photo 2"
+          "alt": "Fieldstone home with wooden garage doors"
         },
         {
           "n": 24,
           "name": "photo-03",
-          "alt": "2688 Red Gate Dr, Doylestown — photo 3"
+          "alt": "Living room with stone walls and exposed timber beams"
         },
         {
           "n": 36,
           "name": "photo-04",
-          "alt": "2688 Red Gate Dr, Doylestown — photo 4"
+          "alt": "Open kitchen and dining with timber posts and brick floor"
         },
         {
           "n": 47,
           "name": "photo-05",
-          "alt": "2688 Red Gate Dr, Doylestown — photo 5"
+          "alt": "Bathroom with glass vessel sink and stone wall"
         },
         {
           "n": 59,
           "name": "photo-06",
-          "alt": "2688 Red Gate Dr, Doylestown — photo 6"
+          "alt": "View from a window over the roof and trees"
         },
         {
           "n": 70,
           "name": "photo-07",
-          "alt": "2688 Red Gate Dr, Doylestown — photo 7"
+          "alt": "Barn-style loft with timber railings"
         },
         {
           "n": 82,
           "name": "photo-08",
-          "alt": "2688 Red Gate Dr, Doylestown — photo 8"
+          "alt": "Large stone fireplace with a glowing fire"
         }
       ]
     }

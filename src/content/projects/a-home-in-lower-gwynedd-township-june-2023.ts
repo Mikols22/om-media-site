@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-lower-gwynedd-township-june-2023",
-  title: "A Home in Lower Gwynedd Township — June 2023",
+  title: "A Bright, Welcoming Family Home — Lower Gwynedd",
   description:
-    "A home in Lower Gwynedd Township, photographed in June 2023.",
+    "Photography of a family home with a cherry-wood kitchen, airy bedrooms and a stone patio in Lower Gwynedd Township, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Lower Gwynedd Township: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Lower Gwynedd Township home in June 2023.",
+    "The photos show a welcoming entry with a teal front door, a cherry-wood kitchen with breakfast bar, light-filled bedrooms with soft coastal colours and a patio set for outdoor dining.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Lower Gwynedd Township — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Lower Gwynedd Township — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Lower Gwynedd Township — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Lower Gwynedd Township — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Lower Gwynedd Township — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Lower Gwynedd Township — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Lower Gwynedd Township — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Lower Gwynedd Township — photo 8"),
+    image("main", "01-photo-01.jpg", "Front of the home with lawn and walkway"),
+    image("main", "02-photo-02.jpg", "Entry with teal front door and round mirror"),
+    image("main", "03-photo-03.jpg", "Kitchen with cherry cabinets and breakfast bar"),
+    image("main", "04-photo-04.jpg", "Home office with desk and sliding door"),
+    image("main", "05-photo-05.jpg", "Bedroom with mint walls and ceiling fan"),
+    image("main", "06-photo-06.jpg", "Bedroom with arched window and blue bedding"),
+    image("main", "07-photo-07.jpg", "Bedroom with coral pillows and white walls"),
+    image("main", "08-photo-08.jpg", "Stone patio with dining set beside the house"),
   ],
 };

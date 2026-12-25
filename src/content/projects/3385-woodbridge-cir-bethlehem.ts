@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3385-woodbridge-cir-bethlehem",
   title: "3385 Woodbridge Cir, Bethlehem",
   description:
-    "3385 Woodbridge Cir in Bethlehem — listing photography for Petrina Unger, June 2023.",
+    "Real estate photography of 3385 Woodbridge Cir, a contemporary wood-sided home with a green kitchen and a garden setting in Bethlehem, PA, listed by Petrina Unger and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Petrina Unger's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Bethlehem listing in June 2023.",
+    "The photos show a contemporary home with landscaped beds, a sunken living room with a black fireplace wall, a green-cabinet kitchen, a modern bath with gold accents and aerial views of the wooded lot.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3385 Woodbridge Cir, Bethlehem — photo 1"),
-    image("main", "02-photo-02.jpg", "3385 Woodbridge Cir, Bethlehem — photo 2"),
-    image("main", "03-photo-03.jpg", "3385 Woodbridge Cir, Bethlehem — photo 3"),
-    image("main", "04-photo-04.jpg", "3385 Woodbridge Cir, Bethlehem — photo 4"),
-    image("main", "05-photo-05.jpg", "3385 Woodbridge Cir, Bethlehem — photo 5"),
-    image("main", "06-photo-06.jpg", "3385 Woodbridge Cir, Bethlehem — photo 6"),
-    image("main", "07-photo-07.jpg", "3385 Woodbridge Cir, Bethlehem — photo 7"),
-    image("main", "08-photo-08.jpg", "3385 Woodbridge Cir, Bethlehem — photo 8"),
+    image("main", "01-photo-01.jpg", "Wood-sided contemporary home with landscaped garden"),
+    image("main", "02-photo-02.jpg", "Open-plan interior seen from above"),
+    image("main", "03-photo-03.jpg", "Kitchen with green cabinets and stainless fridge"),
+    image("main", "04-photo-04.jpg", "Bright living area with windows and wood floors"),
+    image("main", "05-photo-05.jpg", "Living room with black fireplace wall and orange chair"),
+    image("main", "06-photo-06.jpg", "Bathroom with double vanity and round mirrors"),
+    image("main", "07-photo-07.jpg", "Home on a wooded lot with brick patio"),
+    image("main", "08-photo-08.jpg", "Aerial view of the house among trees"),
   ],
 };

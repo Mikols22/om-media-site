@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "19-bridge-st-stockton",
   title: "19 Bridge St, Stockton",
   description:
-    "19 Bridge St in Stockton — listing photography for Ali Jankowski, May 2023.",
+    "Real estate photography of 19 Bridge St, a historic mixed-use building with residential and open commercial space in Stockton, NJ, listed by Ali Jankowski and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -49,25 +49,26 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Ali Jankowski's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Stockton listing in May 2022 and May 2023.",
+    "The photos show a white building with porches on a village corner, bright freshly painted rooms with hardwood floors, a large open lower level with exposed beams and a garden entry with shrubs.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "19 Bridge St, Stockton — photo 1"),
-    image("main", "02-photo-02.jpg", "19 Bridge St, Stockton — photo 2"),
-    image("main", "03-photo-03.jpg", "19 Bridge St, Stockton — photo 3"),
-    image("main", "04-photo-04.jpg", "19 Bridge St, Stockton — photo 4"),
-    image("main", "05-photo-05.jpg", "19 Bridge St, Stockton — photo 5"),
-    image("main", "06-photo-06.jpg", "19 Bridge St, Stockton — photo 6"),
-    image("main", "07-photo-07.jpg", "19 Bridge St, Stockton — photo 7"),
-    image("main", "08-photo-08.jpg", "19 Bridge St, Stockton — photo 8"),
-    image("s583445", "01-photo-01.jpg", "19 Bridge St, Stockton — photo 1"),
-    image("s583445", "02-photo-02.jpg", "19 Bridge St, Stockton — photo 2"),
-    image("s583445", "03-photo-03.jpg", "19 Bridge St, Stockton — photo 3"),
-    image("s583445", "04-photo-04.jpg", "19 Bridge St, Stockton — photo 4"),
-    image("s583445", "05-photo-05.jpg", "19 Bridge St, Stockton — photo 5"),
-    image("s583445", "06-photo-06.jpg", "19 Bridge St, Stockton — photo 6"),
-    image("s583445", "07-photo-07.jpg", "19 Bridge St, Stockton — photo 7"),
-    image("s583445", "08-photo-08.jpg", "19 Bridge St, Stockton — photo 8"),
+    image("main", "01-photo-01.jpg", "White building with porches on a village street"),
+    image("main", "02-photo-02.jpg", "Bright room with grey floor and windows"),
+    image("main", "03-photo-03.jpg", "Narrow hallway with white walls"),
+    image("main", "04-photo-04.jpg", "Bathroom with toilet and tan wall"),
+    image("main", "05-photo-05.jpg", "Room with white doors and hardwood floor"),
+    image("main", "06-photo-06.jpg", "Bedroom with hardwood floor and windows"),
+    image("main", "07-photo-07.jpg", "Bathroom with white vanity"),
+    image("main", "08-photo-08.jpg", "Entry with dark door and window"),
+    image("s583445", "01-photo-01.jpg", "Open lower level with exposed wood beams"),
+    image("s583445", "02-photo-02.jpg", "Small bathroom with pedestal sink"),
+    image("s583445", "03-photo-03.jpg", "Large open space with exposed beams"),
+    image("s583445", "04-photo-04.jpg", "Glass entry door with white trim"),
+    image("s583445", "05-photo-05.jpg", "Rear entrance with shrubs"),
+    image("s583445", "06-photo-06.jpg", "Corner of the building with greenery"),
+    image("s583445", "07-photo-07.jpg", "Patio with outdoor tables beside the building"),
+    image("s583445", "08-photo-08.jpg", "Street view of the village and building"),
   ],
 };

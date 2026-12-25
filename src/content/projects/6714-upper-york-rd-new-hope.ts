@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "6714-upper-york-rd-new-hope",
   title: "6714 Upper York Rd, New Hope",
   description:
-    "6714 Upper York Rd in New Hope — listing photography for Revi Haviv, May 2023.",
+    "Real estate photography of 6714 Upper York Rd, a dormered colonial with a pool, two-sided stone fireplace and white kitchen in New Hope, PA, listed by Revi Haviv and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Revi Haviv's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this New Hope listing in May 2023.",
+    "The photos show a stone and siding home with black dormers, a stone patio and pool, a porch with a two-sided stone fireplace, a white kitchen with exposed stone shelving and a window view down to the pool.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "6714 Upper York Rd, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "6714 Upper York Rd, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "6714 Upper York Rd, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "6714 Upper York Rd, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "6714 Upper York Rd, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "6714 Upper York Rd, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "6714 Upper York Rd, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "6714 Upper York Rd, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial with dormers and stone front on a lawn"),
+    image("main", "02-photo-02.jpg", "Aerial view of the patio and pool"),
+    image("main", "03-photo-03.jpg", "Screened porch with two-sided stone fireplace"),
+    image("main", "04-photo-04.jpg", "Living room with stone fireplace and staircase"),
+    image("main", "05-photo-05.jpg", "Kitchen with leather stools and stone wall shelving"),
+    image("main", "06-photo-06.jpg", "Kitchen with white cabinets and island"),
+    image("main", "07-photo-07.jpg", "Bedroom with white bedding and dresser"),
+    image("main", "08-photo-08.jpg", "Window view over the pool"),
   ],
 };

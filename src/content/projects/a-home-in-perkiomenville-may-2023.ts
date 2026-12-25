@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-perkiomenville-may-2023",
-  title: "A Home in Perkiomenville — May 2023",
+  title: "A Lakeside Retreat with a Pool — Perkiomenville",
   description:
-    "A home in Perkiomenville, photographed in May 2023.",
+    "Photography of a home with an above-ground pool, a navy-accent kitchen and community lake and tennis courts in Perkiomenville, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Perkiomenville: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Perkiomenville home in May 2023.",
+    "The photos show a home among flowering trees, a deck-side pool, a sunny eat-in kitchen, a navy kitchen nook, a bright bedroom and nearby lake and tennis courts.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Perkiomenville — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Perkiomenville — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Perkiomenville — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Perkiomenville — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Perkiomenville — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Perkiomenville — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Perkiomenville — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Perkiomenville — photo 8"),
+    image("main", "01-photo-01.jpg", "Home with garage among flowering trees"),
+    image("main", "02-photo-02.jpg", "Pool and deck with umbrella in a wooded yard"),
+    image("main", "03-photo-03.jpg", "Eat-in kitchen with wood table and hutch"),
+    image("main", "04-photo-04.jpg", "Kitchen with navy walls and stained-glass window"),
+    image("main", "05-photo-05.jpg", "White bathroom with tub and shower"),
+    image("main", "06-photo-06.jpg", "Bedroom with ceiling fan and dresser"),
+    image("main", "07-photo-07.jpg", "Lake with split-rail fence and trees"),
+    image("main", "08-photo-08.jpg", "Tennis courts beside green lawn"),
   ],
 };

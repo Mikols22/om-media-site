@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-new-hope-may-2023",
-  "title": "A Home in New Hope — May 2023",
+  "title": "A Fireside Condo with Woodland Views — New Hope",
   "type": "Commercial",
   "locality": "New Hope, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in New Hope, photographed in May 2023.",
+  "description": "Photography of a condo with a fireplace, sunny kitchen and wooded garden paths in New Hope, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in New Hope: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this New Hope home in May 2023.",
+    "The photos show a brick building on a green lawn, an open living room with a fireplace and balcony door, a white kitchen with yellow walls, a bedroom with a quilt and lush woodland trails nearby."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in New Hope — photo 1"
+          "alt": "Brick condo building on a green lawn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in New Hope — photo 2"
+          "alt": "Entry door and stairway"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "A home in New Hope — photo 3"
+          "alt": "Living room with fireplace and balcony door"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "A home in New Hope — photo 4"
+          "alt": "Open living and dining area with fireplace"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "A home in New Hope — photo 5"
+          "alt": "White kitchen with yellow walls"
         },
         {
           "n": 19,
           "name": "photo-06",
-          "alt": "A home in New Hope — photo 6"
+          "alt": "Bedroom with quilt and wood dresser"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "A home in New Hope — photo 7"
+          "alt": "Woodland path through green undergrowth"
         },
         {
           "n": 26,
           "name": "photo-08",
-          "alt": "A home in New Hope — photo 8"
+          "alt": "Stone path through a lush garden"
         }
       ]
     }

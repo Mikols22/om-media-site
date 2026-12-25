@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "32 Bittersweet Drive in Doylestown — listing photography for Sarah Peters, June 2023.",
+  "description": "Real estate photography of 32 Bittersweet Drive, a brick-front colonial with a sunroom kitchen, screened porch and spa bath in Doylestown, PA, listed by Sarah Peters and photographed by OM Media.",
   "intro": [
-    "Photographed for Sarah Peters's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Doylestown listing in June 2023.",
+    "The photos show a brick colonial, a two-level screened porch, a formal dining room, a bright breakfast area and white kitchen, a wood-panelled office and a bath with a corner tub and tiled shower."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "32 Bittersweet Drive, Doylestown — photo 1"
+          "alt": "Brick-front colonial with landscaped lawn"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "32 Bittersweet Drive, Doylestown — photo 2"
+          "alt": "Rear of the home with two-level porch"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "32 Bittersweet Drive, Doylestown — photo 3"
+          "alt": "Dining room with chandelier and hardwood floors"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "32 Bittersweet Drive, Doylestown — photo 4"
+          "alt": "Breakfast area with bay windows"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "32 Bittersweet Drive, Doylestown — photo 5"
+          "alt": "Kitchen with white cabinets and granite island"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "32 Bittersweet Drive, Doylestown — photo 6"
+          "alt": "Home office with built-in wood desk"
         },
         {
           "n": 42,
           "name": "photo-07",
-          "alt": "32 Bittersweet Drive, Doylestown — photo 7"
+          "alt": "Bedroom with ceiling fan and blue bedding"
         },
         {
           "n": 49,
           "name": "photo-08",
-          "alt": "32 Bittersweet Drive, Doylestown — photo 8"
+          "alt": "Bathroom with corner tub and tiled shower"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2951 Holicong Rd in Doylestown — listing photography for Dana Lansing, June 2023.",
+  "description": "Real estate photography of 2951 Holicong Rd, a Victorian estate with a turret, wraparound porch and koi-pond gardens in Doylestown, PA, listed by Dana Lansing and photographed by OM Media.",
   "intro": [
-    "Photographed for Dana Lansing's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Doylestown listing in June 2023.",
+    "The aerial and ground photos show a white Victorian with a turret and green trim, a curving drive, landscaped stone gardens with a pond and wide green grounds with a red barn."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2951 Holicong Rd, Doylestown — photo 1"
+          "alt": "Victorian home with turret and curving drive"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "2951 Holicong Rd, Doylestown — photo 2"
+          "alt": "Aerial view of the home and gardens"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "2951 Holicong Rd, Doylestown — photo 3"
+          "alt": "Stone garden with pond and paths"
         },
         {
           "n": 6,
           "name": "photo-04",
-          "alt": "2951 Holicong Rd, Doylestown — photo 4"
+          "alt": "Close-up of a gable with green trim and decorative window"
         },
         {
           "n": 8,
           "name": "photo-05",
-          "alt": "2951 Holicong Rd, Doylestown — photo 5"
+          "alt": "Victorian home with wraparound porch from above"
         },
         {
           "n": 10,
           "name": "photo-06",
-          "alt": "2951 Holicong Rd, Doylestown — photo 6"
+          "alt": "Aerial view of the estate and red barn"
         },
         {
           "n": 12,
           "name": "photo-07",
-          "alt": "2951 Holicong Rd, Doylestown — photo 7"
+          "alt": "Front of the Victorian with landscaped beds"
         },
         {
           "n": 13,
           "name": "photo-08",
-          "alt": "2951 Holicong Rd, Doylestown — photo 8"
+          "alt": "Aerial view of the home among trees"
         }
       ]
     }

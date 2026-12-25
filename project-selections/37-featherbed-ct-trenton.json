@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "37 Featherbed Ct in Trenton — listing photography for Amanda Botwood, June 2023.",
+  "description": "Real estate photography of 37 Featherbed Ct, a brick townhome with bright rooms and a private patio in Trenton, NJ, listed by Amanda Botwood and photographed by OM Media.",
   "intro": [
-    "Photographed for Amanda Botwood's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Trenton listing in June 2023.",
+    "The photos show a brick townhome row, a crisp staircase, a dining area with bookshelves, a renovated bath and a covered patio and deck backing onto trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "37 Featherbed Ct, Trenton — photo 1"
+          "alt": "Brick townhomes with landscaped front"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "37 Featherbed Ct, Trenton — photo 2"
+          "alt": "Staircase with white walls"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "37 Featherbed Ct, Trenton — photo 3"
+          "alt": "Dining area with bookshelves and pendant light"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "37 Featherbed Ct, Trenton — photo 4"
+          "alt": "Bathroom with white vanity and mirror"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "37 Featherbed Ct, Trenton — photo 5"
+          "alt": "Hallway with plant and doorways"
         },
         {
           "n": 23,
           "name": "photo-06",
-          "alt": "37 Featherbed Ct, Trenton — photo 6"
+          "alt": "Room with desk and dark cabinet"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "37 Featherbed Ct, Trenton — photo 7"
+          "alt": "Covered patio with stone floor and fence"
         },
         {
           "n": 32,
           "name": "photo-08",
-          "alt": "37 Featherbed Ct, Trenton — photo 8"
+          "alt": "Deck with white railing overlooking trees"
         }
       ]
     }

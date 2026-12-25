@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "149-ridgefield-rd-philadelphia",
   title: "149 Ridgefield Rd, Philadelphia",
   description:
-    "149 Ridgefield Rd in Philadelphia — listing photography for Mary Mazza, June 2023.",
+    "Real estate photography of 149 Ridgefield Rd, a brick home with a finished basement and fenced backyard in Philadelphia, PA, listed by Mary Mazza and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Mary Mazza's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Philadelphia listing in June 2023.",
+    "The photos show a brick exterior, a living room with an electric fireplace, a kitchen island with stools, a finished lower level, tidy bedrooms and a green backyard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "149 Ridgefield Rd, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "149 Ridgefield Rd, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "149 Ridgefield Rd, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "149 Ridgefield Rd, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "149 Ridgefield Rd, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "149 Ridgefield Rd, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "149 Ridgefield Rd, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "149 Ridgefield Rd, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick home exterior with stone steps"),
+    image("main", "02-photo-02.jpg", "Living room with electric fireplace and TV"),
+    image("main", "03-photo-03.jpg", "Bathroom with white shelving and vanity"),
+    image("main", "04-photo-04.jpg", "Kitchen with island and pendant lights"),
+    image("main", "05-photo-05.jpg", "Finished basement with seating area"),
+    image("main", "06-photo-06.jpg", "Bedroom with TV and dresser"),
+    image("main", "07-photo-07.jpg", "Bedroom with grey bedding and chandelier"),
+    image("main", "08-photo-08.jpg", "Fenced backyard with lawn and garden bed"),
   ],
 };

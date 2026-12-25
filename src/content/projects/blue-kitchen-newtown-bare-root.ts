@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "blue-kitchen-newtown-bare-root",
-  title: "A Blue Kitchen — Newtown",
+  title: "A Soft-Blue Kitchen with a Walnut Island — Newtown",
   description:
-    "A soft-blue kitchen with a walnut island in Newtown by Bare Root Designs.",
+    "Interior design photography of a soft-blue kitchen with a walnut island, brass lighting and a breakfast nook in Newtown, PA, designed by Bare Root Designs and photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Pale blue cabinetry, brass lights and a dark wood island, with patterned wallpaper in the pantry.",
+    "OM Media photographed this Newtown kitchen for Bare Root Designs in May 2023.",
+    "The photos show pale-blue cabinetry, a warm walnut island, brass pendants, a breakfast table by the windows and thoughtful built-in details.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Blue Kitchen — Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "A Blue Kitchen — Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "A Blue Kitchen — Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "A Blue Kitchen — Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "A Blue Kitchen — Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "A Blue Kitchen — Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "A Blue Kitchen — Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "A Blue Kitchen — Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Kitchen with soft-blue cabinets and walnut island"),
+    image("main", "02-photo-02.jpg", "Breakfast table with black hutch and pendant light"),
+    image("main", "03-photo-03.jpg", "Walnut island under brass pendants"),
+    image("main", "04-photo-04.jpg", "Island with counter stools and blue cabinetry"),
+    image("main", "05-photo-05.jpg", "Arched doorway into the kitchen"),
+    image("main", "06-photo-06.jpg", "Breakfast nook with round table by windows"),
+    image("main", "07-photo-07.jpg", "Close-up of drawers with brass pulls"),
+    image("main", "08-photo-08.jpg", "Kitchen corner with oranges and shelving"),
   ],
 };

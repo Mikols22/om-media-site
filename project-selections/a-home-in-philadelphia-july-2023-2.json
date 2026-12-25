@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-july-2023-2",
-  "title": "A Home in Philadelphia — July 2023 (2)",
+  "title": "A Classic City Condo with Skyline Views — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in July 2023.",
+  "description": "Photography of a condo in a classic Philadelphia apartment building, with hardwood floors, a slate-grey accent wall and city views, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia condo in July 2023.",
+    "Highlights include the building's glass-canopied entrance, an open living and dining room with a grey accent wall and teal sofa, a wood-cabinet kitchen and a view across the city's brick towers."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Building entrance with glass canopy and wooden doors"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Lobby with elevator doors and polished floor"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Open studio area with bed, ceiling fan and teal sofa"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Living and dining area with grey accent wall and teal sofa"
         },
         {
           "n": 10,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Living room with mirror, grey wall and hardwood floors"
         },
         {
           "n": 12,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Kitchen with wood cabinets, granite counters and stainless microwave"
         },
         {
           "n": 14,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Walk-in closet with white shelving"
         },
         {
           "n": 16,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "View of neighbouring brick high-rises"
         }
       ]
     }

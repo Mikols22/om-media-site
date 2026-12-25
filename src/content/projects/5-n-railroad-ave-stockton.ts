@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "5-n-railroad-ave-stockton",
   title: "5 N. Railroad ave, Stockton",
   description:
-    "5 N. Railroad ave in Stockton — listing photography for Stefan Dahlmark, May 2023.",
+    "Real estate photography of 5 N. Railroad Ave, a home with a two-storey screened porch and wooded garden in Stockton, NJ, listed by Stefan Dahlmark and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stefan Dahlmark's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Stockton listing in May 2023.",
+    "The photos show a white home with stacked screened porches, an aerial view of its leafy setting, a living room with a red sofa, a white kitchen, warm wood floors and a screened porch overlooking the trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "5 N. Railroad ave, Stockton — photo 1"),
-    image("main", "02-photo-02.jpg", "5 N. Railroad ave, Stockton — photo 2"),
-    image("main", "03-photo-03.jpg", "5 N. Railroad ave, Stockton — photo 3"),
-    image("main", "04-photo-04.jpg", "5 N. Railroad ave, Stockton — photo 4"),
-    image("main", "05-photo-05.jpg", "5 N. Railroad ave, Stockton — photo 5"),
-    image("main", "06-photo-06.jpg", "5 N. Railroad ave, Stockton — photo 6"),
-    image("main", "07-photo-07.jpg", "5 N. Railroad ave, Stockton — photo 7"),
-    image("main", "08-photo-08.jpg", "5 N. Railroad ave, Stockton — photo 8"),
+    image("main", "01-photo-01.jpg", "White home with two-storey screened porch"),
+    image("main", "02-photo-02.jpg", "Aerial view of the home among trees"),
+    image("main", "03-photo-03.jpg", "Living room with red sofa and white walls"),
+    image("main", "04-photo-04.jpg", "Kitchen with white cabinets and island cart"),
+    image("main", "05-photo-05.jpg", "Kitchen with white cabinets and window"),
+    image("main", "06-photo-06.jpg", "Room with wood floor and window"),
+    image("main", "07-photo-07.jpg", "Screened porch with view to trees"),
+    image("main", "08-photo-08.jpg", "Garden path under trees beside the house"),
   ],
 };

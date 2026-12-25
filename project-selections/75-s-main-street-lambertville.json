@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "75 S. Main Street in Lambertville — listing photography for Stefan Dahlmark, June 2023.",
+  "description": "Real estate photography of 75 S. Main Street, a renovated historic townhouse with a chef's kitchen and open-tread staircase in Lambertville, NJ, listed by Stefan Dahlmark and photographed by OM Media.",
   "intro": [
-    "Photographed for Stefan Dahlmark's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Lambertville listing in June 2023.",
+    "The photos show a classic stucco façade on Main Street, a kitchen with a statement range hood, marble island and gold chandelier, light oak floors throughout, a brass bed under a sunny window and a detached garage."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "75 S. Main Street, Lambertville — photo 1"
+          "alt": "Historic townhouse façade on Main Street"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "75 S. Main Street, Lambertville — photo 2"
+          "alt": "Kitchen with statement range hood, island and chandelier"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "75 S. Main Street, Lambertville — photo 3"
+          "alt": "Kitchen island with brass faucet beside the staircase"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "75 S. Main Street, Lambertville — photo 4"
+          "alt": "Living room with fireplace and French doors"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "75 S. Main Street, Lambertville — photo 5"
+          "alt": "Bright room with light oak floors and doorways"
         },
         {
           "n": 24,
           "name": "photo-06",
-          "alt": "75 S. Main Street, Lambertville — photo 6"
+          "alt": "Bedroom with brass bed and window"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "75 S. Main Street, Lambertville — photo 7"
+          "alt": "Open-tread staircase from above"
         },
         {
           "n": 33,
           "name": "photo-08",
-          "alt": "75 S. Main Street, Lambertville — photo 8"
+          "alt": "Detached white garage with green door"
         }
       ]
     }

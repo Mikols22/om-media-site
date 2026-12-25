@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "10 Overlea Way in Erdenheim — listing photography for Team Whetzel, May 2023.",
+  "description": "Real estate photography of 10 Overlea Way, a townhome with a chef's kitchen, wine room and balcony in Erdenheim, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Erdenheim listing in May 2023.",
+    "The photos show stone-and-siding townhomes on a green lawn, a home office, a glass-front wine room, a white kitchen with a professional range, a bright bedroom, a custom closet and a balcony overlooking the trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "10 Overlea Way, Erdenheim — photo 1"
+          "alt": "Townhome row with stone accents and landscaping"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "10 Overlea Way, Erdenheim — photo 2"
+          "alt": "Home office with desk and built-ins"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "10 Overlea Way, Erdenheim — photo 3"
+          "alt": "Glass-front wine room"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "10 Overlea Way, Erdenheim — photo 4"
+          "alt": "White kitchen with professional range"
         },
         {
           "n": 22,
           "name": "photo-05",
-          "alt": "10 Overlea Way, Erdenheim — photo 5"
+          "alt": "Bedroom with iron bed and windows"
         },
         {
           "n": 27,
           "name": "photo-06",
-          "alt": "10 Overlea Way, Erdenheim — photo 6"
+          "alt": "Custom closet with white drawers and shelving"
         },
         {
           "n": 33,
           "name": "photo-07",
-          "alt": "10 Overlea Way, Erdenheim — photo 7"
+          "alt": "Balcony with railing overlooking trees"
         },
         {
           "n": 38,
           "name": "photo-08",
-          "alt": "10 Overlea Way, Erdenheim — photo 8"
+          "alt": "Townhomes on a green lawn"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2833 E Fox Chase Cir in Doylestown — listing photography for Laurie Dau, June 2023.",
+  "description": "Real estate photography of 2833 E Fox Chase Cir, a colonial with landscaped grounds, a white kitchen and a home gym in Doylestown, PA, listed by Laurie Dau and photographed by OM Media.",
   "intro": [
-    "Photographed for Laurie Dau's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Doylestown listing in June 2023.",
+    "The photos show a colonial framed by mature trees, a paver path through the side garden, an aerial view of the property, a white staircase with wainscoting, a granite kitchen, two vanity baths and a mirrored home gym."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2833 E Fox Chase Cir, Doylestown — photo 1"
+          "alt": "Colonial home on a green lawn among trees"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "2833 E Fox Chase Cir, Doylestown — photo 2"
+          "alt": "Paver path along the side garden"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "2833 E Fox Chase Cir, Doylestown — photo 3"
+          "alt": "Aerial view of the home and landscaping"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "2833 E Fox Chase Cir, Doylestown — photo 4"
+          "alt": "Foyer with white staircase and wainscoting"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "2833 E Fox Chase Cir, Doylestown — photo 5"
+          "alt": "Kitchen sink under window with granite counters"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "2833 E Fox Chase Cir, Doylestown — photo 6"
+          "alt": "Bathroom with double vanity and soaking tub"
         },
         {
           "n": 50,
           "name": "photo-07",
-          "alt": "2833 E Fox Chase Cir, Doylestown — photo 7"
+          "alt": "Bathroom with dark vanity and glass shower"
         },
         {
           "n": 58,
           "name": "photo-08",
-          "alt": "2833 E Fox Chase Cir, Doylestown — photo 8"
+          "alt": "Home gym with wood floor and mirrors"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "209 Allem Ln in Perkasie — listing photography for Clinton Polchan, July 2023.",
+  "description": "Real estate photography of 209 Allem Ln, a condo with a balcony overlooking a green lawn in Perkasie, PA, listed by Clinton Polchan and photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Perkasie listing in July 2023.",
+    "The photos show the gabled building and landscaped entry, a wood-cabinet kitchen, a living room with knotty-pine accent wall and a covered balcony looking out over open lawn."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "209 Allem Ln, Perkasie — photo 1"
+          "alt": "Gabled building entrance with landscaped shrubs"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "209 Allem Ln, Perkasie — photo 2"
+          "alt": "Mint-green stairway and landing"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "209 Allem Ln, Perkasie — photo 3"
+          "alt": "Kitchen with wood cabinets and pass-through to living area"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "209 Allem Ln, Perkasie — photo 4"
+          "alt": "Living room with knotty-pine accent wall and ceiling fan"
         },
         {
           "n": 9,
           "name": "photo-05",
-          "alt": "209 Allem Ln, Perkasie — photo 5"
+          "alt": "Bathroom vanity with decorative tile border"
         },
         {
           "n": 11,
           "name": "photo-06",
-          "alt": "209 Allem Ln, Perkasie — photo 6"
+          "alt": "Laundry area with washer and dryer"
         },
         {
           "n": 13,
           "name": "photo-07",
-          "alt": "209 Allem Ln, Perkasie — photo 7"
+          "alt": "Covered balcony overlooking a green lawn and trees"
         },
         {
           "n": 15,
           "name": "photo-08",
-          "alt": "209 Allem Ln, Perkasie — photo 8"
+          "alt": "Two-storey condo building on a wide lawn"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "19-king-ave-marlton",
   title: "19 King Ave, Marlton",
   description:
-    "19 King Ave in Marlton — listing photography for Juliana Martell, May 2023.",
+    "Real estate photography of 19 King Ave, a ranch home with a sunroom, patio and detached garage in Marlton, NJ, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Marlton listing in May 2023.",
+    "The photos show a ranch on a green lawn, a cosy living room, an open kitchen, a sunroom dining area wrapped in windows, a home office and a backyard patio by the garage.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "19 King Ave, Marlton — photo 1"),
-    image("main", "02-photo-02.jpg", "19 King Ave, Marlton — photo 2"),
-    image("main", "03-photo-03.jpg", "19 King Ave, Marlton — photo 3"),
-    image("main", "04-photo-04.jpg", "19 King Ave, Marlton — photo 4"),
-    image("main", "05-photo-05.jpg", "19 King Ave, Marlton — photo 5"),
-    image("main", "06-photo-06.jpg", "19 King Ave, Marlton — photo 6"),
-    image("main", "07-photo-07.jpg", "19 King Ave, Marlton — photo 7"),
-    image("main", "08-photo-08.jpg", "19 King Ave, Marlton — photo 8"),
+    image("main", "01-photo-01.jpg", "Ranch home with front lawn and shrubs"),
+    image("main", "02-photo-02.jpg", "Living room with sofas and ceiling fan"),
+    image("main", "03-photo-03.jpg", "Kitchen with island and white cabinets"),
+    image("main", "04-photo-04.jpg", "Sunroom dining area with wood table and windows"),
+    image("main", "05-photo-05.jpg", "Bathroom with red accent wall"),
+    image("main", "06-photo-06.jpg", "Home office with desk and window"),
+    image("main", "07-photo-07.jpg", "Backyard patio with detached garage"),
+    image("main", "08-photo-08.jpg", "Sunroom dining table and windows"),
   ],
 };

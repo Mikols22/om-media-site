@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "139 Pelham Rd in Philadelphia — listing photography for Team Whetzel, May 2023.",
+  "description": "Real estate photography of 139 Pelham Rd, a stone Victorian with an arched French door, a clawfoot tub and landscaped grounds in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Philadelphia listing in May 2023.",
+    "The photos show a stately home on a wide lawn, a paver courtyard with planters, a living room with an arched black-framed door, a fireside sitting room, a kitchen with teal stools and a freestanding tub under a lavender wall."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "139 Pelham Rd, Philadelphia — photo 1"
+          "alt": "Stately home on a broad green lawn"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "139 Pelham Rd, Philadelphia — photo 2"
+          "alt": "Stone home with paver courtyard and planters"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "139 Pelham Rd, Philadelphia — photo 3"
+          "alt": "Driveway courtyard lined with planters"
         },
         {
           "n": 26,
           "name": "photo-04",
-          "alt": "139 Pelham Rd, Philadelphia — photo 4"
+          "alt": "Living room with arched black-framed glass door"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "139 Pelham Rd, Philadelphia — photo 5"
+          "alt": "Sitting room with fireplace and bar"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "139 Pelham Rd, Philadelphia — photo 6"
+          "alt": "Kitchen with white cabinets and teal stools"
         },
         {
           "n": 51,
           "name": "photo-07",
-          "alt": "139 Pelham Rd, Philadelphia — photo 7"
+          "alt": "Bathroom with freestanding tub and lavender wall"
         },
         {
           "n": 59,
           "name": "photo-08",
-          "alt": "139 Pelham Rd, Philadelphia — photo 8"
+          "alt": "Lower level laundry and storage"
         }
       ]
     }

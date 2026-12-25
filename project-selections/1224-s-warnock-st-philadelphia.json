@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1224 S Warnock St in Philadelphia — listing photography for JoEllen Musselman, June 2023.",
+  "description": "Real estate photography of 1224 S Warnock St, a brick rowhome with a white kitchen, beamed bedroom and rear patio in Philadelphia, PA, listed by JoEllen Musselman and photographed by OM Media.",
   "intro": [
-    "Photographed for JoEllen Musselman's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Philadelphia listing in June 2023.",
+    "The photos show a red-brick front with a window box, an open living room with hardwood floors, a white kitchen with a blue door, a subway-tile bath, a bedroom with exposed beams and a private patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1224 S Warnock St, Philadelphia — photo 1"
+          "alt": "Brick rowhomes on a quiet street"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "1224 S Warnock St, Philadelphia — photo 2"
+          "alt": "Front door with window box flowers"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "1224 S Warnock St, Philadelphia — photo 3"
+          "alt": "Living room with hardwood floors and staircase"
         },
         {
           "n": 8,
           "name": "photo-04",
-          "alt": "1224 S Warnock St, Philadelphia — photo 4"
+          "alt": "White kitchen with dark counters and blue back door"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "1224 S Warnock St, Philadelphia — photo 5"
+          "alt": "Bathroom with subway tile and white vanity"
         },
         {
           "n": 13,
           "name": "photo-06",
-          "alt": "1224 S Warnock St, Philadelphia — photo 6"
+          "alt": "Bedroom with exposed beams and mural wall"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "1224 S Warnock St, Philadelphia — photo 7"
+          "alt": "Basement with storage shelves and laundry"
         },
         {
           "n": 18,
           "name": "photo-08",
-          "alt": "1224 S Warnock St, Philadelphia — photo 8"
+          "alt": "Rear patio with grill"
         }
       ]
     }

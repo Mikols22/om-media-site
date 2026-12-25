@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "720-s-2nd-st-g-philadelphia",
   title: "720 S 2nd St #G, Philadelphia",
   description:
-    "720 S 2nd St #G in Philadelphia — listing photography for Melanie Stecura, July 2023.",
+    "Real estate photography of 720 S 2nd St #G, a new-construction Philadelphia home with a grey and marble kitchen, black pendant lights and modern finishes, listed by Melanie Stecura and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Melanie Stecura's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Philadelphia listing in July 2023.",
+    "Highlights include a sleek grey kitchen with marble waterfall island and black pendants, a white range set against a marble backsplash and bright, minimalist bedrooms and baths.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "720 S 2nd St #G, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "720 S 2nd St #G, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "720 S 2nd St #G, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "720 S 2nd St #G, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "720 S 2nd St #G, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "720 S 2nd St #G, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "720 S 2nd St #G, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "720 S 2nd St #G, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Living area with black-framed windows opening to the kitchen"),
+    image("main", "02-photo-02.jpg", "Grey kitchen with marble island and black pendant lights"),
+    image("main", "03-photo-03.jpg", "Range hood and pendant over the marble counters"),
+    image("main", "04-photo-04.jpg", "White range against a marble-look backsplash"),
+    image("main", "05-photo-05.jpg", "Kitchen island with pendants and grey cabinetry"),
+    image("main", "06-photo-06.jpg", "Bathroom vanity with backlit mirror"),
+    image("main", "07-photo-07.jpg", "Hallway with black stair railing and bathroom beyond"),
+    image("main", "08-photo-08.jpg", "Bright empty bedroom with black-framed windows"),
   ],
 };

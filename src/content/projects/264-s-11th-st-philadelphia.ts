@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "264-s-11th-st-philadelphia",
   title: "264 S 11th St, Philadelphia",
   description:
-    "264 S 11th St in Philadelphia — listing photography for Franz Rabauer, July 2023.",
+    "Real estate photography of 264 S 11th St, a contemporary townhome with glass-block windows, an open kitchen and a roof deck with skyline views in Philadelphia, PA, listed by Franz Rabauer and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Franz Rabauer's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Philadelphia listing in July 2023.",
+    "The photos show a modern façade with garage, a sunlit office, an open dining area beside the stairs, a kitchen with lit glass cabinets and a rooftop with views of Center City towers.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "264 S 11th St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "264 S 11th St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "264 S 11th St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "264 S 11th St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "264 S 11th St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "264 S 11th St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "264 S 11th St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "264 S 11th St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Modern townhome façade with garage door"),
+    image("main", "02-photo-02.jpg", "Home office with a photo wall and large windows"),
+    image("main", "03-photo-03.jpg", "Open staircase beside a long dining table"),
+    image("main", "04-photo-04.jpg", "Kitchen with lit glass-front cabinets and dark counters"),
+    image("main", "05-photo-05.jpg", "Living room with glass-block window wall"),
+    image("main", "06-photo-06.jpg", "Bathroom with glass shower and wood vanity"),
+    image("main", "07-photo-07.jpg", "Bathroom vanity with tall mirror"),
+    image("main", "08-photo-08.jpg", "Roof deck view across rooftops to city towers"),
   ],
 };

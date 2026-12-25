@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "porch-addition-lansdale-gemmi",
-  title: "A Porch and Addition — Lansdale",
+  title: "A Fireside Screened Porch and Addition — Lansdale",
   description:
-    "A new screened porch and addition on a Lansdale house by Gemmi Construction.",
+    "Construction photography of a new screened porch with stone fireplace and a home addition with a grey-and-white kitchen in Lansdale, PA, built by Gemmi Construction and photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "The new porch blends with the original house: a gabled screened room, a kitchen opened up behind, and a new chimney.",
+    "OM Media photographed this Lansdale project for Gemmi Construction in May 2023.",
+    "The photos show a screened porch with a stone fireplace and wicker seating, a kitchen with grey cabinetry and a dark island, tidy mudroom details and drone views of the new roofline and chimney.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Porch and Addition — Lansdale — photo 1"),
-    image("main", "02-photo-02.jpg", "A Porch and Addition — Lansdale — photo 2"),
-    image("main", "03-photo-03.jpg", "A Porch and Addition — Lansdale — photo 3"),
-    image("main", "04-photo-04.jpg", "A Porch and Addition — Lansdale — photo 4"),
-    image("main", "05-photo-05.jpg", "A Porch and Addition — Lansdale — photo 5"),
-    image("main", "06-photo-06.jpg", "A Porch and Addition — Lansdale — photo 6"),
-    image("main", "07-photo-07.jpg", "A Porch and Addition — Lansdale — photo 7"),
-    image("main", "08-photo-08.jpg", "A Porch and Addition — Lansdale — photo 8"),
+    image("main", "01-photo-01.jpg", "Rear of the house with new screened porch among trees"),
+    image("main", "02-photo-02.jpg", "Kitchen with grey cabinets, dark island and stainless fridge"),
+    image("main", "03-photo-03.jpg", "Doorway with white trim and tiled floor"),
+    image("main", "04-photo-04.jpg", "Grey cabinetry with built-in microwave"),
+    image("main", "05-photo-05.jpg", "Laundry nook with stone-look tile"),
+    image("main", "06-photo-06.jpg", "Screened porch with stone fireplace and wicker seating"),
+    image("main", "07-photo-07.jpg", "Aerial view of the new roof over the addition"),
+    image("main", "08-photo-08.jpg", "Aerial view of the chimney cap and roof"),
   ],
 };

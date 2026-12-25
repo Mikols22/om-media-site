@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "408 Henley Ct in Doylestown — listing photography for Jeff Lavine, June 2023.",
+  "description": "Real estate photography of 408 Henley Ct, a townhome with a fireplace, open dining area and private fenced patio in Doylestown, PA, listed by Jeff Lavine and photographed by OM Media.",
   "intro": [
-    "Photographed for Jeff Lavine's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Doylestown listing in June 2023.",
+    "The photos show a two-car garage beneath shade trees, a wood-mantel fireplace, a kitchen with stainless appliances, a bright dining area and a home office."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "408 Henley Ct, Doylestown — photo 1"
+          "alt": "Townhome with two-car garage and shade tree"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "408 Henley Ct, Doylestown — photo 2"
+          "alt": "Rear of the townhome with fenced yard"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "408 Henley Ct, Doylestown — photo 3"
+          "alt": "Living room with wood-mantel fireplace"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "408 Henley Ct, Doylestown — photo 4"
+          "alt": "Kitchen with wood cabinets and stainless appliances"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "408 Henley Ct, Doylestown — photo 5"
+          "alt": "Open dining and living area with chandelier"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "408 Henley Ct, Doylestown — photo 6"
+          "alt": "Dining room with china cabinet and table"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "408 Henley Ct, Doylestown — photo 7"
+          "alt": "Home office with desk and ceiling fan"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "408 Henley Ct, Doylestown — photo 8"
+          "alt": "Bathroom with glass shower and vanity"
         }
       ]
     }

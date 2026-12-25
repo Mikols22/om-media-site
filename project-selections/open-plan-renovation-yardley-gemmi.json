@@ -1,6 +1,6 @@
 {
   "slug": "open-plan-renovation-yardley-gemmi",
-  "title": "An Open-Plan Renovation — Yardley",
+  "title": "A Light-Filled Open-Plan Renovation — Yardley",
   "type": "Commercial",
   "locality": "Yardley, PA",
   "client": [
@@ -23,9 +23,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "An open-plan renovation in Yardley by Gemmi Construction, styled by Be Susan Design — steel-framed glass, a long dining table and a white kitchen.",
+  "description": "Interior photography of an open-plan home renovation in Yardley, PA, by Gemmi Construction and styled by Be Susan Design, with steel-framed glass, a long dining table and a white kitchen, photographed by OM Media.",
   "intro": [
-    "Walls came down and steel-framed glass went in, joining kitchen, dining and living into one bright run."
+    "OM Media photographed this Yardley renovation in May 2023.",
+    "The photos show a dining room framed by black steel-and-glass partitions, a crisp white kitchen with pendant lights, a dark wood sideboard, and a serene primary bedroom under a vaulted ceiling."
   ],
   "shoots": [
     {
@@ -40,42 +41,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "An Open-Plan Renovation — Yardley — photo 1"
+          "alt": "Dining room with long table and black steel-framed glass wall"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "An Open-Plan Renovation — Yardley — photo 2"
+          "alt": "Dining table with white chairs and pendant light"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "An Open-Plan Renovation — Yardley — photo 3"
+          "alt": "Dark sideboard with framed botanical art"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "An Open-Plan Renovation — Yardley — photo 4"
+          "alt": "White kitchen with open shelving"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "An Open-Plan Renovation — Yardley — photo 5"
+          "alt": "White kitchen island with pendant lights and vases"
         },
         {
           "n": 14,
           "name": "photo-06",
-          "alt": "An Open-Plan Renovation — Yardley — photo 6"
+          "alt": "Doorway view into the dining area"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "An Open-Plan Renovation — Yardley — photo 7"
+          "alt": "Vaulted primary bedroom with four-poster bed"
         },
         {
           "n": 19,
           "name": "photo-08",
-          "alt": "An Open-Plan Renovation — Yardley — photo 8"
+          "alt": "White kitchen counter beneath windows"
         }
       ]
     }

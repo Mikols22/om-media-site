@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-sellersville-june-2023",
-  "title": "A Home in Sellersville — June 2023",
+  "title": "A Charming Ranch with a Backyard Tiki Bar — Sellersville",
   "type": "Commercial",
   "locality": "Sellersville, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Sellersville, photographed in June 2023.",
+  "description": "Photography of a charming ranch home with a covered porch, backyard tiki bar and fenced patio lounge in Sellersville, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Sellersville: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Sellersville home in June 2023.",
+    "The photos show a neat ranch on a wooded lot, a covered porch, and a backyard made for entertaining with a wooden tiki bar, umbrella-shaded deck and a fire-pit seating circle inside a white privacy fence."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Sellersville — photo 1"
+          "alt": "Ranch home on a wooded lot with driveway"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A home in Sellersville — photo 2"
+          "alt": "Covered front porch with rockers and lighthouse decor"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "A home in Sellersville — photo 3"
+          "alt": "Backyard deck with umbrella and wooden tiki bar"
         },
         {
           "n": 5,
           "name": "photo-04",
-          "alt": "A home in Sellersville — photo 4"
+          "alt": "Fire-pit seating circle on the lawn"
         },
         {
           "n": 6,
           "name": "photo-05",
-          "alt": "A home in Sellersville — photo 5"
+          "alt": "Fenced backyard with tiki bar and chairs"
         },
         {
           "n": 7,
           "name": "photo-06",
-          "alt": "A home in Sellersville — photo 6"
+          "alt": "Rear of the ranch home and backyard"
         },
         {
           "n": 9,
           "name": "photo-07",
-          "alt": "A home in Sellersville — photo 7"
+          "alt": "Tiki bar and patio lounge"
         },
         {
           "n": 10,
           "name": "photo-08",
-          "alt": "A home in Sellersville — photo 8"
+          "alt": "Deck lounge with sofas and bar"
         }
       ]
     }

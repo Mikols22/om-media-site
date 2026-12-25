@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-doylestown-may-2023-2",
-  "title": "A Home in Doylestown — May 2023 (2)",
+  "title": "A Victorian Home with Garden Terraces — Doylestown",
   "type": "Commercial",
   "locality": "Doylestown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Doylestown, photographed in May 2023.",
+  "description": "Photography of a green Victorian home with a wraparound porch, light-filled kitchen and garden terrace dining in Doylestown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Doylestown home in May 2023.",
+    "The photos show a sage-green Victorian with a brick front walk, a bright kitchen with blue counter stools, a white bath with soft green walls, a garden terrace shaded by pink umbrellas and a sunny turret room."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Doylestown — photo 1"
+          "alt": "Sage-green Victorian with wraparound porch and brick walk"
         },
         {
           "n": 15,
           "name": "photo-02",
-          "alt": "A home in Doylestown — photo 2"
+          "alt": "Narrow hallway with wood floor"
         },
         {
           "n": 28,
           "name": "photo-03",
-          "alt": "A home in Doylestown — photo 3"
+          "alt": "Kitchen with island, blue stools and staircase"
         },
         {
           "n": 42,
           "name": "photo-04",
-          "alt": "A home in Doylestown — photo 4"
+          "alt": "Sitting room with window seat and shutters"
         },
         {
           "n": 55,
           "name": "photo-05",
-          "alt": "A home in Doylestown — photo 5"
+          "alt": "Bathroom with white vanity and soft green walls"
         },
         {
           "n": 69,
           "name": "photo-06",
-          "alt": "A home in Doylestown — photo 6"
+          "alt": "Lower level with exposed stone and mechanicals"
         },
         {
           "n": 82,
           "name": "photo-07",
-          "alt": "A home in Doylestown — photo 7"
+          "alt": "Garden terrace with pink umbrellas and seating"
         },
         {
           "n": 96,
           "name": "photo-08",
-          "alt": "A home in Doylestown — photo 8"
+          "alt": "Round turret room with windows on all sides"
         }
       ]
     }

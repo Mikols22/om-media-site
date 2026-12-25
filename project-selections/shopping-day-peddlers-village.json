@@ -15,9 +15,10 @@
     "Lifestyle photography",
     "Portrait photography"
   ],
-  "description": "Lifestyle pictures at Peddler's Village — friends shopping, lunch on the terrace and the shops in summer.",
+  "description": "Lifestyle photography at Peddler's Village in New Hope, PA, showing friends shopping, sharing lunch on a garden terrace and riding the carousel in summer, photographed by OM Media.",
   "intro": [
-    "Made for the village's marketing: models moving through the shops and gardens, a lunch on the patio and the small details that make a day out."
+    "OM Media photographed this summer lifestyle shoot at Peddler's Village in July 2023.",
+    "The set follows a day out through boutique shops, brick garden paths, a lively terrace lunch, the village green and the carousel."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Day at Peddler's Village — photo 1"
+          "alt": "Friends browsing a bright boutique interior"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "A Day at Peddler's Village — photo 2"
+          "alt": "Two women looking at clothing in a shop"
         },
         {
           "n": 23,
           "name": "photo-03",
-          "alt": "A Day at Peddler's Village — photo 3"
+          "alt": "Shoppers resting on a bench outside a shop with bags"
         },
         {
           "n": 34,
           "name": "photo-04",
-          "alt": "A Day at Peddler's Village — photo 4"
+          "alt": "Friends walking a brick garden path under an American flag"
         },
         {
           "n": 44,
           "name": "photo-05",
-          "alt": "A Day at Peddler's Village — photo 5"
+          "alt": "Group laughing over lunch on a stone terrace"
         },
         {
           "n": 55,
           "name": "photo-06",
-          "alt": "A Day at Peddler's Village — photo 6"
+          "alt": "Friends strolling past colourful shopfronts with bags"
         },
         {
           "n": 66,
           "name": "photo-07",
-          "alt": "A Day at Peddler's Village — photo 7"
+          "alt": "Child running across the green village lawn by a gazebo"
         },
         {
           "n": 77,
           "name": "photo-08",
-          "alt": "A Day at Peddler's Village — photo 8"
+          "alt": "Riders on the carousel's painted horses"
         }
       ]
     }

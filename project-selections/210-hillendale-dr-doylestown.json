@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "210 Hillendale Dr in Doylestown — listing photography for Lisa Povlow, May 2023.",
+  "description": "Real estate photography of 210 Hillendale Dr, a white colonial with a sunlit family room and in-ground pool beside a golf course in Doylestown, PA, listed by Lisa Povlow and photographed by OM Media.",
   "intro": [
-    "Photographed for Lisa Povlow's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Doylestown listing in May 2023.",
+    "The photos show a white colonial among mature trees, a bright foyer, a family room with French doors, a bedroom with a reading nook, a pool in the backyard and an aerial view of a nearby green."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "210 Hillendale Dr, Doylestown — photo 1"
+          "alt": "White colonial among mature trees"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "210 Hillendale Dr, Doylestown — photo 2"
+          "alt": "Foyer with staircase and wood floors"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "210 Hillendale Dr, Doylestown — photo 3"
+          "alt": "Hallway with mirror and doorway"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "210 Hillendale Dr, Doylestown — photo 4"
+          "alt": "Family room with French doors and leather armchairs"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "210 Hillendale Dr, Doylestown — photo 5"
+          "alt": "Bedroom with window seat and white furniture"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "210 Hillendale Dr, Doylestown — photo 6"
+          "alt": "Bathroom with window and vanity"
         },
         {
           "n": 60,
           "name": "photo-07",
-          "alt": "210 Hillendale Dr, Doylestown — photo 7"
+          "alt": "Backyard pool beside the house"
         },
         {
           "n": 70,
           "name": "photo-08",
-          "alt": "210 Hillendale Dr, Doylestown — photo 8"
+          "alt": "Aerial view of a golf green and bunkers"
         }
       ]
     }

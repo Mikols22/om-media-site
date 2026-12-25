@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "house-and-pool-ottsville-gemmi",
-  title: "A House and Pool — Ottsville",
+  title: "A Pool Terrace and Garden Retreat — Ottsville",
   description:
-    "A house in Ottsville by Gemmi Construction — the pool terrace, the gardens and a covered breezeway, photographed from the air.",
+    "Construction photography of a house in Ottsville, PA, by Gemmi Construction, showing the pool terrace, landscaped gardens and a covered breezeway, with drone views by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -43,15 +43,16 @@ export const project: Project = {
   ],
 
   intro: [
-    "A summer shoot of the outdoor work: a long pool, stone terraces and a covered walk between the house and garage.",
+    "OM Media photographed this Ottsville project for Gemmi Construction in May 2023.",
+    "The photos show a white home with a slate-grey roof, a rectangular pool with lounge chairs, flowering garden beds beside a pond and a columned breezeway linking the house and garage.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A House and Pool — Ottsville — photo 1"),
-    image("main", "02-photo-02.jpg", "A House and Pool — Ottsville — photo 2"),
-    image("main", "03-photo-03.jpg", "A House and Pool — Ottsville — photo 3"),
-    image("main", "04-photo-04.jpg", "A House and Pool — Ottsville — photo 4"),
-    image("main", "05-photo-05.jpg", "A House and Pool — Ottsville — photo 5"),
-    image("main", "06-photo-06.jpg", "A House and Pool — Ottsville — photo 6"),
+    image("main", "01-photo-01.jpg", "White home with pool terrace and lawn"),
+    image("main", "02-photo-02.jpg", "Home and landscaped grounds from a distance"),
+    image("main", "03-photo-03.jpg", "Rectangular pool with black lounge chairs"),
+    image("main", "04-photo-04.jpg", "Aerial view of gardens beside a pond"),
+    image("main", "05-photo-05.jpg", "Aerial view of pool, terrace and gardens"),
+    image("main", "06-photo-06.jpg", "Covered breezeway with columns beside the garage"),
   ],
 };

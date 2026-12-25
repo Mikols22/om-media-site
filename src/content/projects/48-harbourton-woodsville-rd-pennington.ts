@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "48-harbourton-woodsville-rd-pennington",
   title: "48 Harbourton Woodsville Rd, Pennington",
   description:
-    "48 Harbourton Woodsville Rd in Pennington — listing photography for Dave Marcolla, May 2023.",
+    "Real estate photography of 48 Harbourton Woodsville Rd, a stone farmhouse with an equestrian barn and riding arena on open farmland in Pennington, NJ, listed by Dave Marcolla and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dave Marcolla's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Pennington listing in May 2023.",
+    "The photos show open fields, an aerial view of the barn and riding ring, a stone farmhouse with a garden patio and wide lawns shaded by mature trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "48 Harbourton Woodsville Rd, Pennington — photo 1"),
-    image("main", "02-photo-02.jpg", "48 Harbourton Woodsville Rd, Pennington — photo 2"),
-    image("main", "03-photo-03.jpg", "48 Harbourton Woodsville Rd, Pennington — photo 3"),
-    image("main", "04-photo-04.jpg", "48 Harbourton Woodsville Rd, Pennington — photo 4"),
-    image("main", "05-photo-05.jpg", "48 Harbourton Woodsville Rd, Pennington — photo 5"),
-    image("main", "06-photo-06.jpg", "48 Harbourton Woodsville Rd, Pennington — photo 6"),
-    image("main", "07-photo-07.jpg", "48 Harbourton Woodsville Rd, Pennington — photo 7"),
-    image("main", "08-photo-08.jpg", "48 Harbourton Woodsville Rd, Pennington — photo 8"),
+    image("main", "01-photo-01.jpg", "Open farmland under blue sky"),
+    image("main", "02-photo-02.jpg", "Garden patio with red umbrella"),
+    image("main", "03-photo-03.jpg", "Aerial view of the farm, barn and arena"),
+    image("main", "04-photo-04.jpg", "Long white barn beside a riding arena"),
+    image("main", "05-photo-05.jpg", "Lawn with Adirondack chairs and gazebo"),
+    image("main", "06-photo-06.jpg", "Stone farmhouse with garden plantings"),
+    image("main", "07-photo-07.jpg", "Home among tall shade trees"),
+    image("main", "08-photo-08.jpg", "Open lawn and trees on the property"),
   ],
 };

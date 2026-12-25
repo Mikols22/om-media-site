@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "white-walnut-kitchen-perkasie-gemmi",
-  title: "A White-and-Walnut Kitchen — Perkasie",
+  title: "A White-and-Walnut Kitchen with Garden Views — Perkasie",
   description:
-    "A white kitchen with a walnut island in Perkasie by Gemmi Construction.",
+    "Interior photography of a white kitchen with a walnut island, quartz counters and a farmhouse sink in Perkasie, PA, by Gemmi Construction, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Bright white cabinets, a dark-stained island and a glass-front hutch, photographed in morning light.",
+    "OM Media photographed this Perkasie kitchen for Gemmi Construction in May 2023.",
+    "The photos show white cabinetry wrapped around a dark walnut island, a sink beneath wide windows, crisp counter edge details and the family dogs settling in.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A White-and-Walnut Kitchen — Perkasie — photo 1"),
-    image("main", "02-photo-02.jpg", "A White-and-Walnut Kitchen — Perkasie — photo 2"),
-    image("main", "03-photo-03.jpg", "A White-and-Walnut Kitchen — Perkasie — photo 3"),
-    image("main", "04-photo-04.jpg", "A White-and-Walnut Kitchen — Perkasie — photo 4"),
-    image("main", "05-photo-05.jpg", "A White-and-Walnut Kitchen — Perkasie — photo 5"),
-    image("main", "06-photo-06.jpg", "A White-and-Walnut Kitchen — Perkasie — photo 6"),
-    image("main", "07-photo-07.jpg", "A White-and-Walnut Kitchen — Perkasie — photo 7"),
-    image("main", "08-photo-08.jpg", "A White-and-Walnut Kitchen — Perkasie — photo 8"),
+    image("main", "01-photo-01.jpg", "White kitchen with walnut island and bar stools"),
+    image("main", "02-photo-02.jpg", "Close-up of quartz counter edge on walnut"),
+    image("main", "03-photo-03.jpg", "Sink with black faucet under a wide window"),
+    image("main", "04-photo-04.jpg", "Doorway with white trim and glass-pane door"),
+    image("main", "05-photo-05.jpg", "Close-up of cabinet and counter detail"),
+    image("main", "06-photo-06.jpg", "Dog sitting by white kitchen cabinets"),
+    image("main", "07-photo-07.jpg", "Dog sitting by the back door"),
+    image("main", "08-photo-08.jpg", "Kitchen with walnut island and wall ovens"),
   ],
 };

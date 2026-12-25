@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "7290 Mill Spring Dr in Ambler — listing photography for Wendie Steffens, May 2023.",
+  "description": "Real estate photography of 7290 Mill Spring Dr, a home with a pool, landscaped gardens and fireside rooms on a wooded lot in Ambler, PA, listed by Wendie Steffens and photographed by OM Media.",
   "intro": [
-    "Photographed for Wendie Steffens's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Ambler listing in May 2023.",
+    "The photos show the home tucked among mature trees, a garden bench under shade, a beamed living room with fireplace, a yellow dining room with a grand piano, a mint-green butler's pantry and a pool lined with lounge chairs."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "7290 Mill Spring Dr, Ambler — photo 1"
+          "alt": "Aerial view of the home among mature trees"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "7290 Mill Spring Dr, Ambler — photo 2"
+          "alt": "Garden bench in a shaded yard"
         },
         {
           "n": 22,
           "name": "photo-03",
-          "alt": "7290 Mill Spring Dr, Ambler — photo 3"
+          "alt": "Living room with beamed ceiling and fireplace"
         },
         {
           "n": 32,
           "name": "photo-04",
-          "alt": "7290 Mill Spring Dr, Ambler — photo 4"
+          "alt": "Dining room with yellow walls, fireplace and piano"
         },
         {
           "n": 43,
           "name": "photo-05",
-          "alt": "7290 Mill Spring Dr, Ambler — photo 5"
+          "alt": "Butler's pantry with glass-front cabinets and mint walls"
         },
         {
           "n": 53,
           "name": "photo-06",
-          "alt": "7290 Mill Spring Dr, Ambler — photo 6"
+          "alt": "Bedroom with twin beds and floral curtains"
         },
         {
           "n": 64,
           "name": "photo-07",
-          "alt": "7290 Mill Spring Dr, Ambler — photo 7"
+          "alt": "Pool with yellow lounge chairs and gardens"
         },
         {
           "n": 74,
           "name": "photo-08",
-          "alt": "7290 Mill Spring Dr, Ambler — photo 8"
+          "alt": "Aerial view of surrounding green fairways and woods"
         }
       ]
     }

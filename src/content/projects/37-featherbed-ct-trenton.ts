@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "37-featherbed-ct-trenton",
   title: "37 Featherbed Ct, Trenton",
   description:
-    "37 Featherbed Ct in Trenton — listing photography for Amanda Botwood, June 2023.",
+    "Real estate photography of 37 Featherbed Ct, a brick townhome with bright rooms and a private patio in Trenton, NJ, listed by Amanda Botwood and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Amanda Botwood's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Trenton listing in June 2023.",
+    "The photos show a brick townhome row, a crisp staircase, a dining area with bookshelves, a renovated bath and a covered patio and deck backing onto trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "37 Featherbed Ct, Trenton — photo 1"),
-    image("main", "02-photo-02.jpg", "37 Featherbed Ct, Trenton — photo 2"),
-    image("main", "03-photo-03.jpg", "37 Featherbed Ct, Trenton — photo 3"),
-    image("main", "04-photo-04.jpg", "37 Featherbed Ct, Trenton — photo 4"),
-    image("main", "05-photo-05.jpg", "37 Featherbed Ct, Trenton — photo 5"),
-    image("main", "06-photo-06.jpg", "37 Featherbed Ct, Trenton — photo 6"),
-    image("main", "07-photo-07.jpg", "37 Featherbed Ct, Trenton — photo 7"),
-    image("main", "08-photo-08.jpg", "37 Featherbed Ct, Trenton — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick townhomes with landscaped front"),
+    image("main", "02-photo-02.jpg", "Staircase with white walls"),
+    image("main", "03-photo-03.jpg", "Dining area with bookshelves and pendant light"),
+    image("main", "04-photo-04.jpg", "Bathroom with white vanity and mirror"),
+    image("main", "05-photo-05.jpg", "Hallway with plant and doorways"),
+    image("main", "06-photo-06.jpg", "Room with desk and dark cabinet"),
+    image("main", "07-photo-07.jpg", "Covered patio with stone floor and fence"),
+    image("main", "08-photo-08.jpg", "Deck with white railing overlooking trees"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1345-clearview-dr-jamison",
   title: "1345 Clearview Dr, Jamison",
   description:
-    "1345 Clearview Dr in Jamison — listing photography for Laurie Dau, June 2023.",
+    "Real estate photography of 1345 Clearview Dr, a white colonial with landscaped gardens and a sweeping lawn in Jamison, PA, listed by Laurie Dau and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Laurie Dau's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Jamison listing in June 2023.",
+    "Highlights include a white colonial on a manicured lawn, aerial views of rolling green grounds, a pale-blue dining room, a beamed family room and a long double vanity.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1345 Clearview Dr, Jamison — photo 1"),
-    image("main", "02-photo-02.jpg", "1345 Clearview Dr, Jamison — photo 2"),
-    image("main", "03-photo-03.jpg", "1345 Clearview Dr, Jamison — photo 3"),
-    image("main", "04-photo-04.jpg", "1345 Clearview Dr, Jamison — photo 4"),
-    image("main", "05-photo-05.jpg", "1345 Clearview Dr, Jamison — photo 5"),
-    image("main", "06-photo-06.jpg", "1345 Clearview Dr, Jamison — photo 6"),
-    image("main", "07-photo-07.jpg", "1345 Clearview Dr, Jamison — photo 7"),
-    image("main", "08-photo-08.jpg", "1345 Clearview Dr, Jamison — photo 8"),
+    image("main", "01-photo-01.jpg", "White colonial with a broad front lawn"),
+    image("main", "02-photo-02.jpg", "Aerial view of the rolling green property"),
+    image("main", "03-photo-03.jpg", "Landscaped garden with rounded shrubs"),
+    image("main", "04-photo-04.jpg", "Dining room with pale-blue walls and fireplace"),
+    image("main", "05-photo-05.jpg", "Family room with patterned rug and TV"),
+    image("main", "06-photo-06.jpg", "Beamed room with windows and desk"),
+    image("main", "07-photo-07.jpg", "Bathroom with long double vanity"),
+    image("main", "08-photo-08.jpg", "Open lawn bordered by trees"),
   ],
 };

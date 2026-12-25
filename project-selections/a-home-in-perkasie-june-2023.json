@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-perkasie-june-2023",
-  "title": "A Home in Perkasie — June 2023",
+  "title": "A Classic Colonial on a Leafy Lot — Perkasie",
   "type": "Commercial",
   "locality": "Perkasie, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Perkasie, photographed in June 2023.",
+  "description": "Photography of a classic colonial home with a brick fireplace, sky-blue bedrooms and a large green yard in Perkasie, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Perkasie: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Perkasie home in June 2023.",
+    "The photos show a white colonial framed by mature trees, a family room with a full brick fireplace, a wood-panelled den, soft blue bedrooms and a spacious lower level with plenty of room to grow."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Perkasie — photo 1"
+          "alt": "Front of the home with brick and white siding among trees"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Perkasie — photo 2"
+          "alt": "White colonial on a wide green lawn"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "A home in Perkasie — photo 3"
+          "alt": "Family room with full-wall brick fireplace"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "A home in Perkasie — photo 4"
+          "alt": "Den with wood-panelled walls and sliding door"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "A home in Perkasie — photo 5"
+          "alt": "Entry hall with staircase and chandelier"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "A home in Perkasie — photo 6"
+          "alt": "Sky-blue bedroom with window"
         },
         {
           "n": 27,
           "name": "photo-07",
-          "alt": "A home in Perkasie — photo 7"
+          "alt": "Blue bedroom with wood closet doors"
         },
         {
           "n": 31,
           "name": "photo-08",
-          "alt": "A home in Perkasie — photo 8"
+          "alt": "Open lower level with staircase"
         }
       ]
     }

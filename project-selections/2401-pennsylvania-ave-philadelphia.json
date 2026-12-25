@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2401 Pennsylvania Ave in Philadelphia — listing photography for Cary Simons, June 2023.",
+  "description": "Real estate photography of a residence at 2401 Pennsylvania Ave in Philadelphia, PA, with a long balcony, indoor pool and fitness centre and views over the Art Museum area, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Philadelphia listing in June 2023.",
+    "The photos show a wide balcony with city views, an open living space with parquet floors and windows, a wine rack, the building's indoor pool and gym, and aerial views over the neighbourhood."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2401 Pennsylvania Ave, Philadelphia — photo 1"
+          "alt": "Long balcony with glass railing and city view"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "2401 Pennsylvania Ave, Philadelphia — photo 2"
+          "alt": "Living room with parquet floor and wall of windows"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "2401 Pennsylvania Ave, Philadelphia — photo 3"
+          "alt": "Built-in wine rack"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "2401 Pennsylvania Ave, Philadelphia — photo 4"
+          "alt": "Empty room with parquet floor"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "2401 Pennsylvania Ave, Philadelphia — photo 5"
+          "alt": "Indoor pool with large windows"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "2401 Pennsylvania Ave, Philadelphia — photo 6"
+          "alt": "Fitness centre with equipment"
         },
         {
           "n": 24,
           "name": "photo-07",
-          "alt": "2401 Pennsylvania Ave, Philadelphia — photo 7"
+          "alt": "Aerial view of the building surroundings and trees"
         },
         {
           "n": 28,
           "name": "photo-08",
-          "alt": "2401 Pennsylvania Ave, Philadelphia — photo 8"
+          "alt": "Aerial view over neighbouring rowhomes"
         }
       ]
     }

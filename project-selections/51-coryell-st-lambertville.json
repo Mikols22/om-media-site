@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "51 Coryell St in Lambertville — listing photography for Dana Lansing, June 2023.",
+  "description": "Real estate photography of 51 Coryell St, a Victorian twin with a bay window, original woodwork and a back deck in Lambertville, NJ, listed by Dana Lansing and photographed by OM Media.",
   "intro": [
-    "Photographed for Dana Lansing's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Lambertville listing in June 2023.",
+    "The photos show a Victorian façade with a front porch, dark-stained staircase and arched doorways, hardwood floors, a bath with freestanding tub and a deck overlooking the gardens."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "51 Coryell St, Lambertville — photo 1"
+          "alt": "Victorian twin with bay window and front porch"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "51 Coryell St, Lambertville — photo 2"
+          "alt": "Staircase with dark wood banister and hardwood floors"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "51 Coryell St, Lambertville — photo 3"
+          "alt": "Arched doorway beside the staircase"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "51 Coryell St, Lambertville — photo 4"
+          "alt": "Living room with ceiling fan and wainscoting"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "51 Coryell St, Lambertville — photo 5"
+          "alt": "Bathroom with white vanity"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "51 Coryell St, Lambertville — photo 6"
+          "alt": "Bathroom with freestanding tub and tiled shower"
         },
         {
           "n": 41,
           "name": "photo-07",
-          "alt": "51 Coryell St, Lambertville — photo 7"
+          "alt": "Bedroom with window and staircase"
         },
         {
           "n": 48,
           "name": "photo-08",
-          "alt": "51 Coryell St, Lambertville — photo 8"
+          "alt": "Wooden deck overlooking trees and rooftops"
         }
       ]
     }

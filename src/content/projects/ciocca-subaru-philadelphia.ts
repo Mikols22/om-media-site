@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "ciocca-subaru-philadelphia",
   title: "Ciocca Subaru of Philadelphia",
   description:
-    "Ciocca Subaru of Philadelphia, built by Lutter, Inc. — the building from the air, the showroom and the multi-storey service bays.",
+    "Commercial construction photography of Ciocca Subaru of Philadelphia, built by Lutter, Inc., showing the building beside the expressway with the Center City skyline, the showroom and the multi-storey glass-walled service and storage floors, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "A dealership on the expressway with the skyline behind it, photographed for its builder from the air and inside.",
+    "OM Media photographed Ciocca Subaru of Philadelphia for Lutter, Inc. in June 2023.",
+    "The photos capture the dealership from the air against the skyline, a bright showroom, a vast service floor and soaring glass walls lined with vehicle storage racks.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Ciocca Subaru of Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "Ciocca Subaru of Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "Ciocca Subaru of Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "Ciocca Subaru of Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "Ciocca Subaru of Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "Ciocca Subaru of Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "Ciocca Subaru of Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "Ciocca Subaru of Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the dealership beside the expressway and skyline"),
+    image("main", "02-photo-02.jpg", "Aerial view of the building and highway traffic"),
+    image("main", "03-photo-03.jpg", "Aerial view over the city toward the skyline"),
+    image("main", "04-photo-04.jpg", "Showroom with vehicle on display and seating"),
+    image("main", "05-photo-05.jpg", "Open service floor with lighting"),
+    image("main", "06-photo-06.jpg", "Glass-walled multi-storey vehicle storage"),
+    image("main", "07-photo-07.jpg", "Vehicle storage racks behind a glass façade"),
+    image("main", "08-photo-08.jpg", "Service bays with lifts and vehicles"),
   ],
 };

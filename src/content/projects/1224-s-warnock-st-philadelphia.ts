@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1224-s-warnock-st-philadelphia",
   title: "1224 S Warnock St, Philadelphia",
   description:
-    "1224 S Warnock St in Philadelphia — listing photography for JoEllen Musselman, June 2023.",
+    "Real estate photography of 1224 S Warnock St, a brick rowhome with a white kitchen, beamed bedroom and rear patio in Philadelphia, PA, listed by JoEllen Musselman and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for JoEllen Musselman's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Philadelphia listing in June 2023.",
+    "The photos show a red-brick front with a window box, an open living room with hardwood floors, a white kitchen with a blue door, a subway-tile bath, a bedroom with exposed beams and a private patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1224 S Warnock St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1224 S Warnock St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1224 S Warnock St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1224 S Warnock St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1224 S Warnock St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1224 S Warnock St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1224 S Warnock St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1224 S Warnock St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick rowhomes on a quiet street"),
+    image("main", "02-photo-02.jpg", "Front door with window box flowers"),
+    image("main", "03-photo-03.jpg", "Living room with hardwood floors and staircase"),
+    image("main", "04-photo-04.jpg", "White kitchen with dark counters and blue back door"),
+    image("main", "05-photo-05.jpg", "Bathroom with subway tile and white vanity"),
+    image("main", "06-photo-06.jpg", "Bedroom with exposed beams and mural wall"),
+    image("main", "07-photo-07.jpg", "Basement with storage shelves and laundry"),
+    image("main", "08-photo-08.jpg", "Rear patio with grill"),
   ],
 };

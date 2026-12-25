@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "631-cricket-ave-glenside",
   title: "631 Cricket Ave, Glenside",
   description:
-    "631 Cricket Ave in Glenside — listing photography for Katy Keyes, July 2023.",
+    "Real estate photography of 631 Cricket Ave, a renovated home with a white kitchen and detached garage in Glenside, PA, listed by Katy Keyes and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Katy Keyes's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Glenside listing in July 2023.",
+    "The photos show a bright, freshly finished interior with warm wood floors, a white kitchen with an island, a marble-tiled bath and a generous yard with a detached garage.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "631 Cricket Ave, Glenside — photo 1"),
-    image("main", "02-photo-02.jpg", "631 Cricket Ave, Glenside — photo 2"),
-    image("main", "03-photo-03.jpg", "631 Cricket Ave, Glenside — photo 3"),
-    image("main", "04-photo-04.jpg", "631 Cricket Ave, Glenside — photo 4"),
-    image("main", "05-photo-05.jpg", "631 Cricket Ave, Glenside — photo 5"),
-    image("main", "06-photo-06.jpg", "631 Cricket Ave, Glenside — photo 6"),
-    image("main", "07-photo-07.jpg", "631 Cricket Ave, Glenside — photo 7"),
-    image("main", "08-photo-08.jpg", "631 Cricket Ave, Glenside — photo 8"),
+    image("main", "01-photo-01.jpg", "Front of the home with lawn and mature trees"),
+    image("main", "02-photo-02.jpg", "Wide side yard with green lawn"),
+    image("main", "03-photo-03.jpg", "Open living space with wood floors and white walls"),
+    image("main", "04-photo-04.jpg", "Bathroom with marble-look tile and white vanity"),
+    image("main", "05-photo-05.jpg", "White kitchen with island and stainless appliances"),
+    image("main", "06-photo-06.jpg", "Back door with glass panels off the kitchen"),
+    image("main", "07-photo-07.jpg", "Interior of detached garage with white walls"),
+    image("main", "08-photo-08.jpg", "Side driveway leading to the garage"),
   ],
 };

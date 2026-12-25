@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "278-hamilton-ave-princeton",
   title: "278 Hamilton Ave, Princeton",
   description:
-    "278 Hamilton Ave in Princeton — listing photography for Yael Zakut, June 2023.",
+    "Real estate photography of 278 Hamilton Ave, a cottage with a white kitchen, hardwood floors and a leafy yard in Princeton, NJ, listed by Yael Zakut and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Yael Zakut's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Princeton listing in June 2023.",
+    "The photos show a charming home behind mature trees, a green yard, a white kitchen with stainless appliances, sunny rooms with hardwood floors and a finished lower level.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "278 Hamilton Ave, Princeton — photo 1"),
-    image("main", "02-photo-02.jpg", "278 Hamilton Ave, Princeton — photo 2"),
-    image("main", "03-photo-03.jpg", "278 Hamilton Ave, Princeton — photo 3"),
-    image("main", "04-photo-04.jpg", "278 Hamilton Ave, Princeton — photo 4"),
-    image("main", "05-photo-05.jpg", "278 Hamilton Ave, Princeton — photo 5"),
-    image("main", "06-photo-06.jpg", "278 Hamilton Ave, Princeton — photo 6"),
-    image("main", "07-photo-07.jpg", "278 Hamilton Ave, Princeton — photo 7"),
-    image("main", "08-photo-08.jpg", "278 Hamilton Ave, Princeton — photo 8"),
+    image("main", "01-photo-01.jpg", "Home behind mature trees with driveway"),
+    image("main", "02-photo-02.jpg", "Green backyard with trees"),
+    image("main", "03-photo-03.jpg", "Detached garage beside the house"),
+    image("main", "04-photo-04.jpg", "White kitchen with stainless appliances"),
+    image("main", "05-photo-05.jpg", "Bright room with hardwood floors and windows"),
+    image("main", "06-photo-06.jpg", "Bedroom with sloped ceiling and hardwood floor"),
+    image("main", "07-photo-07.jpg", "Wood-panelled hallway with red door"),
+    image("main", "08-photo-08.jpg", "Finished lower level with carpet"),
   ],
 };

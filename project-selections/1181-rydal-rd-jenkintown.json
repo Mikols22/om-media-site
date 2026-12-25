@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1181 Rydal Rd in Jenkintown — listing photography for Ryan Cortez, May 2023.",
+  "description": "Real estate photography of 1181 Rydal Rd, a fieldstone Tudor with an outdoor fireplace and garden patios in Jenkintown, PA, listed by Ryan Cortez and photographed by OM Media.",
   "intro": [
-    "Photographed for Ryan Cortez's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Jenkintown listing in May 2023.",
+    "The photos show a stone Tudor surrounded by flowering gardens, a covered stone porch with seating, a patio with a tall brick outdoor fireplace and umbrella dining on the lawn."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1181 Rydal Rd, Jenkintown — photo 1"
+          "alt": "Stone Tudor home with flowering trees"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "1181 Rydal Rd, Jenkintown — photo 2"
+          "alt": "Garden lawn with Adirondack chairs"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "1181 Rydal Rd, Jenkintown — photo 3"
+          "alt": "Covered stone porch with seating and lantern"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "1181 Rydal Rd, Jenkintown — photo 4"
+          "alt": "Stone home with garden beds and lawn"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "1181 Rydal Rd, Jenkintown — photo 5"
+          "alt": "Patio with brick outdoor fireplace and umbrella"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "1181 Rydal Rd, Jenkintown — photo 6"
+          "alt": "Stone house with outdoor fireplace and fence"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "1181 Rydal Rd, Jenkintown — photo 7"
+          "alt": "Flagstone patio dining under an umbrella"
         },
         {
           "n": 29,
           "name": "photo-08",
-          "alt": "1181 Rydal Rd, Jenkintown — photo 8"
+          "alt": "Brick chimney and stone gables"
         }
       ]
     }

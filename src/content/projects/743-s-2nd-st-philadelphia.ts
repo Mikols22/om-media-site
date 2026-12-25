@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "743-s-2nd-st-philadelphia",
   title: "743 S 2nd ST, Philadelphia",
   description:
-    "743 S 2nd ST in Philadelphia — listing photography for Melanie Stecura, July 2023.",
+    "Real estate photography of 743 S 2nd St, a brick rowhome with a white kitchen, stacked-stone fireplace and private patio in Philadelphia, PA, listed by Melanie Stecura and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Melanie Stecura's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Philadelphia listing in July 2023.",
+    "Highlights include a brick façade with a red door, a white quartz kitchen with glass pendants, a stacked-stone fireplace, a bright bath with a freestanding tub and a stone-walled patio with a fire table.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "743 S 2nd ST, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "743 S 2nd ST, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "743 S 2nd ST, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "743 S 2nd ST, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "743 S 2nd ST, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "743 S 2nd ST, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "743 S 2nd ST, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "743 S 2nd ST, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick rowhome façade with red front door and garage"),
+    image("main", "02-photo-02.jpg", "Living room with grey sofa and wood floors"),
+    image("main", "03-photo-03.jpg", "White kitchen with island and glass pendant lights"),
+    image("main", "04-photo-04.jpg", "Kitchen with white cabinets, open shelving and quartz counters"),
+    image("main", "05-photo-05.jpg", "Stacked-stone fireplace with dark insert"),
+    image("main", "06-photo-06.jpg", "Freestanding white bathtub beside a plant"),
+    image("main", "07-photo-07.jpg", "Bathroom with pedestal sink and framed prints"),
+    image("main", "08-photo-08.jpg", "Stone-walled patio with a fire table"),
   ],
 };

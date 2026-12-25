@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "119 Old Canal Ln in Upper Black Eddy — listing photography for Beth Danese, July 2023.",
+  "description": "Real estate photography of 119 Old Canal Ln, a rustic farmhouse with reclaimed barnwood rooms, exposed beams and a wooded lot in Upper Black Eddy, PA, listed by Beth Danese and photographed by OM Media.",
   "intro": [
-    "Photographed for Beth Danese's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Upper Black Eddy listing in July 2023.",
+    "The photos show a home set among old shade trees, barnwood-panelled living spaces with wide plank floors, a wood-cabinet kitchen, a stone fireplace and a timber staircase."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "119 Old Canal Ln, Upper Black Eddy — photo 1"
+          "alt": "Home among mature trees with a gravel drive"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "119 Old Canal Ln, Upper Black Eddy — photo 2"
+          "alt": "Living room with barnwood walls and red armchairs"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "119 Old Canal Ln, Upper Black Eddy — photo 3"
+          "alt": "Hallway with exposed beams opening to the kitchen"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "119 Old Canal Ln, Upper Black Eddy — photo 4"
+          "alt": "Rustic kitchen with wood cabinets and pendant light"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "119 Old Canal Ln, Upper Black Eddy — photo 5"
+          "alt": "Wood stove alcove beside a pedestal sink"
         },
         {
           "n": 19,
           "name": "photo-06",
-          "alt": "119 Old Canal Ln, Upper Black Eddy — photo 6"
+          "alt": "Bedroom with vaulted wood ceiling and stone fireplace"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "119 Old Canal Ln, Upper Black Eddy — photo 7"
+          "alt": "Stone fireplace beside a timber staircase"
         },
         {
           "n": 26,
           "name": "photo-08",
-          "alt": "119 Old Canal Ln, Upper Black Eddy — photo 8"
+          "alt": "Wooded backyard with green lawn"
         }
       ]
     }

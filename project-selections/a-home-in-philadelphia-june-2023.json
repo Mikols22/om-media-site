@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-june-2023",
-  "title": "A Home in Philadelphia — June 2023",
+  "title": "A Sleek Designer Residence with Custom Walnut Millwork — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in June 2023.",
+  "description": "Interior photography of a contemporary Philadelphia residence with custom walnut cabinetry, sculptural furniture and minimalist baths, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia residence in June 2023.",
+    "The photos highlight warm walnut built-ins and kitchen millwork, a curved blue sofa, a vertical slat screen and refined bathroom details."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Long hallway with art and wood floors"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Black-and-white vertical slat screen"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Living room with curved blue sofa and built-in shelving"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Walnut built-in cabinetry with display shelves"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Open kitchen with walnut cabinets and black accents"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Bathroom vanity with walnut cabinet and backlit mirror"
         },
         {
           "n": 21,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Bathroom corner with pendant light and dark counter"
         },
         {
           "n": 24,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Black wall-mounted fixture on a white wall"
         }
       ]
     }

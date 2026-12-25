@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2707-river-rd-new-hope",
   title: "2707 River Rd, New Hope",
   description:
-    "2707 River Rd in New Hope — listing photography for Beth Danese, May 2023.",
+    "Real estate photography of 2707 River Rd, a fieldstone estate with a pool, gardens and period interiors on wooded acreage in New Hope, PA, listed by Beth Danese and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -49,25 +49,26 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Beth Danese's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this New Hope listing in October 2022 and May 2023.",
+    "The photos show a stone manor with porches and a red front door, aerial views of the estate and pool in spring green and autumn colour, a gallery hall lined with art, warm painted rooms and a stone outbuilding.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2707 River Rd, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "2707 River Rd, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "2707 River Rd, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "2707 River Rd, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "2707 River Rd, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "2707 River Rd, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "2707 River Rd, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "2707 River Rd, New Hope — photo 8"),
-    image("s764083", "01-photo-01.jpg", "2707 River Rd, New Hope — photo 1"),
-    image("s764083", "02-photo-02.jpg", "2707 River Rd, New Hope — photo 2"),
-    image("s764083", "03-photo-03.jpg", "2707 River Rd, New Hope — photo 3"),
-    image("s764083", "04-photo-04.jpg", "2707 River Rd, New Hope — photo 4"),
-    image("s764083", "05-photo-05.jpg", "2707 River Rd, New Hope — photo 5"),
-    image("s764083", "06-photo-06.jpg", "2707 River Rd, New Hope — photo 6"),
-    image("s764083", "07-photo-07.jpg", "2707 River Rd, New Hope — photo 7"),
-    image("s764083", "08-photo-08.jpg", "2707 River Rd, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone manor with long porch and fenced lawn"),
+    image("main", "02-photo-02.jpg", "Fieldstone façade with entry and planters"),
+    image("main", "03-photo-03.jpg", "Red door in a stone wall"),
+    image("main", "04-photo-04.jpg", "Covered stone porch with seating"),
+    image("main", "05-photo-05.jpg", "Aerial view of the estate among trees"),
+    image("main", "06-photo-06.jpg", "Aerial view of the house, pool and lawns"),
+    image("main", "07-photo-07.jpg", "Aerial view of the buildings on wooded land"),
+    image("main", "08-photo-08.jpg", "Stone building beside the pool and gardens"),
+    image("s764083", "01-photo-01.jpg", "Drive leading toward the house in autumn"),
+    image("s764083", "02-photo-02.jpg", "Gallery hallway with art and runner rug"),
+    image("s764083", "03-photo-03.jpg", "Room with coral walls and dark furniture"),
+    image("s764083", "04-photo-04.jpg", "Bedroom with white bedding and dresser"),
+    image("s764083", "05-photo-05.jpg", "Sitting room with patterned rug and green door"),
+    image("s764083", "06-photo-06.jpg", "Aerial view of the estate in autumn colour"),
+    image("s764083", "07-photo-07.jpg", "Stone outbuilding with garden path"),
+    image("s764083", "08-photo-08.jpg", "Victorian-style house among autumn trees"),
   ],
 };

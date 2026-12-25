@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "207 Goat Hill Rd in Lambertville — listing photography for Revi Haviv, June 2023.",
+  "description": "Real estate photography of 207 Goat Hill Rd, a stone colonial with dormers, a glass greenhouse and hillside gardens in Lambertville, NJ, listed by Revi Haviv and photographed by OM Media.",
   "intro": [
-    "Photographed for Revi Haviv's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Lambertville listing in June 2023.",
+    "The photos show a stone and white colonial with black shutters, a gracious front entry, a garden greenhouse, aerial views of the wooded hillside and a carriage-house garage."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "207 Goat Hill Rd, Lambertville — photo 1"
+          "alt": "Stone colonial with white wing and dormers"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "207 Goat Hill Rd, Lambertville — photo 2"
+          "alt": "Front lawn with sign and stone home"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "207 Goat Hill Rd, Lambertville — photo 3"
+          "alt": "Front entry with columns and black shutters"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "207 Goat Hill Rd, Lambertville — photo 4"
+          "alt": "Close-up of the roofline and dormers"
         },
         {
           "n": 21,
           "name": "photo-05",
-          "alt": "207 Goat Hill Rd, Lambertville — photo 5"
+          "alt": "Glass greenhouse in the garden"
         },
         {
           "n": 26,
           "name": "photo-06",
-          "alt": "207 Goat Hill Rd, Lambertville — photo 6"
+          "alt": "Aerial view of the home on a wooded hillside"
         },
         {
           "n": 31,
           "name": "photo-07",
-          "alt": "207 Goat Hill Rd, Lambertville — photo 7"
+          "alt": "Colonial with landscaped front beds"
         },
         {
           "n": 36,
           "name": "photo-08",
-          "alt": "207 Goat Hill Rd, Lambertville — photo 8"
+          "alt": "Carriage-house garage with dormer"
         }
       ]
     }

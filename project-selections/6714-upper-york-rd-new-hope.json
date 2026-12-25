@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6714 Upper York Rd in New Hope — listing photography for Revi Haviv, May 2023.",
+  "description": "Real estate photography of 6714 Upper York Rd, a dormered colonial with a pool, two-sided stone fireplace and white kitchen in New Hope, PA, listed by Revi Haviv and photographed by OM Media.",
   "intro": [
-    "Photographed for Revi Haviv's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this New Hope listing in May 2023.",
+    "The photos show a stone and siding home with black dormers, a stone patio and pool, a porch with a two-sided stone fireplace, a white kitchen with exposed stone shelving and a window view down to the pool."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "6714 Upper York Rd, New Hope — photo 1"
+          "alt": "Colonial with dormers and stone front on a lawn"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "6714 Upper York Rd, New Hope — photo 2"
+          "alt": "Aerial view of the patio and pool"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "6714 Upper York Rd, New Hope — photo 3"
+          "alt": "Screened porch with two-sided stone fireplace"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "6714 Upper York Rd, New Hope — photo 4"
+          "alt": "Living room with stone fireplace and staircase"
         },
         {
           "n": 29,
           "name": "photo-05",
-          "alt": "6714 Upper York Rd, New Hope — photo 5"
+          "alt": "Kitchen with leather stools and stone wall shelving"
         },
         {
           "n": 36,
           "name": "photo-06",
-          "alt": "6714 Upper York Rd, New Hope — photo 6"
+          "alt": "Kitchen with white cabinets and island"
         },
         {
           "n": 43,
           "name": "photo-07",
-          "alt": "6714 Upper York Rd, New Hope — photo 7"
+          "alt": "Bedroom with white bedding and dresser"
         },
         {
           "n": 50,
           "name": "photo-08",
-          "alt": "6714 Upper York Rd, New Hope — photo 8"
+          "alt": "Window view over the pool"
         }
       ]
     }

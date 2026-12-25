@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "520-s-2nd-st-philadelphia",
   title: "520 S 2nd St, Philadelphia",
   description:
-    "520 S 2nd St in Philadelphia — listing photography for Jason Kravitz, June 2023.",
+    "Real estate photography of a residence at 520 S 2nd St in Society Hill, Philadelphia, PA, with skyline views and a cherry kitchen, listed by Jason Kravitz and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jason Kravitz's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Philadelphia listing in June 2023.",
+    "The photos show a warm living room with a red sofa, a cherry-wood kitchen with stainless appliances, a granite bath and views across Society Hill to the Center City skyline.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "520 S 2nd St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "520 S 2nd St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "520 S 2nd St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "520 S 2nd St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "520 S 2nd St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "520 S 2nd St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "520 S 2nd St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "520 S 2nd St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Living room with red sofa and patterned rug"),
+    image("main", "02-photo-02.jpg", "Open living area with staircase and kitchen"),
+    image("main", "03-photo-03.jpg", "Kitchen with cherry cabinets and stainless appliances"),
+    image("main", "04-photo-04.jpg", "Window view over rooftops to the skyline"),
+    image("main", "05-photo-05.jpg", "Bathroom with granite vanity and framed art"),
+    image("main", "06-photo-06.jpg", "Rooftop view of the Philadelphia skyline"),
+    image("main", "07-photo-07.jpg", "Brick building entrance on the street"),
+    image("main", "08-photo-08.jpg", "Kitchen with cherry cabinetry and dark counters"),
   ],
 };

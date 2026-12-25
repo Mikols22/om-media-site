@@ -1,6 +1,6 @@
 {
   "slug": "porch-addition-lansdale-gemmi",
-  "title": "A Porch and Addition — Lansdale",
+  "title": "A Fireside Screened Porch and Addition — Lansdale",
   "type": "Commercial",
   "locality": "Lansdale, PA",
   "client": {
@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A new screened porch and addition on a Lansdale house by Gemmi Construction.",
+  "description": "Construction photography of a new screened porch with stone fireplace and a home addition with a grey-and-white kitchen in Lansdale, PA, built by Gemmi Construction and photographed by OM Media.",
   "intro": [
-    "The new porch blends with the original house: a gabled screened room, a kitchen opened up behind, and a new chimney."
+    "OM Media photographed this Lansdale project for Gemmi Construction in May 2023.",
+    "The photos show a screened porch with a stone fireplace and wicker seating, a kitchen with grey cabinetry and a dark island, tidy mudroom details and drone views of the new roofline and chimney."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Porch and Addition — Lansdale — photo 1"
+          "alt": "Rear of the house with new screened porch among trees"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A Porch and Addition — Lansdale — photo 2"
+          "alt": "Kitchen with grey cabinets, dark island and stainless fridge"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "A Porch and Addition — Lansdale — photo 3"
+          "alt": "Doorway with white trim and tiled floor"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "A Porch and Addition — Lansdale — photo 4"
+          "alt": "Grey cabinetry with built-in microwave"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "A Porch and Addition — Lansdale — photo 5"
+          "alt": "Laundry nook with stone-look tile"
         },
         {
           "n": 28,
           "name": "photo-06",
-          "alt": "A Porch and Addition — Lansdale — photo 6"
+          "alt": "Screened porch with stone fireplace and wicker seating"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "A Porch and Addition — Lansdale — photo 7"
+          "alt": "Aerial view of the new roof over the addition"
         },
         {
           "n": 39,
           "name": "photo-08",
-          "alt": "A Porch and Addition — Lansdale — photo 8"
+          "alt": "Aerial view of the chimney cap and roof"
         }
       ]
     }

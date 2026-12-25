@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "149 Ridgefield Rd in Philadelphia — listing photography for Mary Mazza, June 2023.",
+  "description": "Real estate photography of 149 Ridgefield Rd, a brick home with a finished basement and fenced backyard in Philadelphia, PA, listed by Mary Mazza and photographed by OM Media.",
   "intro": [
-    "Photographed for Mary Mazza's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Philadelphia listing in June 2023.",
+    "The photos show a brick exterior, a living room with an electric fireplace, a kitchen island with stools, a finished lower level, tidy bedrooms and a green backyard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "149 Ridgefield Rd, Philadelphia — photo 1"
+          "alt": "Brick home exterior with stone steps"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "149 Ridgefield Rd, Philadelphia — photo 2"
+          "alt": "Living room with electric fireplace and TV"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "149 Ridgefield Rd, Philadelphia — photo 3"
+          "alt": "Bathroom with white shelving and vanity"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "149 Ridgefield Rd, Philadelphia — photo 4"
+          "alt": "Kitchen with island and pendant lights"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "149 Ridgefield Rd, Philadelphia — photo 5"
+          "alt": "Finished basement with seating area"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "149 Ridgefield Rd, Philadelphia — photo 6"
+          "alt": "Bedroom with TV and dresser"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "149 Ridgefield Rd, Philadelphia — photo 7"
+          "alt": "Bedroom with grey bedding and chandelier"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "149 Ridgefield Rd, Philadelphia — photo 8"
+          "alt": "Fenced backyard with lawn and garden bed"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "4175 Spalding Dr in Perkasie — listing photography for Jeff Lavine, June 2023.",
+  "description": "Real estate photography of 4175 Spalding Dr, a home with a black-cabinet chef's kitchen and spa-style bath in Perkasie, PA, listed by Jeff Lavine and photographed by OM Media.",
   "intro": [
-    "Photographed for Jeff Lavine's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Perkasie listing in June 2023.",
+    "The photos show a curving staircase over the living room, a dramatic kitchen with black cabinetry and a white island, a bath with freestanding tub and a covered deck with an awning."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "4175 Spalding Dr, Perkasie — photo 1"
+          "alt": "Home with landscaped lawn and garage"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "4175 Spalding Dr, Perkasie — photo 2"
+          "alt": "Living room with curving staircase"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "4175 Spalding Dr, Perkasie — photo 3"
+          "alt": "Living room with leather seating and stairs"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "4175 Spalding Dr, Perkasie — photo 4"
+          "alt": "Kitchen with black cabinets, white island and pendant lights"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "4175 Spalding Dr, Perkasie — photo 5"
+          "alt": "Kitchen with black cabinetry and double wall ovens"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "4175 Spalding Dr, Perkasie — photo 6"
+          "alt": "Bathroom with freestanding tub and tiled shower"
         },
         {
           "n": 30,
           "name": "photo-07",
-          "alt": "4175 Spalding Dr, Perkasie — photo 7"
+          "alt": "Bedroom with blue walls and ceiling fan"
         },
         {
           "n": 35,
           "name": "photo-08",
-          "alt": "4175 Spalding Dr, Perkasie — photo 8"
+          "alt": "Covered deck with awning and rocking chair"
         }
       ]
     }

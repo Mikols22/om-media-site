@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "264 S 11th St in Philadelphia — listing photography for Franz Rabauer, July 2023.",
+  "description": "Real estate photography of 264 S 11th St, a contemporary townhome with glass-block windows, an open kitchen and a roof deck with skyline views in Philadelphia, PA, listed by Franz Rabauer and photographed by OM Media.",
   "intro": [
-    "Photographed for Franz Rabauer's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Philadelphia listing in July 2023.",
+    "The photos show a modern façade with garage, a sunlit office, an open dining area beside the stairs, a kitchen with lit glass cabinets and a rooftop with views of Center City towers."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "264 S 11th St, Philadelphia — photo 1"
+          "alt": "Modern townhome façade with garage door"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "264 S 11th St, Philadelphia — photo 2"
+          "alt": "Home office with a photo wall and large windows"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "264 S 11th St, Philadelphia — photo 3"
+          "alt": "Open staircase beside a long dining table"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "264 S 11th St, Philadelphia — photo 4"
+          "alt": "Kitchen with lit glass-front cabinets and dark counters"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "264 S 11th St, Philadelphia — photo 5"
+          "alt": "Living room with glass-block window wall"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "264 S 11th St, Philadelphia — photo 6"
+          "alt": "Bathroom with glass shower and wood vanity"
         },
         {
           "n": 29,
           "name": "photo-07",
-          "alt": "264 S 11th St, Philadelphia — photo 7"
+          "alt": "Bathroom vanity with tall mirror"
         },
         {
           "n": 34,
           "name": "photo-08",
-          "alt": "264 S 11th St, Philadelphia — photo 8"
+          "alt": "Roof deck view across rooftops to city towers"
         }
       ]
     }

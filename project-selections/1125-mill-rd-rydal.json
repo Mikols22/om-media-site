@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1125 Mill Rd in Rydal — listing photography for Team Whetzel, May 2023.",
+  "description": "Real estate photography of 1125 Mill Rd, a stately colonial with an in-ground pool and elegant interiors in Rydal, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Rydal listing in May 2023.",
+    "The photos show a colonial with a curved drive, bright living spaces with fireplace, an open kitchen and dining room, a painted vanity bath, a bath with red-trimmed tile and a pool with lounge chairs."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1125 Mill Rd, Rydal — photo 1"
+          "alt": "Colonial with curved drive and landscaped lawn"
         },
         {
           "n": 14,
           "name": "photo-02",
-          "alt": "1125 Mill Rd, Rydal — photo 2"
+          "alt": "Living room with fireplace and white walls"
         },
         {
           "n": 26,
           "name": "photo-03",
-          "alt": "1125 Mill Rd, Rydal — photo 3"
+          "alt": "Dining area and kitchen with blue chairs"
         },
         {
           "n": 39,
           "name": "photo-04",
-          "alt": "1125 Mill Rd, Rydal — photo 4"
+          "alt": "Living room with leather sofa and bed area"
         },
         {
           "n": 52,
           "name": "photo-05",
-          "alt": "1125 Mill Rd, Rydal — photo 5"
+          "alt": "Bathroom with painted vanity and chandelier"
         },
         {
           "n": 65,
           "name": "photo-06",
-          "alt": "1125 Mill Rd, Rydal — photo 6"
+          "alt": "Bathroom with red-trimmed tiled tub"
         },
         {
           "n": 77,
           "name": "photo-07",
-          "alt": "1125 Mill Rd, Rydal — photo 7"
+          "alt": "In-ground pool with lounge chairs"
         },
         {
           "n": 90,
           "name": "photo-08",
-          "alt": "1125 Mill Rd, Rydal — photo 8"
+          "alt": "Bedroom with draped windows and white bedding"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "207-goat-hill-rd-lambertville",
   title: "207 Goat Hill Rd, Lambertville",
   description:
-    "207 Goat Hill Rd in Lambertville — listing photography for Revi Haviv, June 2023.",
+    "Real estate photography of 207 Goat Hill Rd, a stone colonial with dormers, a glass greenhouse and hillside gardens in Lambertville, NJ, listed by Revi Haviv and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Revi Haviv's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Lambertville listing in June 2023.",
+    "The photos show a stone and white colonial with black shutters, a gracious front entry, a garden greenhouse, aerial views of the wooded hillside and a carriage-house garage.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "207 Goat Hill Rd, Lambertville — photo 1"),
-    image("main", "02-photo-02.jpg", "207 Goat Hill Rd, Lambertville — photo 2"),
-    image("main", "03-photo-03.jpg", "207 Goat Hill Rd, Lambertville — photo 3"),
-    image("main", "04-photo-04.jpg", "207 Goat Hill Rd, Lambertville — photo 4"),
-    image("main", "05-photo-05.jpg", "207 Goat Hill Rd, Lambertville — photo 5"),
-    image("main", "06-photo-06.jpg", "207 Goat Hill Rd, Lambertville — photo 6"),
-    image("main", "07-photo-07.jpg", "207 Goat Hill Rd, Lambertville — photo 7"),
-    image("main", "08-photo-08.jpg", "207 Goat Hill Rd, Lambertville — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone colonial with white wing and dormers"),
+    image("main", "02-photo-02.jpg", "Front lawn with sign and stone home"),
+    image("main", "03-photo-03.jpg", "Front entry with columns and black shutters"),
+    image("main", "04-photo-04.jpg", "Close-up of the roofline and dormers"),
+    image("main", "05-photo-05.jpg", "Glass greenhouse in the garden"),
+    image("main", "06-photo-06.jpg", "Aerial view of the home on a wooded hillside"),
+    image("main", "07-photo-07.jpg", "Colonial with landscaped front beds"),
+    image("main", "08-photo-08.jpg", "Carriage-house garage with dormer"),
   ],
 };

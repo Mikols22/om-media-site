@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3-wonderview-way-lebanon",
   title: "3 Wonderview Way, Lebanon",
   description:
-    "3 Wonderview Way in Lebanon — listing photography for Stefan Dahlmark, May 2023.",
+    "Real estate photography of 3 Wonderview Way, a colonial with a pergola patio, stone fireplace and spa bath on a hilltop lot in Lebanon, NJ, listed by Stefan Dahlmark and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stefan Dahlmark's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Lebanon listing in May 2023.",
+    "The photos show a dormered colonial with a wide porch, a pergola-covered patio, aerial views over rolling countryside, a kitchen with a stained-glass pendant, a stone fireplace in a two-storey room and a bath with a soaking tub.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3 Wonderview Way, Lebanon — photo 1"),
-    image("main", "02-photo-02.jpg", "3 Wonderview Way, Lebanon — photo 2"),
-    image("main", "03-photo-03.jpg", "3 Wonderview Way, Lebanon — photo 3"),
-    image("main", "04-photo-04.jpg", "3 Wonderview Way, Lebanon — photo 4"),
-    image("main", "05-photo-05.jpg", "3 Wonderview Way, Lebanon — photo 5"),
-    image("main", "06-photo-06.jpg", "3 Wonderview Way, Lebanon — photo 6"),
-    image("main", "07-photo-07.jpg", "3 Wonderview Way, Lebanon — photo 7"),
-    image("main", "08-photo-08.jpg", "3 Wonderview Way, Lebanon — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial with dormers and wide front porch"),
+    image("main", "02-photo-02.jpg", "Pergola-covered patio with arched windows"),
+    image("main", "03-photo-03.jpg", "Aerial view of the home on rolling land"),
+    image("main", "04-photo-04.jpg", "Kitchen with wood cabinets and stained-glass pendant"),
+    image("main", "05-photo-05.jpg", "Two-storey living room with stone fireplace"),
+    image("main", "06-photo-06.jpg", "Family room with blue sectional and TV"),
+    image("main", "07-photo-07.jpg", "Bathroom with tiled shower and wood vanity"),
+    image("main", "08-photo-08.jpg", "Bathroom with soaking tub and white cabinets"),
   ],
 };

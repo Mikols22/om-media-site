@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1057 Crossing Farm Ln in Washington Crossing — listing photography for Gina Spaziano, May 2023.",
+  "description": "Real estate photography of 1057 Crossing Farm Ln, a cape-style home with beamed rooms and landscaped wooded grounds in Washington Crossing, PA, listed by Gina Spaziano and photographed by OM Media.",
   "intro": [
-    "Photographed for Gina Spaziano's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Washington Crossing listing in May 2023.",
+    "The photos show a dormered home surrounded by gardens, an aerial view over the wooded countryside, a living room with blue armchairs, a beamed kitchen with a brick hearth and bright bedrooms."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1057 Crossing Farm Ln, Washington Crossing — photo 1"
+          "alt": "Dormered home with landscaped gardens"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "1057 Crossing Farm Ln, Washington Crossing — photo 2"
+          "alt": "Aerial view of wooded countryside"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "1057 Crossing Farm Ln, Washington Crossing — photo 3"
+          "alt": "Living room with blue armchairs"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "1057 Crossing Farm Ln, Washington Crossing — photo 4"
+          "alt": "Beamed kitchen with brick hearth and breakfast table"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "1057 Crossing Farm Ln, Washington Crossing — photo 5"
+          "alt": "Bathroom with white double vanity"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "1057 Crossing Farm Ln, Washington Crossing — photo 6"
+          "alt": "Bedroom with quilt and sloped ceiling"
         },
         {
           "n": 38,
           "name": "photo-07",
-          "alt": "1057 Crossing Farm Ln, Washington Crossing — photo 7"
+          "alt": "Home among trees and garden beds"
         },
         {
           "n": 44,
           "name": "photo-08",
-          "alt": "1057 Crossing Farm Ln, Washington Crossing — photo 8"
+          "alt": "Garage wing with dormer and gardens"
         }
       ]
     }

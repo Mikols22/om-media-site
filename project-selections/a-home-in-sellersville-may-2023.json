@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-sellersville-may-2023",
-  "title": "A Home in Sellersville — May 2023",
+  "title": "A Colourful Family Home with Bold Accent Rooms — Sellersville",
   "type": "Commercial",
   "locality": "Sellersville, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Sellersville, photographed in May 2023.",
+  "description": "Photography of a family home with a covered porch, curved breakfast bar and boldly coloured rooms in Sellersville, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Sellersville: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Sellersville home in May 2023.",
+    "The photos show the house among leafy trees, a covered porch, a bright sunroom, a kitchen with a curved wood breakfast bar and cheerful rooms in sunny yellow and cobalt blue."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Sellersville — photo 1"
+          "alt": "Home among leafy trees with driveway"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Sellersville — photo 2"
+          "alt": "Covered porch with brick steps"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "A home in Sellersville — photo 3"
+          "alt": "Sunroom with ceiling fan and windows"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "A home in Sellersville — photo 4"
+          "alt": "Kitchen with curved wood breakfast bar"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "A home in Sellersville — photo 5"
+          "alt": "Bathroom with cobalt-blue walls"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "A home in Sellersville — photo 6"
+          "alt": "Yellow room with staircase and hardwood floors"
         },
         {
           "n": 27,
           "name": "photo-07",
-          "alt": "A home in Sellersville — photo 7"
+          "alt": "Cobalt-blue room with hardwood floors"
         },
         {
           "n": 31,
           "name": "photo-08",
-          "alt": "A home in Sellersville — photo 8"
+          "alt": "Yellow room with staircase and windows"
         }
       ]
     }

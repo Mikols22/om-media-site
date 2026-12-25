@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-carversville-july-2023",
-  "title": "A Home in Carversville — July 2023",
+  "title": "A Mid-Century Retreat with an Indoor Garden — Carversville",
   "type": "Commercial",
   "locality": "Carversville, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Carversville, photographed in July 2023.",
+  "description": "Photography of a mid-century style home with beamed ceilings, a stone fireplace and an indoor garden atrium on a wooded lot in Carversville, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Carversville: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Carversville home in July 2023.",
+    "The photos show warm wood-beamed rooms with walls of glass, a stone fireplace, an indoor garden atrium, a tiled spa tub and aerial views of the house tucked into the trees."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Carversville — photo 1"
+          "alt": "Kitchen with wood cabinetry and beamed ceiling"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Carversville — photo 2"
+          "alt": "Stone fireplace with windows to the garden"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "A home in Carversville — photo 3"
+          "alt": "Kitchen with wood beams and windows to the trees"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "A home in Carversville — photo 4"
+          "alt": "Indoor garden atrium with lush plants"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "A home in Carversville — photo 5"
+          "alt": "Bathroom with tiled spa tub and green tile"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "A home in Carversville — photo 6"
+          "alt": "Bedroom with beamed ceiling and stone wall"
         },
         {
           "n": 27,
           "name": "photo-07",
-          "alt": "A home in Carversville — photo 7"
+          "alt": "Home among tall trees seen from above"
         },
         {
           "n": 31,
           "name": "photo-08",
-          "alt": "A home in Carversville — photo 8"
+          "alt": "Aerial view of the house in the woods"
         }
       ]
     }

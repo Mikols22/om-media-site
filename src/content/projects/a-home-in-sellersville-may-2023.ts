@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-sellersville-may-2023",
-  title: "A Home in Sellersville — May 2023",
+  title: "A Colourful Family Home with Bold Accent Rooms — Sellersville",
   description:
-    "A home in Sellersville, photographed in May 2023.",
+    "Photography of a family home with a covered porch, curved breakfast bar and boldly coloured rooms in Sellersville, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Sellersville: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Sellersville home in May 2023.",
+    "The photos show the house among leafy trees, a covered porch, a bright sunroom, a kitchen with a curved wood breakfast bar and cheerful rooms in sunny yellow and cobalt blue.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Sellersville — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Sellersville — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Sellersville — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Sellersville — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Sellersville — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Sellersville — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Sellersville — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Sellersville — photo 8"),
+    image("main", "01-photo-01.jpg", "Home among leafy trees with driveway"),
+    image("main", "02-photo-02.jpg", "Covered porch with brick steps"),
+    image("main", "03-photo-03.jpg", "Sunroom with ceiling fan and windows"),
+    image("main", "04-photo-04.jpg", "Kitchen with curved wood breakfast bar"),
+    image("main", "05-photo-05.jpg", "Bathroom with cobalt-blue walls"),
+    image("main", "06-photo-06.jpg", "Yellow room with staircase and hardwood floors"),
+    image("main", "07-photo-07.jpg", "Cobalt-blue room with hardwood floors"),
+    image("main", "08-photo-08.jpg", "Yellow room with staircase and windows"),
   ],
 };

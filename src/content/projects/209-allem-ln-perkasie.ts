@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "209-allem-ln-perkasie",
   title: "209 Allem Ln, Perkasie",
   description:
-    "209 Allem Ln in Perkasie — listing photography for Clinton Polchan, July 2023.",
+    "Real estate photography of 209 Allem Ln, a condo with a balcony overlooking a green lawn in Perkasie, PA, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Perkasie listing in July 2023.",
+    "The photos show the gabled building and landscaped entry, a wood-cabinet kitchen, a living room with knotty-pine accent wall and a covered balcony looking out over open lawn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "209 Allem Ln, Perkasie — photo 1"),
-    image("main", "02-photo-02.jpg", "209 Allem Ln, Perkasie — photo 2"),
-    image("main", "03-photo-03.jpg", "209 Allem Ln, Perkasie — photo 3"),
-    image("main", "04-photo-04.jpg", "209 Allem Ln, Perkasie — photo 4"),
-    image("main", "05-photo-05.jpg", "209 Allem Ln, Perkasie — photo 5"),
-    image("main", "06-photo-06.jpg", "209 Allem Ln, Perkasie — photo 6"),
-    image("main", "07-photo-07.jpg", "209 Allem Ln, Perkasie — photo 7"),
-    image("main", "08-photo-08.jpg", "209 Allem Ln, Perkasie — photo 8"),
+    image("main", "01-photo-01.jpg", "Gabled building entrance with landscaped shrubs"),
+    image("main", "02-photo-02.jpg", "Mint-green stairway and landing"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets and pass-through to living area"),
+    image("main", "04-photo-04.jpg", "Living room with knotty-pine accent wall and ceiling fan"),
+    image("main", "05-photo-05.jpg", "Bathroom vanity with decorative tile border"),
+    image("main", "06-photo-06.jpg", "Laundry area with washer and dryer"),
+    image("main", "07-photo-07.jpg", "Covered balcony overlooking a green lawn and trees"),
+    image("main", "08-photo-08.jpg", "Two-storey condo building on a wide lawn"),
   ],
 };

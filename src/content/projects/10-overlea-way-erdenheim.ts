@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "10-overlea-way-erdenheim",
   title: "10 Overlea Way, Erdenheim",
   description:
-    "10 Overlea Way in Erdenheim — listing photography for Team Whetzel, May 2023.",
+    "Real estate photography of 10 Overlea Way, a townhome with a chef's kitchen, wine room and balcony in Erdenheim, PA, listed by Team Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Team Whetzel's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Erdenheim listing in May 2023.",
+    "The photos show stone-and-siding townhomes on a green lawn, a home office, a glass-front wine room, a white kitchen with a professional range, a bright bedroom, a custom closet and a balcony overlooking the trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "10 Overlea Way, Erdenheim — photo 1"),
-    image("main", "02-photo-02.jpg", "10 Overlea Way, Erdenheim — photo 2"),
-    image("main", "03-photo-03.jpg", "10 Overlea Way, Erdenheim — photo 3"),
-    image("main", "04-photo-04.jpg", "10 Overlea Way, Erdenheim — photo 4"),
-    image("main", "05-photo-05.jpg", "10 Overlea Way, Erdenheim — photo 5"),
-    image("main", "06-photo-06.jpg", "10 Overlea Way, Erdenheim — photo 6"),
-    image("main", "07-photo-07.jpg", "10 Overlea Way, Erdenheim — photo 7"),
-    image("main", "08-photo-08.jpg", "10 Overlea Way, Erdenheim — photo 8"),
+    image("main", "01-photo-01.jpg", "Townhome row with stone accents and landscaping"),
+    image("main", "02-photo-02.jpg", "Home office with desk and built-ins"),
+    image("main", "03-photo-03.jpg", "Glass-front wine room"),
+    image("main", "04-photo-04.jpg", "White kitchen with professional range"),
+    image("main", "05-photo-05.jpg", "Bedroom with iron bed and windows"),
+    image("main", "06-photo-06.jpg", "Custom closet with white drawers and shelving"),
+    image("main", "07-photo-07.jpg", "Balcony with railing overlooking trees"),
+    image("main", "08-photo-08.jpg", "Townhomes on a green lawn"),
   ],
 };

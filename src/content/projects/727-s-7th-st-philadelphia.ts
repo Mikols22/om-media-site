@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "727-s-7th-st-philadelphia",
   title: "727 S 7th St, Philadelphia",
   description:
-    "727 S 7th St in Philadelphia — listing photography for Jason Kravitz, July 2023.",
+    "Real estate photography of 727 S 7th St, a brick Bella Vista building with carved woodwork, bright bay-window rooms and skyline views in Philadelphia, PA, listed by Jason Kravitz and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -49,25 +49,26 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jason Kravitz's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Philadelphia listing in May and July 2023.",
+    "The photos show a classic brick corner building, ornate carved wood columns, a bay-window dining nook, a modern white kitchen, bedrooms with blue accents and a rooftop view of the Center City skyline.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "727 S 7th St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "727 S 7th St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "727 S 7th St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "727 S 7th St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "727 S 7th St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "727 S 7th St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "727 S 7th St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "727 S 7th St, Philadelphia — photo 8"),
-    image("s976302", "01-photo-01.jpg", "727 S 7th St, Philadelphia — photo 1"),
-    image("s976302", "02-photo-02.jpg", "727 S 7th St, Philadelphia — photo 2"),
-    image("s976302", "03-photo-03.jpg", "727 S 7th St, Philadelphia — photo 3"),
-    image("s976302", "04-photo-04.jpg", "727 S 7th St, Philadelphia — photo 4"),
-    image("s976302", "05-photo-05.jpg", "727 S 7th St, Philadelphia — photo 5"),
-    image("s976302", "06-photo-06.jpg", "727 S 7th St, Philadelphia — photo 6"),
-    image("s976302", "07-photo-07.jpg", "727 S 7th St, Philadelphia — photo 7"),
-    image("s976302", "08-photo-08.jpg", "727 S 7th St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick façade with a dark green front door"),
+    image("main", "02-photo-02.jpg", "Living area with carved wood archway and dining table"),
+    image("main", "03-photo-03.jpg", "Close-up of an ornate carved wood column capital"),
+    image("main", "04-photo-04.jpg", "Kitchen with wood cabinets, dark counters and window"),
+    image("main", "05-photo-05.jpg", "Kitchen sink with teal vase and dark counter"),
+    image("main", "06-photo-06.jpg", "Bedroom with wood dresser and framed art"),
+    image("main", "07-photo-07.jpg", "Bathroom with walk-in shower and white tile"),
+    image("main", "08-photo-08.jpg", "Utility room with stacked washer and dryer"),
+    image("s976302", "01-photo-01.jpg", "Brick corner building on a tree-lined street"),
+    image("s976302", "02-photo-02.jpg", "Bay-window dining nook with round table and red shades"),
+    image("s976302", "03-photo-03.jpg", "Open kitchen and living area with island"),
+    image("s976302", "04-photo-04.jpg", "Living room with blue armchair and patterned pillows"),
+    image("s976302", "05-photo-05.jpg", "White kitchen with long island and pendant lights"),
+    image("s976302", "06-photo-06.jpg", "Bedroom with chandelier, navy bedding and bay windows"),
+    image("s976302", "07-photo-07.jpg", "Bathroom with white vanity and glass shower"),
+    image("s976302", "08-photo-08.jpg", "Rooftop view of the Philadelphia skyline"),
   ],
 };

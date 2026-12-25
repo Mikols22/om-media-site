@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "434-deerwood-ln-quakertown",
   title: "434 Deerwood Ln, Quakertown",
   description:
-    "434 Deerwood Ln in Quakertown — listing photography for Cary Simons, May 2023.",
+    "Real estate photography of 434 Deerwood Ln, a stone farmhouse with a timber-framed barn loft and wooded acreage in Quakertown, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Quakertown listing in May 2023.",
+    "The photos show a fieldstone house with a covered porch, a living room with stone fireplace, picnic tables on the lawn, a vaulted timber-framed loft, a beamed room and a weathered bank barn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "434 Deerwood Ln, Quakertown — photo 1"),
-    image("main", "02-photo-02.jpg", "434 Deerwood Ln, Quakertown — photo 2"),
-    image("main", "03-photo-03.jpg", "434 Deerwood Ln, Quakertown — photo 3"),
-    image("main", "04-photo-04.jpg", "434 Deerwood Ln, Quakertown — photo 4"),
-    image("main", "05-photo-05.jpg", "434 Deerwood Ln, Quakertown — photo 5"),
-    image("main", "06-photo-06.jpg", "434 Deerwood Ln, Quakertown — photo 6"),
-    image("main", "07-photo-07.jpg", "434 Deerwood Ln, Quakertown — photo 7"),
-    image("main", "08-photo-08.jpg", "434 Deerwood Ln, Quakertown — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone farmhouse with covered porch"),
+    image("main", "02-photo-02.jpg", "Living room with stone fireplace and TV"),
+    image("main", "03-photo-03.jpg", "Lawn with picnic tables and trees"),
+    image("main", "04-photo-04.jpg", "Vaulted timber-framed loft with wood floor"),
+    image("main", "05-photo-05.jpg", "Beamed room with windows and shelving"),
+    image("main", "06-photo-06.jpg", "Farmhouse with grey barn siding on the lawn"),
+    image("main", "07-photo-07.jpg", "Weathered bank barn and stone building"),
+    image("main", "08-photo-08.jpg", "Aerial view of wooded acreage"),
   ],
 };

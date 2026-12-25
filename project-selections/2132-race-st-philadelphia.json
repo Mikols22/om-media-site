@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2132 Race St in Philadelphia — listing photography for Valerie Patterson, July 2023.",
+  "description": "Real estate photography of 2132 Race St, a modern Philadelphia home with skyline views, a sleek kitchen and a roof deck, listed by Valerie Patterson and photographed by OM Media.",
   "intro": [
-    "Photographed for Valerie Patterson's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Philadelphia listing in July 2023.",
+    "The photos show sweeping Center City skyline views, a modern kitchen with dark counters and wood cabinetry, a blue accent living room and a rooftop that looks out over the lit-up towers at dusk."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2132 Race St, Philadelphia — photo 1"
+          "alt": "Aerial view of the Philadelphia skyline"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "2132 Race St, Philadelphia — photo 2"
+          "alt": "Work area with dark counters and window view"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "2132 Race St, Philadelphia — photo 3"
+          "alt": "Modern kitchen with wood cabinets and dark counters"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "2132 Race St, Philadelphia — photo 4"
+          "alt": "Open living area with kitchen and wood floors"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "2132 Race St, Philadelphia — photo 5"
+          "alt": "Bedroom with white bedding and window"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "2132 Race St, Philadelphia — photo 6"
+          "alt": "Living room with blue accent wall, sofa and wall-mounted TV"
         },
         {
           "n": 60,
           "name": "photo-07",
-          "alt": "2132 Race St, Philadelphia — photo 7"
+          "alt": "Bathroom with wood vanity and large mirror"
         },
         {
           "n": 70,
           "name": "photo-08",
-          "alt": "2132 Race St, Philadelphia — photo 8"
+          "alt": "Rooftop view of the city skyline at dusk"
         }
       ]
     }

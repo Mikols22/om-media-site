@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "Ciocca Subaru of Philadelphia, built by Lutter, Inc. — the building from the air, the showroom and the multi-storey service bays.",
+  "description": "Commercial construction photography of Ciocca Subaru of Philadelphia, built by Lutter, Inc., showing the building beside the expressway with the Center City skyline, the showroom and the multi-storey glass-walled service and storage floors, photographed by OM Media.",
   "intro": [
-    "A dealership on the expressway with the skyline behind it, photographed for its builder from the air and inside."
+    "OM Media photographed Ciocca Subaru of Philadelphia for Lutter, Inc. in June 2023.",
+    "The photos capture the dealership from the air against the skyline, a bright showroom, a vast service floor and soaring glass walls lined with vehicle storage racks."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Ciocca Subaru of Philadelphia — photo 1"
+          "alt": "Aerial view of the dealership beside the expressway and skyline"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "Ciocca Subaru of Philadelphia — photo 2"
+          "alt": "Aerial view of the building and highway traffic"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "Ciocca Subaru of Philadelphia — photo 3"
+          "alt": "Aerial view over the city toward the skyline"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "Ciocca Subaru of Philadelphia — photo 4"
+          "alt": "Showroom with vehicle on display and seating"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "Ciocca Subaru of Philadelphia — photo 5"
+          "alt": "Open service floor with lighting"
         },
         {
           "n": 19,
           "name": "photo-06",
-          "alt": "Ciocca Subaru of Philadelphia — photo 6"
+          "alt": "Glass-walled multi-storey vehicle storage"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "Ciocca Subaru of Philadelphia — photo 7"
+          "alt": "Vehicle storage racks behind a glass façade"
         },
         {
           "n": 26,
           "name": "photo-08",
-          "alt": "Ciocca Subaru of Philadelphia — photo 8"
+          "alt": "Service bays with lifts and vehicles"
         }
       ]
     }

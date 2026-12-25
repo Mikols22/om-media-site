@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3040 Pleasant View Dr in Kunkletown — listing photography for Katie Werner, July 2023.",
+  "description": "Real estate photography of 3040 Pleasant View Dr, a grey wooded-lot cottage with a wraparound deck and a wood-beamed great room in Kunkletown, PA, listed by Katie Werner and photographed by OM Media.",
   "intro": [
-    "Photographed for Katie Werner's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Kunkletown listing in July 2023.",
+    "The photos show a deck tucked among tall trees, a vaulted wood-plank ceiling with skylights over the living area, an open loft stair and a cosy pine-panelled bedroom under the eaves."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3040 Pleasant View Dr, Kunkletown — photo 1"
+          "alt": "Grey cottage on a wooded lot with a wide wooden deck"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "3040 Pleasant View Dr, Kunkletown — photo 2"
+          "alt": "Side view of the cottage and deck surrounded by trees"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "3040 Pleasant View Dr, Kunkletown — photo 3"
+          "alt": "Covered porch with white rocking chair and blue Adirondack chairs"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "3040 Pleasant View Dr, Kunkletown — photo 4"
+          "alt": "Great room with vaulted wood-plank ceiling, skylights and fireplace wall"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "3040 Pleasant View Dr, Kunkletown — photo 5"
+          "alt": "Open staircase rising to a loft under a timber ceiling"
         },
         {
           "n": 14,
           "name": "photo-06",
-          "alt": "3040 Pleasant View Dr, Kunkletown — photo 6"
+          "alt": "Living area with sofa, fireplace and large windows to the woods"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "3040 Pleasant View Dr, Kunkletown — photo 7"
+          "alt": "Bedroom under a sloped pine-panelled ceiling"
         },
         {
           "n": 19,
           "name": "photo-08",
-          "alt": "3040 Pleasant View Dr, Kunkletown — photo 8"
+          "alt": "White bathroom with marble-look tiled shower"
         }
       ]
     }

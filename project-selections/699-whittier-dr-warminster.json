@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "699 Whittier Dr in Warminster — listing photography for Cary Simons, June 2023.",
+  "description": "Real estate photography of 699 Whittier Dr, a two-storey home with a deck and large yard in Warminster, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Warminster listing in June 2023.",
+    "The photos show a home set back on a wide lawn with a long driveway, a bright entry, a wood-panelled family room and a rear deck overlooking the green backyard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "699 Whittier Dr, Warminster — photo 1"
+          "alt": "Home on a wide lawn with long driveway"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "699 Whittier Dr, Warminster — photo 2"
+          "alt": "Front entry with glass storm door"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "699 Whittier Dr, Warminster — photo 3"
+          "alt": "Dining room with chandelier and window"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "699 Whittier Dr, Warminster — photo 4"
+          "alt": "Wood-panelled family room"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "699 Whittier Dr, Warminster — photo 5"
+          "alt": "Bedroom with window and desk"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "699 Whittier Dr, Warminster — photo 6"
+          "alt": "Rear of the home with wooden deck"
         },
         {
           "n": 20,
           "name": "photo-07",
-          "alt": "699 Whittier Dr, Warminster — photo 7"
+          "alt": "Backyard lawn with trees"
         },
         {
           "n": 23,
           "name": "photo-08",
-          "alt": "699 Whittier Dr, Warminster — photo 8"
+          "alt": "Front lawn and driveway on a sunny day"
         }
       ]
     }

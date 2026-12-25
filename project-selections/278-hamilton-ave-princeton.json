@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "278 Hamilton Ave in Princeton — listing photography for Yael Zakut, June 2023.",
+  "description": "Real estate photography of 278 Hamilton Ave, a cottage with a white kitchen, hardwood floors and a leafy yard in Princeton, NJ, listed by Yael Zakut and photographed by OM Media.",
   "intro": [
-    "Photographed for Yael Zakut's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Princeton listing in June 2023.",
+    "The photos show a charming home behind mature trees, a green yard, a white kitchen with stainless appliances, sunny rooms with hardwood floors and a finished lower level."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "278 Hamilton Ave, Princeton — photo 1"
+          "alt": "Home behind mature trees with driveway"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "278 Hamilton Ave, Princeton — photo 2"
+          "alt": "Green backyard with trees"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "278 Hamilton Ave, Princeton — photo 3"
+          "alt": "Detached garage beside the house"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "278 Hamilton Ave, Princeton — photo 4"
+          "alt": "White kitchen with stainless appliances"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "278 Hamilton Ave, Princeton — photo 5"
+          "alt": "Bright room with hardwood floors and windows"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "278 Hamilton Ave, Princeton — photo 6"
+          "alt": "Bedroom with sloped ceiling and hardwood floor"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "278 Hamilton Ave, Princeton — photo 7"
+          "alt": "Wood-panelled hallway with red door"
         },
         {
           "n": 21,
           "name": "photo-08",
-          "alt": "278 Hamilton Ave, Princeton — photo 8"
+          "alt": "Finished lower level with carpet"
         }
       ]
     }

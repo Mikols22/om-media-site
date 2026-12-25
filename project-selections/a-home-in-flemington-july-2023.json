@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-flemington-july-2023",
-  "title": "A Home in Flemington — July 2023",
+  "title": "A Fresh Modern Townhome with a Garden Deck — Flemington",
   "type": "Commercial",
   "locality": "Flemington, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Flemington, photographed in July 2023.",
+  "description": "Photography of a refreshed townhome with a bright white interior, finished lower level and wraparound deck in Flemington, NJ, photographed by OM Media.",
   "intro": [
-    "Residential photography in Flemington: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Flemington home in July 2023.",
+    "The photos show a crisp white kitchen and living room with a fireplace, a fully finished lower level, a modern glass shower and a cedar-toned deck looking onto a green yard."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Flemington — photo 1"
+          "alt": "Townhome exterior with garage and front lawn"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A home in Flemington — photo 2"
+          "alt": "Rear of the home with a cedar-toned deck"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "A home in Flemington — photo 3"
+          "alt": "Dining area with white walls and wood floors"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "A home in Flemington — photo 4"
+          "alt": "Living room with fireplace, ceiling fan and white sofa"
         },
         {
           "n": 21,
           "name": "photo-05",
-          "alt": "A home in Flemington — photo 5"
+          "alt": "White kitchen with stainless appliances and slider to the deck"
         },
         {
           "n": 26,
           "name": "photo-06",
-          "alt": "A home in Flemington — photo 6"
+          "alt": "Finished lower level with recessed lighting"
         },
         {
           "n": 31,
           "name": "photo-07",
-          "alt": "A home in Flemington — photo 7"
+          "alt": "Bathroom with glass shower and white vanity"
         },
         {
           "n": 36,
           "name": "photo-08",
-          "alt": "A home in Flemington — photo 8"
+          "alt": "Wraparound deck overlooking a green yard and trees"
         }
       ]
     }

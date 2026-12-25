@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2012-frankford-ave-philadelphia",
   title: "2012 Frankford Ave, Philadelphia",
   description:
-    "2012 Frankford Ave in Philadelphia — listing photography for Cary Simons, July 2023.",
+    "Real estate photography of 2012 Frankford Ave, a modern Fishtown condo with an open kitchen and city views in Philadelphia, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Philadelphia listing in July 2023.",
+    "The photos show a contemporary building with a geometric façade, an open living and kitchen space with hardwood floors, a bedroom with a green accent wall and a terrace looking out over the street.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2012 Frankford Ave, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "2012 Frankford Ave, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "2012 Frankford Ave, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "2012 Frankford Ave, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "2012 Frankford Ave, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "2012 Frankford Ave, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "2012 Frankford Ave, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "2012 Frankford Ave, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Modern condo building with geometric dark façade"),
+    image("main", "02-photo-02.jpg", "Open living area with red throw and kitchen island"),
+    image("main", "03-photo-03.jpg", "Living room with grey sectional and kitchen beyond"),
+    image("main", "04-photo-04.jpg", "Kitchen with dark cabinets and stainless appliances"),
+    image("main", "05-photo-05.jpg", "Bathroom with white shower curtain and vanity"),
+    image("main", "06-photo-06.jpg", "Bedroom with green accent wall and colourful quilt"),
+    image("main", "07-photo-07.jpg", "Terrace view over neighbouring rooftops"),
+    image("main", "08-photo-08.jpg", "Street view with shops and the building"),
   ],
 };

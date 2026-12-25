@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "launch-event-be-susan-design",
-  title: "A Launch Event — Be Susan Design",
+  title: "A Pink-Themed Launch Celebration — Be Susan Design",
   description:
-    "A launch event at Be Susan Design's showroom in Holicong.",
+    "Event photography of a launch celebration at Be Susan Design's showroom in Holicong, PA, with guests in pink and black gathered for group portraits, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,15 +42,16 @@ export const project: Project = {
   ],
 
   intro: [
-    "An evening event in a design showroom, with the guests, the host and the rooms all photographed for the studio's social channels.",
+    "OM Media photographed this Be Susan Design launch event in May 2023.",
+    "The photos capture guests dressed in bright pink and black, group portraits outside and inside the showroom, and warm candid moments between friends.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Launch Event — Be Susan Design — photo 1"),
-    image("main", "02-photo-02.jpg", "A Launch Event — Be Susan Design — photo 2"),
-    image("main", "03-photo-03.jpg", "A Launch Event — Be Susan Design — photo 3"),
-    image("main", "04-photo-04.jpg", "A Launch Event — Be Susan Design — photo 4"),
-    image("main", "05-photo-05.jpg", "A Launch Event — Be Susan Design — photo 5"),
-    image("main", "06-photo-06.jpg", "A Launch Event — Be Susan Design — photo 6"),
+    image("main", "01-photo-01.jpg", "Group portrait of guests outside the showroom"),
+    image("main", "02-photo-02.jpg", "Guests in pink and black posing together indoors"),
+    image("main", "03-photo-03.jpg", "Group portrait in the showroom with decor"),
+    image("main", "04-photo-04.jpg", "Two guests smiling together in pink and black"),
+    image("main", "05-photo-05.jpg", "Guests posing beside an event display"),
+    image("main", "06-photo-06.jpg", "Portrait of a guest in a black lace top"),
   ],
 };

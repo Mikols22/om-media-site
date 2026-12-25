@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "Industrial workshop spaces in Philadelphia, photographed for Ford 3 Architects — foundry tools, benches and makers at work.",
+  "description": "Architectural and documentary photography of industrial workshop and studio spaces in Philadelphia for Ford 3 Architects, showing foundry equipment, woodworking benches and makers at work, photographed by OM Media.",
   "intro": [
-    "Working spaces rather than showrooms: a metal shop and a woodworking studio, photographed with the people who use them."
+    "OM Media photographed these Philadelphia workshops for Ford 3 Architects across June and July 2023.",
+    "The photos capture a working foundry with crucibles and castings, precise woodworking and joinery in progress, close-up details of tools and patterns, and the brick industrial building that houses it all."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Workshop and Studio — Ford 3 Architects — photo 1"
+          "alt": "Foundry floor with furnace, tools and equipment"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "A Workshop and Studio — Ford 3 Architects — photo 2"
+          "alt": "Craftsman in protective gear working in the foundry"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "A Workshop and Studio — Ford 3 Architects — photo 3"
+          "alt": "Close-up of cast metal letters and patterns"
         },
         {
           "n": 24,
           "name": "photo-04",
-          "alt": "A Workshop and Studio — Ford 3 Architects — photo 4"
+          "alt": "Metal casting on a workbench"
         },
         {
           "n": 31,
           "name": "photo-05",
-          "alt": "A Workshop and Studio — Ford 3 Architects — photo 5"
+          "alt": "Red cast sculpture form in the workshop"
         },
         {
           "n": 39,
           "name": "photo-06",
-          "alt": "A Workshop and Studio — Ford 3 Architects — photo 6"
+          "alt": "Close-up of a rough cast metal piece"
         },
         {
           "n": 46,
           "name": "photo-07",
-          "alt": "A Workshop and Studio — Ford 3 Architects — photo 7"
+          "alt": "Metal letter castings laid out on a rack"
         },
         {
           "n": 54,
           "name": "photo-08",
-          "alt": "A Workshop and Studio — Ford 3 Architects — photo 8"
+          "alt": "Kiln opening glowing with heat"
         }
       ]
     },
@@ -83,42 +84,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Workshop and Studio — Ford 3 Architects — photo 1"
+          "alt": "Woodworker at a bench in a bright workshop"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "A Workshop and Studio — Ford 3 Architects — photo 2"
+          "alt": "Craftsman working at a machine on a blue workbench"
         },
         {
           "n": 22,
           "name": "photo-03",
-          "alt": "A Workshop and Studio — Ford 3 Architects — photo 3"
+          "alt": "Close-up of wooden joinery and clamps"
         },
         {
           "n": 32,
           "name": "photo-04",
-          "alt": "A Workshop and Studio — Ford 3 Architects — photo 4"
+          "alt": "Metal hardware piece resting on a wood surface"
         },
         {
           "n": 42,
           "name": "photo-05",
-          "alt": "A Workshop and Studio — Ford 3 Architects — photo 5"
+          "alt": "Woodworker assembling a piece by hand"
         },
         {
           "n": 52,
           "name": "photo-06",
-          "alt": "A Workshop and Studio — Ford 3 Architects — photo 6"
+          "alt": "Workshop bench with tools and materials"
         },
         {
           "n": 63,
           "name": "photo-07",
-          "alt": "A Workshop and Studio — Ford 3 Architects — photo 7"
+          "alt": "Woodworking machine in the studio"
         },
         {
           "n": 73,
           "name": "photo-08",
-          "alt": "A Workshop and Studio — Ford 3 Architects — photo 8"
+          "alt": "Brick industrial building on a city street"
         }
       ]
     }

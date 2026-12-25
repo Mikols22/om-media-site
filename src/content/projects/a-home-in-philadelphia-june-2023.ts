@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-philadelphia-june-2023",
-  title: "A Home in Philadelphia — June 2023",
+  title: "A Sleek Designer Residence with Custom Walnut Millwork — Philadelphia",
   description:
-    "A home in Philadelphia, photographed in June 2023.",
+    "Interior photography of a contemporary Philadelphia residence with custom walnut cabinetry, sculptural furniture and minimalist baths, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Philadelphia residence in June 2023.",
+    "The photos highlight warm walnut built-ins and kitchen millwork, a curved blue sofa, a vertical slat screen and refined bathroom details.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Long hallway with art and wood floors"),
+    image("main", "02-photo-02.jpg", "Black-and-white vertical slat screen"),
+    image("main", "03-photo-03.jpg", "Living room with curved blue sofa and built-in shelving"),
+    image("main", "04-photo-04.jpg", "Walnut built-in cabinetry with display shelves"),
+    image("main", "05-photo-05.jpg", "Open kitchen with walnut cabinets and black accents"),
+    image("main", "06-photo-06.jpg", "Bathroom vanity with walnut cabinet and backlit mirror"),
+    image("main", "07-photo-07.jpg", "Bathroom corner with pendant light and dark counter"),
+    image("main", "08-photo-08.jpg", "Black wall-mounted fixture on a white wall"),
   ],
 };

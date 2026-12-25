@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "720 S 2nd St #G in Philadelphia — listing photography for Melanie Stecura, July 2023.",
+  "description": "Real estate photography of 720 S 2nd St #G, a new-construction Philadelphia home with a grey and marble kitchen, black pendant lights and modern finishes, listed by Melanie Stecura and photographed by OM Media.",
   "intro": [
-    "Photographed for Melanie Stecura's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Philadelphia listing in July 2023.",
+    "Highlights include a sleek grey kitchen with marble waterfall island and black pendants, a white range set against a marble backsplash and bright, minimalist bedrooms and baths."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "720 S 2nd St #G, Philadelphia — photo 1"
+          "alt": "Living area with black-framed windows opening to the kitchen"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "720 S 2nd St #G, Philadelphia — photo 2"
+          "alt": "Grey kitchen with marble island and black pendant lights"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "720 S 2nd St #G, Philadelphia — photo 3"
+          "alt": "Range hood and pendant over the marble counters"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "720 S 2nd St #G, Philadelphia — photo 4"
+          "alt": "White range against a marble-look backsplash"
         },
         {
           "n": 29,
           "name": "photo-05",
-          "alt": "720 S 2nd St #G, Philadelphia — photo 5"
+          "alt": "Kitchen island with pendants and grey cabinetry"
         },
         {
           "n": 36,
           "name": "photo-06",
-          "alt": "720 S 2nd St #G, Philadelphia — photo 6"
+          "alt": "Bathroom vanity with backlit mirror"
         },
         {
           "n": 43,
           "name": "photo-07",
-          "alt": "720 S 2nd St #G, Philadelphia — photo 7"
+          "alt": "Hallway with black stair railing and bathroom beyond"
         },
         {
           "n": 50,
           "name": "photo-08",
-          "alt": "720 S 2nd St #G, Philadelphia — photo 8"
+          "alt": "Bright empty bedroom with black-framed windows"
         }
       ]
     }

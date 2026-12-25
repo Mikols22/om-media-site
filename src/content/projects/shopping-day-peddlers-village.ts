@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "shopping-day-peddlers-village",
   title: "A Day at Peddler's Village",
   description:
-    "Lifestyle pictures at Peddler's Village — friends shopping, lunch on the terrace and the shops in summer.",
+    "Lifestyle photography at Peddler's Village in New Hope, PA, showing friends shopping, sharing lunch on a garden terrace and riding the carousel in summer, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Made for the village's marketing: models moving through the shops and gardens, a lunch on the patio and the small details that make a day out.",
+    "OM Media photographed this summer lifestyle shoot at Peddler's Village in July 2023.",
+    "The set follows a day out through boutique shops, brick garden paths, a lively terrace lunch, the village green and the carousel.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Day at Peddler's Village — photo 1"),
-    image("main", "02-photo-02.jpg", "A Day at Peddler's Village — photo 2"),
-    image("main", "03-photo-03.jpg", "A Day at Peddler's Village — photo 3"),
-    image("main", "04-photo-04.jpg", "A Day at Peddler's Village — photo 4"),
-    image("main", "05-photo-05.jpg", "A Day at Peddler's Village — photo 5"),
-    image("main", "06-photo-06.jpg", "A Day at Peddler's Village — photo 6"),
-    image("main", "07-photo-07.jpg", "A Day at Peddler's Village — photo 7"),
-    image("main", "08-photo-08.jpg", "A Day at Peddler's Village — photo 8"),
+    image("main", "01-photo-01.jpg", "Friends browsing a bright boutique interior"),
+    image("main", "02-photo-02.jpg", "Two women looking at clothing in a shop"),
+    image("main", "03-photo-03.jpg", "Shoppers resting on a bench outside a shop with bags"),
+    image("main", "04-photo-04.jpg", "Friends walking a brick garden path under an American flag"),
+    image("main", "05-photo-05.jpg", "Group laughing over lunch on a stone terrace"),
+    image("main", "06-photo-06.jpg", "Friends strolling past colourful shopfronts with bags"),
+    image("main", "07-photo-07.jpg", "Child running across the green village lawn by a gazebo"),
+    image("main", "08-photo-08.jpg", "Riders on the carousel's painted horses"),
   ],
 };

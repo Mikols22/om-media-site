@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "hotel-washington-dc",
-  title: "A Hotel — Washington, DC",
+  title: "A Downtown Hotel Lobby and Restaurant — Washington, DC",
   description:
-    "The lobby, lounge and restaurant at a downtown Washington hotel.",
+    "Hospitality photography of a downtown hotel in Washington, DC, showing its glass-walled restaurant, garden terrace dining and lounge, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,14 +36,15 @@ export const project: Project = {
 
 
   intro: [
-    "A contemporary hotel shot at its public spaces — the glazed lounge, the dining room and the terrace.",
+    "OM Media photographed this Washington hotel in June 2023.",
+    "The photos capture a terrace framed by planters, a dining room behind floor-to-ceiling glass and polished, modern seating areas inside.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Hotel — Washington, DC — photo 1"),
-    image("main", "02-photo-02.jpg", "A Hotel — Washington, DC — photo 2"),
-    image("main", "03-photo-03.jpg", "A Hotel — Washington, DC — photo 3"),
-    image("main", "04-photo-04.jpg", "A Hotel — Washington, DC — photo 4"),
-    image("main", "05-photo-05.jpg", "A Hotel — Washington, DC — photo 5"),
+    image("main", "01-photo-01.jpg", "Hotel exterior with glass-walled restaurant and terrace"),
+    image("main", "02-photo-02.jpg", "Covered terrace dining beside planters"),
+    image("main", "03-photo-03.jpg", "Outdoor tables surrounded by greenery"),
+    image("main", "04-photo-04.jpg", "Restaurant dining room with dark furniture and windows"),
+    image("main", "05-photo-05.jpg", "Glass-walled dining space with city view"),
   ],
 };

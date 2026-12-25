@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2951-holicong-rd-doylestown",
   title: "2951 Holicong Rd, Doylestown",
   description:
-    "2951 Holicong Rd in Doylestown — listing photography for Dana Lansing, June 2023.",
+    "Real estate photography of 2951 Holicong Rd, a Victorian estate with a turret, wraparound porch and koi-pond gardens in Doylestown, PA, listed by Dana Lansing and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dana Lansing's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Doylestown listing in June 2023.",
+    "The aerial and ground photos show a white Victorian with a turret and green trim, a curving drive, landscaped stone gardens with a pond and wide green grounds with a red barn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2951 Holicong Rd, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "2951 Holicong Rd, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "2951 Holicong Rd, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "2951 Holicong Rd, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "2951 Holicong Rd, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "2951 Holicong Rd, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "2951 Holicong Rd, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "2951 Holicong Rd, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Victorian home with turret and curving drive"),
+    image("main", "02-photo-02.jpg", "Aerial view of the home and gardens"),
+    image("main", "03-photo-03.jpg", "Stone garden with pond and paths"),
+    image("main", "04-photo-04.jpg", "Close-up of a gable with green trim and decorative window"),
+    image("main", "05-photo-05.jpg", "Victorian home with wraparound porch from above"),
+    image("main", "06-photo-06.jpg", "Aerial view of the estate and red barn"),
+    image("main", "07-photo-07.jpg", "Front of the Victorian with landscaped beds"),
+    image("main", "08-photo-08.jpg", "Aerial view of the home among trees"),
   ],
 };

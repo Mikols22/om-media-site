@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "480 Morris Rd in Blue Bell — listing photography for Wendie Steffens, May 2023.",
+  "description": "Real estate photography of 480 Morris Rd, a brick farmhouse with a wraparound porch, marble bath and stone wine cellar in Blue Bell, PA, listed by Wendie Steffens and photographed by OM Media.",
   "intro": [
-    "Photographed for Wendie Steffens's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Blue Bell listing in May 2023.",
+    "The photos show a brick home with a wraparound porch on a curving drive, a wallpapered entry with a black door, a library with built-ins, a marble bath with freestanding tub and an arched stone wine cellar."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "480 Morris Rd, Blue Bell — photo 1"
+          "alt": "Brick farmhouse with wraparound porch and curving drive"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "480 Morris Rd, Blue Bell — photo 2"
+          "alt": "Entry with black door and patterned wallpaper"
         },
         {
           "n": 23,
           "name": "photo-03",
-          "alt": "480 Morris Rd, Blue Bell — photo 3"
+          "alt": "Bar nook with exposed brick and pendant"
         },
         {
           "n": 34,
           "name": "photo-04",
-          "alt": "480 Morris Rd, Blue Bell — photo 4"
+          "alt": "Library with built-in bookshelves"
         },
         {
           "n": 44,
           "name": "photo-05",
-          "alt": "480 Morris Rd, Blue Bell — photo 5"
+          "alt": "Marble bathroom with freestanding tub and glass shower"
         },
         {
           "n": 55,
           "name": "photo-06",
-          "alt": "480 Morris Rd, Blue Bell — photo 6"
+          "alt": "Bedroom with wood armoire and windows"
         },
         {
           "n": 66,
           "name": "photo-07",
-          "alt": "480 Morris Rd, Blue Bell — photo 7"
+          "alt": "Stone wine cellar with arched ceiling"
         },
         {
           "n": 77,
           "name": "photo-08",
-          "alt": "480 Morris Rd, Blue Bell — photo 8"
+          "alt": "Dog resting in the grass beneath a tree"
         }
       ]
     }

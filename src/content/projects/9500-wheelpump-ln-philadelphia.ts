@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "9500-wheelpump-ln-philadelphia",
   title: "9500 Wheelpump Ln, Philadelphia",
   description:
-    "9500 Wheelpump Ln in Philadelphia — listing photography for Valerie Patterson, June 2023.",
+    "Real estate photography of 9500 Wheelpump Ln, a stone Tudor with a library, leaded-glass windows and a spiral stair in Philadelphia, PA, listed by Valerie Patterson and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Valerie Patterson's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Philadelphia listing in June 2023.",
+    "The photos show a fieldstone Tudor with a tall chimney and slate roof, lush gardens, a library with floor-to-ceiling bookshelves and fireplace, leaded-glass casement windows and a spiralling iron stair.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "9500 Wheelpump Ln, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "9500 Wheelpump Ln, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "9500 Wheelpump Ln, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "9500 Wheelpump Ln, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "9500 Wheelpump Ln, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "9500 Wheelpump Ln, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "9500 Wheelpump Ln, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "9500 Wheelpump Ln, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Fieldstone Tudor façade with arched door"),
+    image("main", "02-photo-02.jpg", "Garden bench beneath tall trees"),
+    image("main", "03-photo-03.jpg", "Stone Tudor with tall chimney and steep roof"),
+    image("main", "04-photo-04.jpg", "Library with built-in bookshelves and fireplace"),
+    image("main", "05-photo-05.jpg", "Leaded-glass casement windows"),
+    image("main", "06-photo-06.jpg", "White room with black-framed windows"),
+    image("main", "07-photo-07.jpg", "Tiled bathroom with window"),
+    image("main", "08-photo-08.jpg", "Spiral staircase with iron railing"),
   ],
 };

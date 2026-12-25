@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "78 Bittersweet Dr in Doylestown — listing photography for Sarah Peters, May 2023.",
+  "description": "Real estate photography of 78 Bittersweet Dr, a brick colonial with a red dining room, terraced gardens and patio in Doylestown, PA, listed by Sarah Peters and photographed by OM Media.",
   "intro": [
-    "Photographed for Sarah Peters's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Doylestown listing in May 2023.",
+    "The photos show a brick colonial among flowering trees, a red dining room with a glass table, a bright foyer, a laundry room with green walls, a stone patio with dining sets and an aerial view of the pool and gardens."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "78 Bittersweet Dr, Doylestown — photo 1"
+          "alt": "Brick colonial with flowering trees"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "78 Bittersweet Dr, Doylestown — photo 2"
+          "alt": "Dining room with red walls and glass table"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "78 Bittersweet Dr, Doylestown — photo 3"
+          "alt": "Foyer with wainscoting and staircase"
         },
         {
           "n": 30,
           "name": "photo-04",
-          "alt": "78 Bittersweet Dr, Doylestown — photo 4"
+          "alt": "Laundry room with green walls and washer"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "78 Bittersweet Dr, Doylestown — photo 5"
+          "alt": "Bedroom with dark bed frame and windows"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "78 Bittersweet Dr, Doylestown — photo 6"
+          "alt": "Patio with dining table and terraced gardens"
         },
         {
           "n": 59,
           "name": "photo-07",
-          "alt": "78 Bittersweet Dr, Doylestown — photo 7"
+          "alt": "Outdoor lounge and dining on the patio"
         },
         {
           "n": 69,
           "name": "photo-08",
-          "alt": "78 Bittersweet Dr, Doylestown — photo 8"
+          "alt": "Aerial view of the home, pool and gardens"
         }
       ]
     }

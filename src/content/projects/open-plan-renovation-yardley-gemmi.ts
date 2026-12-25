@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "open-plan-renovation-yardley-gemmi",
-  title: "An Open-Plan Renovation — Yardley",
+  title: "A Light-Filled Open-Plan Renovation — Yardley",
   description:
-    "An open-plan renovation in Yardley by Gemmi Construction, styled by Be Susan Design — steel-framed glass, a long dining table and a white kitchen.",
+    "Interior photography of an open-plan home renovation in Yardley, PA, by Gemmi Construction and styled by Be Susan Design, with steel-framed glass, a long dining table and a white kitchen, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -48,17 +48,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Walls came down and steel-framed glass went in, joining kitchen, dining and living into one bright run.",
+    "OM Media photographed this Yardley renovation in May 2023.",
+    "The photos show a dining room framed by black steel-and-glass partitions, a crisp white kitchen with pendant lights, a dark wood sideboard, and a serene primary bedroom under a vaulted ceiling.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "An Open-Plan Renovation — Yardley — photo 1"),
-    image("main", "02-photo-02.jpg", "An Open-Plan Renovation — Yardley — photo 2"),
-    image("main", "03-photo-03.jpg", "An Open-Plan Renovation — Yardley — photo 3"),
-    image("main", "04-photo-04.jpg", "An Open-Plan Renovation — Yardley — photo 4"),
-    image("main", "05-photo-05.jpg", "An Open-Plan Renovation — Yardley — photo 5"),
-    image("main", "06-photo-06.jpg", "An Open-Plan Renovation — Yardley — photo 6"),
-    image("main", "07-photo-07.jpg", "An Open-Plan Renovation — Yardley — photo 7"),
-    image("main", "08-photo-08.jpg", "An Open-Plan Renovation — Yardley — photo 8"),
+    image("main", "01-photo-01.jpg", "Dining room with long table and black steel-framed glass wall"),
+    image("main", "02-photo-02.jpg", "Dining table with white chairs and pendant light"),
+    image("main", "03-photo-03.jpg", "Dark sideboard with framed botanical art"),
+    image("main", "04-photo-04.jpg", "White kitchen with open shelving"),
+    image("main", "05-photo-05.jpg", "White kitchen island with pendant lights and vases"),
+    image("main", "06-photo-06.jpg", "Doorway view into the dining area"),
+    image("main", "07-photo-07.jpg", "Vaulted primary bedroom with four-poster bed"),
+    image("main", "08-photo-08.jpg", "White kitchen counter beneath windows"),
   ],
 };

@@ -1,6 +1,6 @@
 {
   "slug": "launch-event-be-susan-design",
-  "title": "A Launch Event — Be Susan Design",
+  "title": "A Pink-Themed Launch Celebration — Be Susan Design",
   "type": "Commercial",
   "locality": "Holicong, PA",
   "client": {
@@ -14,9 +14,10 @@
   "services": [
     "Event photography"
   ],
-  "description": "A launch event at Be Susan Design's showroom in Holicong.",
+  "description": "Event photography of a launch celebration at Be Susan Design's showroom in Holicong, PA, with guests in pink and black gathered for group portraits, photographed by OM Media.",
   "intro": [
-    "An evening event in a design showroom, with the guests, the host and the rooms all photographed for the studio's social channels."
+    "OM Media photographed this Be Susan Design launch event in May 2023.",
+    "The photos capture guests dressed in bright pink and black, group portraits outside and inside the showroom, and warm candid moments between friends."
   ],
   "shoots": [
     {
@@ -31,32 +32,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Launch Event — Be Susan Design — photo 1"
+          "alt": "Group portrait of guests outside the showroom"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A Launch Event — Be Susan Design — photo 2"
+          "alt": "Guests in pink and black posing together indoors"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "A Launch Event — Be Susan Design — photo 3"
+          "alt": "Group portrait in the showroom with decor"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "A Launch Event — Be Susan Design — photo 4"
+          "alt": "Two guests smiling together in pink and black"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "A Launch Event — Be Susan Design — photo 5"
+          "alt": "Guests posing beside an event display"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "A Launch Event — Be Susan Design — photo 6"
+          "alt": "Portrait of a guest in a black lace top"
         }
       ]
     }

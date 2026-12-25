@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "727 S 7th St in Philadelphia — listing photography for Jason Kravitz, July 2023.",
+  "description": "Real estate photography of 727 S 7th St, a brick Bella Vista building with carved woodwork, bright bay-window rooms and skyline views in Philadelphia, PA, listed by Jason Kravitz and photographed by OM Media.",
   "intro": [
-    "Photographed for Jason Kravitz's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Philadelphia listing in May and July 2023.",
+    "The photos show a classic brick corner building, ornate carved wood columns, a bay-window dining nook, a modern white kitchen, bedrooms with blue accents and a rooftop view of the Center City skyline."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "727 S 7th St, Philadelphia — photo 1"
+          "alt": "Brick façade with a dark green front door"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "727 S 7th St, Philadelphia — photo 2"
+          "alt": "Living area with carved wood archway and dining table"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "727 S 7th St, Philadelphia — photo 3"
+          "alt": "Close-up of an ornate carved wood column capital"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "727 S 7th St, Philadelphia — photo 4"
+          "alt": "Kitchen with wood cabinets, dark counters and window"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "727 S 7th St, Philadelphia — photo 5"
+          "alt": "Kitchen sink with teal vase and dark counter"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "727 S 7th St, Philadelphia — photo 6"
+          "alt": "Bedroom with wood dresser and framed art"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "727 S 7th St, Philadelphia — photo 7"
+          "alt": "Bathroom with walk-in shower and white tile"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "727 S 7th St, Philadelphia — photo 8"
+          "alt": "Utility room with stacked washer and dryer"
         }
       ]
     },
@@ -83,42 +84,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "727 S 7th St, Philadelphia — photo 1"
+          "alt": "Brick corner building on a tree-lined street"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "727 S 7th St, Philadelphia — photo 2"
+          "alt": "Bay-window dining nook with round table and red shades"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "727 S 7th St, Philadelphia — photo 3"
+          "alt": "Open kitchen and living area with island"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "727 S 7th St, Philadelphia — photo 4"
+          "alt": "Living room with blue armchair and patterned pillows"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "727 S 7th St, Philadelphia — photo 5"
+          "alt": "White kitchen with long island and pendant lights"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "727 S 7th St, Philadelphia — photo 6"
+          "alt": "Bedroom with chandelier, navy bedding and bay windows"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "727 S 7th St, Philadelphia — photo 7"
+          "alt": "Bathroom with white vanity and glass shower"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "727 S 7th St, Philadelphia — photo 8"
+          "alt": "Rooftop view of the Philadelphia skyline"
         }
       ]
     }

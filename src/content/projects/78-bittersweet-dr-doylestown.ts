@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "78-bittersweet-dr-doylestown",
   title: "78 Bittersweet Dr, Doylestown",
   description:
-    "78 Bittersweet Dr in Doylestown — listing photography for Sarah Peters, May 2023.",
+    "Real estate photography of 78 Bittersweet Dr, a brick colonial with a red dining room, terraced gardens and patio in Doylestown, PA, listed by Sarah Peters and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Sarah Peters's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Doylestown listing in May 2023.",
+    "The photos show a brick colonial among flowering trees, a red dining room with a glass table, a bright foyer, a laundry room with green walls, a stone patio with dining sets and an aerial view of the pool and gardens.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "78 Bittersweet Dr, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "78 Bittersweet Dr, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "78 Bittersweet Dr, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "78 Bittersweet Dr, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "78 Bittersweet Dr, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "78 Bittersweet Dr, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "78 Bittersweet Dr, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "78 Bittersweet Dr, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick colonial with flowering trees"),
+    image("main", "02-photo-02.jpg", "Dining room with red walls and glass table"),
+    image("main", "03-photo-03.jpg", "Foyer with wainscoting and staircase"),
+    image("main", "04-photo-04.jpg", "Laundry room with green walls and washer"),
+    image("main", "05-photo-05.jpg", "Bedroom with dark bed frame and windows"),
+    image("main", "06-photo-06.jpg", "Patio with dining table and terraced gardens"),
+    image("main", "07-photo-07.jpg", "Outdoor lounge and dining on the patio"),
+    image("main", "08-photo-08.jpg", "Aerial view of the home, pool and gardens"),
   ],
 };

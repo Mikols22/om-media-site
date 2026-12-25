@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "434 Deerwood Ln in Quakertown — listing photography for Cary Simons, May 2023.",
+  "description": "Real estate photography of 434 Deerwood Ln, a stone farmhouse with a timber-framed barn loft and wooded acreage in Quakertown, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Quakertown listing in May 2023.",
+    "The photos show a fieldstone house with a covered porch, a living room with stone fireplace, picnic tables on the lawn, a vaulted timber-framed loft, a beamed room and a weathered bank barn."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "434 Deerwood Ln, Quakertown — photo 1"
+          "alt": "Stone farmhouse with covered porch"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "434 Deerwood Ln, Quakertown — photo 2"
+          "alt": "Living room with stone fireplace and TV"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "434 Deerwood Ln, Quakertown — photo 3"
+          "alt": "Lawn with picnic tables and trees"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "434 Deerwood Ln, Quakertown — photo 4"
+          "alt": "Vaulted timber-framed loft with wood floor"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "434 Deerwood Ln, Quakertown — photo 5"
+          "alt": "Beamed room with windows and shelving"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "434 Deerwood Ln, Quakertown — photo 6"
+          "alt": "Farmhouse with grey barn siding on the lawn"
         },
         {
           "n": 60,
           "name": "photo-07",
-          "alt": "434 Deerwood Ln, Quakertown — photo 7"
+          "alt": "Weathered bank barn and stone building"
         },
         {
           "n": 70,
           "name": "photo-08",
-          "alt": "434 Deerwood Ln, Quakertown — photo 8"
+          "alt": "Aerial view of wooded acreage"
         }
       ]
     }

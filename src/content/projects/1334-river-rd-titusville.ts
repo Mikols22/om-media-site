@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1334-river-rd-titusville",
   title: "1334 River Rd, Titusville",
   description:
-    "1334 River Rd in Titusville — listing photography for Revi Haviv, June 2023.",
+    "Real estate photography of 1334 River Rd, a colonial with a wraparound porch and Delaware River views in Titusville, NJ, listed by Revi Haviv and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Revi Haviv's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Titusville listing in June 2023.",
+    "The photos show a grey home with a deep front porch, aerial views over the Delaware River, exposed brick and beamed rooms, a white kitchen with navy backsplash and a marble bath with gold accents.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1334 River Rd, Titusville — photo 1"),
-    image("main", "02-photo-02.jpg", "1334 River Rd, Titusville — photo 2"),
-    image("main", "03-photo-03.jpg", "1334 River Rd, Titusville — photo 3"),
-    image("main", "04-photo-04.jpg", "1334 River Rd, Titusville — photo 4"),
-    image("main", "05-photo-05.jpg", "1334 River Rd, Titusville — photo 5"),
-    image("main", "06-photo-06.jpg", "1334 River Rd, Titusville — photo 6"),
-    image("main", "07-photo-07.jpg", "1334 River Rd, Titusville — photo 7"),
-    image("main", "08-photo-08.jpg", "1334 River Rd, Titusville — photo 8"),
+    image("main", "01-photo-01.jpg", "Grey colonial with wraparound porch and lawn"),
+    image("main", "02-photo-02.jpg", "Aerial view over the Delaware River and town"),
+    image("main", "03-photo-03.jpg", "Covered porch with stone floor"),
+    image("main", "04-photo-04.jpg", "Living room with exposed brick wall and hardwood floors"),
+    image("main", "05-photo-05.jpg", "Fireplace with brick surround and beamed ceiling"),
+    image("main", "06-photo-06.jpg", "White kitchen with navy tile backsplash"),
+    image("main", "07-photo-07.jpg", "Bathroom with marble walls and gold mirror"),
+    image("main", "08-photo-08.jpg", "Detached garage and yard with tall trees"),
   ],
 };

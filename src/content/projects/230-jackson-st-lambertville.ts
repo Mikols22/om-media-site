@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "230-jackson-st-lambertville",
   title: "230 Jackson St, Lambertville",
   description:
-    "230 Jackson St in Lambertville — listing photography for Stefan Dahlmark, June 2023.",
+    "Real estate photography of 230 Jackson St, a stone-front colonial with an outdoor kitchen pavilion, formal dining room and home office in Lambertville, NJ, listed by Stefan Dahlmark and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stefan Dahlmark's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Lambertville listing in June 2023.",
+    "Highlights include a stone and siding colonial with a three-car garage, a covered outdoor kitchen with ceiling fans, a family room with leather seating, a formal dining room with a crystal chandelier and an office under an arched window.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "230 Jackson St, Lambertville — photo 1"),
-    image("main", "02-photo-02.jpg", "230 Jackson St, Lambertville — photo 2"),
-    image("main", "03-photo-03.jpg", "230 Jackson St, Lambertville — photo 3"),
-    image("main", "04-photo-04.jpg", "230 Jackson St, Lambertville — photo 4"),
-    image("main", "05-photo-05.jpg", "230 Jackson St, Lambertville — photo 5"),
-    image("main", "06-photo-06.jpg", "230 Jackson St, Lambertville — photo 6"),
-    image("main", "07-photo-07.jpg", "230 Jackson St, Lambertville — photo 7"),
-    image("main", "08-photo-08.jpg", "230 Jackson St, Lambertville — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone-front colonial with three-car garage"),
+    image("main", "02-photo-02.jpg", "Covered outdoor kitchen and bar with ceiling fans"),
+    image("main", "03-photo-03.jpg", "Outdoor kitchen pavilion with built-in grill"),
+    image("main", "04-photo-04.jpg", "Family room with leather sofas and wood floors"),
+    image("main", "05-photo-05.jpg", "Formal dining room with china cabinet and chandelier"),
+    image("main", "06-photo-06.jpg", "Kitchen with glass pendants and breakfast area"),
+    image("main", "07-photo-07.jpg", "Bathroom with tiled backsplash and vanity"),
+    image("main", "08-photo-08.jpg", "Home office with arched window and wood desk"),
   ],
 };

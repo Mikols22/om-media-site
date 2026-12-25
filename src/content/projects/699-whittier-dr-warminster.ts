@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "699-whittier-dr-warminster",
   title: "699 Whittier Dr, Warminster",
   description:
-    "699 Whittier Dr in Warminster — listing photography for Cary Simons, June 2023.",
+    "Real estate photography of 699 Whittier Dr, a two-storey home with a deck and large yard in Warminster, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Warminster listing in June 2023.",
+    "The photos show a home set back on a wide lawn with a long driveway, a bright entry, a wood-panelled family room and a rear deck overlooking the green backyard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "699 Whittier Dr, Warminster — photo 1"),
-    image("main", "02-photo-02.jpg", "699 Whittier Dr, Warminster — photo 2"),
-    image("main", "03-photo-03.jpg", "699 Whittier Dr, Warminster — photo 3"),
-    image("main", "04-photo-04.jpg", "699 Whittier Dr, Warminster — photo 4"),
-    image("main", "05-photo-05.jpg", "699 Whittier Dr, Warminster — photo 5"),
-    image("main", "06-photo-06.jpg", "699 Whittier Dr, Warminster — photo 6"),
-    image("main", "07-photo-07.jpg", "699 Whittier Dr, Warminster — photo 7"),
-    image("main", "08-photo-08.jpg", "699 Whittier Dr, Warminster — photo 8"),
+    image("main", "01-photo-01.jpg", "Home on a wide lawn with long driveway"),
+    image("main", "02-photo-02.jpg", "Front entry with glass storm door"),
+    image("main", "03-photo-03.jpg", "Dining room with chandelier and window"),
+    image("main", "04-photo-04.jpg", "Wood-panelled family room"),
+    image("main", "05-photo-05.jpg", "Bedroom with window and desk"),
+    image("main", "06-photo-06.jpg", "Rear of the home with wooden deck"),
+    image("main", "07-photo-07.jpg", "Backyard lawn with trees"),
+    image("main", "08-photo-08.jpg", "Front lawn and driveway on a sunny day"),
   ],
 };

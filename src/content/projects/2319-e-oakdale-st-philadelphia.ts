@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2319-e-oakdale-st-philadelphia",
   title: "2319 E Oakdale St, Philadelphia",
   description:
-    "2319 E Oakdale St in Philadelphia — listing photography for Juliana Martell, June 2023.",
+    "Real estate photography of 2319 E Oakdale St, a porch-front rowhome with a fenced backyard in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Philadelphia listing in June 2023.",
+    "The photos show a covered front porch with seating, a bright living room and staircase, a kitchen with sunny yellow walls, a clean bath and a green fenced yard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2319 E Oakdale St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "2319 E Oakdale St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "2319 E Oakdale St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "2319 E Oakdale St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "2319 E Oakdale St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "2319 E Oakdale St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "2319 E Oakdale St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "2319 E Oakdale St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Front porch with chairs and house numbers"),
+    image("main", "02-photo-02.jpg", "Porch-front rowhome on the street"),
+    image("main", "03-photo-03.jpg", "Living room with staircase and ceiling fan"),
+    image("main", "04-photo-04.jpg", "Living area with windows and front door"),
+    image("main", "05-photo-05.jpg", "Kitchen with yellow walls and white cabinets"),
+    image("main", "06-photo-06.jpg", "Bathroom with shower stall and vanity"),
+    image("main", "07-photo-07.jpg", "Fenced backyard with lawn"),
+    image("main", "08-photo-08.jpg", "Backyard view toward the rear of the home"),
   ],
 };

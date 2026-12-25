@@ -1,6 +1,6 @@
 {
   "slug": "house-and-pool-ottsville-gemmi",
-  "title": "A House and Pool — Ottsville",
+  "title": "A Pool Terrace and Garden Retreat — Ottsville",
   "type": "Commercial",
   "locality": "Ottsville, PA",
   "client": {
@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A house in Ottsville by Gemmi Construction — the pool terrace, the gardens and a covered breezeway, photographed from the air.",
+  "description": "Construction photography of a house in Ottsville, PA, by Gemmi Construction, showing the pool terrace, landscaped gardens and a covered breezeway, with drone views by OM Media.",
   "intro": [
-    "A summer shoot of the outdoor work: a long pool, stone terraces and a covered walk between the house and garage."
+    "OM Media photographed this Ottsville project for Gemmi Construction in May 2023.",
+    "The photos show a white home with a slate-grey roof, a rectangular pool with lounge chairs, flowering garden beds beside a pond and a columned breezeway linking the house and garage."
   ],
   "shoots": [
     {
@@ -32,32 +33,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A House and Pool — Ottsville — photo 1"
+          "alt": "White home with pool terrace and lawn"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A House and Pool — Ottsville — photo 2"
+          "alt": "Home and landscaped grounds from a distance"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "A House and Pool — Ottsville — photo 3"
+          "alt": "Rectangular pool with black lounge chairs"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "A House and Pool — Ottsville — photo 4"
+          "alt": "Aerial view of gardens beside a pond"
         },
         {
           "n": 5,
           "name": "photo-05",
-          "alt": "A House and Pool — Ottsville — photo 5"
+          "alt": "Aerial view of pool, terrace and gardens"
         },
         {
           "n": 6,
           "name": "photo-06",
-          "alt": "A House and Pool — Ottsville — photo 6"
+          "alt": "Covered breezeway with columns beside the garage"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1334 River Rd in Titusville — listing photography for Revi Haviv, June 2023.",
+  "description": "Real estate photography of 1334 River Rd, a colonial with a wraparound porch and Delaware River views in Titusville, NJ, listed by Revi Haviv and photographed by OM Media.",
   "intro": [
-    "Photographed for Revi Haviv's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Titusville listing in June 2023.",
+    "The photos show a grey home with a deep front porch, aerial views over the Delaware River, exposed brick and beamed rooms, a white kitchen with navy backsplash and a marble bath with gold accents."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1334 River Rd, Titusville — photo 1"
+          "alt": "Grey colonial with wraparound porch and lawn"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "1334 River Rd, Titusville — photo 2"
+          "alt": "Aerial view over the Delaware River and town"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "1334 River Rd, Titusville — photo 3"
+          "alt": "Covered porch with stone floor"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "1334 River Rd, Titusville — photo 4"
+          "alt": "Living room with exposed brick wall and hardwood floors"
         },
         {
           "n": 29,
           "name": "photo-05",
-          "alt": "1334 River Rd, Titusville — photo 5"
+          "alt": "Fireplace with brick surround and beamed ceiling"
         },
         {
           "n": 36,
           "name": "photo-06",
-          "alt": "1334 River Rd, Titusville — photo 6"
+          "alt": "White kitchen with navy tile backsplash"
         },
         {
           "n": 43,
           "name": "photo-07",
-          "alt": "1334 River Rd, Titusville — photo 7"
+          "alt": "Bathroom with marble walls and gold mirror"
         },
         {
           "n": 50,
           "name": "photo-08",
-          "alt": "1334 River Rd, Titusville — photo 8"
+          "alt": "Detached garage and yard with tall trees"
         }
       ]
     }

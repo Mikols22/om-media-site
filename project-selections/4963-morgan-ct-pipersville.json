@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "4963 Morgan Ct in Pipersville — listing photography for Jeff Lavine, June 2023.",
+  "description": "Real estate photography of 4963 Morgan Ct, a colonial with a front porch, in-ground pool and pergola dining in Pipersville, PA, listed by Jeff Lavine and photographed by OM Media.",
   "intro": [
-    "Photographed for Jeff Lavine's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Pipersville listing in June 2023.",
+    "Highlights include a porch-front colonial with landscaped beds, a formal dining room with china cabinet, a cherry kitchen, a four-poster bedroom and a backyard pool with a covered pavilion."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "4963 Morgan Ct, Pipersville — photo 1"
+          "alt": "Colonial with front porch and landscaped beds"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "4963 Morgan Ct, Pipersville — photo 2"
+          "alt": "Dining room with china cabinet and chandelier"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "4963 Morgan Ct, Pipersville — photo 3"
+          "alt": "Kitchen with cherry cabinets and island"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "4963 Morgan Ct, Pipersville — photo 4"
+          "alt": "Bedroom with checked bedding and hutch"
         },
         {
           "n": 21,
           "name": "photo-05",
-          "alt": "4963 Morgan Ct, Pipersville — photo 5"
+          "alt": "Staircase with wood railing"
         },
         {
           "n": 26,
           "name": "photo-06",
-          "alt": "4963 Morgan Ct, Pipersville — photo 6"
+          "alt": "Bedroom with four-poster bed and blue walls"
         },
         {
           "n": 31,
           "name": "photo-07",
-          "alt": "4963 Morgan Ct, Pipersville — photo 7"
+          "alt": "Covered pavilion with dining set beside the pool"
         },
         {
           "n": 36,
           "name": "photo-08",
-          "alt": "4963 Morgan Ct, Pipersville — photo 8"
+          "alt": "In-ground pool and backyard"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1125-mill-rd-rydal",
   title: "1125 Mill Rd, Rydal",
   description:
-    "1125 Mill Rd in Rydal — listing photography for Team Whetzel, May 2023.",
+    "Real estate photography of 1125 Mill Rd, a stately colonial with an in-ground pool and elegant interiors in Rydal, PA, listed by Team Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Team Whetzel's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Rydal listing in May 2023.",
+    "The photos show a colonial with a curved drive, bright living spaces with fireplace, an open kitchen and dining room, a painted vanity bath, a bath with red-trimmed tile and a pool with lounge chairs.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1125 Mill Rd, Rydal — photo 1"),
-    image("main", "02-photo-02.jpg", "1125 Mill Rd, Rydal — photo 2"),
-    image("main", "03-photo-03.jpg", "1125 Mill Rd, Rydal — photo 3"),
-    image("main", "04-photo-04.jpg", "1125 Mill Rd, Rydal — photo 4"),
-    image("main", "05-photo-05.jpg", "1125 Mill Rd, Rydal — photo 5"),
-    image("main", "06-photo-06.jpg", "1125 Mill Rd, Rydal — photo 6"),
-    image("main", "07-photo-07.jpg", "1125 Mill Rd, Rydal — photo 7"),
-    image("main", "08-photo-08.jpg", "1125 Mill Rd, Rydal — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial with curved drive and landscaped lawn"),
+    image("main", "02-photo-02.jpg", "Living room with fireplace and white walls"),
+    image("main", "03-photo-03.jpg", "Dining area and kitchen with blue chairs"),
+    image("main", "04-photo-04.jpg", "Living room with leather sofa and bed area"),
+    image("main", "05-photo-05.jpg", "Bathroom with painted vanity and chandelier"),
+    image("main", "06-photo-06.jpg", "Bathroom with red-trimmed tiled tub"),
+    image("main", "07-photo-07.jpg", "In-ground pool with lounge chairs"),
+    image("main", "08-photo-08.jpg", "Bedroom with draped windows and white bedding"),
   ],
 };

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-upper-black-eddy-june-2023",
-  "title": "A Home in Upper Black Eddy — June 2023",
+  "title": "A Riverside Village Home with a Pool — Upper Black Eddy",
   "type": "Commercial",
   "locality": "Upper Black Eddy, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Upper Black Eddy, photographed in June 2023.",
+  "description": "Photography of a village home with a kidney-shaped pool, beamed kitchen and covered-bridge setting in Upper Black Eddy, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Upper Black Eddy: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Upper Black Eddy home in June 2023.",
+    "The photos show the house set beside a red covered bridge, a sunny kitchen with timber beams, a board-and-batten cottage with a blue door and a sparkling pool in a leafy yard."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Upper Black Eddy — photo 1"
+          "alt": "Aerial view of the home, pool and outbuildings"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "A home in Upper Black Eddy — photo 2"
+          "alt": "Home on a stone-walled lot among trees"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "A home in Upper Black Eddy — photo 3"
+          "alt": "Porch view toward a red covered bridge"
         },
         {
           "n": 26,
           "name": "photo-04",
-          "alt": "A home in Upper Black Eddy — photo 4"
+          "alt": "Kitchen with timber beams and breakfast table by windows"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "A home in Upper Black Eddy — photo 5"
+          "alt": "Bathroom with wood vanity and window to the garden"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "A home in Upper Black Eddy — photo 6"
+          "alt": "Board-and-batten cottage with blue door"
         },
         {
           "n": 51,
           "name": "photo-07",
-          "alt": "A home in Upper Black Eddy — photo 7"
+          "alt": "Kidney-shaped pool in a green yard"
         },
         {
           "n": 59,
           "name": "photo-08",
-          "alt": "A home in Upper Black Eddy — photo 8"
+          "alt": "Home beside the covered bridge and lane"
         }
       ]
     }

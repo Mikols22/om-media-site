@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2302 Parrish St in Philadelphia — listing photography for Team Whetzel, June 2023.",
+  "description": "Real estate photography of 2302 Parrish St, a red-brick Fairmount rowhome with a clawfoot tub, an indoor tree atrium and a roof deck in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Philadelphia listing in June 2023.",
+    "The photos show an arched grey front door set in red brick, a dining room with fireplace, a white kitchen, a glass atrium with a living tree, a curving wood banister, a clawfoot tub with navy accents and a furnished roof deck."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2302 Parrish St, Philadelphia — photo 1"
+          "alt": "Red-brick façade with arched grey front door"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "2302 Parrish St, Philadelphia — photo 2"
+          "alt": "Dining room with wood table, chandelier and fireplace"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "2302 Parrish St, Philadelphia — photo 3"
+          "alt": "White kitchen with stainless appliances"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "2302 Parrish St, Philadelphia — photo 4"
+          "alt": "Sitting room beside a glass atrium with a tree"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "2302 Parrish St, Philadelphia — photo 5"
+          "alt": "Curving wood banister and white spindles"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "2302 Parrish St, Philadelphia — photo 6"
+          "alt": "Bathroom with clawfoot tub and navy wall"
         },
         {
           "n": 30,
           "name": "photo-07",
-          "alt": "2302 Parrish St, Philadelphia — photo 7"
+          "alt": "Bright bedroom with built-in shelves"
         },
         {
           "n": 35,
           "name": "photo-08",
-          "alt": "2302 Parrish St, Philadelphia — photo 8"
+          "alt": "Roof deck with outdoor sofas and umbrella"
         }
       ]
     }

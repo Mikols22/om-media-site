@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "230 Jackson St in Lambertville — listing photography for Stefan Dahlmark, June 2023.",
+  "description": "Real estate photography of 230 Jackson St, a stone-front colonial with an outdoor kitchen pavilion, formal dining room and home office in Lambertville, NJ, listed by Stefan Dahlmark and photographed by OM Media.",
   "intro": [
-    "Photographed for Stefan Dahlmark's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Lambertville listing in June 2023.",
+    "Highlights include a stone and siding colonial with a three-car garage, a covered outdoor kitchen with ceiling fans, a family room with leather seating, a formal dining room with a crystal chandelier and an office under an arched window."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "230 Jackson St, Lambertville — photo 1"
+          "alt": "Stone-front colonial with three-car garage"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "230 Jackson St, Lambertville — photo 2"
+          "alt": "Covered outdoor kitchen and bar with ceiling fans"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "230 Jackson St, Lambertville — photo 3"
+          "alt": "Outdoor kitchen pavilion with built-in grill"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "230 Jackson St, Lambertville — photo 4"
+          "alt": "Family room with leather sofas and wood floors"
         },
         {
           "n": 22,
           "name": "photo-05",
-          "alt": "230 Jackson St, Lambertville — photo 5"
+          "alt": "Formal dining room with china cabinet and chandelier"
         },
         {
           "n": 27,
           "name": "photo-06",
-          "alt": "230 Jackson St, Lambertville — photo 6"
+          "alt": "Kitchen with glass pendants and breakfast area"
         },
         {
           "n": 33,
           "name": "photo-07",
-          "alt": "230 Jackson St, Lambertville — photo 7"
+          "alt": "Bathroom with tiled backsplash and vanity"
         },
         {
           "n": 38,
           "name": "photo-08",
-          "alt": "230 Jackson St, Lambertville — photo 8"
+          "alt": "Home office with arched window and wood desk"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2523 Wellington Way in Telford — listing photography for Clinton Polchan, May 2023.",
+  "description": "Real estate photography of 2523 Wellington Way, a two-storey colonial with a soaring entry and landscaped yard in Telford, PA, listed by Clinton Polchan and photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Telford listing in May 2023.",
+    "The photos show a colonial with an arched front window, a two-storey entry, an open kitchen and family room, a bedroom with a canopy bed and soft blue walls and a backyard with mature plantings."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2523 Wellington Way, Telford — photo 1"
+          "alt": "Colonial with arched window and two-car garage"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "2523 Wellington Way, Telford — photo 2"
+          "alt": "Two-storey entry with tall window"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "2523 Wellington Way, Telford — photo 3"
+          "alt": "Open kitchen and dining with island"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "2523 Wellington Way, Telford — photo 4"
+          "alt": "Family room with armoire and seating"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "2523 Wellington Way, Telford — photo 5"
+          "alt": "Bedroom with canopy bed and pale blue walls"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "2523 Wellington Way, Telford — photo 6"
+          "alt": "Bedroom with daybed and plantation shutters"
         },
         {
           "n": 24,
           "name": "photo-07",
-          "alt": "2523 Wellington Way, Telford — photo 7"
+          "alt": "Room with built-in shelves and sofa"
         },
         {
           "n": 28,
           "name": "photo-08",
-          "alt": "2523 Wellington Way, Telford — photo 8"
+          "alt": "Backyard with landscaping and patio"
         }
       ]
     }

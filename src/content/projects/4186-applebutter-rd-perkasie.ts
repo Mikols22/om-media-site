@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "4186-applebutter-rd-perkasie",
   title: "4186 Applebutter Rd, Perkasie",
   description:
-    "4186 Applebutter Rd in Perkasie — listing photography for Clinton Polchan, July 2023.",
+    "Real estate photography of 4186 Applebutter Rd, a stone-front colonial with a screened porch and countryside views in Perkasie, PA, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Perkasie listing in July 2023.",
+    "Highlights include a stone and siding façade, aerial views over rolling hills, a screened porch facing open fields and a bedroom with a carved four-poster bed.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "4186 Applebutter Rd, Perkasie — photo 1"),
-    image("main", "02-photo-02.jpg", "4186 Applebutter Rd, Perkasie — photo 2"),
-    image("main", "03-photo-03.jpg", "4186 Applebutter Rd, Perkasie — photo 3"),
-    image("main", "04-photo-04.jpg", "4186 Applebutter Rd, Perkasie — photo 4"),
-    image("main", "05-photo-05.jpg", "4186 Applebutter Rd, Perkasie — photo 5"),
-    image("main", "06-photo-06.jpg", "4186 Applebutter Rd, Perkasie — photo 6"),
-    image("main", "07-photo-07.jpg", "4186 Applebutter Rd, Perkasie — photo 7"),
-    image("main", "08-photo-08.jpg", "4186 Applebutter Rd, Perkasie — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone-front colonial under blue sky"),
+    image("main", "02-photo-02.jpg", "Aerial view of the home and surrounding hills"),
+    image("main", "03-photo-03.jpg", "Screened porch with seating overlooking fields"),
+    image("main", "04-photo-04.jpg", "Family room with leather seating and fireplace"),
+    image("main", "05-photo-05.jpg", "Bathroom with granite vanity and tiled shower"),
+    image("main", "06-photo-06.jpg", "Kitchen with white cabinets and stainless range"),
+    image("main", "07-photo-07.jpg", "Bedroom with four-poster bed and blue walls"),
+    image("main", "08-photo-08.jpg", "Second view of the four-poster bedroom"),
   ],
 };

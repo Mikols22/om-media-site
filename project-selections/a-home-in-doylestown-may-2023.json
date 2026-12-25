@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-doylestown-may-2023",
-  "title": "A Home in Doylestown — May 2023",
+  "title": "Rolling Farm Fields from Above — Doylestown",
   "type": "Commercial",
   "locality": "Doylestown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Doylestown, photographed in May 2023.",
+  "description": "Aerial drone photography of rolling farm fields, tree rows and woodland in Doylestown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Doylestown property from the air in May 2023.",
+    "The drone views show neat rows of trees and crops stretching across green countryside under a hazy spring sky."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Doylestown — photo 1"
+          "alt": "Aerial view of tree rows across farmland"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A home in Doylestown — photo 2"
+          "alt": "Aerial view of fields and planted rows"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "A home in Doylestown — photo 3"
+          "alt": "Wide aerial view over green farmland"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "A home in Doylestown — photo 4"
+          "alt": "Aerial view of rows bordered by woodland"
         },
         {
           "n": 6,
           "name": "photo-05",
-          "alt": "A home in Doylestown — photo 5"
+          "alt": "Drone view over fields and tree lines"
         },
         {
           "n": 7,
           "name": "photo-06",
-          "alt": "A home in Doylestown — photo 6"
+          "alt": "Aerial view of planted rows and pale fields"
         },
         {
           "n": 8,
           "name": "photo-07",
-          "alt": "A home in Doylestown — photo 7"
+          "alt": "Aerial view of farmland toward the horizon"
         },
         {
           "n": 9,
           "name": "photo-08",
-          "alt": "A home in Doylestown — photo 8"
+          "alt": "Wide drone view of fields and woods"
         }
       ]
     }

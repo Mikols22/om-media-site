@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "833 Camp Wawa Rd in Schwenksville — listing photography for Petrina Unger, July 2023.",
+  "description": "Real estate photography of 833 Camp Wawa Rd, a country home with an in-ground pool, vaulted wood-beam living room and tennis court in Schwenksville, PA, listed by Petrina Unger and photographed by OM Media.",
   "intro": [
-    "Photographed for Petrina Unger's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Schwenksville listing in July 2023.",
+    "The photos show a pool lined with red umbrellas, a sunroom with a hand-painted mural, a cathedral living room with timber beams and stone fireplace, and aerial views of gardens and a tennis court."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "833 Camp Wawa Rd, Schwenksville — photo 1"
+          "alt": "In-ground pool with red umbrellas and lounge chairs"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "833 Camp Wawa Rd, Schwenksville — photo 2"
+          "alt": "Sunroom with a painted landscape mural"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "833 Camp Wawa Rd, Schwenksville — photo 3"
+          "alt": "Family room with leather sofa and bright windows"
         },
         {
           "n": 24,
           "name": "photo-04",
-          "alt": "833 Camp Wawa Rd, Schwenksville — photo 4"
+          "alt": "Living room with vaulted timber ceiling and stone fireplace"
         },
         {
           "n": 32,
           "name": "photo-05",
-          "alt": "833 Camp Wawa Rd, Schwenksville — photo 5"
+          "alt": "Bathroom with glass shower and long vanity"
         },
         {
           "n": 40,
           "name": "photo-06",
-          "alt": "833 Camp Wawa Rd, Schwenksville — photo 6"
+          "alt": "Bright room with built-in white shelves and brick floor"
         },
         {
           "n": 47,
           "name": "photo-07",
-          "alt": "833 Camp Wawa Rd, Schwenksville — photo 7"
+          "alt": "Aerial view of the home, vegetable garden and lawn"
         },
         {
           "n": 55,
           "name": "photo-08",
-          "alt": "833 Camp Wawa Rd, Schwenksville — photo 8"
+          "alt": "Aerial view of the pool and tennis court among trees"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "51-coryell-st-lambertville",
   title: "51 Coryell St, Lambertville",
   description:
-    "51 Coryell St in Lambertville — listing photography for Dana Lansing, June 2023.",
+    "Real estate photography of 51 Coryell St, a Victorian twin with a bay window, original woodwork and a back deck in Lambertville, NJ, listed by Dana Lansing and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dana Lansing's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Lambertville listing in June 2023.",
+    "The photos show a Victorian façade with a front porch, dark-stained staircase and arched doorways, hardwood floors, a bath with freestanding tub and a deck overlooking the gardens.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "51 Coryell St, Lambertville — photo 1"),
-    image("main", "02-photo-02.jpg", "51 Coryell St, Lambertville — photo 2"),
-    image("main", "03-photo-03.jpg", "51 Coryell St, Lambertville — photo 3"),
-    image("main", "04-photo-04.jpg", "51 Coryell St, Lambertville — photo 4"),
-    image("main", "05-photo-05.jpg", "51 Coryell St, Lambertville — photo 5"),
-    image("main", "06-photo-06.jpg", "51 Coryell St, Lambertville — photo 6"),
-    image("main", "07-photo-07.jpg", "51 Coryell St, Lambertville — photo 7"),
-    image("main", "08-photo-08.jpg", "51 Coryell St, Lambertville — photo 8"),
+    image("main", "01-photo-01.jpg", "Victorian twin with bay window and front porch"),
+    image("main", "02-photo-02.jpg", "Staircase with dark wood banister and hardwood floors"),
+    image("main", "03-photo-03.jpg", "Arched doorway beside the staircase"),
+    image("main", "04-photo-04.jpg", "Living room with ceiling fan and wainscoting"),
+    image("main", "05-photo-05.jpg", "Bathroom with white vanity"),
+    image("main", "06-photo-06.jpg", "Bathroom with freestanding tub and tiled shower"),
+    image("main", "07-photo-07.jpg", "Bedroom with window and staircase"),
+    image("main", "08-photo-08.jpg", "Wooden deck overlooking trees and rooftops"),
   ],
 };

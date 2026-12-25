@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2302-parrish-st-philadelphia",
   title: "2302 Parrish St, Philadelphia",
   description:
-    "2302 Parrish St in Philadelphia — listing photography for Team Whetzel, June 2023.",
+    "Real estate photography of 2302 Parrish St, a red-brick Fairmount rowhome with a clawfoot tub, an indoor tree atrium and a roof deck in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Team Whetzel's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Philadelphia listing in June 2023.",
+    "The photos show an arched grey front door set in red brick, a dining room with fireplace, a white kitchen, a glass atrium with a living tree, a curving wood banister, a clawfoot tub with navy accents and a furnished roof deck.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2302 Parrish St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "2302 Parrish St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "2302 Parrish St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "2302 Parrish St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "2302 Parrish St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "2302 Parrish St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "2302 Parrish St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "2302 Parrish St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Red-brick façade with arched grey front door"),
+    image("main", "02-photo-02.jpg", "Dining room with wood table, chandelier and fireplace"),
+    image("main", "03-photo-03.jpg", "White kitchen with stainless appliances"),
+    image("main", "04-photo-04.jpg", "Sitting room beside a glass atrium with a tree"),
+    image("main", "05-photo-05.jpg", "Curving wood banister and white spindles"),
+    image("main", "06-photo-06.jpg", "Bathroom with clawfoot tub and navy wall"),
+    image("main", "07-photo-07.jpg", "Bright bedroom with built-in shelves"),
+    image("main", "08-photo-08.jpg", "Roof deck with outdoor sofas and umbrella"),
   ],
 };

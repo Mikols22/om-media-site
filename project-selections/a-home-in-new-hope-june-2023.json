@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-new-hope-june-2023",
-  "title": "A Home in New Hope — June 2023",
+  "title": "A Fresh Townhome with a Fireside Living Room — New Hope",
   "type": "Commercial",
   "locality": "New Hope, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in New Hope, photographed in June 2023.",
+  "description": "Photography of a freshly painted townhome with a fireplace, granite kitchen and private deck in New Hope, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in New Hope: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this New Hope home in June 2023.",
+    "The photos show a white-sided townhome among tidy shrubs, a living room with hardwood floors and a crackling fireplace, a white kitchen with granite counters and bright, neutral bedrooms."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in New Hope — photo 1"
+          "alt": "White-sided townhome with landscaped shrubs"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A home in New Hope — photo 2"
+          "alt": "Private deck with privacy fence"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "A home in New Hope — photo 3"
+          "alt": "Living room with hardwood floors and windows"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "A home in New Hope — photo 4"
+          "alt": "Fireplace with white mantel and glowing fire"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "A home in New Hope — photo 5"
+          "alt": "White kitchen with granite counters"
         },
         {
           "n": 14,
           "name": "photo-06",
-          "alt": "A home in New Hope — photo 6"
+          "alt": "Bedroom with neutral carpet and window"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "A home in New Hope — photo 7"
+          "alt": "Bright bedroom with two windows"
         },
         {
           "n": 19,
           "name": "photo-08",
-          "alt": "A home in New Hope — photo 8"
+          "alt": "Hallway with doors and closet"
         }
       ]
     }

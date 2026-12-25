@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-bucks-county-june-2023",
-  "title": "A Home in Bucks County — June 2023",
+  "title": "A Stone Carriage House Retreat — Bucks County",
   "type": "Commercial",
   "locality": "Bucks County, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Bucks County, photographed in June 2023.",
+  "description": "Photography of a Bucks County property with a stone carriage house, cottages and a fireside living room on wooded grounds in Pennsylvania, photographed by OM Media.",
   "intro": [
-    "Residential photography in Bucks County: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Bucks County property in June 2023.",
+    "The photos show a stone carriage house with cupola, cottages set among old trees, a living room with a green wall and fireplace, glass-paned doors and a bright breakfast nook."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Bucks County — photo 1"
+          "alt": "Stone carriage house with cupola and wood doors"
         },
         {
           "n": 23,
           "name": "photo-02",
-          "alt": "A home in Bucks County — photo 2"
+          "alt": "Wooded grounds with lawn and outbuildings"
         },
         {
           "n": 45,
           "name": "photo-03",
-          "alt": "A home in Bucks County — photo 3"
+          "alt": "Cottage with red door under a large tree"
         },
         {
           "n": 67,
           "name": "photo-04",
-          "alt": "A home in Bucks County — photo 4"
+          "alt": "Living room with green wall and fireplace"
         },
         {
           "n": 90,
           "name": "photo-05",
-          "alt": "A home in Bucks County — photo 5"
+          "alt": "Glass-paned double doors with wood trim"
         },
         {
           "n": 112,
           "name": "photo-06",
-          "alt": "A home in Bucks County — photo 6"
+          "alt": "Small cottage in a clearing among trees"
         },
         {
           "n": 134,
           "name": "photo-07",
-          "alt": "A home in Bucks County — photo 7"
+          "alt": "Open room with track lighting and seating"
         },
         {
           "n": 156,
           "name": "photo-08",
-          "alt": "A home in Bucks County — photo 8"
+          "alt": "Breakfast nook with table and pendant"
         }
       ]
     }

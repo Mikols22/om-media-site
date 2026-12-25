@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "4186 Applebutter Rd in Perkasie — listing photography for Clinton Polchan, July 2023.",
+  "description": "Real estate photography of 4186 Applebutter Rd, a stone-front colonial with a screened porch and countryside views in Perkasie, PA, listed by Clinton Polchan and photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Perkasie listing in July 2023.",
+    "Highlights include a stone and siding façade, aerial views over rolling hills, a screened porch facing open fields and a bedroom with a carved four-poster bed."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "4186 Applebutter Rd, Perkasie — photo 1"
+          "alt": "Stone-front colonial under blue sky"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "4186 Applebutter Rd, Perkasie — photo 2"
+          "alt": "Aerial view of the home and surrounding hills"
         },
         {
           "n": 22,
           "name": "photo-03",
-          "alt": "4186 Applebutter Rd, Perkasie — photo 3"
+          "alt": "Screened porch with seating overlooking fields"
         },
         {
           "n": 33,
           "name": "photo-04",
-          "alt": "4186 Applebutter Rd, Perkasie — photo 4"
+          "alt": "Family room with leather seating and fireplace"
         },
         {
           "n": 43,
           "name": "photo-05",
-          "alt": "4186 Applebutter Rd, Perkasie — photo 5"
+          "alt": "Bathroom with granite vanity and tiled shower"
         },
         {
           "n": 54,
           "name": "photo-06",
-          "alt": "4186 Applebutter Rd, Perkasie — photo 6"
+          "alt": "Kitchen with white cabinets and stainless range"
         },
         {
           "n": 64,
           "name": "photo-07",
-          "alt": "4186 Applebutter Rd, Perkasie — photo 7"
+          "alt": "Bedroom with four-poster bed and blue walls"
         },
         {
           "n": 75,
           "name": "photo-08",
-          "alt": "4186 Applebutter Rd, Perkasie — photo 8"
+          "alt": "Second view of the four-poster bedroom"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3385 Woodbridge Cir in Bethlehem — listing photography for Petrina Unger, June 2023.",
+  "description": "Real estate photography of 3385 Woodbridge Cir, a contemporary wood-sided home with a green kitchen and a garden setting in Bethlehem, PA, listed by Petrina Unger and photographed by OM Media.",
   "intro": [
-    "Photographed for Petrina Unger's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Bethlehem listing in June 2023.",
+    "The photos show a contemporary home with landscaped beds, a sunken living room with a black fireplace wall, a green-cabinet kitchen, a modern bath with gold accents and aerial views of the wooded lot."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3385 Woodbridge Cir, Bethlehem — photo 1"
+          "alt": "Wood-sided contemporary home with landscaped garden"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "3385 Woodbridge Cir, Bethlehem — photo 2"
+          "alt": "Open-plan interior seen from above"
         },
         {
           "n": 22,
           "name": "photo-03",
-          "alt": "3385 Woodbridge Cir, Bethlehem — photo 3"
+          "alt": "Kitchen with green cabinets and stainless fridge"
         },
         {
           "n": 33,
           "name": "photo-04",
-          "alt": "3385 Woodbridge Cir, Bethlehem — photo 4"
+          "alt": "Bright living area with windows and wood floors"
         },
         {
           "n": 43,
           "name": "photo-05",
-          "alt": "3385 Woodbridge Cir, Bethlehem — photo 5"
+          "alt": "Living room with black fireplace wall and orange chair"
         },
         {
           "n": 54,
           "name": "photo-06",
-          "alt": "3385 Woodbridge Cir, Bethlehem — photo 6"
+          "alt": "Bathroom with double vanity and round mirrors"
         },
         {
           "n": 64,
           "name": "photo-07",
-          "alt": "3385 Woodbridge Cir, Bethlehem — photo 7"
+          "alt": "Home on a wooded lot with brick patio"
         },
         {
           "n": 75,
           "name": "photo-08",
-          "alt": "3385 Woodbridge Cir, Bethlehem — photo 8"
+          "alt": "Aerial view of the house among trees"
         }
       ]
     }

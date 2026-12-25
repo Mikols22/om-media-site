@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "team-portraits-huntingdon-valley",
   title: "Team Portraits — Huntingdon Valley Office",
   description:
-    "Team portraits and personal-branding pictures for a Huntingdon Valley office, inside and outdoors.",
+    "Team portraits and personal-branding photography for a Huntingdon Valley, PA office, shot by OM Media both in the office and outdoors.",
   type: "Commercial",
 
   shoots: [
@@ -36,15 +36,16 @@ export const project: Project = {
 
 
   intro: [
-    "A day split between the office — suits, the company sign, the two partners together — and outdoors in summer clothes for the more relaxed pictures a small firm needs on social media.",
+    "OM Media photographed these team portraits in Huntingdon Valley in July 2023.",
+    "The set mixes polished suit-and-tie portraits in front of the company sign with relaxed outdoor shots among the trees and a bright individual headshot.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Team Portraits — Huntingdon Valley Office — photo 1"),
-    image("main", "02-photo-02.jpg", "Team Portraits — Huntingdon Valley Office — photo 2"),
-    image("main", "03-photo-03.jpg", "Team Portraits — Huntingdon Valley Office — photo 3"),
-    image("main", "04-photo-04.jpg", "Team Portraits — Huntingdon Valley Office — photo 4"),
-    image("main", "05-photo-05.jpg", "Team Portraits — Huntingdon Valley Office — photo 5"),
-    image("main", "06-photo-06.jpg", "Team Portraits — Huntingdon Valley Office — photo 6"),
+    image("main", "01-photo-01.jpg", "Two team members in suits standing in front of the company sign"),
+    image("main", "02-photo-02.jpg", "Team member in a suit posing beside the office sign"),
+    image("main", "03-photo-03.jpg", "Smiling man in a navy polo shirt photographed outdoors"),
+    image("main", "04-photo-04.jpg", "Two men in polo shirts posing together outdoors"),
+    image("main", "05-photo-05.jpg", "Man seated on a stone ledge among greenery"),
+    image("main", "06-photo-06.jpg", "Headshot of a smiling woman with dark glasses on a light background"),
   ],
 };

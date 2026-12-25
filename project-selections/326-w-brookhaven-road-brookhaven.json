@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "326 W. Brookhaven Road in Brookhaven — listing photography for Katerina Dimitriadis, May 2023.",
+  "description": "Real estate photography of 326 W. Brookhaven Road, a renovated cape with hardwood floors and a detached garage in Brookhaven, PA, listed by Katerina Dimitriadis and photographed by OM Media.",
   "intro": [
-    "Photographed for Katerina Dimitriadis's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Brookhaven listing in May 2023.",
+    "The photos show a navy-sided cape with a red door, freshly painted rooms with hardwood floors, a white staircase, a turquoise bedroom and a detached garage with a basketball court."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "326 W. Brookhaven Road, Brookhaven — photo 1"
+          "alt": "Navy-sided cape with red front door"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "326 W. Brookhaven Road, Brookhaven — photo 2"
+          "alt": "Staircase with white risers and hardwood floors"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "326 W. Brookhaven Road, Brookhaven — photo 3"
+          "alt": "Open living space with hardwood floors"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "326 W. Brookhaven Road, Brookhaven — photo 4"
+          "alt": "Room with grey walls and ceiling fan"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "326 W. Brookhaven Road, Brookhaven — photo 5"
+          "alt": "Bathroom with white vanity and patterned tile"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "326 W. Brookhaven Road, Brookhaven — photo 6"
+          "alt": "Turquoise bedroom with window"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "326 W. Brookhaven Road, Brookhaven — photo 7"
+          "alt": "Lower level with stair and dining set"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "326 W. Brookhaven Road, Brookhaven — photo 8"
+          "alt": "Detached garage with basketball hoop"
         }
       ]
     }

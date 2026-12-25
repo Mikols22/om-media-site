@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-chalfont-july-2023",
-  "title": "A Home in Chalfont — July 2023",
+  "title": "A Bright New-Build Colonial — Chalfont",
   "type": "Commercial",
   "locality": "Chalfont, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Chalfont, photographed in July 2023.",
+  "description": "Photography of a newly finished colonial home on an open lot in Chalfont, PA, with a navy kitchen island and bright open rooms, photographed by OM Media.",
   "intro": [
-    "Residential photography in Chalfont: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Chalfont home in July 2023.",
+    "The photos show a stately colonial with a long driveway, light-filled open rooms with grey plank floors, a white kitchen with a navy island and a spacious lower level ready to finish."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Chalfont — photo 1"
+          "alt": "White colonial home with long driveway on an open green lot"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A home in Chalfont — photo 2"
+          "alt": "Open family room with fireplace and windows to the yard"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "A home in Chalfont — photo 3"
+          "alt": "Foyer with white staircase and dark handrail"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "A home in Chalfont — photo 4"
+          "alt": "White kitchen with navy island and stainless appliances"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "A home in Chalfont — photo 5"
+          "alt": "Mudroom with white cubbies, bench and utility sink"
         },
         {
           "n": 29,
           "name": "photo-06",
-          "alt": "A home in Chalfont — photo 6"
+          "alt": "Bedroom with ceiling fan and grey plank flooring"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "A home in Chalfont — photo 7"
+          "alt": "Bright bedroom with large windows overlooking trees"
         },
         {
           "n": 40,
           "name": "photo-08",
-          "alt": "A home in Chalfont — photo 8"
+          "alt": "Spacious unfinished lower level with high ceilings"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2319 E Oakdale St in Philadelphia — listing photography for Juliana Martell, June 2023.",
+  "description": "Real estate photography of 2319 E Oakdale St, a porch-front rowhome with a fenced backyard in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Philadelphia listing in June 2023.",
+    "The photos show a covered front porch with seating, a bright living room and staircase, a kitchen with sunny yellow walls, a clean bath and a green fenced yard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2319 E Oakdale St, Philadelphia — photo 1"
+          "alt": "Front porch with chairs and house numbers"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "2319 E Oakdale St, Philadelphia — photo 2"
+          "alt": "Porch-front rowhome on the street"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "2319 E Oakdale St, Philadelphia — photo 3"
+          "alt": "Living room with staircase and ceiling fan"
         },
         {
           "n": 8,
           "name": "photo-04",
-          "alt": "2319 E Oakdale St, Philadelphia — photo 4"
+          "alt": "Living area with windows and front door"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "2319 E Oakdale St, Philadelphia — photo 5"
+          "alt": "Kitchen with yellow walls and white cabinets"
         },
         {
           "n": 13,
           "name": "photo-06",
-          "alt": "2319 E Oakdale St, Philadelphia — photo 6"
+          "alt": "Bathroom with shower stall and vanity"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "2319 E Oakdale St, Philadelphia — photo 7"
+          "alt": "Fenced backyard with lawn"
         },
         {
           "n": 18,
           "name": "photo-08",
-          "alt": "2319 E Oakdale St, Philadelphia — photo 8"
+          "alt": "Backyard view toward the rear of the home"
         }
       ]
     }

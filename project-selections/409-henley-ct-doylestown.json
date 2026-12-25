@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "409 Henley Ct in Doylestown — listing photography for Jeff Lavine, June 2023.",
+  "description": "Real estate photography of 409 Henley Ct, a townhome with a sunlit dining room and wood kitchen in Doylestown, PA, listed by Jeff Lavine and photographed by OM Media.",
   "intro": [
-    "Photographed for Jeff Lavine's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Doylestown listing in June 2023.",
+    "The photos show a neat entry with landscaping, a bright dining room with a chandelier and wall of windows, a honey-oak kitchen, a family room and cosy bedrooms."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "409 Henley Ct, Doylestown — photo 1"
+          "alt": "Front entry with white door and evergreen shrubs"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "409 Henley Ct, Doylestown — photo 2"
+          "alt": "Dining room with chandelier and windows"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "409 Henley Ct, Doylestown — photo 3"
+          "alt": "Kitchen with oak cabinets and white appliances"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "409 Henley Ct, Doylestown — photo 4"
+          "alt": "Bathroom with white vanity and mirror"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "409 Henley Ct, Doylestown — photo 5"
+          "alt": "Family room with fireplace and sofa"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "409 Henley Ct, Doylestown — photo 6"
+          "alt": "Bedroom with floral bedspread and windows"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "409 Henley Ct, Doylestown — photo 7"
+          "alt": "Bathroom with blue tub surround"
         },
         {
           "n": 29,
           "name": "photo-08",
-          "alt": "409 Henley Ct, Doylestown — photo 8"
+          "alt": "Stairway with framed art"
         }
       ]
     }

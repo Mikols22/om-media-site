@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "143 Yeates Alley in Newtown — listing photography for Dave Marcolla, July 2023.",
+  "description": "Real estate photography of 143 Yeates Alley, a brick townhome with a white kitchen and spa-style bath in Newtown, PA, listed by Dave Marcolla and photographed by OM Media.",
   "intro": [
-    "Photographed for Dave Marcolla's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Newtown listing in July 2023.",
+    "The photos show a classic red-brick townhome row, a white kitchen with pendant lights and an island, a corner soaking tub and a sunny bedroom with a reading nook."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "143 Yeates Alley, Newtown — photo 1"
+          "alt": "Red-brick townhomes with white trim and black shutters"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "143 Yeates Alley, Newtown — photo 2"
+          "alt": "Townhome community street on a sunny day"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "143 Yeates Alley, Newtown — photo 3"
+          "alt": "Hallway with hardwood floors and staircase"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "143 Yeates Alley, Newtown — photo 4"
+          "alt": "White kitchen with pendant lights and island seating"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "143 Yeates Alley, Newtown — photo 5"
+          "alt": "Kitchen with white cabinets, stainless appliances and breakfast area"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "143 Yeates Alley, Newtown — photo 6"
+          "alt": "Primary bathroom with corner soaking tub and glass shower"
         },
         {
           "n": 35,
           "name": "photo-07",
-          "alt": "143 Yeates Alley, Newtown — photo 7"
+          "alt": "Bathroom double vanity with framed art"
         },
         {
           "n": 41,
           "name": "photo-08",
-          "alt": "143 Yeates Alley, Newtown — photo 8"
+          "alt": "Bedroom with built-in shelving and a reading chair by the window"
         }
       ]
     }

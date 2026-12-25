@@ -1,6 +1,6 @@
 {
   "slug": "baths-lumberville",
-  "title": "Elegant Baths — Lumberville",
+  "title": "Elegant Navy and Oak Baths — Lumberville",
   "type": "Commercial",
   "locality": "Lumberville, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "Two renovated baths in Lumberville — navy and oak vanities, brushed brass and patterned tile.",
+  "description": "Interior photography of two renovated bathrooms in Lumberville, PA, with navy and oak vanities, brushed-brass fixtures and patterned tile, photographed by OM Media.",
   "intro": [
-    "Small rooms with careful finishes, photographed close."
+    "OM Media photographed these Lumberville bathrooms in May 2023.",
+    "The photos show a navy vanity with brass faucet, a bright white shower room, brushed-brass hardware up close and a white oak vanity against blue patterned wallpaper."
   ],
   "shoots": [
     {
@@ -27,32 +28,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Elegant Baths — Lumberville — photo 1"
+          "alt": "Navy vanity with brass faucet and floating shelf"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "Elegant Baths — Lumberville — photo 2"
+          "alt": "White bathroom with glass shower and toilet"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "Elegant Baths — Lumberville — photo 3"
+          "alt": "Close-up of a brushed-brass shower valve"
         },
         {
           "n": 8,
           "name": "photo-04",
-          "alt": "Elegant Baths — Lumberville — photo 4"
+          "alt": "White vanity with arched mirror"
         },
         {
           "n": 10,
           "name": "photo-05",
-          "alt": "Elegant Baths — Lumberville — photo 5"
+          "alt": "Oak vanity under blue patterned wallpaper"
         },
         {
           "n": 12,
           "name": "photo-06",
-          "alt": "Elegant Baths — Lumberville — photo 6"
+          "alt": "Oak vanity and dark patterned floor tile"
         }
       ]
     }

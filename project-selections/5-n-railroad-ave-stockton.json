@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "5 N. Railroad ave in Stockton — listing photography for Stefan Dahlmark, May 2023.",
+  "description": "Real estate photography of 5 N. Railroad Ave, a home with a two-storey screened porch and wooded garden in Stockton, NJ, listed by Stefan Dahlmark and photographed by OM Media.",
   "intro": [
-    "Photographed for Stefan Dahlmark's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Stockton listing in May 2023.",
+    "The photos show a white home with stacked screened porches, an aerial view of its leafy setting, a living room with a red sofa, a white kitchen, warm wood floors and a screened porch overlooking the trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "5 N. Railroad ave, Stockton — photo 1"
+          "alt": "White home with two-storey screened porch"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "5 N. Railroad ave, Stockton — photo 2"
+          "alt": "Aerial view of the home among trees"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "5 N. Railroad ave, Stockton — photo 3"
+          "alt": "Living room with red sofa and white walls"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "5 N. Railroad ave, Stockton — photo 4"
+          "alt": "Kitchen with white cabinets and island cart"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "5 N. Railroad ave, Stockton — photo 5"
+          "alt": "Kitchen with white cabinets and window"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "5 N. Railroad ave, Stockton — photo 6"
+          "alt": "Room with wood floor and window"
         },
         {
           "n": 27,
           "name": "photo-07",
-          "alt": "5 N. Railroad ave, Stockton — photo 7"
+          "alt": "Screened porch with view to trees"
         },
         {
           "n": 31,
           "name": "photo-08",
-          "alt": "5 N. Railroad ave, Stockton — photo 8"
+          "alt": "Garden path under trees beside the house"
         }
       ]
     }

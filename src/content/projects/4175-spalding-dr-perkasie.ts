@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "4175-spalding-dr-perkasie",
   title: "4175 Spalding Dr, Perkasie",
   description:
-    "4175 Spalding Dr in Perkasie — listing photography for Jeff Lavine, June 2023.",
+    "Real estate photography of 4175 Spalding Dr, a home with a black-cabinet chef's kitchen and spa-style bath in Perkasie, PA, listed by Jeff Lavine and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jeff Lavine's listing in June 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Perkasie listing in June 2023.",
+    "The photos show a curving staircase over the living room, a dramatic kitchen with black cabinetry and a white island, a bath with freestanding tub and a covered deck with an awning.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "4175 Spalding Dr, Perkasie — photo 1"),
-    image("main", "02-photo-02.jpg", "4175 Spalding Dr, Perkasie — photo 2"),
-    image("main", "03-photo-03.jpg", "4175 Spalding Dr, Perkasie — photo 3"),
-    image("main", "04-photo-04.jpg", "4175 Spalding Dr, Perkasie — photo 4"),
-    image("main", "05-photo-05.jpg", "4175 Spalding Dr, Perkasie — photo 5"),
-    image("main", "06-photo-06.jpg", "4175 Spalding Dr, Perkasie — photo 6"),
-    image("main", "07-photo-07.jpg", "4175 Spalding Dr, Perkasie — photo 7"),
-    image("main", "08-photo-08.jpg", "4175 Spalding Dr, Perkasie — photo 8"),
+    image("main", "01-photo-01.jpg", "Home with landscaped lawn and garage"),
+    image("main", "02-photo-02.jpg", "Living room with curving staircase"),
+    image("main", "03-photo-03.jpg", "Living room with leather seating and stairs"),
+    image("main", "04-photo-04.jpg", "Kitchen with black cabinets, white island and pendant lights"),
+    image("main", "05-photo-05.jpg", "Kitchen with black cabinetry and double wall ovens"),
+    image("main", "06-photo-06.jpg", "Bathroom with freestanding tub and tiled shower"),
+    image("main", "07-photo-07.jpg", "Bedroom with blue walls and ceiling fan"),
+    image("main", "08-photo-08.jpg", "Covered deck with awning and rocking chair"),
   ],
 };

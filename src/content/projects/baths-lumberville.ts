@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "baths-lumberville",
-  title: "Elegant Baths — Lumberville",
+  title: "Elegant Navy and Oak Baths — Lumberville",
   description:
-    "Two renovated baths in Lumberville — navy and oak vanities, brushed brass and patterned tile.",
+    "Interior photography of two renovated bathrooms in Lumberville, PA, with navy and oak vanities, brushed-brass fixtures and patterned tile, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,15 +36,16 @@ export const project: Project = {
 
 
   intro: [
-    "Small rooms with careful finishes, photographed close.",
+    "OM Media photographed these Lumberville bathrooms in May 2023.",
+    "The photos show a navy vanity with brass faucet, a bright white shower room, brushed-brass hardware up close and a white oak vanity against blue patterned wallpaper.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Elegant Baths — Lumberville — photo 1"),
-    image("main", "02-photo-02.jpg", "Elegant Baths — Lumberville — photo 2"),
-    image("main", "03-photo-03.jpg", "Elegant Baths — Lumberville — photo 3"),
-    image("main", "04-photo-04.jpg", "Elegant Baths — Lumberville — photo 4"),
-    image("main", "05-photo-05.jpg", "Elegant Baths — Lumberville — photo 5"),
-    image("main", "06-photo-06.jpg", "Elegant Baths — Lumberville — photo 6"),
+    image("main", "01-photo-01.jpg", "Navy vanity with brass faucet and floating shelf"),
+    image("main", "02-photo-02.jpg", "White bathroom with glass shower and toilet"),
+    image("main", "03-photo-03.jpg", "Close-up of a brushed-brass shower valve"),
+    image("main", "04-photo-04.jpg", "White vanity with arched mirror"),
+    image("main", "05-photo-05.jpg", "Oak vanity under blue patterned wallpaper"),
+    image("main", "06-photo-06.jpg", "Oak vanity and dark patterned floor tile"),
   ],
 };

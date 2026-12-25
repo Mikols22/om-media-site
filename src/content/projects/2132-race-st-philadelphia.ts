@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2132-race-st-philadelphia",
   title: "2132 Race St, Philadelphia",
   description:
-    "2132 Race St in Philadelphia — listing photography for Valerie Patterson, July 2023.",
+    "Real estate photography of 2132 Race St, a modern Philadelphia home with skyline views, a sleek kitchen and a roof deck, listed by Valerie Patterson and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Valerie Patterson's listing in July 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Philadelphia listing in July 2023.",
+    "The photos show sweeping Center City skyline views, a modern kitchen with dark counters and wood cabinetry, a blue accent living room and a rooftop that looks out over the lit-up towers at dusk.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2132 Race St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "2132 Race St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "2132 Race St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "2132 Race St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "2132 Race St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "2132 Race St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "2132 Race St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "2132 Race St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the Philadelphia skyline"),
+    image("main", "02-photo-02.jpg", "Work area with dark counters and window view"),
+    image("main", "03-photo-03.jpg", "Modern kitchen with wood cabinets and dark counters"),
+    image("main", "04-photo-04.jpg", "Open living area with kitchen and wood floors"),
+    image("main", "05-photo-05.jpg", "Bedroom with white bedding and window"),
+    image("main", "06-photo-06.jpg", "Living room with blue accent wall, sofa and wall-mounted TV"),
+    image("main", "07-photo-07.jpg", "Bathroom with wood vanity and large mirror"),
+    image("main", "08-photo-08.jpg", "Rooftop view of the city skyline at dusk"),
   ],
 };

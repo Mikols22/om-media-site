@@ -1,6 +1,6 @@
 {
   "slug": "white-walnut-kitchen-perkasie-gemmi",
-  "title": "A White-and-Walnut Kitchen — Perkasie",
+  "title": "A White-and-Walnut Kitchen with Garden Views — Perkasie",
   "type": "Commercial",
   "locality": "Perkasie, PA",
   "client": {
@@ -16,9 +16,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A white kitchen with a walnut island in Perkasie by Gemmi Construction.",
+  "description": "Interior photography of a white kitchen with a walnut island, quartz counters and a farmhouse sink in Perkasie, PA, by Gemmi Construction, photographed by OM Media.",
   "intro": [
-    "Bright white cabinets, a dark-stained island and a glass-front hutch, photographed in morning light."
+    "OM Media photographed this Perkasie kitchen for Gemmi Construction in May 2023.",
+    "The photos show white cabinetry wrapped around a dark walnut island, a sink beneath wide windows, crisp counter edge details and the family dogs settling in."
   ],
   "shoots": [
     {
@@ -33,42 +34,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A White-and-Walnut Kitchen — Perkasie — photo 1"
+          "alt": "White kitchen with walnut island and bar stools"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A White-and-Walnut Kitchen — Perkasie — photo 2"
+          "alt": "Close-up of quartz counter edge on walnut"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "A White-and-Walnut Kitchen — Perkasie — photo 3"
+          "alt": "Sink with black faucet under a wide window"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "A White-and-Walnut Kitchen — Perkasie — photo 4"
+          "alt": "Doorway with white trim and glass-pane door"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "A White-and-Walnut Kitchen — Perkasie — photo 5"
+          "alt": "Close-up of cabinet and counter detail"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "A White-and-Walnut Kitchen — Perkasie — photo 6"
+          "alt": "Dog sitting by white kitchen cabinets"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "A White-and-Walnut Kitchen — Perkasie — photo 7"
+          "alt": "Dog sitting by the back door"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "A White-and-Walnut Kitchen — Perkasie — photo 8"
+          "alt": "Kitchen with walnut island and wall ovens"
         }
       ]
     }

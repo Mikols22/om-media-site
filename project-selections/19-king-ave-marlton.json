@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "19 King Ave in Marlton — listing photography for Juliana Martell, May 2023.",
+  "description": "Real estate photography of 19 King Ave, a ranch home with a sunroom, patio and detached garage in Marlton, NJ, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Marlton listing in May 2023.",
+    "The photos show a ranch on a green lawn, a cosy living room, an open kitchen, a sunroom dining area wrapped in windows, a home office and a backyard patio by the garage."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "19 King Ave, Marlton — photo 1"
+          "alt": "Ranch home with front lawn and shrubs"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "19 King Ave, Marlton — photo 2"
+          "alt": "Living room with sofas and ceiling fan"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "19 King Ave, Marlton — photo 3"
+          "alt": "Kitchen with island and white cabinets"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "19 King Ave, Marlton — photo 4"
+          "alt": "Sunroom dining area with wood table and windows"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "19 King Ave, Marlton — photo 5"
+          "alt": "Bathroom with red accent wall"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "19 King Ave, Marlton — photo 6"
+          "alt": "Home office with desk and window"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "19 King Ave, Marlton — photo 7"
+          "alt": "Backyard patio with detached garage"
         },
         {
           "n": 21,
           "name": "photo-08",
-          "alt": "19 King Ave, Marlton — photo 8"
+          "alt": "Sunroom dining table and windows"
         }
       ]
     }

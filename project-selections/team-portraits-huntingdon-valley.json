@@ -11,9 +11,10 @@
     "Headshots",
     "Portrait photography"
   ],
-  "description": "Team portraits and personal-branding pictures for a Huntingdon Valley office, inside and outdoors.",
+  "description": "Team portraits and personal-branding photography for a Huntingdon Valley, PA office, shot by OM Media both in the office and outdoors.",
   "intro": [
-    "A day split between the office — suits, the company sign, the two partners together — and outdoors in summer clothes for the more relaxed pictures a small firm needs on social media."
+    "OM Media photographed these team portraits in Huntingdon Valley in July 2023.",
+    "The set mixes polished suit-and-tie portraits in front of the company sign with relaxed outdoor shots among the trees and a bright individual headshot."
   ],
   "shoots": [
     {
@@ -28,32 +29,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Team Portraits — Huntingdon Valley Office — photo 1"
+          "alt": "Two team members in suits standing in front of the company sign"
         },
         {
           "n": 22,
           "name": "photo-02",
-          "alt": "Team Portraits — Huntingdon Valley Office — photo 2"
+          "alt": "Team member in a suit posing beside the office sign"
         },
         {
           "n": 43,
           "name": "photo-03",
-          "alt": "Team Portraits — Huntingdon Valley Office — photo 3"
+          "alt": "Smiling man in a navy polo shirt photographed outdoors"
         },
         {
           "n": 64,
           "name": "photo-04",
-          "alt": "Team Portraits — Huntingdon Valley Office — photo 4"
+          "alt": "Two men in polo shirts posing together outdoors"
         },
         {
           "n": 85,
           "name": "photo-05",
-          "alt": "Team Portraits — Huntingdon Valley Office — photo 5"
+          "alt": "Man seated on a stone ledge among greenery"
         },
         {
           "n": 106,
           "name": "photo-06",
-          "alt": "Team Portraits — Huntingdon Valley Office — photo 6"
+          "alt": "Headshot of a smiling woman with dark glasses on a light background"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "431-stamets-rd-milford",
   title: "431 Stamets Rd, Milford",
   description:
-    "431 Stamets Rd in Milford — listing photography for Caryn Black, May 2023.",
+    "Real estate photography of 431 Stamets Rd, a country home on rolling acreage with a pergola terrace and mountain views in Milford, NJ, listed by Caryn Black and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -49,25 +49,26 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Caryn Black's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Milford listing in November 2021 and May 2023.",
+    "The photos show sweeping aerial views of green hills and autumn woods, a white farmhouse and barn, a wood kitchen, a rustic pergola over the terrace and a bath with a clawfoot tub.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "431 Stamets Rd, Milford — photo 1"),
-    image("main", "02-photo-02.jpg", "431 Stamets Rd, Milford — photo 2"),
-    image("main", "03-photo-03.jpg", "431 Stamets Rd, Milford — photo 3"),
-    image("main", "04-photo-04.jpg", "431 Stamets Rd, Milford — photo 4"),
-    image("main", "05-photo-05.jpg", "431 Stamets Rd, Milford — photo 5"),
-    image("main", "06-photo-06.jpg", "431 Stamets Rd, Milford — photo 6"),
-    image("main", "07-photo-07.jpg", "431 Stamets Rd, Milford — photo 7"),
-    image("main", "08-photo-08.jpg", "431 Stamets Rd, Milford — photo 8"),
-    image("s393379", "01-photo-01.jpg", "431 Stamets Rd, Milford — photo 1"),
-    image("s393379", "02-photo-02.jpg", "431 Stamets Rd, Milford — photo 2"),
-    image("s393379", "03-photo-03.jpg", "431 Stamets Rd, Milford — photo 3"),
-    image("s393379", "04-photo-04.jpg", "431 Stamets Rd, Milford — photo 4"),
-    image("s393379", "05-photo-05.jpg", "431 Stamets Rd, Milford — photo 5"),
-    image("s393379", "06-photo-06.jpg", "431 Stamets Rd, Milford — photo 6"),
-    image("s393379", "07-photo-07.jpg", "431 Stamets Rd, Milford — photo 7"),
-    image("s393379", "08-photo-08.jpg", "431 Stamets Rd, Milford — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of rolling green hills and fields"),
+    image("main", "02-photo-02.jpg", "Aerial view of the countryside and farmland"),
+    image("main", "03-photo-03.jpg", "Wide aerial view of hills and woods"),
+    image("main", "04-photo-04.jpg", "Aerial view over valleys toward the horizon"),
+    image("main", "05-photo-05.jpg", "White farmhouse on a lawn with trees"),
+    image("main", "06-photo-06.jpg", "Barn and garage beside a gravel drive"),
+    image("main", "07-photo-07.jpg", "Open meadow under blue sky"),
+    image("main", "08-photo-08.jpg", "Aerial view of the home among fields"),
+    image("s393379", "01-photo-01.jpg", "Snowy woodland scene"),
+    image("s393379", "02-photo-02.jpg", "Aerial view of the property in autumn colour"),
+    image("s393379", "03-photo-03.jpg", "Red barn and home among autumn fields"),
+    image("s393379", "04-photo-04.jpg", "Kitchen with wood cabinetry and pendant lights"),
+    image("s393379", "05-photo-05.jpg", "Rustic pergola over a stone terrace"),
+    image("s393379", "06-photo-06.jpg", "Bright room with wood floors and windows"),
+    image("s393379", "07-photo-07.jpg", "Bathroom with clawfoot tub and white subway tile"),
+    image("s393379", "08-photo-08.jpg", "Kitchen nook with wood counters"),
   ],
 };

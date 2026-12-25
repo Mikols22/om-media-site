@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2523-wellington-way-telford",
   title: "2523 Wellington Way, Telford",
   description:
-    "2523 Wellington Way in Telford — listing photography for Clinton Polchan, May 2023.",
+    "Real estate photography of 2523 Wellington Way, a two-storey colonial with a soaring entry and landscaped yard in Telford, PA, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Telford listing in May 2023.",
+    "The photos show a colonial with an arched front window, a two-storey entry, an open kitchen and family room, a bedroom with a canopy bed and soft blue walls and a backyard with mature plantings.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2523 Wellington Way, Telford — photo 1"),
-    image("main", "02-photo-02.jpg", "2523 Wellington Way, Telford — photo 2"),
-    image("main", "03-photo-03.jpg", "2523 Wellington Way, Telford — photo 3"),
-    image("main", "04-photo-04.jpg", "2523 Wellington Way, Telford — photo 4"),
-    image("main", "05-photo-05.jpg", "2523 Wellington Way, Telford — photo 5"),
-    image("main", "06-photo-06.jpg", "2523 Wellington Way, Telford — photo 6"),
-    image("main", "07-photo-07.jpg", "2523 Wellington Way, Telford — photo 7"),
-    image("main", "08-photo-08.jpg", "2523 Wellington Way, Telford — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial with arched window and two-car garage"),
+    image("main", "02-photo-02.jpg", "Two-storey entry with tall window"),
+    image("main", "03-photo-03.jpg", "Open kitchen and dining with island"),
+    image("main", "04-photo-04.jpg", "Family room with armoire and seating"),
+    image("main", "05-photo-05.jpg", "Bedroom with canopy bed and pale blue walls"),
+    image("main", "06-photo-06.jpg", "Bedroom with daybed and plantation shutters"),
+    image("main", "07-photo-07.jpg", "Room with built-in shelves and sofa"),
+    image("main", "08-photo-08.jpg", "Backyard with landscaping and patio"),
   ],
 };

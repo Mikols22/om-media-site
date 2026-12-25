@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-flemington-july-2023",
-  title: "A Home in Flemington — July 2023",
+  title: "A Fresh Modern Townhome with a Garden Deck — Flemington",
   description:
-    "A home in Flemington, photographed in July 2023.",
+    "Photography of a refreshed townhome with a bright white interior, finished lower level and wraparound deck in Flemington, NJ, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Flemington: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Flemington home in July 2023.",
+    "The photos show a crisp white kitchen and living room with a fireplace, a fully finished lower level, a modern glass shower and a cedar-toned deck looking onto a green yard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Flemington — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Flemington — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Flemington — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Flemington — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Flemington — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Flemington — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Flemington — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Flemington — photo 8"),
+    image("main", "01-photo-01.jpg", "Townhome exterior with garage and front lawn"),
+    image("main", "02-photo-02.jpg", "Rear of the home with a cedar-toned deck"),
+    image("main", "03-photo-03.jpg", "Dining area with white walls and wood floors"),
+    image("main", "04-photo-04.jpg", "Living room with fireplace, ceiling fan and white sofa"),
+    image("main", "05-photo-05.jpg", "White kitchen with stainless appliances and slider to the deck"),
+    image("main", "06-photo-06.jpg", "Finished lower level with recessed lighting"),
+    image("main", "07-photo-07.jpg", "Bathroom with glass shower and white vanity"),
+    image("main", "08-photo-08.jpg", "Wraparound deck overlooking a green yard and trees"),
   ],
 };

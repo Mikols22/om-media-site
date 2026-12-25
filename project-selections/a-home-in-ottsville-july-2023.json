@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-ottsville-july-2023",
-  "title": "A Home in Ottsville — July 2023",
+  "title": "A Versatile Commercial Property — Ottsville",
   "type": "Commercial",
   "locality": "Ottsville, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Ottsville, photographed in July 2023.",
+  "description": "Aerial and interior photography of a commercial property with open flex space and drive-in garage bays set in the countryside of Ottsville, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Ottsville: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Ottsville property in July 2023.",
+    "The drone views place it among rolling farmland, while the interiors show a bright window-lined room, clean utility spaces and garage bays with roll-up doors."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Ottsville — photo 1"
+          "alt": "Aerial view of the property among rolling green farmland"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A home in Ottsville — photo 2"
+          "alt": "Aerial view of the buildings, parking area and road"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "A home in Ottsville — photo 3"
+          "alt": "Open room with drop ceiling and a wall of windows"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "A home in Ottsville — photo 4"
+          "alt": "Entry door and hallway with utility panel"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "A home in Ottsville — photo 5"
+          "alt": "Garage bay with white walls and roll-up door"
         },
         {
           "n": 33,
           "name": "photo-06",
-          "alt": "A home in Ottsville — photo 6"
+          "alt": "Large garage interior with overhead doors open"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "A home in Ottsville — photo 7"
+          "alt": "Single-storey building with lawn beside the road"
         },
         {
           "n": 46,
           "name": "photo-08",
-          "alt": "A home in Ottsville — photo 8"
+          "alt": "Brick garage building with three dark roll-up doors"
         }
       ]
     }

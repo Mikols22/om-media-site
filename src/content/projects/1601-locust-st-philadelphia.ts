@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1601-locust-st-philadelphia",
   title: "1601 Locust St, Philadelphia",
   description:
-    "1601 Locust St in Philadelphia — listing photography for Valerie Patterson, May 2023.",
+    "Real estate photography of residences at 1601 Locust St, a Rittenhouse high-rise with skyline views, a marble bath and a two-level modern suite in Philadelphia, PA, listed by Valerie Patterson and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -49,25 +49,26 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Valerie Patterson's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed at 1601 Locust St in March 2022 and May 2023.",
+    "The photos show classic Center City towers from above, a warmly furnished home with a red library wall and fireplace, marble baths, and a contemporary two-level space with a spiral staircase and arched windows.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1601 Locust St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1601 Locust St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1601 Locust St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1601 Locust St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1601 Locust St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1601 Locust St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1601 Locust St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1601 Locust St, Philadelphia — photo 8"),
-    image("s513904", "01-photo-01.jpg", "1601 Locust St, Philadelphia — photo 1"),
-    image("s513904", "02-photo-02.jpg", "1601 Locust St, Philadelphia — photo 2"),
-    image("s513904", "03-photo-03.jpg", "1601 Locust St, Philadelphia — photo 3"),
-    image("s513904", "04-photo-04.jpg", "1601 Locust St, Philadelphia — photo 4"),
-    image("s513904", "05-photo-05.jpg", "1601 Locust St, Philadelphia — photo 5"),
-    image("s513904", "06-photo-06.jpg", "1601 Locust St, Philadelphia — photo 6"),
-    image("s513904", "07-photo-07.jpg", "1601 Locust St, Philadelphia — photo 7"),
-    image("s513904", "08-photo-08.jpg", "1601 Locust St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of Rittenhouse towers"),
+    image("main", "02-photo-02.jpg", "Entry with chest and checkerboard floor"),
+    image("main", "03-photo-03.jpg", "Marble bathroom with walk-in shower"),
+    image("main", "04-photo-04.jpg", "Kitchen with white cabinets and window"),
+    image("main", "05-photo-05.jpg", "Library with red walls and full bookshelves"),
+    image("main", "06-photo-06.jpg", "Living room with fireplace and patterned rug"),
+    image("main", "07-photo-07.jpg", "View of Center City towers"),
+    image("main", "08-photo-08.jpg", "Bathroom with double vanity and marble"),
+    image("s513904", "01-photo-01.jpg", "Modern open space with glass stair"),
+    image("s513904", "02-photo-02.jpg", "Kitchen with marble island and black cabinets"),
+    image("s513904", "03-photo-03.jpg", "Spiral staircases and arched window"),
+    image("s513904", "04-photo-04.jpg", "Glass stair railing beside an arched window"),
+    image("s513904", "05-photo-05.jpg", "Bathroom with dark vanity and mirror"),
+    image("s513904", "06-photo-06.jpg", "Bathroom with tiled shower and sink"),
+    image("s513904", "07-photo-07.jpg", "Hallway with dark doors and window"),
+    image("s513904", "08-photo-08.jpg", "Window seat with city view"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1601 Locust St in Philadelphia — listing photography for Valerie Patterson, May 2023.",
+  "description": "Real estate photography of residences at 1601 Locust St, a Rittenhouse high-rise with skyline views, a marble bath and a two-level modern suite in Philadelphia, PA, listed by Valerie Patterson and photographed by OM Media.",
   "intro": [
-    "Photographed for Valerie Patterson's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed at 1601 Locust St in March 2022 and May 2023.",
+    "The photos show classic Center City towers from above, a warmly furnished home with a red library wall and fireplace, marble baths, and a contemporary two-level space with a spiral staircase and arched windows."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1601 Locust St, Philadelphia — photo 1"
+          "alt": "Aerial view of Rittenhouse towers"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "1601 Locust St, Philadelphia — photo 2"
+          "alt": "Entry with chest and checkerboard floor"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "1601 Locust St, Philadelphia — photo 3"
+          "alt": "Marble bathroom with walk-in shower"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "1601 Locust St, Philadelphia — photo 4"
+          "alt": "Kitchen with white cabinets and window"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "1601 Locust St, Philadelphia — photo 5"
+          "alt": "Library with red walls and full bookshelves"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "1601 Locust St, Philadelphia — photo 6"
+          "alt": "Living room with fireplace and patterned rug"
         },
         {
           "n": 60,
           "name": "photo-07",
-          "alt": "1601 Locust St, Philadelphia — photo 7"
+          "alt": "View of Center City towers"
         },
         {
           "n": 70,
           "name": "photo-08",
-          "alt": "1601 Locust St, Philadelphia — photo 8"
+          "alt": "Bathroom with double vanity and marble"
         }
       ]
     },
@@ -83,42 +84,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1601 Locust St, Philadelphia — photo 1"
+          "alt": "Modern open space with glass stair"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "1601 Locust St, Philadelphia — photo 2"
+          "alt": "Kitchen with marble island and black cabinets"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "1601 Locust St, Philadelphia — photo 3"
+          "alt": "Spiral staircases and arched window"
         },
         {
           "n": 29,
           "name": "photo-04",
-          "alt": "1601 Locust St, Philadelphia — photo 4"
+          "alt": "Glass stair railing beside an arched window"
         },
         {
           "n": 38,
           "name": "photo-05",
-          "alt": "1601 Locust St, Philadelphia — photo 5"
+          "alt": "Bathroom with dark vanity and mirror"
         },
         {
           "n": 47,
           "name": "photo-06",
-          "alt": "1601 Locust St, Philadelphia — photo 6"
+          "alt": "Bathroom with tiled shower and sink"
         },
         {
           "n": 57,
           "name": "photo-07",
-          "alt": "1601 Locust St, Philadelphia — photo 7"
+          "alt": "Hallway with dark doors and window"
         },
         {
           "n": 66,
           "name": "photo-08",
-          "alt": "1601 Locust St, Philadelphia — photo 8"
+          "alt": "Window seat with city view"
         }
       ]
     }
