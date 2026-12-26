@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "4-world-trade-center",
   title: "4 World Trade Center",
   description:
-    "Amenity and office floors at 4 World Trade Center for Silverstein Properties — lounges, work spaces and the views over the harbour.",
+    "Commercial photography of amenity and office floors at 4 World Trade Center in New York, NY, for Silverstein Properties, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "A tenant-marketing shoot high in the tower: furnished lounges, a timber-lined work room and open offices, with Lower Manhattan beyond the glass.",
+    "OM Media photographed these floors at 4 World Trade Center in February 2023.",
+    "The photos show a welcoming reception, conference rooms, lounges and open workspaces, all set against floor-to-ceiling views of Lower Manhattan.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "4 World Trade Center — photo 1"),
-    image("main", "02-photo-02.jpg", "4 World Trade Center — photo 2"),
-    image("main", "03-photo-03.jpg", "4 World Trade Center — photo 3"),
-    image("main", "04-photo-04.jpg", "4 World Trade Center — photo 4"),
-    image("main", "05-photo-05.jpg", "4 World Trade Center — photo 5"),
-    image("main", "06-photo-06.jpg", "4 World Trade Center — photo 6"),
-    image("main", "07-photo-07.jpg", "4 World Trade Center — photo 7"),
-    image("main", "08-photo-08.jpg", "4 World Trade Center — photo 8"),
+    image("main", "01-photo-01.jpg", "Reception area with armchairs and framed art"),
+    image("main", "02-photo-02.jpg", "Meeting in a conference room with a city view"),
+    image("main", "03-photo-03.jpg", "Conference room with a long white table and black chairs"),
+    image("main", "04-photo-04.jpg", "Lounge and café area with wood tables"),
+    image("main", "05-photo-05.jpg", "Lounge with people working and meeting"),
+    image("main", "06-photo-06.jpg", "People meeting in a lounge with Manhattan views"),
+    image("main", "07-photo-07.jpg", "Small meeting by the window high above the city"),
+    image("main", "08-photo-08.jpg", "Open office floor with workstations and windows"),
   ],
 };

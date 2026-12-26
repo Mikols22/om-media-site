@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "226-ellsworth-st-philadelphia",
   title: "226 Ellsworth St, Philadelphia",
   description:
-    "226 Ellsworth St in Philadelphia — listing photography for Juliana Martell, April 2023.",
+    "Real estate photography of 226 Ellsworth St, a three-storey brick home with a roof deck in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 226 Ellsworth St in April 2023.",
+    "The listing shows a red-brick facade, a rooftop deck with city views, an open kitchen with a teal accent wall and bright bedrooms with hardwood floors.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "226 Ellsworth St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "226 Ellsworth St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "226 Ellsworth St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "226 Ellsworth St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "226 Ellsworth St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "226 Ellsworth St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "226 Ellsworth St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "226 Ellsworth St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Three-storey red-brick home with front planters in Philadelphia"),
+    image("main", "02-photo-02.jpg", "Side view of the brick home along a narrow street"),
+    image("main", "03-photo-03.jpg", "Roof deck with seating, a patio heater and city views"),
+    image("main", "04-photo-04.jpg", "Open kitchen with white cabinets, an island and teal accent wall"),
+    image("main", "05-photo-05.jpg", "Bright bedroom with white curtains and teal accents"),
+    image("main", "06-photo-06.jpg", "Primary bedroom with hardwood floors, a leather armchair and ceiling fan"),
+    image("main", "07-photo-07.jpg", "Finished lower level with exercise equipment and a seating area"),
+    image("main", "08-photo-08.jpg", "Laundry area with a stacked washer and dryer"),
   ],
 };

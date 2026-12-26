@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "147-ealer-hill-rd-kintnersville",
   title: "147 Ealer Hill Rd, Kintnersville",
   description:
-    "147 Ealer Hill Rd in Kintnersville — listing photography for Beth Danese, March 2023.",
+    "Real estate photography of 147 Ealer Hill Rd, a country home on wooded acreage in Kintnersville, PA, listed by Beth Danese and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Beth Danese's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 147 Ealer Hill Rd in March 2023.",
+    "The listing shows a home on a wooded hillside, a dining area with a wood stove, a bright family room, updated bathrooms and aerial views over the surrounding countryside.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "147 Ealer Hill Rd, Kintnersville — photo 1"),
-    image("main", "02-photo-02.jpg", "147 Ealer Hill Rd, Kintnersville — photo 2"),
-    image("main", "03-photo-03.jpg", "147 Ealer Hill Rd, Kintnersville — photo 3"),
-    image("main", "04-photo-04.jpg", "147 Ealer Hill Rd, Kintnersville — photo 4"),
-    image("main", "05-photo-05.jpg", "147 Ealer Hill Rd, Kintnersville — photo 5"),
-    image("main", "06-photo-06.jpg", "147 Ealer Hill Rd, Kintnersville — photo 6"),
-    image("main", "07-photo-07.jpg", "147 Ealer Hill Rd, Kintnersville — photo 7"),
-    image("main", "08-photo-08.jpg", "147 Ealer Hill Rd, Kintnersville — photo 8"),
+    image("main", "01-photo-01.jpg", "Home with a front lawn and trees in Kintnersville"),
+    image("main", "02-photo-02.jpg", "Bedroom with white furniture and a window"),
+    image("main", "03-photo-03.jpg", "Dining area with a wood stove and hardwood floors"),
+    image("main", "04-photo-04.jpg", "Family room with a red sofa and ceiling fan"),
+    image("main", "05-photo-05.jpg", "Bathroom with a glass shower and white vanity"),
+    image("main", "06-photo-06.jpg", "Bedroom with a TV and patterned throw"),
+    image("main", "07-photo-07.jpg", "Aerial view of the property in the wooded hills"),
+    image("main", "08-photo-08.jpg", "Aerial view of the home and flowering trees"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "516-monticello-ln-plymouth-meeting",
   title: "516 Monticello Ln, Plymouth Meeting",
   description:
-    "516 Monticello Ln in Plymouth Meeting — listing photography for Wendie Steffens, April 2023.",
+    "Real estate photography of 516 Monticello Ln, a large colonial with a rear deck and game room in Plymouth Meeting, PA, listed by Wendie Steffens and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Wendie Steffens's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 516 Monticello Ln in April 2023.",
+    "The listing shows aerial views over the leafy neighbourhood, a grand staircase, an open kitchen with a dark island and pendants, a deck for outdoor dining and a game room with a pool table.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "516 Monticello Ln, Plymouth Meeting — photo 1"),
-    image("main", "02-photo-02.jpg", "516 Monticello Ln, Plymouth Meeting — photo 2"),
-    image("main", "03-photo-03.jpg", "516 Monticello Ln, Plymouth Meeting — photo 3"),
-    image("main", "04-photo-04.jpg", "516 Monticello Ln, Plymouth Meeting — photo 4"),
-    image("main", "05-photo-05.jpg", "516 Monticello Ln, Plymouth Meeting — photo 5"),
-    image("main", "06-photo-06.jpg", "516 Monticello Ln, Plymouth Meeting — photo 6"),
-    image("main", "07-photo-07.jpg", "516 Monticello Ln, Plymouth Meeting — photo 7"),
-    image("main", "08-photo-08.jpg", "516 Monticello Ln, Plymouth Meeting — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the colonial home among spring trees in Plymouth Meeting"),
+    image("main", "02-photo-02.jpg", "Aerial view of the neighbourhood and wooded surroundings"),
+    image("main", "03-photo-03.jpg", "Foyer with a carpeted staircase and white railings"),
+    image("main", "04-photo-04.jpg", "Open kitchen with a dark island, pendant lights and stools"),
+    image("main", "05-photo-05.jpg", "Rear deck with outdoor dining and lounge furniture"),
+    image("main", "06-photo-06.jpg", "Game room with a pool table and glass doors to the yard"),
+    image("main", "07-photo-07.jpg", "Bathroom with a pedestal sink and oval mirror"),
+    image("main", "08-photo-08.jpg", "Curved staircase seen from the upper landing"),
   ],
 };

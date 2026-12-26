@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-february-2023-2",
-  "title": "A Home in Philadelphia — February 2023 (2)",
+  "title": "A Historic Brick Townhouse — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in February 2023.",
+  "description": "Real estate photography of a historic brick townhouse in Philadelphia, PA, with a carved stone fireplace, tall windows and a brick garden patio, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia townhouse in February 2023.",
+    "The photos show a red-brick facade on a historic street, an ornate stone fireplace, light-filled rooms with tall windows, a built-in dressing room and a private brick patio."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Historic red-brick townhouses on a Philadelphia street"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Ornate carved stone fireplace"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Living room with a grey sofa and tall windows"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Sitting area with tall windows and white armchairs"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Dressing room with built-in wood shelving"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Den with a TV and patterned rug"
         },
         {
           "n": 38,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Fireplace mantel with damask wallpaper"
         },
         {
           "n": 44,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Brick garden patio with French doors"
         }
       ]
     }

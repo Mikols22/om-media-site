@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "210 Brookstone Dr in Princeton — listing photography for Yael Zakut, March 2023.",
+  "description": "Real estate photography of 210 Brookstone Dr, a brick colonial on landscaped grounds in Princeton, NJ, listed by Yael Zakut and photographed by OM Media.",
   "intro": [
-    "Photographed for Yael Zakut's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 210 Brookstone Dr in March 2023.",
+    "The listing shows a red-brick colonial on a leafy lot, a sunroom with green armchairs, a modern bath, a bright living room with built-ins and a broad lawn."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "210 Brookstone Dr, Princeton — photo 1"
+          "alt": "Brick colonial among trees in Princeton"
         },
         {
           "n": 15,
           "name": "photo-02",
-          "alt": "210 Brookstone Dr, Princeton — photo 2"
+          "alt": "Red-brick facade with a landscaped front walk"
         },
         {
           "n": 30,
           "name": "photo-03",
-          "alt": "210 Brookstone Dr, Princeton — photo 3"
+          "alt": "Sunroom with green armchairs and tall windows"
         },
         {
           "n": 44,
           "name": "photo-04",
-          "alt": "210 Brookstone Dr, Princeton — photo 4"
+          "alt": "Modern bathroom with a white vanity and glass shower"
         },
         {
           "n": 59,
           "name": "photo-05",
-          "alt": "210 Brookstone Dr, Princeton — photo 5"
+          "alt": "Back garden with a lawn and mature trees"
         },
         {
           "n": 73,
           "name": "photo-06",
-          "alt": "210 Brookstone Dr, Princeton — photo 6"
+          "alt": "Living room with a white sectional and built-in shelves"
         },
         {
           "n": 88,
           "name": "photo-07",
-          "alt": "210 Brookstone Dr, Princeton — photo 7"
+          "alt": "Sitting room with French doors and wood bookcases"
         },
         {
           "n": 102,
           "name": "photo-08",
-          "alt": "210 Brookstone Dr, Princeton — photo 8"
+          "alt": "Brick colonial set back on a broad lawn"
         }
       ]
     }

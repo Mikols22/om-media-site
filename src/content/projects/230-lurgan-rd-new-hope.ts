@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "230-lurgan-rd-new-hope",
   title: "230 Lurgan Rd, New Hope",
   description:
-    "230 Lurgan Rd in New Hope — listing photography for Linda Danese, April 2023.",
+    "Real estate photography of 230 Lurgan Rd, a stone home on landscaped acreage in New Hope, PA, listed by Linda Danese and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Linda Danese's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 230 Lurgan Rd in April 2023.",
+    "The listing shows aerial views of rolling countryside, a stone facade, an open kitchen and family room, a walk-in closet, a home gym and a broad green lawn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "230 Lurgan Rd, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "230 Lurgan Rd, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "230 Lurgan Rd, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "230 Lurgan Rd, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "230 Lurgan Rd, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "230 Lurgan Rd, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "230 Lurgan Rd, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "230 Lurgan Rd, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the property among rolling hills in New Hope"),
+    image("main", "02-photo-02.jpg", "Stone home with a curving driveway and lawn"),
+    image("main", "03-photo-03.jpg", "Open kitchen and family room with wood cabinets"),
+    image("main", "04-photo-04.jpg", "Hallway with a patterned runner leading to the kitchen"),
+    image("main", "05-photo-05.jpg", "Bedroom with a sloped ceiling and armchairs"),
+    image("main", "06-photo-06.jpg", "Walk-in closet with built-in shelving"),
+    image("main", "07-photo-07.jpg", "Home gym with weights and a mirror wall"),
+    image("main", "08-photo-08.jpg", "Broad green lawn behind the stone home"),
   ],
 };

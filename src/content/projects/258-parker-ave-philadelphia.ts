@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "258-parker-ave-philadelphia",
   title: "258 Parker Ave, Philadelphia",
   description:
-    "258 Parker Ave in Philadelphia — listing photography for Juliana Martell, April 2023.",
+    "Real estate photography of 258 Parker Ave, a brick townhome with a wooded rear deck in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 258 Parker Ave in April 2023.",
+    "The listing shows a brick facade, a cozy living room, a kitchen with wood cabinets and a private deck overlooking trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "258 Parker Ave, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "258 Parker Ave, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "258 Parker Ave, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "258 Parker Ave, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "258 Parker Ave, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "258 Parker Ave, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "258 Parker Ave, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "258 Parker Ave, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick townhome with a front lawn and trees in Philadelphia"),
+    image("main", "02-photo-02.jpg", "Rear of the townhomes with decks and parking"),
+    image("main", "03-photo-03.jpg", "Living area with cube shelving and a patterned rug"),
+    image("main", "04-photo-04.jpg", "Living room with leather sofas and a coffee table"),
+    image("main", "05-photo-05.jpg", "Rear deck with a dining set and patio heater facing woods"),
+    image("main", "06-photo-06.jpg", "Kitchen with wood cabinets and a breakfast counter"),
+    image("main", "07-photo-07.jpg", "Bedroom with storage shelves and a window"),
+    image("main", "08-photo-08.jpg", "Bathroom with a wood vanity and a quilt on the wall"),
   ],
 };

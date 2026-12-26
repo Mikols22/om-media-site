@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-bryn-mawr-january-2023",
-  "title": "A Home in Bryn Mawr — January 2023",
+  "title": "A Bright Condo with Amenities — Bryn Mawr",
   "type": "Commercial",
   "locality": "Bryn Mawr, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Bryn Mawr, photographed in January 2023.",
+  "description": "Real estate photography of a condo in Bryn Mawr, PA, with a blue-accented kitchen, an open living room and a building fitness room, photographed by OM Media.",
   "intro": [
-    "Residential photography in Bryn Mawr: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Bryn Mawr condo in January 2023.",
+    "The photos show the building exterior, a kitchen with blue cabinetry, an open living and dining space, a bedroom, a white bath, in-unit laundry and a fitness room."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Bryn Mawr — photo 1"
+          "alt": "Condominium building under a blue sky in Bryn Mawr"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A home in Bryn Mawr — photo 2"
+          "alt": "Kitchen with blue cabinets and colourful wall art"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "A home in Bryn Mawr — photo 3"
+          "alt": "Dining table and living room with hardwood floors"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "A home in Bryn Mawr — photo 4"
+          "alt": "Bedroom with a dark wood bed and patterned art"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "A home in Bryn Mawr — photo 5"
+          "alt": "Bathroom with a white vanity and toilet"
         },
         {
           "n": 14,
           "name": "photo-06",
-          "alt": "A home in Bryn Mawr — photo 6"
+          "alt": "Room with white walls and doors"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "A home in Bryn Mawr — photo 7"
+          "alt": "Laundry closet with a washer and dryer"
         },
         {
           "n": 19,
           "name": "photo-08",
-          "alt": "A home in Bryn Mawr — photo 8"
+          "alt": "Fitness room with exercise balls and mirrors"
         }
       ]
     }

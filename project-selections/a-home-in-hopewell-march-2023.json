@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-hopewell-march-2023",
-  "title": "A Home in Hopewell — March 2023",
+  "title": "A Colourful Split-Level Home — Hopewell",
   "type": "Commercial",
   "locality": "Hopewell, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Hopewell, photographed in March 2023.",
+  "description": "Real estate photography of a split-level home in Hopewell, NJ, with a wood kitchen, colourful living spaces and a wooded back yard, photographed by OM Media.",
   "intro": [
-    "Residential photography in Hopewell: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Hopewell home in March 2023.",
+    "The photos show a split-level with a white front stair, a warm wood kitchen, a living room with bright magenta and blue accents and a lower-level rec room with exposed beams."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Hopewell — photo 1"
+          "alt": "Split-level home with white front steps in Hopewell"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Hopewell — photo 2"
+          "alt": "Side of the home with a wooden stair and landscaped beds"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "A home in Hopewell — photo 3"
+          "alt": "Kitchen with wood cabinets and stainless-steel appliances"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "A home in Hopewell — photo 4"
+          "alt": "Living room with a magenta sofa and blue cushions"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "A home in Hopewell — photo 5"
+          "alt": "Bedroom with a colourful quilt and wall art"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "A home in Hopewell — photo 6"
+          "alt": "Bathroom with a tub and wood vanity"
         },
         {
           "n": 27,
           "name": "photo-07",
-          "alt": "A home in Hopewell — photo 7"
+          "alt": "Lower-level rec room with exposed beams and seating"
         },
         {
           "n": 31,
           "name": "photo-08",
-          "alt": "A home in Hopewell — photo 8"
+          "alt": "Wooded back yard seen from the deck"
         }
       ]
     }

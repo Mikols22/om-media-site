@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-stockton-february-2023",
-  "title": "A Home in Stockton — February 2023",
+  "title": "A Modern Farmhouse in the Woods — Stockton",
   "type": "Commercial",
   "locality": "Stockton, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Stockton, photographed in February 2023.",
+  "description": "Real estate photography of a renovated green farmhouse on a wooded lot in Stockton, NJ, with a white kitchen, light oak floors and a modern bath, photographed by OM Media.",
   "intro": [
-    "Residential photography in Stockton: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Stockton home in February 2023.",
+    "The photos show a dark-green farmhouse among tall trees, an airy beamed living room, a farmhouse dining table, a white kitchen with open shelving and a bath with warm wood and black fixtures."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Stockton — photo 1"
+          "alt": "Dark-green farmhouse on a wooded lot in Stockton"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Stockton — photo 2"
+          "alt": "Living room with a beamed ceiling, grey sofa and oak floors"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A home in Stockton — photo 3"
+          "alt": "Dining area with a long wood table and pendant light"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A home in Stockton — photo 4"
+          "alt": "White kitchen with an island, stools and open shelving"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "A home in Stockton — photo 5"
+          "alt": "Bedroom with black-framed windows and wood furniture"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "A home in Stockton — photo 6"
+          "alt": "Bathroom with a wood double vanity and glass shower"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "A home in Stockton — photo 7"
+          "alt": "Farmhouse seen through the trees"
         },
         {
           "n": 29,
           "name": "photo-08",
-          "alt": "A home in Stockton — photo 8"
+          "alt": "Wooded grounds with a lawn in late winter"
         }
       ]
     }

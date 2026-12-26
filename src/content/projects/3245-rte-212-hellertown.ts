@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3245-rte-212-hellertown",
   title: "3245 Rte 212, Hellertown",
   description:
-    "3245 Rte 212 in Hellertown — listing photography for Beth Danese, April 2023.",
+    "Real estate photography of 3245 Rte 212, a historic-style farmhouse with a covered porch in Hellertown, PA, listed by Beth Danese and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Beth Danese's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3245 Rte 212 in April 2023.",
+    "The listing shows a farmhouse with red shutters and a front porch, a beamed dining room, a white kitchen with exposed brick and bright, airy bedrooms.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3245 Rte 212, Hellertown — photo 1"),
-    image("main", "02-photo-02.jpg", "3245 Rte 212, Hellertown — photo 2"),
-    image("main", "03-photo-03.jpg", "3245 Rte 212, Hellertown — photo 3"),
-    image("main", "04-photo-04.jpg", "3245 Rte 212, Hellertown — photo 4"),
-    image("main", "05-photo-05.jpg", "3245 Rte 212, Hellertown — photo 5"),
-    image("main", "06-photo-06.jpg", "3245 Rte 212, Hellertown — photo 6"),
-    image("main", "07-photo-07.jpg", "3245 Rte 212, Hellertown — photo 7"),
-    image("main", "08-photo-08.jpg", "3245 Rte 212, Hellertown — photo 8"),
+    image("main", "01-photo-01.jpg", "Farmhouse with red shutters and a covered front porch in Hellertown"),
+    image("main", "02-photo-02.jpg", "Dining room with exposed beams, a wood table and chandelier"),
+    image("main", "03-photo-03.jpg", "White kitchen with exposed brick and open shelving"),
+    image("main", "04-photo-04.jpg", "Stacked washer and dryer beside a window"),
+    image("main", "05-photo-05.jpg", "Living room with a grey sofa and patterned rug"),
+    image("main", "06-photo-06.jpg", "Nursery with a white crib and wall art"),
+    image("main", "07-photo-07.jpg", "Hallway with hardwood floors and a window"),
+    image("main", "08-photo-08.jpg", "Rear view of the home with a detached garage"),
   ],
 };

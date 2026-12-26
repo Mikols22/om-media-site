@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "4525-everview-dr-doylestown",
   title: "4525 Everview Dr, Doylestown",
   description:
-    "4525 Everview Dr in Doylestown — listing photography for Clinton Polchan, February 2023.",
+    "Real estate photography of 4525 Everview Dr, a colonial with a three-car garage and sunroom in Doylestown, PA, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in February 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 4525 Everview Dr in February 2023.",
+    "The listing shows a colonial on a broad lawn, a three-car garage, a two-storey family room with a stone fireplace, a sunroom with dining and lounge areas and a twilight exterior.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "4525 Everview Dr, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "4525 Everview Dr, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "4525 Everview Dr, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "4525 Everview Dr, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "4525 Everview Dr, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "4525 Everview Dr, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "4525 Everview Dr, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "4525 Everview Dr, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home on a broad lawn in Doylestown"),
+    image("main", "02-photo-02.jpg", "Colonial seen across the front yard"),
+    image("main", "03-photo-03.jpg", "Three-car garage on the side of the home"),
+    image("main", "04-photo-04.jpg", "Two-storey family room with a stone fireplace"),
+    image("main", "05-photo-05.jpg", "Sunroom with a dining table and lounge seating"),
+    image("main", "06-photo-06.jpg", "Bathroom with green walls and a wood vanity"),
+    image("main", "07-photo-07.jpg", "Rear of the home with the sunroom"),
+    image("main", "08-photo-08.jpg", "Colonial lit up at twilight"),
   ],
 };

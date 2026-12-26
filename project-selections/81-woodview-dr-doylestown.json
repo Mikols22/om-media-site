@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "81 Woodview Dr in Doylestown — listing photography for Sarah Peters, May 2023.",
+  "description": "Real estate photography of 81 Woodview Dr, a home with a pool and mature landscaping in Doylestown, PA, listed by Sarah Peters and photographed by OM Media.",
   "intro": [
-    "Photographed for Sarah Peters's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 81 Woodview Dr in May 2023.",
+    "The listing shows a wood-panelled study, a stainless-steel kitchen, a tiled walk-in shower and an aerial view of the backyard pool set among mature trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "81 Woodview Dr, Doylestown — photo 1"
+          "alt": "Two-storey home with an attached garage and front lawn in Doylestown"
         },
         {
           "n": 15,
           "name": "photo-02",
-          "alt": "81 Woodview Dr, Doylestown — photo 2"
+          "alt": "Study with warm wood panelling, a desk and windows"
         },
         {
           "n": 30,
           "name": "photo-03",
-          "alt": "81 Woodview Dr, Doylestown — photo 3"
+          "alt": "Kitchen with stainless-steel appliances and wood cabinets"
         },
         {
           "n": 44,
           "name": "photo-04",
-          "alt": "81 Woodview Dr, Doylestown — photo 4"
+          "alt": "Bedroom with a wood wardrobe and white bedding"
         },
         {
           "n": 59,
           "name": "photo-05",
-          "alt": "81 Woodview Dr, Doylestown — photo 5"
+          "alt": "Front lawn and landscaped beds in front of the home"
         },
         {
           "n": 73,
           "name": "photo-06",
-          "alt": "81 Woodview Dr, Doylestown — photo 6"
+          "alt": "Tiled walk-in shower with a built-in niche"
         },
         {
           "n": 88,
           "name": "photo-07",
-          "alt": "81 Woodview Dr, Doylestown — photo 7"
+          "alt": "Aerial view of the house, backyard pool and surrounding trees"
         },
         {
           "n": 102,
           "name": "photo-08",
-          "alt": "81 Woodview Dr, Doylestown — photo 8"
+          "alt": "Home and lawn at dusk under a colourful sky"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-collegeville-may-2023",
-  "title": "A Home in Collegeville — May 2023",
+  "title": "A Family Home with a Pool — Collegeville",
   "type": "Commercial",
   "locality": "Collegeville, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Collegeville, photographed in May 2023.",
+  "description": "Real estate photography of a two-storey family home in Collegeville, PA, with a stone fireplace, a finished lower level and a community pool, photographed by OM Media.",
   "intro": [
-    "Residential photography in Collegeville: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Collegeville home in May 2023.",
+    "The photos show a bright living room with a fireplace, a warm wood kitchen, a finished lower level with a gym and playroom, and a sparkling community pool."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Collegeville — photo 1"
+          "alt": "Two-storey home with a front porch and green lawn in Collegeville"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Collegeville — photo 2"
+          "alt": "Living room with a white fireplace, ceiling fan and sofa"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "A home in Collegeville — photo 3"
+          "alt": "Kitchen with wood cabinets, white appliances and a tiled backsplash"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "A home in Collegeville — photo 4"
+          "alt": "Finished lower level with a seating area and treadmill"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "A home in Collegeville — photo 5"
+          "alt": "Bathroom with a wood vanity and a tub with a tiled surround"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "A home in Collegeville — photo 6"
+          "alt": "Staircase with a wood banister and a window"
         },
         {
           "n": 27,
           "name": "photo-07",
-          "alt": "A home in Collegeville — photo 7"
+          "alt": "Community pool surrounded by lounge chairs and trees"
         },
         {
           "n": 31,
           "name": "photo-08",
-          "alt": "A home in Collegeville — photo 8"
+          "alt": "Finished lower-level playroom with blue carpet and shelves of toys"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1900-rittenhouse-square-ph-philadelphia",
   title: "1900 Rittenhouse Square PH, Philadelphia",
   description:
-    "1900 Rittenhouse Square PH in Philadelphia — listing photography for Alon Seltzer, April 2023.",
+    "Real estate photography of the penthouse at 1900 Rittenhouse Square in Philadelphia, PA, with wood-panelled rooms, terraces and skyline views, listed by Alon Seltzer and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Alon Seltzer's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Rittenhouse Square penthouse in April 2023.",
+    "The listing shows a dark wood-panelled library with a fireplace and chandelier, a hand-painted salon, a marble bath, a private terrace and sweeping views over the Philadelphia skyline.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1900 Rittenhouse Square PH, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1900 Rittenhouse Square PH, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1900 Rittenhouse Square PH, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1900 Rittenhouse Square PH, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1900 Rittenhouse Square PH, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1900 Rittenhouse Square PH, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1900 Rittenhouse Square PH, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1900 Rittenhouse Square PH, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Wood-panelled library with a fireplace and chandelier"),
+    image("main", "02-photo-02.jpg", "Panelled room with herringbone floors and tall windows"),
+    image("main", "03-photo-03.jpg", "Salon with hand-painted floral walls and a chandelier"),
+    image("main", "04-photo-04.jpg", "Terrace with stone urns and city views"),
+    image("main", "05-photo-05.jpg", "Marble bathroom with a soaking tub beneath windows"),
+    image("main", "06-photo-06.jpg", "Hallway with wall sconces and wood doors"),
+    image("main", "07-photo-07.jpg", "Philadelphia skyline seen from the penthouse"),
+    image("main", "08-photo-08.jpg", "Rooftop terrace with a pergola frame and city views"),
   ],
 };

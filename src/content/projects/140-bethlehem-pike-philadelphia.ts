@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "140-bethlehem-pike-philadelphia",
   title: "140 Bethlehem Pike, Philadelphia",
   description:
-    "140 Bethlehem Pike in Philadelphia — listing photography for Team Whetzel, April 2023.",
+    "Real estate photography of 140 Bethlehem Pike, a stone home with a greenhouse and mature gardens in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Team Whetzel's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 140 Bethlehem Pike in April 2023.",
+    "The listing shows a classic stone facade, a glass greenhouse in the garden, a beamed living room with garden views and a library landing lined with bookshelves.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "140 Bethlehem Pike, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "140 Bethlehem Pike, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "140 Bethlehem Pike, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "140 Bethlehem Pike, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "140 Bethlehem Pike, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "140 Bethlehem Pike, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "140 Bethlehem Pike, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "140 Bethlehem Pike, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone home with a gabled roof and detached garage in Philadelphia"),
+    image("main", "02-photo-02.jpg", "Glass greenhouse among garden plants"),
+    image("main", "03-photo-03.jpg", "Leafy yard with mature trees beside the stone home"),
+    image("main", "04-photo-04.jpg", "Living room with a beamed ceiling, slate floor and garden windows"),
+    image("main", "05-photo-05.jpg", "Laundry room with white cabinets and a washer"),
+    image("main", "06-photo-06.jpg", "Stair landing lined with floor-to-ceiling bookshelves"),
+    image("main", "07-photo-07.jpg", "Bathroom with a white vanity and arched doorway"),
+    image("main", "08-photo-08.jpg", "Upstairs hallway with hardwood floors and white doors"),
   ],
 };

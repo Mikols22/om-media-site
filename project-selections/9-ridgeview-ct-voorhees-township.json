@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "9 Ridgeview Ct in Voorhees Township — listing photography for Jason Kravitz, March 2023.",
+  "description": "Real estate photography of 9 Ridgeview Ct, a colonial home with an in-ground pool in Voorhees Township, NJ, listed by Jason Kravitz and photographed by OM Media.",
   "intro": [
-    "Photographed for Jason Kravitz's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 9 Ridgeview Ct in March 2023.",
+    "The listing shows a stately colonial, a two-storey foyer with a curved staircase, hardwood living spaces with a fireplace, a walk-in closet and a backyard pool."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "9 Ridgeview Ct, Voorhees Township — photo 1"
+          "alt": "Colonial home with a front lawn in Voorhees Township"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "9 Ridgeview Ct, Voorhees Township — photo 2"
+          "alt": "Foyer with hardwood floors and a white staircase"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "9 Ridgeview Ct, Voorhees Township — photo 3"
+          "alt": "Living room with an arched window and fireplace"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "9 Ridgeview Ct, Voorhees Township — photo 4"
+          "alt": "Upper landing with white railings overlooking the foyer"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "9 Ridgeview Ct, Voorhees Township — photo 5"
+          "alt": "Walk-in closet with white shelving"
         },
         {
           "n": 29,
           "name": "photo-06",
-          "alt": "9 Ridgeview Ct, Voorhees Township — photo 6"
+          "alt": "Bedroom with grey walls and a ceiling fan"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "9 Ridgeview Ct, Voorhees Township — photo 7"
+          "alt": "Empty room with hardwood floors and closet doors"
         },
         {
           "n": 40,
           "name": "photo-08",
-          "alt": "9 Ridgeview Ct, Voorhees Township — photo 8"
+          "alt": "In-ground pool behind the colonial home"
         }
       ]
     }

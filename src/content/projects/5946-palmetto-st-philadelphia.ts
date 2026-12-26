@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "5946-palmetto-st-philadelphia",
   title: "5946 Palmetto St, Philadelphia",
   description:
-    "5946 Palmetto St in Philadelphia — listing photography for Juliana Martell, April 2023.",
+    "Real estate photography of 5946 Palmetto St, a refreshed brick rowhome in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 5946 Palmetto St in April 2023.",
+    "The listing shows a brick rowhome with a front porch, freshly painted rooms with new carpet, a white kitchen and a clean modern bathroom.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "5946 Palmetto St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "5946 Palmetto St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "5946 Palmetto St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "5946 Palmetto St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "5946 Palmetto St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "5946 Palmetto St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "5946 Palmetto St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "5946 Palmetto St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick rowhomes with front porches on Palmetto Street in Philadelphia"),
+    image("main", "02-photo-02.jpg", "Living room with grey walls, new carpet and a staircase"),
+    image("main", "03-photo-03.jpg", "Bright room with blue-grey walls and carpet"),
+    image("main", "04-photo-04.jpg", "White kitchen with a window and dark appliances"),
+    image("main", "05-photo-05.jpg", "Bedroom with beige walls and carpet"),
+    image("main", "06-photo-06.jpg", "Bathroom with a white vanity and tiled shower"),
+    image("main", "07-photo-07.jpg", "Lower level with stairs and a laundry area"),
+    image("main", "08-photo-08.jpg", "Rear driveway behind the row of brick homes"),
   ],
 };

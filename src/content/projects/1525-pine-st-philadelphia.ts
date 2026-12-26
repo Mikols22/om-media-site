@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1525-pine-st-philadelphia",
   title: "1525 Pine St, Philadelphia",
   description:
-    "1525 Pine St in Philadelphia — listing photography for Alon Seltzer, February 2023.",
+    "Real estate photography of 1525 Pine St, a brick townhouse with a cherry tree out front in Philadelphia, PA, listed by Alon Seltzer and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Alon Seltzer's listing in February 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1525 Pine St in February 2023.",
+    "The listing shows a red-brick facade framed by cherry blossoms, an elegant dining room with a fireplace, a long kitchen with a granite island, a sitting room with tall windows and a marble shower.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1525 Pine St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1525 Pine St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1525 Pine St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1525 Pine St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1525 Pine St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1525 Pine St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1525 Pine St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1525 Pine St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick townhouse behind a blooming cherry tree on Pine Street"),
+    image("main", "02-photo-02.jpg", "Dining room with a fireplace and long wood table"),
+    image("main", "03-photo-03.jpg", "Kitchen with a granite island and stainless appliances"),
+    image("main", "04-photo-04.jpg", "Sitting room with tall windows and white armchairs"),
+    image("main", "05-photo-05.jpg", "Stair hall with a green wall and patterned tile floor"),
+    image("main", "06-photo-06.jpg", "Bathroom with a glass shower and soaking tub"),
+    image("main", "07-photo-07.jpg", "Home office with wood desks and art"),
+    image("main", "08-photo-08.jpg", "Garage with storage and workbench"),
   ],
 };

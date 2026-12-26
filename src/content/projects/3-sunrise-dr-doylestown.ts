@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3-sunrise-dr-doylestown",
   title: "3 Sunrise Dr, Doylestown",
   description:
-    "3 Sunrise Dr in Doylestown — listing photography for Sarah Peters, March 2023.",
+    "Real estate photography of 3 Sunrise Dr, a colonial home with a finished lower level in Doylestown, PA, listed by Sarah Peters and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Sarah Peters's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3 Sunrise Dr in March 2023.",
+    "The listing shows a colonial with a covered porch, a formal dining room, an open kitchen, a mudroom with a turquoise door, a spa-like bath with a freestanding tub and a finished lower level.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3 Sunrise Dr, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "3 Sunrise Dr, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "3 Sunrise Dr, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "3 Sunrise Dr, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "3 Sunrise Dr, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "3 Sunrise Dr, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "3 Sunrise Dr, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "3 Sunrise Dr, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home with a covered front porch in Doylestown"),
+    image("main", "02-photo-02.jpg", "Dining room with a dark table and chandelier"),
+    image("main", "03-photo-03.jpg", "Open kitchen and breakfast area with hardwood floors"),
+    image("main", "04-photo-04.jpg", "Mudroom with built-in cubbies and a turquoise door"),
+    image("main", "05-photo-05.jpg", "Upstairs landing with a dark railing"),
+    image("main", "06-photo-06.jpg", "Bathroom with a freestanding tub and glass shower"),
+    image("main", "07-photo-07.jpg", "Finished lower level with a sectional and play area"),
+    image("main", "08-photo-08.jpg", "Back lawn behind the home"),
   ],
 };

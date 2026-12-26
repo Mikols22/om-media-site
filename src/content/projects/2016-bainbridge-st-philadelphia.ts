@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2016-bainbridge-st-philadelphia",
   title: "2016 Bainbridge St, Philadelphia",
   description:
-    "2016 Bainbridge St in Philadelphia — listing photography for Allen Kravitz, May 2023.",
+    "Real estate photography of 2016 Bainbridge St, a red-brick rowhome with a private garden in Philadelphia, PA, listed by Allen Kravitz and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Allen Kravitz's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2016 Bainbridge St in May 2023.",
+    "The listing shows a classic brick facade, a leafy walled garden, rich hardwood floors and a white kitchen with a butcher-block island.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2016 Bainbridge St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "2016 Bainbridge St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "2016 Bainbridge St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "2016 Bainbridge St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "2016 Bainbridge St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "2016 Bainbridge St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "2016 Bainbridge St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "2016 Bainbridge St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Red-brick rowhomes along Bainbridge Street in Philadelphia"),
+    image("main", "02-photo-02.jpg", "Front door with a stone stoop and brick facade"),
+    image("main", "03-photo-03.jpg", "Walled back garden with greenery and a patio"),
+    image("main", "04-photo-04.jpg", "Garden path with planters and a wood fence"),
+    image("main", "05-photo-05.jpg", "Bright room with hardwood floors and white walls"),
+    image("main", "06-photo-06.jpg", "Bathroom with a white vanity and tiled walls"),
+    image("main", "07-photo-07.jpg", "Staircase with white walls and hardwood floors"),
+    image("main", "08-photo-08.jpg", "White kitchen with a butcher-block island and stainless-steel refrigerator"),
   ],
 };

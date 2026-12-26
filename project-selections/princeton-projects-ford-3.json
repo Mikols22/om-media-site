@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "Work in and around Princeton by Ford 3 Architects — a bank branch, a pavilion under construction and a pair of residential projects.",
+  "description": "Architectural photography of projects in and around Princeton, NJ, by Ford 3 Architects — a pavilion, a historic stone school, residences and a bank branch — photographed by OM Media.",
   "intro": [
-    "A run of Princeton-area jobs photographed for the firm: a new bank branch, a steel pavilion going up, and finished residential interiors."
+    "OM Media photographed these Ford 3 Architects projects between April 2021 and March 2023.",
+    "The photos follow a curved-roof pavilion from steel frame to cladding, renovated classrooms inside a historic stone building, warm modern residential interiors and a bright street-front bank branch."
   ],
   "shoots": [
     {
@@ -32,32 +33,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 1"
+          "alt": "Steel frame of a pavilion with a curved canopy roof under construction"
         },
         {
           "n": 33,
           "name": "photo-02",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 2"
+          "alt": "Pavilion with a curved roof and timber ribs beside a parking lot"
         },
         {
           "n": 65,
           "name": "photo-03",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 3"
+          "alt": "Cream façade panels with a curved diamond motif"
         },
         {
           "n": 98,
           "name": "photo-04",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 4"
+          "alt": "Corridor with a view to a green door during construction"
         },
         {
           "n": 130,
           "name": "photo-05",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 5"
+          "alt": "Loader on a construction site beside a white house"
         },
         {
           "n": 162,
           "name": "photo-06",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 6"
+          "alt": "Worker grading a site along a fence line"
         }
       ]
     },
@@ -73,32 +74,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 1"
+          "alt": "Historic stone building with a gabled roof on a green lawn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 2"
+          "alt": "Renovated classroom with lab tables and linear lights"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 3"
+          "alt": "Classroom with arched windows and high tables"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 4"
+          "alt": "Classroom with timber columns and black chairs"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 5"
+          "alt": "Bright classroom with tall windows and a whiteboard"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 6"
+          "alt": "Historic stone building framed by trees"
         }
       ]
     },
@@ -114,32 +115,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 1"
+          "alt": "Living room with a fireplace, built-in shelving and grey sofa"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 2"
+          "alt": "Linear fireplace and wood shelving with books"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 3"
+          "alt": "Dining area with wood slat screens and a fireplace beyond"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 4"
+          "alt": "Kitchen with a wood island, stools and pendant lights"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 5"
+          "alt": "Open dining and living space with wood accents"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 6"
+          "alt": "Bathroom with a long white vanity and tiled shower"
         }
       ]
     },
@@ -155,32 +156,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 1"
+          "alt": "Conference room with a long table and screens"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 2"
+          "alt": "Sunroom with vaulted timber ceiling and seating"
         },
         {
           "n": 22,
           "name": "photo-03",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 3"
+          "alt": "Bright corridor with light wood floors"
         },
         {
           "n": 33,
           "name": "photo-04",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 4"
+          "alt": "Shingled house with a lawn under a blue sky"
         },
         {
           "n": 43,
           "name": "photo-05",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 5"
+          "alt": "Office with filing cabinets and a desk"
         },
         {
           "n": 54,
           "name": "photo-06",
-          "alt": "Princeton Projects — Ford 3 Architects — photo 6"
+          "alt": "Bank branch street front with an ATM"
         }
       ]
     }

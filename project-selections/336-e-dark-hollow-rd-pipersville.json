@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "336 E Dark Hollow Rd in Pipersville — listing photography for Lisa Povlow, April 2023.",
+  "description": "Real estate photography of 336 E Dark Hollow Rd, a country property with rolling fields, a red cottage and outbuildings in Pipersville, PA, listed by Lisa Povlow and photographed by OM Media.",
   "intro": [
-    "Photographed for Lisa Povlow's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 336 E Dark Hollow Rd in December 2022 and April 2023.",
+    "The listing shows aerial views over rolling Bucks County farmland, a warm beamed great room with a stone fireplace, a red cottage, a row of evergreens and a teal garden shed."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "336 E Dark Hollow Rd, Pipersville — photo 1"
+          "alt": "Aerial view of rolling fields and hedgerows around the property"
         },
         {
           "n": 15,
           "name": "photo-02",
-          "alt": "336 E Dark Hollow Rd, Pipersville — photo 2"
+          "alt": "Home with a front lawn and landscaped beds"
         },
         {
           "n": 29,
           "name": "photo-03",
-          "alt": "336 E Dark Hollow Rd, Pipersville — photo 3"
+          "alt": "Kitchen and dining area with a breakfast table"
         },
         {
           "n": 43,
           "name": "photo-04",
-          "alt": "336 E Dark Hollow Rd, Pipersville — photo 4"
+          "alt": "Living room with a sofa, ceiling fan and windows"
         },
         {
           "n": 58,
           "name": "photo-05",
-          "alt": "336 E Dark Hollow Rd, Pipersville — photo 5"
+          "alt": "Grey barn-style outbuilding with a lower-level porch"
         },
         {
           "n": 72,
           "name": "photo-06",
-          "alt": "336 E Dark Hollow Rd, Pipersville — photo 6"
+          "alt": "Dining nook with a round table and window"
         },
         {
           "n": 86,
           "name": "photo-07",
-          "alt": "336 E Dark Hollow Rd, Pipersville — photo 7"
+          "alt": "Beamed great room with a stone fireplace and red armchair"
         },
         {
           "n": 100,
           "name": "photo-08",
-          "alt": "336 E Dark Hollow Rd, Pipersville — photo 8"
+          "alt": "Open green field on the property"
         }
       ]
     },
@@ -83,37 +84,37 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "336 E Dark Hollow Rd, Pipersville — photo 1"
+          "alt": "Aerial view of the red cottage and surrounding land"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "336 E Dark Hollow Rd, Pipersville — photo 2"
+          "alt": "Aerial view across the countryside to the horizon"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "336 E Dark Hollow Rd, Pipersville — photo 3"
+          "alt": "Aerial view of the home, garden plots and outbuildings"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "336 E Dark Hollow Rd, Pipersville — photo 4"
+          "alt": "Red cottage with white trim and a gabled roof"
         },
         {
           "n": 29,
           "name": "photo-05",
-          "alt": "336 E Dark Hollow Rd, Pipersville — photo 5"
+          "alt": "Row of evergreen trees on the grounds"
         },
         {
           "n": 36,
           "name": "photo-06",
-          "alt": "336 E Dark Hollow Rd, Pipersville — photo 6"
+          "alt": "Teal garden shed with a wood door"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "336 E Dark Hollow Rd, Pipersville — photo 7"
+          "alt": "Cozy interior with wood walls and a red rug"
         }
       ]
     }

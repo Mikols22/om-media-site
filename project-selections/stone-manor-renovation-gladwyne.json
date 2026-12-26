@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A stone manor in Gladwyne renovated by Joe Rayer — the house on its lawn, the new joinery and the builders on site.",
+  "description": "Photography of a stone manor in Gladwyne, PA, renovated by Joe Rayer, with new joinery, a white kitchen and marble baths, photographed by OM Media.",
   "intro": [
-    "A large renovation recorded for the builder: the restored stone house, new woodwork inside and the team reviewing plans."
+    "OM Media photographed this Gladwyne renovation for Joe Rayer in March 2023.",
+    "The photos show the stone manor on its lawn, a moody study with dark built-ins and a fireplace, a bright family room, a white kitchen, a marble bath and the team on site."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Stone Manor Renovation — Gladwyne — photo 1"
+          "alt": "Stone manor with gables on a broad lawn in Gladwyne"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "A Stone Manor Renovation — Gladwyne — photo 2"
+          "alt": "Study with dark built-in shelving, a fireplace and chandelier"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "A Stone Manor Renovation — Gladwyne — photo 3"
+          "alt": "Family room with a beamed ceiling and fireplace"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "A Stone Manor Renovation — Gladwyne — photo 4"
+          "alt": "White kitchen with an island and hardwood floors"
         },
         {
           "n": 41,
           "name": "photo-05",
-          "alt": "A Stone Manor Renovation — Gladwyne — photo 5"
+          "alt": "Bathroom with a wall-mounted faucet and white vanity"
         },
         {
           "n": 51,
           "name": "photo-06",
-          "alt": "A Stone Manor Renovation — Gladwyne — photo 6"
+          "alt": "Marble bathroom with a glass shower and double vanity"
         },
         {
           "n": 61,
           "name": "photo-07",
-          "alt": "A Stone Manor Renovation — Gladwyne — photo 7"
+          "alt": "Builder standing in a doorway of the house"
         },
         {
           "n": 71,
           "name": "photo-08",
-          "alt": "A Stone Manor Renovation — Gladwyne — photo 8"
+          "alt": "Team reviewing plans in front of the stone manor"
         }
       ]
     }

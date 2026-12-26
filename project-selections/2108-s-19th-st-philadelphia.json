@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2108 S 19th St in Philadelphia — listing photography for Allen Kravitz, February 2023.",
+  "description": "Real estate photography of 2108 S 19th St, a brick rowhome with a front porch in Philadelphia, PA, listed by Allen Kravitz and photographed by OM Media.",
   "intro": [
-    "Photographed for Allen Kravitz's listing in February 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2108 S 19th St in February 2023.",
+    "The listing shows a porch-front rowhome, a bright open living room with a staircase, an updated kitchen, a bathroom with an exposed brick wall and a full basement."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2108 S 19th St, Philadelphia — photo 1"
+          "alt": "Brick rowhomes with front porches on South 19th Street in Philadelphia"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "2108 S 19th St, Philadelphia — photo 2"
+          "alt": "Rowhome porch and front steps"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "2108 S 19th St, Philadelphia — photo 3"
+          "alt": "Living room with hardwood floors and an open staircase"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "2108 S 19th St, Philadelphia — photo 4"
+          "alt": "Kitchen with white cabinets and grey floors"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "2108 S 19th St, Philadelphia — photo 5"
+          "alt": "Upstairs hallway with a wood railing"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "2108 S 19th St, Philadelphia — photo 6"
+          "alt": "Bathroom with an exposed brick wall"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "2108 S 19th St, Philadelphia — photo 7"
+          "alt": "Basement with a wood staircase and storage"
         },
         {
           "n": 21,
           "name": "photo-08",
-          "alt": "2108 S 19th St, Philadelphia — photo 8"
+          "alt": "Rear yard with a concrete patio and fence"
         }
       ]
     }

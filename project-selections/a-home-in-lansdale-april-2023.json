@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-lansdale-april-2023",
-  "title": "A Home in Lansdale — April 2023",
+  "title": "A Welcoming Home with a Deck — Lansdale",
   "type": "Commercial",
   "locality": "Lansdale, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Lansdale, photographed in April 2023.",
+  "description": "Real estate photography of a home with a rear deck in Lansdale, PA, featuring a cherry kitchen with granite counters and built-in shelving, photographed by OM Media.",
   "intro": [
-    "Residential photography in Lansdale: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Lansdale home in April 2023.",
+    "The photos show a landscaped front walk, a cozy living room, a cherry kitchen with stainless appliances, a soft blue bedroom and a deck overlooking the yard."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Lansdale — photo 1"
+          "alt": "Home with a landscaped front yard in Lansdale"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A home in Lansdale — photo 2"
+          "alt": "Living room with a leather sofa and windows"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "A home in Lansdale — photo 3"
+          "alt": "Kitchen with cherry cabinets, granite counters and stainless appliances"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "A home in Lansdale — photo 4"
+          "alt": "Laundry room with a washer, dryer and white cabinets"
         },
         {
           "n": 13,
           "name": "photo-05",
-          "alt": "A home in Lansdale — photo 5"
+          "alt": "Bedroom with light blue walls and a dresser"
         },
         {
           "n": 16,
           "name": "photo-06",
-          "alt": "A home in Lansdale — photo 6"
+          "alt": "Bathroom with a glass shower"
         },
         {
           "n": 19,
           "name": "photo-07",
-          "alt": "A home in Lansdale — photo 7"
+          "alt": "Rear deck with a wood railing beside the house"
         },
         {
           "n": 22,
           "name": "photo-08",
-          "alt": "A home in Lansdale — photo 8"
+          "alt": "Room with built-in wood shelving and carpet"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1023-glendevon-dr-ambler",
   title: "1023 Glendevon Dr, Ambler",
   description:
-    "1023 Glendevon Dr in Ambler — listing photography for Kurt Marhefka, March 2023.",
+    "Real estate photography of 1023 Glendevon Dr, a colonial home with a hot tub in Ambler, PA, listed by Kurt Marhefka and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Kurt Marhefka's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1023 Glendevon Dr in March 2023.",
+    "The listing shows a colonial facade, an open family room with a stone fireplace, a kitchen with a mosaic backsplash, a bath with a jetted tub and a deck with a hot tub.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1023 Glendevon Dr, Ambler — photo 1"),
-    image("main", "02-photo-02.jpg", "1023 Glendevon Dr, Ambler — photo 2"),
-    image("main", "03-photo-03.jpg", "1023 Glendevon Dr, Ambler — photo 3"),
-    image("main", "04-photo-04.jpg", "1023 Glendevon Dr, Ambler — photo 4"),
-    image("main", "05-photo-05.jpg", "1023 Glendevon Dr, Ambler — photo 5"),
-    image("main", "06-photo-06.jpg", "1023 Glendevon Dr, Ambler — photo 6"),
-    image("main", "07-photo-07.jpg", "1023 Glendevon Dr, Ambler — photo 7"),
-    image("main", "08-photo-08.jpg", "1023 Glendevon Dr, Ambler — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home with a front lawn in Ambler"),
+    image("main", "02-photo-02.jpg", "Family room with a stone fireplace and open kitchen"),
+    image("main", "03-photo-03.jpg", "Foyer with a staircase and glass shelves"),
+    image("main", "04-photo-04.jpg", "Kitchen with a mosaic backsplash and gas cooktop"),
+    image("main", "05-photo-05.jpg", "Laundry room with white cabinets and appliances"),
+    image("main", "06-photo-06.jpg", "Bathroom with a wood vanity and jetted tub"),
+    image("main", "07-photo-07.jpg", "Room with built-in white shelving and a desk"),
+    image("main", "08-photo-08.jpg", "Hot tub on a deck beside the lawn"),
   ],
 };

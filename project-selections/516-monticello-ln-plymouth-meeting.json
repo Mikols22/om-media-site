@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "516 Monticello Ln in Plymouth Meeting — listing photography for Wendie Steffens, April 2023.",
+  "description": "Real estate photography of 516 Monticello Ln, a large colonial with a rear deck and game room in Plymouth Meeting, PA, listed by Wendie Steffens and photographed by OM Media.",
   "intro": [
-    "Photographed for Wendie Steffens's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 516 Monticello Ln in April 2023.",
+    "The listing shows aerial views over the leafy neighbourhood, a grand staircase, an open kitchen with a dark island and pendants, a deck for outdoor dining and a game room with a pool table."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "516 Monticello Ln, Plymouth Meeting — photo 1"
+          "alt": "Aerial view of the colonial home among spring trees in Plymouth Meeting"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "516 Monticello Ln, Plymouth Meeting — photo 2"
+          "alt": "Aerial view of the neighbourhood and wooded surroundings"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "516 Monticello Ln, Plymouth Meeting — photo 3"
+          "alt": "Foyer with a carpeted staircase and white railings"
         },
         {
           "n": 29,
           "name": "photo-04",
-          "alt": "516 Monticello Ln, Plymouth Meeting — photo 4"
+          "alt": "Open kitchen with a dark island, pendant lights and stools"
         },
         {
           "n": 39,
           "name": "photo-05",
-          "alt": "516 Monticello Ln, Plymouth Meeting — photo 5"
+          "alt": "Rear deck with outdoor dining and lounge furniture"
         },
         {
           "n": 48,
           "name": "photo-06",
-          "alt": "516 Monticello Ln, Plymouth Meeting — photo 6"
+          "alt": "Game room with a pool table and glass doors to the yard"
         },
         {
           "n": 58,
           "name": "photo-07",
-          "alt": "516 Monticello Ln, Plymouth Meeting — photo 7"
+          "alt": "Bathroom with a pedestal sink and oval mirror"
         },
         {
           "n": 67,
           "name": "photo-08",
-          "alt": "516 Monticello Ln, Plymouth Meeting — photo 8"
+          "alt": "Curved staircase seen from the upper landing"
         }
       ]
     }

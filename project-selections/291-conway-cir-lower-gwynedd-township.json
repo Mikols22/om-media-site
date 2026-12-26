@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "291 Conway Cir in Lower Gwynedd Township — listing photography for Wendie Steffens, February 2023.",
+  "description": "Real estate photography of 291 Conway Cir, a brick-front townhome in Lower Gwynedd Township, PA, listed by Wendie Steffens and photographed by OM Media.",
   "intro": [
-    "Photographed for Wendie Steffens's listing in February 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 291 Conway Cir in February 2023.",
+    "The listing shows a traditional living room with a fireplace and red draperies, a staircase foyer, a sunny dining room, a mint-green bath and a home office."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "291 Conway Cir, Lower Gwynedd Township — photo 1"
+          "alt": "Living room with a fireplace and red swag curtains"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "291 Conway Cir, Lower Gwynedd Township — photo 2"
+          "alt": "Foyer with a staircase and view into the living room"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "291 Conway Cir, Lower Gwynedd Township — photo 3"
+          "alt": "Two-storey stair hall with a window"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "291 Conway Cir, Lower Gwynedd Township — photo 4"
+          "alt": "Dining room with a bay window and wood table"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "291 Conway Cir, Lower Gwynedd Township — photo 5"
+          "alt": "Bathroom with mint-green walls and a double vanity"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "291 Conway Cir, Lower Gwynedd Township — photo 6"
+          "alt": "Home office with a desk and computer"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "291 Conway Cir, Lower Gwynedd Township — photo 7"
+          "alt": "Brick-front entry with a teal door"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "291 Conway Cir, Lower Gwynedd Township — photo 8"
+          "alt": "Townhome exterior with a teal front door"
         }
       ]
     }

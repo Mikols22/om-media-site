@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "258 Parker Ave in Philadelphia — listing photography for Juliana Martell, April 2023.",
+  "description": "Real estate photography of 258 Parker Ave, a brick townhome with a wooded rear deck in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 258 Parker Ave in April 2023.",
+    "The listing shows a brick facade, a cozy living room, a kitchen with wood cabinets and a private deck overlooking trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "258 Parker Ave, Philadelphia — photo 1"
+          "alt": "Brick townhome with a front lawn and trees in Philadelphia"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "258 Parker Ave, Philadelphia — photo 2"
+          "alt": "Rear of the townhomes with decks and parking"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "258 Parker Ave, Philadelphia — photo 3"
+          "alt": "Living area with cube shelving and a patterned rug"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "258 Parker Ave, Philadelphia — photo 4"
+          "alt": "Living room with leather sofas and a coffee table"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "258 Parker Ave, Philadelphia — photo 5"
+          "alt": "Rear deck with a dining set and patio heater facing woods"
         },
         {
           "n": 14,
           "name": "photo-06",
-          "alt": "258 Parker Ave, Philadelphia — photo 6"
+          "alt": "Kitchen with wood cabinets and a breakfast counter"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "258 Parker Ave, Philadelphia — photo 7"
+          "alt": "Bedroom with storage shelves and a window"
         },
         {
           "n": 19,
           "name": "photo-08",
-          "alt": "258 Parker Ave, Philadelphia — photo 8"
+          "alt": "Bathroom with a wood vanity and a quilt on the wall"
         }
       ]
     }

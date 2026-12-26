@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1900 Rittenhouse Square PH in Philadelphia — listing photography for Alon Seltzer, April 2023.",
+  "description": "Real estate photography of the penthouse at 1900 Rittenhouse Square in Philadelphia, PA, with wood-panelled rooms, terraces and skyline views, listed by Alon Seltzer and photographed by OM Media.",
   "intro": [
-    "Photographed for Alon Seltzer's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Rittenhouse Square penthouse in April 2023.",
+    "The listing shows a dark wood-panelled library with a fireplace and chandelier, a hand-painted salon, a marble bath, a private terrace and sweeping views over the Philadelphia skyline."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1900 Rittenhouse Square PH, Philadelphia — photo 1"
+          "alt": "Wood-panelled library with a fireplace and chandelier"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "1900 Rittenhouse Square PH, Philadelphia — photo 2"
+          "alt": "Panelled room with herringbone floors and tall windows"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "1900 Rittenhouse Square PH, Philadelphia — photo 3"
+          "alt": "Salon with hand-painted floral walls and a chandelier"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "1900 Rittenhouse Square PH, Philadelphia — photo 4"
+          "alt": "Terrace with stone urns and city views"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "1900 Rittenhouse Square PH, Philadelphia — photo 5"
+          "alt": "Marble bathroom with a soaking tub beneath windows"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "1900 Rittenhouse Square PH, Philadelphia — photo 6"
+          "alt": "Hallway with wall sconces and wood doors"
         },
         {
           "n": 20,
           "name": "photo-07",
-          "alt": "1900 Rittenhouse Square PH, Philadelphia — photo 7"
+          "alt": "Philadelphia skyline seen from the penthouse"
         },
         {
           "n": 23,
           "name": "photo-08",
-          "alt": "1900 Rittenhouse Square PH, Philadelphia — photo 8"
+          "alt": "Rooftop terrace with a pergola frame and city views"
         }
       ]
     }

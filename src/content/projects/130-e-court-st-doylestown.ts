@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "130-e-court-st-doylestown",
   title: "130 E Court St, Doylestown",
   description:
-    "130 E Court St in Doylestown — listing photography for Lisa Povlow, February 2023.",
+    "Real estate photography of 130 E Court St, a brick townhome with a garden in Doylestown, PA, listed by Lisa Povlow and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Lisa Povlow's listing in February 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 130 E Court St in February 2023.",
+    "The listing shows a red-brick facade on a leafy street, an entry opening to a fireplace sitting room, classical columns, a garden lawn and an aerial view of the neighbourhood.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "130 E Court St, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "130 E Court St, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "130 E Court St, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "130 E Court St, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "130 E Court St, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "130 E Court St, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "130 E Court St, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "130 E Court St, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Red-brick townhomes on East Court Street in Doylestown"),
+    image("main", "02-photo-02.jpg", "Entry doors opening to a sitting room with a fireplace"),
+    image("main", "03-photo-03.jpg", "Brick wall and window detail"),
+    image("main", "04-photo-04.jpg", "Staircase with white walls"),
+    image("main", "05-photo-05.jpg", "Garden lawn with flowering shrubs behind the home"),
+    image("main", "06-photo-06.jpg", "White Ionic column detail"),
+    image("main", "07-photo-07.jpg", "Bathroom with a dark vanity and granite counter"),
+    image("main", "08-photo-08.jpg", "Aerial view of the brick townhomes and street"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "401-w-moreland-ave-philadelphia",
   title: "401 W Moreland Ave, Philadelphia",
   description:
-    "401 W Moreland Ave in Philadelphia — listing photography for Team Whetzel, March 2023.",
+    "Real estate photography of 401 W Moreland Ave, a stately stone home with formal gardens and a reflecting pool in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Team Whetzel's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 401 W Moreland Ave in March 2023.",
+    "The listing shows a grand stone residence with a red front door, landscaped grounds with a round fountain and a long reflecting pool, and stone garden paths under mature trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "401 W Moreland Ave, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "401 W Moreland Ave, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "401 W Moreland Ave, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "401 W Moreland Ave, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "401 W Moreland Ave, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "401 W Moreland Ave, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "401 W Moreland Ave, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "401 W Moreland Ave, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Stately stone home with a red front door in Philadelphia"),
+    image("main", "02-photo-02.jpg", "Red front door framed by a white classical surround"),
+    image("main", "03-photo-03.jpg", "Stone home seen across the garden"),
+    image("main", "04-photo-04.jpg", "Stone home and lawn among mature trees"),
+    image("main", "05-photo-05.jpg", "Garden with a round fountain basin before the house"),
+    image("main", "06-photo-06.jpg", "Long reflecting pool in the formal gardens"),
+    image("main", "07-photo-07.jpg", "Stone steps and path winding through the garden"),
+    image("main", "08-photo-08.jpg", "Stone home glimpsed through spring trees"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "151 W Springfield Ave in Philadelphia — listing photography for Team Whetzel, April 2023.",
+  "description": "Real estate photography of 151 W Springfield Ave, a stone-and-shingle home with a courtyard garden in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 151 W Springfield Ave in April 2023.",
+    "The listing shows a classic facade with a sunroom, a garden urn framed by a lattice gate, a long white kitchen with walnut cabinetry and bright bedrooms with hardwood floors."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "151 W Springfield Ave, Philadelphia — photo 1"
+          "alt": "Two-storey home with a glassed sunroom and front walk in Philadelphia"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "151 W Springfield Ave, Philadelphia — photo 2"
+          "alt": "Garden urn seen through a white lattice gate"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "151 W Springfield Ave, Philadelphia — photo 3"
+          "alt": "Bedroom with white bedding and a dresser"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "151 W Springfield Ave, Philadelphia — photo 4"
+          "alt": "Living room with diamond-pane windows, a TV and white armchair"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "151 W Springfield Ave, Philadelphia — photo 5"
+          "alt": "Long kitchen with white counters and walnut cabinetry"
         },
         {
           "n": 28,
           "name": "photo-06",
-          "alt": "151 W Springfield Ave, Philadelphia — photo 6"
+          "alt": "Entry with French doors and a bench"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "151 W Springfield Ave, Philadelphia — photo 7"
+          "alt": "Bedroom with patterned wallpaper and hardwood floors"
         },
         {
           "n": 39,
           "name": "photo-08",
-          "alt": "151 W Springfield Ave, Philadelphia — photo 8"
+          "alt": "White bathroom with a tub and shower"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "9 Whitemarsh Ave in Erdenheim — listing photography for Team Whetzel, April 2023.",
+  "description": "Real estate photography of 9 Whitemarsh Ave, a charming home with lush gardens in Erdenheim, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 9 Whitemarsh Ave in April 2023.",
+    "The listing shows a flowering front garden, a cozy living room by the stairs, a white kitchen, cheerful bedrooms and a broad green back yard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "9 Whitemarsh Ave, Erdenheim — photo 1"
+          "alt": "Two-storey home with flowering shrubs and a front garden in Erdenheim"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "9 Whitemarsh Ave, Erdenheim — photo 2"
+          "alt": "Landscaped garden path beside the house"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "9 Whitemarsh Ave, Erdenheim — photo 3"
+          "alt": "Living room with hardwood floors, a white sofa and staircase"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "9 Whitemarsh Ave, Erdenheim — photo 4"
+          "alt": "White kitchen with a gas range and breakfast table"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "9 Whitemarsh Ave, Erdenheim — photo 5"
+          "alt": "Bedroom with a floral quilt and window"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "9 Whitemarsh Ave, Erdenheim — photo 6"
+          "alt": "Pink-walled bedroom with a blue rocking chair"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "9 Whitemarsh Ave, Erdenheim — photo 7"
+          "alt": "Finished lower level with a desk and laundry area"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "9 Whitemarsh Ave, Erdenheim — photo 8"
+          "alt": "Broad green back yard with young trees"
         }
       ]
     }

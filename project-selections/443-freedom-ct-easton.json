@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "443 Freedom Ct in Easton — listing photography for Devon LeCompte, February 2023.",
+  "description": "Real estate photography of 443 Freedom Ct, a new-construction home in Easton, PA, listed by Devon LeCompte and photographed by OM Media.",
   "intro": [
-    "Photographed for Devon LeCompte's listing in February 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 443 Freedom Ct in February 2023.",
+    "The listing shows a newly built home, an open living room with a fireplace and lantern chandelier, a white kitchen with a quartz island, a mudroom bench and crisp white baths."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "443 Freedom Ct, Easton — photo 1"
+          "alt": "New-construction home with a two-car garage in Easton"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "443 Freedom Ct, Easton — photo 2"
+          "alt": "Living room with a fireplace and lantern chandelier"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "443 Freedom Ct, Easton — photo 3"
+          "alt": "Open living and dining area with wood-look floors"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "443 Freedom Ct, Easton — photo 4"
+          "alt": "White kitchen with stainless-steel appliances"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "443 Freedom Ct, Easton — photo 5"
+          "alt": "Kitchen island with pendant lights"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "443 Freedom Ct, Easton — photo 6"
+          "alt": "Mudroom with a built-in bench and cubbies"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "443 Freedom Ct, Easton — photo 7"
+          "alt": "Bathroom with a white vanity and oval mirror"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "443 Freedom Ct, Easton — photo 8"
+          "alt": "White subway-tiled tub and shower"
         }
       ]
     }

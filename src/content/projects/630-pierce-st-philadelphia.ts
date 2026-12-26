@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "630-pierce-st-philadelphia",
   title: "630 Pierce St, Philadelphia",
   description:
-    "630 Pierce St in Philadelphia — listing photography for Team Whetzel, April 2023.",
+    "Real estate photography of 630 Pierce St, a modern rowhome with a private patio in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Team Whetzel's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 630 Pierce St in April 2023.",
+    "The listing shows a modern facade, an open dining area beside a floating staircase, a soft lilac bedroom, a navy built-in office and a fenced patio for outdoor dining.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "630 Pierce St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "630 Pierce St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "630 Pierce St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "630 Pierce St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "630 Pierce St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "630 Pierce St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "630 Pierce St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "630 Pierce St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Modern rowhome facade on Pierce Street in Philadelphia"),
+    image("main", "02-photo-02.jpg", "Dining area beside a staircase with black railings"),
+    image("main", "03-photo-03.jpg", "Kitchen and dining space with grey floors"),
+    image("main", "04-photo-04.jpg", "Bedroom with lilac bedding and a window"),
+    image("main", "05-photo-05.jpg", "Nursery with a white crib and recliner"),
+    image("main", "06-photo-06.jpg", "Office with navy built-in shelving and a desk"),
+    image("main", "07-photo-07.jpg", "Fenced back patio with steps and outdoor dining"),
+    image("main", "08-photo-08.jpg", "Patio with an umbrella, table and wood fence"),
   ],
 };

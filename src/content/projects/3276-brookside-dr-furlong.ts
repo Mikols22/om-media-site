@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3276-brookside-dr-furlong",
   title: "3276 Brookside Dr, Furlong",
   description:
-    "3276 Brookside Dr in Furlong — listing photography for Clinton Polchan, April 2023.",
+    "Real estate photography of 3276 Brookside Dr, a stone-accented townhome with a rear deck in Furlong, PA, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3276 Brookside Dr in April 2023.",
+    "The listing shows a bright living room with a fireplace, a dark-wood kitchen with granite counters, a spacious primary bedroom and a finished lower level with a sectional sofa.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3276 Brookside Dr, Furlong — photo 1"),
-    image("main", "02-photo-02.jpg", "3276 Brookside Dr, Furlong — photo 2"),
-    image("main", "03-photo-03.jpg", "3276 Brookside Dr, Furlong — photo 3"),
-    image("main", "04-photo-04.jpg", "3276 Brookside Dr, Furlong — photo 4"),
-    image("main", "05-photo-05.jpg", "3276 Brookside Dr, Furlong — photo 5"),
-    image("main", "06-photo-06.jpg", "3276 Brookside Dr, Furlong — photo 6"),
-    image("main", "07-photo-07.jpg", "3276 Brookside Dr, Furlong — photo 7"),
-    image("main", "08-photo-08.jpg", "3276 Brookside Dr, Furlong — photo 8"),
+    image("main", "01-photo-01.jpg", "Townhome with a two-car garage and front lawn in Furlong"),
+    image("main", "02-photo-02.jpg", "Living room with hardwood floors, a fireplace and ceiling fan"),
+    image("main", "03-photo-03.jpg", "Kitchen with dark wood cabinets, granite counters and pendant lights"),
+    image("main", "04-photo-04.jpg", "Primary bedroom with a wood bed and ceiling fan"),
+    image("main", "05-photo-05.jpg", "Laundry room with a washer, dryer and white cabinets"),
+    image("main", "06-photo-06.jpg", "Nursery with a grey crib and window"),
+    image("main", "07-photo-07.jpg", "Finished lower level with a leather sectional and TV"),
+    image("main", "08-photo-08.jpg", "Rear of the townhomes with decks over a green lawn"),
   ],
 };

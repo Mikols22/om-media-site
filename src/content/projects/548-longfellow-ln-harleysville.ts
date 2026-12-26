@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "548-longfellow-ln-harleysville",
   title: "548 Longfellow Ln, Harleysville",
   description:
-    "548 Longfellow Ln in Harleysville — listing photography for Cary Simons, March 2023.",
+    "Real estate photography of 548 Longfellow Ln, a brick colonial on a landscaped lot in Harleysville, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 548 Longfellow Ln in March 2023.",
+    "The listing shows a brick-front colonial, a sunlit breakfast room with a chandelier, a spacious primary bedroom, a curved wood staircase and aerial views of the neighbourhood.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "548 Longfellow Ln, Harleysville — photo 1"),
-    image("main", "02-photo-02.jpg", "548 Longfellow Ln, Harleysville — photo 2"),
-    image("main", "03-photo-03.jpg", "548 Longfellow Ln, Harleysville — photo 3"),
-    image("main", "04-photo-04.jpg", "548 Longfellow Ln, Harleysville — photo 4"),
-    image("main", "05-photo-05.jpg", "548 Longfellow Ln, Harleysville — photo 5"),
-    image("main", "06-photo-06.jpg", "548 Longfellow Ln, Harleysville — photo 6"),
-    image("main", "07-photo-07.jpg", "548 Longfellow Ln, Harleysville — photo 7"),
-    image("main", "08-photo-08.jpg", "548 Longfellow Ln, Harleysville — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the brick colonial and landscaping in Harleysville"),
+    image("main", "02-photo-02.jpg", "Brick-front colonial with a lawn at sunset"),
+    image("main", "03-photo-03.jpg", "Breakfast room with a chandelier and bay windows"),
+    image("main", "04-photo-04.jpg", "Dining and family area with a wood table"),
+    image("main", "05-photo-05.jpg", "Primary bedroom with a dresser and sitting area"),
+    image("main", "06-photo-06.jpg", "Bathroom with green walls and a shower curtain"),
+    image("main", "07-photo-07.jpg", "Curved wood staircase with white balusters"),
+    image("main", "08-photo-08.jpg", "Aerial view over the neighbourhood"),
   ],
 };

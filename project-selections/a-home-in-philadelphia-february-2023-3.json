@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-february-2023-3",
-  "title": "A Home in Philadelphia — February 2023 (3)",
+  "title": "A Light-Filled City Condo — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in February 2023.",
+  "description": "Real estate photography of a condo in Philadelphia, PA, with hardwood floors, a balcony and a dark-cabinet kitchen, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia condo in February 2023.",
+    "The photos show bright rooms with hardwood floors and balcony doors, a kitchen with dark cabinetry, generous storage and the building's street entrance."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Bright empty room with hardwood floors and a window"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Open living area with hardwood floors"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Living room with sliding doors to a balcony"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Laundry area with a washer, dryer and shelving"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Kitchen with dark cabinets and a gas range"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Bathroom with a granite vanity and shower"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Walk-in closet with white shelving"
         },
         {
           "n": 21,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Building entrance on a city street"
         }
       ]
     }

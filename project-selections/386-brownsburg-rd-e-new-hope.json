@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "386 Brownsburg Rd E in New Hope — listing photography for Ali Jankowski, February 2023.",
+  "description": "Real estate photography of 386 Brownsburg Rd E in New Hope, PA, showing a golf course setting and rolling countryside along the river, listed by Ali Jankowski and photographed by OM Media.",
   "intro": [
-    "Photographed for Ali Jankowski's listing in February 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 386 Brownsburg Rd E in February 2023.",
+    "The listing shows the community entrance and tree-lined road, with aerial views over golf fairways, hills and the river valley."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "386 Brownsburg Rd E, New Hope — photo 1"
+          "alt": "Community entrance sign on the lawn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "386 Brownsburg Rd E, New Hope — photo 2"
+          "alt": "Stone entrance pillar and landscaping beside the road"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "386 Brownsburg Rd E, New Hope — photo 3"
+          "alt": "Tree-lined road leading into the community"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "386 Brownsburg Rd E, New Hope — photo 4"
+          "alt": "Aerial view over the river and countryside"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "386 Brownsburg Rd E, New Hope — photo 5"
+          "alt": "Aerial view of golf fairways and bunkers among hills"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "386 Brownsburg Rd E, New Hope — photo 6"
+          "alt": "Aerial view of the golf course and valley"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "386 Brownsburg Rd E, New Hope — photo 7"
+          "alt": "Golf course grounds with trees under a blue sky"
         },
         {
           "n": 29,
           "name": "photo-08",
-          "alt": "386 Brownsburg Rd E, New Hope — photo 8"
+          "alt": "Aerial view of the course, ponds and nearby homes"
         }
       ]
     }

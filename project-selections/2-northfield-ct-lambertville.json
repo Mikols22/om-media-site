@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2 Northfield Ct in Lambertville — listing photography for Revi Haviv, April 2023.",
+  "description": "Real estate photography of 2 Northfield Ct, a contemporary home with a pool, pergola and landscaped patio in Lambertville, NJ, listed by Revi Haviv and photographed by OM Media.",
   "intro": [
-    "Photographed for Revi Haviv's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2 Northfield Ct in April 2023.",
+    "The listing shows an aerial view of the in-ground pool and gardens, an outdoor lounge, a living space with a bar and pool table, a wood pergola and a family room with a wood stove."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2 Northfield Ct, Lambertville — photo 1"
+          "alt": "Aerial view of the home, in-ground pool and gardens in Lambertville"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "2 Northfield Ct, Lambertville — photo 2"
+          "alt": "Rear of the house with a deck and stone terraces"
         },
         {
           "n": 19,
           "name": "photo-03",
-          "alt": "2 Northfield Ct, Lambertville — photo 3"
+          "alt": "Outdoor lounge with sectional seating and a patio umbrella"
         },
         {
           "n": 28,
           "name": "photo-04",
-          "alt": "2 Northfield Ct, Lambertville — photo 4"
+          "alt": "Recreation room with a pool table and bar"
         },
         {
           "n": 37,
           "name": "photo-05",
-          "alt": "2 Northfield Ct, Lambertville — photo 5"
+          "alt": "Dining area with glass sliders and exposed beams"
         },
         {
           "n": 46,
           "name": "photo-06",
-          "alt": "2 Northfield Ct, Lambertville — photo 6"
+          "alt": "Wood pergola with a hammock over the patio"
         },
         {
           "n": 55,
           "name": "photo-07",
-          "alt": "2 Northfield Ct, Lambertville — photo 7"
+          "alt": "Nursery with a green accent wall and white crib"
         },
         {
           "n": 64,
           "name": "photo-08",
-          "alt": "2 Northfield Ct, Lambertville — photo 8"
+          "alt": "Family room with a wood stove, leather sofa and TV"
         }
       ]
     }

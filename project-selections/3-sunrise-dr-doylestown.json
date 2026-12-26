@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3 Sunrise Dr in Doylestown — listing photography for Sarah Peters, March 2023.",
+  "description": "Real estate photography of 3 Sunrise Dr, a colonial home with a finished lower level in Doylestown, PA, listed by Sarah Peters and photographed by OM Media.",
   "intro": [
-    "Photographed for Sarah Peters's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3 Sunrise Dr in March 2023.",
+    "The listing shows a colonial with a covered porch, a formal dining room, an open kitchen, a mudroom with a turquoise door, a spa-like bath with a freestanding tub and a finished lower level."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3 Sunrise Dr, Doylestown — photo 1"
+          "alt": "Colonial home with a covered front porch in Doylestown"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "3 Sunrise Dr, Doylestown — photo 2"
+          "alt": "Dining room with a dark table and chandelier"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "3 Sunrise Dr, Doylestown — photo 3"
+          "alt": "Open kitchen and breakfast area with hardwood floors"
         },
         {
           "n": 27,
           "name": "photo-04",
-          "alt": "3 Sunrise Dr, Doylestown — photo 4"
+          "alt": "Mudroom with built-in cubbies and a turquoise door"
         },
         {
           "n": 35,
           "name": "photo-05",
-          "alt": "3 Sunrise Dr, Doylestown — photo 5"
+          "alt": "Upstairs landing with a dark railing"
         },
         {
           "n": 44,
           "name": "photo-06",
-          "alt": "3 Sunrise Dr, Doylestown — photo 6"
+          "alt": "Bathroom with a freestanding tub and glass shower"
         },
         {
           "n": 52,
           "name": "photo-07",
-          "alt": "3 Sunrise Dr, Doylestown — photo 7"
+          "alt": "Finished lower level with a sectional and play area"
         },
         {
           "n": 61,
           "name": "photo-08",
-          "alt": "3 Sunrise Dr, Doylestown — photo 8"
+          "alt": "Back lawn behind the home"
         }
       ]
     }

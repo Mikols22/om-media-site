@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-jamison-april-2023",
-  "title": "A Home in Jamison — April 2023",
+  "title": "A Wooded Colonial by the Creek — Jamison",
   "type": "Commercial",
   "locality": "Jamison, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Jamison, photographed in April 2023.",
+  "description": "Real estate photography of a colonial home on a wooded lot with a creek in Jamison, PA, with a stainless-steel kitchen, a jetted tub and a finished lower level, photographed by OM Media.",
   "intro": [
-    "Residential photography in Jamison: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Jamison home in April 2023.",
+    "The photos show a colonial set among tall trees beside a rocky creek, a wood-and-stainless kitchen, a corner jetted tub under an arched window and a spacious finished lower level."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Jamison — photo 1"
+          "alt": "Colonial home among tall trees in Jamison"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "A home in Jamison — photo 2"
+          "alt": "Rocky creek running through the wooded grounds"
         },
         {
           "n": 19,
           "name": "photo-03",
-          "alt": "A home in Jamison — photo 3"
+          "alt": "Kitchen with wood cabinets, stainless-steel appliances and granite counters"
         },
         {
           "n": 28,
           "name": "photo-04",
-          "alt": "A home in Jamison — photo 4"
+          "alt": "Corner jetted tub beneath an arched window"
         },
         {
           "n": 37,
           "name": "photo-05",
-          "alt": "A home in Jamison — photo 5"
+          "alt": "Finished lower level with a bar and media area"
         },
         {
           "n": 46,
           "name": "photo-06",
-          "alt": "A home in Jamison — photo 6"
+          "alt": "Entry door with a window and wood trim"
         },
         {
           "n": 55,
           "name": "photo-07",
-          "alt": "A home in Jamison — photo 7"
+          "alt": "Colonial home and front garden beneath spring trees"
         },
         {
           "n": 64,
           "name": "photo-08",
-          "alt": "A home in Jamison — photo 8"
+          "alt": "Large finished bonus room with carpet and wood-panelled walls"
         }
       ]
     }

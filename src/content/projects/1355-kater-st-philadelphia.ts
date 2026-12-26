@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1355-kater-st-philadelphia",
   title: "1355 Kater St, Philadelphia",
   description:
-    "1355 Kater St in Philadelphia — listing photography for Kristen Foote, April 2023.",
+    "Real estate photography of 1355 Kater St, a modern new-construction home with a roof deck and skyline views in Philadelphia, PA, listed by Kristen Foote and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Kristen Foote's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1355 Kater St in April 2023.",
+    "The listing shows a sleek modern facade, an open living room with wide-plank floors, a dark contemporary kitchen, a spa-like stone shower and a roof deck facing the city skyline.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1355 Kater St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1355 Kater St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1355 Kater St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1355 Kater St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1355 Kater St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1355 Kater St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1355 Kater St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1355 Kater St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Modern multi-storey facade with dark panels in Philadelphia"),
+    image("main", "02-photo-02.jpg", "Open living room with a grey sectional and wide-plank floors"),
+    image("main", "03-photo-03.jpg", "Living area with a TV and black-framed windows"),
+    image("main", "04-photo-04.jpg", "Contemporary kitchen with dark cabinetry and stainless appliances"),
+    image("main", "05-photo-05.jpg", "Hallway with white walls and a black-framed window"),
+    image("main", "06-photo-06.jpg", "Bedroom with an upholstered headboard and white lamp"),
+    image("main", "07-photo-07.jpg", "Walk-in shower with large stone tiles and black fixtures"),
+    image("main", "08-photo-08.jpg", "Roof deck with city skyline views"),
   ],
 };

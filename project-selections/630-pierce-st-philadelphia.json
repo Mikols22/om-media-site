@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "630 Pierce St in Philadelphia — listing photography for Team Whetzel, April 2023.",
+  "description": "Real estate photography of 630 Pierce St, a modern rowhome with a private patio in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 630 Pierce St in April 2023.",
+    "The listing shows a modern facade, an open dining area beside a floating staircase, a soft lilac bedroom, a navy built-in office and a fenced patio for outdoor dining."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "630 Pierce St, Philadelphia — photo 1"
+          "alt": "Modern rowhome facade on Pierce Street in Philadelphia"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "630 Pierce St, Philadelphia — photo 2"
+          "alt": "Dining area beside a staircase with black railings"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "630 Pierce St, Philadelphia — photo 3"
+          "alt": "Kitchen and dining space with grey floors"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "630 Pierce St, Philadelphia — photo 4"
+          "alt": "Bedroom with lilac bedding and a window"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "630 Pierce St, Philadelphia — photo 5"
+          "alt": "Nursery with a white crib and recliner"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "630 Pierce St, Philadelphia — photo 6"
+          "alt": "Office with navy built-in shelving and a desk"
         },
         {
           "n": 29,
           "name": "photo-07",
-          "alt": "630 Pierce St, Philadelphia — photo 7"
+          "alt": "Fenced back patio with steps and outdoor dining"
         },
         {
           "n": 34,
           "name": "photo-08",
-          "alt": "630 Pierce St, Philadelphia — photo 8"
+          "alt": "Patio with an umbrella, table and wood fence"
         }
       ]
     }

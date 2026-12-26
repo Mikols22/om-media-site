@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "301 S Broad St in Philadelphia — listing photography for Doug Pearson, March 2023.",
+  "description": "Real estate photography of a high-rise residence at 301 S Broad St in Philadelphia, PA, with floor-to-ceiling windows and skyline views, listed by Doug Pearson and photographed by OM Media.",
   "intro": [
-    "Photographed for Doug Pearson's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 301 S Broad St in March 2023.",
+    "The listing shows sweeping views of the Philadelphia skyline and river, a white kitchen with wall-to-wall windows, hardwood floors and a bath with a freestanding tub beside the glass."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "301 S Broad St, Philadelphia — photo 1"
+          "alt": "Philadelphia skyline seen from the residence"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "301 S Broad St, Philadelphia — photo 2"
+          "alt": "View over South Philadelphia rowhomes to the river"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "301 S Broad St, Philadelphia — photo 3"
+          "alt": "White kitchen with floor-to-ceiling windows"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "301 S Broad St, Philadelphia — photo 4"
+          "alt": "Open kitchen and living area with city views"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "301 S Broad St, Philadelphia — photo 5"
+          "alt": "Hallway with white doors and hardwood floors"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "301 S Broad St, Philadelphia — photo 6"
+          "alt": "Corner room with floor-to-ceiling windows"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "301 S Broad St, Philadelphia — photo 7"
+          "alt": "Freestanding tub beside a window with skyline views"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "301 S Broad St, Philadelphia — photo 8"
+          "alt": "Bright empty room with hardwood floors"
         }
       ]
     }

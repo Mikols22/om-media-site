@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "81-woodview-dr-doylestown",
   title: "81 Woodview Dr, Doylestown",
   description:
-    "81 Woodview Dr in Doylestown — listing photography for Sarah Peters, May 2023.",
+    "Real estate photography of 81 Woodview Dr, a home with a pool and mature landscaping in Doylestown, PA, listed by Sarah Peters and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Sarah Peters's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 81 Woodview Dr in May 2023.",
+    "The listing shows a wood-panelled study, a stainless-steel kitchen, a tiled walk-in shower and an aerial view of the backyard pool set among mature trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "81 Woodview Dr, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "81 Woodview Dr, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "81 Woodview Dr, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "81 Woodview Dr, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "81 Woodview Dr, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "81 Woodview Dr, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "81 Woodview Dr, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "81 Woodview Dr, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-storey home with an attached garage and front lawn in Doylestown"),
+    image("main", "02-photo-02.jpg", "Study with warm wood panelling, a desk and windows"),
+    image("main", "03-photo-03.jpg", "Kitchen with stainless-steel appliances and wood cabinets"),
+    image("main", "04-photo-04.jpg", "Bedroom with a wood wardrobe and white bedding"),
+    image("main", "05-photo-05.jpg", "Front lawn and landscaped beds in front of the home"),
+    image("main", "06-photo-06.jpg", "Tiled walk-in shower with a built-in niche"),
+    image("main", "07-photo-07.jpg", "Aerial view of the house, backyard pool and surrounding trees"),
+    image("main", "08-photo-08.jpg", "Home and lawn at dusk under a colourful sky"),
   ],
 };

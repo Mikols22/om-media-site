@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-february-2023",
-  "title": "A Home in Philadelphia — February 2023",
+  "title": "A Brick Townhome with a Patio — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in February 2023.",
+  "description": "Real estate photography of a brick townhome in Philadelphia, PA, with hardwood floors, a dining room with a lantern pendant and a private paved patio, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia home in February 2023.",
+    "The photos show a brick townhome with a stone-trimmed garage, warm hardwood living and dining rooms, a stately bedroom, a lower-level bar and a paved patio with lounge seating."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Row of brick townhomes in Philadelphia"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Brick townhome with a garage and stone trim"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Living room with hardwood floors and a staircase"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Dining room with a lantern pendant and wood table"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Bathroom with a shower and tiled floor"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Bedroom with a dark wood bed and dresser"
         },
         {
           "n": 23,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Lower level with a bar and staircase"
         },
         {
           "n": 27,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Paved patio with lounge seating and evergreens"
         }
       ]
     }

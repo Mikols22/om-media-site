@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "970 Providence Rd in Newtown Square — listing photography for Team Whetzel, March 2023.",
+  "description": "Real estate photography of 970 Providence Rd, a home on open grounds with mature trees in Newtown Square, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 970 Providence Rd in March 2023.",
+    "The listing shows a home set on a broad lawn with mature trees, a living room with a fireplace, a white kitchen and bright rooms with hardwood floors."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "970 Providence Rd, Newtown Square — photo 1"
+          "alt": "Home on a broad lawn with mature trees in Newtown Square"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "970 Providence Rd, Newtown Square — photo 2"
+          "alt": "Driveway leading to the home and garage"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "970 Providence Rd, Newtown Square — photo 3"
+          "alt": "Home seen across the open grounds"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "970 Providence Rd, Newtown Square — photo 4"
+          "alt": "Living room with hardwood floors and a fireplace"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "970 Providence Rd, Newtown Square — photo 5"
+          "alt": "White kitchen with stainless-steel appliances"
         },
         {
           "n": 28,
           "name": "photo-06",
-          "alt": "970 Providence Rd, Newtown Square — photo 6"
+          "alt": "Bathroom with a white vanity and window"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "970 Providence Rd, Newtown Square — photo 7"
+          "alt": "Room with hardwood floors and a storage closet"
         },
         {
           "n": 39,
           "name": "photo-08",
-          "alt": "970 Providence Rd, Newtown Square — photo 8"
+          "alt": "Bright empty room with hardwood floors"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "16 Woodmont Dr in Lawrence Township — listing photography for Yael Zakut, May 2023.",
+  "description": "Real estate photography of 16 Woodmont Dr, a home with a two-car garage and wooded yard in Lawrence Township, NJ, listed by Yael Zakut and photographed by OM Media.",
   "intro": [
-    "Photographed for Yael Zakut's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 16 Woodmont Dr in May 2023.",
+    "The listing shows a landscaped entry, a white kitchen with stainless appliances, a dining room filled with plants and a calm primary bedroom backing onto greenery."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "16 Woodmont Dr, Lawrence Township — photo 1"
+          "alt": "Front entry with shrubs and a covered doorway"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "16 Woodmont Dr, Lawrence Township — photo 2"
+          "alt": "Driveway leading to a two-car garage"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "16 Woodmont Dr, Lawrence Township — photo 3"
+          "alt": "Lush wooded yard behind the house"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "16 Woodmont Dr, Lawrence Township — photo 4"
+          "alt": "White kitchen with stainless-steel appliances and grey backsplash"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "16 Woodmont Dr, Lawrence Township — photo 5"
+          "alt": "Dining room with a wood table, hutch and houseplants"
         },
         {
           "n": 23,
           "name": "photo-06",
-          "alt": "16 Woodmont Dr, Lawrence Township — photo 6"
+          "alt": "Bathroom with a glass shower and white vanity"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "16 Woodmont Dr, Lawrence Township — photo 7"
+          "alt": "Primary bedroom with a large bed, desk and ceiling fan"
         },
         {
           "n": 32,
           "name": "photo-08",
-          "alt": "16 Woodmont Dr, Lawrence Township — photo 8"
+          "alt": "Bathroom with a soaking tub beneath a window"
         }
       ]
     }

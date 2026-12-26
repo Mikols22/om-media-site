@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "8870 Towanda St in Philadelphia — listing photography for Team Whetzel, April 2023.",
+  "description": "Real estate photography of 8870 Towanda St, a storybook stone home with wisteria and a sweeping lawn in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 8870 Towanda St in April 2023.",
+    "The listing shows a sunrise aerial over the wooded neighbourhood, a stone home draped in wisteria on a broad lawn, a bright breakfast room and a calm mint-green bedroom."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "8870 Towanda St, Philadelphia — photo 1"
+          "alt": "Sunrise aerial view over the wooded neighbourhood"
         },
         {
           "n": 23,
           "name": "photo-02",
-          "alt": "8870 Towanda St, Philadelphia — photo 2"
+          "alt": "Stone pillars and a garden wall along the property"
         },
         {
           "n": 45,
           "name": "photo-03",
-          "alt": "8870 Towanda St, Philadelphia — photo 3"
+          "alt": "Stone home with gables set back on a sweeping lawn"
         },
         {
           "n": 67,
           "name": "photo-04",
-          "alt": "8870 Towanda St, Philadelphia — photo 4"
+          "alt": "Window with a planter box of greenery"
         },
         {
           "n": 89,
           "name": "photo-05",
-          "alt": "8870 Towanda St, Philadelphia — photo 5"
+          "alt": "Bright breakfast room with arched windows and a table"
         },
         {
           "n": 111,
           "name": "photo-06",
-          "alt": "8870 Towanda St, Philadelphia — photo 6"
+          "alt": "White bathroom with a window"
         },
         {
           "n": 133,
           "name": "photo-07",
-          "alt": "8870 Towanda St, Philadelphia — photo 7"
+          "alt": "Stone home with blooming wisteria across the facade"
         },
         {
           "n": 155,
           "name": "photo-08",
-          "alt": "8870 Towanda St, Philadelphia — photo 8"
+          "alt": "Mint-green bedroom with white bedding and built-in shelves"
         }
       ]
     }

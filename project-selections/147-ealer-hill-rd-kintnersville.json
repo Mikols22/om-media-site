@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "147 Ealer Hill Rd in Kintnersville — listing photography for Beth Danese, March 2023.",
+  "description": "Real estate photography of 147 Ealer Hill Rd, a country home on wooded acreage in Kintnersville, PA, listed by Beth Danese and photographed by OM Media.",
   "intro": [
-    "Photographed for Beth Danese's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 147 Ealer Hill Rd in March 2023.",
+    "The listing shows a home on a wooded hillside, a dining area with a wood stove, a bright family room, updated bathrooms and aerial views over the surrounding countryside."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "147 Ealer Hill Rd, Kintnersville — photo 1"
+          "alt": "Home with a front lawn and trees in Kintnersville"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "147 Ealer Hill Rd, Kintnersville — photo 2"
+          "alt": "Bedroom with white furniture and a window"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "147 Ealer Hill Rd, Kintnersville — photo 3"
+          "alt": "Dining area with a wood stove and hardwood floors"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "147 Ealer Hill Rd, Kintnersville — photo 4"
+          "alt": "Family room with a red sofa and ceiling fan"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "147 Ealer Hill Rd, Kintnersville — photo 5"
+          "alt": "Bathroom with a glass shower and white vanity"
         },
         {
           "n": 29,
           "name": "photo-06",
-          "alt": "147 Ealer Hill Rd, Kintnersville — photo 6"
+          "alt": "Bedroom with a TV and patterned throw"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "147 Ealer Hill Rd, Kintnersville — photo 7"
+          "alt": "Aerial view of the property in the wooded hills"
         },
         {
           "n": 40,
           "name": "photo-08",
-          "alt": "147 Ealer Hill Rd, Kintnersville — photo 8"
+          "alt": "Aerial view of the home and flowering trees"
         }
       ]
     }

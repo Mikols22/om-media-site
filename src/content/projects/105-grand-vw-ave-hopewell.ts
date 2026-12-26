@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "105-grand-vw-ave-hopewell",
   title: "105 Grand Vw Ave, Hopewell",
   description:
-    "105 Grand Vw Ave in Hopewell — listing photography for Yael Zakut, April 2023.",
+    "Real estate photography of 105 Grand Vw Ave, a white Cape Cod home with flowering trees and a paver patio in Hopewell, NJ, listed by Yael Zakut and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Yael Zakut's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 105 Grand Vw Ave in April 2023.",
+    "The listing shows a white home framed by redbud and maple trees on a broad lawn, a circular paver patio, warm hardwood living spaces and a bright enclosed porch.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "105 Grand Vw Ave, Hopewell — photo 1"),
-    image("main", "02-photo-02.jpg", "105 Grand Vw Ave, Hopewell — photo 2"),
-    image("main", "03-photo-03.jpg", "105 Grand Vw Ave, Hopewell — photo 3"),
-    image("main", "04-photo-04.jpg", "105 Grand Vw Ave, Hopewell — photo 4"),
-    image("main", "05-photo-05.jpg", "105 Grand Vw Ave, Hopewell — photo 5"),
-    image("main", "06-photo-06.jpg", "105 Grand Vw Ave, Hopewell — photo 6"),
-    image("main", "07-photo-07.jpg", "105 Grand Vw Ave, Hopewell — photo 7"),
-    image("main", "08-photo-08.jpg", "105 Grand Vw Ave, Hopewell — photo 8"),
+    image("main", "01-photo-01.jpg", "White home with blooming redbud trees on a broad lawn in Hopewell"),
+    image("main", "02-photo-02.jpg", "Front lawn and flowering trees before the home"),
+    image("main", "03-photo-03.jpg", "Home and yard framed by a red Japanese maple"),
+    image("main", "04-photo-04.jpg", "Circular paver patio with a dining set beside the house"),
+    image("main", "05-photo-05.jpg", "Living room with hardwood floors and a ceiling fan"),
+    image("main", "06-photo-06.jpg", "Bedroom with lavender walls and a patterned rug"),
+    image("main", "07-photo-07.jpg", "Foyer with a red rug, wood cabinet and staircase"),
+    image("main", "08-photo-08.jpg", "Bright enclosed porch with windows on three sides"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "9-whitemarsh-ave-erdenheim",
   title: "9 Whitemarsh Ave, Erdenheim",
   description:
-    "9 Whitemarsh Ave in Erdenheim — listing photography for Team Whetzel, April 2023.",
+    "Real estate photography of 9 Whitemarsh Ave, a charming home with lush gardens in Erdenheim, PA, listed by Team Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Team Whetzel's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 9 Whitemarsh Ave in April 2023.",
+    "The listing shows a flowering front garden, a cozy living room by the stairs, a white kitchen, cheerful bedrooms and a broad green back yard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "9 Whitemarsh Ave, Erdenheim — photo 1"),
-    image("main", "02-photo-02.jpg", "9 Whitemarsh Ave, Erdenheim — photo 2"),
-    image("main", "03-photo-03.jpg", "9 Whitemarsh Ave, Erdenheim — photo 3"),
-    image("main", "04-photo-04.jpg", "9 Whitemarsh Ave, Erdenheim — photo 4"),
-    image("main", "05-photo-05.jpg", "9 Whitemarsh Ave, Erdenheim — photo 5"),
-    image("main", "06-photo-06.jpg", "9 Whitemarsh Ave, Erdenheim — photo 6"),
-    image("main", "07-photo-07.jpg", "9 Whitemarsh Ave, Erdenheim — photo 7"),
-    image("main", "08-photo-08.jpg", "9 Whitemarsh Ave, Erdenheim — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-storey home with flowering shrubs and a front garden in Erdenheim"),
+    image("main", "02-photo-02.jpg", "Landscaped garden path beside the house"),
+    image("main", "03-photo-03.jpg", "Living room with hardwood floors, a white sofa and staircase"),
+    image("main", "04-photo-04.jpg", "White kitchen with a gas range and breakfast table"),
+    image("main", "05-photo-05.jpg", "Bedroom with a floral quilt and window"),
+    image("main", "06-photo-06.jpg", "Pink-walled bedroom with a blue rocking chair"),
+    image("main", "07-photo-07.jpg", "Finished lower level with a desk and laundry area"),
+    image("main", "08-photo-08.jpg", "Broad green back yard with young trees"),
   ],
 };

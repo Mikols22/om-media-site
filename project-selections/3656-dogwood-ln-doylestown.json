@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3656 Dogwood Ln in Doylestown — listing photography for Cary Simons, March 2023.",
+  "description": "Real estate photography of 3656 Dogwood Ln, a stone home on a wooded lot in Doylestown, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3656 Dogwood Ln in March 2023.",
+    "The listing shows a stone home set among trees, a family room with a stone fireplace wall, a wood kitchen, bright bedrooms and a home gym."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3656 Dogwood Ln, Doylestown — photo 1"
+          "alt": "Stone home among trees in Doylestown"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "3656 Dogwood Ln, Doylestown — photo 2"
+          "alt": "Family room with a stone fireplace wall and TV"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "3656 Dogwood Ln, Doylestown — photo 3"
+          "alt": "Kitchen with wood cabinets, an island and windows"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "3656 Dogwood Ln, Doylestown — photo 4"
+          "alt": "Bedroom with a ceiling fan and grey walls"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "3656 Dogwood Ln, Doylestown — photo 5"
+          "alt": "Home gym with a weight rack and mirror"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "3656 Dogwood Ln, Doylestown — photo 6"
+          "alt": "Bedroom with blue walls and framed art"
         },
         {
           "n": 41,
           "name": "photo-07",
-          "alt": "3656 Dogwood Ln, Doylestown — photo 7"
+          "alt": "Stone home and patio on the wooded lot"
         },
         {
           "n": 48,
           "name": "photo-08",
-          "alt": "3656 Dogwood Ln, Doylestown — photo 8"
+          "alt": "Family room with a stone wall, armchairs and built-ins"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3290 Brookside Drive in Furlong — listing photography for Beth Danese, February 2023.",
+  "description": "Real estate photography of 3290 Brookside Drive, a stone-accented townhome with a private deck in Furlong, PA, listed by Beth Danese and photographed by OM Media.",
   "intro": [
-    "Photographed for Beth Danese's listing in February 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3290 Brookside Drive in February 2023.",
+    "The listing shows a stone-front townhome, a bright living room with bay windows, a dining area with a fireplace, a deck facing the trees and updated bathrooms."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3290 Brookside Drive, Furlong — photo 1"
+          "alt": "Stone-front townhome with a garage in Furlong"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "3290 Brookside Drive, Furlong — photo 2"
+          "alt": "Living room with bay windows and a leather sofa"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "3290 Brookside Drive, Furlong — photo 3"
+          "alt": "Dining area with a chandelier and gas fireplace"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "3290 Brookside Drive, Furlong — photo 4"
+          "alt": "Deck with a dining set and white railing"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "3290 Brookside Drive, Furlong — photo 5"
+          "alt": "Bathroom with a patterned shower curtain and wood vanity"
         },
         {
           "n": 23,
           "name": "photo-06",
-          "alt": "3290 Brookside Drive, Furlong — photo 6"
+          "alt": "Primary bath with a soaking tub and glass shower"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "3290 Brookside Drive, Furlong — photo 7"
+          "alt": "Bathroom with a white vanity and glass shower"
         },
         {
           "n": 32,
           "name": "photo-08",
-          "alt": "3290 Brookside Drive, Furlong — photo 8"
+          "alt": "Rear of the townhomes with balconies over the lawn"
         }
       ]
     }

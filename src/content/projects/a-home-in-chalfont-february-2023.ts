@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-chalfont-february-2023",
-  title: "A Home in Chalfont — February 2023",
+  title: "A Cozy Cape with a Big Garage — Chalfont",
   description:
-    "A home in Chalfont, photographed in February 2023.",
+    "Real estate photography of a home in Chalfont, PA, with hardwood floors, a white kitchen, a finished lower level and a spacious garage workshop, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Chalfont: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Chalfont home in February 2023.",
+    "The photos show warm bedrooms, a living room with a sectional, a white kitchen, a finished lower level, a roomy garage workshop and aerial views of the leafy lot.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Chalfont — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Chalfont — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Chalfont — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Chalfont — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Chalfont — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Chalfont — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Chalfont — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Chalfont — photo 8"),
+    image("main", "01-photo-01.jpg", "Bedroom with blue walls and wood furniture"),
+    image("main", "02-photo-02.jpg", "Bedroom with a wood bed and light blue bedding"),
+    image("main", "03-photo-03.jpg", "Living room with a grey sectional and hardwood floors"),
+    image("main", "04-photo-04.jpg", "Kitchen and dining area with white cabinets"),
+    image("main", "05-photo-05.jpg", "Finished lower level with a sofa and TV"),
+    image("main", "06-photo-06.jpg", "Garage workshop with a motorbike and gym equipment"),
+    image("main", "07-photo-07.jpg", "Aerial view of the home and its lot"),
+    image("main", "08-photo-08.jpg", "Aerial view of the home and detached garage"),
   ],
 };

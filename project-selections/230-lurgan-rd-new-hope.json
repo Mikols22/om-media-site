@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "230 Lurgan Rd in New Hope — listing photography for Linda Danese, April 2023.",
+  "description": "Real estate photography of 230 Lurgan Rd, a stone home on landscaped acreage in New Hope, PA, listed by Linda Danese and photographed by OM Media.",
   "intro": [
-    "Photographed for Linda Danese's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 230 Lurgan Rd in April 2023.",
+    "The listing shows aerial views of rolling countryside, a stone facade, an open kitchen and family room, a walk-in closet, a home gym and a broad green lawn."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "230 Lurgan Rd, New Hope — photo 1"
+          "alt": "Aerial view of the property among rolling hills in New Hope"
         },
         {
           "n": 14,
           "name": "photo-02",
-          "alt": "230 Lurgan Rd, New Hope — photo 2"
+          "alt": "Stone home with a curving driveway and lawn"
         },
         {
           "n": 28,
           "name": "photo-03",
-          "alt": "230 Lurgan Rd, New Hope — photo 3"
+          "alt": "Open kitchen and family room with wood cabinets"
         },
         {
           "n": 41,
           "name": "photo-04",
-          "alt": "230 Lurgan Rd, New Hope — photo 4"
+          "alt": "Hallway with a patterned runner leading to the kitchen"
         },
         {
           "n": 55,
           "name": "photo-05",
-          "alt": "230 Lurgan Rd, New Hope — photo 5"
+          "alt": "Bedroom with a sloped ceiling and armchairs"
         },
         {
           "n": 68,
           "name": "photo-06",
-          "alt": "230 Lurgan Rd, New Hope — photo 6"
+          "alt": "Walk-in closet with built-in shelving"
         },
         {
           "n": 82,
           "name": "photo-07",
-          "alt": "230 Lurgan Rd, New Hope — photo 7"
+          "alt": "Home gym with weights and a mirror wall"
         },
         {
           "n": 95,
           "name": "photo-08",
-          "alt": "230 Lurgan Rd, New Hope — photo 8"
+          "alt": "Broad green lawn behind the stone home"
         }
       ]
     }

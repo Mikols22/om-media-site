@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "2026-green-st-philadelphia",
-  title: "2026 green st, Philadelphia",
+  title: "2026 Green St, Philadelphia",
   description:
-    "2026 green st in Philadelphia — listing photography for Cary Simons, April 2023.",
+    "Real estate photography of 2026 Green St, a brick home on a tree-lined street in Philadelphia, PA, with a wood-and-stainless kitchen and a rear deck, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2026 Green St in April 2023.",
+    "The listing shows a brick facade on a leafy street, a kitchen with wood cabinets and stainless appliances, bright white rooms with wide-plank floors and a white-railed deck.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2026 green st, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "2026 green st, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "2026 green st, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "2026 green st, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "2026 green st, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "2026 green st, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "2026 green st, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "2026 green st, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick homes along tree-lined Green Street in Philadelphia"),
+    image("main", "02-photo-02.jpg", "Kitchen with wood cabinets, granite counters and stainless-steel appliances"),
+    image("main", "03-photo-03.jpg", "Bathroom with a white tub, tiled surround and vanity"),
+    image("main", "04-photo-04.jpg", "Bright empty room with grey wood floors and white walls"),
+    image("main", "05-photo-05.jpg", "Hallway with a window and white walls"),
+    image("main", "06-photo-06.jpg", "Laundry area with a washer and dryer"),
+    image("main", "07-photo-07.jpg", "Kitchenette with white appliances and grey floors"),
+    image("main", "08-photo-08.jpg", "Rear deck with white railings overlooking the neighbourhood"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "105 Grand Vw Ave in Hopewell — listing photography for Yael Zakut, April 2023.",
+  "description": "Real estate photography of 105 Grand Vw Ave, a white Cape Cod home with flowering trees and a paver patio in Hopewell, NJ, listed by Yael Zakut and photographed by OM Media.",
   "intro": [
-    "Photographed for Yael Zakut's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 105 Grand Vw Ave in April 2023.",
+    "The listing shows a white home framed by redbud and maple trees on a broad lawn, a circular paver patio, warm hardwood living spaces and a bright enclosed porch."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "105 Grand Vw Ave, Hopewell — photo 1"
+          "alt": "White home with blooming redbud trees on a broad lawn in Hopewell"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "105 Grand Vw Ave, Hopewell — photo 2"
+          "alt": "Front lawn and flowering trees before the home"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "105 Grand Vw Ave, Hopewell — photo 3"
+          "alt": "Home and yard framed by a red Japanese maple"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "105 Grand Vw Ave, Hopewell — photo 4"
+          "alt": "Circular paver patio with a dining set beside the house"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "105 Grand Vw Ave, Hopewell — photo 5"
+          "alt": "Living room with hardwood floors and a ceiling fan"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "105 Grand Vw Ave, Hopewell — photo 6"
+          "alt": "Bedroom with lavender walls and a patterned rug"
         },
         {
           "n": 23,
           "name": "photo-07",
-          "alt": "105 Grand Vw Ave, Hopewell — photo 7"
+          "alt": "Foyer with a red rug, wood cabinet and staircase"
         },
         {
           "n": 27,
           "name": "photo-08",
-          "alt": "105 Grand Vw Ave, Hopewell — photo 8"
+          "alt": "Bright enclosed porch with windows on three sides"
         }
       ]
     }

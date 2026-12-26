@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-new-hope-april-2023",
-  title: "A Home in New Hope — April 2023",
+  title: "A Historic Farmhouse with a Red Barn — New Hope",
   description:
-    "A home in New Hope, photographed in April 2023.",
+    "Real estate photography of a white farmhouse with red shutters and a red barn in New Hope, PA, with wide-plank floors and exposed beams, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in New Hope: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this New Hope farmhouse in April 2023.",
+    "The photos show a white facade with red shutters, a classic red barn, sunlit rooms with wood floors and deep-green trim, and a beamed room with original woodwork.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "White farmhouse with red shutters in New Hope"),
+    image("main", "02-photo-02.jpg", "Red barn with a sliding door"),
+    image("main", "03-photo-03.jpg", "Entry with a lantern sconce and green door"),
+    image("main", "04-photo-04.jpg", "Empty living room with hardwood floors and green trim"),
+    image("main", "05-photo-05.jpg", "Room with a fireplace and wood mantel"),
+    image("main", "06-photo-06.jpg", "Beamed room with wood panelling and doors"),
+    image("main", "07-photo-07.jpg", "Bright room with hardwood floors and green-trimmed windows"),
+    image("main", "08-photo-08.jpg", "Wood staircase and doorway with original trim"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "291-conway-cir-lower-gwynedd-township",
   title: "291 Conway Cir, Lower Gwynedd Township",
   description:
-    "291 Conway Cir in Lower Gwynedd Township — listing photography for Wendie Steffens, February 2023.",
+    "Real estate photography of 291 Conway Cir, a brick-front townhome in Lower Gwynedd Township, PA, listed by Wendie Steffens and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Wendie Steffens's listing in February 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 291 Conway Cir in February 2023.",
+    "The listing shows a traditional living room with a fireplace and red draperies, a staircase foyer, a sunny dining room, a mint-green bath and a home office.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "291 Conway Cir, Lower Gwynedd Township — photo 1"),
-    image("main", "02-photo-02.jpg", "291 Conway Cir, Lower Gwynedd Township — photo 2"),
-    image("main", "03-photo-03.jpg", "291 Conway Cir, Lower Gwynedd Township — photo 3"),
-    image("main", "04-photo-04.jpg", "291 Conway Cir, Lower Gwynedd Township — photo 4"),
-    image("main", "05-photo-05.jpg", "291 Conway Cir, Lower Gwynedd Township — photo 5"),
-    image("main", "06-photo-06.jpg", "291 Conway Cir, Lower Gwynedd Township — photo 6"),
-    image("main", "07-photo-07.jpg", "291 Conway Cir, Lower Gwynedd Township — photo 7"),
-    image("main", "08-photo-08.jpg", "291 Conway Cir, Lower Gwynedd Township — photo 8"),
+    image("main", "01-photo-01.jpg", "Living room with a fireplace and red swag curtains"),
+    image("main", "02-photo-02.jpg", "Foyer with a staircase and view into the living room"),
+    image("main", "03-photo-03.jpg", "Two-storey stair hall with a window"),
+    image("main", "04-photo-04.jpg", "Dining room with a bay window and wood table"),
+    image("main", "05-photo-05.jpg", "Bathroom with mint-green walls and a double vanity"),
+    image("main", "06-photo-06.jpg", "Home office with a desk and computer"),
+    image("main", "07-photo-07.jpg", "Brick-front entry with a teal door"),
+    image("main", "08-photo-08.jpg", "Townhome exterior with a teal front door"),
   ],
 };

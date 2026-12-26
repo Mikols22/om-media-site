@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2108 Walnut St in Philadelphia — listing photography for Valerie Patterson, April 2023.",
+  "description": "Real estate photography of 2108 Walnut St, a renovated townhouse with a roof deck and skyline views in Philadelphia, PA, listed by Valerie Patterson and photographed by OM Media.",
   "intro": [
-    "Photographed for Valerie Patterson's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2108 Walnut St in November 2022 and April 2023.",
+    "The listing shows a historic Walnut Street facade, a sleek grey kitchen, a roof deck with skyline views, a spa-like bath, an office overlooking the city and a media room with a large screen."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2108 Walnut St, Philadelphia — photo 1"
+          "alt": "Historic townhouse facade on Walnut Street in Philadelphia"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "2108 Walnut St, Philadelphia — photo 2"
+          "alt": "Terrace with wood planters and grey siding"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "2108 Walnut St, Philadelphia — photo 3"
+          "alt": "Grey kitchen with a large island and pendant lights"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "2108 Walnut St, Philadelphia — photo 4"
+          "alt": "Dining room with a long table and chandelier"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "2108 Walnut St, Philadelphia — photo 5"
+          "alt": "Roof deck with seating and skyline views"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "2108 Walnut St, Philadelphia — photo 6"
+          "alt": "Living room with a white sofa and wall-mounted TV"
         },
         {
           "n": 39,
           "name": "photo-07",
-          "alt": "2108 Walnut St, Philadelphia — photo 7"
+          "alt": "Bathroom with a glass shower and window"
         },
         {
           "n": 45,
           "name": "photo-08",
-          "alt": "2108 Walnut St, Philadelphia — photo 8"
+          "alt": "Staircase with black metal railings"
         }
       ]
     },
@@ -83,42 +84,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2108 Walnut St, Philadelphia — photo 1"
+          "alt": "Row of historic facades along Walnut Street"
         },
         {
           "n": 13,
           "name": "photo-02",
-          "alt": "2108 Walnut St, Philadelphia — photo 2"
+          "alt": "Kitchen range with a stainless hood and mosaic backsplash"
         },
         {
           "n": 24,
           "name": "photo-03",
-          "alt": "2108 Walnut St, Philadelphia — photo 3"
+          "alt": "Bedroom with a wood feature wall and city view"
         },
         {
           "n": 36,
           "name": "photo-04",
-          "alt": "2108 Walnut St, Philadelphia — photo 4"
+          "alt": "Built-in wood closet with a blue interior"
         },
         {
           "n": 47,
           "name": "photo-05",
-          "alt": "2108 Walnut St, Philadelphia — photo 5"
+          "alt": "Bathroom with a frameless glass shower"
         },
         {
           "n": 59,
           "name": "photo-06",
-          "alt": "2108 Walnut St, Philadelphia — photo 6"
+          "alt": "Double vessel sinks on a floating vanity"
         },
         {
           "n": 70,
           "name": "photo-07",
-          "alt": "2108 Walnut St, Philadelphia — photo 7"
+          "alt": "Office with a geometric tile floor and city views"
         },
         {
           "n": 82,
           "name": "photo-08",
-          "alt": "2108 Walnut St, Philadelphia — photo 8"
+          "alt": "Media room with a large projection screen"
         }
       ]
     }

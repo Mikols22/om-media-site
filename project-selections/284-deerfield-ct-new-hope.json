@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "284 Deerfield Ct in New Hope — listing photography for Stefan Dahlmark, April 2023.",
+  "description": "Real estate photography of 284 Deerfield Ct, a townhome with a lofted living room in New Hope, PA, listed by Stefan Dahlmark and photographed by OM Media.",
   "intro": [
-    "Photographed for Stefan Dahlmark's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 284 Deerfield Ct in April 2023.",
+    "The listing shows a stone-accented townhome with a garage, a white kitchen, a dramatic two-storey living room with a loft and a light, airy primary bedroom."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "284 Deerfield Ct, New Hope — photo 1"
+          "alt": "Townhome with stone accents and an attached garage in New Hope"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "284 Deerfield Ct, New Hope — photo 2"
+          "alt": "White kitchen with stainless-steel appliances and wood floors"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "284 Deerfield Ct, New Hope — photo 3"
+          "alt": "Open room with wood floors and white walls"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "284 Deerfield Ct, New Hope — photo 4"
+          "alt": "Upper hall with black stair railings and a pendant light"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "284 Deerfield Ct, New Hope — photo 5"
+          "alt": "Bathroom with a marble-look double vanity"
         },
         {
           "n": 29,
           "name": "photo-06",
-          "alt": "284 Deerfield Ct, New Hope — photo 6"
+          "alt": "Unfinished lower level with a utility area"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "284 Deerfield Ct, New Hope — photo 7"
+          "alt": "Two-storey living room with a loft and tall windows"
         },
         {
           "n": 40,
           "name": "photo-08",
-          "alt": "284 Deerfield Ct, New Hope — photo 8"
+          "alt": "Primary bedroom with white bedding and a ceiling fan"
         }
       ]
     }

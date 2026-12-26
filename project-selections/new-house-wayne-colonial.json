@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A new house in Wayne by Colonial Construction, from the open frame to the finished front at dusk.",
+  "description": "Construction photography of a new house in Wayne, PA, built by Colonial Construction, from the open timber frame to the finished home at dusk, photographed by OM Media.",
   "intro": [
-    "Construction progress and the finished result side by side: the timber frame, then the house lit at twilight."
+    "OM Media photographed this Colonial Construction house in January 2023.",
+    "The photos follow the build from the timber frame and roof trusses to the finished home with its front porch, glowing at dusk."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A New House — Wayne — photo 1"
+          "alt": "Finished new house with a front porch and landscaping"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A New House — Wayne — photo 2"
+          "alt": "Front of the new house with a gabled roofline"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "A New House — Wayne — photo 3"
+          "alt": "New house lit up at dusk"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "A New House — Wayne — photo 4"
+          "alt": "House under construction with sheathing and a front porch frame"
         },
         {
           "n": 8,
           "name": "photo-05",
-          "alt": "A New House — Wayne — photo 5"
+          "alt": "Construction site with the house taking shape"
         },
         {
           "n": 11,
           "name": "photo-06",
-          "alt": "A New House — Wayne — photo 6"
+          "alt": "Interior timber framing with a staircase"
         },
         {
           "n": 12,
           "name": "photo-07",
-          "alt": "A New House — Wayne — photo 7"
+          "alt": "Framed staircase inside the new house"
         },
         {
           "n": 14,
           "name": "photo-08",
-          "alt": "A New House — Wayne — photo 8"
+          "alt": "Roof trusses seen from below"
         }
       ]
     }

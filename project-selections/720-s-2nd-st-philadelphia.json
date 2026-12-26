@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "720 S 2nd St in Philadelphia — listing photography for Melanie Stecura, March 2023.",
+  "description": "Real estate photography of 720 S 2nd St, a new-construction brick building in Philadelphia, PA, listed by Melanie Stecura and photographed by OM Media.",
   "intro": [
-    "Photographed for Melanie Stecura's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 720 S 2nd St in March 2023.",
+    "The listing shows a red-brick facade, bright open rooms with light wood floors and black-framed windows, an aerial view over the neighbourhood and a private rear parking area."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "720 S 2nd St, Philadelphia — photo 1"
+          "alt": "New red-brick building on South 2nd Street in Philadelphia"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "720 S 2nd St, Philadelphia — photo 2"
+          "alt": "Bright open room with light wood floors and black-framed windows"
         },
         {
           "n": 19,
           "name": "photo-03",
-          "alt": "720 S 2nd St, Philadelphia — photo 3"
+          "alt": "Open room with white walls and doors"
         },
         {
           "n": 28,
           "name": "photo-04",
-          "alt": "720 S 2nd St, Philadelphia — photo 4"
+          "alt": "Aerial view over the rooftops of the neighbourhood"
         },
         {
           "n": 36,
           "name": "photo-05",
-          "alt": "720 S 2nd St, Philadelphia — photo 5"
+          "alt": "Kitchen area with grey cabinetry being installed"
         },
         {
           "n": 45,
           "name": "photo-06",
-          "alt": "720 S 2nd St, Philadelphia — photo 6"
+          "alt": "Bright room with black-framed windows"
         },
         {
           "n": 54,
           "name": "photo-07",
-          "alt": "720 S 2nd St, Philadelphia — photo 7"
+          "alt": "Kitchen island and windows"
         },
         {
           "n": 63,
           "name": "photo-08",
-          "alt": "720 S 2nd St, Philadelphia — photo 8"
+          "alt": "Rear of the building with a parking area"
         }
       ]
     }

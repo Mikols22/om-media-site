@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "6429-pa-412-riegelsville",
   title: "6429 PA-412, Riegelsville",
   description:
-    "6429 PA-412 in Riegelsville — listing photography for Beth Danese, March 2023.",
+    "Real estate photography of 6429 PA-412, a farmhouse with a wraparound porch on open acreage in Riegelsville, PA, listed by Beth Danese and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Beth Danese's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 6429 PA-412 in March 2023.",
+    "The listing shows a farmhouse with a wraparound porch, a white kitchen with a dining table, a navy home office, a living room with a stone fireplace and grand piano, and aerial views of the surrounding fields.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "6429 PA-412, Riegelsville — photo 1"),
-    image("main", "02-photo-02.jpg", "6429 PA-412, Riegelsville — photo 2"),
-    image("main", "03-photo-03.jpg", "6429 PA-412, Riegelsville — photo 3"),
-    image("main", "04-photo-04.jpg", "6429 PA-412, Riegelsville — photo 4"),
-    image("main", "05-photo-05.jpg", "6429 PA-412, Riegelsville — photo 5"),
-    image("main", "06-photo-06.jpg", "6429 PA-412, Riegelsville — photo 6"),
-    image("main", "07-photo-07.jpg", "6429 PA-412, Riegelsville — photo 7"),
-    image("main", "08-photo-08.jpg", "6429 PA-412, Riegelsville — photo 8"),
+    image("main", "01-photo-01.jpg", "Farmhouse with a wraparound porch in Riegelsville"),
+    image("main", "02-photo-02.jpg", "White kitchen and dining area with a pendant light"),
+    image("main", "03-photo-03.jpg", "Bathroom with a wood vanity and glass shower"),
+    image("main", "04-photo-04.jpg", "Navy home office with a desk and French doors"),
+    image("main", "05-photo-05.jpg", "Bathroom with a double vanity and window"),
+    image("main", "06-photo-06.jpg", "Living room with a stone fireplace and grand piano"),
+    image("main", "07-photo-07.jpg", "Aerial view of the property and surrounding fields"),
+    image("main", "08-photo-08.jpg", "Covered porch with wicker dining and lounge seating"),
   ],
 };

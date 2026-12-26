@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "20 Columbia Dr in Bernardsville — listing photography for Devon LeCompte, February 2023.",
+  "description": "Real estate photography of 20 Columbia Dr, a split-level home in Bernardsville, NJ, listed by Devon LeCompte and photographed by OM Media.",
   "intro": [
-    "Photographed for Devon LeCompte's listing in February 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 20 Columbia Dr in February 2023.",
+    "The listing shows a split-level on a sloping lawn, a bright entry, a living room with wood-look floors, a white kitchen and calm bedrooms."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "20 Columbia Dr, Bernardsville — photo 1"
+          "alt": "Split-level home on a sloping lawn in Bernardsville"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "20 Columbia Dr, Bernardsville — photo 2"
+          "alt": "Entry with a fanlight door and wood stairs"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "20 Columbia Dr, Bernardsville — photo 3"
+          "alt": "Living room with recliners and wood-look floors"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "20 Columbia Dr, Bernardsville — photo 4"
+          "alt": "White kitchen with a breakfast table and stainless appliances"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "20 Columbia Dr, Bernardsville — photo 5"
+          "alt": "Bedroom with grey walls and a large bed"
         },
         {
           "n": 23,
           "name": "photo-06",
-          "alt": "20 Columbia Dr, Bernardsville — photo 6"
+          "alt": "Bathroom with a granite vanity"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "20 Columbia Dr, Bernardsville — photo 7"
+          "alt": "Bedroom with patterned pillows and a window"
         },
         {
           "n": 32,
           "name": "photo-08",
-          "alt": "20 Columbia Dr, Bernardsville — photo 8"
+          "alt": "Rear of the home with a lawn"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "145 Old New Rd in Warrington — listing photography for Jeff Lavine, March 2023.",
+  "description": "Real estate photography of 145 Old New Rd, a colonial home with a large yard in Warrington, PA, listed by Jeff Lavine and photographed by OM Media.",
   "intro": [
-    "Photographed for Jeff Lavine's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 145 Old New Rd in March 2023.",
+    "The listing shows a white colonial with a covered porch, a red-walled primary bedroom, a family room open to the stairs, a kitchen with an exposed brick column and a broad back yard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "145 Old New Rd, Warrington — photo 1"
+          "alt": "White colonial with a covered porch in Warrington"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "145 Old New Rd, Warrington — photo 2"
+          "alt": "Bedroom with red walls and a wood bed"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "145 Old New Rd, Warrington — photo 3"
+          "alt": "Family room with recliners and a patterned rug"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "145 Old New Rd, Warrington — photo 4"
+          "alt": "Kitchen with an exposed brick column and wood cabinets"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "145 Old New Rd, Warrington — photo 5"
+          "alt": "Dining room with a chandelier and bay window"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "145 Old New Rd, Warrington — photo 6"
+          "alt": "Kitchen with cherry cabinets and stainless-steel appliances"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "145 Old New Rd, Warrington — photo 7"
+          "alt": "Bedroom with grey walls and a window"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "145 Old New Rd, Warrington — photo 8"
+          "alt": "Broad back yard with trees behind the home"
         }
       ]
     }

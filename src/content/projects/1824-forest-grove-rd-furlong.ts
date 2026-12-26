@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1824-forest-grove-rd-furlong",
   title: "1824 Forest Grove Rd, Furlong",
   description:
-    "1824 Forest Grove Rd in Furlong — listing photography for Jeff Lavine, April 2023.",
+    "Real estate photography of 1824 Forest Grove Rd, a blue farmhouse with a red cottage in the garden in Furlong, PA, listed by Jeff Lavine and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jeff Lavine's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1824 Forest Grove Rd in April 2023.",
+    "The listing shows a blue farmhouse on a leafy corner, an open dining and living area, a kitchen with a butcher-block island, a calm bedroom and a red outbuilding beside a green lawn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1824 Forest Grove Rd, Furlong — photo 1"),
-    image("main", "02-photo-02.jpg", "1824 Forest Grove Rd, Furlong — photo 2"),
-    image("main", "03-photo-03.jpg", "1824 Forest Grove Rd, Furlong — photo 3"),
-    image("main", "04-photo-04.jpg", "1824 Forest Grove Rd, Furlong — photo 4"),
-    image("main", "05-photo-05.jpg", "1824 Forest Grove Rd, Furlong — photo 5"),
-    image("main", "06-photo-06.jpg", "1824 Forest Grove Rd, Furlong — photo 6"),
-    image("main", "07-photo-07.jpg", "1824 Forest Grove Rd, Furlong — photo 7"),
-    image("main", "08-photo-08.jpg", "1824 Forest Grove Rd, Furlong — photo 8"),
+    image("main", "01-photo-01.jpg", "Blue farmhouse with a front porch on a leafy road in Furlong"),
+    image("main", "02-photo-02.jpg", "Dining and living area with a wood table and blue sofa"),
+    image("main", "03-photo-03.jpg", "Kitchen with a butcher-block island and white cabinets"),
+    image("main", "04-photo-04.jpg", "Blue farmhouse seen from the road among spring trees"),
+    image("main", "05-photo-05.jpg", "Bedroom with a ladder shelf and window"),
+    image("main", "06-photo-06.jpg", "Stair landing with white walls and wood floors"),
+    image("main", "07-photo-07.jpg", "Back yard with a lawn, flowering shrubs and fence"),
+    image("main", "08-photo-08.jpg", "Red cottage with white trim in the garden"),
   ],
 };

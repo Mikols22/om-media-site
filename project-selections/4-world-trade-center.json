@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "Amenity and office floors at 4 World Trade Center for Silverstein Properties — lounges, work spaces and the views over the harbour.",
+  "description": "Commercial photography of amenity and office floors at 4 World Trade Center in New York, NY, for Silverstein Properties, photographed by OM Media.",
   "intro": [
-    "A tenant-marketing shoot high in the tower: furnished lounges, a timber-lined work room and open offices, with Lower Manhattan beyond the glass."
+    "OM Media photographed these floors at 4 World Trade Center in February 2023.",
+    "The photos show a welcoming reception, conference rooms, lounges and open workspaces, all set against floor-to-ceiling views of Lower Manhattan."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "4 World Trade Center — photo 1"
+          "alt": "Reception area with armchairs and framed art"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "4 World Trade Center — photo 2"
+          "alt": "Meeting in a conference room with a city view"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "4 World Trade Center — photo 3"
+          "alt": "Conference room with a long white table and black chairs"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "4 World Trade Center — photo 4"
+          "alt": "Lounge and café area with wood tables"
         },
         {
           "n": 32,
           "name": "photo-05",
-          "alt": "4 World Trade Center — photo 5"
+          "alt": "Lounge with people working and meeting"
         },
         {
           "n": 40,
           "name": "photo-06",
-          "alt": "4 World Trade Center — photo 6"
+          "alt": "People meeting in a lounge with Manhattan views"
         },
         {
           "n": 48,
           "name": "photo-07",
-          "alt": "4 World Trade Center — photo 7"
+          "alt": "Small meeting by the window high above the city"
         },
         {
           "n": 56,
           "name": "photo-08",
-          "alt": "4 World Trade Center — photo 8"
+          "alt": "Open office floor with workstations and windows"
         }
       ]
     }

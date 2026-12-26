@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "140 Bethlehem Pike in Philadelphia — listing photography for Team Whetzel, April 2023.",
+  "description": "Real estate photography of 140 Bethlehem Pike, a stone home with a greenhouse and mature gardens in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 140 Bethlehem Pike in April 2023.",
+    "The listing shows a classic stone facade, a glass greenhouse in the garden, a beamed living room with garden views and a library landing lined with bookshelves."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "140 Bethlehem Pike, Philadelphia — photo 1"
+          "alt": "Stone home with a gabled roof and detached garage in Philadelphia"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "140 Bethlehem Pike, Philadelphia — photo 2"
+          "alt": "Glass greenhouse among garden plants"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "140 Bethlehem Pike, Philadelphia — photo 3"
+          "alt": "Leafy yard with mature trees beside the stone home"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "140 Bethlehem Pike, Philadelphia — photo 4"
+          "alt": "Living room with a beamed ceiling, slate floor and garden windows"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "140 Bethlehem Pike, Philadelphia — photo 5"
+          "alt": "Laundry room with white cabinets and a washer"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "140 Bethlehem Pike, Philadelphia — photo 6"
+          "alt": "Stair landing lined with floor-to-ceiling bookshelves"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "140 Bethlehem Pike, Philadelphia — photo 7"
+          "alt": "Bathroom with a white vanity and arched doorway"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "140 Bethlehem Pike, Philadelphia — photo 8"
+          "alt": "Upstairs hallway with hardwood floors and white doors"
         }
       ]
     }

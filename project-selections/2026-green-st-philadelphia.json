@@ -1,6 +1,6 @@
 {
   "slug": "2026-green-st-philadelphia",
-  "title": "2026 green st, Philadelphia",
+  "title": "2026 Green St, Philadelphia",
   "type": "Real Estate",
   "address": "2026 green st, Philadelphia, PA",
   "locality": "Philadelphia, PA",
@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2026 green st in Philadelphia — listing photography for Cary Simons, April 2023.",
+  "description": "Real estate photography of 2026 Green St, a brick home on a tree-lined street in Philadelphia, PA, with a wood-and-stainless kitchen and a rear deck, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2026 Green St in April 2023.",
+    "The listing shows a brick facade on a leafy street, a kitchen with wood cabinets and stainless appliances, bright white rooms with wide-plank floors and a white-railed deck."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2026 green st, Philadelphia — photo 1"
+          "alt": "Brick homes along tree-lined Green Street in Philadelphia"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "2026 green st, Philadelphia — photo 2"
+          "alt": "Kitchen with wood cabinets, granite counters and stainless-steel appliances"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "2026 green st, Philadelphia — photo 3"
+          "alt": "Bathroom with a white tub, tiled surround and vanity"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "2026 green st, Philadelphia — photo 4"
+          "alt": "Bright empty room with grey wood floors and white walls"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "2026 green st, Philadelphia — photo 5"
+          "alt": "Hallway with a window and white walls"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "2026 green st, Philadelphia — photo 6"
+          "alt": "Laundry area with a washer and dryer"
         },
         {
           "n": 35,
           "name": "photo-07",
-          "alt": "2026 green st, Philadelphia — photo 7"
+          "alt": "Kitchenette with white appliances and grey floors"
         },
         {
           "n": 41,
           "name": "photo-08",
-          "alt": "2026 green st, Philadelphia — photo 8"
+          "alt": "Rear deck with white railings overlooking the neighbourhood"
         }
       ]
     }

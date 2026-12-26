@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "151-w-springfield-ave-philadelphia",
   title: "151 W Springfield Ave, Philadelphia",
   description:
-    "151 W Springfield Ave in Philadelphia — listing photography for Team Whetzel, April 2023.",
+    "Real estate photography of 151 W Springfield Ave, a stone-and-shingle home with a courtyard garden in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Team Whetzel's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 151 W Springfield Ave in April 2023.",
+    "The listing shows a classic facade with a sunroom, a garden urn framed by a lattice gate, a long white kitchen with walnut cabinetry and bright bedrooms with hardwood floors.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "151 W Springfield Ave, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "151 W Springfield Ave, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "151 W Springfield Ave, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "151 W Springfield Ave, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "151 W Springfield Ave, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "151 W Springfield Ave, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "151 W Springfield Ave, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "151 W Springfield Ave, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-storey home with a glassed sunroom and front walk in Philadelphia"),
+    image("main", "02-photo-02.jpg", "Garden urn seen through a white lattice gate"),
+    image("main", "03-photo-03.jpg", "Bedroom with white bedding and a dresser"),
+    image("main", "04-photo-04.jpg", "Living room with diamond-pane windows, a TV and white armchair"),
+    image("main", "05-photo-05.jpg", "Long kitchen with white counters and walnut cabinetry"),
+    image("main", "06-photo-06.jpg", "Entry with French doors and a bench"),
+    image("main", "07-photo-07.jpg", "Bedroom with patterned wallpaper and hardwood floors"),
+    image("main", "08-photo-08.jpg", "White bathroom with a tub and shower"),
   ],
 };

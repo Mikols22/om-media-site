@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "321-fieldstone-dr-new-hope",
   title: "321 Fieldstone Dr, New Hope",
   description:
-    "321 Fieldstone Dr in New Hope — listing photography for Stefan Dahlmark, February 2023.",
+    "Real estate photography of 321 Fieldstone Dr, a brick-front townhome in New Hope, PA, listed by Stefan Dahlmark and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stefan Dahlmark's listing in February 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 321 Fieldstone Dr in February 2023.",
+    "The listing shows a brick-front townhome with a garage, a living room with a fireplace and tall windows, a white kitchen with granite counters, a finished lower level and a bright tiled bath.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "321 Fieldstone Dr, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "321 Fieldstone Dr, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "321 Fieldstone Dr, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "321 Fieldstone Dr, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "321 Fieldstone Dr, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "321 Fieldstone Dr, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "321 Fieldstone Dr, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "321 Fieldstone Dr, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick-front townhome with a garage in New Hope"),
+    image("main", "02-photo-02.jpg", "Living room with a fireplace, tall windows and a grey sofa"),
+    image("main", "03-photo-03.jpg", "Dining area with a round mirror and sliding door"),
+    image("main", "04-photo-04.jpg", "White kitchen with granite counters and stainless appliances"),
+    image("main", "05-photo-05.jpg", "Finished lower level with sofas and wall art"),
+    image("main", "06-photo-06.jpg", "Bedroom with blue curtains and a desk"),
+    image("main", "07-photo-07.jpg", "Primary bedroom with a TV and ceiling fan"),
+    image("main", "08-photo-08.jpg", "Bathroom with white subway tile and a soaking tub"),
   ],
 };

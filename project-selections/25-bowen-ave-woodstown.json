@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "25 Bowen Ave in Woodstown — listing photography for Juliana Martell, April 2023.",
+  "description": "Real estate photography of 25 Bowen Ave, a white Victorian-style home with a sweeping lawn in Woodstown, NJ, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 25 Bowen Ave in April 2023.",
+    "The listing shows a white home framed by spring trees, a grand wood staircase, a cherry kitchen with an island, a home office and a living room with a fireplace."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "25 Bowen Ave, Woodstown — photo 1"
+          "alt": "White Victorian-style home with spring trees in Woodstown"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "25 Bowen Ave, Woodstown — photo 2"
+          "alt": "Broad green lawn around the home"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "25 Bowen Ave, Woodstown — photo 3"
+          "alt": "Foyer with a wood staircase and patterned rug"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "25 Bowen Ave, Woodstown — photo 4"
+          "alt": "Powder room with a pedestal sink and wainscoting"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "25 Bowen Ave, Woodstown — photo 5"
+          "alt": "Kitchen with cherry cabinets, an island and hardwood floors"
         },
         {
           "n": 29,
           "name": "photo-06",
-          "alt": "25 Bowen Ave, Woodstown — photo 6"
+          "alt": "Home office with a desk and framed art"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "25 Bowen Ave, Woodstown — photo 7"
+          "alt": "Bathroom with a white double vanity"
         },
         {
           "n": 40,
           "name": "photo-08",
-          "alt": "25 Bowen Ave, Woodstown — photo 8"
+          "alt": "Living room with a fireplace, armchairs and patterned rug"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "489-sergeantsville-rd-flemington",
   title: "489 Sergeantsville Rd, Flemington",
   description:
-    "489 Sergeantsville Rd in Flemington — listing photography for Stefan Dahlmark, March 2023.",
+    "Aerial photography of the land at 489 Sergeantsville Rd, an open field framed by woodland in Flemington, NJ, listed by Stefan Dahlmark and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stefan Dahlmark's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 489 Sergeantsville Rd from the air in March 2023.",
+    "The photos show an open meadow set among mature woodland, with neighbouring homes and country roads for context.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "489 Sergeantsville Rd, Flemington — photo 1"),
-    image("main", "02-photo-02.jpg", "489 Sergeantsville Rd, Flemington — photo 2"),
-    image("main", "03-photo-03.jpg", "489 Sergeantsville Rd, Flemington — photo 3"),
-    image("main", "04-photo-04.jpg", "489 Sergeantsville Rd, Flemington — photo 4"),
-    image("main", "05-photo-05.jpg", "489 Sergeantsville Rd, Flemington — photo 5"),
-    image("main", "06-photo-06.jpg", "489 Sergeantsville Rd, Flemington — photo 6"),
-    image("main", "07-photo-07.jpg", "489 Sergeantsville Rd, Flemington — photo 7"),
-    image("main", "08-photo-08.jpg", "489 Sergeantsville Rd, Flemington — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the open field among woodland toward the horizon"),
+    image("main", "02-photo-02.jpg", "Aerial view of the meadow and tree line"),
+    image("main", "03-photo-03.jpg", "Aerial view of the field framed by woods"),
+    image("main", "04-photo-04.jpg", "Aerial view of the field with neighbouring homes beyond"),
+    image("main", "05-photo-05.jpg", "Aerial view of the meadow and surrounding forest"),
+    image("main", "06-photo-06.jpg", "Aerial view of the field from a high angle"),
+    image("main", "07-photo-07.jpg", "Aerial view of the field and nearby homes along the road"),
+    image("main", "08-photo-08.jpg", "Overhead aerial view of the rectangular meadow"),
   ],
 };

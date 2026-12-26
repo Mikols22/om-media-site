@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "210-brookstone-dr-princeton",
   title: "210 Brookstone Dr, Princeton",
   description:
-    "210 Brookstone Dr in Princeton — listing photography for Yael Zakut, March 2023.",
+    "Real estate photography of 210 Brookstone Dr, a brick colonial on landscaped grounds in Princeton, NJ, listed by Yael Zakut and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Yael Zakut's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 210 Brookstone Dr in March 2023.",
+    "The listing shows a red-brick colonial on a leafy lot, a sunroom with green armchairs, a modern bath, a bright living room with built-ins and a broad lawn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "210 Brookstone Dr, Princeton — photo 1"),
-    image("main", "02-photo-02.jpg", "210 Brookstone Dr, Princeton — photo 2"),
-    image("main", "03-photo-03.jpg", "210 Brookstone Dr, Princeton — photo 3"),
-    image("main", "04-photo-04.jpg", "210 Brookstone Dr, Princeton — photo 4"),
-    image("main", "05-photo-05.jpg", "210 Brookstone Dr, Princeton — photo 5"),
-    image("main", "06-photo-06.jpg", "210 Brookstone Dr, Princeton — photo 6"),
-    image("main", "07-photo-07.jpg", "210 Brookstone Dr, Princeton — photo 7"),
-    image("main", "08-photo-08.jpg", "210 Brookstone Dr, Princeton — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick colonial among trees in Princeton"),
+    image("main", "02-photo-02.jpg", "Red-brick facade with a landscaped front walk"),
+    image("main", "03-photo-03.jpg", "Sunroom with green armchairs and tall windows"),
+    image("main", "04-photo-04.jpg", "Modern bathroom with a white vanity and glass shower"),
+    image("main", "05-photo-05.jpg", "Back garden with a lawn and mature trees"),
+    image("main", "06-photo-06.jpg", "Living room with a white sectional and built-in shelves"),
+    image("main", "07-photo-07.jpg", "Sitting room with French doors and wood bookcases"),
+    image("main", "08-photo-08.jpg", "Brick colonial set back on a broad lawn"),
   ],
 };

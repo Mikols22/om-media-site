@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "542 Queen St in Philadelphia — listing photography for Franz Rabauer, March 2023.",
+  "description": "Real estate photography of 542 Queen St, a brick townhome with a garage and courtyard in Philadelphia, PA, listed by Franz Rabauer and photographed by OM Media.",
   "intro": [
-    "Photographed for Franz Rabauer's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 542 Queen St in March 2023.",
+    "The listing shows a brick facade with a courtyard dining area, an elegant study, a white kitchen with a wine fridge, a yellow living room with a fireplace and a wood-panelled den."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "542 Queen St, Philadelphia — photo 1"
+          "alt": "Brick townhome with a black door and courtyard dining set in Philadelphia"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "542 Queen St, Philadelphia — photo 2"
+          "alt": "Study with a wood desk and gilded mirror"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "542 Queen St, Philadelphia — photo 3"
+          "alt": "Private garage with a parked car"
         },
         {
           "n": 30,
           "name": "photo-04",
-          "alt": "542 Queen St, Philadelphia — photo 4"
+          "alt": "White kitchen with glass-front cabinets and a wine refrigerator"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "542 Queen St, Philadelphia — photo 5"
+          "alt": "Yellow living room with a fireplace and patterned sofas"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "542 Queen St, Philadelphia — photo 6"
+          "alt": "Bedroom with an upholstered bed and arched windows"
         },
         {
           "n": 59,
           "name": "photo-07",
-          "alt": "542 Queen St, Philadelphia — photo 7"
+          "alt": "Entry hall with a lantern pendant"
         },
         {
           "n": 69,
           "name": "photo-08",
-          "alt": "542 Queen St, Philadelphia — photo 8"
+          "alt": "Wood-panelled den with a fireplace and armchairs"
         }
       ]
     }

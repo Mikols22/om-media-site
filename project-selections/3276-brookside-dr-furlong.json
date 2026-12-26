@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3276 Brookside Dr in Furlong — listing photography for Clinton Polchan, April 2023.",
+  "description": "Real estate photography of 3276 Brookside Dr, a stone-accented townhome with a rear deck in Furlong, PA, listed by Clinton Polchan and photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3276 Brookside Dr in April 2023.",
+    "The listing shows a bright living room with a fireplace, a dark-wood kitchen with granite counters, a spacious primary bedroom and a finished lower level with a sectional sofa."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3276 Brookside Dr, Furlong — photo 1"
+          "alt": "Townhome with a two-car garage and front lawn in Furlong"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "3276 Brookside Dr, Furlong — photo 2"
+          "alt": "Living room with hardwood floors, a fireplace and ceiling fan"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "3276 Brookside Dr, Furlong — photo 3"
+          "alt": "Kitchen with dark wood cabinets, granite counters and pendant lights"
         },
         {
           "n": 8,
           "name": "photo-04",
-          "alt": "3276 Brookside Dr, Furlong — photo 4"
+          "alt": "Primary bedroom with a wood bed and ceiling fan"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "3276 Brookside Dr, Furlong — photo 5"
+          "alt": "Laundry room with a washer, dryer and white cabinets"
         },
         {
           "n": 13,
           "name": "photo-06",
-          "alt": "3276 Brookside Dr, Furlong — photo 6"
+          "alt": "Nursery with a grey crib and window"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "3276 Brookside Dr, Furlong — photo 7"
+          "alt": "Finished lower level with a leather sectional and TV"
         },
         {
           "n": 18,
           "name": "photo-08",
-          "alt": "3276 Brookside Dr, Furlong — photo 8"
+          "alt": "Rear of the townhomes with decks over a green lawn"
         }
       ]
     }

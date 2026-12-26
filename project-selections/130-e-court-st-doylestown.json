@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "130 E Court St in Doylestown — listing photography for Lisa Povlow, February 2023.",
+  "description": "Real estate photography of 130 E Court St, a brick townhome with a garden in Doylestown, PA, listed by Lisa Povlow and photographed by OM Media.",
   "intro": [
-    "Photographed for Lisa Povlow's listing in February 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 130 E Court St in February 2023.",
+    "The listing shows a red-brick facade on a leafy street, an entry opening to a fireplace sitting room, classical columns, a garden lawn and an aerial view of the neighbourhood."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "130 E Court St, Doylestown — photo 1"
+          "alt": "Red-brick townhomes on East Court Street in Doylestown"
         },
         {
           "n": 22,
           "name": "photo-02",
-          "alt": "130 E Court St, Doylestown — photo 2"
+          "alt": "Entry doors opening to a sitting room with a fireplace"
         },
         {
           "n": 44,
           "name": "photo-03",
-          "alt": "130 E Court St, Doylestown — photo 3"
+          "alt": "Brick wall and window detail"
         },
         {
           "n": 65,
           "name": "photo-04",
-          "alt": "130 E Court St, Doylestown — photo 4"
+          "alt": "Staircase with white walls"
         },
         {
           "n": 87,
           "name": "photo-05",
-          "alt": "130 E Court St, Doylestown — photo 5"
+          "alt": "Garden lawn with flowering shrubs behind the home"
         },
         {
           "n": 108,
           "name": "photo-06",
-          "alt": "130 E Court St, Doylestown — photo 6"
+          "alt": "White Ionic column detail"
         },
         {
           "n": 130,
           "name": "photo-07",
-          "alt": "130 E Court St, Doylestown — photo 7"
+          "alt": "Bathroom with a dark vanity and granite counter"
         },
         {
           "n": 151,
           "name": "photo-08",
-          "alt": "130 E Court St, Doylestown — photo 8"
+          "alt": "Aerial view of the brick townhomes and street"
         }
       ]
     }

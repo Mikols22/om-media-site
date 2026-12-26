@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6429 PA-412 in Riegelsville — listing photography for Beth Danese, March 2023.",
+  "description": "Real estate photography of 6429 PA-412, a farmhouse with a wraparound porch on open acreage in Riegelsville, PA, listed by Beth Danese and photographed by OM Media.",
   "intro": [
-    "Photographed for Beth Danese's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 6429 PA-412 in March 2023.",
+    "The listing shows a farmhouse with a wraparound porch, a white kitchen with a dining table, a navy home office, a living room with a stone fireplace and grand piano, and aerial views of the surrounding fields."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "6429 PA-412, Riegelsville — photo 1"
+          "alt": "Farmhouse with a wraparound porch in Riegelsville"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "6429 PA-412, Riegelsville — photo 2"
+          "alt": "White kitchen and dining area with a pendant light"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "6429 PA-412, Riegelsville — photo 3"
+          "alt": "Bathroom with a wood vanity and glass shower"
         },
         {
           "n": 27,
           "name": "photo-04",
-          "alt": "6429 PA-412, Riegelsville — photo 4"
+          "alt": "Navy home office with a desk and French doors"
         },
         {
           "n": 36,
           "name": "photo-05",
-          "alt": "6429 PA-412, Riegelsville — photo 5"
+          "alt": "Bathroom with a double vanity and window"
         },
         {
           "n": 45,
           "name": "photo-06",
-          "alt": "6429 PA-412, Riegelsville — photo 6"
+          "alt": "Living room with a stone fireplace and grand piano"
         },
         {
           "n": 53,
           "name": "photo-07",
-          "alt": "6429 PA-412, Riegelsville — photo 7"
+          "alt": "Aerial view of the property and surrounding fields"
         },
         {
           "n": 62,
           "name": "photo-08",
-          "alt": "6429 PA-412, Riegelsville — photo 8"
+          "alt": "Covered porch with wicker dining and lounge seating"
         }
       ]
     }

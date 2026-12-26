@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "117 Banbury Ave in North Wales — listing photography for Marissa Holmes, March 2023.",
+  "description": "Real estate photography of 117 Banbury Ave, a colonial home with a covered deck in North Wales, PA, listed by Marissa Holmes and photographed by OM Media.",
   "intro": [
-    "Photographed for Marissa Holmes's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 117 Banbury Ave in March 2023.",
+    "The listing shows a colonial with a two-car garage, hardwood living spaces, a wood kitchen with stainless appliances, a finished lower level and a covered deck for outdoor dining."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "117 Banbury Ave, North Wales — photo 1"
+          "alt": "Colonial home with a two-car garage and lawn in North Wales"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "117 Banbury Ave, North Wales — photo 2"
+          "alt": "Living room with hardwood floors and a staircase"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "117 Banbury Ave, North Wales — photo 3"
+          "alt": "Kitchen with wood cabinets, an island and stainless-steel appliances"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "117 Banbury Ave, North Wales — photo 4"
+          "alt": "Family room with leather sofas and sliding doors"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "117 Banbury Ave, North Wales — photo 5"
+          "alt": "Finished lower level with carpet"
         },
         {
           "n": 24,
           "name": "photo-06",
-          "alt": "117 Banbury Ave, North Wales — photo 6"
+          "alt": "Bathroom with a tub and shower"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "117 Banbury Ave, North Wales — photo 7"
+          "alt": "Primary bath with a soaking tub and green walls"
         },
         {
           "n": 33,
           "name": "photo-08",
-          "alt": "117 Banbury Ave, North Wales — photo 8"
+          "alt": "Covered deck with a ceiling fan and dining table"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "542-queen-st-philadelphia",
   title: "542 Queen St, Philadelphia",
   description:
-    "542 Queen St in Philadelphia — listing photography for Franz Rabauer, March 2023.",
+    "Real estate photography of 542 Queen St, a brick townhome with a garage and courtyard in Philadelphia, PA, listed by Franz Rabauer and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Franz Rabauer's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 542 Queen St in March 2023.",
+    "The listing shows a brick facade with a courtyard dining area, an elegant study, a white kitchen with a wine fridge, a yellow living room with a fireplace and a wood-panelled den.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "542 Queen St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "542 Queen St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "542 Queen St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "542 Queen St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "542 Queen St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "542 Queen St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "542 Queen St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "542 Queen St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick townhome with a black door and courtyard dining set in Philadelphia"),
+    image("main", "02-photo-02.jpg", "Study with a wood desk and gilded mirror"),
+    image("main", "03-photo-03.jpg", "Private garage with a parked car"),
+    image("main", "04-photo-04.jpg", "White kitchen with glass-front cabinets and a wine refrigerator"),
+    image("main", "05-photo-05.jpg", "Yellow living room with a fireplace and patterned sofas"),
+    image("main", "06-photo-06.jpg", "Bedroom with an upholstered bed and arched windows"),
+    image("main", "07-photo-07.jpg", "Entry hall with a lantern pendant"),
+    image("main", "08-photo-08.jpg", "Wood-panelled den with a fireplace and armchairs"),
   ],
 };

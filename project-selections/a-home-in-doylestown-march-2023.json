@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-doylestown-march-2023",
-  "title": "A Home in Doylestown — March 2023",
+  "title": "A Navy-Accented Townhome — Doylestown",
   "type": "Commercial",
   "locality": "Doylestown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Doylestown, photographed in March 2023.",
+  "description": "Real estate photography of a townhome in Doylestown, PA, with crisp white rooms and navy accent walls, photographed by OM Media.",
   "intro": [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Doylestown home in March 2023.",
+    "The photos show a front-stoop facade on a tree-lined street, a bright attic bedroom, a living room and bedroom with navy accent walls and a spacious lower level."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Doylestown — photo 1"
+          "alt": "Townhome with front steps in Doylestown"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Doylestown — photo 2"
+          "alt": "Tree-lined street in front of the home"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A home in Doylestown — photo 3"
+          "alt": "Attic bedroom with a sloped ceiling"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A home in Doylestown — photo 4"
+          "alt": "Rear of the home with a balcony"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "A home in Doylestown — photo 5"
+          "alt": "Living room with a navy accent wall"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "A home in Doylestown — photo 6"
+          "alt": "Bedroom with a navy accent wall and white bedding"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "A home in Doylestown — photo 7"
+          "alt": "Bathroom with a wood vanity"
         },
         {
           "n": 29,
           "name": "photo-08",
-          "alt": "A home in Doylestown — photo 8"
+          "alt": "Lower level storage area with open joists"
         }
       ]
     }

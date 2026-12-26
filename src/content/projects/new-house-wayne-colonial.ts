@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "new-house-wayne-colonial",
   title: "A New House — Wayne",
   description:
-    "A new house in Wayne by Colonial Construction, from the open frame to the finished front at dusk.",
+    "Construction photography of a new house in Wayne, PA, built by Colonial Construction, from the open timber frame to the finished home at dusk, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Construction progress and the finished result side by side: the timber frame, then the house lit at twilight.",
+    "OM Media photographed this Colonial Construction house in January 2023.",
+    "The photos follow the build from the timber frame and roof trusses to the finished home with its front porch, glowing at dusk.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A New House — Wayne — photo 1"),
-    image("main", "02-photo-02.jpg", "A New House — Wayne — photo 2"),
-    image("main", "03-photo-03.jpg", "A New House — Wayne — photo 3"),
-    image("main", "04-photo-04.jpg", "A New House — Wayne — photo 4"),
-    image("main", "05-photo-05.jpg", "A New House — Wayne — photo 5"),
-    image("main", "06-photo-06.jpg", "A New House — Wayne — photo 6"),
-    image("main", "07-photo-07.jpg", "A New House — Wayne — photo 7"),
-    image("main", "08-photo-08.jpg", "A New House — Wayne — photo 8"),
+    image("main", "01-photo-01.jpg", "Finished new house with a front porch and landscaping"),
+    image("main", "02-photo-02.jpg", "Front of the new house with a gabled roofline"),
+    image("main", "03-photo-03.jpg", "New house lit up at dusk"),
+    image("main", "04-photo-04.jpg", "House under construction with sheathing and a front porch frame"),
+    image("main", "05-photo-05.jpg", "Construction site with the house taking shape"),
+    image("main", "06-photo-06.jpg", "Interior timber framing with a staircase"),
+    image("main", "07-photo-07.jpg", "Framed staircase inside the new house"),
+    image("main", "08-photo-08.jpg", "Roof trusses seen from below"),
   ],
 };

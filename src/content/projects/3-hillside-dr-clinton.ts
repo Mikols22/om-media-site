@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3-hillside-dr-clinton",
   title: "3 Hillside Dr, Clinton",
   description:
-    "3 Hillside Dr in Clinton — listing photography for Devon LeCompte, March 2023.",
+    "Real estate photography of 3 Hillside Dr, a ranch home with a deck on a wooded lot in Clinton, NJ, listed by Devon LeCompte and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Devon LeCompte's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3 Hillside Dr in March 2023.",
+    "The listing shows a ranch home with a front lawn, bright rooms with hardwood floors, a white kitchen, a lower level with laundry and a rear deck under mature trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3 Hillside Dr, Clinton — photo 1"),
-    image("main", "02-photo-02.jpg", "3 Hillside Dr, Clinton — photo 2"),
-    image("main", "03-photo-03.jpg", "3 Hillside Dr, Clinton — photo 3"),
-    image("main", "04-photo-04.jpg", "3 Hillside Dr, Clinton — photo 4"),
-    image("main", "05-photo-05.jpg", "3 Hillside Dr, Clinton — photo 5"),
-    image("main", "06-photo-06.jpg", "3 Hillside Dr, Clinton — photo 6"),
-    image("main", "07-photo-07.jpg", "3 Hillside Dr, Clinton — photo 7"),
-    image("main", "08-photo-08.jpg", "3 Hillside Dr, Clinton — photo 8"),
+    image("main", "01-photo-01.jpg", "Ranch home with a front lawn in Clinton"),
+    image("main", "02-photo-02.jpg", "Bright room with hardwood floors and windows"),
+    image("main", "03-photo-03.jpg", "White kitchen with a ceiling fan"),
+    image("main", "04-photo-04.jpg", "Room with hardwood floors and two windows"),
+    image("main", "05-photo-05.jpg", "Bathroom with a tub and shower"),
+    image("main", "06-photo-06.jpg", "Lower level with laundry and storage"),
+    image("main", "07-photo-07.jpg", "Rear deck with a wood railing"),
+    image("main", "08-photo-08.jpg", "Back yard with mature trees"),
   ],
 };

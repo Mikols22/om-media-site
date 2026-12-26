@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "waterfront-sunroom-house-avalon-osk",
   title: "A Waterfront Sunroom House — Avalon",
   description:
-    "A waterfront house in Avalon by OSK Architecture — a timber-ceilinged sunroom, a bright living room and the lagoon from above.",
+    "Architectural photography of a waterfront house in Avalon, NJ, designed by OSK Architecture, with a timber-ceilinged sunroom and lagoon views, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -49,22 +49,23 @@ export const project: Project = {
   ],
 
   intro: [
-    "Designed to face the water: a sunroom wrapped in windows, a calm living room and a dock seen from the air.",
+    "OM Media photographed this Avalon house for OSK Architecture in November 2022 and January 2023.",
+    "Navy cabinetry, a white kitchen, a sunroom with a timber ceiling and wide views over the lagoon and pool define the design.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Waterfront Sunroom House — Avalon — photo 1"),
-    image("main", "02-photo-02.jpg", "A Waterfront Sunroom House — Avalon — photo 2"),
-    image("main", "03-photo-03.jpg", "A Waterfront Sunroom House — Avalon — photo 3"),
-    image("main", "04-photo-04.jpg", "A Waterfront Sunroom House — Avalon — photo 4"),
-    image("main", "05-photo-05.jpg", "A Waterfront Sunroom House — Avalon — photo 5"),
-    image("s799775", "01-photo-01.jpg", "A Waterfront Sunroom House — Avalon — photo 1"),
-    image("s799775", "02-photo-02.jpg", "A Waterfront Sunroom House — Avalon — photo 2"),
-    image("s799775", "03-photo-03.jpg", "A Waterfront Sunroom House — Avalon — photo 3"),
-    image("s799775", "04-photo-04.jpg", "A Waterfront Sunroom House — Avalon — photo 4"),
-    image("s799775", "05-photo-05.jpg", "A Waterfront Sunroom House — Avalon — photo 5"),
-    image("s799775", "06-photo-06.jpg", "A Waterfront Sunroom House — Avalon — photo 6"),
-    image("s799775", "07-photo-07.jpg", "A Waterfront Sunroom House — Avalon — photo 7"),
-    image("s799775", "08-photo-08.jpg", "A Waterfront Sunroom House — Avalon — photo 8"),
+    image("main", "01-photo-01.jpg", "Entry with navy cabinetry and framed art"),
+    image("main", "02-photo-02.jpg", "White kitchen with navy stools at a long island"),
+    image("main", "03-photo-03.jpg", "Kitchen range with navy tile and white cabinets"),
+    image("main", "04-photo-04.jpg", "Kitchen island with navy chairs and a pendant"),
+    image("main", "05-photo-05.jpg", "Navy built-ins with open shelving"),
+    image("s799775", "01-photo-01.jpg", "Sunroom with a timber ceiling and lounge seating"),
+    image("s799775", "02-photo-02.jpg", "Dining room with windows facing the water"),
+    image("s799775", "03-photo-03.jpg", "Rear of the house with a balcony and lawn"),
+    image("s799775", "04-photo-04.jpg", "Deck with bar seating overlooking the pool and lagoon"),
+    image("s799775", "05-photo-05.jpg", "Overhead view of a stair with a timber ceiling"),
+    image("s799775", "06-photo-06.jpg", "Aerial view of the house, pool and lagoon"),
+    image("s799775", "07-photo-07.jpg", "Sunroom framing a wide lagoon view"),
+    image("s799775", "08-photo-08.jpg", "Living room with a timber ceiling and water views"),
   ],
 };

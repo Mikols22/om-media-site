@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "25-bowen-ave-woodstown",
   title: "25 Bowen Ave, Woodstown",
   description:
-    "25 Bowen Ave in Woodstown — listing photography for Juliana Martell, April 2023.",
+    "Real estate photography of 25 Bowen Ave, a white Victorian-style home with a sweeping lawn in Woodstown, NJ, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 25 Bowen Ave in April 2023.",
+    "The listing shows a white home framed by spring trees, a grand wood staircase, a cherry kitchen with an island, a home office and a living room with a fireplace.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "25 Bowen Ave, Woodstown — photo 1"),
-    image("main", "02-photo-02.jpg", "25 Bowen Ave, Woodstown — photo 2"),
-    image("main", "03-photo-03.jpg", "25 Bowen Ave, Woodstown — photo 3"),
-    image("main", "04-photo-04.jpg", "25 Bowen Ave, Woodstown — photo 4"),
-    image("main", "05-photo-05.jpg", "25 Bowen Ave, Woodstown — photo 5"),
-    image("main", "06-photo-06.jpg", "25 Bowen Ave, Woodstown — photo 6"),
-    image("main", "07-photo-07.jpg", "25 Bowen Ave, Woodstown — photo 7"),
-    image("main", "08-photo-08.jpg", "25 Bowen Ave, Woodstown — photo 8"),
+    image("main", "01-photo-01.jpg", "White Victorian-style home with spring trees in Woodstown"),
+    image("main", "02-photo-02.jpg", "Broad green lawn around the home"),
+    image("main", "03-photo-03.jpg", "Foyer with a wood staircase and patterned rug"),
+    image("main", "04-photo-04.jpg", "Powder room with a pedestal sink and wainscoting"),
+    image("main", "05-photo-05.jpg", "Kitchen with cherry cabinets, an island and hardwood floors"),
+    image("main", "06-photo-06.jpg", "Home office with a desk and framed art"),
+    image("main", "07-photo-07.jpg", "Bathroom with a white double vanity"),
+    image("main", "08-photo-08.jpg", "Living room with a fireplace, armchairs and patterned rug"),
   ],
 };

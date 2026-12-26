@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3290-brookside-drive-furlong",
   title: "3290 Brookside Drive, Furlong",
   description:
-    "3290 Brookside Drive in Furlong — listing photography for Beth Danese, February 2023.",
+    "Real estate photography of 3290 Brookside Drive, a stone-accented townhome with a private deck in Furlong, PA, listed by Beth Danese and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Beth Danese's listing in February 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3290 Brookside Drive in February 2023.",
+    "The listing shows a stone-front townhome, a bright living room with bay windows, a dining area with a fireplace, a deck facing the trees and updated bathrooms.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3290 Brookside Drive, Furlong — photo 1"),
-    image("main", "02-photo-02.jpg", "3290 Brookside Drive, Furlong — photo 2"),
-    image("main", "03-photo-03.jpg", "3290 Brookside Drive, Furlong — photo 3"),
-    image("main", "04-photo-04.jpg", "3290 Brookside Drive, Furlong — photo 4"),
-    image("main", "05-photo-05.jpg", "3290 Brookside Drive, Furlong — photo 5"),
-    image("main", "06-photo-06.jpg", "3290 Brookside Drive, Furlong — photo 6"),
-    image("main", "07-photo-07.jpg", "3290 Brookside Drive, Furlong — photo 7"),
-    image("main", "08-photo-08.jpg", "3290 Brookside Drive, Furlong — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone-front townhome with a garage in Furlong"),
+    image("main", "02-photo-02.jpg", "Living room with bay windows and a leather sofa"),
+    image("main", "03-photo-03.jpg", "Dining area with a chandelier and gas fireplace"),
+    image("main", "04-photo-04.jpg", "Deck with a dining set and white railing"),
+    image("main", "05-photo-05.jpg", "Bathroom with a patterned shower curtain and wood vanity"),
+    image("main", "06-photo-06.jpg", "Primary bath with a soaking tub and glass shower"),
+    image("main", "07-photo-07.jpg", "Bathroom with a white vanity and glass shower"),
+    image("main", "08-photo-08.jpg", "Rear of the townhomes with balconies over the lawn"),
   ],
 };

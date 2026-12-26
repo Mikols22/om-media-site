@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "16-woodmont-dr-lawrence-township",
   title: "16 Woodmont Dr, Lawrence Township",
   description:
-    "16 Woodmont Dr in Lawrence Township — listing photography for Yael Zakut, May 2023.",
+    "Real estate photography of 16 Woodmont Dr, a home with a two-car garage and wooded yard in Lawrence Township, NJ, listed by Yael Zakut and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Yael Zakut's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 16 Woodmont Dr in May 2023.",
+    "The listing shows a landscaped entry, a white kitchen with stainless appliances, a dining room filled with plants and a calm primary bedroom backing onto greenery.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "16 Woodmont Dr, Lawrence Township — photo 1"),
-    image("main", "02-photo-02.jpg", "16 Woodmont Dr, Lawrence Township — photo 2"),
-    image("main", "03-photo-03.jpg", "16 Woodmont Dr, Lawrence Township — photo 3"),
-    image("main", "04-photo-04.jpg", "16 Woodmont Dr, Lawrence Township — photo 4"),
-    image("main", "05-photo-05.jpg", "16 Woodmont Dr, Lawrence Township — photo 5"),
-    image("main", "06-photo-06.jpg", "16 Woodmont Dr, Lawrence Township — photo 6"),
-    image("main", "07-photo-07.jpg", "16 Woodmont Dr, Lawrence Township — photo 7"),
-    image("main", "08-photo-08.jpg", "16 Woodmont Dr, Lawrence Township — photo 8"),
+    image("main", "01-photo-01.jpg", "Front entry with shrubs and a covered doorway"),
+    image("main", "02-photo-02.jpg", "Driveway leading to a two-car garage"),
+    image("main", "03-photo-03.jpg", "Lush wooded yard behind the house"),
+    image("main", "04-photo-04.jpg", "White kitchen with stainless-steel appliances and grey backsplash"),
+    image("main", "05-photo-05.jpg", "Dining room with a wood table, hutch and houseplants"),
+    image("main", "06-photo-06.jpg", "Bathroom with a glass shower and white vanity"),
+    image("main", "07-photo-07.jpg", "Primary bedroom with a large bed, desk and ceiling fan"),
+    image("main", "08-photo-08.jpg", "Bathroom with a soaking tub beneath a window"),
   ],
 };

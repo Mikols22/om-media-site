@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-lumberville-march-2023",
-  "title": "A Home in Lumberville — March 2023",
+  "title": "A Charming Country Retreat — Lumberville",
   "type": "Commercial",
   "locality": "Lumberville, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Lumberville, photographed in March 2023.",
+  "description": "Real estate photography of a gated country home in Lumberville, PA, with a beamed living room, a wallpapered dining room and a garden porch, photographed by OM Media.",
   "intro": [
-    "Residential photography in Lumberville: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Lumberville home in March 2023.",
+    "The photos show a gated drive, a dining room with botanical wallpaper, a beamed living room full of character, a covered porch over the garden and a canopy bedroom under a sloped ceiling."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Lumberville — photo 1"
+          "alt": "Gated drive leading to the home among trees in Lumberville"
         },
         {
           "n": 13,
           "name": "photo-02",
-          "alt": "A home in Lumberville — photo 2"
+          "alt": "Sitting room with an armchair and hardwood floors"
         },
         {
           "n": 26,
           "name": "photo-03",
-          "alt": "A home in Lumberville — photo 3"
+          "alt": "Dining room with a long wood table and botanical wallpaper"
         },
         {
           "n": 38,
           "name": "photo-04",
-          "alt": "A home in Lumberville — photo 4"
+          "alt": "Bathroom with a patterned shower curtain"
         },
         {
           "n": 51,
           "name": "photo-05",
-          "alt": "A home in Lumberville — photo 5"
+          "alt": "Vanity with decorative mirrors"
         },
         {
           "n": 63,
           "name": "photo-06",
-          "alt": "A home in Lumberville — photo 6"
+          "alt": "Covered porch with stairs down to the garden"
         },
         {
           "n": 76,
           "name": "photo-07",
-          "alt": "A home in Lumberville — photo 7"
+          "alt": "Beamed living room with eclectic furnishings"
         },
         {
           "n": 88,
           "name": "photo-08",
-          "alt": "A home in Lumberville — photo 8"
+          "alt": "Bedroom with a draped canopy under a sloped ceiling"
         }
       ]
     }

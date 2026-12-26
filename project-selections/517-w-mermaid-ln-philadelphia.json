@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "517 W Mermaid Ln in Philadelphia — listing photography for Team Whetzel, March 2023.",
+  "description": "Real estate photography of 517 W Mermaid Ln, a stone colonial with a spa-like primary bath in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 517 W Mermaid Ln in March 2023.",
+    "The listing shows a stone facade with a copper-toned front door and blooming trees, a white kitchen, sunlit hardwood rooms with a fireplace and a marble bath with a freestanding tub."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "517 W Mermaid Ln, Philadelphia — photo 1"
+          "alt": "Stone colonial with spring blossoms and boxwoods in Philadelphia"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "517 W Mermaid Ln, Philadelphia — photo 2"
+          "alt": "Front door with stone steps and black shutters"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "517 W Mermaid Ln, Philadelphia — photo 3"
+          "alt": "White kitchen with hardwood floors and pendant lights"
         },
         {
           "n": 8,
           "name": "photo-04",
-          "alt": "517 W Mermaid Ln, Philadelphia — photo 4"
+          "alt": "Dining room with wainscoting, wallpaper and a chandelier"
         },
         {
           "n": 10,
           "name": "photo-05",
-          "alt": "517 W Mermaid Ln, Philadelphia — photo 5"
+          "alt": "Living room with hardwood floors and a fireplace"
         },
         {
           "n": 12,
           "name": "photo-06",
-          "alt": "517 W Mermaid Ln, Philadelphia — photo 6"
+          "alt": "Bedroom with a vaulted ceiling and skylight"
         },
         {
           "n": 15,
           "name": "photo-07",
-          "alt": "517 W Mermaid Ln, Philadelphia — photo 7"
+          "alt": "Primary bathroom with a white double vanity and glass shower"
         },
         {
           "n": 17,
           "name": "photo-08",
-          "alt": "517 W Mermaid Ln, Philadelphia — photo 8"
+          "alt": "Freestanding tub beside a marble glass-walled shower"
         }
       ]
     }

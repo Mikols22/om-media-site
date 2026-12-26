@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-clinton-february-2023",
-  "title": "A Home in Clinton — February 2023",
+  "title": "A Bright Townhome — Clinton",
   "type": "Commercial",
   "locality": "Clinton, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Clinton, photographed in February 2023.",
+  "description": "Real estate photography of a townhome in Clinton, NJ, with open living spaces, a wood kitchen and modern vessel-sink baths, photographed by OM Media.",
   "intro": [
-    "Residential photography in Clinton: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Clinton townhome in February 2023.",
+    "The photos show light-filled rooms with new carpet, a kitchen with wood cabinets and black appliances, baths with vessel sinks and the community exterior."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Clinton — photo 1"
+          "alt": "Living room with a ceiling fan and sliding door"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A home in Clinton — photo 2"
+          "alt": "Side of the townhome with siding and steps"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "A home in Clinton — photo 3"
+          "alt": "Open living area with a pass-through and railing"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "A home in Clinton — photo 4"
+          "alt": "Kitchen with wood cabinets and black appliances"
         },
         {
           "n": 13,
           "name": "photo-05",
-          "alt": "A home in Clinton — photo 5"
+          "alt": "Room with carpet and a window"
         },
         {
           "n": 16,
           "name": "photo-06",
-          "alt": "A home in Clinton — photo 6"
+          "alt": "Bathroom with a vessel sink and shower"
         },
         {
           "n": 19,
           "name": "photo-07",
-          "alt": "A home in Clinton — photo 7"
+          "alt": "Bathroom with a vessel sink and white vanity"
         },
         {
           "n": 22,
           "name": "photo-08",
-          "alt": "A home in Clinton — photo 8"
+          "alt": "Townhome community exterior"
         }
       ]
     }

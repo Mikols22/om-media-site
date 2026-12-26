@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "517-w-mermaid-ln-philadelphia",
   title: "517 W Mermaid Ln, Philadelphia",
   description:
-    "517 W Mermaid Ln in Philadelphia — listing photography for Team Whetzel, March 2023.",
+    "Real estate photography of 517 W Mermaid Ln, a stone colonial with a spa-like primary bath in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Team Whetzel's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 517 W Mermaid Ln in March 2023.",
+    "The listing shows a stone facade with a copper-toned front door and blooming trees, a white kitchen, sunlit hardwood rooms with a fireplace and a marble bath with a freestanding tub.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "517 W Mermaid Ln, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "517 W Mermaid Ln, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "517 W Mermaid Ln, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "517 W Mermaid Ln, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "517 W Mermaid Ln, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "517 W Mermaid Ln, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "517 W Mermaid Ln, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "517 W Mermaid Ln, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone colonial with spring blossoms and boxwoods in Philadelphia"),
+    image("main", "02-photo-02.jpg", "Front door with stone steps and black shutters"),
+    image("main", "03-photo-03.jpg", "White kitchen with hardwood floors and pendant lights"),
+    image("main", "04-photo-04.jpg", "Dining room with wainscoting, wallpaper and a chandelier"),
+    image("main", "05-photo-05.jpg", "Living room with hardwood floors and a fireplace"),
+    image("main", "06-photo-06.jpg", "Bedroom with a vaulted ceiling and skylight"),
+    image("main", "07-photo-07.jpg", "Primary bathroom with a white double vanity and glass shower"),
+    image("main", "08-photo-08.jpg", "Freestanding tub beside a marble glass-walled shower"),
   ],
 };

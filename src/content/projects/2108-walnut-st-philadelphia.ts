@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2108-walnut-st-philadelphia",
   title: "2108 Walnut St, Philadelphia",
   description:
-    "2108 Walnut St in Philadelphia — listing photography for Valerie Patterson, April 2023.",
+    "Real estate photography of 2108 Walnut St, a renovated townhouse with a roof deck and skyline views in Philadelphia, PA, listed by Valerie Patterson and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -49,25 +49,26 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Valerie Patterson's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2108 Walnut St in November 2022 and April 2023.",
+    "The listing shows a historic Walnut Street facade, a sleek grey kitchen, a roof deck with skyline views, a spa-like bath, an office overlooking the city and a media room with a large screen.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2108 Walnut St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "2108 Walnut St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "2108 Walnut St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "2108 Walnut St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "2108 Walnut St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "2108 Walnut St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "2108 Walnut St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "2108 Walnut St, Philadelphia — photo 8"),
-    image("s766933", "01-photo-01.jpg", "2108 Walnut St, Philadelphia — photo 1"),
-    image("s766933", "02-photo-02.jpg", "2108 Walnut St, Philadelphia — photo 2"),
-    image("s766933", "03-photo-03.jpg", "2108 Walnut St, Philadelphia — photo 3"),
-    image("s766933", "04-photo-04.jpg", "2108 Walnut St, Philadelphia — photo 4"),
-    image("s766933", "05-photo-05.jpg", "2108 Walnut St, Philadelphia — photo 5"),
-    image("s766933", "06-photo-06.jpg", "2108 Walnut St, Philadelphia — photo 6"),
-    image("s766933", "07-photo-07.jpg", "2108 Walnut St, Philadelphia — photo 7"),
-    image("s766933", "08-photo-08.jpg", "2108 Walnut St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Historic townhouse facade on Walnut Street in Philadelphia"),
+    image("main", "02-photo-02.jpg", "Terrace with wood planters and grey siding"),
+    image("main", "03-photo-03.jpg", "Grey kitchen with a large island and pendant lights"),
+    image("main", "04-photo-04.jpg", "Dining room with a long table and chandelier"),
+    image("main", "05-photo-05.jpg", "Roof deck with seating and skyline views"),
+    image("main", "06-photo-06.jpg", "Living room with a white sofa and wall-mounted TV"),
+    image("main", "07-photo-07.jpg", "Bathroom with a glass shower and window"),
+    image("main", "08-photo-08.jpg", "Staircase with black metal railings"),
+    image("s766933", "01-photo-01.jpg", "Row of historic facades along Walnut Street"),
+    image("s766933", "02-photo-02.jpg", "Kitchen range with a stainless hood and mosaic backsplash"),
+    image("s766933", "03-photo-03.jpg", "Bedroom with a wood feature wall and city view"),
+    image("s766933", "04-photo-04.jpg", "Built-in wood closet with a blue interior"),
+    image("s766933", "05-photo-05.jpg", "Bathroom with a frameless glass shower"),
+    image("s766933", "06-photo-06.jpg", "Double vessel sinks on a floating vanity"),
+    image("s766933", "07-photo-07.jpg", "Office with a geometric tile floor and city views"),
+    image("s766933", "08-photo-08.jpg", "Media room with a large projection screen"),
   ],
 };

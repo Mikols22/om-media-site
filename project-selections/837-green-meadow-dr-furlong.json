@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "837 Green Meadow Dr in Furlong — listing photography for Gina Spaziano, March 2023.",
+  "description": "Real estate photography of 837 Green Meadow Dr, a large home with a deck, home theatre and open views in Furlong, PA, listed by Gina Spaziano and photographed by OM Media.",
   "intro": [
-    "Photographed for Gina Spaziano's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 837 Green Meadow Dr in March 2023.",
+    "The listing shows aerial views over green lawns, a deck for outdoor dining, an elegant living room with a chandelier, a home theatre with a bar and a granite kitchen island."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "837 Green Meadow Dr, Furlong — photo 1"
+          "alt": "Large home with a stone-accented facade and lawn in Furlong"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "837 Green Meadow Dr, Furlong — photo 2"
+          "alt": "Aerial view of the home and surrounding green fields"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "837 Green Meadow Dr, Furlong — photo 3"
+          "alt": "Rear deck with outdoor dining beside the house"
         },
         {
           "n": 30,
           "name": "photo-04",
-          "alt": "837 Green Meadow Dr, Furlong — photo 4"
+          "alt": "Detail of a white fireplace mantel"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "837 Green Meadow Dr, Furlong — photo 5"
+          "alt": "Living room with a chandelier, white sofas and a staircase"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "837 Green Meadow Dr, Furlong — photo 6"
+          "alt": "Bathroom with a tiled shower and wood vanity"
         },
         {
           "n": 59,
           "name": "photo-07",
-          "alt": "837 Green Meadow Dr, Furlong — photo 7"
+          "alt": "Home theatre with tiered seating and a bar"
         },
         {
           "n": 69,
           "name": "photo-08",
-          "alt": "837 Green Meadow Dr, Furlong — photo 8"
+          "alt": "Kitchen with a granite island and pendant lights"
         }
       ]
     }

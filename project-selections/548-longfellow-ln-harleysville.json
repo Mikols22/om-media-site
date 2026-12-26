@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "548 Longfellow Ln in Harleysville — listing photography for Cary Simons, March 2023.",
+  "description": "Real estate photography of 548 Longfellow Ln, a brick colonial on a landscaped lot in Harleysville, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 548 Longfellow Ln in March 2023.",
+    "The listing shows a brick-front colonial, a sunlit breakfast room with a chandelier, a spacious primary bedroom, a curved wood staircase and aerial views of the neighbourhood."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "548 Longfellow Ln, Harleysville — photo 1"
+          "alt": "Aerial view of the brick colonial and landscaping in Harleysville"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "548 Longfellow Ln, Harleysville — photo 2"
+          "alt": "Brick-front colonial with a lawn at sunset"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "548 Longfellow Ln, Harleysville — photo 3"
+          "alt": "Breakfast room with a chandelier and bay windows"
         },
         {
           "n": 26,
           "name": "photo-04",
-          "alt": "548 Longfellow Ln, Harleysville — photo 4"
+          "alt": "Dining and family area with a wood table"
         },
         {
           "n": 35,
           "name": "photo-05",
-          "alt": "548 Longfellow Ln, Harleysville — photo 5"
+          "alt": "Primary bedroom with a dresser and sitting area"
         },
         {
           "n": 43,
           "name": "photo-06",
-          "alt": "548 Longfellow Ln, Harleysville — photo 6"
+          "alt": "Bathroom with green walls and a shower curtain"
         },
         {
           "n": 52,
           "name": "photo-07",
-          "alt": "548 Longfellow Ln, Harleysville — photo 7"
+          "alt": "Curved wood staircase with white balusters"
         },
         {
           "n": 60,
           "name": "photo-08",
-          "alt": "548 Longfellow Ln, Harleysville — photo 8"
+          "alt": "Aerial view over the neighbourhood"
         }
       ]
     }

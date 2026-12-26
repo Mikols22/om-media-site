@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "720-s-2nd-st-philadelphia",
   title: "720 S 2nd St, Philadelphia",
   description:
-    "720 S 2nd St in Philadelphia — listing photography for Melanie Stecura, March 2023.",
+    "Real estate photography of 720 S 2nd St, a new-construction brick building in Philadelphia, PA, listed by Melanie Stecura and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Melanie Stecura's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 720 S 2nd St in March 2023.",
+    "The listing shows a red-brick facade, bright open rooms with light wood floors and black-framed windows, an aerial view over the neighbourhood and a private rear parking area.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "720 S 2nd St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "720 S 2nd St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "720 S 2nd St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "720 S 2nd St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "720 S 2nd St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "720 S 2nd St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "720 S 2nd St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "720 S 2nd St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "New red-brick building on South 2nd Street in Philadelphia"),
+    image("main", "02-photo-02.jpg", "Bright open room with light wood floors and black-framed windows"),
+    image("main", "03-photo-03.jpg", "Open room with white walls and doors"),
+    image("main", "04-photo-04.jpg", "Aerial view over the rooftops of the neighbourhood"),
+    image("main", "05-photo-05.jpg", "Kitchen area with grey cabinetry being installed"),
+    image("main", "06-photo-06.jpg", "Bright room with black-framed windows"),
+    image("main", "07-photo-07.jpg", "Kitchen island and windows"),
+    image("main", "08-photo-08.jpg", "Rear of the building with a parking area"),
   ],
 };

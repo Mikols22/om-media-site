@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-philadelphia-february-2023-3",
-  title: "A Home in Philadelphia — February 2023 (3)",
+  title: "A Light-Filled City Condo — Philadelphia",
   description:
-    "A home in Philadelphia, photographed in February 2023.",
+    "Real estate photography of a condo in Philadelphia, PA, with hardwood floors, a balcony and a dark-cabinet kitchen, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Philadelphia condo in February 2023.",
+    "The photos show bright rooms with hardwood floors and balcony doors, a kitchen with dark cabinetry, generous storage and the building's street entrance.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Bright empty room with hardwood floors and a window"),
+    image("main", "02-photo-02.jpg", "Open living area with hardwood floors"),
+    image("main", "03-photo-03.jpg", "Living room with sliding doors to a balcony"),
+    image("main", "04-photo-04.jpg", "Laundry area with a washer, dryer and shelving"),
+    image("main", "05-photo-05.jpg", "Kitchen with dark cabinets and a gas range"),
+    image("main", "06-photo-06.jpg", "Bathroom with a granite vanity and shower"),
+    image("main", "07-photo-07.jpg", "Walk-in closet with white shelving"),
+    image("main", "08-photo-08.jpg", "Building entrance on a city street"),
   ],
 };

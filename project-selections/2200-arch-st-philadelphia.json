@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2200 Arch St in Philadelphia — listing photography for Team Whetzel, March 2023.",
+  "description": "Real estate photography of a loft-style condo at 2200 Arch St in Philadelphia, PA, with floor-to-ceiling windows and city views, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2200 Arch St in March 2023.",
+    "The listing shows an open loft with floor-to-ceiling windows, an open kitchen and living area, sunset views of the Philadelphia skyline and a stacked washer and dryer."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2200 Arch St, Philadelphia — photo 1"
+          "alt": "Open loft living and kitchen area with track lighting"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "2200 Arch St, Philadelphia — photo 2"
+          "alt": "Living area with a sofa and floor-to-ceiling windows"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "2200 Arch St, Philadelphia — photo 3"
+          "alt": "Philadelphia skyline at dusk through tall windows"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "2200 Arch St, Philadelphia — photo 4"
+          "alt": "Breakfast counter with stools and wall art"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "2200 Arch St, Philadelphia — photo 5"
+          "alt": "Kitchen with stainless-steel appliances and city view"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "2200 Arch St, Philadelphia — photo 6"
+          "alt": "Living area with a wall-mounted TV and armchair"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "2200 Arch St, Philadelphia — photo 7"
+          "alt": "Stacked washer and dryer beside a glass shower"
         },
         {
           "n": 29,
           "name": "photo-08",
-          "alt": "2200 Arch St, Philadelphia — photo 8"
+          "alt": "Open loft seen from the living area"
         }
       ]
     }

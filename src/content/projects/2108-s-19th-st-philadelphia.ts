@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2108-s-19th-st-philadelphia",
   title: "2108 S 19th St, Philadelphia",
   description:
-    "2108 S 19th St in Philadelphia — listing photography for Allen Kravitz, February 2023.",
+    "Real estate photography of 2108 S 19th St, a brick rowhome with a front porch in Philadelphia, PA, listed by Allen Kravitz and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Allen Kravitz's listing in February 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2108 S 19th St in February 2023.",
+    "The listing shows a porch-front rowhome, a bright open living room with a staircase, an updated kitchen, a bathroom with an exposed brick wall and a full basement.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2108 S 19th St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "2108 S 19th St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "2108 S 19th St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "2108 S 19th St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "2108 S 19th St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "2108 S 19th St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "2108 S 19th St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "2108 S 19th St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick rowhomes with front porches on South 19th Street in Philadelphia"),
+    image("main", "02-photo-02.jpg", "Rowhome porch and front steps"),
+    image("main", "03-photo-03.jpg", "Living room with hardwood floors and an open staircase"),
+    image("main", "04-photo-04.jpg", "Kitchen with white cabinets and grey floors"),
+    image("main", "05-photo-05.jpg", "Upstairs hallway with a wood railing"),
+    image("main", "06-photo-06.jpg", "Bathroom with an exposed brick wall"),
+    image("main", "07-photo-07.jpg", "Basement with a wood staircase and storage"),
+    image("main", "08-photo-08.jpg", "Rear yard with a concrete patio and fence"),
   ],
 };

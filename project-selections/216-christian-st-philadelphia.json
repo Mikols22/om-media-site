@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "216 Christian St in Philadelphia — listing photography for Melanie Stecura, March 2023.",
+  "description": "Real estate photography of 216 Christian St, a brick townhome with a private patio and parking in Philadelphia, PA, listed by Melanie Stecura and photographed by OM Media.",
   "intro": [
-    "Photographed for Melanie Stecura's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 216 Christian St in March 2023.",
+    "The listing shows a brick facade, a bold orange powder room, an open wood kitchen with granite counters, a warm bedroom and a private patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "216 Christian St, Philadelphia — photo 1"
+          "alt": "Brick townhome with arched windows in Philadelphia"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "216 Christian St, Philadelphia — photo 2"
+          "alt": "Orange powder room with a pedestal sink"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "216 Christian St, Philadelphia — photo 3"
+          "alt": "Kitchen and dining area with wood cabinets"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "216 Christian St, Philadelphia — photo 4"
+          "alt": "Kitchen with granite counters and pendant lights"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "216 Christian St, Philadelphia — photo 5"
+          "alt": "Bathroom with a wood vanity and glass shower"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "216 Christian St, Philadelphia — photo 6"
+          "alt": "Bedroom with a patterned rug and wood dresser"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "216 Christian St, Philadelphia — photo 7"
+          "alt": "Private patio with a table and chairs"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "216 Christian St, Philadelphia — photo 8"
+          "alt": "Rear of the brick townhome with parking"
         }
       ]
     }

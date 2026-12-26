@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "301-s-broad-st-philadelphia",
   title: "301 S Broad St, Philadelphia",
   description:
-    "301 S Broad St in Philadelphia — listing photography for Doug Pearson, March 2023.",
+    "Real estate photography of a high-rise residence at 301 S Broad St in Philadelphia, PA, with floor-to-ceiling windows and skyline views, listed by Doug Pearson and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Doug Pearson's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 301 S Broad St in March 2023.",
+    "The listing shows sweeping views of the Philadelphia skyline and river, a white kitchen with wall-to-wall windows, hardwood floors and a bath with a freestanding tub beside the glass.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "301 S Broad St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "301 S Broad St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "301 S Broad St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "301 S Broad St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "301 S Broad St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "301 S Broad St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "301 S Broad St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "301 S Broad St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Philadelphia skyline seen from the residence"),
+    image("main", "02-photo-02.jpg", "View over South Philadelphia rowhomes to the river"),
+    image("main", "03-photo-03.jpg", "White kitchen with floor-to-ceiling windows"),
+    image("main", "04-photo-04.jpg", "Open kitchen and living area with city views"),
+    image("main", "05-photo-05.jpg", "Hallway with white doors and hardwood floors"),
+    image("main", "06-photo-06.jpg", "Corner room with floor-to-ceiling windows"),
+    image("main", "07-photo-07.jpg", "Freestanding tub beside a window with skyline views"),
+    image("main", "08-photo-08.jpg", "Bright empty room with hardwood floors"),
   ],
 };

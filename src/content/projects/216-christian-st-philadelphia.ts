@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "216-christian-st-philadelphia",
   title: "216 Christian St, Philadelphia",
   description:
-    "216 Christian St in Philadelphia — listing photography for Melanie Stecura, March 2023.",
+    "Real estate photography of 216 Christian St, a brick townhome with a private patio and parking in Philadelphia, PA, listed by Melanie Stecura and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Melanie Stecura's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 216 Christian St in March 2023.",
+    "The listing shows a brick facade, a bold orange powder room, an open wood kitchen with granite counters, a warm bedroom and a private patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "216 Christian St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "216 Christian St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "216 Christian St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "216 Christian St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "216 Christian St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "216 Christian St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "216 Christian St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "216 Christian St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick townhome with arched windows in Philadelphia"),
+    image("main", "02-photo-02.jpg", "Orange powder room with a pedestal sink"),
+    image("main", "03-photo-03.jpg", "Kitchen and dining area with wood cabinets"),
+    image("main", "04-photo-04.jpg", "Kitchen with granite counters and pendant lights"),
+    image("main", "05-photo-05.jpg", "Bathroom with a wood vanity and glass shower"),
+    image("main", "06-photo-06.jpg", "Bedroom with a patterned rug and wood dresser"),
+    image("main", "07-photo-07.jpg", "Private patio with a table and chairs"),
+    image("main", "08-photo-08.jpg", "Rear of the brick townhome with parking"),
   ],
 };

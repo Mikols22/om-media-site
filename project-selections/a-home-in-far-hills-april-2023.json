@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-far-hills-april-2023",
-  "title": "A Home in Far Hills — April 2023",
+  "title": "A Wooded Colonial Retreat — Far Hills",
   "type": "Commercial",
   "locality": "Far Hills, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Far Hills, photographed in April 2023.",
+  "description": "Real estate photography of a colonial home set among mature woods in Far Hills, NJ, with hardwood floors, a fireplace and a jetted tub, photographed by OM Media.",
   "intro": [
-    "Residential photography in Far Hills: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Far Hills home in April 2023.",
+    "The photos show a curving drive through the trees, sunlit hardwood living spaces, a navy family room, a bedroom with a fireplace and an aerial view over the wooded grounds."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Far Hills — photo 1"
+          "alt": "Colonial home at the end of a curving driveway among trees"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "A home in Far Hills — photo 2"
+          "alt": "Living room with hardwood floors and a patterned armchair"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "A home in Far Hills — photo 3"
+          "alt": "Family room with navy walls, a wood ceiling detail and sofas"
         },
         {
           "n": 30,
           "name": "photo-04",
-          "alt": "A home in Far Hills — photo 4"
+          "alt": "Bedroom with a canopy bed and a fireplace"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "A home in Far Hills — photo 5"
+          "alt": "Bedroom with grey walls, a white bed and a window"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "A home in Far Hills — photo 6"
+          "alt": "Rear of the home with a deck above a stone wall"
         },
         {
           "n": 59,
           "name": "photo-07",
-          "alt": "A home in Far Hills — photo 7"
+          "alt": "Aerial view of the home surrounded by spring woodland"
         },
         {
           "n": 69,
           "name": "photo-08",
-          "alt": "A home in Far Hills — photo 8"
+          "alt": "Jetted tub with a dark granite surround beneath three windows"
         }
       ]
     }

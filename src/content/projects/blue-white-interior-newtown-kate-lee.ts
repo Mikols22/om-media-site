@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "blue-white-interior-newtown-kate-lee",
   title: "A Blue-and-White Interior — Newtown",
   description:
-    "A Newtown house designed by Kate Lee Designs — blue velvet, a white kitchen and light-filled living rooms.",
+    "Interior design photography of a blue-and-white home in Newtown, PA, designed by Kate Lee Designs and photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "A calm palette of whites and blues through the kitchen, sitting room and entry.",
+    "OM Media photographed this Newtown interior for Kate Lee Designs in April 2023.",
+    "Navy doors with brass hardware, a herringbone-floored bar, a gold sunburst mirror and light-filled white living spaces define the design.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Blue-and-White Interior — Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "A Blue-and-White Interior — Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "A Blue-and-White Interior — Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "A Blue-and-White Interior — Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "A Blue-and-White Interior — Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "A Blue-and-White Interior — Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "A Blue-and-White Interior — Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "A Blue-and-White Interior — Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "White hallway with a doorway and wood floor"),
+    image("main", "02-photo-02.jpg", "Navy double doors with long brass handles"),
+    image("main", "03-photo-03.jpg", "Brass wall sconce on a dark wall"),
+    image("main", "04-photo-04.jpg", "Living room with a white sofa, round coffee table and framed art"),
+    image("main", "05-photo-05.jpg", "Bar with dark cabinetry and a herringbone floor"),
+    image("main", "06-photo-06.jpg", "Gold sunburst mirror on a white wall"),
+    image("main", "07-photo-07.jpg", "Bright kitchen and seating area with a pendant light"),
+    image("main", "08-photo-08.jpg", "White living room open to the kitchen and stairs"),
   ],
 };

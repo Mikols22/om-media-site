@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-chalfont-february-2023",
-  "title": "A Home in Chalfont — February 2023",
+  "title": "A Cozy Cape with a Big Garage — Chalfont",
   "type": "Commercial",
   "locality": "Chalfont, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Chalfont, photographed in February 2023.",
+  "description": "Real estate photography of a home in Chalfont, PA, with hardwood floors, a white kitchen, a finished lower level and a spacious garage workshop, photographed by OM Media.",
   "intro": [
-    "Residential photography in Chalfont: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Chalfont home in February 2023.",
+    "The photos show warm bedrooms, a living room with a sectional, a white kitchen, a finished lower level, a roomy garage workshop and aerial views of the leafy lot."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Chalfont — photo 1"
+          "alt": "Bedroom with blue walls and wood furniture"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Chalfont — photo 2"
+          "alt": "Bedroom with a wood bed and light blue bedding"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A home in Chalfont — photo 3"
+          "alt": "Living room with a grey sectional and hardwood floors"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A home in Chalfont — photo 4"
+          "alt": "Kitchen and dining area with white cabinets"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "A home in Chalfont — photo 5"
+          "alt": "Finished lower level with a sofa and TV"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "A home in Chalfont — photo 6"
+          "alt": "Garage workshop with a motorbike and gym equipment"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "A home in Chalfont — photo 7"
+          "alt": "Aerial view of the home and its lot"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "A home in Chalfont — photo 8"
+          "alt": "Aerial view of the home and detached garage"
         }
       ]
     }

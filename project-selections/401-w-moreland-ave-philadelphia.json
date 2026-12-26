@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "401 W Moreland Ave in Philadelphia — listing photography for Team Whetzel, March 2023.",
+  "description": "Real estate photography of 401 W Moreland Ave, a stately stone home with formal gardens and a reflecting pool in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 401 W Moreland Ave in March 2023.",
+    "The listing shows a grand stone residence with a red front door, landscaped grounds with a round fountain and a long reflecting pool, and stone garden paths under mature trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "401 W Moreland Ave, Philadelphia — photo 1"
+          "alt": "Stately stone home with a red front door in Philadelphia"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "401 W Moreland Ave, Philadelphia — photo 2"
+          "alt": "Red front door framed by a white classical surround"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "401 W Moreland Ave, Philadelphia — photo 3"
+          "alt": "Stone home seen across the garden"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "401 W Moreland Ave, Philadelphia — photo 4"
+          "alt": "Stone home and lawn among mature trees"
         },
         {
           "n": 8,
           "name": "photo-05",
-          "alt": "401 W Moreland Ave, Philadelphia — photo 5"
+          "alt": "Garden with a round fountain basin before the house"
         },
         {
           "n": 10,
           "name": "photo-06",
-          "alt": "401 W Moreland Ave, Philadelphia — photo 6"
+          "alt": "Long reflecting pool in the formal gardens"
         },
         {
           "n": 12,
           "name": "photo-07",
-          "alt": "401 W Moreland Ave, Philadelphia — photo 7"
+          "alt": "Stone steps and path winding through the garden"
         },
         {
           "n": 14,
           "name": "photo-08",
-          "alt": "401 W Moreland Ave, Philadelphia — photo 8"
+          "alt": "Stone home glimpsed through spring trees"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1355 Kater St in Philadelphia — listing photography for Kristen Foote, April 2023.",
+  "description": "Real estate photography of 1355 Kater St, a modern new-construction home with a roof deck and skyline views in Philadelphia, PA, listed by Kristen Foote and photographed by OM Media.",
   "intro": [
-    "Photographed for Kristen Foote's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1355 Kater St in April 2023.",
+    "The listing shows a sleek modern facade, an open living room with wide-plank floors, a dark contemporary kitchen, a spa-like stone shower and a roof deck facing the city skyline."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1355 Kater St, Philadelphia — photo 1"
+          "alt": "Modern multi-storey facade with dark panels in Philadelphia"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "1355 Kater St, Philadelphia — photo 2"
+          "alt": "Open living room with a grey sectional and wide-plank floors"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "1355 Kater St, Philadelphia — photo 3"
+          "alt": "Living area with a TV and black-framed windows"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "1355 Kater St, Philadelphia — photo 4"
+          "alt": "Contemporary kitchen with dark cabinetry and stainless appliances"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "1355 Kater St, Philadelphia — photo 5"
+          "alt": "Hallway with white walls and a black-framed window"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "1355 Kater St, Philadelphia — photo 6"
+          "alt": "Bedroom with an upholstered headboard and white lamp"
         },
         {
           "n": 39,
           "name": "photo-07",
-          "alt": "1355 Kater St, Philadelphia — photo 7"
+          "alt": "Walk-in shower with large stone tiles and black fixtures"
         },
         {
           "n": 45,
           "name": "photo-08",
-          "alt": "1355 Kater St, Philadelphia — photo 8"
+          "alt": "Roof deck with city skyline views"
         }
       ]
     }

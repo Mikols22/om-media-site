@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3656-dogwood-ln-doylestown",
   title: "3656 Dogwood Ln, Doylestown",
   description:
-    "3656 Dogwood Ln in Doylestown — listing photography for Cary Simons, March 2023.",
+    "Real estate photography of 3656 Dogwood Ln, a stone home on a wooded lot in Doylestown, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3656 Dogwood Ln in March 2023.",
+    "The listing shows a stone home set among trees, a family room with a stone fireplace wall, a wood kitchen, bright bedrooms and a home gym.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3656 Dogwood Ln, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "3656 Dogwood Ln, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "3656 Dogwood Ln, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "3656 Dogwood Ln, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "3656 Dogwood Ln, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "3656 Dogwood Ln, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "3656 Dogwood Ln, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "3656 Dogwood Ln, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone home among trees in Doylestown"),
+    image("main", "02-photo-02.jpg", "Family room with a stone fireplace wall and TV"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets, an island and windows"),
+    image("main", "04-photo-04.jpg", "Bedroom with a ceiling fan and grey walls"),
+    image("main", "05-photo-05.jpg", "Home gym with a weight rack and mirror"),
+    image("main", "06-photo-06.jpg", "Bedroom with blue walls and framed art"),
+    image("main", "07-photo-07.jpg", "Stone home and patio on the wooded lot"),
+    image("main", "08-photo-08.jpg", "Family room with a stone wall, armchairs and built-ins"),
   ],
 };

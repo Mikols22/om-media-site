@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "386-brownsburg-rd-e-new-hope",
   title: "386 Brownsburg Rd E, New Hope",
   description:
-    "386 Brownsburg Rd E in New Hope — listing photography for Ali Jankowski, February 2023.",
+    "Real estate photography of 386 Brownsburg Rd E in New Hope, PA, showing a golf course setting and rolling countryside along the river, listed by Ali Jankowski and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Ali Jankowski's listing in February 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 386 Brownsburg Rd E in February 2023.",
+    "The listing shows the community entrance and tree-lined road, with aerial views over golf fairways, hills and the river valley.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "386 Brownsburg Rd E, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "386 Brownsburg Rd E, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "386 Brownsburg Rd E, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "386 Brownsburg Rd E, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "386 Brownsburg Rd E, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "386 Brownsburg Rd E, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "386 Brownsburg Rd E, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "386 Brownsburg Rd E, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Community entrance sign on the lawn"),
+    image("main", "02-photo-02.jpg", "Stone entrance pillar and landscaping beside the road"),
+    image("main", "03-photo-03.jpg", "Tree-lined road leading into the community"),
+    image("main", "04-photo-04.jpg", "Aerial view over the river and countryside"),
+    image("main", "05-photo-05.jpg", "Aerial view of golf fairways and bunkers among hills"),
+    image("main", "06-photo-06.jpg", "Aerial view of the golf course and valley"),
+    image("main", "07-photo-07.jpg", "Golf course grounds with trees under a blue sky"),
+    image("main", "08-photo-08.jpg", "Aerial view of the course, ponds and nearby homes"),
   ],
 };

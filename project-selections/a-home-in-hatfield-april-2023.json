@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-hatfield-april-2023",
-  "title": "A Home in Hatfield — April 2023",
+  "title": "A Fresh Colonial on a Wooded Lot — Hatfield",
   "type": "Commercial",
   "locality": "Hatfield, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Hatfield, photographed in April 2023.",
+  "description": "Real estate photography of a refreshed colonial home on a wooded lot with a stream in Hatfield, PA, with a fireplace and modern baths, photographed by OM Media.",
   "intro": [
-    "Residential photography in Hatfield: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Hatfield home in April 2023.",
+    "The photos show a colonial facade, crisp updated bathrooms with black fixtures, a living room with a stone-surround fireplace and aerial views of the wooded lot and stream."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Hatfield — photo 1"
+          "alt": "Colonial home with a front lawn in Hatfield"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A home in Hatfield — photo 2"
+          "alt": "Bathroom with a black vanity and sliding shower door"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "A home in Hatfield — photo 3"
+          "alt": "Open room with grey wood-look floors and a window"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "A home in Hatfield — photo 4"
+          "alt": "Living room with a fireplace and sliding doors"
         },
         {
           "n": 25,
           "name": "photo-05",
-          "alt": "A home in Hatfield — photo 5"
+          "alt": "Lower level with a laundry area and white walls"
         },
         {
           "n": 31,
           "name": "photo-06",
-          "alt": "A home in Hatfield — photo 6"
+          "alt": "Bathroom with a double vanity and tiled shower"
         },
         {
           "n": 37,
           "name": "photo-07",
-          "alt": "A home in Hatfield — photo 7"
+          "alt": "Aerial view of the home on its wooded lot"
         },
         {
           "n": 43,
           "name": "photo-08",
-          "alt": "A home in Hatfield — photo 8"
+          "alt": "Stream running through the wooded back of the property"
         }
       ]
     }

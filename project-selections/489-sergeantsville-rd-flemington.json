@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "489 Sergeantsville Rd in Flemington — listing photography for Stefan Dahlmark, March 2023.",
+  "description": "Aerial photography of the land at 489 Sergeantsville Rd, an open field framed by woodland in Flemington, NJ, listed by Stefan Dahlmark and photographed by OM Media.",
   "intro": [
-    "Photographed for Stefan Dahlmark's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 489 Sergeantsville Rd from the air in March 2023.",
+    "The photos show an open meadow set among mature woodland, with neighbouring homes and country roads for context."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "489 Sergeantsville Rd, Flemington — photo 1"
+          "alt": "Aerial view of the open field among woodland toward the horizon"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "489 Sergeantsville Rd, Flemington — photo 2"
+          "alt": "Aerial view of the meadow and tree line"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "489 Sergeantsville Rd, Flemington — photo 3"
+          "alt": "Aerial view of the field framed by woods"
         },
         {
           "n": 6,
           "name": "photo-04",
-          "alt": "489 Sergeantsville Rd, Flemington — photo 4"
+          "alt": "Aerial view of the field with neighbouring homes beyond"
         },
         {
           "n": 8,
           "name": "photo-05",
-          "alt": "489 Sergeantsville Rd, Flemington — photo 5"
+          "alt": "Aerial view of the meadow and surrounding forest"
         },
         {
           "n": 10,
           "name": "photo-06",
-          "alt": "489 Sergeantsville Rd, Flemington — photo 6"
+          "alt": "Aerial view of the field from a high angle"
         },
         {
           "n": 11,
           "name": "photo-07",
-          "alt": "489 Sergeantsville Rd, Flemington — photo 7"
+          "alt": "Aerial view of the field and nearby homes along the road"
         },
         {
           "n": 13,
           "name": "photo-08",
-          "alt": "489 Sergeantsville Rd, Flemington — photo 8"
+          "alt": "Overhead aerial view of the rectangular meadow"
         }
       ]
     }

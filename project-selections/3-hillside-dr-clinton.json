@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3 Hillside Dr in Clinton — listing photography for Devon LeCompte, March 2023.",
+  "description": "Real estate photography of 3 Hillside Dr, a ranch home with a deck on a wooded lot in Clinton, NJ, listed by Devon LeCompte and photographed by OM Media.",
   "intro": [
-    "Photographed for Devon LeCompte's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3 Hillside Dr in March 2023.",
+    "The listing shows a ranch home with a front lawn, bright rooms with hardwood floors, a white kitchen, a lower level with laundry and a rear deck under mature trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3 Hillside Dr, Clinton — photo 1"
+          "alt": "Ranch home with a front lawn in Clinton"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "3 Hillside Dr, Clinton — photo 2"
+          "alt": "Bright room with hardwood floors and windows"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "3 Hillside Dr, Clinton — photo 3"
+          "alt": "White kitchen with a ceiling fan"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "3 Hillside Dr, Clinton — photo 4"
+          "alt": "Room with hardwood floors and two windows"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "3 Hillside Dr, Clinton — photo 5"
+          "alt": "Bathroom with a tub and shower"
         },
         {
           "n": 14,
           "name": "photo-06",
-          "alt": "3 Hillside Dr, Clinton — photo 6"
+          "alt": "Lower level with laundry and storage"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "3 Hillside Dr, Clinton — photo 7"
+          "alt": "Rear deck with a wood railing"
         },
         {
           "n": 19,
           "name": "photo-08",
-          "alt": "3 Hillside Dr, Clinton — photo 8"
+          "alt": "Back yard with mature trees"
         }
       ]
     }

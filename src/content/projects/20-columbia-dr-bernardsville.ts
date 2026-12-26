@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "20-columbia-dr-bernardsville",
   title: "20 Columbia Dr, Bernardsville",
   description:
-    "20 Columbia Dr in Bernardsville — listing photography for Devon LeCompte, February 2023.",
+    "Real estate photography of 20 Columbia Dr, a split-level home in Bernardsville, NJ, listed by Devon LeCompte and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Devon LeCompte's listing in February 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 20 Columbia Dr in February 2023.",
+    "The listing shows a split-level on a sloping lawn, a bright entry, a living room with wood-look floors, a white kitchen and calm bedrooms.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "20 Columbia Dr, Bernardsville — photo 1"),
-    image("main", "02-photo-02.jpg", "20 Columbia Dr, Bernardsville — photo 2"),
-    image("main", "03-photo-03.jpg", "20 Columbia Dr, Bernardsville — photo 3"),
-    image("main", "04-photo-04.jpg", "20 Columbia Dr, Bernardsville — photo 4"),
-    image("main", "05-photo-05.jpg", "20 Columbia Dr, Bernardsville — photo 5"),
-    image("main", "06-photo-06.jpg", "20 Columbia Dr, Bernardsville — photo 6"),
-    image("main", "07-photo-07.jpg", "20 Columbia Dr, Bernardsville — photo 7"),
-    image("main", "08-photo-08.jpg", "20 Columbia Dr, Bernardsville — photo 8"),
+    image("main", "01-photo-01.jpg", "Split-level home on a sloping lawn in Bernardsville"),
+    image("main", "02-photo-02.jpg", "Entry with a fanlight door and wood stairs"),
+    image("main", "03-photo-03.jpg", "Living room with recliners and wood-look floors"),
+    image("main", "04-photo-04.jpg", "White kitchen with a breakfast table and stainless appliances"),
+    image("main", "05-photo-05.jpg", "Bedroom with grey walls and a large bed"),
+    image("main", "06-photo-06.jpg", "Bathroom with a granite vanity"),
+    image("main", "07-photo-07.jpg", "Bedroom with patterned pillows and a window"),
+    image("main", "08-photo-08.jpg", "Rear of the home with a lawn"),
   ],
 };

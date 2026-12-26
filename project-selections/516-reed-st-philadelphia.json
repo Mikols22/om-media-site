@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "516 Reed St in Philadelphia — listing photography for Melanie Stecura, April 2023.",
+  "description": "Real estate photography of 516 Reed St, a renovated brick rowhome in Philadelphia, PA, listed by Melanie Stecura and photographed by OM Media.",
   "intro": [
-    "Photographed for Melanie Stecura's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 516 Reed St in April 2023.",
+    "The listing shows a classic brick facade, wood pocket doors, a white kitchen with a patterned tile backsplash, a vivid orange study and a sage-green bedroom."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "516 Reed St, Philadelphia — photo 1"
+          "alt": "Brick rowhomes along Reed Street in Philadelphia"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "516 Reed St, Philadelphia — photo 2"
+          "alt": "Brick facade of the rowhome on a corner"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "516 Reed St, Philadelphia — photo 3"
+          "alt": "Wood pocket doors opening to a staircase"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "516 Reed St, Philadelphia — photo 4"
+          "alt": "Living room with white cabinetry, a TV and houseplants"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "516 Reed St, Philadelphia — photo 5"
+          "alt": "Kitchen with a patterned tile backsplash and gooseneck faucet"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "516 Reed St, Philadelphia — photo 6"
+          "alt": "Narrow carpeted staircase with white walls"
         },
         {
           "n": 36,
           "name": "photo-07",
-          "alt": "516 Reed St, Philadelphia — photo 7"
+          "alt": "Orange-walled study with a desk and bay windows"
         },
         {
           "n": 42,
           "name": "photo-08",
-          "alt": "516 Reed St, Philadelphia — photo 8"
+          "alt": "Sage-green bedroom with a large bed and ceiling fan"
         }
       ]
     }

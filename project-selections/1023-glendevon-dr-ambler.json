@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1023 Glendevon Dr in Ambler — listing photography for Kurt Marhefka, March 2023.",
+  "description": "Real estate photography of 1023 Glendevon Dr, a colonial home with a hot tub in Ambler, PA, listed by Kurt Marhefka and photographed by OM Media.",
   "intro": [
-    "Photographed for Kurt Marhefka's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1023 Glendevon Dr in March 2023.",
+    "The listing shows a colonial facade, an open family room with a stone fireplace, a kitchen with a mosaic backsplash, a bath with a jetted tub and a deck with a hot tub."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1023 Glendevon Dr, Ambler — photo 1"
+          "alt": "Colonial home with a front lawn in Ambler"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "1023 Glendevon Dr, Ambler — photo 2"
+          "alt": "Family room with a stone fireplace and open kitchen"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "1023 Glendevon Dr, Ambler — photo 3"
+          "alt": "Foyer with a staircase and glass shelves"
         },
         {
           "n": 26,
           "name": "photo-04",
-          "alt": "1023 Glendevon Dr, Ambler — photo 4"
+          "alt": "Kitchen with a mosaic backsplash and gas cooktop"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "1023 Glendevon Dr, Ambler — photo 5"
+          "alt": "Laundry room with white cabinets and appliances"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "1023 Glendevon Dr, Ambler — photo 6"
+          "alt": "Bathroom with a wood vanity and jetted tub"
         },
         {
           "n": 51,
           "name": "photo-07",
-          "alt": "1023 Glendevon Dr, Ambler — photo 7"
+          "alt": "Room with built-in white shelving and a desk"
         },
         {
           "n": 59,
           "name": "photo-08",
-          "alt": "1023 Glendevon Dr, Ambler — photo 8"
+          "alt": "Hot tub on a deck beside the lawn"
         }
       ]
     }

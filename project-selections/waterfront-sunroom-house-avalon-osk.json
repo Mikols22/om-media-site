@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A waterfront house in Avalon by OSK Architecture — a timber-ceilinged sunroom, a bright living room and the lagoon from above.",
+  "description": "Architectural photography of a waterfront house in Avalon, NJ, designed by OSK Architecture, with a timber-ceilinged sunroom and lagoon views, photographed by OM Media.",
   "intro": [
-    "Designed to face the water: a sunroom wrapped in windows, a calm living room and a dock seen from the air."
+    "OM Media photographed this Avalon house for OSK Architecture in November 2022 and January 2023.",
+    "Navy cabinetry, a white kitchen, a sunroom with a timber ceiling and wide views over the lagoon and pool define the design."
   ],
   "shoots": [
     {
@@ -32,27 +33,27 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Waterfront Sunroom House — Avalon — photo 1"
+          "alt": "Entry with navy cabinetry and framed art"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A Waterfront Sunroom House — Avalon — photo 2"
+          "alt": "White kitchen with navy stools at a long island"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "A Waterfront Sunroom House — Avalon — photo 3"
+          "alt": "Kitchen range with navy tile and white cabinets"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "A Waterfront Sunroom House — Avalon — photo 4"
+          "alt": "Kitchen island with navy chairs and a pendant"
         },
         {
           "n": 5,
           "name": "photo-05",
-          "alt": "A Waterfront Sunroom House — Avalon — photo 5"
+          "alt": "Navy built-ins with open shelving"
         }
       ]
     },
@@ -68,42 +69,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Waterfront Sunroom House — Avalon — photo 1"
+          "alt": "Sunroom with a timber ceiling and lounge seating"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A Waterfront Sunroom House — Avalon — photo 2"
+          "alt": "Dining room with windows facing the water"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "A Waterfront Sunroom House — Avalon — photo 3"
+          "alt": "Rear of the house with a balcony and lawn"
         },
         {
           "n": 5,
           "name": "photo-04",
-          "alt": "A Waterfront Sunroom House — Avalon — photo 4"
+          "alt": "Deck with bar seating overlooking the pool and lagoon"
         },
         {
           "n": 6,
           "name": "photo-05",
-          "alt": "A Waterfront Sunroom House — Avalon — photo 5"
+          "alt": "Overhead view of a stair with a timber ceiling"
         },
         {
           "n": 7,
           "name": "photo-06",
-          "alt": "A Waterfront Sunroom House — Avalon — photo 6"
+          "alt": "Aerial view of the house, pool and lagoon"
         },
         {
           "n": 9,
           "name": "photo-07",
-          "alt": "A Waterfront Sunroom House — Avalon — photo 7"
+          "alt": "Sunroom framing a wide lagoon view"
         },
         {
           "n": 10,
           "name": "photo-08",
-          "alt": "A Waterfront Sunroom House — Avalon — photo 8"
+          "alt": "Living room with a timber ceiling and water views"
         }
       ]
     }

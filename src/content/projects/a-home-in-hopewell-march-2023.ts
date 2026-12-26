@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-hopewell-march-2023",
-  title: "A Home in Hopewell — March 2023",
+  title: "A Colourful Split-Level Home — Hopewell",
   description:
-    "A home in Hopewell, photographed in March 2023.",
+    "Real estate photography of a split-level home in Hopewell, NJ, with a wood kitchen, colourful living spaces and a wooded back yard, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Hopewell: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Hopewell home in March 2023.",
+    "The photos show a split-level with a white front stair, a warm wood kitchen, a living room with bright magenta and blue accents and a lower-level rec room with exposed beams.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Hopewell — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Hopewell — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Hopewell — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Hopewell — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Hopewell — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Hopewell — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Hopewell — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Hopewell — photo 8"),
+    image("main", "01-photo-01.jpg", "Split-level home with white front steps in Hopewell"),
+    image("main", "02-photo-02.jpg", "Side of the home with a wooden stair and landscaped beds"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets and stainless-steel appliances"),
+    image("main", "04-photo-04.jpg", "Living room with a magenta sofa and blue cushions"),
+    image("main", "05-photo-05.jpg", "Bedroom with a colourful quilt and wall art"),
+    image("main", "06-photo-06.jpg", "Bathroom with a tub and wood vanity"),
+    image("main", "07-photo-07.jpg", "Lower-level rec room with exposed beams and seating"),
+    image("main", "08-photo-08.jpg", "Wooded back yard seen from the deck"),
   ],
 };

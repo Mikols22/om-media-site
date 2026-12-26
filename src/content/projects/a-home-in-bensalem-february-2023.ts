@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-bensalem-february-2023",
-  title: "A Home in Bensalem — February 2023",
+  title: "A Wooded Lot near the River — Bensalem",
   description:
-    "A home in Bensalem, photographed in February 2023.",
+    "Aerial photography of a wooded lot in Bensalem, PA, near the Delaware River, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Bensalem: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Bensalem property from the air in February 2023.",
+    "The photos show a wooded parcel along a neighbourhood road and wider views over the surrounding community to the river.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Bensalem — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Bensalem — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Bensalem — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Bensalem — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Bensalem — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Bensalem — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Bensalem — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Bensalem — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the wooded lot"),
+    image("main", "02-photo-02.jpg", "Aerial view of the lot beside a road and homes"),
+    image("main", "03-photo-03.jpg", "Overhead view of the wooded parcel"),
+    image("main", "04-photo-04.jpg", "Aerial view of the lot along the road"),
+    image("main", "05-photo-05.jpg", "Aerial view over the neighbourhood toward the river"),
+    image("main", "06-photo-06.jpg", "Aerial view of the community and river marina"),
+    image("main", "07-photo-07.jpg", "Aerial view of the area with the river beyond"),
+    image("main", "08-photo-08.jpg", "Low aerial view of the lot from the street"),
   ],
 };

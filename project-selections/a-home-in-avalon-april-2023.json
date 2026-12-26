@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-avalon-april-2023",
-  "title": "A Home in Avalon — April 2023",
+  "title": "A Bright Shore Home — Avalon",
   "type": "Commercial",
   "locality": "Avalon, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Avalon, photographed in April 2023.",
+  "description": "Real estate photography of a light-filled shore home in Avalon, NJ, with white interiors and coastal blue accents, photographed by OM Media.",
   "intro": [
-    "Residential photography in Avalon: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Avalon home in April 2023.",
+    "The photos show a sunny exterior with a white fence, a white kitchen with stainless appliances and bright rooms with coastal blue touches."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "A home in Avalon — photo 1"
+          "alt": "Two-storey shore home with a white fence in Avalon"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "A home in Avalon — photo 2"
+          "alt": "Entry door with a seasonal wreath"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "A home in Avalon — photo 3"
+          "alt": "White kitchen with a stainless-steel range and microwave"
         },
         {
           "n": 27,
           "name": "photo-04",
-          "alt": "A home in Avalon — photo 4"
+          "alt": "Blue armchair and ottoman beside a window"
         },
         {
           "n": 36,
           "name": "photo-05",
-          "alt": "A home in Avalon — photo 5"
+          "alt": "Bedroom with large windows and a ceiling fan"
         },
         {
           "n": 45,
           "name": "photo-06",
-          "alt": "A home in Avalon — photo 6"
+          "alt": "Bathroom with a blue patterned shower curtain"
         },
         {
           "n": 53,
           "name": "photo-07",
-          "alt": "A home in Avalon — photo 7"
+          "alt": "White tiled shower"
         },
         {
           "n": 62,
           "name": "photo-08",
-          "alt": "A home in Avalon — photo 8"
+          "alt": "Front of the shore home with a lawn under a blue sky"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "215-w-gravers-ln-philadelphia",
   title: "215 W Gravers Ln, Philadelphia",
   description:
-    "215 W Gravers Ln in Philadelphia — listing photography for Team Whetzel, April 2023.",
+    "Real estate photography of 215 W Gravers Ln, a stone home with a landscaped patio in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Team Whetzel's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 215 W Gravers Ln in April 2023.",
+    "The listing shows a classic stone facade, a garden patio with blue lounge seating, a wainscoted entry, a white kitchen and a striking navy upholstered bed.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "215 W Gravers Ln, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "215 W Gravers Ln, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "215 W Gravers Ln, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "215 W Gravers Ln, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "215 W Gravers Ln, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "215 W Gravers Ln, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "215 W Gravers Ln, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "215 W Gravers Ln, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone home with gables and spring landscaping in Philadelphia"),
+    image("main", "02-photo-02.jpg", "Garden patio with blue lounge seating"),
+    image("main", "03-photo-03.jpg", "Entry hall with wainscoting, framed art and a grandfather clock"),
+    image("main", "04-photo-04.jpg", "White kitchen with glass-front cabinets and a window"),
+    image("main", "05-photo-05.jpg", "Mudroom with built-in cabinets and tile floor"),
+    image("main", "06-photo-06.jpg", "Bedroom with white bedding and windows"),
+    image("main", "07-photo-07.jpg", "Bedroom with a navy upholstered bed and patterned wallpaper"),
+    image("main", "08-photo-08.jpg", "Lantern post among garden greenery"),
   ],
 };

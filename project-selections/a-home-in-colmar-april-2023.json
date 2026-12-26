@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-colmar-april-2023",
-  "title": "A Home in Colmar — April 2023",
+  "title": "A Classic Colonial with a Covered Patio — Colmar",
   "type": "Commercial",
   "locality": "Colmar, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Colmar, photographed in April 2023.",
+  "description": "Real estate photography of a two-storey home in Colmar, PA, with a beamed family room, a stone fireplace and a covered back patio, photographed by OM Media.",
   "intro": [
-    "Residential photography in Colmar: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Colmar home in April 2023.",
+    "The photos show a leafy front yard, a beamed family room with a brick fireplace, a sunny dining area and a covered patio overlooking the garden."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Colmar — photo 1"
+          "alt": "Two-storey home with a two-car garage and willow tree in Colmar"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A home in Colmar — photo 2"
+          "alt": "Aerial view of the home and its green lot"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "A home in Colmar — photo 3"
+          "alt": "Kitchen and dining area with wood cabinets"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "A home in Colmar — photo 4"
+          "alt": "Dining area with a chandelier and window"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "A home in Colmar — photo 5"
+          "alt": "Family room with exposed beams, leather sofas and a brick fireplace"
         },
         {
           "n": 29,
           "name": "photo-06",
-          "alt": "A home in Colmar — photo 6"
+          "alt": "Bathroom with a blue vanity and window"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "A home in Colmar — photo 7"
+          "alt": "Covered back patio with a wood ceiling and seating"
         },
         {
           "n": 40,
           "name": "photo-08",
-          "alt": "A home in Colmar — photo 8"
+          "alt": "Back yard with a lawn, shed and trees"
         }
       ]
     }

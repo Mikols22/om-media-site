@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3245 Rte 212 in Hellertown — listing photography for Beth Danese, April 2023.",
+  "description": "Real estate photography of 3245 Rte 212, a historic-style farmhouse with a covered porch in Hellertown, PA, listed by Beth Danese and photographed by OM Media.",
   "intro": [
-    "Photographed for Beth Danese's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3245 Rte 212 in April 2023.",
+    "The listing shows a farmhouse with red shutters and a front porch, a beamed dining room, a white kitchen with exposed brick and bright, airy bedrooms."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3245 Rte 212, Hellertown — photo 1"
+          "alt": "Farmhouse with red shutters and a covered front porch in Hellertown"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "3245 Rte 212, Hellertown — photo 2"
+          "alt": "Dining room with exposed beams, a wood table and chandelier"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "3245 Rte 212, Hellertown — photo 3"
+          "alt": "White kitchen with exposed brick and open shelving"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "3245 Rte 212, Hellertown — photo 4"
+          "alt": "Stacked washer and dryer beside a window"
         },
         {
           "n": 25,
           "name": "photo-05",
-          "alt": "3245 Rte 212, Hellertown — photo 5"
+          "alt": "Living room with a grey sofa and patterned rug"
         },
         {
           "n": 31,
           "name": "photo-06",
-          "alt": "3245 Rte 212, Hellertown — photo 6"
+          "alt": "Nursery with a white crib and wall art"
         },
         {
           "n": 37,
           "name": "photo-07",
-          "alt": "3245 Rte 212, Hellertown — photo 7"
+          "alt": "Hallway with hardwood floors and a window"
         },
         {
           "n": 43,
           "name": "photo-08",
-          "alt": "3245 Rte 212, Hellertown — photo 8"
+          "alt": "Rear view of the home with a detached garage"
         }
       ]
     }

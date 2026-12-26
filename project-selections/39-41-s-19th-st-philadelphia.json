@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "39-41 S 19th St in Philadelphia — listing photography for Juliana Martell, March 2023.",
+  "description": "Real estate photography of 39-41 S 19th St, a mixed-use property with a ground-floor bar and apartment above in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 39-41 S 19th St in March 2023.",
+    "The listing shows a historic Center City storefront, a long wood-floored bar with a white counter, a rooftop deck, a kitchen and a bold black-walled bedroom upstairs."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "39-41 S 19th St, Philadelphia — photo 1"
+          "alt": "Historic storefronts along South 19th Street in Philadelphia"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "39-41 S 19th St, Philadelphia — photo 2"
+          "alt": "Brick storefront entrance with awnings"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "39-41 S 19th St, Philadelphia — photo 3"
+          "alt": "Bar with a white counter, stools and wood floors"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "39-41 S 19th St, Philadelphia — photo 4"
+          "alt": "Bar seating area with high tables and TVs"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "39-41 S 19th St, Philadelphia — photo 5"
+          "alt": "Rooftop deck with chairs and city views"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "39-41 S 19th St, Philadelphia — photo 6"
+          "alt": "Kitchen with wood cabinets and a blue sofa"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "39-41 S 19th St, Philadelphia — photo 7"
+          "alt": "Bedroom with a black accent wall and chandelier"
         },
         {
           "n": 21,
           "name": "photo-08",
-          "alt": "39-41 S 19th St, Philadelphia — photo 8"
+          "alt": "Bathroom with pink walls and a pedestal sink"
         }
       ]
     }

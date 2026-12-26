@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "837-green-meadow-dr-furlong",
   title: "837 Green Meadow Dr, Furlong",
   description:
-    "837 Green Meadow Dr in Furlong — listing photography for Gina Spaziano, March 2023.",
+    "Real estate photography of 837 Green Meadow Dr, a large home with a deck, home theatre and open views in Furlong, PA, listed by Gina Spaziano and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Gina Spaziano's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 837 Green Meadow Dr in March 2023.",
+    "The listing shows aerial views over green lawns, a deck for outdoor dining, an elegant living room with a chandelier, a home theatre with a bar and a granite kitchen island.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "837 Green Meadow Dr, Furlong — photo 1"),
-    image("main", "02-photo-02.jpg", "837 Green Meadow Dr, Furlong — photo 2"),
-    image("main", "03-photo-03.jpg", "837 Green Meadow Dr, Furlong — photo 3"),
-    image("main", "04-photo-04.jpg", "837 Green Meadow Dr, Furlong — photo 4"),
-    image("main", "05-photo-05.jpg", "837 Green Meadow Dr, Furlong — photo 5"),
-    image("main", "06-photo-06.jpg", "837 Green Meadow Dr, Furlong — photo 6"),
-    image("main", "07-photo-07.jpg", "837 Green Meadow Dr, Furlong — photo 7"),
-    image("main", "08-photo-08.jpg", "837 Green Meadow Dr, Furlong — photo 8"),
+    image("main", "01-photo-01.jpg", "Large home with a stone-accented facade and lawn in Furlong"),
+    image("main", "02-photo-02.jpg", "Aerial view of the home and surrounding green fields"),
+    image("main", "03-photo-03.jpg", "Rear deck with outdoor dining beside the house"),
+    image("main", "04-photo-04.jpg", "Detail of a white fireplace mantel"),
+    image("main", "05-photo-05.jpg", "Living room with a chandelier, white sofas and a staircase"),
+    image("main", "06-photo-06.jpg", "Bathroom with a tiled shower and wood vanity"),
+    image("main", "07-photo-07.jpg", "Home theatre with tiered seating and a bar"),
+    image("main", "08-photo-08.jpg", "Kitchen with a granite island and pendant lights"),
   ],
 };

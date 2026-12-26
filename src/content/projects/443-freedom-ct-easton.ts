@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "443-freedom-ct-easton",
   title: "443 Freedom Ct, Easton",
   description:
-    "443 Freedom Ct in Easton — listing photography for Devon LeCompte, February 2023.",
+    "Real estate photography of 443 Freedom Ct, a new-construction home in Easton, PA, listed by Devon LeCompte and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Devon LeCompte's listing in February 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 443 Freedom Ct in February 2023.",
+    "The listing shows a newly built home, an open living room with a fireplace and lantern chandelier, a white kitchen with a quartz island, a mudroom bench and crisp white baths.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "443 Freedom Ct, Easton — photo 1"),
-    image("main", "02-photo-02.jpg", "443 Freedom Ct, Easton — photo 2"),
-    image("main", "03-photo-03.jpg", "443 Freedom Ct, Easton — photo 3"),
-    image("main", "04-photo-04.jpg", "443 Freedom Ct, Easton — photo 4"),
-    image("main", "05-photo-05.jpg", "443 Freedom Ct, Easton — photo 5"),
-    image("main", "06-photo-06.jpg", "443 Freedom Ct, Easton — photo 6"),
-    image("main", "07-photo-07.jpg", "443 Freedom Ct, Easton — photo 7"),
-    image("main", "08-photo-08.jpg", "443 Freedom Ct, Easton — photo 8"),
+    image("main", "01-photo-01.jpg", "New-construction home with a two-car garage in Easton"),
+    image("main", "02-photo-02.jpg", "Living room with a fireplace and lantern chandelier"),
+    image("main", "03-photo-03.jpg", "Open living and dining area with wood-look floors"),
+    image("main", "04-photo-04.jpg", "White kitchen with stainless-steel appliances"),
+    image("main", "05-photo-05.jpg", "Kitchen island with pendant lights"),
+    image("main", "06-photo-06.jpg", "Mudroom with a built-in bench and cubbies"),
+    image("main", "07-photo-07.jpg", "Bathroom with a white vanity and oval mirror"),
+    image("main", "08-photo-08.jpg", "White subway-tiled tub and shower"),
   ],
 };

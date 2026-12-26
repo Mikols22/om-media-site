@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "215 W Gravers Ln in Philadelphia — listing photography for Team Whetzel, April 2023.",
+  "description": "Real estate photography of 215 W Gravers Ln, a stone home with a landscaped patio in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in April 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 215 W Gravers Ln in April 2023.",
+    "The listing shows a classic stone facade, a garden patio with blue lounge seating, a wainscoted entry, a white kitchen and a striking navy upholstered bed."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "215 W Gravers Ln, Philadelphia — photo 1"
+          "alt": "Stone home with gables and spring landscaping in Philadelphia"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "215 W Gravers Ln, Philadelphia — photo 2"
+          "alt": "Garden patio with blue lounge seating"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "215 W Gravers Ln, Philadelphia — photo 3"
+          "alt": "Entry hall with wainscoting, framed art and a grandfather clock"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "215 W Gravers Ln, Philadelphia — photo 4"
+          "alt": "White kitchen with glass-front cabinets and a window"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "215 W Gravers Ln, Philadelphia — photo 5"
+          "alt": "Mudroom with built-in cabinets and tile floor"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "215 W Gravers Ln, Philadelphia — photo 6"
+          "alt": "Bedroom with white bedding and windows"
         },
         {
           "n": 50,
           "name": "photo-07",
-          "alt": "215 W Gravers Ln, Philadelphia — photo 7"
+          "alt": "Bedroom with a navy upholstered bed and patterned wallpaper"
         },
         {
           "n": 58,
           "name": "photo-08",
-          "alt": "215 W Gravers Ln, Philadelphia — photo 8"
+          "alt": "Lantern post among garden greenery"
         }
       ]
     }

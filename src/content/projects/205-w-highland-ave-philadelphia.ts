@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "205-w-highland-ave-philadelphia",
   title: "205 W Highland Ave, Philadelphia",
   description:
-    "205 W Highland Ave in Philadelphia — listing photography for Team Whetzel, March 2023.",
+    "Real estate photography of 205 W Highland Ave, a stone-and-shingle Victorian with a wraparound porch in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Team Whetzel's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 205 W Highland Ave in March 2023.",
+    "The listing shows a stone-and-shingle Victorian with gables and tall chimneys, a red front door set in stone, a generous covered porch and garden views.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "205 W Highland Ave, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "205 W Highland Ave, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "205 W Highland Ave, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "205 W Highland Ave, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "205 W Highland Ave, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "205 W Highland Ave, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "205 W Highland Ave, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "205 W Highland Ave, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone-and-shingle Victorian with a front porch in Philadelphia"),
+    image("main", "02-photo-02.jpg", "Victorian home with gables and a wide porch"),
+    image("main", "03-photo-03.jpg", "Red front door set into a stone wall beside the porch"),
+    image("main", "04-photo-04.jpg", "Covered porch with white columns and railings"),
+    image("main", "05-photo-05.jpg", "Porch view out to the garden and street"),
+    image("main", "06-photo-06.jpg", "Rear of the Victorian with gabled roofs"),
+    image("main", "07-photo-07.jpg", "Roofline with a tall brick chimney and dormers"),
+    image("main", "08-photo-08.jpg", "Gambrel-roofed gable above a covered porch"),
   ],
 };

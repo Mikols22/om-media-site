@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2229-oakdale-ave-glenside",
   title: "2229 Oakdale Ave, Glenside",
   description:
-    "2229 Oakdale Ave in Glenside — listing photography for Franz Rabauer, May 2023.",
+    "Real estate photography of 2229 Oakdale Ave, a classic home with a covered front porch and rear deck in Glenside, PA, listed by Franz Rabauer and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Franz Rabauer's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2229 Oakdale Ave in May 2023.",
+    "The listing shows a welcoming front porch, an open living room, a kitchen with a granite island and stainless appliances, and a spacious rear deck.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2229 Oakdale Ave, Glenside — photo 1"),
-    image("main", "02-photo-02.jpg", "2229 Oakdale Ave, Glenside — photo 2"),
-    image("main", "03-photo-03.jpg", "2229 Oakdale Ave, Glenside — photo 3"),
-    image("main", "04-photo-04.jpg", "2229 Oakdale Ave, Glenside — photo 4"),
-    image("main", "05-photo-05.jpg", "2229 Oakdale Ave, Glenside — photo 5"),
-    image("main", "06-photo-06.jpg", "2229 Oakdale Ave, Glenside — photo 6"),
-    image("main", "07-photo-07.jpg", "2229 Oakdale Ave, Glenside — photo 7"),
-    image("main", "08-photo-08.jpg", "2229 Oakdale Ave, Glenside — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-storey home with a covered front porch behind a mature tree in Glenside"),
+    image("main", "02-photo-02.jpg", "Living room with a sectional sofa, blue rug and a staircase"),
+    image("main", "03-photo-03.jpg", "Kitchen with dark wood cabinets, an island and stainless-steel appliances"),
+    image("main", "04-photo-04.jpg", "Kitchen island with granite counters and an adjoining dining area"),
+    image("main", "05-photo-05.jpg", "Entry hall with a white staircase and light blue walls"),
+    image("main", "06-photo-06.jpg", "Bathroom with a tub, blue curtain and a window"),
+    image("main", "07-photo-07.jpg", "Finished lower level with shelves and a staircase"),
+    image("main", "08-photo-08.jpg", "Rear deck with outdoor seating beside the house"),
   ],
 };

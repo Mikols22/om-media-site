@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-hatboro-january-2023",
-  "title": "A Home in Hatboro — January 2023",
+  "title": "A Refreshed Brick Cape — Hatboro",
   "type": "Commercial",
   "locality": "Hatboro, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Hatboro, photographed in January 2023.",
+  "description": "Real estate photography of a brick Cape Cod home in Hatboro, PA, with a white kitchen, crisp white baths and a large rear deck, photographed by OM Media.",
   "intro": [
-    "Residential photography in Hatboro: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Hatboro home in January 2023.",
+    "The photos show a brick Cape with a teal door, a white kitchen with stainless appliances, crisp white baths, a spacious rear deck and aerial views of the neighbourhood."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Hatboro — photo 1"
+          "alt": "Brick Cape Cod home with a teal door in Hatboro"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Hatboro — photo 2"
+          "alt": "Brick facade with a dormer and long driveway"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A home in Hatboro — photo 3"
+          "alt": "White kitchen with stainless-steel appliances"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A home in Hatboro — photo 4"
+          "alt": "Bathroom with a white sink and black faucet"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "A home in Hatboro — photo 5"
+          "alt": "White tiled shower and hallway door"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "A home in Hatboro — photo 6"
+          "alt": "Large rear deck with a wood railing"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "A home in Hatboro — photo 7"
+          "alt": "Aerial view of the neighbourhood"
         },
         {
           "n": 29,
           "name": "photo-08",
-          "alt": "A home in Hatboro — photo 8"
+          "alt": "Aerial view of the home and back yard"
         }
       ]
     }

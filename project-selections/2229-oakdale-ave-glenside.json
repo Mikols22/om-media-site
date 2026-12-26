@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2229 Oakdale Ave in Glenside — listing photography for Franz Rabauer, May 2023.",
+  "description": "Real estate photography of 2229 Oakdale Ave, a classic home with a covered front porch and rear deck in Glenside, PA, listed by Franz Rabauer and photographed by OM Media.",
   "intro": [
-    "Photographed for Franz Rabauer's listing in May 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2229 Oakdale Ave in May 2023.",
+    "The listing shows a welcoming front porch, an open living room, a kitchen with a granite island and stainless appliances, and a spacious rear deck."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2229 Oakdale Ave, Glenside — photo 1"
+          "alt": "Two-storey home with a covered front porch behind a mature tree in Glenside"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "2229 Oakdale Ave, Glenside — photo 2"
+          "alt": "Living room with a sectional sofa, blue rug and a staircase"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "2229 Oakdale Ave, Glenside — photo 3"
+          "alt": "Kitchen with dark wood cabinets, an island and stainless-steel appliances"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "2229 Oakdale Ave, Glenside — photo 4"
+          "alt": "Kitchen island with granite counters and an adjoining dining area"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "2229 Oakdale Ave, Glenside — photo 5"
+          "alt": "Entry hall with a white staircase and light blue walls"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "2229 Oakdale Ave, Glenside — photo 6"
+          "alt": "Bathroom with a tub, blue curtain and a window"
         },
         {
           "n": 21,
           "name": "photo-07",
-          "alt": "2229 Oakdale Ave, Glenside — photo 7"
+          "alt": "Finished lower level with shelves and a staircase"
         },
         {
           "n": 24,
           "name": "photo-08",
-          "alt": "2229 Oakdale Ave, Glenside — photo 8"
+          "alt": "Rear deck with outdoor seating beside the house"
         }
       ]
     }

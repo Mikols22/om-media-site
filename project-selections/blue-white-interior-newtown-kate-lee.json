@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A Newtown house designed by Kate Lee Designs — blue velvet, a white kitchen and light-filled living rooms.",
+  "description": "Interior design photography of a blue-and-white home in Newtown, PA, designed by Kate Lee Designs and photographed by OM Media.",
   "intro": [
-    "A calm palette of whites and blues through the kitchen, sitting room and entry."
+    "OM Media photographed this Newtown interior for Kate Lee Designs in April 2023.",
+    "Navy doors with brass hardware, a herringbone-floored bar, a gold sunburst mirror and light-filled white living spaces define the design."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Blue-and-White Interior — Newtown — photo 1"
+          "alt": "White hallway with a doorway and wood floor"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A Blue-and-White Interior — Newtown — photo 2"
+          "alt": "Navy double doors with long brass handles"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "A Blue-and-White Interior — Newtown — photo 3"
+          "alt": "Brass wall sconce on a dark wall"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "A Blue-and-White Interior — Newtown — photo 4"
+          "alt": "Living room with a white sofa, round coffee table and framed art"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "A Blue-and-White Interior — Newtown — photo 5"
+          "alt": "Bar with dark cabinetry and a herringbone floor"
         },
         {
           "n": 24,
           "name": "photo-06",
-          "alt": "A Blue-and-White Interior — Newtown — photo 6"
+          "alt": "Gold sunburst mirror on a white wall"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "A Blue-and-White Interior — Newtown — photo 7"
+          "alt": "Bright kitchen and seating area with a pendant light"
         },
         {
           "n": 33,
           "name": "photo-08",
-          "alt": "A Blue-and-White Interior — Newtown — photo 8"
+          "alt": "White living room open to the kitchen and stairs"
         }
       ]
     }

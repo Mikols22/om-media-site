@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-sellersville-march-2023",
-  "title": "A Home in Sellersville — March 2023",
+  "title": "A Cozy Ranch with an Outdoor Lounge — Sellersville",
   "type": "Commercial",
   "locality": "Sellersville, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Sellersville, photographed in March 2023.",
+  "description": "Real estate photography of a ranch home on a spacious lot in Sellersville, PA, with a granite kitchen, a fireplace wall and a covered outdoor lounge, photographed by OM Media.",
   "intro": [
-    "Residential photography in Sellersville: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Sellersville home in March 2023.",
+    "The photos show a sage-green ranch with a long drive, a living room with a built-in fireplace wall, a kitchen with a granite island and a covered outdoor lounge beside the lawn."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Sellersville — photo 1"
+          "alt": "Sage-green ranch home with a long driveway in Sellersville"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A home in Sellersville — photo 2"
+          "alt": "Driveway leading to the home and detached garage"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "A home in Sellersville — photo 3"
+          "alt": "Living room with leather recliners and a built-in fireplace wall"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "A home in Sellersville — photo 4"
+          "alt": "Kitchen with a granite island and dark cabinets"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "A home in Sellersville — photo 5"
+          "alt": "Bedroom with soft pink walls and a ceiling fan"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "A home in Sellersville — photo 6"
+          "alt": "Bathroom with a wood vanity and shower curtain"
         },
         {
           "n": 21,
           "name": "photo-07",
-          "alt": "A home in Sellersville — photo 7"
+          "alt": "Back yard with a lawn, shed and white fence"
         },
         {
           "n": 24,
           "name": "photo-08",
-          "alt": "A home in Sellersville — photo 8"
+          "alt": "Covered outdoor lounge with seating and a TV"
         }
       ]
     }

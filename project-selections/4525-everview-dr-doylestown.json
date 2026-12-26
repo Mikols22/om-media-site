@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "4525 Everview Dr in Doylestown — listing photography for Clinton Polchan, February 2023.",
+  "description": "Real estate photography of 4525 Everview Dr, a colonial with a three-car garage and sunroom in Doylestown, PA, listed by Clinton Polchan and photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in February 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 4525 Everview Dr in February 2023.",
+    "The listing shows a colonial on a broad lawn, a three-car garage, a two-storey family room with a stone fireplace, a sunroom with dining and lounge areas and a twilight exterior."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "4525 Everview Dr, Doylestown — photo 1"
+          "alt": "Colonial home on a broad lawn in Doylestown"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "4525 Everview Dr, Doylestown — photo 2"
+          "alt": "Colonial seen across the front yard"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "4525 Everview Dr, Doylestown — photo 3"
+          "alt": "Three-car garage on the side of the home"
         },
         {
           "n": 29,
           "name": "photo-04",
-          "alt": "4525 Everview Dr, Doylestown — photo 4"
+          "alt": "Two-storey family room with a stone fireplace"
         },
         {
           "n": 38,
           "name": "photo-05",
-          "alt": "4525 Everview Dr, Doylestown — photo 5"
+          "alt": "Sunroom with a dining table and lounge seating"
         },
         {
           "n": 47,
           "name": "photo-06",
-          "alt": "4525 Everview Dr, Doylestown — photo 6"
+          "alt": "Bathroom with green walls and a wood vanity"
         },
         {
           "n": 57,
           "name": "photo-07",
-          "alt": "4525 Everview Dr, Doylestown — photo 7"
+          "alt": "Rear of the home with the sunroom"
         },
         {
           "n": 66,
           "name": "photo-08",
-          "alt": "4525 Everview Dr, Doylestown — photo 8"
+          "alt": "Colonial lit up at twilight"
         }
       ]
     }

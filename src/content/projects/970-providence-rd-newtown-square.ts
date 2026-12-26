@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "970-providence-rd-newtown-square",
   title: "970 Providence Rd, Newtown Square",
   description:
-    "970 Providence Rd in Newtown Square — listing photography for Team Whetzel, March 2023.",
+    "Real estate photography of 970 Providence Rd, a home on open grounds with mature trees in Newtown Square, PA, listed by Team Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Team Whetzel's listing in March 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 970 Providence Rd in March 2023.",
+    "The listing shows a home set on a broad lawn with mature trees, a living room with a fireplace, a white kitchen and bright rooms with hardwood floors.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "970 Providence Rd, Newtown Square — photo 1"),
-    image("main", "02-photo-02.jpg", "970 Providence Rd, Newtown Square — photo 2"),
-    image("main", "03-photo-03.jpg", "970 Providence Rd, Newtown Square — photo 3"),
-    image("main", "04-photo-04.jpg", "970 Providence Rd, Newtown Square — photo 4"),
-    image("main", "05-photo-05.jpg", "970 Providence Rd, Newtown Square — photo 5"),
-    image("main", "06-photo-06.jpg", "970 Providence Rd, Newtown Square — photo 6"),
-    image("main", "07-photo-07.jpg", "970 Providence Rd, Newtown Square — photo 7"),
-    image("main", "08-photo-08.jpg", "970 Providence Rd, Newtown Square — photo 8"),
+    image("main", "01-photo-01.jpg", "Home on a broad lawn with mature trees in Newtown Square"),
+    image("main", "02-photo-02.jpg", "Driveway leading to the home and garage"),
+    image("main", "03-photo-03.jpg", "Home seen across the open grounds"),
+    image("main", "04-photo-04.jpg", "Living room with hardwood floors and a fireplace"),
+    image("main", "05-photo-05.jpg", "White kitchen with stainless-steel appliances"),
+    image("main", "06-photo-06.jpg", "Bathroom with a white vanity and window"),
+    image("main", "07-photo-07.jpg", "Room with hardwood floors and a storage closet"),
+    image("main", "08-photo-08.jpg", "Bright empty room with hardwood floors"),
   ],
 };
