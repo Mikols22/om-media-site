@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1830-rittenhouse-square-philadelphia",
   title: "1830 Rittenhouse Square, Philadelphia",
   description:
-    "1830 Rittenhouse Square in Philadelphia — listing photography for Alon Seltzer, November 2022.",
+    "Real estate photography of 1830 Rittenhouse Square, a designer residence with a marble kitchen, fireplace and luxurious baths in Philadelphia, PA, listed by Alon Seltzer and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Alon Seltzer's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1830 Rittenhouse Square in November 2022.",
+    "The photos show a grand living room with a chandelier and medallion ceiling, a marble kitchen with brass fixtures, a fireplace sitting room and a navy bedroom.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1830 Rittenhouse Square, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1830 Rittenhouse Square, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1830 Rittenhouse Square, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1830 Rittenhouse Square, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1830 Rittenhouse Square, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1830 Rittenhouse Square, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1830 Rittenhouse Square, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1830 Rittenhouse Square, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Grand living room with a chandelier and ornate ceiling"),
+    image("main", "02-photo-02.jpg", "Marble kitchen with brass fixtures and colourful canisters on open shelves"),
+    image("main", "03-photo-03.jpg", "Glass-paned doors with light wood frames"),
+    image("main", "04-photo-04.jpg", "Sitting room with a fireplace and geometric rug"),
+    image("main", "05-photo-05.jpg", "Marble shower with glass enclosure"),
+    image("main", "06-photo-06.jpg", "Kitchen with light wood cabinets and a dining table"),
+    image("main", "07-photo-07.jpg", "Marble bathroom with a glass shower and sconces"),
+    image("main", "08-photo-08.jpg", "Bedroom with navy walls and a tufted bed"),
   ],
 };

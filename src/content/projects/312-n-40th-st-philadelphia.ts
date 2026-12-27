@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "312-n-40th-st-philadelphia",
   title: "312 N 40th St, Philadelphia",
   description:
-    "312 N 40th St in Philadelphia — listing photography for Team Whetzel, October 2022.",
+    "Real estate photography of 312 N 40th St, a brick home with hardwood floors and a wooded backyard in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Team Whetzel's listing in October 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 312 N 40th St in October 2022.",
+    "The photos show a red-brick facade, an open living and dining area with hardwood floors, a wood kitchen and a fenced, tree-shaded backyard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "312 N 40th St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "312 N 40th St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "312 N 40th St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "312 N 40th St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "312 N 40th St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "312 N 40th St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "312 N 40th St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "312 N 40th St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Red-brick home on a city street"),
+    image("main", "02-photo-02.jpg", "Open living and dining room with hardwood floors"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets and stainless appliances"),
+    image("main", "04-photo-04.jpg", "Bathroom with a navy patterned shower curtain"),
+    image("main", "05-photo-05.jpg", "Bedroom with a red bed and window"),
+    image("main", "06-photo-06.jpg", "Fenced backyard shaded by trees"),
+    image("main", "07-photo-07.jpg", "Backyard with a wooden fence and tall trees"),
+    image("main", "08-photo-08.jpg", "Side of the building framed by greenery"),
   ],
 };

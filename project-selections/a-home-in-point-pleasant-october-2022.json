@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-point-pleasant-october-2022",
-  "title": "A Home in Point Pleasant — October 2022",
+  "title": "A Bright Lagoon-Front Home — Point Pleasant",
   "type": "Commercial",
   "locality": "Point Pleasant, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Point Pleasant, photographed in October 2022.",
+  "description": "Real estate photography of a modern coastal home on a lagoon with a white kitchen and aerial views of the waterways in Point Pleasant, NJ, photographed by OM Media.",
   "intro": [
-    "Residential photography in Point Pleasant: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Point Pleasant, NJ home in October 2022.",
+    "The photos show a shingled exterior, a white kitchen with wood accents, a bright living room, a spa-like bath and aerial views over the lagoons and bay."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Point Pleasant — photo 1"
+          "alt": "Shingled coastal home with a front porch"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "A home in Point Pleasant — photo 2"
+          "alt": "White kitchen counter with stools"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "A home in Point Pleasant — photo 3"
+          "alt": "White kitchen with wood cabinets and pendant lights"
         },
         {
           "n": 30,
           "name": "photo-04",
-          "alt": "A home in Point Pleasant — photo 4"
+          "alt": "Kitchen with a white refrigerator and deck view"
         },
         {
           "n": 39,
           "name": "photo-05",
-          "alt": "A home in Point Pleasant — photo 5"
+          "alt": "Living room with a sofa, TV and windows"
         },
         {
           "n": 49,
           "name": "photo-06",
-          "alt": "A home in Point Pleasant — photo 6"
+          "alt": "Bathroom with a woven pendant and freestanding tub"
         },
         {
           "n": 58,
           "name": "photo-07",
-          "alt": "A home in Point Pleasant — photo 7"
+          "alt": "Aerial view of the lagoon and docks"
         },
         {
           "n": 68,
           "name": "photo-08",
-          "alt": "A home in Point Pleasant — photo 8"
+          "alt": "Wide aerial view over the waterways and bay"
         }
       ]
     }

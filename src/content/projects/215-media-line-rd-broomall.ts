@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "215-media-line-rd-broomall",
   title: "215 Media Line Rd, Broomall",
   description:
-    "215 Media Line Rd in Broomall — listing photography for Jason Katz, September 2022.",
+    "Real estate photography of 215 Media Line Rd, a white Cape Cod with a wood kitchen and backyard deck in Broomall, PA, listed by Jason Katz and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jason Katz's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 215 Media Line Rd in September 2022.",
+    "The photos show a white Cape Cod with a garden, a wood kitchen with stainless appliances, a living room with a white staircase, a serene bedroom and a deck over the lawn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "215 Media Line Rd, Broomall — photo 1"),
-    image("main", "02-photo-02.jpg", "215 Media Line Rd, Broomall — photo 2"),
-    image("main", "03-photo-03.jpg", "215 Media Line Rd, Broomall — photo 3"),
-    image("main", "04-photo-04.jpg", "215 Media Line Rd, Broomall — photo 4"),
-    image("main", "05-photo-05.jpg", "215 Media Line Rd, Broomall — photo 5"),
-    image("main", "06-photo-06.jpg", "215 Media Line Rd, Broomall — photo 6"),
-    image("main", "07-photo-07.jpg", "215 Media Line Rd, Broomall — photo 7"),
-    image("main", "08-photo-08.jpg", "215 Media Line Rd, Broomall — photo 8"),
+    image("main", "01-photo-01.jpg", "White Cape Cod with a front garden"),
+    image("main", "02-photo-02.jpg", "Kitchen with wood cabinets and a dining table"),
+    image("main", "03-photo-03.jpg", "Living room with a white staircase and grey sofa"),
+    image("main", "04-photo-04.jpg", "Bedroom with white bedding and a window"),
+    image("main", "05-photo-05.jpg", "Bathroom with a marble-look tub surround"),
+    image("main", "06-photo-06.jpg", "Basement with laundry and storage"),
+    image("main", "07-photo-07.jpg", "Bathroom with a window and vanity"),
+    image("main", "08-photo-08.jpg", "Deck overlooking the backyard and garage"),
   ],
 };

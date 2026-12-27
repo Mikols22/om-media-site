@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "69 Avalon Ct in Doylestown — listing photography for Stacy Hilman, November 2022.",
+  "description": "Real estate photography of 69 Avalon Ct, a townhome with a white kitchen and fireplace living room in Doylestown, PA, listed by Stacy Hilman and photographed by OM Media.",
   "intro": [
-    "Photographed for Stacy Hilman's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 69 Avalon Ct in November 2022.",
+    "The photos show a townhome in an autumn community, a breakfast nook with shutters, a dining room, a living room with a fireplace and a white kitchen with marble counters."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "69 Avalon Ct, Doylestown — photo 1"
+          "alt": "Townhome row with garages under blue sky"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "69 Avalon Ct, Doylestown — photo 2"
+          "alt": "Community entrance sign among autumn plantings"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "69 Avalon Ct, Doylestown — photo 3"
+          "alt": "Breakfast nook with a round table and plantation shutters"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "69 Avalon Ct, Doylestown — photo 4"
+          "alt": "Dining room with a chandelier and white walls"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "69 Avalon Ct, Doylestown — photo 5"
+          "alt": "Living room with a fireplace and white sofas"
         },
         {
           "n": 33,
           "name": "photo-06",
-          "alt": "69 Avalon Ct, Doylestown — photo 6"
+          "alt": "Bedroom with a four-poster bed and hardwood floors"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "69 Avalon Ct, Doylestown — photo 7"
+          "alt": "Marble counter with plants and a window"
         },
         {
           "n": 46,
           "name": "photo-08",
-          "alt": "69 Avalon Ct, Doylestown — photo 8"
+          "alt": "White kitchen with stainless range and microwave"
         }
       ]
     }

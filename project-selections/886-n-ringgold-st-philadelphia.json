@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "886 N Ringgold St in Philadelphia — listing photography for Team Whetzel, September 2022.",
+  "description": "Real estate photography of 886 N Ringgold St, a brick rowhome with a maple kitchen and soaking tub in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 886 N Ringgold St in September 2022.",
+    "The photos show a red-brick rowhome on a tree-lined street, a maple kitchen with dark counters, a living room filled with art and a bathroom with a corner soaking tub."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "886 N Ringgold St, Philadelphia — photo 1"
+          "alt": "Brick rowhomes along a tree-lined street"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "886 N Ringgold St, Philadelphia — photo 2"
+          "alt": "Kitchen with maple cabinets and a terracotta tile floor"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "886 N Ringgold St, Philadelphia — photo 3"
+          "alt": "White powder room with a pedestal sink"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "886 N Ringgold St, Philadelphia — photo 4"
+          "alt": "Living room with artwork and a staircase"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "886 N Ringgold St, Philadelphia — photo 5"
+          "alt": "Kitchen with maple cabinets and dark counters"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "886 N Ringgold St, Philadelphia — photo 6"
+          "alt": "Bathroom with a corner soaking tub"
         },
         {
           "n": 42,
           "name": "photo-07",
-          "alt": "886 N Ringgold St, Philadelphia — photo 7"
+          "alt": "Workroom with a counter and framed photos"
         },
         {
           "n": 49,
           "name": "photo-08",
-          "alt": "886 N Ringgold St, Philadelphia — photo 8"
+          "alt": "Front steps and doorway on the brick street"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2729 River Rd in New Hope — listing photography for Beth Danese, November 2022.",
+  "description": "Real estate photography of 2729 River Rd, a stone home with a wood-ceilinged great room near the Delaware River in New Hope, PA, listed by Beth Danese and photographed by OM Media.",
   "intro": [
-    "Photographed for Beth Danese's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2729 River Rd in November 2022.",
+    "The photos show stone walls and a stone carriage house, a great room with a vaulted wood ceiling, bright baths and aerial views toward the river."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2729 River Rd, New Hope — photo 1"
+          "alt": "Great room with a vaulted wood ceiling and kitchen"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "2729 River Rd, New Hope — photo 2"
+          "alt": "White bathroom with a window"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "2729 River Rd, New Hope — photo 3"
+          "alt": "Stone home and stone wall among autumn trees"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "2729 River Rd, New Hope — photo 4"
+          "alt": "Bathroom with a vanity and framed artwork"
         },
         {
           "n": 22,
           "name": "photo-05",
-          "alt": "2729 River Rd, New Hope — photo 5"
+          "alt": "Bathroom with a shower curtain and window"
         },
         {
           "n": 27,
           "name": "photo-06",
-          "alt": "2729 River Rd, New Hope — photo 6"
+          "alt": "Stone carriage house with a gabled roof"
         },
         {
           "n": 32,
           "name": "photo-07",
-          "alt": "2729 River Rd, New Hope — photo 7"
+          "alt": "Aerial view of the stone buildings and lawn"
         },
         {
           "n": 37,
           "name": "photo-08",
-          "alt": "2729 River Rd, New Hope — photo 8"
+          "alt": "Aerial view of the property and the river"
         }
       ]
     }

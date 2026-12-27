@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "4491-jenny-rd-doylestown",
   title: "4491 Jenny Rd, Doylestown",
   description:
-    "4491 Jenny Rd in Doylestown — listing photography for Jeff Lavine, November 2022.",
+    "Real estate photography of 4491 Jenny Rd, a white Cape Cod with a stone fireplace on autumn grounds in Doylestown, PA, listed by Jeff Lavine and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jeff Lavine's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 4491 Jenny Rd in November 2022.",
+    "The photos show a dormered white Cape Cod among autumn trees, bright freshly painted rooms, a living room with a stone fireplace and a detached garage.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "4491 Jenny Rd, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "4491 Jenny Rd, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "4491 Jenny Rd, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "4491 Jenny Rd, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "4491 Jenny Rd, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "4491 Jenny Rd, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "4491 Jenny Rd, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "4491 Jenny Rd, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "White Cape Cod with dormers among autumn trees"),
+    image("main", "02-photo-02.jpg", "Entry with a Dutch door and wood staircase"),
+    image("main", "03-photo-03.jpg", "Bright room with white walls and large windows"),
+    image("main", "04-photo-04.jpg", "Living room with a stone fireplace"),
+    image("main", "05-photo-05.jpg", "White room with doorways to adjoining rooms"),
+    image("main", "06-photo-06.jpg", "Room with a window and wood trim"),
+    image("main", "07-photo-07.jpg", "Open room with white walls and wood door"),
+    image("main", "08-photo-08.jpg", "Side of the home with a detached garage"),
   ],
 };

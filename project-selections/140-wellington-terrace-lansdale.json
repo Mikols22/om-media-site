@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "140 Wellington Terrace in Lansdale — listing photography for Ryan Cortez, November 2022.",
+  "description": "Real estate photography of 140 Wellington Terrace, a brick-and-siding townhome with a covered porch and private patio in Lansdale, PA, listed by Ryan Cortez and photographed by OM Media.",
   "intro": [
-    "Photographed for Ryan Cortez's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 140 Wellington Terrace in November 2022.",
+    "The photos show a townhome with dormers and a covered front porch, bright carpeted rooms, a patterned-tile bath and a fenced rear patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "140 Wellington Terrace, Lansdale — photo 1"
+          "alt": "Townhome row with dormers and a covered front porch"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "140 Wellington Terrace, Lansdale — photo 2"
+          "alt": "Covered porch with a wood railing overlooking the lawn"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "140 Wellington Terrace, Lansdale — photo 3"
+          "alt": "Carpeted living room with sunlight across the floor"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "140 Wellington Terrace, Lansdale — photo 4"
+          "alt": "Room with sliding glass doors and a ceiling fan"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "140 Wellington Terrace, Lansdale — photo 5"
+          "alt": "Rear of the townhome with fenced patio areas"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "140 Wellington Terrace, Lansdale — photo 6"
+          "alt": "Bathroom with a patterned tile accent and tub"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "140 Wellington Terrace, Lansdale — photo 7"
+          "alt": "Bedroom with double closet doors and a ceiling fan"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "140 Wellington Terrace, Lansdale — photo 8"
+          "alt": "Private fenced patio with a concrete floor"
         }
       ]
     }

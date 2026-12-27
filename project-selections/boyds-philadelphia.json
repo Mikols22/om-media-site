@@ -1,6 +1,6 @@
 {
   "slug": "boyds-philadelphia",
-  "title": "Boyd's",
+  "title": "Boyd's Philadelphia — Fashion and Tailoring",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "client": {
@@ -15,9 +15,10 @@
     "Brand photography",
     "Interior photography"
   ],
-  "description": "Brand photography for Boyd's — the flagship on Chestnut Street, the Wayne store, the tailors and the people.",
+  "description": "Brand photography for Boyd's, the clothing store on Chestnut Street in Philadelphia, PA, and its Wayne location, covering the showrooms, tailoring workshop and team, photographed by OM Media.",
   "intro": [
-    "Two days with Philadelphia's landmark clothier: the building and the shop floors, the tailoring rooms at work, staff portraits and the delivery fleet out on the road."
+    "OM Media photographed Boyd's in October 2022.",
+    "The photos show the flagship building and street, racks of tailored suits, the in-house tailoring workshop, bright retail floors, a branded delivery van and behind-the-scenes moments from the shoot."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Boyd's — photo 1"
+          "alt": "Aerial view of the store and surrounding street"
         },
         {
           "n": 39,
           "name": "photo-02",
-          "alt": "Boyd's — photo 2"
+          "alt": "Row of dark tailored suit jackets on a rack"
         },
         {
           "n": 78,
           "name": "photo-03",
-          "alt": "Boyd's — photo 3"
+          "alt": "Three men in suits on a white staircase"
         },
         {
           "n": 116,
           "name": "photo-04",
-          "alt": "Boyd's — photo 4"
+          "alt": "Tailor at work in a bright workroom"
         },
         {
           "n": 154,
           "name": "photo-05",
-          "alt": "Boyd's — photo 5"
+          "alt": "Tailor working at a sewing station"
         },
         {
           "n": 192,
           "name": "photo-06",
-          "alt": "Boyd's — photo 6"
+          "alt": "Display of a white jacket in a glass case"
         },
         {
           "n": 231,
           "name": "photo-07",
-          "alt": "Boyd's — photo 7"
+          "alt": "Retail floor with suit racks beneath a curved ceiling"
         },
         {
           "n": 269,
           "name": "photo-08",
-          "alt": "Boyd's — photo 8"
+          "alt": "Black Boyd's delivery van outside the store"
         }
       ]
     },
@@ -83,42 +84,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Boyd's — photo 1"
+          "alt": "Chestnut Street view toward the Center City skyline"
         },
         {
           "n": 29,
           "name": "photo-02",
-          "alt": "Boyd's — photo 2"
+          "alt": "Three men in suits in a white showroom"
         },
         {
           "n": 57,
           "name": "photo-03",
-          "alt": "Boyd's — photo 3"
+          "alt": "Video shoot with a camera rig in the store"
         },
         {
           "n": 85,
           "name": "photo-04",
-          "alt": "Boyd's — photo 4"
+          "alt": "Tailor working beside racks of thread"
         },
         {
           "n": 112,
           "name": "photo-05",
-          "alt": "Boyd's — photo 5"
+          "alt": "Black handbag on display"
         },
         {
           "n": 140,
           "name": "photo-06",
-          "alt": "Boyd's — photo 6"
+          "alt": "Shopper browsing a display of handbags"
         },
         {
           "n": 168,
           "name": "photo-07",
-          "alt": "Boyd's — photo 7"
+          "alt": "Boutique with gold clothing racks and a central table"
         },
         {
           "n": 196,
           "name": "photo-08",
-          "alt": "Boyd's — photo 8"
+          "alt": "Exterior of the stone-faced store building"
         }
       ]
     }

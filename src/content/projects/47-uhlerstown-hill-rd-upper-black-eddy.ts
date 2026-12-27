@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "47-uhlerstown-hill-rd-upper-black-eddy",
   title: "47 Uhlerstown Hill Rd, Upper Black Eddy",
   description:
-    "47 Uhlerstown Hill Rd in Upper Black Eddy — listing photography for Cary Simons, January 2023.",
+    "Real estate photography of 47 Uhlerstown Hill Rd, a wooded home with a deck near the Delaware Canal in Upper Black Eddy, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in January 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 47 Uhlerstown Hill Rd in January 2023.",
+    "The photos show a home tucked among evergreens, a wood-toned kitchen with a dining table, a tiled walk-in shower and a shiplap bedroom.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "47 Uhlerstown Hill Rd, Upper Black Eddy — photo 1"),
-    image("main", "02-photo-02.jpg", "47 Uhlerstown Hill Rd, Upper Black Eddy — photo 2"),
-    image("main", "03-photo-03.jpg", "47 Uhlerstown Hill Rd, Upper Black Eddy — photo 3"),
-    image("main", "04-photo-04.jpg", "47 Uhlerstown Hill Rd, Upper Black Eddy — photo 4"),
-    image("main", "05-photo-05.jpg", "47 Uhlerstown Hill Rd, Upper Black Eddy — photo 5"),
-    image("main", "06-photo-06.jpg", "47 Uhlerstown Hill Rd, Upper Black Eddy — photo 6"),
-    image("main", "07-photo-07.jpg", "47 Uhlerstown Hill Rd, Upper Black Eddy — photo 7"),
-    image("main", "08-photo-08.jpg", "47 Uhlerstown Hill Rd, Upper Black Eddy — photo 8"),
+    image("main", "01-photo-01.jpg", "Exterior of the home on a wooded hillside"),
+    image("main", "02-photo-02.jpg", "Kitchen with wood cabinets and a dining table with chairs"),
+    image("main", "03-photo-03.jpg", "Bedroom with a framed painting and a lamp"),
+    image("main", "04-photo-04.jpg", "Wooden deck and walkway among tall evergreens"),
+    image("main", "05-photo-05.jpg", "Delaware Canal historical marker beside the road"),
+    image("main", "06-photo-06.jpg", "Gabled white home rising among the trees"),
+    image("main", "07-photo-07.jpg", "Tiled walk-in shower with glass"),
+    image("main", "08-photo-08.jpg", "Bedroom with shiplap walls, a navy-and-white bed and a cello"),
   ],
 };

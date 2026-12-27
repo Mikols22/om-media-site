@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "341-morris-rd-fort-washington",
   title: "341 Morris Rd, Fort Washington",
   description:
-    "341 Morris Rd in Fort Washington — listing photography for Wendie Steffens, September 2022.",
+    "Real estate photography of 341 Morris Rd, a renovated home with a white kitchen and hardwood floors in Fort Washington, PA, listed by Wendie Steffens and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Wendie Steffens's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 341 Morris Rd in September 2022.",
+    "The photos show a red front door and white staircase, freshly painted rooms with hardwood floors, a white kitchen beside exposed brick and a bath with a navy vanity.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "341 Morris Rd, Fort Washington — photo 1"),
-    image("main", "02-photo-02.jpg", "341 Morris Rd, Fort Washington — photo 2"),
-    image("main", "03-photo-03.jpg", "341 Morris Rd, Fort Washington — photo 3"),
-    image("main", "04-photo-04.jpg", "341 Morris Rd, Fort Washington — photo 4"),
-    image("main", "05-photo-05.jpg", "341 Morris Rd, Fort Washington — photo 5"),
-    image("main", "06-photo-06.jpg", "341 Morris Rd, Fort Washington — photo 6"),
-    image("main", "07-photo-07.jpg", "341 Morris Rd, Fort Washington — photo 7"),
-    image("main", "08-photo-08.jpg", "341 Morris Rd, Fort Washington — photo 8"),
+    image("main", "01-photo-01.jpg", "Entry with a red door and white staircase"),
+    image("main", "02-photo-02.jpg", "Staircase and hall with hardwood floors"),
+    image("main", "03-photo-03.jpg", "Open room with a view to the kitchen"),
+    image("main", "04-photo-04.jpg", "White kitchen beside an exposed brick wall"),
+    image("main", "05-photo-05.jpg", "Stacked washer and dryer by a white door"),
+    image("main", "06-photo-06.jpg", "Room with a woven pendant and windows"),
+    image("main", "07-photo-07.jpg", "Bathroom with a navy vanity and marble floor"),
+    image("main", "08-photo-08.jpg", "Bright room with a woven pendant and hardwood floors"),
   ],
 };

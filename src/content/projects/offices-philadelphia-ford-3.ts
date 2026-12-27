@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "offices-philadelphia-ford-3",
-  title: "Offices — Ford 3 Architects",
+  title: "Modern Offices and a Robotics Lab — Ford 3 Architects",
   description:
-    "Office and lab fit-outs in Philadelphia designed by Ford 3 Architects — open workspaces, meeting rooms and a robotics lab.",
+    "Architectural photography of modern office and lab fit-outs in Philadelphia, PA, designed by Ford 3 Architects and photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -48,25 +48,26 @@ export const project: Project = {
   ],
 
   intro: [
-    "Two University City projects: an open-plan office with glass meeting rooms, and a research space fitted for robotics work.",
+    "OM Media photographed these Ford 3 Architects interiors in March and December 2022.",
+    "The photos show open workspaces with colourful accent walls, a robotics lab, a café with patterned seating and conference rooms with city views.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Offices — Ford 3 Architects — photo 1"),
-    image("main", "02-photo-02.jpg", "Offices — Ford 3 Architects — photo 2"),
-    image("main", "03-photo-03.jpg", "Offices — Ford 3 Architects — photo 3"),
-    image("main", "04-photo-04.jpg", "Offices — Ford 3 Architects — photo 4"),
-    image("main", "05-photo-05.jpg", "Offices — Ford 3 Architects — photo 5"),
-    image("main", "06-photo-06.jpg", "Offices — Ford 3 Architects — photo 6"),
-    image("main", "07-photo-07.jpg", "Offices — Ford 3 Architects — photo 7"),
-    image("main", "08-photo-08.jpg", "Offices — Ford 3 Architects — photo 8"),
-    image("s503676", "01-photo-01.jpg", "Offices — Ford 3 Architects — photo 1"),
-    image("s503676", "02-photo-02.jpg", "Offices — Ford 3 Architects — photo 2"),
-    image("s503676", "03-photo-03.jpg", "Offices — Ford 3 Architects — photo 3"),
-    image("s503676", "04-photo-04.jpg", "Offices — Ford 3 Architects — photo 4"),
-    image("s503676", "05-photo-05.jpg", "Offices — Ford 3 Architects — photo 5"),
-    image("s503676", "06-photo-06.jpg", "Offices — Ford 3 Architects — photo 6"),
-    image("s503676", "07-photo-07.jpg", "Offices — Ford 3 Architects — photo 7"),
-    image("s503676", "08-photo-08.jpg", "Offices — Ford 3 Architects — photo 8"),
+    image("main", "01-photo-01.jpg", "Open office with a lime-green accent wall and workstations"),
+    image("main", "02-photo-02.jpg", "Workspace with desks and carpet tiles"),
+    image("main", "03-photo-03.jpg", "Robotics lab with a robotic arm on a workbench"),
+    image("main", "04-photo-04.jpg", "Office with a mint-green accent wall and a desk"),
+    image("main", "05-photo-05.jpg", "Lab with exposed ceilings and blue storage bins"),
+    image("main", "06-photo-06.jpg", "Restroom with tile walls and partitions"),
+    image("main", "07-photo-07.jpg", "Exterior detail of the building's brick and metal facade"),
+    image("main", "08-photo-08.jpg", "Office interior"),
+    image("s503676", "01-photo-01.jpg", "Café with dark cabinetry, a long counter and stools"),
+    image("s503676", "02-photo-02.jpg", "Café seating with a colourful patterned banquette"),
+    image("s503676", "03-photo-03.jpg", "Kitchen counter with a sink and blue backsplash"),
+    image("s503676", "04-photo-04.jpg", "Café tables with blue chairs beneath a patterned ceiling"),
+    image("s503676", "05-photo-05.jpg", "Conference room with a red rug and city view"),
+    image("s503676", "06-photo-06.jpg", "Office with a light-blue wall and a desk by the window"),
+    image("s503676", "07-photo-07.jpg", "Office with a blue accent wall and wood desk"),
+    image("s503676", "08-photo-08.jpg", "Café with dark cabinets and a long table"),
   ],
 };

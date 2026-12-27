@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1263 Bear Tavern Rd in Titusville — listing photography for Stefan Dahlmark, January 2023.",
+  "description": "Real estate photography of 1263 Bear Tavern Rd, a brick colonial with a brick fireplace and a wooded backyard in Titusville, NJ, listed by Stefan Dahlmark and photographed by OM Media.",
   "intro": [
-    "Photographed for Stefan Dahlmark's listing in January 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1263 Bear Tavern Rd in January 2023.",
+    "The photos show a brick colonial on a corner lawn, a family room with a brick fireplace, a white kitchen with a mosaic backsplash and windows looking onto the trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1263 Bear Tavern Rd, Titusville — photo 1"
+          "alt": "Brick colonial home on a broad lawn"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "1263 Bear Tavern Rd, Titusville — photo 2"
+          "alt": "Family room with a brick fireplace and a grey sofa"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "1263 Bear Tavern Rd, Titusville — photo 3"
+          "alt": "Dining room with a white table and chandelier"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "1263 Bear Tavern Rd, Titusville — photo 4"
+          "alt": "Kitchen with a mosaic tile backsplash, cooktop and stainless hood"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "1263 Bear Tavern Rd, Titusville — photo 5"
+          "alt": "Bathroom with a dark vanity and framed mirror"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "1263 Bear Tavern Rd, Titusville — photo 6"
+          "alt": "Windows looking out to the backyard lawn and trees"
         },
         {
           "n": 35,
           "name": "photo-07",
-          "alt": "1263 Bear Tavern Rd, Titusville — photo 7"
+          "alt": "Bedroom with wood built-ins and grey carpet"
         },
         {
           "n": 41,
           "name": "photo-08",
-          "alt": "1263 Bear Tavern Rd, Titusville — photo 8"
+          "alt": "Backyard patio beneath tall trees"
         }
       ]
     }

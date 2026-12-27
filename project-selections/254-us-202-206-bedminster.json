@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "254 US-202 #206 in Bedminster — listing photography for Devon LeCompte, January 2023.",
+  "description": "Real estate photography of 254 US-202 #206, a red-brick professional building with office suites in Bedminster, NJ, listed by Devon LeCompte and photographed by OM Media.",
   "intro": [
-    "Photographed for Devon LeCompte's listing in January 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 254 US-202 #206 in January 2023.",
+    "The photos show the brick building and its streetscape, a blue-doored entry with exposed beams and bright white office rooms."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "254 US-202 #206, Bedminster — photo 1"
+          "alt": "Street view of the red-brick building and neighboring offices"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "254 US-202 #206, Bedminster — photo 2"
+          "alt": "Parking area in front of the brick building"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "254 US-202 #206, Bedminster — photo 3"
+          "alt": "Entry with a blue door and exposed wooden beams"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "254 US-202 #206, Bedminster — photo 4"
+          "alt": "Small room with a wood vanity and white walls"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "254 US-202 #206, Bedminster — photo 5"
+          "alt": "Bright office with a window and coffered ceiling"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "254 US-202 #206, Bedminster — photo 6"
+          "alt": "Roadside directory sign in front of the building"
         },
         {
           "n": 20,
           "name": "photo-07",
-          "alt": "254 US-202 #206, Bedminster — photo 7"
+          "alt": "Street view along the road past the building"
         },
         {
           "n": 23,
           "name": "photo-08",
-          "alt": "254 US-202 #206, Bedminster — photo 8"
+          "alt": "Tenant directory sign beside the brick building"
         }
       ]
     }

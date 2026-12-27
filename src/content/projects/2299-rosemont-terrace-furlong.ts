@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2299-rosemont-terrace-furlong",
   title: "2299 Rosemont Terrace, Furlong",
   description:
-    "2299 Rosemont Terrace in Furlong — listing photography for Cary Simons, January 2023.",
+    "Real estate photography of 2299 Rosemont Terrace, a brick townhome with a deck, stone fireplace and community pool in Furlong, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in January 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2299 Rosemont Terrace in January 2023.",
+    "The photos show a red-brick townhome, a living room with a stone fireplace and vaulted ceiling, a sunny deck and a community pool.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2299 Rosemont Terrace, Furlong — photo 1"),
-    image("main", "02-photo-02.jpg", "2299 Rosemont Terrace, Furlong — photo 2"),
-    image("main", "03-photo-03.jpg", "2299 Rosemont Terrace, Furlong — photo 3"),
-    image("main", "04-photo-04.jpg", "2299 Rosemont Terrace, Furlong — photo 4"),
-    image("main", "05-photo-05.jpg", "2299 Rosemont Terrace, Furlong — photo 5"),
-    image("main", "06-photo-06.jpg", "2299 Rosemont Terrace, Furlong — photo 6"),
-    image("main", "07-photo-07.jpg", "2299 Rosemont Terrace, Furlong — photo 7"),
-    image("main", "08-photo-08.jpg", "2299 Rosemont Terrace, Furlong — photo 8"),
+    image("main", "01-photo-01.jpg", "Red-brick townhome with a white front door and garage"),
+    image("main", "02-photo-02.jpg", "Living and dining area with dark furniture"),
+    image("main", "03-photo-03.jpg", "Rear deck with railing overlooking trees"),
+    image("main", "04-photo-04.jpg", "Bedroom with a ceiling fan and closet"),
+    image("main", "05-photo-05.jpg", "Bedroom with a bed beneath a window"),
+    image("main", "06-photo-06.jpg", "Glass door opening to a garden and lawn"),
+    image("main", "07-photo-07.jpg", "Living room with a stone fireplace and vaulted ceiling"),
+    image("main", "08-photo-08.jpg", "Community pool under blue sky"),
   ],
 };

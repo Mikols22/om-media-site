@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "137 Lafayette St in Doylestown — listing photography for Amy Emery, August 2022.",
+  "description": "Real estate photography of 137 Lafayette St, a home on a shaded lot near the heart of Doylestown, PA, listed by Amy Emery and photographed by OM Media.",
   "intro": [
-    "Photographed for Amy Emery's listing in August 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 137 Lafayette St in August 2022.",
+    "The photos show a home set among mature trees with a split-rail fence, a wood kitchen, a vaulted room with a wood stove and an aerial view over the town."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "137 Lafayette St, Doylestown — photo 1"
+          "alt": "Split-rail fence along a tree-shaded lot"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "137 Lafayette St, Doylestown — photo 2"
+          "alt": "Home and driveway among mature trees"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "137 Lafayette St, Doylestown — photo 3"
+          "alt": "Kitchen with wood cabinets and track lighting"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "137 Lafayette St, Doylestown — photo 4"
+          "alt": "Vaulted room with a wood stove"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "137 Lafayette St, Doylestown — photo 5"
+          "alt": "Bright room with windows and carpet"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "137 Lafayette St, Doylestown — photo 6"
+          "alt": "Rear of the home and shaded yard"
         },
         {
           "n": 42,
           "name": "photo-07",
-          "alt": "137 Lafayette St, Doylestown — photo 7"
+          "alt": "Aerial view over the town of Doylestown"
         },
         {
           "n": 49,
           "name": "photo-08",
-          "alt": "137 Lafayette St, Doylestown — photo 8"
+          "alt": "Path leading to the home beneath trees"
         }
       ]
     }

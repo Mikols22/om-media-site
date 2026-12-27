@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1263-bear-tavern-rd-titusville",
   title: "1263 Bear Tavern Rd, Titusville",
   description:
-    "1263 Bear Tavern Rd in Titusville — listing photography for Stefan Dahlmark, January 2023.",
+    "Real estate photography of 1263 Bear Tavern Rd, a brick colonial with a brick fireplace and a wooded backyard in Titusville, NJ, listed by Stefan Dahlmark and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stefan Dahlmark's listing in January 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1263 Bear Tavern Rd in January 2023.",
+    "The photos show a brick colonial on a corner lawn, a family room with a brick fireplace, a white kitchen with a mosaic backsplash and windows looking onto the trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1263 Bear Tavern Rd, Titusville — photo 1"),
-    image("main", "02-photo-02.jpg", "1263 Bear Tavern Rd, Titusville — photo 2"),
-    image("main", "03-photo-03.jpg", "1263 Bear Tavern Rd, Titusville — photo 3"),
-    image("main", "04-photo-04.jpg", "1263 Bear Tavern Rd, Titusville — photo 4"),
-    image("main", "05-photo-05.jpg", "1263 Bear Tavern Rd, Titusville — photo 5"),
-    image("main", "06-photo-06.jpg", "1263 Bear Tavern Rd, Titusville — photo 6"),
-    image("main", "07-photo-07.jpg", "1263 Bear Tavern Rd, Titusville — photo 7"),
-    image("main", "08-photo-08.jpg", "1263 Bear Tavern Rd, Titusville — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick colonial home on a broad lawn"),
+    image("main", "02-photo-02.jpg", "Family room with a brick fireplace and a grey sofa"),
+    image("main", "03-photo-03.jpg", "Dining room with a white table and chandelier"),
+    image("main", "04-photo-04.jpg", "Kitchen with a mosaic tile backsplash, cooktop and stainless hood"),
+    image("main", "05-photo-05.jpg", "Bathroom with a dark vanity and framed mirror"),
+    image("main", "06-photo-06.jpg", "Windows looking out to the backyard lawn and trees"),
+    image("main", "07-photo-07.jpg", "Bedroom with wood built-ins and grey carpet"),
+    image("main", "08-photo-08.jpg", "Backyard patio beneath tall trees"),
   ],
 };

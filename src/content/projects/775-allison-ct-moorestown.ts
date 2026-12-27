@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "775-allison-ct-moorestown",
   title: "775 Allison Ct, Moorestown",
   description:
-    "775 Allison Ct in Moorestown — listing photography for JoEllen Musselman, September 2022.",
+    "Real estate photography of 775 Allison Ct, a stone-and-stucco home with a pool, spa and beamed family room in Moorestown, NJ, listed by JoEllen Musselman and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for JoEllen Musselman's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 775 Allison Ct in September 2022.",
+    "The photos show a family room with a wood-beamed ceiling and stone fireplace, a sunlit dining room with a chandelier, marble finishes and a backyard pool with a spa.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "775 Allison Ct, Moorestown — photo 1"),
-    image("main", "02-photo-02.jpg", "775 Allison Ct, Moorestown — photo 2"),
-    image("main", "03-photo-03.jpg", "775 Allison Ct, Moorestown — photo 3"),
-    image("main", "04-photo-04.jpg", "775 Allison Ct, Moorestown — photo 4"),
-    image("main", "05-photo-05.jpg", "775 Allison Ct, Moorestown — photo 5"),
-    image("main", "06-photo-06.jpg", "775 Allison Ct, Moorestown — photo 6"),
-    image("main", "07-photo-07.jpg", "775 Allison Ct, Moorestown — photo 7"),
-    image("main", "08-photo-08.jpg", "775 Allison Ct, Moorestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Bedroom with built-in shelves and a ceiling fan"),
+    image("main", "02-photo-02.jpg", "Hallway with French doors and closets"),
+    image("main", "03-photo-03.jpg", "Marble-tiled shower wall"),
+    image("main", "04-photo-04.jpg", "Kitchen with white cabinets opening to a hallway"),
+    image("main", "05-photo-05.jpg", "Family room with a beamed wood ceiling and stone fireplace"),
+    image("main", "06-photo-06.jpg", "Dining room with a chandelier and tall windows"),
+    image("main", "07-photo-07.jpg", "Backyard pool and spa with a brick patio"),
+    image("main", "08-photo-08.jpg", "Stone chimney and cedar roof against blue sky"),
   ],
 };

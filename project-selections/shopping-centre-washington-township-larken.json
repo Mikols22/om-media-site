@@ -1,6 +1,6 @@
 {
   "slug": "shopping-centre-washington-township-larken",
-  "title": "A Shopping Centre — Washington Township",
+  "title": "A Thriving Shopping Centre — Washington Township",
   "type": "Commercial",
   "locality": "Washington Township, NJ",
   "client": {
@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A shopping centre in Washington Township by Larken Associates — the storefronts, parking and the wider corridor from the air.",
+  "description": "Commercial and aerial photography of a ShopRite-anchored shopping centre in Washington Township, NJ, owned by Larken Associates and photographed by OM Media.",
   "intro": [
-    "Retail leasing photography: the tenants, the lot and how the centre sits on the main road."
+    "OM Media photographed this Larken Associates shopping centre in November 2022.",
+    "The photos show the storefronts and parking from the ground and the air, with the surrounding autumn countryside."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Shopping Centre — Washington Township — photo 1"
+          "alt": "Row of storefronts with a full parking lot"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A Shopping Centre — Washington Township — photo 2"
+          "alt": "Aerial view of the shopping centre and parking"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "A Shopping Centre — Washington Township — photo 3"
+          "alt": "Aerial view of the centre set in rolling countryside"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "A Shopping Centre — Washington Township — photo 4"
+          "alt": "Aerial view of a building surrounded by evergreens and parking"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "A Shopping Centre — Washington Township — photo 5"
+          "alt": "Wide aerial view over the shopping corridor"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "A Shopping Centre — Washington Township — photo 6"
+          "alt": "ShopRite storefront with its signage"
         },
         {
           "n": 36,
           "name": "photo-07",
-          "alt": "A Shopping Centre — Washington Township — photo 7"
+          "alt": "Two-story office building beside the parking lot"
         },
         {
           "n": 42,
           "name": "photo-08",
-          "alt": "A Shopping Centre — Washington Township — photo 8"
+          "alt": "Building walkway and storefront glass"
         }
       ]
     }

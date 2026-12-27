@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "556-monastery-ave-philadelphia",
   title: "556 Monastery Ave, Philadelphia",
   description:
-    "556 Monastery Ave in Philadelphia — listing photography for Franz Rabauer, November 2022.",
+    "Real estate photography of 556 Monastery Ave, a stone twin home with an arched porch and brick fireplace in Philadelphia, PA, listed by Franz Rabauer and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Franz Rabauer's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 556 Monastery Ave in November 2022.",
+    "The photos show a stone facade with an arched entry, a living room with a brick fireplace, a white kitchen with a breakfast bar and a classic blue-tiled bath.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "556 Monastery Ave, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "556 Monastery Ave, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "556 Monastery Ave, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "556 Monastery Ave, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "556 Monastery Ave, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "556 Monastery Ave, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "556 Monastery Ave, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "556 Monastery Ave, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone twin home with a dormer and front garden"),
+    image("main", "02-photo-02.jpg", "Stone porch with arched openings and a leaded-glass door"),
+    image("main", "03-photo-03.jpg", "Living room with a brick fireplace and arched doorway"),
+    image("main", "04-photo-04.jpg", "Staircase and dining area with a pendant light and rug"),
+    image("main", "05-photo-05.jpg", "White kitchen with stainless appliances and a breakfast bar"),
+    image("main", "06-photo-06.jpg", "Bedroom with hardwood floors and a window"),
+    image("main", "07-photo-07.jpg", "Bathroom with blue tile and a white vanity"),
+    image("main", "08-photo-08.jpg", "Rear of the home with a yard and stone wall"),
   ],
 };

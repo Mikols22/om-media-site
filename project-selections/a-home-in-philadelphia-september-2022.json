@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-september-2022",
-  "title": "A Home in Philadelphia — September 2022",
+  "title": "A Classic Brick Rowhome — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in September 2022.",
+  "description": "Real estate photography of a brick rowhome with hardwood floors and skyline views in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia, PA home in September 2022.",
+    "The photos show a red-brick rowhome with a teal door, aerial views toward the Center City skyline and bright rooms with hardwood floors."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Brick rowhome with a teal door on a city street"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Aerial view of the neighborhood and skyline"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "White bathroom with a toilet and sink"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Room with hardwood floors and a staircase"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Unfinished basement with exposed joists"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Bright room with hardwood floors and a window"
         },
         {
           "n": 24,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Bedroom with hardwood floors and a ceiling fan"
         },
         {
           "n": 28,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Street view of the brick rowhome"
         }
       ]
     }

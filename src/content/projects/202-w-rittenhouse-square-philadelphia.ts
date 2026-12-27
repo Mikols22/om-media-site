@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "202-w-rittenhouse-square-philadelphia",
   title: "202 W Rittenhouse Square, Philadelphia",
   description:
-    "202 W Rittenhouse Square in Philadelphia — listing photography for Kristen Foote, September 2022.",
+    "Real estate photography of 202 W Rittenhouse Square, a high-rise condominium with corner windows and skyline views in Philadelphia, PA, listed by Kristen Foote and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Kristen Foote's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 202 W Rittenhouse Square in September 2022.",
+    "The photos show corner windows framing Center City views, an open living area, a bedroom with a pink throw and a modern kitchen with a wood island.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "202 W Rittenhouse Square, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "202 W Rittenhouse Square, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "202 W Rittenhouse Square, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "202 W Rittenhouse Square, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "202 W Rittenhouse Square, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "202 W Rittenhouse Square, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "202 W Rittenhouse Square, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "202 W Rittenhouse Square, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Entry with wood-panelled doors"),
+    image("main", "02-photo-02.jpg", "Open living area with orange chairs and city views"),
+    image("main", "03-photo-03.jpg", "Bedroom with a pink throw and corner windows"),
+    image("main", "04-photo-04.jpg", "Home office with corner windows over the skyline"),
+    image("main", "05-photo-05.jpg", "Dining area with stools and city view"),
+    image("main", "06-photo-06.jpg", "Bedroom corner with wood trim"),
+    image("main", "07-photo-07.jpg", "Kitchen with a wood island and white counters"),
+    image("main", "08-photo-08.jpg", "Hallway with wood doors"),
   ],
 };

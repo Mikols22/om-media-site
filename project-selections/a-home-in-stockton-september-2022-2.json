@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-stockton-september-2022-2",
-  "title": "A Home in Stockton — September 2022 (2)",
+  "title": "A Stone Farmhouse by the Bluffs — Stockton",
   "type": "Commercial",
   "locality": "Stockton, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Stockton, photographed in September 2022.",
+  "description": "Real estate photography of a stone farmhouse with a fireplace and wooded grounds beneath a rocky bluff in Stockton, NJ, photographed by OM Media.",
   "intro": [
-    "Residential photography in Stockton: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Stockton, NJ home in September 2022.",
+    "The photos show a stone farmhouse set against a wooded bluff, a home office, a kitchen opening to the dining room and a stone fireplace."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Stockton — photo 1"
+          "alt": "Upstairs hallway with sage-green walls and wood trim"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A home in Stockton — photo 2"
+          "alt": "Home office with a desk and guitar"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "A home in Stockton — photo 3"
+          "alt": "Side path between the house and wooded hillside"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "A home in Stockton — photo 4"
+          "alt": "Kitchen with stainless appliances and a dining room beyond"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "A home in Stockton — photo 5"
+          "alt": "Stone fireplace with a yellow chair"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "A home in Stockton — photo 6"
+          "alt": "Stone farmhouse beneath a wooded bluff"
         },
         {
           "n": 39,
           "name": "photo-07",
-          "alt": "A home in Stockton — photo 7"
+          "alt": "Garden path and lawn beside the house"
         },
         {
           "n": 45,
           "name": "photo-08",
-          "alt": "A home in Stockton — photo 8"
+          "alt": "Farmhouse and fence at the edge of the woods"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-new-hope-august-2022",
-  "title": "A Home in New Hope — August 2022",
+  "title": "A Red-Roofed Horse Farm — New Hope",
   "type": "Commercial",
   "locality": "New Hope, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in New Hope, photographed in August 2022.",
+  "description": "Real estate and aerial photography of a horse farm with a red-roofed barn, silo, stables and pond in New Hope, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in New Hope: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this New Hope, PA farm in August 2022.",
+    "The photos show a white barn with a bright red roof and silo, a timber-framed hayloft, a long stable aisle and aerial views of the pond and grounds."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in New Hope — photo 1"
+          "alt": "White barn with a red roof and fenced paddock"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in New Hope — photo 2"
+          "alt": "Timber-framed hayloft"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "A home in New Hope — photo 3"
+          "alt": "Barns and outbuildings along a gravel drive"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "A home in New Hope — photo 4"
+          "alt": "Long stable aisle with wooden stalls"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "A home in New Hope — photo 5"
+          "alt": "Aerial view of the farm and pond"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "A home in New Hope — photo 6"
+          "alt": "Barn and silo with the red roof"
         },
         {
           "n": 23,
           "name": "photo-07",
-          "alt": "A home in New Hope — photo 7"
+          "alt": "Barn gable with the farm's painted name and silo"
         },
         {
           "n": 27,
           "name": "photo-08",
-          "alt": "A home in New Hope — photo 8"
+          "alt": "Aerial view of the farm buildings and pond"
         }
       ]
     }

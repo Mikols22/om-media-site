@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "886-n-ringgold-st-philadelphia",
   title: "886 N Ringgold St, Philadelphia",
   description:
-    "886 N Ringgold St in Philadelphia — listing photography for Team Whetzel, September 2022.",
+    "Real estate photography of 886 N Ringgold St, a brick rowhome with a maple kitchen and soaking tub in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Team Whetzel's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 886 N Ringgold St in September 2022.",
+    "The photos show a red-brick rowhome on a tree-lined street, a maple kitchen with dark counters, a living room filled with art and a bathroom with a corner soaking tub.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "886 N Ringgold St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "886 N Ringgold St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "886 N Ringgold St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "886 N Ringgold St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "886 N Ringgold St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "886 N Ringgold St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "886 N Ringgold St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "886 N Ringgold St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick rowhomes along a tree-lined street"),
+    image("main", "02-photo-02.jpg", "Kitchen with maple cabinets and a terracotta tile floor"),
+    image("main", "03-photo-03.jpg", "White powder room with a pedestal sink"),
+    image("main", "04-photo-04.jpg", "Living room with artwork and a staircase"),
+    image("main", "05-photo-05.jpg", "Kitchen with maple cabinets and dark counters"),
+    image("main", "06-photo-06.jpg", "Bathroom with a corner soaking tub"),
+    image("main", "07-photo-07.jpg", "Workroom with a counter and framed photos"),
+    image("main", "08-photo-08.jpg", "Front steps and doorway on the brick street"),
   ],
 };

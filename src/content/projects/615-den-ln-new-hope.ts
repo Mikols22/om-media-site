@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "615-den-ln-new-hope",
   title: "615 Den Ln, New Hope",
   description:
-    "615 Den Ln in New Hope — listing photography for Sarah Peters, October 2022.",
+    "Real estate photography of 615 Den Ln, a colonial with a white kitchen, finished lower level and backyard patio in New Hope, PA, listed by Sarah Peters and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Sarah Peters's listing in October 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 615 Den Ln in October 2022.",
+    "The photos show a stone-accented colonial, a living room with blue sofas, a white kitchen, a primary suite with a soaking tub and a spacious finished lower level.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "615 Den Ln, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "615 Den Ln, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "615 Den Ln, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "615 Den Ln, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "615 Den Ln, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "615 Den Ln, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "615 Den Ln, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "615 Den Ln, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial with stone accents and a two-car garage"),
+    image("main", "02-photo-02.jpg", "Living room with blue sofas and a glass coffee table"),
+    image("main", "03-photo-03.jpg", "White kitchen with stainless appliances and a ceiling fan"),
+    image("main", "04-photo-04.jpg", "Primary bath with a soaking tub and glass shower"),
+    image("main", "05-photo-05.jpg", "Bedroom with blue bedding and a ceiling fan"),
+    image("main", "06-photo-06.jpg", "Finished lower level with sofas and a games area"),
+    image("main", "07-photo-07.jpg", "Bedroom with a white bed and sunlit windows"),
+    image("main", "08-photo-08.jpg", "Rear deck and patio with an umbrella"),
   ],
 };

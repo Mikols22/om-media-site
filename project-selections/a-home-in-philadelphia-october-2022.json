@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-october-2022",
-  "title": "A Home in Philadelphia — October 2022",
+  "title": "A Sleek Modern Renovation — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in October 2022.",
+  "description": "Real estate photography of a modern renovated home with a walnut kitchen and finished lower level in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia, PA home in October 2022.",
+    "The photos show a walnut kitchen with a marble island, crisp white rooms, a modern brass chandelier and a finished lower level with lounge and dining space."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Walnut kitchen with a marble island and stools"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "White hallway with a door"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Staircase with a wood railing"
         },
         {
           "n": 24,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Built-in white shelving with decor"
         },
         {
           "n": 31,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Modern brass chandelier with glass globes"
         },
         {
           "n": 39,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "White bathroom with a vanity"
         },
         {
           "n": 46,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "White cabinetry with folded towels"
         },
         {
           "n": 54,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Finished lower level with a sofa and dining table"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-doylestown-september-2022",
-  "title": "A Home in Doylestown — September 2022",
+  "title": "A Colonial on Open Acreage — Doylestown",
   "type": "Commercial",
   "locality": "Doylestown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Doylestown, photographed in September 2022.",
+  "description": "Real estate photography of a colonial with a covered porch on open acreage in Doylestown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Doylestown, PA home in September 2022.",
+    "The photos show aerial views of the home on open green land, a covered porch, a family room, a kitchen with a red dining set and bedrooms with four-poster beds."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Doylestown — photo 1"
+          "alt": "Aerial view of the property's open fields"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A home in Doylestown — photo 2"
+          "alt": "Aerial view of the home and surrounding acreage"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "A home in Doylestown — photo 3"
+          "alt": "Wide aerial view over the green countryside"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "A home in Doylestown — photo 4"
+          "alt": "Colonial home with a covered porch on a lawn"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "A home in Doylestown — photo 5"
+          "alt": "Family room with a grey sofa and carpet"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "A home in Doylestown — photo 6"
+          "alt": "Kitchen with wood cabinets and a red dining table"
         },
         {
           "n": 30,
           "name": "photo-07",
-          "alt": "A home in Doylestown — photo 7"
+          "alt": "Bedroom with a quilted four-poster bed"
         },
         {
           "n": 35,
           "name": "photo-08",
-          "alt": "A home in Doylestown — photo 8"
+          "alt": "Bedroom with a four-poster bed and dresser"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-doylestown-august-2022",
-  "title": "A Home in Doylestown — August 2022",
+  "title": "A Bright Family Townhome — Doylestown",
   "type": "Commercial",
   "locality": "Doylestown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Doylestown, photographed in August 2022.",
+  "description": "Real estate photography of a family townhome with an open kitchen and brick patio in Doylestown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Doylestown, PA home in August 2022.",
+    "The photos show bright bedrooms with ceiling fans, a family room with a sectional, a kitchen with pendant lights and a fenced brick patio."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Doylestown — photo 1"
+          "alt": "Bedroom with a ceiling fan and dresser"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A home in Doylestown — photo 2"
+          "alt": "Bedroom with a dark wood bed and window"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "A home in Doylestown — photo 3"
+          "alt": "Family room with a sectional and staircase"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "A home in Doylestown — photo 4"
+          "alt": "Bedroom with plaid bedding and a large window"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "A home in Doylestown — photo 5"
+          "alt": "Kitchen with wood cabinets and pendant lights"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "A home in Doylestown — photo 6"
+          "alt": "Powder room with mint-green walls and pedestal sink"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "A home in Doylestown — photo 7"
+          "alt": "Fenced brick patio with an umbrella"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "A home in Doylestown — photo 8"
+          "alt": "Front of the townhome with landscaping"
         }
       ]
     }

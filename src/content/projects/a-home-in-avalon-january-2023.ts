@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-avalon-january-2023",
-  title: "A Home in Avalon — January 2023",
+  title: "A Crisp Navy-and-White Kitchen — Avalon",
   description:
-    "A home in Avalon, photographed in January 2023.",
+    "Real estate photography of a bright navy-and-white kitchen in a shore home in Avalon, NJ, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,14 +36,15 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Avalon: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Avalon, NJ home in January 2023.",
+    "The photos focus on a white kitchen with a large island, navy bar stools and cabinetry, and blue glass pendant lights.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Avalon — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Avalon — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Avalon — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Avalon — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Avalon — photo 5"),
+    image("main", "01-photo-01.jpg", "Kitchen view toward a glass door, with navy cabinets, white counters and a large framed coastal print"),
+    image("main", "02-photo-02.jpg", "White kitchen island with four navy bar stools beneath blue glass pendant lights"),
+    image("main", "03-photo-03.jpg", "White range wall with a stainless steel oven and a wood-trimmed hood"),
+    image("main", "04-photo-04.jpg", "Long white island with seating under pendant lights, windows along the back wall"),
+    image("main", "05-photo-05.jpg", "Navy glass-front cabinets beside a white counter and a striped runner"),
   ],
 };

@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "shopping-centre-washington-township-larken",
-  title: "A Shopping Centre — Washington Township",
+  title: "A Thriving Shopping Centre — Washington Township",
   description:
-    "A shopping centre in Washington Township by Larken Associates — the storefronts, parking and the wider corridor from the air.",
+    "Commercial and aerial photography of a ShopRite-anchored shopping centre in Washington Township, NJ, owned by Larken Associates and photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Retail leasing photography: the tenants, the lot and how the centre sits on the main road.",
+    "OM Media photographed this Larken Associates shopping centre in November 2022.",
+    "The photos show the storefronts and parking from the ground and the air, with the surrounding autumn countryside.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Shopping Centre — Washington Township — photo 1"),
-    image("main", "02-photo-02.jpg", "A Shopping Centre — Washington Township — photo 2"),
-    image("main", "03-photo-03.jpg", "A Shopping Centre — Washington Township — photo 3"),
-    image("main", "04-photo-04.jpg", "A Shopping Centre — Washington Township — photo 4"),
-    image("main", "05-photo-05.jpg", "A Shopping Centre — Washington Township — photo 5"),
-    image("main", "06-photo-06.jpg", "A Shopping Centre — Washington Township — photo 6"),
-    image("main", "07-photo-07.jpg", "A Shopping Centre — Washington Township — photo 7"),
-    image("main", "08-photo-08.jpg", "A Shopping Centre — Washington Township — photo 8"),
+    image("main", "01-photo-01.jpg", "Row of storefronts with a full parking lot"),
+    image("main", "02-photo-02.jpg", "Aerial view of the shopping centre and parking"),
+    image("main", "03-photo-03.jpg", "Aerial view of the centre set in rolling countryside"),
+    image("main", "04-photo-04.jpg", "Aerial view of a building surrounded by evergreens and parking"),
+    image("main", "05-photo-05.jpg", "Wide aerial view over the shopping corridor"),
+    image("main", "06-photo-06.jpg", "ShopRite storefront with its signage"),
+    image("main", "07-photo-07.jpg", "Two-story office building beside the parking lot"),
+    image("main", "08-photo-08.jpg", "Building walkway and storefront glass"),
   ],
 };

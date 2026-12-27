@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "338 N Ithan Ave in Bryn Mawr — listing photography for Ali Ogelsby, October 2022.",
+  "description": "Real estate photography of 338 N Ithan Ave, a stone home with a white kitchen and patio in Bryn Mawr, PA, listed by Ali Ogelsby and photographed by OM Media.",
   "intro": [
-    "Photographed for Ali Ogelsby's listing in October 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 338 N Ithan Ave in October 2022.",
+    "The photos show a stone home with a driveway, a brick patio, a white kitchen with an island, a walk-in closet and a dining room with a red rug."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "338 N Ithan Ave, Bryn Mawr — photo 1"
+          "alt": "Stone home with a driveway and landscaping"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "338 N Ithan Ave, Bryn Mawr — photo 2"
+          "alt": "Brick patio with seating beneath trees"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "338 N Ithan Ave, Bryn Mawr — photo 3"
+          "alt": "Entry with a black front door and console"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "338 N Ithan Ave, Bryn Mawr — photo 4"
+          "alt": "White kitchen with a center island and stools"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "338 N Ithan Ave, Bryn Mawr — photo 5"
+          "alt": "Room with a black ceiling and modern decor"
         },
         {
           "n": 29,
           "name": "photo-06",
-          "alt": "338 N Ithan Ave, Bryn Mawr — photo 6"
+          "alt": "Walk-in closet filled with clothing"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "338 N Ithan Ave, Bryn Mawr — photo 7"
+          "alt": "White bathroom with a tub"
         },
         {
           "n": 40,
           "name": "photo-08",
-          "alt": "338 N Ithan Ave, Bryn Mawr — photo 8"
+          "alt": "Dining room with a red rug seen through a doorway"
         }
       ]
     }

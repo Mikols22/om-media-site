@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "312 N 40th St in Philadelphia — listing photography for Team Whetzel, October 2022.",
+  "description": "Real estate photography of 312 N 40th St, a brick home with hardwood floors and a wooded backyard in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in October 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 312 N 40th St in October 2022.",
+    "The photos show a red-brick facade, an open living and dining area with hardwood floors, a wood kitchen and a fenced, tree-shaded backyard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "312 N 40th St, Philadelphia — photo 1"
+          "alt": "Red-brick home on a city street"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "312 N 40th St, Philadelphia — photo 2"
+          "alt": "Open living and dining room with hardwood floors"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "312 N 40th St, Philadelphia — photo 3"
+          "alt": "Kitchen with wood cabinets and stainless appliances"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "312 N 40th St, Philadelphia — photo 4"
+          "alt": "Bathroom with a navy patterned shower curtain"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "312 N 40th St, Philadelphia — photo 5"
+          "alt": "Bedroom with a red bed and window"
         },
         {
           "n": 14,
           "name": "photo-06",
-          "alt": "312 N 40th St, Philadelphia — photo 6"
+          "alt": "Fenced backyard shaded by trees"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "312 N 40th St, Philadelphia — photo 7"
+          "alt": "Backyard with a wooden fence and tall trees"
         },
         {
           "n": 19,
           "name": "photo-08",
-          "alt": "312 N 40th St, Philadelphia — photo 8"
+          "alt": "Side of the building framed by greenery"
         }
       ]
     }

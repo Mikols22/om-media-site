@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2401 Emerald St in Philadelphia — listing photography for Team Whetzel, January 2023.",
+  "description": "Real estate photography of 2401 Emerald St, a modern building with a weathered-steel facade and a fitness center in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in January 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2401 Emerald St in January 2023.",
+    "The photos show the building's rust-toned steel facade with round windows, its brick-and-glass neighbor and an equipped fitness room with an open staircase."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2401 Emerald St, Philadelphia — photo 1"
+          "alt": "Street view of the building's rust-toned steel facade"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "2401 Emerald St, Philadelphia — photo 2"
+          "alt": "Facade with round porthole windows and modern balconies"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "2401 Emerald St, Philadelphia — photo 3"
+          "alt": "Building corner with weathered steel and brick sections"
         },
         {
           "n": 5,
           "name": "photo-04",
-          "alt": "2401 Emerald St, Philadelphia — photo 4"
+          "alt": "Angled view of the facade along the street"
         },
         {
           "n": 7,
           "name": "photo-05",
-          "alt": "2401 Emerald St, Philadelphia — photo 5"
+          "alt": "Fitness room with weight machines beside an open staircase"
         },
         {
           "n": 8,
           "name": "photo-06",
-          "alt": "2401 Emerald St, Philadelphia — photo 6"
+          "alt": "Gym with treadmills and a cable machine"
         },
         {
           "n": 10,
           "name": "photo-07",
-          "alt": "2401 Emerald St, Philadelphia — photo 7"
+          "alt": "Fitness area with a weight bench and floating stairs"
         },
         {
           "n": 11,
           "name": "photo-08",
-          "alt": "2401 Emerald St, Philadelphia — photo 8"
+          "alt": "Brick-and-glass building on the corner under blue sky"
         }
       ]
     }

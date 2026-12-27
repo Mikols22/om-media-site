@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1185 Rydal Ln in Southampton — listing photography for Kurt Marhefka, January 2023.",
+  "description": "Real estate photography of 1185 Rydal Ln, a white colonial with a billiards room on a tree-lined lot in Southampton, PA, listed by Kurt Marhefka and photographed by OM Media.",
   "intro": [
-    "Photographed for Kurt Marhefka's listing in January 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1185 Rydal Ln in January 2023.",
+    "The photos show a white colonial behind mature trees, hardwood floors throughout, a billiards room and a sage-green bathroom."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1185 Rydal Ln, Southampton — photo 1"
+          "alt": "White colonial home behind mature trees and a front lawn"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "1185 Rydal Ln, Southampton — photo 2"
+          "alt": "Entry hall with hardwood floors and a view into the living spaces"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "1185 Rydal Ln, Southampton — photo 3"
+          "alt": "Billiards room with a red-felt pool table and chandelier"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "1185 Rydal Ln, Southampton — photo 4"
+          "alt": "Window with a valance above a small table and chandelier"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "1185 Rydal Ln, Southampton — photo 5"
+          "alt": "Bathroom with sage-green tile and a white vanity"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "1185 Rydal Ln, Southampton — photo 6"
+          "alt": "Laundry and mudroom with white cabinets and coat hooks"
         },
         {
           "n": 36,
           "name": "photo-07",
-          "alt": "1185 Rydal Ln, Southampton — photo 7"
+          "alt": "Backyard lawn with a fence and tall trees"
         },
         {
           "n": 42,
           "name": "photo-08",
-          "alt": "1185 Rydal Ln, Southampton — photo 8"
+          "alt": "Side yard and lawn beneath a large tree"
         }
       ]
     }

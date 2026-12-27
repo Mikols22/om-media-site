@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-doylestown-january-2023",
-  "title": "A Home in Doylestown — January 2023",
+  "title": "A Wooded Country Retreat — Doylestown",
   "type": "Commercial",
   "locality": "Doylestown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Doylestown, photographed in January 2023.",
+  "description": "Real estate photography of a country home on wooded grounds with a pond in Doylestown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Doylestown, PA property in January 2023.",
+    "The photos show mature trees and a pond around the house, warm wood floors, a bedroom with a fireplace and a sunlit room lined with windows."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Doylestown — photo 1"
+          "alt": "Exterior of the home seen across a pond, framed by tall bare trees"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "A home in Doylestown — photo 2"
+          "alt": "Wide lawn and mature trees surrounding the house"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "A home in Doylestown — photo 3"
+          "alt": "Wood-framed glass doors opening to a view of the grounds"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "A home in Doylestown — photo 4"
+          "alt": "Open living space with hardwood floors and a staircase"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "A home in Doylestown — photo 5"
+          "alt": "Bedroom with a fireplace, hardwood floors and a king bed"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "A home in Doylestown — photo 6"
+          "alt": "Bright room with a long run of windows over a radiator"
         },
         {
           "n": 60,
           "name": "photo-07",
-          "alt": "A home in Doylestown — photo 7"
+          "alt": "Aerial view of the wooded property and pond"
         },
         {
           "n": 70,
           "name": "photo-08",
-          "alt": "A home in Doylestown — photo 8"
+          "alt": "Black-and-white portrait of a man in a white hat"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "338-cedar-ave-holmes",
   title: "338 Cedar Ave, Holmes",
   description:
-    "338 Cedar Ave in Holmes — listing photography for Juliana Martell, September 2022.",
+    "Real estate photography of 338 Cedar Ave, a brick twin with a red kitchen and front porch in Holmes, PA, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 338 Cedar Ave in September 2022.",
+    "The photos show a living room with white sofas, a wood kitchen with red walls, bright bathrooms and a front porch overlooking the street.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "338 Cedar Ave, Holmes — photo 1"),
-    image("main", "02-photo-02.jpg", "338 Cedar Ave, Holmes — photo 2"),
-    image("main", "03-photo-03.jpg", "338 Cedar Ave, Holmes — photo 3"),
-    image("main", "04-photo-04.jpg", "338 Cedar Ave, Holmes — photo 4"),
-    image("main", "05-photo-05.jpg", "338 Cedar Ave, Holmes — photo 5"),
-    image("main", "06-photo-06.jpg", "338 Cedar Ave, Holmes — photo 6"),
-    image("main", "07-photo-07.jpg", "338 Cedar Ave, Holmes — photo 7"),
-    image("main", "08-photo-08.jpg", "338 Cedar Ave, Holmes — photo 8"),
+    image("main", "01-photo-01.jpg", "Living room with white sofas and a staircase"),
+    image("main", "02-photo-02.jpg", "Kitchen with wood cabinets and red walls"),
+    image("main", "03-photo-03.jpg", "Kitchen with a stainless refrigerator and red walls"),
+    image("main", "04-photo-04.jpg", "White bathroom with a sink"),
+    image("main", "05-photo-05.jpg", "Bedroom with a window and sheer curtain"),
+    image("main", "06-photo-06.jpg", "Bathroom with pale-green walls"),
+    image("main", "07-photo-07.jpg", "Front porch with a white railing"),
+    image("main", "08-photo-08.jpg", "Brick twin homes along the street"),
   ],
 };

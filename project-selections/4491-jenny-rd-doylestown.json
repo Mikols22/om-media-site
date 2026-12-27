@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "4491 Jenny Rd in Doylestown — listing photography for Jeff Lavine, November 2022.",
+  "description": "Real estate photography of 4491 Jenny Rd, a white Cape Cod with a stone fireplace on autumn grounds in Doylestown, PA, listed by Jeff Lavine and photographed by OM Media.",
   "intro": [
-    "Photographed for Jeff Lavine's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 4491 Jenny Rd in November 2022.",
+    "The photos show a dormered white Cape Cod among autumn trees, bright freshly painted rooms, a living room with a stone fireplace and a detached garage."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "4491 Jenny Rd, Doylestown — photo 1"
+          "alt": "White Cape Cod with dormers among autumn trees"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "4491 Jenny Rd, Doylestown — photo 2"
+          "alt": "Entry with a Dutch door and wood staircase"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "4491 Jenny Rd, Doylestown — photo 3"
+          "alt": "Bright room with white walls and large windows"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "4491 Jenny Rd, Doylestown — photo 4"
+          "alt": "Living room with a stone fireplace"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "4491 Jenny Rd, Doylestown — photo 5"
+          "alt": "White room with doorways to adjoining rooms"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "4491 Jenny Rd, Doylestown — photo 6"
+          "alt": "Room with a window and wood trim"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "4491 Jenny Rd, Doylestown — photo 7"
+          "alt": "Open room with white walls and wood door"
         },
         {
           "n": 29,
           "name": "photo-08",
-          "alt": "4491 Jenny Rd, Doylestown — photo 8"
+          "alt": "Side of the home with a detached garage"
         }
       ]
     }

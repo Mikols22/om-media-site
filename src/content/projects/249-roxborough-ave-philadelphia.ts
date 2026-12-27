@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "249-roxborough-ave-philadelphia",
   title: "249 Roxborough Ave, Philadelphia",
   description:
-    "249 Roxborough Ave in Philadelphia — listing photography for Cary Simons, November 2022.",
+    "Real estate photography of 249 Roxborough Ave, a brick twin with a front porch and bay windows in Philadelphia, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 249 Roxborough Ave in November 2022.",
+    "The photos show a brick porch-front twin, hardwood floors and a staircase, a kitchen with a breakfast bar and bright bedrooms with bay windows.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "249 Roxborough Ave, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "249 Roxborough Ave, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "249 Roxborough Ave, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "249 Roxborough Ave, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "249 Roxborough Ave, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "249 Roxborough Ave, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "249 Roxborough Ave, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "249 Roxborough Ave, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick twin home with a front porch"),
+    image("main", "02-photo-02.jpg", "Living room with hardwood floors and a staircase"),
+    image("main", "03-photo-03.jpg", "Kitchen with a breakfast bar and stools"),
+    image("main", "04-photo-04.jpg", "White kitchen cabinets with an arched doorway"),
+    image("main", "05-photo-05.jpg", "Bedroom with a bay window"),
+    image("main", "06-photo-06.jpg", "Bedroom with grey carpet and windows"),
+    image("main", "07-photo-07.jpg", "Bedroom with a ceiling fan and closet"),
+    image("main", "08-photo-08.jpg", "Street view of the brick home and porch"),
   ],
 };

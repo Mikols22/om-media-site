@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "528-portsmouth-ct-doylestown",
   title: "528 Portsmouth Ct, Doylestown",
   description:
-    "528 Portsmouth Ct in Doylestown — listing photography for Jeff Lavine, October 2022.",
+    "Real estate photography of 528 Portsmouth Ct, a townhome with a garden patio in Doylestown, PA, listed by Jeff Lavine and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jeff Lavine's listing in October 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 528 Portsmouth Ct in October 2022.",
+    "The photos show a townhome with twin garages, a bright living room, a wood kitchen, a bedroom with a ceiling fan and a garden patio with an umbrella.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "528 Portsmouth Ct, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "528 Portsmouth Ct, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "528 Portsmouth Ct, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "528 Portsmouth Ct, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "528 Portsmouth Ct, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "528 Portsmouth Ct, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "528 Portsmouth Ct, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "528 Portsmouth Ct, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Townhome with two garage doors and autumn trees"),
+    image("main", "02-photo-02.jpg", "Living room with a floral sofa and framed art"),
+    image("main", "03-photo-03.jpg", "Bathroom with butterfly decor and a vanity"),
+    image("main", "04-photo-04.jpg", "Kitchen with wood cabinets and a round table"),
+    image("main", "05-photo-05.jpg", "Bedroom with a metal bed and ceiling fan"),
+    image("main", "06-photo-06.jpg", "Bathroom with a glass shower and wood vanity"),
+    image("main", "07-photo-07.jpg", "Garden patio with an umbrella and seating"),
+    image("main", "08-photo-08.jpg", "Wooded area with autumn colour"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "338 Cedar Ave in Holmes — listing photography for Juliana Martell, September 2022.",
+  "description": "Real estate photography of 338 Cedar Ave, a brick twin with a red kitchen and front porch in Holmes, PA, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 338 Cedar Ave in September 2022.",
+    "The photos show a living room with white sofas, a wood kitchen with red walls, bright bathrooms and a front porch overlooking the street."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "338 Cedar Ave, Holmes — photo 1"
+          "alt": "Living room with white sofas and a staircase"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "338 Cedar Ave, Holmes — photo 2"
+          "alt": "Kitchen with wood cabinets and red walls"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "338 Cedar Ave, Holmes — photo 3"
+          "alt": "Kitchen with a stainless refrigerator and red walls"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "338 Cedar Ave, Holmes — photo 4"
+          "alt": "White bathroom with a sink"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "338 Cedar Ave, Holmes — photo 5"
+          "alt": "Bedroom with a window and sheer curtain"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "338 Cedar Ave, Holmes — photo 6"
+          "alt": "Bathroom with pale-green walls"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "338 Cedar Ave, Holmes — photo 7"
+          "alt": "Front porch with a white railing"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "338 Cedar Ave, Holmes — photo 8"
+          "alt": "Brick twin homes along the street"
         }
       ]
     }

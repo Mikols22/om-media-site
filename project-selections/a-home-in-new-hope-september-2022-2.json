@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-new-hope-september-2022-2",
-  "title": "A Home in New Hope — September 2022 (2)",
+  "title": "A Colourful Townhome with a Pool — New Hope",
   "type": "Commercial",
   "locality": "New Hope, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in New Hope, photographed in September 2022.",
+  "description": "Real estate photography of a townhome with a white kitchen, colourful living spaces and community pool in New Hope, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in New Hope: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this New Hope, PA home in September 2022.",
+    "The photos show a gated entry with a teal door, a bright bedroom, a living room with colourful rugs, a dining area with a woven chandelier, a white kitchen and a sparkling pool."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in New Hope — photo 1"
+          "alt": "Gated entry with a teal door and hanging plants"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A home in New Hope — photo 2"
+          "alt": "Upstairs hall with white doors"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "A home in New Hope — photo 3"
+          "alt": "Bedroom with patterned bedding and a window"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "A home in New Hope — photo 4"
+          "alt": "Living room with a colourful rug and TV"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "A home in New Hope — photo 5"
+          "alt": "Dining area with a woven chandelier"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "A home in New Hope — photo 6"
+          "alt": "White kitchen with open shelves and a farmhouse sink"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "A home in New Hope — photo 7"
+          "alt": "Staircase beside the white kitchen"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "A home in New Hope — photo 8"
+          "alt": "Community pool with lounge chairs"
         }
       ]
     }

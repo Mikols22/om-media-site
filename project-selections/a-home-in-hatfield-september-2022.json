@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-hatfield-september-2022",
-  "title": "A Home in Hatfield — September 2022",
+  "title": "A Classic Colonial with Fine Millwork — Hatfield",
   "type": "Commercial",
   "locality": "Hatfield, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Hatfield, photographed in September 2022.",
+  "description": "Real estate photography of a colonial with carved fireplace millwork, a formal dining room and a large lawn in Hatfield, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Hatfield: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Hatfield, PA home in September 2022.",
+    "The photos show a living room with blue settees, a white fireplace with carved detail, a dining room with a china cabinet and aerial views of the home on a wide lawn."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Hatfield — photo 1"
+          "alt": "Living room with blue settees and framed art"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A home in Hatfield — photo 2"
+          "alt": "White fireplace with carved floral detail"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "A home in Hatfield — photo 3"
+          "alt": "Dining room with a china cabinet and chandelier"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "A home in Hatfield — photo 4"
+          "alt": "Bathroom with a glass shower and vanity"
         },
         {
           "n": 29,
           "name": "photo-05",
-          "alt": "A home in Hatfield — photo 5"
+          "alt": "Close-up of carved fireplace mantel detail"
         },
         {
           "n": 36,
           "name": "photo-06",
-          "alt": "A home in Hatfield — photo 6"
+          "alt": "Rear of the home on a wide lawn with a shed"
         },
         {
           "n": 43,
           "name": "photo-07",
-          "alt": "A home in Hatfield — photo 7"
+          "alt": "Aerial view of the home and its lawn"
         },
         {
           "n": 50,
           "name": "photo-08",
-          "alt": "A home in Hatfield — photo 8"
+          "alt": "Aerial view of the surrounding neighborhood"
         }
       ]
     }

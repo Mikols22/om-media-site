@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3281 Lower Mountain Rd in Furlong — listing photography for Jeff Lavine, October 2022.",
+  "description": "Real estate photography of 3281 Lower Mountain Rd, a stone home with a red door, fireplace and wood-ceilinged loft in Furlong, PA, listed by Jeff Lavine and photographed by OM Media.",
   "intro": [
-    "Photographed for Jeff Lavine's listing in October 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3281 Lower Mountain Rd in October 2022.",
+    "The photos show a red front door with a horse-head knocker, a piano room, an open kitchen, a stone fireplace, a primary bedroom with teal walls and a loft with a wood-plank ceiling."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3281 Lower Mountain Rd, Furlong — photo 1"
+          "alt": "Red front door with a horse-head knocker set in stone"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "3281 Lower Mountain Rd, Furlong — photo 2"
+          "alt": "Living room with a grand piano and blue accent wall"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "3281 Lower Mountain Rd, Furlong — photo 3"
+          "alt": "Open kitchen with dark counters and a breakfast bar"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "3281 Lower Mountain Rd, Furlong — photo 4"
+          "alt": "Stone fireplace with a framed painting above"
         },
         {
           "n": 30,
           "name": "photo-05",
-          "alt": "3281 Lower Mountain Rd, Furlong — photo 5"
+          "alt": "Bedroom with teal walls and a ceiling fan"
         },
         {
           "n": 37,
           "name": "photo-06",
-          "alt": "3281 Lower Mountain Rd, Furlong — photo 6"
+          "alt": "Loft with a wood-plank ceiling and blue sofa"
         },
         {
           "n": 44,
           "name": "photo-07",
-          "alt": "3281 Lower Mountain Rd, Furlong — photo 7"
+          "alt": "Laundry room with wood cabinets and a farmhouse sink"
         },
         {
           "n": 51,
           "name": "photo-08",
-          "alt": "3281 Lower Mountain Rd, Furlong — photo 8"
+          "alt": "Stone exterior with a red door and garden"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-far-hills-september-2022",
-  "title": "A Home in Far Hills — September 2022",
+  "title": "A Stately Country Colonial — Far Hills",
   "type": "Commercial",
   "locality": "Far Hills, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Far Hills, photographed in September 2022.",
+  "description": "Real estate photography of a stately colonial with a leather-furnished living room and lush wooded grounds in Far Hills, NJ, photographed by OM Media.",
   "intro": [
-    "Residential photography in Far Hills: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Far Hills, NJ home in September 2022.",
+    "Highlights include a white colonial with a long driveway, a living room with French doors, a breakfast room with dark-green cabinetry, a toile-papered powder room and aerial views of the wooded setting."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Far Hills — photo 1"
+          "alt": "White colonial with a curving driveway and lawn"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "A home in Far Hills — photo 2"
+          "alt": "Living room with leather sofas and French doors"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "A home in Far Hills — photo 3"
+          "alt": "Breakfast room with Windsor chairs and dark-green cabinets"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "A home in Far Hills — photo 4"
+          "alt": "Powder room with toile wallpaper and shutters"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "A home in Far Hills — photo 5"
+          "alt": "White bathroom with a glass shower and vanity"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "A home in Far Hills — photo 6"
+          "alt": "Family room with a sofa and TV"
         },
         {
           "n": 60,
           "name": "photo-07",
-          "alt": "A home in Far Hills — photo 7"
+          "alt": "Front of the colonial and its stone wing"
         },
         {
           "n": 70,
           "name": "photo-08",
-          "alt": "A home in Far Hills — photo 8"
+          "alt": "Aerial view of the home in the woods"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "254-us-202-206-bedminster",
   title: "254 US-202 #206, Bedminster",
   description:
-    "254 US-202 #206 in Bedminster — listing photography for Devon LeCompte, January 2023.",
+    "Real estate photography of 254 US-202 #206, a red-brick professional building with office suites in Bedminster, NJ, listed by Devon LeCompte and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Devon LeCompte's listing in January 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 254 US-202 #206 in January 2023.",
+    "The photos show the brick building and its streetscape, a blue-doored entry with exposed beams and bright white office rooms.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "254 US-202 #206, Bedminster — photo 1"),
-    image("main", "02-photo-02.jpg", "254 US-202 #206, Bedminster — photo 2"),
-    image("main", "03-photo-03.jpg", "254 US-202 #206, Bedminster — photo 3"),
-    image("main", "04-photo-04.jpg", "254 US-202 #206, Bedminster — photo 4"),
-    image("main", "05-photo-05.jpg", "254 US-202 #206, Bedminster — photo 5"),
-    image("main", "06-photo-06.jpg", "254 US-202 #206, Bedminster — photo 6"),
-    image("main", "07-photo-07.jpg", "254 US-202 #206, Bedminster — photo 7"),
-    image("main", "08-photo-08.jpg", "254 US-202 #206, Bedminster — photo 8"),
+    image("main", "01-photo-01.jpg", "Street view of the red-brick building and neighboring offices"),
+    image("main", "02-photo-02.jpg", "Parking area in front of the brick building"),
+    image("main", "03-photo-03.jpg", "Entry with a blue door and exposed wooden beams"),
+    image("main", "04-photo-04.jpg", "Small room with a wood vanity and white walls"),
+    image("main", "05-photo-05.jpg", "Bright office with a window and coffered ceiling"),
+    image("main", "06-photo-06.jpg", "Roadside directory sign in front of the building"),
+    image("main", "07-photo-07.jpg", "Street view along the road past the building"),
+    image("main", "08-photo-08.jpg", "Tenant directory sign beside the brick building"),
   ],
 };

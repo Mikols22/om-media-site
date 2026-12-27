@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "boyds-philadelphia",
-  title: "Boyd's",
+  title: "Boyd's Philadelphia — Fashion and Tailoring",
   description:
-    "Brand photography for Boyd's — the flagship on Chestnut Street, the Wayne store, the tailors and the people.",
+    "Brand photography for Boyd's, the clothing store on Chestnut Street in Philadelphia, PA, and its Wayne location, covering the showrooms, tailoring workshop and team, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -48,25 +48,26 @@ export const project: Project = {
   ],
 
   intro: [
-    "Two days with Philadelphia's landmark clothier: the building and the shop floors, the tailoring rooms at work, staff portraits and the delivery fleet out on the road.",
+    "OM Media photographed Boyd's in October 2022.",
+    "The photos show the flagship building and street, racks of tailored suits, the in-house tailoring workshop, bright retail floors, a branded delivery van and behind-the-scenes moments from the shoot.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Boyd's — photo 1"),
-    image("main", "02-photo-02.jpg", "Boyd's — photo 2"),
-    image("main", "03-photo-03.jpg", "Boyd's — photo 3"),
-    image("main", "04-photo-04.jpg", "Boyd's — photo 4"),
-    image("main", "05-photo-05.jpg", "Boyd's — photo 5"),
-    image("main", "06-photo-06.jpg", "Boyd's — photo 6"),
-    image("main", "07-photo-07.jpg", "Boyd's — photo 7"),
-    image("main", "08-photo-08.jpg", "Boyd's — photo 8"),
-    image("s746781", "01-photo-01.jpg", "Boyd's — photo 1"),
-    image("s746781", "02-photo-02.jpg", "Boyd's — photo 2"),
-    image("s746781", "03-photo-03.jpg", "Boyd's — photo 3"),
-    image("s746781", "04-photo-04.jpg", "Boyd's — photo 4"),
-    image("s746781", "05-photo-05.jpg", "Boyd's — photo 5"),
-    image("s746781", "06-photo-06.jpg", "Boyd's — photo 6"),
-    image("s746781", "07-photo-07.jpg", "Boyd's — photo 7"),
-    image("s746781", "08-photo-08.jpg", "Boyd's — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the store and surrounding street"),
+    image("main", "02-photo-02.jpg", "Row of dark tailored suit jackets on a rack"),
+    image("main", "03-photo-03.jpg", "Three men in suits on a white staircase"),
+    image("main", "04-photo-04.jpg", "Tailor at work in a bright workroom"),
+    image("main", "05-photo-05.jpg", "Tailor working at a sewing station"),
+    image("main", "06-photo-06.jpg", "Display of a white jacket in a glass case"),
+    image("main", "07-photo-07.jpg", "Retail floor with suit racks beneath a curved ceiling"),
+    image("main", "08-photo-08.jpg", "Black Boyd's delivery van outside the store"),
+    image("s746781", "01-photo-01.jpg", "Chestnut Street view toward the Center City skyline"),
+    image("s746781", "02-photo-02.jpg", "Three men in suits in a white showroom"),
+    image("s746781", "03-photo-03.jpg", "Video shoot with a camera rig in the store"),
+    image("s746781", "04-photo-04.jpg", "Tailor working beside racks of thread"),
+    image("s746781", "05-photo-05.jpg", "Black handbag on display"),
+    image("s746781", "06-photo-06.jpg", "Shopper browsing a display of handbags"),
+    image("s746781", "07-photo-07.jpg", "Boutique with gold clothing racks and a central table"),
+    image("s746781", "08-photo-08.jpg", "Exterior of the stone-faced store building"),
   ],
 };

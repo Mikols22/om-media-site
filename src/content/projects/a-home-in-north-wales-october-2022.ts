@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-north-wales-october-2022",
-  title: "A Home in North Wales — October 2022",
+  title: "A Classic New-Build Colonial — North Wales",
   description:
-    "A home in North Wales, photographed in October 2022.",
+    "Real estate photography of a new colonial-style home with a side-entry garage and broad lawn in North Wales, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,16 +36,17 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in North Wales: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this North Wales, PA home in October 2022.",
+    "The photos show the home from several angles, with its cream siding, white trim, gabled roofline, garage wing and wide green lawn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in North Wales — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in North Wales — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in North Wales — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in North Wales — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in North Wales — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in North Wales — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in North Wales — photo 7"),
+    image("main", "01-photo-01.jpg", "Front of the colonial with cream siding and white trim"),
+    image("main", "02-photo-02.jpg", "Angled view of the home and lawn"),
+    image("main", "03-photo-03.jpg", "Front view with the chimney and gabled roof"),
+    image("main", "04-photo-04.jpg", "Side view of the home and garage wing"),
+    image("main", "05-photo-05.jpg", "Home with a car in the driveway"),
+    image("main", "06-photo-06.jpg", "Front view across the lawn under blue sky"),
+    image("main", "07-photo-07.jpg", "Corner view of the home and garage"),
   ],
 };

@@ -1,6 +1,6 @@
 {
   "slug": "offices-philadelphia-ford-3",
-  "title": "Offices — Ford 3 Architects",
+  "title": "Modern Offices and a Robotics Lab — Ford 3 Architects",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "client": {
@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "Office and lab fit-outs in Philadelphia designed by Ford 3 Architects — open workspaces, meeting rooms and a robotics lab.",
+  "description": "Architectural photography of modern office and lab fit-outs in Philadelphia, PA, designed by Ford 3 Architects and photographed by OM Media.",
   "intro": [
-    "Two University City projects: an open-plan office with glass meeting rooms, and a research space fitted for robotics work."
+    "OM Media photographed these Ford 3 Architects interiors in March and December 2022.",
+    "The photos show open workspaces with colourful accent walls, a robotics lab, a café with patterned seating and conference rooms with city views."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Offices — Ford 3 Architects — photo 1"
+          "alt": "Open office with a lime-green accent wall and workstations"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "Offices — Ford 3 Architects — photo 2"
+          "alt": "Workspace with desks and carpet tiles"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "Offices — Ford 3 Architects — photo 3"
+          "alt": "Robotics lab with a robotic arm on a workbench"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "Offices — Ford 3 Architects — photo 4"
+          "alt": "Office with a mint-green accent wall and a desk"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "Offices — Ford 3 Architects — photo 5"
+          "alt": "Lab with exposed ceilings and blue storage bins"
         },
         {
           "n": 33,
           "name": "photo-06",
-          "alt": "Offices — Ford 3 Architects — photo 6"
+          "alt": "Restroom with tile walls and partitions"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "Offices — Ford 3 Architects — photo 7"
+          "alt": "Exterior detail of the building's brick and metal facade"
         },
         {
           "n": 46,
           "name": "photo-08",
-          "alt": "Offices — Ford 3 Architects — photo 8"
+          "alt": "Office interior"
         }
       ]
     },
@@ -83,42 +84,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Offices — Ford 3 Architects — photo 1"
+          "alt": "Café with dark cabinetry, a long counter and stools"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "Offices — Ford 3 Architects — photo 2"
+          "alt": "Café seating with a colourful patterned banquette"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "Offices — Ford 3 Architects — photo 3"
+          "alt": "Kitchen counter with a sink and blue backsplash"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "Offices — Ford 3 Architects — photo 4"
+          "alt": "Café tables with blue chairs beneath a patterned ceiling"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "Offices — Ford 3 Architects — photo 5"
+          "alt": "Conference room with a red rug and city view"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "Offices — Ford 3 Architects — photo 6"
+          "alt": "Office with a light-blue wall and a desk by the window"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "Offices — Ford 3 Architects — photo 7"
+          "alt": "Office with a blue accent wall and wood desk"
         },
         {
           "n": 21,
           "name": "photo-08",
-          "alt": "Offices — Ford 3 Architects — photo 8"
+          "alt": "Café with dark cabinets and a long table"
         }
       ]
     }

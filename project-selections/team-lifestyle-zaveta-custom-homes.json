@@ -15,9 +15,10 @@
     "Lifestyle photography",
     "Portrait photography"
   ],
-  "description": "Relaxed lifestyle pictures of the Zaveta Custom Homes family and team, on a farm in Upper Black Eddy.",
+  "description": "Lifestyle photography of the Zaveta Custom Homes family and team on a farm in Upper Black Eddy, PA, photographed by OM Media.",
   "intro": [
-    "Two autumn sessions on the land behind one of Zaveta's projects: an antique sleigh, the hay fields and the people behind the company, photographed for the brand's story."
+    "OM Media photographed the Zaveta Custom Homes team in October 2021 and October 2022.",
+    "The relaxed portraits are set around stone barn walls, Dutch stable doors, an antique carriage, large old trees and a golden meadow."
   ],
   "shoots": [
     {
@@ -32,32 +33,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 1"
+          "alt": "Family portrait beneath a large tree"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 2"
+          "alt": "Family smiling over a wooden Dutch stable door"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 3"
+          "alt": "Family standing in front of a stone wall"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 4"
+          "alt": "Couple holding a toddler in front of a barn"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 5"
+          "alt": "Family leaning over a stable door"
         },
         {
           "n": 29,
           "name": "photo-06",
-          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 6"
+          "alt": "Child standing beneath a large tree"
         }
       ]
     },
@@ -73,32 +74,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 1"
+          "alt": "Family seated in an antique carriage beside a stone barn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 2"
+          "alt": "Family together at a wooden stable door"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 3"
+          "alt": "Couple holding a child in a golden meadow"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 4"
+          "alt": "Family beside a large tree trunk"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 5"
+          "alt": "Couple standing in the meadow by a tree"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "Team Lifestyle — Zaveta Custom Homes — photo 6"
+          "alt": "Smiling toddler held close by a family member"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "73 Loretta Cir in Richboro — listing photography for Dave Marcolla, October 2022.",
+  "description": "Real estate photography of 73 Loretta Cir, a colonial with a game room and pool on a large lawn in Richboro, PA, listed by Dave Marcolla and photographed by OM Media.",
   "intro": [
-    "Photographed for Dave Marcolla's listing in October 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 73 Loretta Cir in October 2022.",
+    "The photos show a colonial on a green lawn, warm hardwood living spaces, a walk-in closet, a game room with a ping-pong table and a twilight view of the pool."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "73 Loretta Cir, Richboro — photo 1"
+          "alt": "Colonial home on a green lawn"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "73 Loretta Cir, Richboro — photo 2"
+          "alt": "Living room with hardwood floors and a fireplace"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "73 Loretta Cir, Richboro — photo 3"
+          "alt": "Family room open to the kitchen"
         },
         {
           "n": 26,
           "name": "photo-04",
-          "alt": "73 Loretta Cir, Richboro — photo 4"
+          "alt": "Bedroom with a wall-mounted TV"
         },
         {
           "n": 35,
           "name": "photo-05",
-          "alt": "73 Loretta Cir, Richboro — photo 5"
+          "alt": "Walk-in closet filled with clothing"
         },
         {
           "n": 43,
           "name": "photo-06",
-          "alt": "73 Loretta Cir, Richboro — photo 6"
+          "alt": "Game room with a ping-pong table"
         },
         {
           "n": 52,
           "name": "photo-07",
-          "alt": "73 Loretta Cir, Richboro — photo 7"
+          "alt": "Backyard lawn with autumn trees"
         },
         {
           "n": 59,
           "name": "photo-08",
-          "alt": "73 Loretta Cir, Richboro — photo 8"
+          "alt": "Twilight view of the pool and patio"
         }
       ]
     }

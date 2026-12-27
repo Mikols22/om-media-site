@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1858 Brooke Dr in New Hope — listing photography for Dana Lansing, September 2022.",
+  "description": "Real estate photography of 1858 Brooke Dr, a Craftsman-style home with a stone accent wall, game room and vaulted living spaces in New Hope, PA, listed by Dana Lansing and photographed by OM Media.",
   "intro": [
-    "Photographed for Dana Lansing's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1858 Brooke Dr in September 2022.",
+    "The photos show a Craftsman exterior with stone accents, a sunlit dining room, a vaulted living room with a fireplace, a bedroom with a stone wall, a bar and a game room with a pool table."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1858 Brooke Dr, New Hope — photo 1"
+          "alt": "Craftsman-style home with stone accents and a garden path"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "1858 Brooke Dr, New Hope — photo 2"
+          "alt": "Dining room with a white table and tall windows"
         },
         {
           "n": 22,
           "name": "photo-03",
-          "alt": "1858 Brooke Dr, New Hope — photo 3"
+          "alt": "Sunroom with candles and a table"
         },
         {
           "n": 32,
           "name": "photo-04",
-          "alt": "1858 Brooke Dr, New Hope — photo 4"
+          "alt": "Vaulted living room with a fireplace and beams"
         },
         {
           "n": 42,
           "name": "photo-05",
-          "alt": "1858 Brooke Dr, New Hope — photo 5"
+          "alt": "Bedroom with a stone accent wall"
         },
         {
           "n": 52,
           "name": "photo-06",
-          "alt": "1858 Brooke Dr, New Hope — photo 6"
+          "alt": "Bar with stools beneath exposed beams"
         },
         {
           "n": 63,
           "name": "photo-07",
-          "alt": "1858 Brooke Dr, New Hope — photo 7"
+          "alt": "Game room with an orange-felt pool table"
         },
         {
           "n": 73,
           "name": "photo-08",
-          "alt": "1858 Brooke Dr, New Hope — photo 8"
+          "alt": "Rear of the home with a gabled glass wall and lawn"
         }
       ]
     }

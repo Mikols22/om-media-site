@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3021 Bainbridge Dr in Lansdale — listing photography for Cary Simons, November 2022.",
+  "description": "Real estate photography of 3021 Bainbridge Dr, a stone-front home with an open kitchen and fireplace in Lansdale, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3021 Bainbridge Dr in November 2022.",
+    "The photos show a stone-front home, an open kitchen and dining area, a family room with a fireplace and a deep backyard bordered by autumn trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3021 Bainbridge Dr, Lansdale — photo 1"
+          "alt": "Stone-front home with a driveway and lawn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "3021 Bainbridge Dr, Lansdale — photo 2"
+          "alt": "Kitchen with dark cabinets opening to the dining area"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "3021 Bainbridge Dr, Lansdale — photo 3"
+          "alt": "Family room with a fireplace and arched opening"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "3021 Bainbridge Dr, Lansdale — photo 4"
+          "alt": "Backyard lawn bordered by autumn trees"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "3021 Bainbridge Dr, Lansdale — photo 5"
+          "alt": "White tiled shower"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "3021 Bainbridge Dr, Lansdale — photo 6"
+          "alt": "Living room with sofas and a rug"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "3021 Bainbridge Dr, Lansdale — photo 7"
+          "alt": "Bathroom with a tub and shower curtain"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "3021 Bainbridge Dr, Lansdale — photo 8"
+          "alt": "Rear of the home and fenced yard"
         }
       ]
     }

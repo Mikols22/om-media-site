@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "19 Valley View Rd in Philadelphia — listing photography for Team Whetzel, December 2022.",
+  "description": "Real estate photography of 19 Valley View Rd, a new stone-and-shingle home with an open kitchen in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in December 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 19 Valley View Rd in December 2022.",
+    "The photos show a stone-and-shingle exterior on a green lawn, wide-plank wood floors, a white kitchen with a dark island and aerial views of the setting."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "19 Valley View Rd, Philadelphia — photo 1"
+          "alt": "Stone-and-shingle home with a green front lawn"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "19 Valley View Rd, Philadelphia — photo 2"
+          "alt": "Living room with wood floors and a fireplace"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "19 Valley View Rd, Philadelphia — photo 3"
+          "alt": "White kitchen with a dark island and exposed beams"
         },
         {
           "n": 26,
           "name": "photo-04",
-          "alt": "19 Valley View Rd, Philadelphia — photo 4"
+          "alt": "Open kitchen and living area with wood floors"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "19 Valley View Rd, Philadelphia — photo 5"
+          "alt": "Upstairs hall with white railing"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "19 Valley View Rd, Philadelphia — photo 6"
+          "alt": "Bathroom with a double vanity and grey tile"
         },
         {
           "n": 51,
           "name": "photo-07",
-          "alt": "19 Valley View Rd, Philadelphia — photo 7"
+          "alt": "Aerial view of the home and its lawn"
         },
         {
           "n": 59,
           "name": "photo-08",
-          "alt": "19 Valley View Rd, Philadelphia — photo 8"
+          "alt": "Aerial view of the home in its neighborhood"
         }
       ]
     }

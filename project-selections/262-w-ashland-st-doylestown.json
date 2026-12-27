@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "262 W Ashland St in Doylestown — listing photography for Clinton Polchan, December 2022.",
+  "description": "Real estate photography of 262 W Ashland St, a new brick townhome with an open kitchen and hardwood floors in Doylestown, PA, listed by Clinton Polchan and photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in December 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 262 W Ashland St in December 2022.",
+    "The photos show a red-brick townhome row with dormers, an open kitchen and dining area, a primary bedroom with a ceiling fan and a walk-in closet."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "262 W Ashland St, Doylestown — photo 1"
+          "alt": "Red-brick townhome row with dormers and white trim"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "262 W Ashland St, Doylestown — photo 2"
+          "alt": "Dining area with an open kitchen beyond"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "262 W Ashland St, Doylestown — photo 3"
+          "alt": "White kitchen with a dark island and stainless appliances"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "262 W Ashland St, Doylestown — photo 4"
+          "alt": "Bedroom with carpet and a bed under a sloped ceiling"
         },
         {
           "n": 9,
           "name": "photo-05",
-          "alt": "262 W Ashland St, Doylestown — photo 5"
+          "alt": "Walk-in closet with hanging clothes and shelves"
         },
         {
           "n": 11,
           "name": "photo-06",
-          "alt": "262 W Ashland St, Doylestown — photo 6"
+          "alt": "Primary bedroom with a ceiling fan and hardwood floors"
         },
         {
           "n": 13,
           "name": "photo-07",
-          "alt": "262 W Ashland St, Doylestown — photo 7"
+          "alt": "Stair landing with wood railing and shelves"
         },
         {
           "n": 15,
           "name": "photo-08",
-          "alt": "262 W Ashland St, Doylestown — photo 8"
+          "alt": "Bedroom with a bed and carpet"
         }
       ]
     }

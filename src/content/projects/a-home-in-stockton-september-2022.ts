@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-stockton-september-2022",
-  title: "A Home in Stockton — September 2022",
+  title: "A Graceful Country Colonial — Stockton",
   description:
-    "A home in Stockton, photographed in September 2022.",
+    "Real estate photography of a country colonial with a spa-like bath, sunroom and mature grounds in Stockton, NJ, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Stockton: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Stockton, NJ home in September 2022.",
+    "Highlights include a sage-green colonial with a front porch, a glass-enclosed shower beside a freestanding tub, built-in bookshelves, a sunroom and leafy aerial views.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Stockton — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Stockton — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Stockton — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Stockton — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Stockton — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Stockton — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Stockton — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Stockton — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home with dormers and a picket fence"),
+    image("main", "02-photo-02.jpg", "Front porch with white columns and plantings"),
+    image("main", "03-photo-03.jpg", "Bathroom with a glass shower and freestanding tub"),
+    image("main", "04-photo-04.jpg", "Built-in white bookshelves and cabinets"),
+    image("main", "05-photo-05.jpg", "Sunroom with orange armchairs and windows"),
+    image("main", "06-photo-06.jpg", "Hallway with hardwood floors and a bedroom beyond"),
+    image("main", "07-photo-07.jpg", "Rear lawn and the home framed by trees"),
+    image("main", "08-photo-08.jpg", "Aerial view of the home among mature trees"),
   ],
 };

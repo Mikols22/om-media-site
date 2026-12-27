@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A country estate in Ottsville by Gemmi Construction — a pro kitchen, a lavender bath and gardens with a pond and footbridge.",
+  "description": "Photography of a country estate in Ottsville, PA, built by Gemmi Construction, with a lavender bath, a pro-style kitchen and gardens with a pond, photographed by OM Media.",
   "intro": [
-    "A big property photographed from the kitchen out to the grounds: stone terraces, a pond crossed by a timber bridge and gardens at sunset."
+    "OM Media photographed this Gemmi Construction estate in October 2022.",
+    "The photos show a lavender bathroom, a fireplace dining area, grey custom cabinetry and lush grounds with a stone-edged pond, timber details and a pool terrace."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Country Estate — Ottsville — photo 1"
+          "alt": "Bathroom with lavender walls and a white vanity"
         },
         {
           "n": 14,
           "name": "photo-02",
-          "alt": "A Country Estate — Ottsville — photo 2"
+          "alt": "Dining area with a fireplace and pendant light"
         },
         {
           "n": 27,
           "name": "photo-03",
-          "alt": "A Country Estate — Ottsville — photo 3"
+          "alt": "Grey custom cabinetry with drawers"
         },
         {
           "n": 40,
           "name": "photo-04",
-          "alt": "A Country Estate — Ottsville — photo 4"
+          "alt": "Pond framed by evergreens and lawn"
         },
         {
           "n": 52,
           "name": "photo-05",
-          "alt": "A Country Estate — Ottsville — photo 5"
+          "alt": "Stone-edged pond with lush plantings"
         },
         {
           "n": 65,
           "name": "photo-06",
-          "alt": "A Country Estate — Ottsville — photo 6"
+          "alt": "Garden path leading to a tall evergreen"
         },
         {
           "n": 78,
           "name": "photo-07",
-          "alt": "A Country Estate — Ottsville — photo 7"
+          "alt": "Timber-framed eave with exposed beams"
         },
         {
           "n": 91,
           "name": "photo-08",
-          "alt": "A Country Estate — Ottsville — photo 8"
+          "alt": "Stone terrace and pool beside garden plantings"
         }
       ]
     }

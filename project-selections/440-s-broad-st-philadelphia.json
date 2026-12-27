@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "440 S Broad St in Philadelphia — listing photography for Valerie Patterson, October 2022.",
+  "description": "Real estate photography of 440 S Broad St, a high-rise residence with skyline views, a pool and a wine room in Philadelphia, PA, listed by Valerie Patterson and photographed by OM Media.",
   "intro": [
-    "Photographed for Valerie Patterson's listing in October 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 440 S Broad St in October 2022.",
+    "The photos show sweeping Center City views, a rooftop terrace at sunset, an indoor pool and hot tub, a white kitchen, a fireplace sitting room and a wine room."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "440 S Broad St, Philadelphia — photo 1"
+          "alt": "Aerial view over the city grid"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "440 S Broad St, Philadelphia — photo 2"
+          "alt": "Skyline view of Center City towers"
         },
         {
           "n": 24,
           "name": "photo-03",
-          "alt": "440 S Broad St, Philadelphia — photo 3"
+          "alt": "Rooftop terrace at sunset with city views"
         },
         {
           "n": 35,
           "name": "photo-04",
-          "alt": "440 S Broad St, Philadelphia — photo 4"
+          "alt": "Indoor pool with a hot tub and city windows"
         },
         {
           "n": 47,
           "name": "photo-05",
-          "alt": "440 S Broad St, Philadelphia — photo 5"
+          "alt": "White kitchen with city views"
         },
         {
           "n": 58,
           "name": "photo-06",
-          "alt": "440 S Broad St, Philadelphia — photo 6"
+          "alt": "Living room with a fireplace and dark wood built-ins"
         },
         {
           "n": 70,
           "name": "photo-07",
-          "alt": "440 S Broad St, Philadelphia — photo 7"
+          "alt": "View over rooftops toward the skyline"
         },
         {
           "n": 81,
           "name": "photo-08",
-          "alt": "440 S Broad St, Philadelphia — photo 8"
+          "alt": "Wine room with wood racks and glass doors"
         }
       ]
     }

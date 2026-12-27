@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-new-hope-december-2022",
-  title: "A Home in New Hope — December 2022",
+  title: "A Bright Colonial with Village Views — New Hope",
   description:
-    "A home in New Hope, photographed in December 2022.",
+    "Real estate photography of a white colonial with a white kitchen, game room and aerial views over New Hope, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in New Hope: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this New Hope, PA home in December 2022.",
+    "Highlights include a white colonial with a two-car garage, a bright dining room and kitchen, a game room and a twilight aerial of the town.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "White colonial with a two-car garage"),
+    image("main", "02-photo-02.jpg", "Dining area with a white table and chandelier"),
+    image("main", "03-photo-03.jpg", "White kitchen with an island and sunroom beyond"),
+    image("main", "04-photo-04.jpg", "Game room with a pool table and dining table"),
+    image("main", "05-photo-05.jpg", "Bedroom with green walls and a wooden bed"),
+    image("main", "06-photo-06.jpg", "Yard with a white fence and tall trees"),
+    image("main", "07-photo-07.jpg", "Aerial view of the home and its lot"),
+    image("main", "08-photo-08.jpg", "Twilight aerial view over town"),
   ],
 };

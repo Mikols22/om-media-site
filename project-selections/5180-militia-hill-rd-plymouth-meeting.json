@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "5180 Militia Hill Rd in Plymouth Meeting — listing photography for Wendie Steffens, October 2022.",
+  "description": "Real estate photography of 5180 Militia Hill Rd, a ranch-style home with a stone patio and fireplace on a wooded lot in Plymouth Meeting, PA, listed by Wendie Steffens and photographed by OM Media.",
   "intro": [
-    "Photographed for Wendie Steffens's listing in October 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 5180 Militia Hill Rd in October 2022.",
+    "The photos show a home set among mature trees, a stone patio and lawn, a living room with a fireplace and dark floors, and bright white bathrooms."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "5180 Militia Hill Rd, Plymouth Meeting — photo 1"
+          "alt": "Aerial view of the home among mature trees"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "5180 Militia Hill Rd, Plymouth Meeting — photo 2"
+          "alt": "Front of the home with landscaping"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "5180 Militia Hill Rd, Plymouth Meeting — photo 3"
+          "alt": "Stone patio overlooking the lawn"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "5180 Militia Hill Rd, Plymouth Meeting — photo 4"
+          "alt": "Living room with a fireplace and dark wood floors"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "5180 Militia Hill Rd, Plymouth Meeting — photo 5"
+          "alt": "White bathroom with a vanity and shower"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "5180 Militia Hill Rd, Plymouth Meeting — photo 6"
+          "alt": "Room with dark floors and a ceiling fan"
         },
         {
           "n": 50,
           "name": "photo-07",
-          "alt": "5180 Militia Hill Rd, Plymouth Meeting — photo 7"
+          "alt": "Bathroom with a double vanity"
         },
         {
           "n": 58,
           "name": "photo-08",
-          "alt": "5180 Militia Hill Rd, Plymouth Meeting — photo 8"
+          "alt": "Attic room with a sloped ceiling"
         }
       ]
     }

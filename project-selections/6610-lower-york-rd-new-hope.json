@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6610 Lower York Rd in New Hope — listing photography for Stefan Dahlmark, January 2023.",
+  "description": "Real estate photography of 6610 Lower York Rd, a commercial building with salon and treatment rooms in New Hope, PA, listed by Stefan Dahlmark and photographed by OM Media.",
   "intro": [
-    "Photographed for Stefan Dahlmark's listing in January 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 6610 Lower York Rd in January 2023, including a twilight exterior.",
+    "The photos show a glowing storefront, a parking lot, salon stations with large mirrors, a lounge with a window seat and bright treatment rooms."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "6610 Lower York Rd, New Hope — photo 1"
+          "alt": "Twilight exterior of the building glowing with interior light"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "6610 Lower York Rd, New Hope — photo 2"
+          "alt": "Aerial view of the building and its parking lot"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "6610 Lower York Rd, New Hope — photo 3"
+          "alt": "Reception area with a table, chairs and pendant lights"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "6610 Lower York Rd, New Hope — photo 4"
+          "alt": "Salon stations with tall framed mirrors and styling chairs"
         },
         {
           "n": 31,
           "name": "photo-05",
-          "alt": "6610 Lower York Rd, New Hope — photo 5"
+          "alt": "Lounge with a grey cushioned window seat"
         },
         {
           "n": 38,
           "name": "photo-06",
-          "alt": "6610 Lower York Rd, New Hope — photo 6"
+          "alt": "Treatment room with a blue accent wall and a white railing"
         },
         {
           "n": 46,
           "name": "photo-07",
-          "alt": "6610 Lower York Rd, New Hope — photo 7"
+          "alt": "Treatment room with a reclining chair and sconce"
         },
         {
           "n": 53,
           "name": "photo-08",
-          "alt": "6610 Lower York Rd, New Hope — photo 8"
+          "alt": "Front of the building with its covered entrance and signage"
         }
       ]
     }

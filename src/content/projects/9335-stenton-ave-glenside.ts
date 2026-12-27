@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "9335-stenton-ave-glenside",
   title: "9335 Stenton Ave, Glenside",
   description:
-    "9335 Stenton Ave in Glenside — listing photography for Franz Rabauer, November 2022.",
+    "Real estate photography of 9335 Stenton Ave, a white center-hall colonial with a red dining room and fireplace in Glenside, PA, listed by Franz Rabauer and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Franz Rabauer's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 9335 Stenton Ave in November 2022.",
+    "The photos show a white colonial on a sunny lawn, a red dining room with wainscoting and a brass chandelier, built-in shelving, a fireplace room and a spacious lower level.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "9335 Stenton Ave, Glenside — photo 1"),
-    image("main", "02-photo-02.jpg", "9335 Stenton Ave, Glenside — photo 2"),
-    image("main", "03-photo-03.jpg", "9335 Stenton Ave, Glenside — photo 3"),
-    image("main", "04-photo-04.jpg", "9335 Stenton Ave, Glenside — photo 4"),
-    image("main", "05-photo-05.jpg", "9335 Stenton Ave, Glenside — photo 5"),
-    image("main", "06-photo-06.jpg", "9335 Stenton Ave, Glenside — photo 6"),
-    image("main", "07-photo-07.jpg", "9335 Stenton Ave, Glenside — photo 7"),
-    image("main", "08-photo-08.jpg", "9335 Stenton Ave, Glenside — photo 8"),
+    image("main", "01-photo-01.jpg", "White colonial home on a sunny lawn"),
+    image("main", "02-photo-02.jpg", "Dining room with red walls, white wainscoting and a brass chandelier"),
+    image("main", "03-photo-03.jpg", "Built-in white shelving beside a checkerboard floor"),
+    image("main", "04-photo-04.jpg", "Bedroom with hardwood floors and a ceiling fan"),
+    image("main", "05-photo-05.jpg", "Entry hall with a white staircase and hardwood floors"),
+    image("main", "06-photo-06.jpg", "Roofline and chimney against blue sky"),
+    image("main", "07-photo-07.jpg", "Room with a brick fireplace and twin windows"),
+    image("main", "08-photo-08.jpg", "Finished lower level with painted ceiling joists"),
   ],
 };

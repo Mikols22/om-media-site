@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "730 Church Rd in St Davids — listing photography for Ali Ogelsby, September 2022.",
+  "description": "Real estate photography of 730 Church Rd, a white home with arched windows, fireplaces and a patio in St Davids, PA, listed by Ali Ogelsby and photographed by OM Media.",
   "intro": [
-    "Photographed for Ali Ogelsby's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 730 Church Rd in September 2022.",
+    "The photos show a bedroom with built-in shelves and an arched window, a living room with a fireplace, a green powder room, a stone-fireplace family room and a patio with a pergola."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "730 Church Rd, St Davids — photo 1"
+          "alt": "Bedroom with an arched window and built-in shelves"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "730 Church Rd, St Davids — photo 2"
+          "alt": "Living room with a fireplace and blue chair"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "730 Church Rd, St Davids — photo 3"
+          "alt": "Powder room with green walls and dark counter"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "730 Church Rd, St Davids — photo 4"
+          "alt": "Family room with a stone fireplace and arched window"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "730 Church Rd, St Davids — photo 5"
+          "alt": "Family room seen from the stair railing"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "730 Church Rd, St Davids — photo 6"
+          "alt": "Attic room with a dining table and sitting area"
         },
         {
           "n": 42,
           "name": "photo-07",
-          "alt": "730 Church Rd, St Davids — photo 7"
+          "alt": "Patio with an umbrella and pergola"
         },
         {
           "n": 49,
           "name": "photo-08",
-          "alt": "730 Church Rd, St Davids — photo 8"
+          "alt": "White home with a gravel drive"
         }
       ]
     }

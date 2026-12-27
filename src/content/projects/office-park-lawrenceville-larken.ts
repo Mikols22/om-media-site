@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "office-park-lawrenceville-larken",
   title: "An Office Park — Lawrenceville",
   description:
-    "An office park in Lawrenceville owned by Larken Associates, photographed from the air in autumn.",
+    "Aerial and commercial photography of an office park in Lawrenceville, NJ, owned by Larken Associates and photographed by OM Media in autumn.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Aerials and ground views of a low-rise office campus among the trees.",
+    "OM Media photographed this Larken Associates office park in November 2022.",
+    "The photos show low brick office buildings, landscaped parking and the surrounding autumn colour from above.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "An Office Park — Lawrenceville — photo 1"),
-    image("main", "02-photo-02.jpg", "An Office Park — Lawrenceville — photo 2"),
-    image("main", "03-photo-03.jpg", "An Office Park — Lawrenceville — photo 3"),
-    image("main", "04-photo-04.jpg", "An Office Park — Lawrenceville — photo 4"),
-    image("main", "05-photo-05.jpg", "An Office Park — Lawrenceville — photo 5"),
-    image("main", "06-photo-06.jpg", "An Office Park — Lawrenceville — photo 6"),
-    image("main", "07-photo-07.jpg", "An Office Park — Lawrenceville — photo 7"),
-    image("main", "08-photo-08.jpg", "An Office Park — Lawrenceville — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the office park in autumn foliage"),
+    image("main", "02-photo-02.jpg", "Aerial view of the buildings and parking lots"),
+    image("main", "03-photo-03.jpg", "Brick office building with red autumn trees"),
+    image("main", "04-photo-04.jpg", "Aerial view of the campus and its surroundings"),
+    image("main", "05-photo-05.jpg", "Low brick office building and parking"),
+    image("main", "06-photo-06.jpg", "Brick buildings along a landscaped lot"),
+    image("main", "07-photo-07.jpg", "Brick building beside a playground"),
+    image("main", "08-photo-08.jpg", "Office building and parking under blue sky"),
   ],
 };

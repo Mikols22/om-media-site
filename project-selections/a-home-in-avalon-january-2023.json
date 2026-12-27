@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-avalon-january-2023",
-  "title": "A Home in Avalon — January 2023",
+  "title": "A Crisp Navy-and-White Kitchen — Avalon",
   "type": "Commercial",
   "locality": "Avalon, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Avalon, photographed in January 2023.",
+  "description": "Real estate photography of a bright navy-and-white kitchen in a shore home in Avalon, NJ, photographed by OM Media.",
   "intro": [
-    "Residential photography in Avalon: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Avalon, NJ home in January 2023.",
+    "The photos focus on a white kitchen with a large island, navy bar stools and cabinetry, and blue glass pendant lights."
   ],
   "shoots": [
     {
@@ -27,27 +28,27 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Avalon — photo 1"
+          "alt": "Kitchen view toward a glass door, with navy cabinets, white counters and a large framed coastal print"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A home in Avalon — photo 2"
+          "alt": "White kitchen island with four navy bar stools beneath blue glass pendant lights"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "A home in Avalon — photo 3"
+          "alt": "White range wall with a stainless steel oven and a wood-trimmed hood"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "A home in Avalon — photo 4"
+          "alt": "Long white island with seating under pendant lights, windows along the back wall"
         },
         {
           "n": 5,
           "name": "photo-05",
-          "alt": "A home in Avalon — photo 5"
+          "alt": "Navy glass-front cabinets beside a white counter and a striped runner"
         }
       ]
     }

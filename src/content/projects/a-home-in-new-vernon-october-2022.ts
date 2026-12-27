@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-new-vernon-october-2022",
-  title: "A Home in New Vernon — October 2022",
+  title: "A Stone Manor in Autumn Colour — New Vernon",
   description:
-    "A home in New Vernon, photographed in October 2022.",
+    "Real estate photography of a stone manor with a library, grand staircase and chef's kitchen on wooded grounds in New Vernon, NJ, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in New Vernon: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this New Vernon, NJ estate in October 2022.",
+    "Highlights include a stone manor framed by autumn foliage, a wood-panelled library, a sweeping staircase and a large white kitchen with a long island.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in New Vernon — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in New Vernon — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in New Vernon — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in New Vernon — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in New Vernon — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in New Vernon — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in New Vernon — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in New Vernon — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the stone manor in autumn foliage"),
+    image("main", "02-photo-02.jpg", "Dormer and cedar roof among autumn leaves"),
+    image("main", "03-photo-03.jpg", "Stone manor with a front lawn and gravel drive"),
+    image("main", "04-photo-04.jpg", "Stone garage wing with multiple doors"),
+    image("main", "05-photo-05.jpg", "Kitchen faucet over a stone sink"),
+    image("main", "06-photo-06.jpg", "Wood-panelled library with leather chairs and built-ins"),
+    image("main", "07-photo-07.jpg", "Grand staircase with a runner and hardwood floors"),
+    image("main", "08-photo-08.jpg", "White kitchen with a long island, bar stools and beams"),
   ],
 };

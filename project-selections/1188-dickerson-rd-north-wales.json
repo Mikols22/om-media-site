@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1188 Dickerson Rd in North Wales — listing photography for Wendie Steffens, September 2022.",
+  "description": "Real estate photography of 1188 Dickerson Rd, a stone-front colonial on a large lawn in North Wales, PA, listed by Wendie Steffens and photographed by OM Media.",
   "intro": [
-    "Photographed for Wendie Steffens's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1188 Dickerson Rd in September 2022.",
+    "The photos show a stone-front colonial on a broad lawn, a wood kitchen, a dining room with a chandelier, a floral-papered powder room and bright rooms with hardwood floors."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1188 Dickerson Rd, North Wales — photo 1"
+          "alt": "Garage entry with a laundry area and hallway"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "1188 Dickerson Rd, North Wales — photo 2"
+          "alt": "Kitchen with wood cabinets and stainless appliances"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "1188 Dickerson Rd, North Wales — photo 3"
+          "alt": "Dining room with hardwood floors and a chandelier"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "1188 Dickerson Rd, North Wales — photo 4"
+          "alt": "Hallway with patterned wallpaper and a carved post"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "1188 Dickerson Rd, North Wales — photo 5"
+          "alt": "Powder room with pink floral wallpaper"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "1188 Dickerson Rd, North Wales — photo 6"
+          "alt": "Room with hardwood floors and a window unit"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "1188 Dickerson Rd, North Wales — photo 7"
+          "alt": "Colonial home on a broad green lawn"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "1188 Dickerson Rd, North Wales — photo 8"
+          "alt": "Stone-front colonial with a garage"
         }
       ]
     }

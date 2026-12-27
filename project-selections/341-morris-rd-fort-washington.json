@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "341 Morris Rd in Fort Washington — listing photography for Wendie Steffens, September 2022.",
+  "description": "Real estate photography of 341 Morris Rd, a renovated home with a white kitchen and hardwood floors in Fort Washington, PA, listed by Wendie Steffens and photographed by OM Media.",
   "intro": [
-    "Photographed for Wendie Steffens's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 341 Morris Rd in September 2022.",
+    "The photos show a red front door and white staircase, freshly painted rooms with hardwood floors, a white kitchen beside exposed brick and a bath with a navy vanity."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "341 Morris Rd, Fort Washington — photo 1"
+          "alt": "Entry with a red door and white staircase"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "341 Morris Rd, Fort Washington — photo 2"
+          "alt": "Staircase and hall with hardwood floors"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "341 Morris Rd, Fort Washington — photo 3"
+          "alt": "Open room with a view to the kitchen"
         },
         {
           "n": 8,
           "name": "photo-04",
-          "alt": "341 Morris Rd, Fort Washington — photo 4"
+          "alt": "White kitchen beside an exposed brick wall"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "341 Morris Rd, Fort Washington — photo 5"
+          "alt": "Stacked washer and dryer by a white door"
         },
         {
           "n": 13,
           "name": "photo-06",
-          "alt": "341 Morris Rd, Fort Washington — photo 6"
+          "alt": "Room with a woven pendant and windows"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "341 Morris Rd, Fort Washington — photo 7"
+          "alt": "Bathroom with a navy vanity and marble floor"
         },
         {
           "n": 18,
           "name": "photo-08",
-          "alt": "341 Morris Rd, Fort Washington — photo 8"
+          "alt": "Bright room with a woven pendant and hardwood floors"
         }
       ]
     }

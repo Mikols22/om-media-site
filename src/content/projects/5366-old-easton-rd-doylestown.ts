@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "5366-old-easton-rd-doylestown",
   title: "5366 Old Easton Rd, Doylestown",
   description:
-    "5366 Old Easton Rd in Doylestown — listing photography for Marissa Holmes, September 2022.",
+    "Real estate photography of 5366 Old Easton Rd, a new white farmhouse-style home with a white kitchen and open-plan living in Doylestown, PA, listed by Marissa Holmes and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Marissa Holmes's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 5366 Old Easton Rd in September 2022.",
+    "The photos show a white farmhouse-style home on open land, bright rooms with wide-plank floors and tall windows, and a white kitchen with a dark island and brass pendants.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "5366 Old Easton Rd, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "5366 Old Easton Rd, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "5366 Old Easton Rd, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "5366 Old Easton Rd, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "5366 Old Easton Rd, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "5366 Old Easton Rd, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "5366 Old Easton Rd, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "5366 Old Easton Rd, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "White farmhouse-style home on open land"),
+    image("main", "02-photo-02.jpg", "Bright living space with sliding doors and tall windows"),
+    image("main", "03-photo-03.jpg", "Room with wide-plank floors and a ceiling fan"),
+    image("main", "04-photo-04.jpg", "Upstairs landing with a black railing"),
+    image("main", "05-photo-05.jpg", "Entry with white double doors"),
+    image("main", "06-photo-06.jpg", "White kitchen with a dark island and bar stools"),
+    image("main", "07-photo-07.jpg", "Kitchen island with stools beneath a pendant"),
+    image("main", "08-photo-08.jpg", "White kitchen with a range and lantern pendant"),
   ],
 };

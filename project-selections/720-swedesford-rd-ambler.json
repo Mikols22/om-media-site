@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "720 Swedesford Rd in Ambler — listing photography for Cary Simons, September 2022.",
+  "description": "Real estate photography of 720 Swedesford Rd, a home set among wooded grounds and gardens in Ambler, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 720 Swedesford Rd in September 2022.",
+    "The photos show aerial views of the leafy property, a dining room with a fireplace and green velvet chairs, and the home's white exterior with red shutters."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "720 Swedesford Rd, Ambler — photo 1"
+          "alt": "Aerial view of the home among trees"
         },
         {
           "n": 27,
           "name": "photo-02",
-          "alt": "720 Swedesford Rd, Ambler — photo 2"
+          "alt": "Marble-tiled shower"
         },
         {
           "n": 54,
           "name": "photo-03",
-          "alt": "720 Swedesford Rd, Ambler — photo 3"
+          "alt": "Aerial view over wooded countryside"
         },
         {
           "n": 80,
           "name": "photo-04",
-          "alt": "720 Swedesford Rd, Ambler — photo 4"
+          "alt": "Garden beneath a large tree"
         },
         {
           "n": 107,
           "name": "photo-05",
-          "alt": "720 Swedesford Rd, Ambler — photo 5"
+          "alt": "Aerial view of the property and surrounding green land"
         },
         {
           "n": 133,
           "name": "photo-06",
-          "alt": "720 Swedesford Rd, Ambler — photo 6"
+          "alt": "Dining room with a fireplace and green velvet chairs"
         },
         {
           "n": 160,
           "name": "photo-07",
-          "alt": "720 Swedesford Rd, Ambler — photo 7"
+          "alt": "Room with a window and tiled floor"
         },
         {
           "n": 186,
           "name": "photo-08",
-          "alt": "720 Swedesford Rd, Ambler — photo 8"
+          "alt": "White exterior with red shutters and a lawn"
         }
       ]
     }

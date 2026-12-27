@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-doylestown-august-2022",
-  title: "A Home in Doylestown — August 2022",
+  title: "A Bright Family Townhome — Doylestown",
   description:
-    "A home in Doylestown, photographed in August 2022.",
+    "Real estate photography of a family townhome with an open kitchen and brick patio in Doylestown, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Doylestown, PA home in August 2022.",
+    "The photos show bright bedrooms with ceiling fans, a family room with a sectional, a kitchen with pendant lights and a fenced brick patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Bedroom with a ceiling fan and dresser"),
+    image("main", "02-photo-02.jpg", "Bedroom with a dark wood bed and window"),
+    image("main", "03-photo-03.jpg", "Family room with a sectional and staircase"),
+    image("main", "04-photo-04.jpg", "Bedroom with plaid bedding and a large window"),
+    image("main", "05-photo-05.jpg", "Kitchen with wood cabinets and pendant lights"),
+    image("main", "06-photo-06.jpg", "Powder room with mint-green walls and pedestal sink"),
+    image("main", "07-photo-07.jpg", "Fenced brick patio with an umbrella"),
+    image("main", "08-photo-08.jpg", "Front of the townhome with landscaping"),
   ],
 };

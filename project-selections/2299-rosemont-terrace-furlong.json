@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2299 Rosemont Terrace in Furlong — listing photography for Cary Simons, January 2023.",
+  "description": "Real estate photography of 2299 Rosemont Terrace, a brick townhome with a deck, stone fireplace and community pool in Furlong, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in January 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2299 Rosemont Terrace in January 2023.",
+    "The photos show a red-brick townhome, a living room with a stone fireplace and vaulted ceiling, a sunny deck and a community pool."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2299 Rosemont Terrace, Furlong — photo 1"
+          "alt": "Red-brick townhome with a white front door and garage"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "2299 Rosemont Terrace, Furlong — photo 2"
+          "alt": "Living and dining area with dark furniture"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "2299 Rosemont Terrace, Furlong — photo 3"
+          "alt": "Rear deck with railing overlooking trees"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "2299 Rosemont Terrace, Furlong — photo 4"
+          "alt": "Bedroom with a ceiling fan and closet"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "2299 Rosemont Terrace, Furlong — photo 5"
+          "alt": "Bedroom with a bed beneath a window"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "2299 Rosemont Terrace, Furlong — photo 6"
+          "alt": "Glass door opening to a garden and lawn"
         },
         {
           "n": 27,
           "name": "photo-07",
-          "alt": "2299 Rosemont Terrace, Furlong — photo 7"
+          "alt": "Living room with a stone fireplace and vaulted ceiling"
         },
         {
           "n": 31,
           "name": "photo-08",
-          "alt": "2299 Rosemont Terrace, Furlong — photo 8"
+          "alt": "Community pool under blue sky"
         }
       ]
     }

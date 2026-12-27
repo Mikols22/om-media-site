@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-morrisville-january-2023",
-  "title": "A Home in Morrisville — January 2023",
+  "title": "A Stately Colonial with a Media Room — Morrisville",
   "type": "Commercial",
   "locality": "Morrisville, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Morrisville, photographed in January 2023.",
+  "description": "Real estate photography of a stately colonial with a finished lower level and an open family room in Morrisville, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Morrisville: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Morrisville, PA home in January 2023.",
+    "Highlights include a two-story colonial with a manicured lawn, a finished lower level with a home office and media area, a family room with a fireplace and a primary bath with a soaking tub."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Morrisville — photo 1"
+          "alt": "Two-story colonial with a manicured front lawn"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A home in Morrisville — photo 2"
+          "alt": "Lower-level home office with a desk and patterned rug"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "A home in Morrisville — photo 3"
+          "alt": "Finished lower level with a wall-mounted TV and a bar area"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "A home in Morrisville — photo 4"
+          "alt": "Family room with a fireplace, built-ins and leather sectional"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "A home in Morrisville — photo 5"
+          "alt": "Kitchen with white cabinets, a granite island and a stone fireplace"
         },
         {
           "n": 29,
           "name": "photo-06",
-          "alt": "A home in Morrisville — photo 6"
+          "alt": "Primary bedroom with grey carpet and a bed by the windows"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "A home in Morrisville — photo 7"
+          "alt": "Primary bath with a soaking tub and glass shower"
         },
         {
           "n": 40,
           "name": "photo-08",
-          "alt": "A home in Morrisville — photo 8"
+          "alt": "Rear of the home with a deck and wide lawn"
         }
       ]
     }

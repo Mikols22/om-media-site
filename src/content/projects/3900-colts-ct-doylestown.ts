@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3900-colts-ct-doylestown",
   title: "3900 Colts Ct, Doylestown",
   description:
-    "3900 Colts Ct in Doylestown — listing photography for Stacy Hilman, October 2022.",
+    "Real estate photography of 3900 Colts Ct, a brick-front colonial with a fireplace family room on a landscaped lot in Doylestown, PA, listed by Stacy Hilman and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stacy Hilman's listing in October 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3900 Colts Ct in October 2022.",
+    "The photos show a brick-front colonial on a corner lawn, a sage-green office, a family room with a fireplace, a dining room with a chandelier and a blue bedroom.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3900 Colts Ct, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "3900 Colts Ct, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "3900 Colts Ct, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "3900 Colts Ct, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "3900 Colts Ct, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "3900 Colts Ct, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "3900 Colts Ct, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "3900 Colts Ct, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick-front colonial on a green lawn"),
+    image("main", "02-photo-02.jpg", "Office with sage-green walls and a staircase view"),
+    image("main", "03-photo-03.jpg", "Family room with a fireplace and sofa"),
+    image("main", "04-photo-04.jpg", "Dining room with a wood table and chandelier"),
+    image("main", "05-photo-05.jpg", "Bedroom with a ceiling fan and windows"),
+    image("main", "06-photo-06.jpg", "Bedroom with blue walls and double doors"),
+    image("main", "07-photo-07.jpg", "Rear of the home with a deep lawn"),
+    image("main", "08-photo-08.jpg", "Aerial view of the home among trees"),
   ],
 };

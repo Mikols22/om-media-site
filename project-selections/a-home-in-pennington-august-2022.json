@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-pennington-august-2022",
-  "title": "A Home in Pennington — August 2022",
+  "title": "A Blue Colonial with a Pool Terrace — Pennington",
   "type": "Commercial",
   "locality": "Pennington, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Pennington, photographed in August 2022.",
+  "description": "Real estate photography of a blue colonial with a library-style living room, white kitchen and pool terrace in Pennington, NJ, photographed by OM Media.",
   "intro": [
-    "Residential photography in Pennington: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Pennington, NJ home in August 2022.",
+    "Highlights include a blue colonial on a wide lawn, a living room with built-in bookshelves and a fireplace, a white kitchen with an island and a pool with a pergola terrace."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Pennington — photo 1"
+          "alt": "Blue colonial on a wide lawn"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "A home in Pennington — photo 2"
+          "alt": "Living room with built-in bookshelves and a fireplace"
         },
         {
           "n": 23,
           "name": "photo-03",
-          "alt": "A home in Pennington — photo 3"
+          "alt": "White kitchen with a granite island and stools"
         },
         {
           "n": 34,
           "name": "photo-04",
-          "alt": "A home in Pennington — photo 4"
+          "alt": "Sitting room with a daybed and plaid pillows"
         },
         {
           "n": 45,
           "name": "photo-05",
-          "alt": "A home in Pennington — photo 5"
+          "alt": "Bedroom with a metal bed and dresser"
         },
         {
           "n": 56,
           "name": "photo-06",
-          "alt": "A home in Pennington — photo 6"
+          "alt": "Bathroom with a glass shower and blue walls"
         },
         {
           "n": 67,
           "name": "photo-07",
-          "alt": "A home in Pennington — photo 7"
+          "alt": "Pool and terrace with a pergola and umbrellas"
         },
         {
           "n": 78,
           "name": "photo-08",
-          "alt": "A home in Pennington — photo 8"
+          "alt": "Driveway and garage with a basketball hoop"
         }
       ]
     }

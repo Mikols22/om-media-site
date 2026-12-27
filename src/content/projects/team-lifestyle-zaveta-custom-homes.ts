@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "team-lifestyle-zaveta-custom-homes",
   title: "Team Lifestyle — Zaveta Custom Homes",
   description:
-    "Relaxed lifestyle pictures of the Zaveta Custom Homes family and team, on a farm in Upper Black Eddy.",
+    "Lifestyle photography of the Zaveta Custom Homes family and team on a farm in Upper Black Eddy, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -48,21 +48,22 @@ export const project: Project = {
   ],
 
   intro: [
-    "Two autumn sessions on the land behind one of Zaveta's projects: an antique sleigh, the hay fields and the people behind the company, photographed for the brand's story.",
+    "OM Media photographed the Zaveta Custom Homes team in October 2021 and October 2022.",
+    "The relaxed portraits are set around stone barn walls, Dutch stable doors, an antique carriage, large old trees and a golden meadow.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Team Lifestyle — Zaveta Custom Homes — photo 1"),
-    image("main", "02-photo-02.jpg", "Team Lifestyle — Zaveta Custom Homes — photo 2"),
-    image("main", "03-photo-03.jpg", "Team Lifestyle — Zaveta Custom Homes — photo 3"),
-    image("main", "04-photo-04.jpg", "Team Lifestyle — Zaveta Custom Homes — photo 4"),
-    image("main", "05-photo-05.jpg", "Team Lifestyle — Zaveta Custom Homes — photo 5"),
-    image("main", "06-photo-06.jpg", "Team Lifestyle — Zaveta Custom Homes — photo 6"),
-    image("s408203", "01-photo-01.jpg", "Team Lifestyle — Zaveta Custom Homes — photo 1"),
-    image("s408203", "02-photo-02.jpg", "Team Lifestyle — Zaveta Custom Homes — photo 2"),
-    image("s408203", "03-photo-03.jpg", "Team Lifestyle — Zaveta Custom Homes — photo 3"),
-    image("s408203", "04-photo-04.jpg", "Team Lifestyle — Zaveta Custom Homes — photo 4"),
-    image("s408203", "05-photo-05.jpg", "Team Lifestyle — Zaveta Custom Homes — photo 5"),
-    image("s408203", "06-photo-06.jpg", "Team Lifestyle — Zaveta Custom Homes — photo 6"),
+    image("main", "01-photo-01.jpg", "Family portrait beneath a large tree"),
+    image("main", "02-photo-02.jpg", "Family smiling over a wooden Dutch stable door"),
+    image("main", "03-photo-03.jpg", "Family standing in front of a stone wall"),
+    image("main", "04-photo-04.jpg", "Couple holding a toddler in front of a barn"),
+    image("main", "05-photo-05.jpg", "Family leaning over a stable door"),
+    image("main", "06-photo-06.jpg", "Child standing beneath a large tree"),
+    image("s408203", "01-photo-01.jpg", "Family seated in an antique carriage beside a stone barn"),
+    image("s408203", "02-photo-02.jpg", "Family together at a wooden stable door"),
+    image("s408203", "03-photo-03.jpg", "Couple holding a child in a golden meadow"),
+    image("s408203", "04-photo-04.jpg", "Family beside a large tree trunk"),
+    image("s408203", "05-photo-05.jpg", "Couple standing in the meadow by a tree"),
+    image("s408203", "06-photo-06.jpg", "Smiling toddler held close by a family member"),
   ],
 };

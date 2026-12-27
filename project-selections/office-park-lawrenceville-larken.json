@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "An office park in Lawrenceville owned by Larken Associates, photographed from the air in autumn.",
+  "description": "Aerial and commercial photography of an office park in Lawrenceville, NJ, owned by Larken Associates and photographed by OM Media in autumn.",
   "intro": [
-    "Aerials and ground views of a low-rise office campus among the trees."
+    "OM Media photographed this Larken Associates office park in November 2022.",
+    "The photos show low brick office buildings, landscaped parking and the surrounding autumn colour from above."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "An Office Park — Lawrenceville — photo 1"
+          "alt": "Aerial view of the office park in autumn foliage"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "An Office Park — Lawrenceville — photo 2"
+          "alt": "Aerial view of the buildings and parking lots"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "An Office Park — Lawrenceville — photo 3"
+          "alt": "Brick office building with red autumn trees"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "An Office Park — Lawrenceville — photo 4"
+          "alt": "Aerial view of the campus and its surroundings"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "An Office Park — Lawrenceville — photo 5"
+          "alt": "Low brick office building and parking"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "An Office Park — Lawrenceville — photo 6"
+          "alt": "Brick buildings along a landscaped lot"
         },
         {
           "n": 23,
           "name": "photo-07",
-          "alt": "An Office Park — Lawrenceville — photo 7"
+          "alt": "Brick building beside a playground"
         },
         {
           "n": 27,
           "name": "photo-08",
-          "alt": "An Office Park — Lawrenceville — photo 8"
+          "alt": "Office building and parking under blue sky"
         }
       ]
     }

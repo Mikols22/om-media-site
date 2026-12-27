@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1830 Rittenhouse Square in Philadelphia — listing photography for Alon Seltzer, November 2022.",
+  "description": "Real estate photography of 1830 Rittenhouse Square, a designer residence with a marble kitchen, fireplace and luxurious baths in Philadelphia, PA, listed by Alon Seltzer and photographed by OM Media.",
   "intro": [
-    "Photographed for Alon Seltzer's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1830 Rittenhouse Square in November 2022.",
+    "The photos show a grand living room with a chandelier and medallion ceiling, a marble kitchen with brass fixtures, a fireplace sitting room and a navy bedroom."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1830 Rittenhouse Square, Philadelphia — photo 1"
+          "alt": "Grand living room with a chandelier and ornate ceiling"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "1830 Rittenhouse Square, Philadelphia — photo 2"
+          "alt": "Marble kitchen with brass fixtures and colourful canisters on open shelves"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "1830 Rittenhouse Square, Philadelphia — photo 3"
+          "alt": "Glass-paned doors with light wood frames"
         },
         {
           "n": 26,
           "name": "photo-04",
-          "alt": "1830 Rittenhouse Square, Philadelphia — photo 4"
+          "alt": "Sitting room with a fireplace and geometric rug"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "1830 Rittenhouse Square, Philadelphia — photo 5"
+          "alt": "Marble shower with glass enclosure"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "1830 Rittenhouse Square, Philadelphia — photo 6"
+          "alt": "Kitchen with light wood cabinets and a dining table"
         },
         {
           "n": 51,
           "name": "photo-07",
-          "alt": "1830 Rittenhouse Square, Philadelphia — photo 7"
+          "alt": "Marble bathroom with a glass shower and sconces"
         },
         {
           "n": 59,
           "name": "photo-08",
-          "alt": "1830 Rittenhouse Square, Philadelphia — photo 8"
+          "alt": "Bedroom with navy walls and a tufted bed"
         }
       ]
     }

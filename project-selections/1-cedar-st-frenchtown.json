@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1 Cedar St in Frenchtown — listing photography for Dana Lansing, November 2022.",
+  "description": "Real estate photography of 1 Cedar St, a stone farmhouse with a front porch and autumn gardens in Frenchtown, NJ, listed by Dana Lansing and photographed by OM Media.",
   "intro": [
-    "Photographed for Dana Lansing's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1 Cedar St in November 2022.",
+    "The photos show a stone farmhouse among autumn trees, wooden double front doors, sunny rooms with hardwood floors and a bright bedroom."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1 Cedar St, Frenchtown — photo 1"
+          "alt": "Stone farmhouse with a front porch among autumn trees"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "1 Cedar St, Frenchtown — photo 2"
+          "alt": "Wooden double doors and an orb pendant in the entry"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "1 Cedar St, Frenchtown — photo 3"
+          "alt": "Sunny office with a desk and a view into the kitchen"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "1 Cedar St, Frenchtown — photo 4"
+          "alt": "Bedroom with blue accents and hardwood floors"
         },
         {
           "n": 32,
           "name": "photo-05",
-          "alt": "1 Cedar St, Frenchtown — photo 5"
+          "alt": "Open living space with a wood table and woven pendant"
         },
         {
           "n": 40,
           "name": "photo-06",
-          "alt": "1 Cedar St, Frenchtown — photo 6"
+          "alt": "Stone farmhouse above a stone retaining wall"
         },
         {
           "n": 48,
           "name": "photo-07",
-          "alt": "1 Cedar St, Frenchtown — photo 7"
+          "alt": "Front of the farmhouse framed by autumn foliage"
         },
         {
           "n": 56,
           "name": "photo-08",
-          "alt": "1 Cedar St, Frenchtown — photo 8"
+          "alt": "Side view of the farmhouse and its wraparound porch"
         }
       ]
     }

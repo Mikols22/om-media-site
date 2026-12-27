@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "69-avalon-ct-doylestown",
   title: "69 Avalon Ct, Doylestown",
   description:
-    "69 Avalon Ct in Doylestown — listing photography for Stacy Hilman, November 2022.",
+    "Real estate photography of 69 Avalon Ct, a townhome with a white kitchen and fireplace living room in Doylestown, PA, listed by Stacy Hilman and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stacy Hilman's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 69 Avalon Ct in November 2022.",
+    "The photos show a townhome in an autumn community, a breakfast nook with shutters, a dining room, a living room with a fireplace and a white kitchen with marble counters.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "69 Avalon Ct, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "69 Avalon Ct, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "69 Avalon Ct, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "69 Avalon Ct, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "69 Avalon Ct, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "69 Avalon Ct, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "69 Avalon Ct, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "69 Avalon Ct, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Townhome row with garages under blue sky"),
+    image("main", "02-photo-02.jpg", "Community entrance sign among autumn plantings"),
+    image("main", "03-photo-03.jpg", "Breakfast nook with a round table and plantation shutters"),
+    image("main", "04-photo-04.jpg", "Dining room with a chandelier and white walls"),
+    image("main", "05-photo-05.jpg", "Living room with a fireplace and white sofas"),
+    image("main", "06-photo-06.jpg", "Bedroom with a four-poster bed and hardwood floors"),
+    image("main", "07-photo-07.jpg", "Marble counter with plants and a window"),
+    image("main", "08-photo-08.jpg", "White kitchen with stainless range and microwave"),
   ],
 };

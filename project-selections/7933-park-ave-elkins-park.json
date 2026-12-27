@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "7933 Park Ave in Elkins Park — listing photography for Team Whetzel, October 2022.",
+  "description": "Real estate photography of 7933 Park Ave, a white home on lush, garden-filled grounds in Elkins Park, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in October 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 7933 Park Ave in October 2022.",
+    "The photos show a gabled white home on a sweeping lawn, a gracious front entry and wooded gardens with winding stone paths."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "7933 Park Ave, Elkins Park — photo 1"
+          "alt": "White gabled home on a broad lawn with a large tree"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "7933 Park Ave, Elkins Park — photo 2"
+          "alt": "Front entry with a double door and plantings"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "7933 Park Ave, Elkins Park — photo 3"
+          "alt": "Aerial view of the home among colourful trees"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "7933 Park Ave, Elkins Park — photo 4"
+          "alt": "Stone path along a lush garden"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "7933 Park Ave, Elkins Park — photo 5"
+          "alt": "Wooded backyard with a lawn and shed"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "7933 Park Ave, Elkins Park — photo 6"
+          "alt": "Garden lawn bordered by tall trees"
         },
         {
           "n": 29,
           "name": "photo-07",
-          "alt": "7933 Park Ave, Elkins Park — photo 7"
+          "alt": "Side of the home with a green staircase"
         },
         {
           "n": 34,
           "name": "photo-08",
-          "alt": "7933 Park Ave, Elkins Park — photo 8"
+          "alt": "Garden path through dense greenery"
         }
       ]
     }

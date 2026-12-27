@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "528 Portsmouth Ct in Doylestown — listing photography for Jeff Lavine, October 2022.",
+  "description": "Real estate photography of 528 Portsmouth Ct, a townhome with a garden patio in Doylestown, PA, listed by Jeff Lavine and photographed by OM Media.",
   "intro": [
-    "Photographed for Jeff Lavine's listing in October 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 528 Portsmouth Ct in October 2022.",
+    "The photos show a townhome with twin garages, a bright living room, a wood kitchen, a bedroom with a ceiling fan and a garden patio with an umbrella."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "528 Portsmouth Ct, Doylestown — photo 1"
+          "alt": "Townhome with two garage doors and autumn trees"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "528 Portsmouth Ct, Doylestown — photo 2"
+          "alt": "Living room with a floral sofa and framed art"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "528 Portsmouth Ct, Doylestown — photo 3"
+          "alt": "Bathroom with butterfly decor and a vanity"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "528 Portsmouth Ct, Doylestown — photo 4"
+          "alt": "Kitchen with wood cabinets and a round table"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "528 Portsmouth Ct, Doylestown — photo 5"
+          "alt": "Bedroom with a metal bed and ceiling fan"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "528 Portsmouth Ct, Doylestown — photo 6"
+          "alt": "Bathroom with a glass shower and wood vanity"
         },
         {
           "n": 35,
           "name": "photo-07",
-          "alt": "528 Portsmouth Ct, Doylestown — photo 7"
+          "alt": "Garden patio with an umbrella and seating"
         },
         {
           "n": 41,
           "name": "photo-08",
-          "alt": "528 Portsmouth Ct, Doylestown — photo 8"
+          "alt": "Wooded area with autumn colour"
         }
       ]
     }

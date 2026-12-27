@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-doylestown-september-2022-2",
-  "title": "A Home in Doylestown — September 2022 (2)",
+  "title": "A Crisp Colonial with a Garden Porch — Doylestown",
   "type": "Commercial",
   "locality": "Doylestown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Doylestown, photographed in September 2022.",
+  "description": "Real estate photography of a white colonial with a home office, dining room and covered porch in Doylestown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Doylestown, PA home in September 2022.",
+    "The photos show a home office, a living room with a tufted ottoman, a dining room with black china cabinets, a porch overlooking the lawn and a brick-and-siding exterior."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Doylestown — photo 1"
+          "alt": "Home office with two desks and windows"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A home in Doylestown — photo 2"
+          "alt": "Bathroom with a window and toilet"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "A home in Doylestown — photo 3"
+          "alt": "Living room with white sofas and a tufted ottoman"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "A home in Doylestown — photo 4"
+          "alt": "Dining room with black china cabinets and a chandelier"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "A home in Doylestown — photo 5"
+          "alt": "Covered porch overlooking a green lawn"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "A home in Doylestown — photo 6"
+          "alt": "Staircase with framed photos"
         },
         {
           "n": 36,
           "name": "photo-07",
-          "alt": "A home in Doylestown — photo 7"
+          "alt": "White colonial among tall trees"
         },
         {
           "n": 42,
           "name": "photo-08",
-          "alt": "A home in Doylestown — photo 8"
+          "alt": "Brick-and-siding exterior with a planter"
         }
       ]
     }

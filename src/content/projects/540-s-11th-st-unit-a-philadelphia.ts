@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "540-s-11th-st-unit-a-philadelphia",
   title: "540 S 11th St unit a, Philadelphia",
   description:
-    "540 S 11th St unit a in Philadelphia — listing photography for Juliana Martell, November 2022.",
+    "Real estate photography of 540 S 11th St unit A, a brick corner residence in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 540 S 11th St unit A in November 2022.",
+    "The photos show the red-brick corner building on a tree-lined street, a dining room with a chandelier and white bathrooms.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "540 S 11th St unit a, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "540 S 11th St unit a, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "540 S 11th St unit a, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "540 S 11th St unit a, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "540 S 11th St unit a, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "540 S 11th St unit a, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "540 S 11th St unit a, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "540 S 11th St unit a, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Red-brick corner building on a tree-lined street"),
+    image("main", "02-photo-02.jpg", "Brick building and neighboring street view"),
+    image("main", "03-photo-03.jpg", "White bathroom with a tub and vanity"),
+    image("main", "04-photo-04.jpg", "Bathroom with a wood vanity and toilet"),
+    image("main", "05-photo-05.jpg", "Staircase with white walls"),
+    image("main", "06-photo-06.jpg", "Dining room with a wood table and chandelier"),
+    image("main", "07-photo-07.jpg", "Street corner with autumn trees near the building"),
+    image("main", "08-photo-08.jpg", "Neighborhood street with autumn trees and parked cars"),
   ],
 };

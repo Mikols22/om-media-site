@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "556 Monastery Ave in Philadelphia — listing photography for Franz Rabauer, November 2022.",
+  "description": "Real estate photography of 556 Monastery Ave, a stone twin home with an arched porch and brick fireplace in Philadelphia, PA, listed by Franz Rabauer and photographed by OM Media.",
   "intro": [
-    "Photographed for Franz Rabauer's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 556 Monastery Ave in November 2022.",
+    "The photos show a stone facade with an arched entry, a living room with a brick fireplace, a white kitchen with a breakfast bar and a classic blue-tiled bath."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "556 Monastery Ave, Philadelphia — photo 1"
+          "alt": "Stone twin home with a dormer and front garden"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "556 Monastery Ave, Philadelphia — photo 2"
+          "alt": "Stone porch with arched openings and a leaded-glass door"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "556 Monastery Ave, Philadelphia — photo 3"
+          "alt": "Living room with a brick fireplace and arched doorway"
         },
         {
           "n": 8,
           "name": "photo-04",
-          "alt": "556 Monastery Ave, Philadelphia — photo 4"
+          "alt": "Staircase and dining area with a pendant light and rug"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "556 Monastery Ave, Philadelphia — photo 5"
+          "alt": "White kitchen with stainless appliances and a breakfast bar"
         },
         {
           "n": 13,
           "name": "photo-06",
-          "alt": "556 Monastery Ave, Philadelphia — photo 6"
+          "alt": "Bedroom with hardwood floors and a window"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "556 Monastery Ave, Philadelphia — photo 7"
+          "alt": "Bathroom with blue tile and a white vanity"
         },
         {
           "n": 18,
           "name": "photo-08",
-          "alt": "556 Monastery Ave, Philadelphia — photo 8"
+          "alt": "Rear of the home with a yard and stone wall"
         }
       ]
     }

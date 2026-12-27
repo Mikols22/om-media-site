@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "hanover-pl-winslow-township",
   title: "Hanover Pl, Winslow Township",
   description:
-    "Hanover Pl in Winslow Township — listing photography for Juliana Martell, October 2022.",
+    "Real estate photography of a colonial on Hanover Pl with a white kitchen and large rear deck in Winslow Township, NJ, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in October 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Hanover Pl home in October 2022.",
+    "The photos show a two-story colonial on a wide lawn, a living room with an orange accent wall, a white kitchen, a dining room and a large wooden deck.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Hanover Pl, Winslow Township — photo 1"),
-    image("main", "02-photo-02.jpg", "Hanover Pl, Winslow Township — photo 2"),
-    image("main", "03-photo-03.jpg", "Hanover Pl, Winslow Township — photo 3"),
-    image("main", "04-photo-04.jpg", "Hanover Pl, Winslow Township — photo 4"),
-    image("main", "05-photo-05.jpg", "Hanover Pl, Winslow Township — photo 5"),
-    image("main", "06-photo-06.jpg", "Hanover Pl, Winslow Township — photo 6"),
-    image("main", "07-photo-07.jpg", "Hanover Pl, Winslow Township — photo 7"),
-    image("main", "08-photo-08.jpg", "Hanover Pl, Winslow Township — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-story colonial on a wide lawn"),
+    image("main", "02-photo-02.jpg", "Living room with an orange accent wall and patterned rug"),
+    image("main", "03-photo-03.jpg", "White kitchen with stainless appliances"),
+    image("main", "04-photo-04.jpg", "Dining room with a dark table and window"),
+    image("main", "05-photo-05.jpg", "Bedroom with a dark wood dresser"),
+    image("main", "06-photo-06.jpg", "Bedroom with mint-green walls"),
+    image("main", "07-photo-07.jpg", "Large wooden deck with seating"),
+    image("main", "08-photo-08.jpg", "Colonial with a driveway among trees"),
   ],
 };

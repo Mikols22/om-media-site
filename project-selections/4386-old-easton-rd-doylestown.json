@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "4386 Old Easton Rd in Doylestown — listing photography for Clinton Polchan, August 2022.",
+  "description": "Real estate photography of 4386 Old Easton Rd, a home with warm wood panelling and a vintage-style kitchen on a wooded lot in Doylestown, PA, listed by Clinton Polchan and photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in August 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 4386 Old Easton Rd in August 2022.",
+    "The photos show rooms with knotty wood panelling and exposed beams, a wood kitchen with a yellow backsplash and a home surrounded by greenery."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "4386 Old Easton Rd, Doylestown — photo 1"
+          "alt": "Room with floral wallpaper and wood cabinetry"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "4386 Old Easton Rd, Doylestown — photo 2"
+          "alt": "Room with wood panelling and white doors"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "4386 Old Easton Rd, Doylestown — photo 3"
+          "alt": "Living room with wood panelling and hardwood floors"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "4386 Old Easton Rd, Doylestown — photo 4"
+          "alt": "Room with exposed beams, a piano and wood kitchen"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "4386 Old Easton Rd, Doylestown — photo 5"
+          "alt": "Room with wood panelling and windows"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "4386 Old Easton Rd, Doylestown — photo 6"
+          "alt": "Home among leafy trees"
         },
         {
           "n": 30,
           "name": "photo-07",
-          "alt": "4386 Old Easton Rd, Doylestown — photo 7"
+          "alt": "Wood kitchen with a yellow backsplash"
         },
         {
           "n": 35,
           "name": "photo-08",
-          "alt": "4386 Old Easton Rd, Doylestown — photo 8"
+          "alt": "Aerial view of the home among trees"
         }
       ]
     }

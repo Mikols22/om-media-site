@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "104-joseph-dr-newtown",
   title: "104 Joseph Dr, Newtown",
   description:
-    "104 Joseph Dr in Newtown — listing photography for Martin Millner, January 2023.",
+    "Real estate photography of 104 Joseph Dr, a large colonial with an in-ground pool and patio in Newtown, PA, listed by Martin Millner and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Martin Millner's listing in January 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 104 Joseph Dr in January 2023.",
+    "Highlights include a sweeping front lawn, a backyard pool with a stone patio, a bright playroom, a family room with a sectional and a white kitchen under an arched window.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "104 Joseph Dr, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "104 Joseph Dr, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "104 Joseph Dr, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "104 Joseph Dr, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "104 Joseph Dr, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "104 Joseph Dr, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "104 Joseph Dr, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "104 Joseph Dr, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the colonial home and its broad lawn"),
+    image("main", "02-photo-02.jpg", "Backyard pool with a stone patio and seating"),
+    image("main", "03-photo-03.jpg", "Playroom with turquoise walls and large windows"),
+    image("main", "04-photo-04.jpg", "Glass-enclosed shower with a pink accent wall"),
+    image("main", "05-photo-05.jpg", "Family room with a grey sectional and hardwood floors"),
+    image("main", "06-photo-06.jpg", "Bedroom with twin beds and blue bedding"),
+    image("main", "07-photo-07.jpg", "White kitchen with a center island beneath an arched window"),
+    image("main", "08-photo-08.jpg", "Bright room with turquoise walls and windows"),
   ],
 };

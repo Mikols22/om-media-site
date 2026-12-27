@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-ottsville-august-2022",
-  "title": "A Home in Ottsville — August 2022",
+  "title": "A Wooded Retreat with a Pond — Ottsville",
   "type": "Commercial",
   "locality": "Ottsville, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Ottsville, photographed in August 2022.",
+  "description": "Real estate and aerial photography of a rustic home on wooded grounds with a pond in Ottsville, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Ottsville: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Ottsville, PA property in August 2022.",
+    "The photos show aerial views of the home tucked into the trees, its wood-sided exterior and a pond framed by lawn and woodland."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Ottsville — photo 1"
+          "alt": "Aerial view of the home among dense trees"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A home in Ottsville — photo 2"
+          "alt": "Aerial view of the pond and wooded grounds"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "A home in Ottsville — photo 3"
+          "alt": "Wood-sided home with a broad driveway"
         },
         {
           "n": 5,
           "name": "photo-04",
-          "alt": "A home in Ottsville — photo 4"
+          "alt": "Front of the rustic home"
         },
         {
           "n": 6,
           "name": "photo-05",
-          "alt": "A home in Ottsville — photo 5"
+          "alt": "Lawn and trees bordering the property"
         },
         {
           "n": 7,
           "name": "photo-06",
-          "alt": "A home in Ottsville — photo 6"
+          "alt": "View across the grounds toward the pond"
         },
         {
           "n": 9,
           "name": "photo-07",
-          "alt": "A home in Ottsville — photo 7"
+          "alt": "Trees beside the pond"
         },
         {
           "n": 10,
           "name": "photo-08",
-          "alt": "A home in Ottsville — photo 8"
+          "alt": "Tall pines near the water"
         }
       ]
     }

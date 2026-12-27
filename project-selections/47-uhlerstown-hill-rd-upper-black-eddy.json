@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "47 Uhlerstown Hill Rd in Upper Black Eddy — listing photography for Cary Simons, January 2023.",
+  "description": "Real estate photography of 47 Uhlerstown Hill Rd, a wooded home with a deck near the Delaware Canal in Upper Black Eddy, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in January 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 47 Uhlerstown Hill Rd in January 2023.",
+    "The photos show a home tucked among evergreens, a wood-toned kitchen with a dining table, a tiled walk-in shower and a shiplap bedroom."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "47 Uhlerstown Hill Rd, Upper Black Eddy — photo 1"
+          "alt": "Exterior of the home on a wooded hillside"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "47 Uhlerstown Hill Rd, Upper Black Eddy — photo 2"
+          "alt": "Kitchen with wood cabinets and a dining table with chairs"
         },
         {
           "n": 23,
           "name": "photo-03",
-          "alt": "47 Uhlerstown Hill Rd, Upper Black Eddy — photo 3"
+          "alt": "Bedroom with a framed painting and a lamp"
         },
         {
           "n": 34,
           "name": "photo-04",
-          "alt": "47 Uhlerstown Hill Rd, Upper Black Eddy — photo 4"
+          "alt": "Wooden deck and walkway among tall evergreens"
         },
         {
           "n": 44,
           "name": "photo-05",
-          "alt": "47 Uhlerstown Hill Rd, Upper Black Eddy — photo 5"
+          "alt": "Delaware Canal historical marker beside the road"
         },
         {
           "n": 55,
           "name": "photo-06",
-          "alt": "47 Uhlerstown Hill Rd, Upper Black Eddy — photo 6"
+          "alt": "Gabled white home rising among the trees"
         },
         {
           "n": 66,
           "name": "photo-07",
-          "alt": "47 Uhlerstown Hill Rd, Upper Black Eddy — photo 7"
+          "alt": "Tiled walk-in shower with glass"
         },
         {
           "n": 77,
           "name": "photo-08",
-          "alt": "47 Uhlerstown Hill Rd, Upper Black Eddy — photo 8"
+          "alt": "Bedroom with shiplap walls, a navy-and-white bed and a cello"
         }
       ]
     }

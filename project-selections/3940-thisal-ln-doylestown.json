@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3940 Thisal Ln in Doylestown — listing photography for Ali Jankowski, December 2022.",
+  "description": "Real estate photography of 3940 Thisal Ln, a wooded property with a white farmhouse and garden in Doylestown, PA, listed by Ali Jankowski and photographed by OM Media.",
   "intro": [
-    "Photographed for Ali Jankowski's listing in December 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3940 Thisal Ln in December 2022.",
+    "The photos show a home set in autumn woods, a white farmhouse on a broad lawn, warm wood interiors with a red-carpeted staircase and leafy aerial views."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3940 Thisal Ln, Doylestown — photo 1"
+          "alt": "Grey home set among autumn trees"
         },
         {
           "n": 18,
           "name": "photo-02",
-          "alt": "3940 Thisal Ln, Doylestown — photo 2"
+          "alt": "Interior with wood floors and a red-carpeted staircase"
         },
         {
           "n": 34,
           "name": "photo-03",
-          "alt": "3940 Thisal Ln, Doylestown — photo 3"
+          "alt": "Utility room with storage"
         },
         {
           "n": 51,
           "name": "photo-04",
-          "alt": "3940 Thisal Ln, Doylestown — photo 4"
+          "alt": "White farmhouse on a sunny lawn"
         },
         {
           "n": 67,
           "name": "photo-05",
-          "alt": "3940 Thisal Ln, Doylestown — photo 5"
+          "alt": "Laundry room with white cabinets and a window"
         },
         {
           "n": 84,
           "name": "photo-06",
-          "alt": "3940 Thisal Ln, Doylestown — photo 6"
+          "alt": "Hallway with a white staircase and wood floors"
         },
         {
           "n": 101,
           "name": "photo-07",
-          "alt": "3940 Thisal Ln, Doylestown — photo 7"
+          "alt": "Aerial view of the property among green trees"
         },
         {
           "n": 117,
           "name": "photo-08",
-          "alt": "3940 Thisal Ln, Doylestown — photo 8"
+          "alt": "Small room with a window and a red door"
         }
       ]
     }

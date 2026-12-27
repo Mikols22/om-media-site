@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "615 Den Ln in New Hope — listing photography for Sarah Peters, October 2022.",
+  "description": "Real estate photography of 615 Den Ln, a colonial with a white kitchen, finished lower level and backyard patio in New Hope, PA, listed by Sarah Peters and photographed by OM Media.",
   "intro": [
-    "Photographed for Sarah Peters's listing in October 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 615 Den Ln in October 2022.",
+    "The photos show a stone-accented colonial, a living room with blue sofas, a white kitchen, a primary suite with a soaking tub and a spacious finished lower level."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "615 Den Ln, New Hope — photo 1"
+          "alt": "Colonial with stone accents and a two-car garage"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "615 Den Ln, New Hope — photo 2"
+          "alt": "Living room with blue sofas and a glass coffee table"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "615 Den Ln, New Hope — photo 3"
+          "alt": "White kitchen with stainless appliances and a ceiling fan"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "615 Den Ln, New Hope — photo 4"
+          "alt": "Primary bath with a soaking tub and glass shower"
         },
         {
           "n": 29,
           "name": "photo-05",
-          "alt": "615 Den Ln, New Hope — photo 5"
+          "alt": "Bedroom with blue bedding and a ceiling fan"
         },
         {
           "n": 36,
           "name": "photo-06",
-          "alt": "615 Den Ln, New Hope — photo 6"
+          "alt": "Finished lower level with sofas and a games area"
         },
         {
           "n": 43,
           "name": "photo-07",
-          "alt": "615 Den Ln, New Hope — photo 7"
+          "alt": "Bedroom with a white bed and sunlit windows"
         },
         {
           "n": 50,
           "name": "photo-08",
-          "alt": "615 Den Ln, New Hope — photo 8"
+          "alt": "Rear deck and patio with an umbrella"
         }
       ]
     }

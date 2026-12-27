@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3845 Jacob Stout Rd in Doylestown — listing photography for Robyn O'Hara, November 2022.",
+  "description": "Real estate photography of 3845 Jacob Stout Rd, a brick-front townhome with open-space views in Doylestown, PA, listed by Robyn O'Hara and photographed by OM Media.",
   "intro": [
-    "Photographed for Robyn O'Hara's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3845 Jacob Stout Rd in November 2022.",
+    "The photos show a brick-front townhome, a breakfast nook beside the living room, a deck overlooking open meadow and a finished lower level with an office."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3845 Jacob Stout Rd, Doylestown — photo 1"
+          "alt": "Brick-front townhome with landscaped lawn"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "3845 Jacob Stout Rd, Doylestown — photo 2"
+          "alt": "Breakfast nook with a round table and pendant light beside the living room"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "3845 Jacob Stout Rd, Doylestown — photo 3"
+          "alt": "Deck view over open meadow and trees"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "3845 Jacob Stout Rd, Doylestown — photo 4"
+          "alt": "Bathroom with a white vanity and glass shower"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "3845 Jacob Stout Rd, Doylestown — photo 5"
+          "alt": "Bedroom with white bedding and a window"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "3845 Jacob Stout Rd, Doylestown — photo 6"
+          "alt": "Finished lower level with a desk and exercise bike"
         },
         {
           "n": 30,
           "name": "photo-07",
-          "alt": "3845 Jacob Stout Rd, Doylestown — photo 7"
+          "alt": "Aerial view of the townhome row and lawn"
         },
         {
           "n": 35,
           "name": "photo-08",
-          "alt": "3845 Jacob Stout Rd, Doylestown — photo 8"
+          "alt": "Front of the townhome beside the parking area"
         }
       ]
     }

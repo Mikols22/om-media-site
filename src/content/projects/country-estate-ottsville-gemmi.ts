@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "country-estate-ottsville-gemmi",
   title: "A Country Estate — Ottsville",
   description:
-    "A country estate in Ottsville by Gemmi Construction — a pro kitchen, a lavender bath and gardens with a pond and footbridge.",
+    "Photography of a country estate in Ottsville, PA, built by Gemmi Construction, with a lavender bath, a pro-style kitchen and gardens with a pond, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "A big property photographed from the kitchen out to the grounds: stone terraces, a pond crossed by a timber bridge and gardens at sunset.",
+    "OM Media photographed this Gemmi Construction estate in October 2022.",
+    "The photos show a lavender bathroom, a fireplace dining area, grey custom cabinetry and lush grounds with a stone-edged pond, timber details and a pool terrace.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Country Estate — Ottsville — photo 1"),
-    image("main", "02-photo-02.jpg", "A Country Estate — Ottsville — photo 2"),
-    image("main", "03-photo-03.jpg", "A Country Estate — Ottsville — photo 3"),
-    image("main", "04-photo-04.jpg", "A Country Estate — Ottsville — photo 4"),
-    image("main", "05-photo-05.jpg", "A Country Estate — Ottsville — photo 5"),
-    image("main", "06-photo-06.jpg", "A Country Estate — Ottsville — photo 6"),
-    image("main", "07-photo-07.jpg", "A Country Estate — Ottsville — photo 7"),
-    image("main", "08-photo-08.jpg", "A Country Estate — Ottsville — photo 8"),
+    image("main", "01-photo-01.jpg", "Bathroom with lavender walls and a white vanity"),
+    image("main", "02-photo-02.jpg", "Dining area with a fireplace and pendant light"),
+    image("main", "03-photo-03.jpg", "Grey custom cabinetry with drawers"),
+    image("main", "04-photo-04.jpg", "Pond framed by evergreens and lawn"),
+    image("main", "05-photo-05.jpg", "Stone-edged pond with lush plantings"),
+    image("main", "06-photo-06.jpg", "Garden path leading to a tall evergreen"),
+    image("main", "07-photo-07.jpg", "Timber-framed eave with exposed beams"),
+    image("main", "08-photo-08.jpg", "Stone terrace and pool beside garden plantings"),
   ],
 };

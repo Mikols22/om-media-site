@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-point-pleasant-october-2022",
-  title: "A Home in Point Pleasant — October 2022",
+  title: "A Bright Lagoon-Front Home — Point Pleasant",
   description:
-    "A home in Point Pleasant, photographed in October 2022.",
+    "Real estate photography of a modern coastal home on a lagoon with a white kitchen and aerial views of the waterways in Point Pleasant, NJ, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Point Pleasant: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Point Pleasant, NJ home in October 2022.",
+    "The photos show a shingled exterior, a white kitchen with wood accents, a bright living room, a spa-like bath and aerial views over the lagoons and bay.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Point Pleasant — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Point Pleasant — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Point Pleasant — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Point Pleasant — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Point Pleasant — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Point Pleasant — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Point Pleasant — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Point Pleasant — photo 8"),
+    image("main", "01-photo-01.jpg", "Shingled coastal home with a front porch"),
+    image("main", "02-photo-02.jpg", "White kitchen counter with stools"),
+    image("main", "03-photo-03.jpg", "White kitchen with wood cabinets and pendant lights"),
+    image("main", "04-photo-04.jpg", "Kitchen with a white refrigerator and deck view"),
+    image("main", "05-photo-05.jpg", "Living room with a sofa, TV and windows"),
+    image("main", "06-photo-06.jpg", "Bathroom with a woven pendant and freestanding tub"),
+    image("main", "07-photo-07.jpg", "Aerial view of the lagoon and docks"),
+    image("main", "08-photo-08.jpg", "Wide aerial view over the waterways and bay"),
   ],
 };

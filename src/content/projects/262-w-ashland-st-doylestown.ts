@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "262-w-ashland-st-doylestown",
   title: "262 W Ashland St, Doylestown",
   description:
-    "262 W Ashland St in Doylestown — listing photography for Clinton Polchan, December 2022.",
+    "Real estate photography of 262 W Ashland St, a new brick townhome with an open kitchen and hardwood floors in Doylestown, PA, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in December 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 262 W Ashland St in December 2022.",
+    "The photos show a red-brick townhome row with dormers, an open kitchen and dining area, a primary bedroom with a ceiling fan and a walk-in closet.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "262 W Ashland St, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "262 W Ashland St, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "262 W Ashland St, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "262 W Ashland St, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "262 W Ashland St, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "262 W Ashland St, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "262 W Ashland St, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "262 W Ashland St, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Red-brick townhome row with dormers and white trim"),
+    image("main", "02-photo-02.jpg", "Dining area with an open kitchen beyond"),
+    image("main", "03-photo-03.jpg", "White kitchen with a dark island and stainless appliances"),
+    image("main", "04-photo-04.jpg", "Bedroom with carpet and a bed under a sloped ceiling"),
+    image("main", "05-photo-05.jpg", "Walk-in closet with hanging clothes and shelves"),
+    image("main", "06-photo-06.jpg", "Primary bedroom with a ceiling fan and hardwood floors"),
+    image("main", "07-photo-07.jpg", "Stair landing with wood railing and shelves"),
+    image("main", "08-photo-08.jpg", "Bedroom with a bed and carpet"),
   ],
 };

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-new-hope-december-2022",
-  "title": "A Home in New Hope — December 2022",
+  "title": "A Bright Colonial with Village Views — New Hope",
   "type": "Commercial",
   "locality": "New Hope, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in New Hope, photographed in December 2022.",
+  "description": "Real estate photography of a white colonial with a white kitchen, game room and aerial views over New Hope, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in New Hope: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this New Hope, PA home in December 2022.",
+    "Highlights include a white colonial with a two-car garage, a bright dining room and kitchen, a game room and a twilight aerial of the town."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in New Hope — photo 1"
+          "alt": "White colonial with a two-car garage"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A home in New Hope — photo 2"
+          "alt": "Dining area with a white table and chandelier"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "A home in New Hope — photo 3"
+          "alt": "White kitchen with an island and sunroom beyond"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "A home in New Hope — photo 4"
+          "alt": "Game room with a pool table and dining table"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "A home in New Hope — photo 5"
+          "alt": "Bedroom with green walls and a wooden bed"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "A home in New Hope — photo 6"
+          "alt": "Yard with a white fence and tall trees"
         },
         {
           "n": 35,
           "name": "photo-07",
-          "alt": "A home in New Hope — photo 7"
+          "alt": "Aerial view of the home and its lot"
         },
         {
           "n": 41,
           "name": "photo-08",
-          "alt": "A home in New Hope — photo 8"
+          "alt": "Twilight aerial view over town"
         }
       ]
     }

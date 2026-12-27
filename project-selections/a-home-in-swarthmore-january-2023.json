@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-swarthmore-january-2023",
-  "title": "A Home in Swarthmore — January 2023",
+  "title": "A Light-Filled Modern Retreat — Swarthmore",
   "type": "Commercial",
   "locality": "Swarthmore, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Swarthmore, photographed in January 2023.",
+  "description": "Real estate photography of a modern home with walls of windows and treetop views in Swarthmore, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Swarthmore: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Swarthmore, PA home in January 2023.",
+    "The photos show light-filled living rooms with walls of windows overlooking the trees, a spiral staircase and a serene bedroom."
   ],
   "shoots": [
     {
@@ -27,27 +28,27 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Swarthmore — photo 1"
+          "alt": "Living room with floor-to-ceiling windows and white sofas"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A home in Swarthmore — photo 2"
+          "alt": "Sitting room with a white sofa and warm wood trim"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "A home in Swarthmore — photo 3"
+          "alt": "Living area with a black piano and spiral staircase"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "A home in Swarthmore — photo 4"
+          "alt": "Living room with large windows and wooded views"
         },
         {
           "n": 5,
           "name": "photo-05",
-          "alt": "A home in Swarthmore — photo 5"
+          "alt": "Bedroom with a plant and wood-trimmed windows"
         }
       ]
     }

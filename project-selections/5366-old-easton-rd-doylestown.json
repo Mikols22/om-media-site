@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "5366 Old Easton Rd in Doylestown — listing photography for Marissa Holmes, September 2022.",
+  "description": "Real estate photography of 5366 Old Easton Rd, a new white farmhouse-style home with a white kitchen and open-plan living in Doylestown, PA, listed by Marissa Holmes and photographed by OM Media.",
   "intro": [
-    "Photographed for Marissa Holmes's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 5366 Old Easton Rd in September 2022.",
+    "The photos show a white farmhouse-style home on open land, bright rooms with wide-plank floors and tall windows, and a white kitchen with a dark island and brass pendants."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "5366 Old Easton Rd, Doylestown — photo 1"
+          "alt": "White farmhouse-style home on open land"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "5366 Old Easton Rd, Doylestown — photo 2"
+          "alt": "Bright living space with sliding doors and tall windows"
         },
         {
           "n": 22,
           "name": "photo-03",
-          "alt": "5366 Old Easton Rd, Doylestown — photo 3"
+          "alt": "Room with wide-plank floors and a ceiling fan"
         },
         {
           "n": 33,
           "name": "photo-04",
-          "alt": "5366 Old Easton Rd, Doylestown — photo 4"
+          "alt": "Upstairs landing with a black railing"
         },
         {
           "n": 44,
           "name": "photo-05",
-          "alt": "5366 Old Easton Rd, Doylestown — photo 5"
+          "alt": "Entry with white double doors"
         },
         {
           "n": 55,
           "name": "photo-06",
-          "alt": "5366 Old Easton Rd, Doylestown — photo 6"
+          "alt": "White kitchen with a dark island and bar stools"
         },
         {
           "n": 65,
           "name": "photo-07",
-          "alt": "5366 Old Easton Rd, Doylestown — photo 7"
+          "alt": "Kitchen island with stools beneath a pendant"
         },
         {
           "n": 76,
           "name": "photo-08",
-          "alt": "5366 Old Easton Rd, Doylestown — photo 8"
+          "alt": "White kitchen with a range and lantern pendant"
         }
       ]
     }

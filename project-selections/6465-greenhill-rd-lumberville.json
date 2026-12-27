@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6465 Greenhill Rd in Lumberville — listing photography for Ali Jankowski, January 2023.",
+  "description": "Aerial photography of 6465 Greenhill Rd, open farmland lots in the rolling countryside of Lumberville, PA, listed by Ali Jankowski and photographed by OM Media.",
   "intro": [
-    "Photographed for Ali Jankowski's listing in January 2023: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 6465 Greenhill Rd from the air in January 2023.",
+    "The photos show the lot lines marked over open fields and sweeping views across rolling Bucks County farmland."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "6465 Greenhill Rd, Lumberville — photo 1"
+          "alt": "Aerial view of the land with lot boundaries marked"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "6465 Greenhill Rd, Lumberville — photo 2"
+          "alt": "Rolling fields and tree lines under blue sky"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "6465 Greenhill Rd, Lumberville — photo 3"
+          "alt": "Golden open fields stretching to the horizon"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "6465 Greenhill Rd, Lumberville — photo 4"
+          "alt": "Patchwork of farmland and wooded edges"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "6465 Greenhill Rd, Lumberville — photo 5"
+          "alt": "Winding lane through open countryside"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "6465 Greenhill Rd, Lumberville — photo 6"
+          "alt": "Fields bordered by homes and woodland"
         },
         {
           "n": 27,
           "name": "photo-07",
-          "alt": "6465 Greenhill Rd, Lumberville — photo 7"
+          "alt": "Panoramic aerial view of rolling farmland"
         },
         {
           "n": 31,
           "name": "photo-08",
-          "alt": "6465 Greenhill Rd, Lumberville — photo 8"
+          "alt": "Wide view across open fields under scattered clouds"
         }
       ]
     }

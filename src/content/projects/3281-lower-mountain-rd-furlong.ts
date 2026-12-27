@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3281-lower-mountain-rd-furlong",
   title: "3281 Lower Mountain Rd, Furlong",
   description:
-    "3281 Lower Mountain Rd in Furlong — listing photography for Jeff Lavine, October 2022.",
+    "Real estate photography of 3281 Lower Mountain Rd, a stone home with a red door, fireplace and wood-ceilinged loft in Furlong, PA, listed by Jeff Lavine and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jeff Lavine's listing in October 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3281 Lower Mountain Rd in October 2022.",
+    "The photos show a red front door with a horse-head knocker, a piano room, an open kitchen, a stone fireplace, a primary bedroom with teal walls and a loft with a wood-plank ceiling.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3281 Lower Mountain Rd, Furlong — photo 1"),
-    image("main", "02-photo-02.jpg", "3281 Lower Mountain Rd, Furlong — photo 2"),
-    image("main", "03-photo-03.jpg", "3281 Lower Mountain Rd, Furlong — photo 3"),
-    image("main", "04-photo-04.jpg", "3281 Lower Mountain Rd, Furlong — photo 4"),
-    image("main", "05-photo-05.jpg", "3281 Lower Mountain Rd, Furlong — photo 5"),
-    image("main", "06-photo-06.jpg", "3281 Lower Mountain Rd, Furlong — photo 6"),
-    image("main", "07-photo-07.jpg", "3281 Lower Mountain Rd, Furlong — photo 7"),
-    image("main", "08-photo-08.jpg", "3281 Lower Mountain Rd, Furlong — photo 8"),
+    image("main", "01-photo-01.jpg", "Red front door with a horse-head knocker set in stone"),
+    image("main", "02-photo-02.jpg", "Living room with a grand piano and blue accent wall"),
+    image("main", "03-photo-03.jpg", "Open kitchen with dark counters and a breakfast bar"),
+    image("main", "04-photo-04.jpg", "Stone fireplace with a framed painting above"),
+    image("main", "05-photo-05.jpg", "Bedroom with teal walls and a ceiling fan"),
+    image("main", "06-photo-06.jpg", "Loft with a wood-plank ceiling and blue sofa"),
+    image("main", "07-photo-07.jpg", "Laundry room with wood cabinets and a farmhouse sink"),
+    image("main", "08-photo-08.jpg", "Stone exterior with a red door and garden"),
   ],
 };

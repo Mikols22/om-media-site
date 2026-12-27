@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-haddonfield-september-2022",
-  "title": "A Home in Haddonfield — September 2022",
+  "title": "A Charming Village Home — Haddonfield",
   "type": "Commercial",
   "locality": "Haddonfield, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Haddonfield, photographed in September 2022.",
+  "description": "Real estate photography of a charming home with a sunlit enclosed porch and hardwood floors in Haddonfield, photographed by OM Media.",
   "intro": [
-    "Residential photography in Haddonfield: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Haddonfield home in September 2022.",
+    "The photos show a white home behind a leafy garden, a cosy living room, a wood kitchen, a serene bedroom and a bright enclosed porch."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Haddonfield — photo 1"
+          "alt": "White home behind a leafy front garden"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A home in Haddonfield — photo 2"
+          "alt": "Living room with a staircase and wall-mounted TV"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "A home in Haddonfield — photo 3"
+          "alt": "Sitting area with a leather sofa and wide windows"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "A home in Haddonfield — photo 4"
+          "alt": "Kitchen with wood cabinets and stainless appliances"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "A home in Haddonfield — photo 5"
+          "alt": "Bedroom with grey bedding and a tufted headboard"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "A home in Haddonfield — photo 6"
+          "alt": "Bright room with hardwood floors and a window"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "A home in Haddonfield — photo 7"
+          "alt": "Enclosed porch lined with windows"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "A home in Haddonfield — photo 8"
+          "alt": "Rear of the home with a lattice-fenced yard"
         }
       ]
     }

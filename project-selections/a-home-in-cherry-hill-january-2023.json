@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-cherry-hill-january-2023",
-  "title": "A Home in Cherry Hill — January 2023",
+  "title": "A Classic Brick Cape Cod — Cherry Hill",
   "type": "Commercial",
   "locality": "Cherry Hill, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Cherry Hill, photographed in January 2023.",
+  "description": "Real estate photography of a red-brick Cape Cod with dormers, a finished lower level and a rear deck in Cherry Hill, NJ, photographed by OM Media.",
   "intro": [
-    "Residential photography in Cherry Hill: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Cherry Hill, NJ home in January 2023.",
+    "Highlights include a red-brick facade with three dormers, a white kitchen, a home office, a walk-in closet and a spacious finished lower level."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Cherry Hill — photo 1"
+          "alt": "Red-brick Cape Cod with three dormers and a brick front walk"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A home in Cherry Hill — photo 2"
+          "alt": "Living room with a grey sofa, patterned rug and hardwood floors"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "A home in Cherry Hill — photo 3"
+          "alt": "White kitchen with stainless appliances and a round white table"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "A home in Cherry Hill — photo 4"
+          "alt": "Home office with a glass desk and window shades"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "A home in Cherry Hill — photo 5"
+          "alt": "Upstairs hallway with white railing and a closet"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "A home in Cherry Hill — photo 6"
+          "alt": "Walk-in closet with shelves of folded sweaters and hanging clothes"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "A home in Cherry Hill — photo 7"
+          "alt": "Finished lower level with grey flooring and a large rug"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "A home in Cherry Hill — photo 8"
+          "alt": "Rear of the brick home with a white deck over the lawn"
         }
       ]
     }

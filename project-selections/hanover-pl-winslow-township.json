@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "Hanover Pl in Winslow Township — listing photography for Juliana Martell, October 2022.",
+  "description": "Real estate photography of a colonial on Hanover Pl with a white kitchen and large rear deck in Winslow Township, NJ, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in October 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Hanover Pl home in October 2022.",
+    "The photos show a two-story colonial on a wide lawn, a living room with an orange accent wall, a white kitchen, a dining room and a large wooden deck."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Hanover Pl, Winslow Township — photo 1"
+          "alt": "Two-story colonial on a wide lawn"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "Hanover Pl, Winslow Township — photo 2"
+          "alt": "Living room with an orange accent wall and patterned rug"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "Hanover Pl, Winslow Township — photo 3"
+          "alt": "White kitchen with stainless appliances"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "Hanover Pl, Winslow Township — photo 4"
+          "alt": "Dining room with a dark table and window"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "Hanover Pl, Winslow Township — photo 5"
+          "alt": "Bedroom with a dark wood dresser"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "Hanover Pl, Winslow Township — photo 6"
+          "alt": "Bedroom with mint-green walls"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "Hanover Pl, Winslow Township — photo 7"
+          "alt": "Large wooden deck with seating"
         },
         {
           "n": 21,
           "name": "photo-08",
-          "alt": "Hanover Pl, Winslow Township — photo 8"
+          "alt": "Colonial with a driveway among trees"
         }
       ]
     }

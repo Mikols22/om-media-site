@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1500 Chestnut St in Philadelphia — listing photography for Team Whetzel, October 2022.",
+  "description": "Real estate photography of 1500 Chestnut St, a Center City condominium with hardwood floors and a cherry kitchen in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in October 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1500 Chestnut St in October 2022.",
+    "The photos show rich hardwood floors throughout, a cherry kitchen with stainless appliances, soft-coloured bedrooms and a staged living room and bedroom."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1500 Chestnut St, Philadelphia — photo 1"
+          "alt": "Living room with a navy accent wall and hardwood floors"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "1500 Chestnut St, Philadelphia — photo 2"
+          "alt": "Open kitchen with cherry cabinets and stainless appliances"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "1500 Chestnut St, Philadelphia — photo 3"
+          "alt": "Kitchen with cherry cabinets and a breakfast counter"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "1500 Chestnut St, Philadelphia — photo 4"
+          "alt": "Bedroom with mint-green walls and hardwood floors"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "1500 Chestnut St, Philadelphia — photo 5"
+          "alt": "Room with light-blue walls and hardwood floors"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "1500 Chestnut St, Philadelphia — photo 6"
+          "alt": "Hallway with closets and pale blue walls"
         },
         {
           "n": 23,
           "name": "photo-07",
-          "alt": "1500 Chestnut St, Philadelphia — photo 7"
+          "alt": "Staged living room with white sofas and a TV"
         },
         {
           "n": 27,
           "name": "photo-08",
-          "alt": "1500 Chestnut St, Philadelphia — photo 8"
+          "alt": "Staged bedroom with grey bedding and artwork"
         }
       ]
     }

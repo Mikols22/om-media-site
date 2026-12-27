@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2729-river-rd-new-hope",
   title: "2729 River Rd, New Hope",
   description:
-    "2729 River Rd in New Hope — listing photography for Beth Danese, November 2022.",
+    "Real estate photography of 2729 River Rd, a stone home with a wood-ceilinged great room near the Delaware River in New Hope, PA, listed by Beth Danese and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Beth Danese's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2729 River Rd in November 2022.",
+    "The photos show stone walls and a stone carriage house, a great room with a vaulted wood ceiling, bright baths and aerial views toward the river.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2729 River Rd, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "2729 River Rd, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "2729 River Rd, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "2729 River Rd, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "2729 River Rd, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "2729 River Rd, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "2729 River Rd, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "2729 River Rd, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Great room with a vaulted wood ceiling and kitchen"),
+    image("main", "02-photo-02.jpg", "White bathroom with a window"),
+    image("main", "03-photo-03.jpg", "Stone home and stone wall among autumn trees"),
+    image("main", "04-photo-04.jpg", "Bathroom with a vanity and framed artwork"),
+    image("main", "05-photo-05.jpg", "Bathroom with a shower curtain and window"),
+    image("main", "06-photo-06.jpg", "Stone carriage house with a gabled roof"),
+    image("main", "07-photo-07.jpg", "Aerial view of the stone buildings and lawn"),
+    image("main", "08-photo-08.jpg", "Aerial view of the property and the river"),
   ],
 };

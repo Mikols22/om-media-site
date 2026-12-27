@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3805 Kozy Korner Rd in Center Valley — listing photography for Katie Werner, September 2022.",
+  "description": "Real estate photography of 3805 Kozy Korner Rd, a white home with a two-story great room and large workshop in Center Valley, PA, listed by Katie Werner and photographed by OM Media.",
   "intro": [
-    "Photographed for Katie Werner's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3805 Kozy Korner Rd in September 2022.",
+    "The photos show a white home with a brick entry, a dining room with a china cabinet, a two-story great room with a loft, a well-equipped workshop and a hillside lawn."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3805 Kozy Korner Rd, Center Valley — photo 1"
+          "alt": "White home with a brick walk and landscaping"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "3805 Kozy Korner Rd, Center Valley — photo 2"
+          "alt": "Dining room with a china cabinet and chandelier"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "3805 Kozy Korner Rd, Center Valley — photo 3"
+          "alt": "Great room with a two-story ceiling and loft"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "3805 Kozy Korner Rd, Center Valley — photo 4"
+          "alt": "Bedroom with a four-poster bed and ceiling fan"
         },
         {
           "n": 41,
           "name": "photo-05",
-          "alt": "3805 Kozy Korner Rd, Center Valley — photo 5"
+          "alt": "Workshop with workbenches and exposed beams"
         },
         {
           "n": 51,
           "name": "photo-06",
-          "alt": "3805 Kozy Korner Rd, Center Valley — photo 6"
+          "alt": "Loft with a wood railing and sloped ceiling"
         },
         {
           "n": 61,
           "name": "photo-07",
-          "alt": "3805 Kozy Korner Rd, Center Valley — photo 7"
+          "alt": "Backyard lawn with a swing set and garden"
         },
         {
           "n": 71,
           "name": "photo-08",
-          "alt": "3805 Kozy Korner Rd, Center Valley — photo 8"
+          "alt": "Aerial view of the home on a sloping lawn"
         }
       ]
     }

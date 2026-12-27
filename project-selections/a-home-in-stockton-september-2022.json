@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-stockton-september-2022",
-  "title": "A Home in Stockton — September 2022",
+  "title": "A Graceful Country Colonial — Stockton",
   "type": "Commercial",
   "locality": "Stockton, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Stockton, photographed in September 2022.",
+  "description": "Real estate photography of a country colonial with a spa-like bath, sunroom and mature grounds in Stockton, NJ, photographed by OM Media.",
   "intro": [
-    "Residential photography in Stockton: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Stockton, NJ home in September 2022.",
+    "Highlights include a sage-green colonial with a front porch, a glass-enclosed shower beside a freestanding tub, built-in bookshelves, a sunroom and leafy aerial views."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Stockton — photo 1"
+          "alt": "Colonial home with dormers and a picket fence"
         },
         {
           "n": 13,
           "name": "photo-02",
-          "alt": "A home in Stockton — photo 2"
+          "alt": "Front porch with white columns and plantings"
         },
         {
           "n": 26,
           "name": "photo-03",
-          "alt": "A home in Stockton — photo 3"
+          "alt": "Bathroom with a glass shower and freestanding tub"
         },
         {
           "n": 38,
           "name": "photo-04",
-          "alt": "A home in Stockton — photo 4"
+          "alt": "Built-in white bookshelves and cabinets"
         },
         {
           "n": 51,
           "name": "photo-05",
-          "alt": "A home in Stockton — photo 5"
+          "alt": "Sunroom with orange armchairs and windows"
         },
         {
           "n": 63,
           "name": "photo-06",
-          "alt": "A home in Stockton — photo 6"
+          "alt": "Hallway with hardwood floors and a bedroom beyond"
         },
         {
           "n": 76,
           "name": "photo-07",
-          "alt": "A home in Stockton — photo 7"
+          "alt": "Rear lawn and the home framed by trees"
         },
         {
           "n": 88,
           "name": "photo-08",
-          "alt": "A home in Stockton — photo 8"
+          "alt": "Aerial view of the home among mature trees"
         }
       ]
     }

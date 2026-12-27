@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "5237 Bailey Ct E in Doylestown — listing photography for Caryn Black, November 2022.",
+  "description": "Real estate photography of 5237 Bailey Ct E, a white colonial with a cherry kitchen and curved staircase on an autumn lot in Doylestown, PA, listed by Caryn Black and photographed by OM Media.",
   "intro": [
-    "Photographed for Caryn Black's listing in November 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 5237 Bailey Ct E in November 2022.",
+    "The photos show a white colonial on a manicured lawn, a cherry kitchen with an island, a curved staircase and aerial views of the neighborhood in fall colour."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "5237 Bailey Ct E, Doylestown — photo 1"
+          "alt": "Aerial view of the neighborhood in autumn colour"
         },
         {
           "n": 16,
           "name": "photo-02",
-          "alt": "5237 Bailey Ct E, Doylestown — photo 2"
+          "alt": "White colonial with a long driveway and lawn"
         },
         {
           "n": 31,
           "name": "photo-03",
-          "alt": "5237 Bailey Ct E, Doylestown — photo 3"
+          "alt": "Front of the colonial on a sunny lawn"
         },
         {
           "n": 46,
           "name": "photo-04",
-          "alt": "5237 Bailey Ct E, Doylestown — photo 4"
+          "alt": "Kitchen with cherry cabinets and a center island"
         },
         {
           "n": 61,
           "name": "photo-05",
-          "alt": "5237 Bailey Ct E, Doylestown — photo 5"
+          "alt": "Bright room with white walls and a closet"
         },
         {
           "n": 76,
           "name": "photo-06",
-          "alt": "5237 Bailey Ct E, Doylestown — photo 6"
+          "alt": "Curved staircase with a wood railing"
         },
         {
           "n": 91,
           "name": "photo-07",
-          "alt": "5237 Bailey Ct E, Doylestown — photo 7"
+          "alt": "Garage with storage and epoxy floor"
         },
         {
           "n": 106,
           "name": "photo-08",
-          "alt": "5237 Bailey Ct E, Doylestown — photo 8"
+          "alt": "High aerial view of the community and rolling hills"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1858-brooke-dr-new-hope",
   title: "1858 Brooke Dr, New Hope",
   description:
-    "1858 Brooke Dr in New Hope — listing photography for Dana Lansing, September 2022.",
+    "Real estate photography of 1858 Brooke Dr, a Craftsman-style home with a stone accent wall, game room and vaulted living spaces in New Hope, PA, listed by Dana Lansing and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dana Lansing's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1858 Brooke Dr in September 2022.",
+    "The photos show a Craftsman exterior with stone accents, a sunlit dining room, a vaulted living room with a fireplace, a bedroom with a stone wall, a bar and a game room with a pool table.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1858 Brooke Dr, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "1858 Brooke Dr, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "1858 Brooke Dr, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "1858 Brooke Dr, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "1858 Brooke Dr, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "1858 Brooke Dr, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "1858 Brooke Dr, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "1858 Brooke Dr, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Craftsman-style home with stone accents and a garden path"),
+    image("main", "02-photo-02.jpg", "Dining room with a white table and tall windows"),
+    image("main", "03-photo-03.jpg", "Sunroom with candles and a table"),
+    image("main", "04-photo-04.jpg", "Vaulted living room with a fireplace and beams"),
+    image("main", "05-photo-05.jpg", "Bedroom with a stone accent wall"),
+    image("main", "06-photo-06.jpg", "Bar with stools beneath exposed beams"),
+    image("main", "07-photo-07.jpg", "Game room with an orange-felt pool table"),
+    image("main", "08-photo-08.jpg", "Rear of the home with a gabled glass wall and lawn"),
   ],
 };

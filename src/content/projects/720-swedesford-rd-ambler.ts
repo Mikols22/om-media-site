@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "720-swedesford-rd-ambler",
   title: "720 Swedesford Rd, Ambler",
   description:
-    "720 Swedesford Rd in Ambler — listing photography for Cary Simons, September 2022.",
+    "Real estate photography of 720 Swedesford Rd, a home set among wooded grounds and gardens in Ambler, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 720 Swedesford Rd in September 2022.",
+    "The photos show aerial views of the leafy property, a dining room with a fireplace and green velvet chairs, and the home's white exterior with red shutters.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "720 Swedesford Rd, Ambler — photo 1"),
-    image("main", "02-photo-02.jpg", "720 Swedesford Rd, Ambler — photo 2"),
-    image("main", "03-photo-03.jpg", "720 Swedesford Rd, Ambler — photo 3"),
-    image("main", "04-photo-04.jpg", "720 Swedesford Rd, Ambler — photo 4"),
-    image("main", "05-photo-05.jpg", "720 Swedesford Rd, Ambler — photo 5"),
-    image("main", "06-photo-06.jpg", "720 Swedesford Rd, Ambler — photo 6"),
-    image("main", "07-photo-07.jpg", "720 Swedesford Rd, Ambler — photo 7"),
-    image("main", "08-photo-08.jpg", "720 Swedesford Rd, Ambler — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the home among trees"),
+    image("main", "02-photo-02.jpg", "Marble-tiled shower"),
+    image("main", "03-photo-03.jpg", "Aerial view over wooded countryside"),
+    image("main", "04-photo-04.jpg", "Garden beneath a large tree"),
+    image("main", "05-photo-05.jpg", "Aerial view of the property and surrounding green land"),
+    image("main", "06-photo-06.jpg", "Dining room with a fireplace and green velvet chairs"),
+    image("main", "07-photo-07.jpg", "Room with a window and tiled floor"),
+    image("main", "08-photo-08.jpg", "White exterior with red shutters and a lawn"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1113 Old Course Ln in Easton — listing photography for Devon LeCompte, October 2022.",
+  "description": "Real estate photography of 1113 Old Course Ln, a condominium in a community with a clubhouse and open green views in Easton, PA, listed by Devon LeCompte and photographed by OM Media.",
   "intro": [
-    "Photographed for Devon LeCompte's listing in October 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1113 Old Course Ln in October 2022.",
+    "The photos show the stone-and-siding condominium buildings, a wood kitchen with stainless appliances, bright rooms with hardwood floors and a white clubhouse overlooking rolling lawns."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1113 Old Course Ln, Easton — photo 1"
+          "alt": "Condominium building with stone accents and landscaping"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "1113 Old Course Ln, Easton — photo 2"
+          "alt": "Condominium buildings with garages and parking"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "1113 Old Course Ln, Easton — photo 3"
+          "alt": "Kitchen with wood cabinets and stainless appliances"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "1113 Old Course Ln, Easton — photo 4"
+          "alt": "Bright room with hardwood floors and a window"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "1113 Old Course Ln, Easton — photo 5"
+          "alt": "Entry with a white door and bathroom vanity"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "1113 Old Course Ln, Easton — photo 6"
+          "alt": "Room with hardwood floors and a double closet"
         },
         {
           "n": 24,
           "name": "photo-07",
-          "alt": "1113 Old Course Ln, Easton — photo 7"
+          "alt": "White clubhouse with a cupola and hedged walkway"
         },
         {
           "n": 28,
           "name": "photo-08",
-          "alt": "1113 Old Course Ln, Easton — photo 8"
+          "alt": "Rolling green lawn under blue sky"
         }
       ]
     }

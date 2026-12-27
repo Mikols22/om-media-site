@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "19-valley-view-rd-philadelphia",
   title: "19 Valley View Rd, Philadelphia",
   description:
-    "19 Valley View Rd in Philadelphia — listing photography for Team Whetzel, December 2022.",
+    "Real estate photography of 19 Valley View Rd, a new stone-and-shingle home with an open kitchen in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Team Whetzel's listing in December 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 19 Valley View Rd in December 2022.",
+    "The photos show a stone-and-shingle exterior on a green lawn, wide-plank wood floors, a white kitchen with a dark island and aerial views of the setting.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "19 Valley View Rd, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "19 Valley View Rd, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "19 Valley View Rd, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "19 Valley View Rd, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "19 Valley View Rd, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "19 Valley View Rd, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "19 Valley View Rd, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "19 Valley View Rd, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone-and-shingle home with a green front lawn"),
+    image("main", "02-photo-02.jpg", "Living room with wood floors and a fireplace"),
+    image("main", "03-photo-03.jpg", "White kitchen with a dark island and exposed beams"),
+    image("main", "04-photo-04.jpg", "Open kitchen and living area with wood floors"),
+    image("main", "05-photo-05.jpg", "Upstairs hall with white railing"),
+    image("main", "06-photo-06.jpg", "Bathroom with a double vanity and grey tile"),
+    image("main", "07-photo-07.jpg", "Aerial view of the home and its lawn"),
+    image("main", "08-photo-08.jpg", "Aerial view of the home in its neighborhood"),
   ],
 };

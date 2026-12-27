@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "730-church-rd-st-davids",
   title: "730 Church Rd, St Davids",
   description:
-    "730 Church Rd in St Davids — listing photography for Ali Ogelsby, September 2022.",
+    "Real estate photography of 730 Church Rd, a white home with arched windows, fireplaces and a patio in St Davids, PA, listed by Ali Ogelsby and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Ali Ogelsby's listing in September 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 730 Church Rd in September 2022.",
+    "The photos show a bedroom with built-in shelves and an arched window, a living room with a fireplace, a green powder room, a stone-fireplace family room and a patio with a pergola.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "730 Church Rd, St Davids — photo 1"),
-    image("main", "02-photo-02.jpg", "730 Church Rd, St Davids — photo 2"),
-    image("main", "03-photo-03.jpg", "730 Church Rd, St Davids — photo 3"),
-    image("main", "04-photo-04.jpg", "730 Church Rd, St Davids — photo 4"),
-    image("main", "05-photo-05.jpg", "730 Church Rd, St Davids — photo 5"),
-    image("main", "06-photo-06.jpg", "730 Church Rd, St Davids — photo 6"),
-    image("main", "07-photo-07.jpg", "730 Church Rd, St Davids — photo 7"),
-    image("main", "08-photo-08.jpg", "730 Church Rd, St Davids — photo 8"),
+    image("main", "01-photo-01.jpg", "Bedroom with an arched window and built-in shelves"),
+    image("main", "02-photo-02.jpg", "Living room with a fireplace and blue chair"),
+    image("main", "03-photo-03.jpg", "Powder room with green walls and dark counter"),
+    image("main", "04-photo-04.jpg", "Family room with a stone fireplace and arched window"),
+    image("main", "05-photo-05.jpg", "Family room seen from the stair railing"),
+    image("main", "06-photo-06.jpg", "Attic room with a dining table and sitting area"),
+    image("main", "07-photo-07.jpg", "Patio with an umbrella and pergola"),
+    image("main", "08-photo-08.jpg", "White home with a gravel drive"),
   ],
 };

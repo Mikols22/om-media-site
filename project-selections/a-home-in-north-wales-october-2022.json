@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-north-wales-october-2022",
-  "title": "A Home in North Wales — October 2022",
+  "title": "A Classic New-Build Colonial — North Wales",
   "type": "Commercial",
   "locality": "North Wales, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in North Wales, photographed in October 2022.",
+  "description": "Real estate photography of a new colonial-style home with a side-entry garage and broad lawn in North Wales, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in North Wales: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this North Wales, PA home in October 2022.",
+    "The photos show the home from several angles, with its cream siding, white trim, gabled roofline, garage wing and wide green lawn."
   ],
   "shoots": [
     {
@@ -27,37 +28,37 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in North Wales — photo 1"
+          "alt": "Front of the colonial with cream siding and white trim"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A home in North Wales — photo 2"
+          "alt": "Angled view of the home and lawn"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "A home in North Wales — photo 3"
+          "alt": "Front view with the chimney and gabled roof"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "A home in North Wales — photo 4"
+          "alt": "Side view of the home and garage wing"
         },
         {
           "n": 10,
           "name": "photo-05",
-          "alt": "A home in North Wales — photo 5"
+          "alt": "Home with a car in the driveway"
         },
         {
           "n": 13,
           "name": "photo-06",
-          "alt": "A home in North Wales — photo 6"
+          "alt": "Front view across the lawn under blue sky"
         },
         {
           "n": 14,
           "name": "photo-07",
-          "alt": "A home in North Wales — photo 7"
+          "alt": "Corner view of the home and garage"
         }
       ]
     }

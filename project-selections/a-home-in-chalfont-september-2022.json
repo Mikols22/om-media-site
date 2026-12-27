@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-chalfont-september-2022",
-  "title": "A Home in Chalfont — September 2022",
+  "title": "A Gracious Brick Colonial — Chalfont",
   "type": "Commercial",
   "locality": "Chalfont, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Chalfont, photographed in September 2022.",
+  "description": "Real estate photography of a brick colonial with a dark-wood kitchen, soaking tub and backyard patio in Chalfont, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Chalfont: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Chalfont, PA home in September 2022.",
+    "The photos show a red-brick colonial on a manicured lawn, a covered front porch, a dark-wood kitchen, a primary bath with a soaking tub and a patio with a dining table."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Chalfont — photo 1"
+          "alt": "Red-brick colonial on a manicured lawn"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A home in Chalfont — photo 2"
+          "alt": "Covered front porch with potted plants"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "A home in Chalfont — photo 3"
+          "alt": "Living room with a white column and framed art"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "A home in Chalfont — photo 4"
+          "alt": "Kitchen with dark wood cabinets and a breakfast area"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "A home in Chalfont — photo 5"
+          "alt": "Primary bath with a soaking tub and dark vanity"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "A home in Chalfont — photo 6"
+          "alt": "Bedroom with navy pillows and a tufted headboard"
         },
         {
           "n": 42,
           "name": "photo-07",
-          "alt": "A home in Chalfont — photo 7"
+          "alt": "Living room with a beige sofa and gallery wall"
         },
         {
           "n": 49,
           "name": "photo-08",
-          "alt": "A home in Chalfont — photo 8"
+          "alt": "Backyard patio with a dining table and grill"
         }
       ]
     }
