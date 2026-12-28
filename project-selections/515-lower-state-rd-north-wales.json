@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "515 Lower State Rd in North Wales — listing photography for Dana Lansing, July 2022.",
+  "description": "Real estate photography of 515 Lower State Rd, a stone home on a wooded property with a deck and barn in North Wales, PA, listed by Dana Lansing and photographed by OM Media.",
   "intro": [
-    "Photographed for Dana Lansing's listing in July 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 515 Lower State Rd in July 2022.",
+    "The photos show a fieldstone home with a garden patio, a bright entry hall, a deck overlooking open lawns, a cosy bedroom, a barn with its farm sign and an aerial view of the wooded grounds."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "515 Lower State Rd, North Wales — photo 1"
+          "alt": "Fieldstone home with a garden patio and seating"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "515 Lower State Rd, North Wales — photo 2"
+          "alt": "Entry hall with hardwood floors and staircase"
         },
         {
           "n": 23,
           "name": "photo-03",
-          "alt": "515 Lower State Rd, North Wales — photo 3"
+          "alt": "Family room with built-in shelves and skylights"
         },
         {
           "n": 34,
           "name": "photo-04",
-          "alt": "515 Lower State Rd, North Wales — photo 4"
+          "alt": "Deck overlooking open lawns and trees"
         },
         {
           "n": 46,
           "name": "photo-05",
-          "alt": "515 Lower State Rd, North Wales — photo 5"
+          "alt": "Bedroom with a quilted bed and ceiling fan"
         },
         {
           "n": 57,
           "name": "photo-06",
-          "alt": "515 Lower State Rd, North Wales — photo 6"
+          "alt": "Barn wall with a farm sign"
         },
         {
           "n": 68,
           "name": "photo-07",
-          "alt": "515 Lower State Rd, North Wales — photo 7"
+          "alt": "Aerial view of the property among trees"
         },
         {
           "n": 79,
           "name": "photo-08",
-          "alt": "515 Lower State Rd, North Wales — photo 8"
+          "alt": "Driveway winding through the woods to the home"
         }
       ]
     }

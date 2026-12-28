@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-new-hope-june-2022-2",
-  title: "A Home in New Hope — June 2022 (2)",
+  title: "A Glass-Walled Woodland Contemporary — New Hope",
   description:
-    "A home in New Hope, photographed in June 2022.",
+    "Interior and exterior photography of a contemporary home with walls of glass in a wooded setting in New Hope, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in New Hope: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this New Hope home in June 2022.",
+    "The photos show an open living space wrapped in windows, a dining room with teal walls, a glass shower, a wood staircase, a bedroom with woodland views, a freestanding tub and the home among tall trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Living room wrapped in floor-to-ceiling windows"),
+    image("main", "02-photo-02.jpg", "Dining area with teal walls and wood floors"),
+    image("main", "03-photo-03.jpg", "Bathroom with a glass shower"),
+    image("main", "04-photo-04.jpg", "Wood staircase beside teal walls"),
+    image("main", "05-photo-05.jpg", "Bedroom with windows facing the woods"),
+    image("main", "06-photo-06.jpg", "Freestanding tub with a towel warmer"),
+    image("main", "07-photo-07.jpg", "Home and driveway among tall trees"),
+    image("main", "08-photo-08.jpg", "Woodland garden around the property"),
   ],
 };

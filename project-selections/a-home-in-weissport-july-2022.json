@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-weissport-july-2022",
-  "title": "A Home in Weissport — July 2022",
+  "title": "A Plant-Filled Commercial Space — Weissport",
   "type": "Commercial",
   "locality": "Weissport, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Weissport, photographed in July 2022.",
+  "description": "Interior and aerial photography of a commercial building with a plant-filled open hall and wood-built rooms in Weissport, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Weissport: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Weissport property in July 2022.",
+    "The photos show a bright hall filled with plants and seating under skylights, wood-framed booths, a bar counter, sliding barn doors and aerial views of the building and town."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Weissport — photo 1"
+          "alt": "Open hall filled with plants and seating"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A home in Weissport — photo 2"
+          "alt": "Plant-lined hall with tables under skylights"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "A home in Weissport — photo 3"
+          "alt": "Wood-framed booths along a corridor"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "A home in Weissport — photo 4"
+          "alt": "Counter with bar stools and wood shelving"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "A home in Weissport — photo 5"
+          "alt": "Sliding barn doors beside a lounge area"
         },
         {
           "n": 33,
           "name": "photo-06",
-          "alt": "A home in Weissport — photo 6"
+          "alt": "Restroom with white partition stalls"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "A home in Weissport — photo 7"
+          "alt": "Aerial view of the building and parking lot"
         },
         {
           "n": 46,
           "name": "photo-08",
-          "alt": "A home in Weissport — photo 8"
+          "alt": "Aerial view of the property and surrounding town"
         }
       ]
     }

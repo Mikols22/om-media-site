@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "89-pinchers-point-rd-phillipsburg",
   title: "89 Pinchers Point Rd, Phillipsburg",
   description:
-    "89 Pinchers Point Rd in Phillipsburg — listing photography for Dave Marcolla, May 2022.",
+    "Real estate photography of 89 Pinchers Point Rd, a home on wooded acreage with valley views in Phillipsburg, NJ, listed by Dave Marcolla and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dave Marcolla's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 89 Pinchers Point Rd in May 2022.",
+    "The photos show a tree-lined drive, a fire pit with seating, aerial views over forested hills, a cosy bedroom with a sleigh bed, a deck overlooking the yard and a bright bedroom with wood trim.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "89 Pinchers Point Rd, Phillipsburg — photo 1"),
-    image("main", "02-photo-02.jpg", "89 Pinchers Point Rd, Phillipsburg — photo 2"),
-    image("main", "03-photo-03.jpg", "89 Pinchers Point Rd, Phillipsburg — photo 3"),
-    image("main", "04-photo-04.jpg", "89 Pinchers Point Rd, Phillipsburg — photo 4"),
-    image("main", "05-photo-05.jpg", "89 Pinchers Point Rd, Phillipsburg — photo 5"),
-    image("main", "06-photo-06.jpg", "89 Pinchers Point Rd, Phillipsburg — photo 6"),
-    image("main", "07-photo-07.jpg", "89 Pinchers Point Rd, Phillipsburg — photo 7"),
-    image("main", "08-photo-08.jpg", "89 Pinchers Point Rd, Phillipsburg — photo 8"),
+    image("main", "01-photo-01.jpg", "Tree-lined driveway through the woods"),
+    image("main", "02-photo-02.jpg", "Fire pit with seating beside the home"),
+    image("main", "03-photo-03.jpg", "Aerial view of the home among trees"),
+    image("main", "04-photo-04.jpg", "Aerial view over forested hills and valley"),
+    image("main", "05-photo-05.jpg", "Bathroom with a pendant light and flag"),
+    image("main", "06-photo-06.jpg", "Bedroom with a sleigh bed and blue bedding"),
+    image("main", "07-photo-07.jpg", "Deck overlooking the lawn and woods"),
+    image("main", "08-photo-08.jpg", "Bedroom with wood trim and twin beds"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "310 Hunters Farm Rd in Henryville — listing photography for Beth Danese, June 2022.",
+  "description": "Real estate photography of 310 Hunters Farm Rd, a contemporary home with an indoor lap pool in the woods of Henryville, PA, listed by Beth Danese and photographed by OM Media.",
   "intro": [
-    "Photographed for Beth Danese's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 310 Hunters Farm Rd in June 2022.",
+    "The photos show a mustard-sided contemporary among tall trees, a calm bedroom, a jetted tub, a long wood kitchen and dining room, a glass-roofed indoor lap pool and a tower-like roofline."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "310 Hunters Farm Rd, Henryville — photo 1"
+          "alt": "Contemporary home among tall trees"
         },
         {
           "n": 13,
           "name": "photo-02",
-          "alt": "310 Hunters Farm Rd, Henryville — photo 2"
+          "alt": "Mustard-sided home with a sunroom"
         },
         {
           "n": 26,
           "name": "photo-03",
-          "alt": "310 Hunters Farm Rd, Henryville — photo 3"
+          "alt": "Bedroom with beige walls and white bedding"
         },
         {
           "n": 38,
           "name": "photo-04",
-          "alt": "310 Hunters Farm Rd, Henryville — photo 4"
+          "alt": "Bathroom with a jetted tub and glass shower"
         },
         {
           "n": 51,
           "name": "photo-05",
-          "alt": "310 Hunters Farm Rd, Henryville — photo 5"
+          "alt": "Kitchen with a long wood island"
         },
         {
           "n": 63,
           "name": "photo-06",
-          "alt": "310 Hunters Farm Rd, Henryville — photo 6"
+          "alt": "Dining room with a long table and patterned chairs"
         },
         {
           "n": 76,
           "name": "photo-07",
-          "alt": "310 Hunters Farm Rd, Henryville — photo 7"
+          "alt": "Indoor lap pool under a glass roof"
         },
         {
           "n": 88,
           "name": "photo-08",
-          "alt": "310 Hunters Farm Rd, Henryville — photo 8"
+          "alt": "Home with a tower and stone chimney"
         }
       ]
     }

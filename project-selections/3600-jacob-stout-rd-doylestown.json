@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3600 Jacob Stout Rd in Doylestown — listing photography for Robyn O'Hara, June 2022.",
+  "description": "Real estate photography of 3600 Jacob Stout Rd, a brick-front townhome with a courtyard patio in Doylestown, PA, listed by Robyn O'Hara and photographed by OM Media.",
   "intro": [
-    "Photographed for Robyn O'Hara's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3600 Jacob Stout Rd in June 2022.",
+    "The photos show a brick townhome entry, a living room with a blue sofa, a kitchen open to dining, a glass shower, a bright bedroom and a paved courtyard with seating."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3600 Jacob Stout Rd, Doylestown — photo 1"
+          "alt": "Front entry with a black door and evergreen"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "3600 Jacob Stout Rd, Doylestown — photo 2"
+          "alt": "Living room with a blue sofa and hardwood floors"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "3600 Jacob Stout Rd, Doylestown — photo 3"
+          "alt": "Kitchen island open to the dining area"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "3600 Jacob Stout Rd, Doylestown — photo 4"
+          "alt": "Family room with a staircase and blue sofa"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "3600 Jacob Stout Rd, Doylestown — photo 5"
+          "alt": "Bathroom with a glass shower and granite vanity"
         },
         {
           "n": 18,
           "name": "photo-06",
-          "alt": "3600 Jacob Stout Rd, Doylestown — photo 6"
+          "alt": "Bedroom with a blue bedspread and wreath"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "3600 Jacob Stout Rd, Doylestown — photo 7"
+          "alt": "Paved courtyard with patio seating"
         },
         {
           "n": 25,
           "name": "photo-08",
-          "alt": "3600 Jacob Stout Rd, Doylestown — photo 8"
+          "alt": "Row of brick-front townhomes"
         }
       ]
     }

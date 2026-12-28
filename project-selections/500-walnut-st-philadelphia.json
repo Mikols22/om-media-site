@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "500 Walnut St in Philadelphia — listing photography for Valerie Patterson, May 2022.",
+  "description": "Real estate photography of a residence at 500 Walnut St, a modern glass condominium tower on Independence Square in Philadelphia, PA, listed by Valerie Patterson and photographed by OM Media.",
   "intro": [
-    "Photographed for Valerie Patterson's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 500 Walnut St in May 2022.",
+    "The photos show the building's landscaped entrance and glass facade, an open living space with floor-to-ceiling windows, a serene bedroom, a dining area on a red rug, a piano by the windows and a private terrace."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "500 Walnut St, Philadelphia — photo 1"
+          "alt": "Building entrance with stone cladding and plantings"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "500 Walnut St, Philadelphia — photo 2"
+          "alt": "Glass facade with balconies"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "500 Walnut St, Philadelphia — photo 3"
+          "alt": "Living and dining space with floor-to-ceiling windows"
         },
         {
           "n": 24,
           "name": "photo-04",
-          "alt": "500 Walnut St, Philadelphia — photo 4"
+          "alt": "Bedroom with a tufted headboard and yellow accents"
         },
         {
           "n": 31,
           "name": "photo-05",
-          "alt": "500 Walnut St, Philadelphia — photo 5"
+          "alt": "Hallway with white doors and a TV"
         },
         {
           "n": 39,
           "name": "photo-06",
-          "alt": "500 Walnut St, Philadelphia — photo 6"
+          "alt": "Dining area with white chairs and a red rug"
         },
         {
           "n": 46,
           "name": "photo-07",
-          "alt": "500 Walnut St, Philadelphia — photo 7"
+          "alt": "Living room with a grand piano and plants"
         },
         {
           "n": 54,
           "name": "photo-08",
-          "alt": "500 Walnut St, Philadelphia — photo 8"
+          "alt": "Terrace with seating behind glass doors"
         }
       ]
     }

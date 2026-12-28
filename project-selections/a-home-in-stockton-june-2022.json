@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-stockton-june-2022",
-  "title": "A Home in Stockton — June 2022",
+  "title": "A Wraparound-Porch Farmhouse — Stockton",
   "type": "Commercial",
   "locality": "Stockton, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Stockton, photographed in June 2022.",
+  "description": "Interior, exterior and aerial photography of a farmhouse with a wraparound porch and a timber-beamed studio in Stockton, NJ, photographed by OM Media.",
   "intro": [
-    "Residential photography in Stockton: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Stockton home in June 2022.",
+    "The photos show a wood kitchen, a classic bathroom with a soaking tub, a blue farmhouse with a wraparound porch, a beamed studio space and aerial views over the surrounding countryside."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Stockton — photo 1"
+          "alt": "Kitchen with wood cabinets and a window"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A home in Stockton — photo 2"
+          "alt": "Laundry area with wood trim"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "A home in Stockton — photo 3"
+          "alt": "Staircase landing with wood railing"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "A home in Stockton — photo 4"
+          "alt": "Bathroom with a soaking tub and skylight"
         },
         {
           "n": 22,
           "name": "photo-05",
-          "alt": "A home in Stockton — photo 5"
+          "alt": "Blue farmhouse with a wraparound porch"
         },
         {
           "n": 27,
           "name": "photo-06",
-          "alt": "A home in Stockton — photo 6"
+          "alt": "Studio with exposed timber beams and work tables"
         },
         {
           "n": 33,
           "name": "photo-07",
-          "alt": "A home in Stockton — photo 7"
+          "alt": "Aerial view of the house among trees"
         },
         {
           "n": 35,
           "name": "photo-08",
-          "alt": "A home in Stockton — photo 8"
+          "alt": "Aerial view of rolling farmland"
         }
       ]
     }

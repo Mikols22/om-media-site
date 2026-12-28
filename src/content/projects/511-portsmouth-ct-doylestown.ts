@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "511-portsmouth-ct-doylestown",
   title: "511 Portsmouth Ct, Doylestown",
   description:
-    "511 Portsmouth Ct in Doylestown — listing photography for Jeff Lavine, June 2022.",
+    "Real estate photography of 511 Portsmouth Ct, a townhome with a fenced patio in Doylestown, PA, listed by Jeff Lavine and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jeff Lavine's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 511 Portsmouth Ct in June 2022.",
+    "The photos show a sided townhome among trees, a bright entry, a dining room with a slatted divider, a wood kitchen with a breakfast bar, a fenced patio with an umbrella and the home's green surroundings.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "511 Portsmouth Ct, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "511 Portsmouth Ct, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "511 Portsmouth Ct, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "511 Portsmouth Ct, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "511 Portsmouth Ct, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "511 Portsmouth Ct, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "511 Portsmouth Ct, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "511 Portsmouth Ct, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Townhome with landscaped beds and trees"),
+    image("main", "02-photo-02.jpg", "Entry hall with a staircase and white door"),
+    image("main", "03-photo-03.jpg", "Dining room with a slatted wood divider"),
+    image("main", "04-photo-04.jpg", "Kitchen with wood cabinets and a breakfast bar"),
+    image("main", "05-photo-05.jpg", "Laundry room with a washer and dryer"),
+    image("main", "06-photo-06.jpg", "Bathroom with a glass shower and vanity"),
+    image("main", "07-photo-07.jpg", "Fenced patio with a red umbrella"),
+    image("main", "08-photo-08.jpg", "Townhome and lawn among trees"),
   ],
 };

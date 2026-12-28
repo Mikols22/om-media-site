@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-stockton-june-2022-2",
-  title: "A Home in Stockton — June 2022 (2)",
+  title: "A Country Estate with a Resort Pool — Stockton",
   description:
-    "A home in Stockton, photographed in June 2022.",
+    "Interior, exterior and aerial photography of a country home with a two-story great room and a pool terrace in Stockton, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Stockton: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Stockton home in June 2022.",
+    "The photos show the home among rolling hills, a curved staircase, a two-story living room with a stone fireplace, a bedroom with a fireplace, a covered patio and a freeform pool with a diving board.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Stockton — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Stockton — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Stockton — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Stockton — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Stockton — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Stockton — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Stockton — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Stockton — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the home among trees and hills"),
+    image("main", "02-photo-02.jpg", "Foyer with a curved staircase and dining room"),
+    image("main", "03-photo-03.jpg", "Two-story living room with a stone fireplace"),
+    image("main", "04-photo-04.jpg", "Wood staircase and balcony railing"),
+    image("main", "05-photo-05.jpg", "Bedroom with a fireplace and ceiling fan"),
+    image("main", "06-photo-06.jpg", "Bedroom with blue shelving and fireplace"),
+    image("main", "07-photo-07.jpg", "Patio with an umbrella and outdoor seating"),
+    image("main", "08-photo-08.jpg", "Freeform pool with a diving board"),
   ],
 };

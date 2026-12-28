@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-doylestown-june-2022",
-  "title": "A Home in Doylestown — June 2022",
+  "title": "A Resort-Style Pool Home — Doylestown",
   "type": "Commercial",
   "locality": "Doylestown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Doylestown, photographed in June 2022.",
+  "description": "Interior and exterior photography of a colonial with a freeform pool and covered patio in Doylestown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Doylestown home in June 2022.",
+    "The photos show a colonial with a three-car garage, a staircase with wood treads, a kitchen with an island, a pool with a covered patio, built-in shelving, a finished lower level and a stone pool deck."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Doylestown — photo 1"
+          "alt": "Colonial with a three-car garage and front lawn"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "A home in Doylestown — photo 2"
+          "alt": "Wood staircase beside a sliding door"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "A home in Doylestown — photo 3"
+          "alt": "Kitchen with dark counters and stainless appliances"
         },
         {
           "n": 30,
           "name": "photo-04",
-          "alt": "A home in Doylestown — photo 4"
+          "alt": "Freeform pool with a covered patio"
         },
         {
           "n": 39,
           "name": "photo-05",
-          "alt": "A home in Doylestown — photo 5"
+          "alt": "Built-in shelving and French doors"
         },
         {
           "n": 49,
           "name": "photo-06",
-          "alt": "A home in Doylestown — photo 6"
+          "alt": "Lower-level lounge with a sectional"
         },
         {
           "n": 58,
           "name": "photo-07",
-          "alt": "A home in Doylestown — photo 7"
+          "alt": "Bedroom with recessed lighting"
         },
         {
           "n": 68,
           "name": "photo-08",
-          "alt": "A home in Doylestown — photo 8"
+          "alt": "Pool with stone decking beside the home"
         }
       ]
     }

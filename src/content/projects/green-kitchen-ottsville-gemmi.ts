@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "green-kitchen-ottsville-gemmi",
-  title: "A Green-Range Kitchen — Ottsville",
+  title: "A Sage Farmhouse Kitchen — Ottsville",
   description:
-    "A farmhouse kitchen in Ottsville by Gemmi Construction — a green range, reclaimed wood and a library-like dining room.",
+    "Interior photography of a farmhouse kitchen with a sage island, reclaimed wood and a library-style dining room in Ottsville, PA, built by Gemmi Construction and photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Character everywhere: a green enamel range, barn-board accents and built-in bookcases around the table.",
+    "OM Media photographed this Ottsville kitchen by Gemmi Construction in June 2022.",
+    "The photos show a library-like dining room with built-in shelving, a sage-green kitchen island with bar stools, crown detailing, a professional range with a subway tile backsplash and reclaimed wood finishes.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Green-Range Kitchen — Ottsville — photo 1"),
-    image("main", "02-photo-02.jpg", "A Green-Range Kitchen — Ottsville — photo 2"),
-    image("main", "03-photo-03.jpg", "A Green-Range Kitchen — Ottsville — photo 3"),
-    image("main", "04-photo-04.jpg", "A Green-Range Kitchen — Ottsville — photo 4"),
-    image("main", "05-photo-05.jpg", "A Green-Range Kitchen — Ottsville — photo 5"),
-    image("main", "06-photo-06.jpg", "A Green-Range Kitchen — Ottsville — photo 6"),
-    image("main", "07-photo-07.jpg", "A Green-Range Kitchen — Ottsville — photo 7"),
-    image("main", "08-photo-08.jpg", "A Green-Range Kitchen — Ottsville — photo 8"),
+    image("main", "01-photo-01.jpg", "Dining room with built-in bookshelves and French doors"),
+    image("main", "02-photo-02.jpg", "Sage-green kitchen island with bar stools"),
+    image("main", "03-photo-03.jpg", "Detail of green cabinet crown moulding"),
+    image("main", "04-photo-04.jpg", "French doors with green trim"),
+    image("main", "05-photo-05.jpg", "Built-in stainless refrigerator in green cabinetry"),
+    image("main", "06-photo-06.jpg", "Professional range with a subway tile backsplash"),
+    image("main", "07-photo-07.jpg", "Bar seating at the end of the green island"),
+    image("main", "08-photo-08.jpg", "Close-up of reclaimed wood planks"),
   ],
 };

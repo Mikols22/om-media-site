@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3600-jacob-stout-rd-doylestown",
   title: "3600 Jacob Stout Rd, Doylestown",
   description:
-    "3600 Jacob Stout Rd in Doylestown — listing photography for Robyn O'Hara, June 2022.",
+    "Real estate photography of 3600 Jacob Stout Rd, a brick-front townhome with a courtyard patio in Doylestown, PA, listed by Robyn O'Hara and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Robyn O'Hara's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3600 Jacob Stout Rd in June 2022.",
+    "The photos show a brick townhome entry, a living room with a blue sofa, a kitchen open to dining, a glass shower, a bright bedroom and a paved courtyard with seating.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3600 Jacob Stout Rd, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "3600 Jacob Stout Rd, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "3600 Jacob Stout Rd, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "3600 Jacob Stout Rd, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "3600 Jacob Stout Rd, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "3600 Jacob Stout Rd, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "3600 Jacob Stout Rd, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "3600 Jacob Stout Rd, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Front entry with a black door and evergreen"),
+    image("main", "02-photo-02.jpg", "Living room with a blue sofa and hardwood floors"),
+    image("main", "03-photo-03.jpg", "Kitchen island open to the dining area"),
+    image("main", "04-photo-04.jpg", "Family room with a staircase and blue sofa"),
+    image("main", "05-photo-05.jpg", "Bathroom with a glass shower and granite vanity"),
+    image("main", "06-photo-06.jpg", "Bedroom with a blue bedspread and wreath"),
+    image("main", "07-photo-07.jpg", "Paved courtyard with patio seating"),
+    image("main", "08-photo-08.jpg", "Row of brick-front townhomes"),
   ],
 };

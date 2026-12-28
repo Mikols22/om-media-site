@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-lansdale-june-2022",
-  "title": "A Home in Lansdale — June 2022",
+  "title": "A Brick Split-Level with a Game Room — Lansdale",
   "type": "Commercial",
   "locality": "Lansdale, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Lansdale, photographed in June 2022.",
+  "description": "Interior and exterior photography of a brick split-level home with a game room and garden setting in Lansdale, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Lansdale: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Lansdale home in June 2022.",
+    "The photos show a brick home behind a mature tree, a bright office with modern art, a family room with a pool table, a kitchen with dark cabinets and a rear garage entry."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Lansdale — photo 1"
+          "alt": "Brick split-level behind a mature tree"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A home in Lansdale — photo 2"
+          "alt": "Office with a desk and abstract art"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "A home in Lansdale — photo 3"
+          "alt": "Family room with a pool table and sliding door"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "A home in Lansdale — photo 4"
+          "alt": "Bright empty room with hardwood floors"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "A home in Lansdale — photo 5"
+          "alt": "Kitchen with dark cabinets and a wall oven"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "A home in Lansdale — photo 6"
+          "alt": "Laundry and utility area"
         },
         {
           "n": 42,
           "name": "photo-07",
-          "alt": "A home in Lansdale — photo 7"
+          "alt": "Wood stairs beside an exposed brick wall"
         },
         {
           "n": 49,
           "name": "photo-08",
-          "alt": "A home in Lansdale — photo 8"
+          "alt": "Rear of the brick home with a garage"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "slug": "pool-deck-newtown-woodsmith",
-  "title": "A Pool and Deck — Newtown",
+  "title": "A Multi-Level Pool Terrace — Newtown",
   "type": "Commercial",
   "locality": "Newtown, PA",
   "client": {
@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A multi-level deck and pool terrace in Newtown by Woodsmith Construction.",
+  "description": "Outdoor living photography of a multi-level deck and pool terrace in Newtown, PA, built by Woodsmith Construction and photographed by OM Media.",
   "intro": [
-    "Decks stepping down from the house to a pool and lawn, photographed from the air."
+    "OM Media photographed this Newtown pool and deck by Woodsmith Construction in July 2022.",
+    "The photos show a rectangular pool with a spa, a covered lower patio with lounge seating, stone-edged planting beds and the deck stepping down from the house to open lawns."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Pool and Deck — Newtown — photo 1"
+          "alt": "Pool and deck set among open lawns"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A Pool and Deck — Newtown — photo 2"
+          "alt": "Aerial view of the pool beside the house"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "A Pool and Deck — Newtown — photo 3"
+          "alt": "Multi-level deck above the pool and spa"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "A Pool and Deck — Newtown — photo 4"
+          "alt": "Covered patio with seating looking out to the pool"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "A Pool and Deck — Newtown — photo 5"
+          "alt": "Pool with stone edging and landscaped beds"
         },
         {
           "n": 19,
           "name": "photo-06",
-          "alt": "A Pool and Deck — Newtown — photo 6"
+          "alt": "Pool with lounge chairs and an umbrella"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "A Pool and Deck — Newtown — photo 7"
+          "alt": "Rear of the house with decks above the pool"
         },
         {
           "n": 26,
           "name": "photo-08",
-          "alt": "A Pool and Deck — Newtown — photo 8"
+          "alt": "Pool and lawn seen from across the yard"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "39 Wilson Rd in Princeton — listing photography for Yael Zakut, June 2022.",
+  "description": "Real estate photography of 39 Wilson Rd, a white colonial with a wooded backyard in Princeton, NJ, listed by Yael Zakut and photographed by OM Media.",
   "intro": [
-    "Photographed for Yael Zakut's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 39 Wilson Rd in June 2022.",
+    "The photos show a white colonial with a brick walk, bright rooms with gleaming hardwood floors, soft blue walls and a lush wooded backyard with a stepping-stone path."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "39 Wilson Rd, Princeton — photo 1"
+          "alt": "White colonial with a brick walk"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "39 Wilson Rd, Princeton — photo 2"
+          "alt": "Bright room with hardwood floors and a doorway to the kitchen"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "39 Wilson Rd, Princeton — photo 3"
+          "alt": "Room with a table and hardwood floors"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "39 Wilson Rd, Princeton — photo 4"
+          "alt": "Backyard lawn bordered by woods"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "39 Wilson Rd, Princeton — photo 5"
+          "alt": "Green lawn and trees behind the home"
         },
         {
           "n": 34,
           "name": "photo-06",
-          "alt": "39 Wilson Rd, Princeton — photo 6"
+          "alt": "Room with blue walls and a wall-mounted air unit"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "39 Wilson Rd, Princeton — photo 7"
+          "alt": "Empty room with blue walls and hardwood floors"
         },
         {
           "n": 47,
           "name": "photo-08",
-          "alt": "39 Wilson Rd, Princeton — photo 8"
+          "alt": "Stepping-stone path through the woods"
         }
       ]
     }

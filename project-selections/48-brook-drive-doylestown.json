@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "48 Brook Drive in Doylestown — listing photography for Sarah Peters, July 2022.",
+  "description": "Real estate photography of 48 Brook Drive, a Cape Cod–style home with a brick walk and a backyard deck in Doylestown, PA, listed by Sarah Peters and photographed by OM Media.",
   "intro": [
-    "Photographed for Sarah Peters's listing in July 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 48 Brook Drive in July 2022.",
+    "The photos show a white home with black shutters, a living room with a fireplace, a bright bedroom and a spacious deck with blue cushioned seating."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "48 Brook Drive, Doylestown — photo 1"
+          "alt": "Driveway and mature trees at the front of the property"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "48 Brook Drive, Doylestown — photo 2"
+          "alt": "White home with black shutters and a brick walk"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "48 Brook Drive, Doylestown — photo 3"
+          "alt": "White staircase with wood treads"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "48 Brook Drive, Doylestown — photo 4"
+          "alt": "Living room with a fireplace and brown sectional"
         },
         {
           "n": 29,
           "name": "photo-05",
-          "alt": "48 Brook Drive, Doylestown — photo 5"
+          "alt": "Bathroom with a wood-framed mirror and sconces"
         },
         {
           "n": 36,
           "name": "photo-06",
-          "alt": "48 Brook Drive, Doylestown — photo 6"
+          "alt": "Bedroom with a ceiling fan and wood chest"
         },
         {
           "n": 43,
           "name": "photo-07",
-          "alt": "48 Brook Drive, Doylestown — photo 7"
+          "alt": "Deck with blue cushioned seating and greenery"
         },
         {
           "n": 50,
           "name": "photo-08",
-          "alt": "48 Brook Drive, Doylestown — photo 8"
+          "alt": "Rear of the home with an elevated deck"
         }
       ]
     }

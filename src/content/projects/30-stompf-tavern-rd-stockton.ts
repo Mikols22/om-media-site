@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "30-stompf-tavern-rd-stockton",
   title: "30 Stompf Tavern Rd, Stockton",
   description:
-    "30 Stompf Tavern Rd in Stockton — listing photography for Caryn Black, May 2022.",
+    "Real estate photography of 30 Stompf Tavern Rd, a home with a deck overlooking a broad lawn in Stockton, NJ, listed by Caryn Black and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Caryn Black's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 30 Stompf Tavern Rd in May 2022.",
+    "The photos show the home among mature trees, a carved wood entry, a dining room with a chandelier, a farmhouse sink, a sitting room with a sofa and a deck with seating facing the lawn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "30 Stompf Tavern Rd, Stockton — photo 1"),
-    image("main", "02-photo-02.jpg", "30 Stompf Tavern Rd, Stockton — photo 2"),
-    image("main", "03-photo-03.jpg", "30 Stompf Tavern Rd, Stockton — photo 3"),
-    image("main", "04-photo-04.jpg", "30 Stompf Tavern Rd, Stockton — photo 4"),
-    image("main", "05-photo-05.jpg", "30 Stompf Tavern Rd, Stockton — photo 5"),
-    image("main", "06-photo-06.jpg", "30 Stompf Tavern Rd, Stockton — photo 6"),
-    image("main", "07-photo-07.jpg", "30 Stompf Tavern Rd, Stockton — photo 7"),
-    image("main", "08-photo-08.jpg", "30 Stompf Tavern Rd, Stockton — photo 8"),
+    image("main", "01-photo-01.jpg", "Home among mature trees and lawn"),
+    image("main", "02-photo-02.jpg", "Entry with a carved wood panel and garden view"),
+    image("main", "03-photo-03.jpg", "Dining room with a chandelier and large windows"),
+    image("main", "04-photo-04.jpg", "Farmhouse sink beneath a window"),
+    image("main", "05-photo-05.jpg", "Bathroom with an orchid"),
+    image("main", "06-photo-06.jpg", "Sitting room with a grey sofa"),
+    image("main", "07-photo-07.jpg", "Deck overlooking the lawn and trees"),
+    image("main", "08-photo-08.jpg", "Deck with lounge seating"),
   ],
 };

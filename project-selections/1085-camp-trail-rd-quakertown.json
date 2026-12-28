@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1085 Camp Trail Rd in Quakertown — listing photography for Beth Danese, June 2022.",
+  "description": "Real estate photography of 1085 Camp Trail Rd, a brick-front colonial on wooded grounds with gardens near Lake Nockamixon in Quakertown, PA, listed by Beth Danese and photographed by OM Media.",
   "intro": [
-    "Photographed for Beth Danese's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1085 Camp Trail Rd in June 2022.",
+    "The photos show aerial views of the wooded property and nearby lake, warm living spaces, a wood kitchen, a home office, a brick-and-siding exterior and landscaped gardens with a patio and garden shed."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1085 Camp Trail Rd, Quakertown — photo 1"
+          "alt": "Aerial view over woods toward the lake"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "1085 Camp Trail Rd, Quakertown — photo 2"
+          "alt": "Aerial view of the home among dense trees"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "1085 Camp Trail Rd, Quakertown — photo 3"
+          "alt": "Living room with a cream sofa and corner cabinet"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "1085 Camp Trail Rd, Quakertown — photo 4"
+          "alt": "Kitchen with wood cabinets and a breakfast table"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "1085 Camp Trail Rd, Quakertown — photo 5"
+          "alt": "Family room with a corner fireplace and recliners"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "1085 Camp Trail Rd, Quakertown — photo 6"
+          "alt": "Living area with patterned rugs and a view to the dining room"
         },
         {
           "n": 35,
           "name": "photo-07",
-          "alt": "1085 Camp Trail Rd, Quakertown — photo 7"
+          "alt": "Tiled walk-in shower"
         },
         {
           "n": 41,
           "name": "photo-08",
-          "alt": "1085 Camp Trail Rd, Quakertown — photo 8"
+          "alt": "Home office with a desk and garden view"
         }
       ]
     },
@@ -83,42 +84,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1085 Camp Trail Rd, Quakertown — photo 1"
+          "alt": "Brick-and-siding colonial with a front walk"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "1085 Camp Trail Rd, Quakertown — photo 2"
+          "alt": "Woodland garden with rocks and plantings"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "1085 Camp Trail Rd, Quakertown — photo 3"
+          "alt": "Garden seating with teal chairs"
         },
         {
           "n": 6,
           "name": "photo-04",
-          "alt": "1085 Camp Trail Rd, Quakertown — photo 4"
+          "alt": "Lawn and gardens behind the home"
         },
         {
           "n": 8,
           "name": "photo-05",
-          "alt": "1085 Camp Trail Rd, Quakertown — photo 5"
+          "alt": "Garden shed with an arbor"
         },
         {
           "n": 10,
           "name": "photo-06",
-          "alt": "1085 Camp Trail Rd, Quakertown — photo 6"
+          "alt": "Patio with an umbrella beside the home"
         },
         {
           "n": 11,
           "name": "photo-07",
-          "alt": "1085 Camp Trail Rd, Quakertown — photo 7"
+          "alt": "Aerial view of the landscaped yard"
         },
         {
           "n": 13,
           "name": "photo-08",
-          "alt": "1085 Camp Trail Rd, Quakertown — photo 8"
+          "alt": "Home seen through the trees from the drive"
         }
       ]
     }

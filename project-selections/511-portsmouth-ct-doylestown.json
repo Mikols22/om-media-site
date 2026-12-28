@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "511 Portsmouth Ct in Doylestown — listing photography for Jeff Lavine, June 2022.",
+  "description": "Real estate photography of 511 Portsmouth Ct, a townhome with a fenced patio in Doylestown, PA, listed by Jeff Lavine and photographed by OM Media.",
   "intro": [
-    "Photographed for Jeff Lavine's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 511 Portsmouth Ct in June 2022.",
+    "The photos show a sided townhome among trees, a bright entry, a dining room with a slatted divider, a wood kitchen with a breakfast bar, a fenced patio with an umbrella and the home's green surroundings."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "511 Portsmouth Ct, Doylestown — photo 1"
+          "alt": "Townhome with landscaped beds and trees"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "511 Portsmouth Ct, Doylestown — photo 2"
+          "alt": "Entry hall with a staircase and white door"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "511 Portsmouth Ct, Doylestown — photo 3"
+          "alt": "Dining room with a slatted wood divider"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "511 Portsmouth Ct, Doylestown — photo 4"
+          "alt": "Kitchen with wood cabinets and a breakfast bar"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "511 Portsmouth Ct, Doylestown — photo 5"
+          "alt": "Laundry room with a washer and dryer"
         },
         {
           "n": 18,
           "name": "photo-06",
-          "alt": "511 Portsmouth Ct, Doylestown — photo 6"
+          "alt": "Bathroom with a glass shower and vanity"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "511 Portsmouth Ct, Doylestown — photo 7"
+          "alt": "Fenced patio with a red umbrella"
         },
         {
           "n": 25,
           "name": "photo-08",
-          "alt": "511 Portsmouth Ct, Doylestown — photo 8"
+          "alt": "Townhome and lawn among trees"
         }
       ]
     }

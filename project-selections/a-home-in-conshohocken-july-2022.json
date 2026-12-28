@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-conshohocken-july-2022",
-  "title": "A Home in Conshohocken — July 2022",
+  "title": "A Garden Townhome — Conshohocken",
   "type": "Commercial",
   "locality": "Conshohocken, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Conshohocken, photographed in July 2022.",
+  "description": "Interior and exterior photography of a townhome with a white kitchen and a pergola garden in Conshohocken, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Conshohocken: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Conshohocken townhome in July 2022.",
+    "The photos show a cream-sided home among trees, a white kitchen with stainless appliances, a coffered-ceiling bedroom and a pergola wrapped in roses."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Conshohocken — photo 1"
+          "alt": "Aerial view of the townhomes and back patios"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Conshohocken — photo 2"
+          "alt": "Cream-sided townhome with a parking court"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "A home in Conshohocken — photo 3"
+          "alt": "Side of the townhome among mature trees"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "A home in Conshohocken — photo 4"
+          "alt": "Garden path beneath a large tree"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "A home in Conshohocken — photo 5"
+          "alt": "White kitchen with stainless appliances and tile floors"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "A home in Conshohocken — photo 6"
+          "alt": "Living room with a grey sofa and ceiling fan"
         },
         {
           "n": 23,
           "name": "photo-07",
-          "alt": "A home in Conshohocken — photo 7"
+          "alt": "Bedroom with a coffered white ceiling"
         },
         {
           "n": 27,
           "name": "photo-08",
-          "alt": "A home in Conshohocken — photo 8"
+          "alt": "Pergola with climbing pink roses"
         }
       ]
     }

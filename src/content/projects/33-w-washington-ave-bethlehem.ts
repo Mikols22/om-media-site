@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "33-w-washington-ave-bethlehem",
   title: "33 W Washington Ave, Bethlehem",
   description:
-    "33 W Washington Ave in Bethlehem — listing photography for Jenna Busik, July 2022.",
+    "Real estate photography of 33 W Washington Ave, a brick townhome in a row of townhouses in Bethlehem, PA, listed by Jenna Busik and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jenna Busik's listing in July 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 33 W Washington Ave in July 2022.",
+    "The photos show a brick townhome with a garage, a lower-level family room, a living room with a blue sofa and sliding doors, a dining area and a bedroom with a colourful quilt.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "33 W Washington Ave, Bethlehem — photo 1"),
-    image("main", "02-photo-02.jpg", "33 W Washington Ave, Bethlehem — photo 2"),
-    image("main", "03-photo-03.jpg", "33 W Washington Ave, Bethlehem — photo 3"),
-    image("main", "04-photo-04.jpg", "33 W Washington Ave, Bethlehem — photo 4"),
-    image("main", "05-photo-05.jpg", "33 W Washington Ave, Bethlehem — photo 5"),
-    image("main", "06-photo-06.jpg", "33 W Washington Ave, Bethlehem — photo 6"),
-    image("main", "07-photo-07.jpg", "33 W Washington Ave, Bethlehem — photo 7"),
-    image("main", "08-photo-08.jpg", "33 W Washington Ave, Bethlehem — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick townhome with a garage and front lawn"),
+    image("main", "02-photo-02.jpg", "Lower-level room with a blue sofa and closets"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets and view to the dining area"),
+    image("main", "04-photo-04.jpg", "Living room with a blue sofa and sliding glass door"),
+    image("main", "05-photo-05.jpg", "Entry with the door open to the front walk"),
+    image("main", "06-photo-06.jpg", "Bathroom with a soaking tub and stone-look wall"),
+    image("main", "07-photo-07.jpg", "Bedroom with a red and blue quilt"),
+    image("main", "08-photo-08.jpg", "Row of brick townhomes under a blue sky"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "4129-terrace-st-philadelphia",
   title: "4129 Terrace St, Philadelphia",
   description:
-    "4129 Terrace St in Philadelphia — listing photography for Team Whetzel, July 2022.",
+    "Real estate photography of 4129 Terrace St, a renovated stone twin with dormer windows in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Team Whetzel's listing in July 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 4129 Terrace St in July 2022.",
+    "The photos show bright, freshly finished rooms with light wood floors, a grey-and-white kitchen, a wood-look tiled bath, a fenced backyard and a fieldstone facade.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "4129 Terrace St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "4129 Terrace St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "4129 Terrace St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "4129 Terrace St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "4129 Terrace St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "4129 Terrace St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "4129 Terrace St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "4129 Terrace St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Open living room with light wood floors and a black-railed staircase"),
+    image("main", "02-photo-02.jpg", "Kitchen with grey lower cabinets and stainless appliances"),
+    image("main", "03-photo-03.jpg", "Bright empty room with a single window"),
+    image("main", "04-photo-04.jpg", "Bathroom with wood-look wall tile and a white vanity"),
+    image("main", "05-photo-05.jpg", "Fenced backyard behind the home"),
+    image("main", "06-photo-06.jpg", "Living room with a ceiling fan and staircase"),
+    image("main", "07-photo-07.jpg", "Fieldstone facade with dormer windows"),
+    image("main", "08-photo-08.jpg", "Bedroom with white bedding and a wall-mounted TV"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "235 Church Hill Rd in Kintnersville — listing photography for Dana Lansing, May 2022.",
+  "description": "Real estate photography of 235 Church Hill Rd, a farmhouse with a pond, patio and barn on rolling land in Kintnersville, PA, listed by Dana Lansing and photographed by OM Media.",
   "intro": [
-    "Photographed for Dana Lansing's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 235 Church Hill Rd in May 2022.",
+    "The photos show the farmhouse above a pond, a stone patio, a dining area with a wood door, a kitchen with a breakfast table, a window with countryside views, two bright bedrooms and a timber barn interior."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "235 Church Hill Rd, Kintnersville — photo 1"
+          "alt": "Aerial view of the farmhouse above a pond"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "235 Church Hill Rd, Kintnersville — photo 2"
+          "alt": "Farmhouse with a stone patio"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "235 Church Hill Rd, Kintnersville — photo 3"
+          "alt": "Dining area with a wood door and garden view"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "235 Church Hill Rd, Kintnersville — photo 4"
+          "alt": "Kitchen with a breakfast table"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "235 Church Hill Rd, Kintnersville — photo 5"
+          "alt": "Window framing countryside views"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "235 Church Hill Rd, Kintnersville — photo 6"
+          "alt": "Bedroom with a ceiling fan and white bedding"
         },
         {
           "n": 60,
           "name": "photo-07",
-          "alt": "235 Church Hill Rd, Kintnersville — photo 7"
+          "alt": "Bedroom with a dresser and patterned rug"
         },
         {
           "n": 70,
           "name": "photo-08",
-          "alt": "235 Church Hill Rd, Kintnersville — photo 8"
+          "alt": "Timber barn interior"
         }
       ]
     }

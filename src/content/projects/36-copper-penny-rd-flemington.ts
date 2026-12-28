@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "36-copper-penny-rd-flemington",
   title: "36 Copper Penny Rd, Flemington",
   description:
-    "36 Copper Penny Rd in Flemington — listing photography for Devon LeCompte, July 2022.",
+    "Real estate photography of 36 Copper Penny Rd, a home with timber beams, an open staircase and a wooded deck in Flemington, NJ, listed by Devon LeCompte and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Devon LeCompte's listing in July 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 36 Copper Penny Rd in July 2022.",
+    "The photos show a dining room under exposed beams, a living room with a stone fireplace, a sweeping wood staircase, vaulted bedrooms and a deck backing onto the woods.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "36 Copper Penny Rd, Flemington — photo 1"),
-    image("main", "02-photo-02.jpg", "36 Copper Penny Rd, Flemington — photo 2"),
-    image("main", "03-photo-03.jpg", "36 Copper Penny Rd, Flemington — photo 3"),
-    image("main", "04-photo-04.jpg", "36 Copper Penny Rd, Flemington — photo 4"),
-    image("main", "05-photo-05.jpg", "36 Copper Penny Rd, Flemington — photo 5"),
-    image("main", "06-photo-06.jpg", "36 Copper Penny Rd, Flemington — photo 6"),
-    image("main", "07-photo-07.jpg", "36 Copper Penny Rd, Flemington — photo 7"),
-    image("main", "08-photo-08.jpg", "36 Copper Penny Rd, Flemington — photo 8"),
+    image("main", "01-photo-01.jpg", "Dining room with exposed beams and a chandelier"),
+    image("main", "02-photo-02.jpg", "Living room with a stone fireplace and arched window"),
+    image("main", "03-photo-03.jpg", "Wood staircase rising through the foyer"),
+    image("main", "04-photo-04.jpg", "Staircase seen from the upper landing"),
+    image("main", "05-photo-05.jpg", "Vaulted bedroom with a ceiling fan"),
+    image("main", "06-photo-06.jpg", "Bedroom with a mint green accent wall"),
+    image("main", "07-photo-07.jpg", "Deck with seating overlooking the woods"),
+    image("main", "08-photo-08.jpg", "Rear of the home with a deck and umbrella"),
   ],
 };

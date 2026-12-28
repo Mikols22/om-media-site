@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "10-erwinna-valley-way-erwinna",
   title: "10 Erwinna Valley Way, Erwinna",
   description:
-    "10 Erwinna Valley Way in Erwinna — listing photography for Jeff Lavine, June 2022.",
+    "Real estate photography of 10 Erwinna Valley Way, a colonial on expansive lawns in Erwinna, PA, listed by Jeff Lavine and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jeff Lavine's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 10 Erwinna Valley Way in June 2022.",
+    "The photos show a colonial across wide lawns, a kitchen with an island and breakfast area, a stone fireplace, a home office, a bath with a soaking tub and a green backyard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "10 Erwinna Valley Way, Erwinna — photo 1"),
-    image("main", "02-photo-02.jpg", "10 Erwinna Valley Way, Erwinna — photo 2"),
-    image("main", "03-photo-03.jpg", "10 Erwinna Valley Way, Erwinna — photo 3"),
-    image("main", "04-photo-04.jpg", "10 Erwinna Valley Way, Erwinna — photo 4"),
-    image("main", "05-photo-05.jpg", "10 Erwinna Valley Way, Erwinna — photo 5"),
-    image("main", "06-photo-06.jpg", "10 Erwinna Valley Way, Erwinna — photo 6"),
-    image("main", "07-photo-07.jpg", "10 Erwinna Valley Way, Erwinna — photo 7"),
-    image("main", "08-photo-08.jpg", "10 Erwinna Valley Way, Erwinna — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home across a wide lawn"),
+    image("main", "02-photo-02.jpg", "Long driveway and lawn"),
+    image("main", "03-photo-03.jpg", "Kitchen with an island and breakfast area"),
+    image("main", "04-photo-04.jpg", "Stone fireplace with a wood mantel"),
+    image("main", "05-photo-05.jpg", "Home office with a desk and window"),
+    image("main", "06-photo-06.jpg", "Bathroom with a soaking tub and double vanity"),
+    image("main", "07-photo-07.jpg", "Landscaped yard with mature trees"),
+    image("main", "08-photo-08.jpg", "Open green field behind the property"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "608-w-hartwell-ln-philadelphia",
   title: "608 W Hartwell Ln, Philadelphia",
   description:
-    "608 W Hartwell Ln in Philadelphia — listing photography for Kim Whetzel, June 2022.",
+    "Real estate photography of 608 W Hartwell Ln, a home on wooded, garden-filled grounds with a swimming pool in Chestnut Hill, Philadelphia, PA, listed by Kim Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Kim Whetzel's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 608 W Hartwell Ln in June 2022.",
+    "The photos show a home beneath mature trees, a garden water feature, winding paths through lush plantings, a split-rail gate and a sparkling pool set among the greenery.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "608 W Hartwell Ln, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "608 W Hartwell Ln, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "608 W Hartwell Ln, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "608 W Hartwell Ln, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "608 W Hartwell Ln, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "608 W Hartwell Ln, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "608 W Hartwell Ln, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "608 W Hartwell Ln, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Home beneath mature trees and a lawn"),
+    image("main", "02-photo-02.jpg", "Garden water channel beside a wood bridge"),
+    image("main", "03-photo-03.jpg", "Stone path leading through gardens to the home"),
+    image("main", "04-photo-04.jpg", "Split-rail gate among flowering shrubs"),
+    image("main", "05-photo-05.jpg", "Swimming pool surrounded by lush trees"),
+    image("main", "06-photo-06.jpg", "Pool edge framed by greenery"),
+    image("main", "07-photo-07.jpg", "Winding path through a shady garden"),
+    image("main", "08-photo-08.jpg", "Garden path beneath a green canopy"),
   ],
 };

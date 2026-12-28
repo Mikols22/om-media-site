@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1516-river-rd-upper-black-eddy",
   title: "1516 River Rd, Upper Black Eddy",
   description:
-    "1516 River Rd in Upper Black Eddy — listing photography for Stefan Dahlmark, May 2022.",
+    "Real estate photography of 1516 River Rd, a white farmhouse with a porch near the Delaware River in Upper Black Eddy, PA, listed by Stefan Dahlmark and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stefan Dahlmark's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1516 River Rd in May 2022.",
+    "The photos show aerial views of the river and village, a white farmhouse with a porch, a winding staircase, a white kitchen with a professional range, a beamed sitting room and a bedroom with a canopy bed.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1516 River Rd, Upper Black Eddy — photo 1"),
-    image("main", "02-photo-02.jpg", "1516 River Rd, Upper Black Eddy — photo 2"),
-    image("main", "03-photo-03.jpg", "1516 River Rd, Upper Black Eddy — photo 3"),
-    image("main", "04-photo-04.jpg", "1516 River Rd, Upper Black Eddy — photo 4"),
-    image("main", "05-photo-05.jpg", "1516 River Rd, Upper Black Eddy — photo 5"),
-    image("main", "06-photo-06.jpg", "1516 River Rd, Upper Black Eddy — photo 6"),
-    image("main", "07-photo-07.jpg", "1516 River Rd, Upper Black Eddy — photo 7"),
-    image("main", "08-photo-08.jpg", "1516 River Rd, Upper Black Eddy — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the Delaware River and village"),
+    image("main", "02-photo-02.jpg", "White farmhouse with a covered porch"),
+    image("main", "03-photo-03.jpg", "Winding white staircase"),
+    image("main", "04-photo-04.jpg", "White kitchen with a professional range and red pot"),
+    image("main", "05-photo-05.jpg", "Sitting room with ceiling beams and hardwood floors"),
+    image("main", "06-photo-06.jpg", "Bedroom with a black canopy bed"),
+    image("main", "07-photo-07.jpg", "Bedroom doorways and hardwood floors"),
+    image("main", "08-photo-08.jpg", "Canopy bed beneath exposed beams"),
   ],
 };

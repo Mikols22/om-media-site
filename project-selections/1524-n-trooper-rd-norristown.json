@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1524 N Trooper Rd in Norristown — listing photography for Wendie Steffens, July 2022.",
+  "description": "Real estate photography of 1524 N Trooper Rd, a stone estate set on rolling lawns behind a gated drive in Norristown, PA, listed by Wendie Steffens and photographed by OM Media.",
   "intro": [
-    "Photographed for Wendie Steffens's listing in July 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1524 N Trooper Rd in July 2022.",
+    "The photos show the home across open meadows, a stone-pillared gated entrance, a grand staircase, warm wood millwork and a stone-arched shower."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1524 N Trooper Rd, Norristown — photo 1"
+          "alt": "Stone estate across rolling meadows"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "1524 N Trooper Rd, Norristown — photo 2"
+          "alt": "Gated entrance with stone pillars and a long drive"
         },
         {
           "n": 22,
           "name": "photo-03",
-          "alt": "1524 N Trooper Rd, Norristown — photo 3"
+          "alt": "Foyer with a wood staircase and arched doorway"
         },
         {
           "n": 33,
           "name": "photo-04",
-          "alt": "1524 N Trooper Rd, Norristown — photo 4"
+          "alt": "Kitchen with wood cabinetry and pendant lights"
         },
         {
           "n": 43,
           "name": "photo-05",
-          "alt": "1524 N Trooper Rd, Norristown — photo 5"
+          "alt": "Hallway with wainscoting and a long runner"
         },
         {
           "n": 54,
           "name": "photo-06",
-          "alt": "1524 N Trooper Rd, Norristown — photo 6"
+          "alt": "Bathroom vanity with a wood-framed mirror"
         },
         {
           "n": 64,
           "name": "photo-07",
-          "alt": "1524 N Trooper Rd, Norristown — photo 7"
+          "alt": "Shower with stone walls and a window band"
         },
         {
           "n": 75,
           "name": "photo-08",
-          "alt": "1524 N Trooper Rd, Norristown — photo 8"
+          "alt": "Arched front entry with white flowers in planters"
         }
       ]
     }

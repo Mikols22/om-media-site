@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "909 E Willow Grove Ave in Wyndmoor — listing photography for Nina Furia, May 2022.",
+  "description": "Real estate photography of a residence at 909 E Willow Grove Ave, a modern brick condominium building in Wyndmoor, PA, listed by Nina Furia and photographed by OM Media.",
   "intro": [
-    "Photographed for Nina Furia's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 909 E Willow Grove Ave in May 2022.",
+    "The photos show a modern brick building, open rooms with dark wood floors, a white kitchen with an island, crisp white bathrooms and a bedroom with French doors."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "909 E Willow Grove Ave, Wyndmoor — photo 1"
+          "alt": "Modern brick condominium building on a tree-lined road"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "909 E Willow Grove Ave, Wyndmoor — photo 2"
+          "alt": "Open room with dark wood floors and French doors"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "909 E Willow Grove Ave, Wyndmoor — photo 3"
+          "alt": "Living area flowing into the kitchen"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "909 E Willow Grove Ave, Wyndmoor — photo 4"
+          "alt": "White kitchen with an island and stainless hood"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "909 E Willow Grove Ave, Wyndmoor — photo 5"
+          "alt": "Bathroom with a pedestal sink"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "909 E Willow Grove Ave, Wyndmoor — photo 6"
+          "alt": "Bathroom with a round mirror and white vanity"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "909 E Willow Grove Ave, Wyndmoor — photo 7"
+          "alt": "Bedroom with French doors and a ceiling fan"
         },
         {
           "n": 29,
           "name": "photo-08",
-          "alt": "909 E Willow Grove Ave, Wyndmoor — photo 8"
+          "alt": "Hallway beside a black metal grille"
         }
       ]
     }

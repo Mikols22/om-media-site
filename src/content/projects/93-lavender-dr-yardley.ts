@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "93-lavender-dr-yardley",
   title: "93 Lavender Dr, Yardley",
   description:
-    "93 Lavender Dr in Yardley — listing photography for Martin Millner, July 2022.",
+    "Real estate photography of 93 Lavender Dr, a carriage home in a newly built community in Yardley, PA, listed by Martin Millner and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,16 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Martin Millner's listing in July 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 93 Lavender Dr in July 2022.",
+    "The photos show a white-sided home with a garage, a dining room with a chandelier, a white kitchen with an island, a glass shower, a finished lower level and an aerial view of the community.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "93 Lavender Dr, Yardley — photo 1"),
-    image("main", "02-photo-02.jpg", "93 Lavender Dr, Yardley — photo 2"),
-    image("main", "03-photo-03.jpg", "93 Lavender Dr, Yardley — photo 3"),
-    image("main", "04-photo-04.jpg", "93 Lavender Dr, Yardley — photo 4"),
-    image("main", "05-photo-05.jpg", "93 Lavender Dr, Yardley — photo 5"),
-    image("main", "06-photo-06.jpg", "93 Lavender Dr, Yardley — photo 6"),
-    image("main", "07-photo-07.jpg", "93 Lavender Dr, Yardley — photo 7"),
+    image("main", "01-photo-01.jpg", "White-sided home with a garage and front walk"),
+    image("main", "02-photo-02.jpg", "Dining room with a chandelier and wood table"),
+    image("main", "03-photo-03.jpg", "White kitchen with an island and open living area"),
+    image("main", "04-photo-04.jpg", "Bathroom with a glass shower and double vanity"),
+    image("main", "05-photo-05.jpg", "Finished lower level with a sectional"),
+    image("main", "06-photo-06.jpg", "Bedroom beside a walk-in closet"),
+    image("main", "07-photo-07.jpg", "Aerial view of the community and surrounding fields"),
   ],
 };

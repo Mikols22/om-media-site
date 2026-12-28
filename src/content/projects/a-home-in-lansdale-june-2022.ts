@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-lansdale-june-2022",
-  title: "A Home in Lansdale — June 2022",
+  title: "A Brick Split-Level with a Game Room — Lansdale",
   description:
-    "A home in Lansdale, photographed in June 2022.",
+    "Interior and exterior photography of a brick split-level home with a game room and garden setting in Lansdale, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Lansdale: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Lansdale home in June 2022.",
+    "The photos show a brick home behind a mature tree, a bright office with modern art, a family room with a pool table, a kitchen with dark cabinets and a rear garage entry.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Lansdale — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Lansdale — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Lansdale — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Lansdale — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Lansdale — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Lansdale — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Lansdale — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Lansdale — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick split-level behind a mature tree"),
+    image("main", "02-photo-02.jpg", "Office with a desk and abstract art"),
+    image("main", "03-photo-03.jpg", "Family room with a pool table and sliding door"),
+    image("main", "04-photo-04.jpg", "Bright empty room with hardwood floors"),
+    image("main", "05-photo-05.jpg", "Kitchen with dark cabinets and a wall oven"),
+    image("main", "06-photo-06.jpg", "Laundry and utility area"),
+    image("main", "07-photo-07.jpg", "Wood stairs beside an exposed brick wall"),
+    image("main", "08-photo-08.jpg", "Rear of the brick home with a garage"),
   ],
 };

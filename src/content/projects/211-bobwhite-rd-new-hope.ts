@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "211-bobwhite-rd-new-hope",
   title: "211 Bobwhite Rd, New Hope",
   description:
-    "211 Bobwhite Rd in New Hope — listing photography for Dana Lansing, May 2022.",
+    "Real estate photography of 211 Bobwhite Rd, a stone-front home with a screened porch in New Hope, PA, listed by Dana Lansing and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dana Lansing's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 211 Bobwhite Rd in May 2022.",
+    "The photos show a stone-front home with a landscaped lawn, a bright foyer, a double-sided fireplace, a bath with a stone accent wall, a family room, a screened porch and a stone patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "211 Bobwhite Rd, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "211 Bobwhite Rd, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "211 Bobwhite Rd, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "211 Bobwhite Rd, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "211 Bobwhite Rd, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "211 Bobwhite Rd, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "211 Bobwhite Rd, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "211 Bobwhite Rd, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone-front home beside a mailbox and garden"),
+    image("main", "02-photo-02.jpg", "Home and front lawn from the street"),
+    image("main", "03-photo-03.jpg", "Foyer with a staircase and arched doorway"),
+    image("main", "04-photo-04.jpg", "Double-sided fireplace between rooms"),
+    image("main", "05-photo-05.jpg", "Bathroom with a stone accent wall"),
+    image("main", "06-photo-06.jpg", "Family room with a ceiling fan and desk"),
+    image("main", "07-photo-07.jpg", "Screened porch with a bistro set"),
+    image("main", "08-photo-08.jpg", "Rear of the home with a screened porch and patio"),
   ],
 };

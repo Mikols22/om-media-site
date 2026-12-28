@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "61-golfview-rd-doylestown",
   title: "61 Golfview Rd, Doylestown",
   description:
-    "61 Golfview Rd in Doylestown — listing photography for Dana Lansing, August 2022.",
+    "Real estate photography of 61 Golfview Rd, a home with an in-ground pool, lush gardens and a wraparound deck in Doylestown, PA, listed by Dana Lansing and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,16 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dana Lansing's listing in August 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 61 Golfview Rd in August 2022.",
+    "Highlights include a backyard pool, a twilight view of the lit gardens, a home gym, stone garden steps and a wide wooden deck.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "61 Golfview Rd, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "61 Golfview Rd, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "61 Golfview Rd, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "61 Golfview Rd, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "61 Golfview Rd, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "61 Golfview Rd, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "61 Golfview Rd, Doylestown — photo 7"),
+    image("main", "01-photo-01.jpg", "In-ground pool with a green umbrella and lounge seating"),
+    image("main", "02-photo-02.jpg", "Twilight view of the home and lit gardens with fireworks overhead"),
+    image("main", "03-photo-03.jpg", "Home gym with a treadmill and exercise bike"),
+    image("main", "04-photo-04.jpg", "Stone steps through flowering garden beds"),
+    image("main", "05-photo-05.jpg", "Tiled shower with a glass door and wood cabinetry"),
+    image("main", "06-photo-06.jpg", "Wooden deck leading to the grey-shingled home"),
+    image("main", "07-photo-07.jpg", "Bathroom with a pedestal sink and an ornate iron mirror"),
   ],
 };

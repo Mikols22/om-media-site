@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "950-molly-ct-rydal",
   title: "950 Molly Ct, Rydal",
   description:
-    "950 Molly Ct in Rydal — listing photography for Kathy Dirksen, June 2022.",
+    "Real estate photography of 950 Molly Ct, a home with a deck overlooking a green lawn in Rydal, PA, listed by Kathy Dirksen and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Kathy Dirksen's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 950 Molly Ct in June 2022.",
+    "The photos show a deck facing the lawn, French doors to a library with built-in shelving, a living room with a fireplace, a sitting room with a piano, a calm bedroom, a dressing room and a lower-level gym.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "950 Molly Ct, Rydal — photo 1"),
-    image("main", "02-photo-02.jpg", "950 Molly Ct, Rydal — photo 2"),
-    image("main", "03-photo-03.jpg", "950 Molly Ct, Rydal — photo 3"),
-    image("main", "04-photo-04.jpg", "950 Molly Ct, Rydal — photo 4"),
-    image("main", "05-photo-05.jpg", "950 Molly Ct, Rydal — photo 5"),
-    image("main", "06-photo-06.jpg", "950 Molly Ct, Rydal — photo 6"),
-    image("main", "07-photo-07.jpg", "950 Molly Ct, Rydal — photo 7"),
-    image("main", "08-photo-08.jpg", "950 Molly Ct, Rydal — photo 8"),
+    image("main", "01-photo-01.jpg", "Deck with seating facing a green lawn"),
+    image("main", "02-photo-02.jpg", "Deck dining area with white railings"),
+    image("main", "03-photo-03.jpg", "French doors opening to a room with built-in shelves"),
+    image("main", "04-photo-04.jpg", "Living room with a fireplace and leather sofa"),
+    image("main", "05-photo-05.jpg", "Sitting room with a cream sofa and piano"),
+    image("main", "06-photo-06.jpg", "Bedroom with a wood bed and grey walls"),
+    image("main", "07-photo-07.jpg", "Walk-in closet with shelving"),
+    image("main", "08-photo-08.jpg", "Lower level with exercise equipment"),
   ],
 };

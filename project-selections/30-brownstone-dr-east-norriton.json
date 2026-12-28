@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "30 Brownstone Dr in East Norriton — listing photography for Cary Simons, July 2022.",
+  "description": "Real estate photography of 30 Brownstone Dr, a townhome with an arched front window and a rear deck in East Norriton, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in July 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 30 Brownstone Dr in July 2022, after an earlier winter shoot in December 2020.",
+    "The photos show bright rooms with hardwood floors, a curved staircase under tall windows, a white kitchen, a fireplace dressed for the holidays and the home under fresh snow."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "30 Brownstone Dr, East Norriton — photo 1"
+          "alt": "Townhome with an arched window and a garage behind mature trees"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "30 Brownstone Dr, East Norriton — photo 2"
+          "alt": "Open room with hardwood floors and a white railing"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "30 Brownstone Dr, East Norriton — photo 3"
+          "alt": "Kitchen with white cabinets and a dark countertop"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "30 Brownstone Dr, East Norriton — photo 4"
+          "alt": "Room with an arched window and ceiling fan"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "30 Brownstone Dr, East Norriton — photo 5"
+          "alt": "Curved staircase beneath tall windows"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "30 Brownstone Dr, East Norriton — photo 6"
+          "alt": "Bathroom with a wide mirror and wood vanity"
         },
         {
           "n": 35,
           "name": "photo-07",
-          "alt": "30 Brownstone Dr, East Norriton — photo 7"
+          "alt": "Garage with storage cabinets"
         },
         {
           "n": 41,
           "name": "photo-08",
-          "alt": "30 Brownstone Dr, East Norriton — photo 8"
+          "alt": "Upstairs landing with a railing and ceiling light"
         }
       ]
     },
@@ -83,42 +84,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "30 Brownstone Dr, East Norriton — photo 1"
+          "alt": "Bedroom with a Christmas tree and large windows"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "30 Brownstone Dr, East Norriton — photo 2"
+          "alt": "Living room with a grey sofa and holiday garland"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "30 Brownstone Dr, East Norriton — photo 3"
+          "alt": "Holiday decorations beside a framed mirror"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "30 Brownstone Dr, East Norriton — photo 4"
+          "alt": "Townhome with a snowy driveway in winter"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "30 Brownstone Dr, East Norriton — photo 5"
+          "alt": "White kitchen decorated for the holidays"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "30 Brownstone Dr, East Norriton — photo 6"
+          "alt": "Fireplace with stockings and a holiday sign"
         },
         {
           "n": 36,
           "name": "photo-07",
-          "alt": "30 Brownstone Dr, East Norriton — photo 7"
+          "alt": "Front door with a holiday wreath"
         },
         {
           "n": 42,
           "name": "photo-08",
-          "alt": "30 Brownstone Dr, East Norriton — photo 8"
+          "alt": "Rear deck and townhomes in the snow"
         }
       ]
     }

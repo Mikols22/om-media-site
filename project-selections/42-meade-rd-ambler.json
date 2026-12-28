@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "42 Meade Rd in Ambler — listing photography for Rachel Crowl-McGrath, June 2022.",
+  "description": "Real estate photography of 42 Meade Rd, a stone home with a balcony and garden patio in Ambler, PA, listed by Rachel Crowl-McGrath and photographed by OM Media.",
   "intro": [
-    "Photographed for Rachel Crowl-McGrath's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 42 Meade Rd in June 2022.",
+    "The photos show a fieldstone home, a living room with a fireplace, a kitchen with granite counters and pendants, a warm bedroom, a balcony over the garden and a stone patio with seating."
   ],
   "shoots": [
     {
@@ -32,37 +33,37 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "42 Meade Rd, Ambler — photo 1"
+          "alt": "Fieldstone home with a front lawn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "42 Meade Rd, Ambler — photo 2"
+          "alt": "Living room with a fireplace and built-in shelves"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "42 Meade Rd, Ambler — photo 3"
+          "alt": "Kitchen with granite counters and pendant lights"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "42 Meade Rd, Ambler — photo 4"
+          "alt": "Bedroom with a wood dresser and bed"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "42 Meade Rd, Ambler — photo 5"
+          "alt": "Balcony overlooking the garden"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "42 Meade Rd, Ambler — photo 6"
+          "alt": "Bathroom with a pedestal sink"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "42 Meade Rd, Ambler — photo 7"
+          "alt": "Stone patio with wicker seating and plants"
         }
       ]
     }

@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "covered-porch-pipersville-woodsmith",
-  title: "A Covered Porch — Pipersville",
+  title: "A Classic Covered Porch — Pipersville",
   description:
-    "A covered porch across the back of a Pipersville house by Woodsmith Construction.",
+    "Outdoor living photography of a covered porch spanning the back of a house in Pipersville, PA, built by Woodsmith Construction and photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,15 +42,16 @@ export const project: Project = {
   ],
 
   intro: [
-    "A long porch with a beadboard ceiling, looking out over the fields.",
+    "OM Media photographed this Pipersville porch by Woodsmith Construction in July 2022.",
+    "The photos show a long white-columned porch across the back of the home, wood decking, ceiling fans and views over a broad green lawn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Covered Porch — Pipersville — photo 1"),
-    image("main", "02-photo-02.jpg", "A Covered Porch — Pipersville — photo 2"),
-    image("main", "03-photo-03.jpg", "A Covered Porch — Pipersville — photo 3"),
-    image("main", "04-photo-04.jpg", "A Covered Porch — Pipersville — photo 4"),
-    image("main", "05-photo-05.jpg", "A Covered Porch — Pipersville — photo 5"),
-    image("main", "06-photo-06.jpg", "A Covered Porch — Pipersville — photo 6"),
+    image("main", "01-photo-01.jpg", "Covered porch across the back of the house"),
+    image("main", "02-photo-02.jpg", "Porch seen through the trees"),
+    image("main", "03-photo-03.jpg", "Rear of the house with the full-length porch"),
+    image("main", "04-photo-04.jpg", "Porch with wood decking and a ceiling fan"),
+    image("main", "05-photo-05.jpg", "Porch interior with white columns and fans"),
+    image("main", "06-photo-06.jpg", "House across a wide green lawn"),
   ],
 };

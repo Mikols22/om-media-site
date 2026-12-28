@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "909-e-willow-grove-ave-wyndmoor",
   title: "909 E Willow Grove Ave, Wyndmoor",
   description:
-    "909 E Willow Grove Ave in Wyndmoor — listing photography for Nina Furia, May 2022.",
+    "Real estate photography of a residence at 909 E Willow Grove Ave, a modern brick condominium building in Wyndmoor, PA, listed by Nina Furia and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Nina Furia's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 909 E Willow Grove Ave in May 2022.",
+    "The photos show a modern brick building, open rooms with dark wood floors, a white kitchen with an island, crisp white bathrooms and a bedroom with French doors.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "909 E Willow Grove Ave, Wyndmoor — photo 1"),
-    image("main", "02-photo-02.jpg", "909 E Willow Grove Ave, Wyndmoor — photo 2"),
-    image("main", "03-photo-03.jpg", "909 E Willow Grove Ave, Wyndmoor — photo 3"),
-    image("main", "04-photo-04.jpg", "909 E Willow Grove Ave, Wyndmoor — photo 4"),
-    image("main", "05-photo-05.jpg", "909 E Willow Grove Ave, Wyndmoor — photo 5"),
-    image("main", "06-photo-06.jpg", "909 E Willow Grove Ave, Wyndmoor — photo 6"),
-    image("main", "07-photo-07.jpg", "909 E Willow Grove Ave, Wyndmoor — photo 7"),
-    image("main", "08-photo-08.jpg", "909 E Willow Grove Ave, Wyndmoor — photo 8"),
+    image("main", "01-photo-01.jpg", "Modern brick condominium building on a tree-lined road"),
+    image("main", "02-photo-02.jpg", "Open room with dark wood floors and French doors"),
+    image("main", "03-photo-03.jpg", "Living area flowing into the kitchen"),
+    image("main", "04-photo-04.jpg", "White kitchen with an island and stainless hood"),
+    image("main", "05-photo-05.jpg", "Bathroom with a pedestal sink"),
+    image("main", "06-photo-06.jpg", "Bathroom with a round mirror and white vanity"),
+    image("main", "07-photo-07.jpg", "Bedroom with French doors and a ceiling fan"),
+    image("main", "08-photo-08.jpg", "Hallway beside a black metal grille"),
   ],
 };

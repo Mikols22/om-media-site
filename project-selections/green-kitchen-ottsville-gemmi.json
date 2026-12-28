@@ -1,6 +1,6 @@
 {
   "slug": "green-kitchen-ottsville-gemmi",
-  "title": "A Green-Range Kitchen — Ottsville",
+  "title": "A Sage Farmhouse Kitchen — Ottsville",
   "type": "Commercial",
   "locality": "Ottsville, PA",
   "client": {
@@ -16,9 +16,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A farmhouse kitchen in Ottsville by Gemmi Construction — a green range, reclaimed wood and a library-like dining room.",
+  "description": "Interior photography of a farmhouse kitchen with a sage island, reclaimed wood and a library-style dining room in Ottsville, PA, built by Gemmi Construction and photographed by OM Media.",
   "intro": [
-    "Character everywhere: a green enamel range, barn-board accents and built-in bookcases around the table."
+    "OM Media photographed this Ottsville kitchen by Gemmi Construction in June 2022.",
+    "The photos show a library-like dining room with built-in shelving, a sage-green kitchen island with bar stools, crown detailing, a professional range with a subway tile backsplash and reclaimed wood finishes."
   ],
   "shoots": [
     {
@@ -33,42 +34,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Green-Range Kitchen — Ottsville — photo 1"
+          "alt": "Dining room with built-in bookshelves and French doors"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A Green-Range Kitchen — Ottsville — photo 2"
+          "alt": "Sage-green kitchen island with bar stools"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "A Green-Range Kitchen — Ottsville — photo 3"
+          "alt": "Detail of green cabinet crown moulding"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "A Green-Range Kitchen — Ottsville — photo 4"
+          "alt": "French doors with green trim"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "A Green-Range Kitchen — Ottsville — photo 5"
+          "alt": "Built-in stainless refrigerator in green cabinetry"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "A Green-Range Kitchen — Ottsville — photo 6"
+          "alt": "Professional range with a subway tile backsplash"
         },
         {
           "n": 23,
           "name": "photo-07",
-          "alt": "A Green-Range Kitchen — Ottsville — photo 7"
+          "alt": "Bar seating at the end of the green island"
         },
         {
           "n": 27,
           "name": "photo-08",
-          "alt": "A Green-Range Kitchen — Ottsville — photo 8"
+          "alt": "Close-up of reclaimed wood planks"
         }
       ]
     }

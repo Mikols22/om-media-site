@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "sunroom-kitchen-newtown-gemmi",
-  title: "A Sunroom and Kitchen — Newtown",
+  title: "A Garden-View Sunroom and Kitchen — Newtown",
   description:
-    "A sunroom and kitchen in Newtown by Gemmi Construction, with interiors by Bare Root Designs.",
+    "Interior photography of a renovated kitchen and sunroom in Newtown, PA, built by Gemmi Construction with interiors by Bare Root Designs, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -54,25 +54,26 @@ export const project: Project = {
   ],
 
   intro: [
-    "A bright sunroom with a window seat and a light kitchen, finished with Nancy Gracia's styling.",
+    "OM Media photographed this Newtown kitchen and sunroom in July 2022.",
+    "The photos show a white kitchen with a warm wood island and lantern pendants, a sunroom with a green sofa and walls of windows, a blue-green hallway, a tiled backsplash with a bridge faucet and a stone fireplace with a timber mantel.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Sunroom and Kitchen — Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "A Sunroom and Kitchen — Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "A Sunroom and Kitchen — Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "A Sunroom and Kitchen — Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "A Sunroom and Kitchen — Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "A Sunroom and Kitchen — Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "A Sunroom and Kitchen — Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "A Sunroom and Kitchen — Newtown — photo 8"),
-    image("s643129", "01-photo-01.jpg", "A Sunroom and Kitchen — Newtown — photo 1"),
-    image("s643129", "02-photo-02.jpg", "A Sunroom and Kitchen — Newtown — photo 2"),
-    image("s643129", "03-photo-03.jpg", "A Sunroom and Kitchen — Newtown — photo 3"),
-    image("s643129", "04-photo-04.jpg", "A Sunroom and Kitchen — Newtown — photo 4"),
-    image("s643129", "05-photo-05.jpg", "A Sunroom and Kitchen — Newtown — photo 5"),
-    image("s643129", "06-photo-06.jpg", "A Sunroom and Kitchen — Newtown — photo 6"),
-    image("s643129", "07-photo-07.jpg", "A Sunroom and Kitchen — Newtown — photo 7"),
-    image("s643129", "08-photo-08.jpg", "A Sunroom and Kitchen — Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "White kitchen with a wood island and lantern pendants"),
+    image("main", "02-photo-02.jpg", "Island seating beside the kitchen counter"),
+    image("main", "03-photo-03.jpg", "Kitchen opening to a dining area"),
+    image("main", "04-photo-04.jpg", "Hallway with blue-green walls and a patterned runner"),
+    image("main", "05-photo-05.jpg", "Sunroom with a green sofa and walls of windows"),
+    image("main", "06-photo-06.jpg", "Kitchen island with a white counter and wood base"),
+    image("main", "07-photo-07.jpg", "Patterned wallpaper in a powder room"),
+    image("main", "08-photo-08.jpg", "Entry nook with a bench and framed art"),
+    image("s643129", "01-photo-01.jpg", "Window seat beside French doors and a wall clock"),
+    image("s643129", "02-photo-02.jpg", "Kitchen with a range and lantern pendants"),
+    image("s643129", "03-photo-03.jpg", "Blue glass tile backsplash with a bridge faucet"),
+    image("s643129", "04-photo-04.jpg", "Timber mantel above a stone fireplace"),
+    image("s643129", "05-photo-05.jpg", "Wood dining table beside the kitchen island"),
+    image("s643129", "06-photo-06.jpg", "White kitchen with a wood island and window views"),
+    image("s643129", "07-photo-07.jpg", "Mudroom with white cabinets and slate floor"),
+    image("s643129", "08-photo-08.jpg", "Doorway with a blue door and white trim"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "38 Copper Penny Rd in Flemington — listing photography for Devon LeCompte, May 2022.",
+  "description": "Real estate photography of 38 Copper Penny Rd, a colonial with a pool and patio in Flemington, NJ, listed by Devon LeCompte and photographed by OM Media.",
   "intro": [
-    "Photographed for Devon LeCompte's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 38 Copper Penny Rd in May 2022.",
+    "The photos show a colonial at the end of a long drive, a backyard pool with a patio, a wood staircase, a laundry room, a family room with a loft, a bedroom, a two-story stone fireplace and a workshop."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "38 Copper Penny Rd, Flemington — photo 1"
+          "alt": "Colonial at the end of a long drive"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "38 Copper Penny Rd, Flemington — photo 2"
+          "alt": "Backyard pool beside a patio and gazebo"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "38 Copper Penny Rd, Flemington — photo 3"
+          "alt": "Entry with a wood staircase"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "38 Copper Penny Rd, Flemington — photo 4"
+          "alt": "Laundry room with a utility sink"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "38 Copper Penny Rd, Flemington — photo 5"
+          "alt": "Family room with a loft above"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "38 Copper Penny Rd, Flemington — photo 6"
+          "alt": "Bedroom with a desk and wood furniture"
         },
         {
           "n": 35,
           "name": "photo-07",
-          "alt": "38 Copper Penny Rd, Flemington — photo 7"
+          "alt": "Two-story room with a stone chimney"
         },
         {
           "n": 41,
           "name": "photo-08",
-          "alt": "38 Copper Penny Rd, Flemington — photo 8"
+          "alt": "Workshop with a workbench and hanging tools"
         }
       ]
     }

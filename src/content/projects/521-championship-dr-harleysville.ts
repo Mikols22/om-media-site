@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "521-championship-dr-harleysville",
   title: "521 Championship Dr, Harleysville",
   description:
-    "521 Championship Dr in Harleysville — listing photography for Cary Simons, August 2022.",
+    "Real estate photography of 521 Championship Dr, a stone-and-siding home with a blue front door and golf course views in Harleysville, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in August 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 521 Championship Dr in August 2022.",
+    "The photos show a white kitchen with a granite island, a deck overlooking open greens, a finished lower level and an aerial view of the home beside the fairways.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "521 Championship Dr, Harleysville — photo 1"),
-    image("main", "02-photo-02.jpg", "521 Championship Dr, Harleysville — photo 2"),
-    image("main", "03-photo-03.jpg", "521 Championship Dr, Harleysville — photo 3"),
-    image("main", "04-photo-04.jpg", "521 Championship Dr, Harleysville — photo 4"),
-    image("main", "05-photo-05.jpg", "521 Championship Dr, Harleysville — photo 5"),
-    image("main", "06-photo-06.jpg", "521 Championship Dr, Harleysville — photo 6"),
-    image("main", "07-photo-07.jpg", "521 Championship Dr, Harleysville — photo 7"),
-    image("main", "08-photo-08.jpg", "521 Championship Dr, Harleysville — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone-and-siding home with a blue front door behind a tree"),
+    image("main", "02-photo-02.jpg", "Dining room with a chandelier and hardwood floors"),
+    image("main", "03-photo-03.jpg", "White kitchen with a granite island and stainless appliances"),
+    image("main", "04-photo-04.jpg", "Deck with lime-green seating overlooking open greens"),
+    image("main", "05-photo-05.jpg", "Bathroom vanity with a wood cabinet and wide mirror"),
+    image("main", "06-photo-06.jpg", "Bright hallway with white trim and grey walls"),
+    image("main", "07-photo-07.jpg", "Finished lower level with a sectional and wall-mounted TV"),
+    image("main", "08-photo-08.jpg", "Aerial view of the home beside a golf course"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1355 E Columbia Ave in Philadelphia — listing photography for Kurt Marhefka, June 2022.",
+  "description": "Real estate photography of 1355 E Columbia Ave, a modern rowhome with exposed brick and a private patio in Fishtown, Philadelphia, PA, listed by Kurt Marhefka and photographed by OM Media.",
   "intro": [
-    "Photographed for Kurt Marhefka's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1355 E Columbia Ave in June 2022.",
+    "The photos show a three-story rowhome, an exposed-brick living room with a yellow door, a sculptural light fixture, skylit bedrooms, a laundry, a home gym and a cedar-fenced patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1355 E Columbia Ave, Philadelphia — photo 1"
+          "alt": "Three-story rowhome on a city street"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "1355 E Columbia Ave, Philadelphia — photo 2"
+          "alt": "Living room with exposed brick and a yellow door"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "1355 E Columbia Ave, Philadelphia — photo 3"
+          "alt": "Modern brass light fixture"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "1355 E Columbia Ave, Philadelphia — photo 4"
+          "alt": "Bedroom with a skylight and ceiling fan"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "1355 E Columbia Ave, Philadelphia — photo 5"
+          "alt": "Bedroom with hardwood floors and a ceiling fan"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "1355 E Columbia Ave, Philadelphia — photo 6"
+          "alt": "Laundry closet with a front-loading washer and dryer"
         },
         {
           "n": 36,
           "name": "photo-07",
-          "alt": "1355 E Columbia Ave, Philadelphia — photo 7"
+          "alt": "Home gym with a wall-mounted fitness screen"
         },
         {
           "n": 42,
           "name": "photo-08",
-          "alt": "1355 E Columbia Ave, Philadelphia — photo 8"
+          "alt": "Patio with a cedar fence and outdoor dining"
         }
       ]
     }

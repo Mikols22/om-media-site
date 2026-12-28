@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-july-2022",
-  "title": "A Home in Philadelphia — July 2022",
+  "title": "A Modern Townhome with a Roof Deck — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in July 2022.",
+  "description": "Interior and exterior photography of a modern townhome with a rooftop deck and city views in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia townhome in July 2022.",
+    "The photos show an open kitchen and living area with hardwood floors, a bright bedroom, a rooftop deck with skyline views and a contemporary mixed-material facade."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Open kitchen and dining area with white chairs"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Living room with hardwood floors and a TV"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Bright room with double closet doors"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Bedroom with a navy rug and white bedding"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Bathroom with a white vanity and open closet"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Rooftop deck with views over the city"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Balcony with a grill and planter"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Contemporary facade with grey and wood-tone panels"
         }
       ]
     }

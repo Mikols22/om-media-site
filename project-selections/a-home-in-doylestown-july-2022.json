@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-doylestown-july-2022",
-  "title": "A Home in Doylestown — July 2022",
+  "title": "A Brick Townhome in the Heart of Doylestown",
   "type": "Commercial",
   "locality": "Doylestown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Doylestown, photographed in July 2022.",
+  "description": "Interior and exterior photography of a brick townhome with a green front door and a private patio in Doylestown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Doylestown townhome in July 2022.",
+    "The photos show a warm open living and kitchen space, a bright sitting room with French doors, a patio with outdoor seating and a classic brick facade."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Doylestown — photo 1"
+          "alt": "Red stair railing beside the house number plaque"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A home in Doylestown — photo 2"
+          "alt": "Open living room and kitchen with a black sectional"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "A home in Doylestown — photo 3"
+          "alt": "White bathroom with a pedestal sink"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "A home in Doylestown — photo 4"
+          "alt": "Sitting room with French doors and a ceiling fan"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "A home in Doylestown — photo 5"
+          "alt": "Kitchen with wood cabinets and a gas range"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "A home in Doylestown — photo 6"
+          "alt": "Patio with a cushioned bench and dining table"
         },
         {
           "n": 36,
           "name": "photo-07",
-          "alt": "A home in Doylestown — photo 7"
+          "alt": "Laundry room with a white washer and dryer"
         },
         {
           "n": 42,
           "name": "photo-08",
-          "alt": "A home in Doylestown — photo 8"
+          "alt": "Brick facade with a green front door"
         }
       ]
     }

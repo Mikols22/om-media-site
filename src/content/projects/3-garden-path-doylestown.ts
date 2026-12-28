@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3-garden-path-doylestown",
   title: "3 Garden Path, Doylestown",
   description:
-    "3 Garden Path in Doylestown — listing photography for Clinton Polchan, June 2022.",
+    "Real estate photography of 3 Garden Path, a home with a rear deck and countryside views in Doylestown, PA, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3 Garden Path in June 2022.",
+    "The photos show the home among mature trees, an elegant living room, a sage-green laundry, a family room with a breakfast table, a tiled shower, a dining area and a view over rolling farmland.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3 Garden Path, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "3 Garden Path, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "3 Garden Path, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "3 Garden Path, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "3 Garden Path, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "3 Garden Path, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "3 Garden Path, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "3 Garden Path, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Home among mature trees and lawn"),
+    image("main", "02-photo-02.jpg", "Living room with columns and traditional furnishings"),
+    image("main", "03-photo-03.jpg", "Laundry room with sage-green cabinets"),
+    image("main", "04-photo-04.jpg", "Family room with a leather sofa and breakfast table"),
+    image("main", "05-photo-05.jpg", "Bathroom with a tiled glass shower"),
+    image("main", "06-photo-06.jpg", "Dining area with a chandelier"),
+    image("main", "07-photo-07.jpg", "Rear of the home with a deck and chimney"),
+    image("main", "08-photo-08.jpg", "Aerial view of rolling farmland"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1524-n-trooper-rd-norristown",
   title: "1524 N Trooper Rd, Norristown",
   description:
-    "1524 N Trooper Rd in Norristown — listing photography for Wendie Steffens, July 2022.",
+    "Real estate photography of 1524 N Trooper Rd, a stone estate set on rolling lawns behind a gated drive in Norristown, PA, listed by Wendie Steffens and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Wendie Steffens's listing in July 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1524 N Trooper Rd in July 2022.",
+    "The photos show the home across open meadows, a stone-pillared gated entrance, a grand staircase, warm wood millwork and a stone-arched shower.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1524 N Trooper Rd, Norristown — photo 1"),
-    image("main", "02-photo-02.jpg", "1524 N Trooper Rd, Norristown — photo 2"),
-    image("main", "03-photo-03.jpg", "1524 N Trooper Rd, Norristown — photo 3"),
-    image("main", "04-photo-04.jpg", "1524 N Trooper Rd, Norristown — photo 4"),
-    image("main", "05-photo-05.jpg", "1524 N Trooper Rd, Norristown — photo 5"),
-    image("main", "06-photo-06.jpg", "1524 N Trooper Rd, Norristown — photo 6"),
-    image("main", "07-photo-07.jpg", "1524 N Trooper Rd, Norristown — photo 7"),
-    image("main", "08-photo-08.jpg", "1524 N Trooper Rd, Norristown — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone estate across rolling meadows"),
+    image("main", "02-photo-02.jpg", "Gated entrance with stone pillars and a long drive"),
+    image("main", "03-photo-03.jpg", "Foyer with a wood staircase and arched doorway"),
+    image("main", "04-photo-04.jpg", "Kitchen with wood cabinetry and pendant lights"),
+    image("main", "05-photo-05.jpg", "Hallway with wainscoting and a long runner"),
+    image("main", "06-photo-06.jpg", "Bathroom vanity with a wood-framed mirror"),
+    image("main", "07-photo-07.jpg", "Shower with stone walls and a window band"),
+    image("main", "08-photo-08.jpg", "Arched front entry with white flowers in planters"),
   ],
 };

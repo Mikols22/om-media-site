@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "15 Henley Dr in Glen Mills — listing photography for Jason Kravitz, June 2022.",
+  "description": "Real estate photography of 15 Henley Dr, a townhome with a garage and rear deck in Glen Mills, PA, listed by Jason Kravitz and photographed by OM Media.",
   "intro": [
-    "Photographed for Jason Kravitz's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 15 Henley Dr in June 2022.",
+    "The photos show a stone-and-siding townhome, warm rooms with hardwood floors, a kitchen with granite counters and stainless appliances, bright bathrooms and a white-railed deck."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "15 Henley Dr, Glen Mills — photo 1"
+          "alt": "Townhome with a garage beside a red-leaf tree"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "15 Henley Dr, Glen Mills — photo 2"
+          "alt": "Living room with hardwood floors and a chandelier"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "15 Henley Dr, Glen Mills — photo 3"
+          "alt": "Open kitchen and dining area with a staircase"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "15 Henley Dr, Glen Mills — photo 4"
+          "alt": "Kitchen with granite counters and stainless appliances"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "15 Henley Dr, Glen Mills — photo 5"
+          "alt": "Bathroom with a double vanity and glass shower"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "15 Henley Dr, Glen Mills — photo 6"
+          "alt": "Bedroom with a window and closet doors"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "15 Henley Dr, Glen Mills — photo 7"
+          "alt": "Powder room with a white vanity"
         },
         {
           "n": 29,
           "name": "photo-08",
-          "alt": "15 Henley Dr, Glen Mills — photo 8"
+          "alt": "Deck with white railings and trees beyond"
         }
       ]
     }

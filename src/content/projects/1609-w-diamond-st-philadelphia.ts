@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1609-w-diamond-st-philadelphia",
   title: "1609 W Diamond St, Philadelphia",
   description:
-    "1609 W Diamond St in Philadelphia — listing photography for Juliana Martell, June 2022.",
+    "Real estate photography of 1609 W Diamond St, a brick rowhome in North Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1609 W Diamond St in June 2022.",
+    "The photos show a classic brick row facade, an open living room with colourful art, a wood kitchen, a teal-accented bedroom and a private backyard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1609 W Diamond St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1609 W Diamond St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1609 W Diamond St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1609 W Diamond St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1609 W Diamond St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1609 W Diamond St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1609 W Diamond St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1609 W Diamond St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick rowhomes along the street"),
+    image("main", "02-photo-02.jpg", "Living room with red chairs and colourful art"),
+    image("main", "03-photo-03.jpg", "Open living area with a black sofa"),
+    image("main", "04-photo-04.jpg", "Kitchen with wood cabinets and black appliances"),
+    image("main", "05-photo-05.jpg", "Bedroom with tall windows and sheer curtains"),
+    image("main", "06-photo-06.jpg", "Bedroom with a teal blanket and framed prints"),
+    image("main", "07-photo-07.jpg", "Bathroom with a pedestal sink"),
+    image("main", "08-photo-08.jpg", "Backyard with a vine-covered wall"),
   ],
 };

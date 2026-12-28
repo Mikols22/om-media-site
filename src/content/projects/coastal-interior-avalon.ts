@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "coastal-interior-avalon",
-  title: "A Coastal Interior — Avalon",
+  title: "A Breezy Coastal Interior — Avalon",
   description:
-    "Coastal interiors in an Avalon shore house — rattan pendants, a pink refrigerator and soft blues.",
+    "Interior photography of a coastal shore house in Avalon, NJ, with rattan pendants, soft blues and a pink retro refrigerator, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,23 +42,24 @@ export const project: Project = {
 
 
   intro: [
-    "Playful, light-filled rooms with a sense of humour, photographed across two visits.",
+    "OM Media photographed this Avalon shore house in May and June 2022.",
+    "The photos show light-filled living rooms with blue sofas, a white kitchen with oak accents and rattan pendants, a two-story shore home with porches and a pink retro refrigerator in a blue pantry.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Coastal Interior — Avalon — photo 1"),
-    image("main", "02-photo-02.jpg", "A Coastal Interior — Avalon — photo 2"),
-    image("main", "03-photo-03.jpg", "A Coastal Interior — Avalon — photo 3"),
-    image("main", "04-photo-04.jpg", "A Coastal Interior — Avalon — photo 4"),
-    image("main", "05-photo-05.jpg", "A Coastal Interior — Avalon — photo 5"),
-    image("main", "06-photo-06.jpg", "A Coastal Interior — Avalon — photo 6"),
-    image("s593984", "01-photo-01.jpg", "A Coastal Interior — Avalon — photo 1"),
-    image("s593984", "02-photo-02.jpg", "A Coastal Interior — Avalon — photo 2"),
-    image("s593984", "03-photo-03.jpg", "A Coastal Interior — Avalon — photo 3"),
-    image("s593984", "04-photo-04.jpg", "A Coastal Interior — Avalon — photo 4"),
-    image("s593984", "05-photo-05.jpg", "A Coastal Interior — Avalon — photo 5"),
-    image("s593984", "06-photo-06.jpg", "A Coastal Interior — Avalon — photo 6"),
-    image("s593984", "07-photo-07.jpg", "A Coastal Interior — Avalon — photo 7"),
-    image("s593984", "08-photo-08.jpg", "A Coastal Interior — Avalon — photo 8"),
+    image("main", "01-photo-01.jpg", "Living room with a white sofa and oak shelving"),
+    image("main", "02-photo-02.jpg", "Living room corner with a TV and sofa"),
+    image("main", "03-photo-03.jpg", "Family room with a navy sectional and coffered ceiling"),
+    image("main", "04-photo-04.jpg", "Entry with a pink pouf and white door"),
+    image("main", "05-photo-05.jpg", "Blue sofa and colourful rug"),
+    image("main", "06-photo-06.jpg", "Two-story shore house with porches"),
+    image("s593984", "01-photo-01.jpg", "Kitchen island beneath rattan pendants"),
+    image("s593984", "02-photo-02.jpg", "White kitchen with oak cabinetry and rattan pendants"),
+    image("s593984", "03-photo-03.jpg", "Marble counter with rattan pendants overhead"),
+    image("s593984", "04-photo-04.jpg", "Living room with soft blues and oak shelving"),
+    image("s593984", "05-photo-05.jpg", "Window seat with a sage cabinet"),
+    image("s593984", "06-photo-06.jpg", "Blue pantry cabinets with a pink retro refrigerator"),
+    image("s593984", "07-photo-07.jpg", "Powder room with an oak vanity"),
+    image("s593984", "08-photo-08.jpg", "Oak and white built-in detail"),
   ],
 };

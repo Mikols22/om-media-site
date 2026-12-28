@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "8 Poplar Rd in Hillsborough Township — listing photography for Devon LeCompte, June 2022.",
+  "description": "Real estate photography of 8 Poplar Rd, a large colonial with a stone chimney and patio in Hillsborough Township, NJ, listed by Devon LeCompte and photographed by OM Media.",
   "intro": [
-    "Photographed for Devon LeCompte's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 8 Poplar Rd in June 2022.",
+    "The photos show a colonial with a three-car garage, a dining room with wood trim, a family room with a stone fireplace, a kitchen with a tile backsplash, a patio with dining, and bright rooms with oak floors."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "8 Poplar Rd, Hillsborough Township — photo 1"
+          "alt": "Colonial with a three-car garage"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "8 Poplar Rd, Hillsborough Township — photo 2"
+          "alt": "Dining room with wood trim and a chandelier"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "8 Poplar Rd, Hillsborough Township — photo 3"
+          "alt": "Family room with a stone fireplace"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "8 Poplar Rd, Hillsborough Township — photo 4"
+          "alt": "Kitchen with a tiled backsplash and range hood"
         },
         {
           "n": 32,
           "name": "photo-05",
-          "alt": "8 Poplar Rd, Hillsborough Township — photo 5"
+          "alt": "Patio with a dining table beside the home"
         },
         {
           "n": 40,
           "name": "photo-06",
-          "alt": "8 Poplar Rd, Hillsborough Township — photo 6"
+          "alt": "Bathroom with a wood vanity and tile floor"
         },
         {
           "n": 48,
           "name": "photo-07",
-          "alt": "8 Poplar Rd, Hillsborough Township — photo 7"
+          "alt": "Bedroom with oak trim and hardwood floors"
         },
         {
           "n": 56,
           "name": "photo-08",
-          "alt": "8 Poplar Rd, Hillsborough Township — photo 8"
+          "alt": "Two-story room with a stone chimney"
         }
       ]
     }

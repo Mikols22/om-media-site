@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "520 Madison Ave in Fort Washington — listing photography for Caryn Black, May 2022.",
+  "description": "Real estate photography of 520 Madison Ave, a ranch home on a wide lawn in Fort Washington, PA, listed by Caryn Black and photographed by OM Media.",
   "intro": [
-    "Photographed for Caryn Black's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 520 Madison Ave in May 2022.",
+    "The photos show a ranch home on a broad lawn, a dining area with a chandelier, a family room with a leather sectional, a bright bath, a seafoam bedroom and a lower-level game room."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "520 Madison Ave, Fort Washington — photo 1"
+          "alt": "Ranch home on a broad lawn"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "520 Madison Ave, Fort Washington — photo 2"
+          "alt": "Backyard lawn and trees"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "520 Madison Ave, Fort Washington — photo 3"
+          "alt": "Dining area with a chandelier"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "520 Madison Ave, Fort Washington — photo 4"
+          "alt": "Family room with a leather sectional"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "520 Madison Ave, Fort Washington — photo 5"
+          "alt": "Living room with a wood coffee table"
         },
         {
           "n": 29,
           "name": "photo-06",
-          "alt": "520 Madison Ave, Fort Washington — photo 6"
+          "alt": "Bathroom with a glass shower"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "520 Madison Ave, Fort Washington — photo 7"
+          "alt": "Bedroom with seafoam walls and ceiling fan"
         },
         {
           "n": 40,
           "name": "photo-08",
-          "alt": "520 Madison Ave, Fort Washington — photo 8"
+          "alt": "Lower-level game room with a pool table"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3 Garden Path in Doylestown — listing photography for Clinton Polchan, June 2022.",
+  "description": "Real estate photography of 3 Garden Path, a home with a rear deck and countryside views in Doylestown, PA, listed by Clinton Polchan and photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3 Garden Path in June 2022.",
+    "The photos show the home among mature trees, an elegant living room, a sage-green laundry, a family room with a breakfast table, a tiled shower, a dining area and a view over rolling farmland."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3 Garden Path, Doylestown — photo 1"
+          "alt": "Home among mature trees and lawn"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "3 Garden Path, Doylestown — photo 2"
+          "alt": "Living room with columns and traditional furnishings"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "3 Garden Path, Doylestown — photo 3"
+          "alt": "Laundry room with sage-green cabinets"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "3 Garden Path, Doylestown — photo 4"
+          "alt": "Family room with a leather sofa and breakfast table"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "3 Garden Path, Doylestown — photo 5"
+          "alt": "Bathroom with a tiled glass shower"
         },
         {
           "n": 34,
           "name": "photo-06",
-          "alt": "3 Garden Path, Doylestown — photo 6"
+          "alt": "Dining area with a chandelier"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "3 Garden Path, Doylestown — photo 7"
+          "alt": "Rear of the home with a deck and chimney"
         },
         {
           "n": 47,
           "name": "photo-08",
-          "alt": "3 Garden Path, Doylestown — photo 8"
+          "alt": "Aerial view of rolling farmland"
         }
       ]
     }

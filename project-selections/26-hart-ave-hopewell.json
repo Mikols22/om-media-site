@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "26 Hart Ave in Hopewell — listing photography for Yael Zakut, June 2022.",
+  "description": "Real estate photography of 26 Hart Ave, a red Victorian-era home with a front porch and garden in Hopewell, NJ, listed by Yael Zakut and photographed by OM Media.",
   "intro": [
-    "Photographed for Yael Zakut's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 26 Hart Ave in June 2022.",
+    "The photos show a red home with a porch, a blue living room with a mustard sofa, a dining room with bay windows, a blue bedroom, a skylit bath and a garden patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "26 Hart Ave, Hopewell — photo 1"
+          "alt": "Red home with a covered front porch"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "26 Hart Ave, Hopewell — photo 2"
+          "alt": "Living room with blue walls and a mustard sofa"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "26 Hart Ave, Hopewell — photo 3"
+          "alt": "Dining room with bay windows and wood trim"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "26 Hart Ave, Hopewell — photo 4"
+          "alt": "Room with an exercise bike and wood door"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "26 Hart Ave, Hopewell — photo 5"
+          "alt": "Bedroom with blue walls and a ceiling fan"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "26 Hart Ave, Hopewell — photo 6"
+          "alt": "Bathroom with a skylight and wood vanity"
         },
         {
           "n": 27,
           "name": "photo-07",
-          "alt": "26 Hart Ave, Hopewell — photo 7"
+          "alt": "Garden path beside the garage"
         },
         {
           "n": 31,
           "name": "photo-08",
-          "alt": "26 Hart Ave, Hopewell — photo 8"
+          "alt": "Rear of the red home with a stone patio"
         }
       ]
     }

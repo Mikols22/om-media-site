@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "440-s-state-st-newtown",
   title: "440 S State St, Newtown",
   description:
-    "440 S State St in Newtown — listing photography for Dave Marcolla, May 2022.",
+    "Real estate photography of 440 S State St, a condominium in a garden community in Newtown, PA, listed by Dave Marcolla and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dave Marcolla's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 440 S State St in May 2022.",
+    "The photos show the community entrance, buildings with flowering shrubs, a bright open living space, a wood kitchen, a sunny room and patios facing green lawns.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "440 S State St, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "440 S State St, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "440 S State St, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "440 S State St, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "440 S State St, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "440 S State St, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "440 S State St, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "440 S State St, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Community entrance sign with landscaping"),
+    image("main", "02-photo-02.jpg", "Condominium buildings with flowering shrubs"),
+    image("main", "03-photo-03.jpg", "Open living space with light carpet"),
+    image("main", "04-photo-04.jpg", "Kitchen with wood cabinets and a breakfast bar"),
+    image("main", "05-photo-05.jpg", "Bright room with a window"),
+    image("main", "06-photo-06.jpg", "Lawn and evergreens beside the building"),
+    image("main", "07-photo-07.jpg", "Building with balconies above a lawn"),
+    image("main", "08-photo-08.jpg", "Patio with chairs facing the lawn"),
   ],
 };

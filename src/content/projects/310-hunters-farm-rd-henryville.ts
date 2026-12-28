@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "310-hunters-farm-rd-henryville",
   title: "310 Hunters Farm Rd, Henryville",
   description:
-    "310 Hunters Farm Rd in Henryville — listing photography for Beth Danese, June 2022.",
+    "Real estate photography of 310 Hunters Farm Rd, a contemporary home with an indoor lap pool in the woods of Henryville, PA, listed by Beth Danese and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Beth Danese's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 310 Hunters Farm Rd in June 2022.",
+    "The photos show a mustard-sided contemporary among tall trees, a calm bedroom, a jetted tub, a long wood kitchen and dining room, a glass-roofed indoor lap pool and a tower-like roofline.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "310 Hunters Farm Rd, Henryville — photo 1"),
-    image("main", "02-photo-02.jpg", "310 Hunters Farm Rd, Henryville — photo 2"),
-    image("main", "03-photo-03.jpg", "310 Hunters Farm Rd, Henryville — photo 3"),
-    image("main", "04-photo-04.jpg", "310 Hunters Farm Rd, Henryville — photo 4"),
-    image("main", "05-photo-05.jpg", "310 Hunters Farm Rd, Henryville — photo 5"),
-    image("main", "06-photo-06.jpg", "310 Hunters Farm Rd, Henryville — photo 6"),
-    image("main", "07-photo-07.jpg", "310 Hunters Farm Rd, Henryville — photo 7"),
-    image("main", "08-photo-08.jpg", "310 Hunters Farm Rd, Henryville — photo 8"),
+    image("main", "01-photo-01.jpg", "Contemporary home among tall trees"),
+    image("main", "02-photo-02.jpg", "Mustard-sided home with a sunroom"),
+    image("main", "03-photo-03.jpg", "Bedroom with beige walls and white bedding"),
+    image("main", "04-photo-04.jpg", "Bathroom with a jetted tub and glass shower"),
+    image("main", "05-photo-05.jpg", "Kitchen with a long wood island"),
+    image("main", "06-photo-06.jpg", "Dining room with a long table and patterned chairs"),
+    image("main", "07-photo-07.jpg", "Indoor lap pool under a glass roof"),
+    image("main", "08-photo-08.jpg", "Home with a tower and stone chimney"),
   ],
 };

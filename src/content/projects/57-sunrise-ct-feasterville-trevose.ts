@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "57-sunrise-ct-feasterville-trevose",
   title: "57 Sunrise Ct, Feasterville-Trevose",
   description:
-    "57 Sunrise Ct in Feasterville-Trevose — listing photography for Clinton Polchan, July 2022.",
+    "Real estate photography of 57 Sunrise Ct, a colonial with a backyard deck on a cul-de-sac in Feasterville-Trevose, PA, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in July 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 57 Sunrise Ct in July 2022.",
+    "The photos show a two-story home on a quiet court, an open living area with an orange sectional, a white kitchen, a teal-walled bedroom and a deck overlooking the yard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "57 Sunrise Ct, Feasterville-Trevose — photo 1"),
-    image("main", "02-photo-02.jpg", "57 Sunrise Ct, Feasterville-Trevose — photo 2"),
-    image("main", "03-photo-03.jpg", "57 Sunrise Ct, Feasterville-Trevose — photo 3"),
-    image("main", "04-photo-04.jpg", "57 Sunrise Ct, Feasterville-Trevose — photo 4"),
-    image("main", "05-photo-05.jpg", "57 Sunrise Ct, Feasterville-Trevose — photo 5"),
-    image("main", "06-photo-06.jpg", "57 Sunrise Ct, Feasterville-Trevose — photo 6"),
-    image("main", "07-photo-07.jpg", "57 Sunrise Ct, Feasterville-Trevose — photo 7"),
-    image("main", "08-photo-08.jpg", "57 Sunrise Ct, Feasterville-Trevose — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-story home at the end of a quiet court"),
+    image("main", "02-photo-02.jpg", "White bathroom with an orchid on the vanity"),
+    image("main", "03-photo-03.jpg", "Living room with an orange sectional and kitchen beyond"),
+    image("main", "04-photo-04.jpg", "Bedroom with a teal accent wall and sleigh bed"),
+    image("main", "05-photo-05.jpg", "Rear deck and backyard"),
+    image("main", "06-photo-06.jpg", "Open living room and kitchen with hardwood floors"),
+    image("main", "07-photo-07.jpg", "Bedroom with a teal wall and ceiling fan"),
+    image("main", "08-photo-08.jpg", "Side of the home and lawn"),
   ],
 };

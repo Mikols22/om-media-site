@@ -1,6 +1,6 @@
 {
   "slug": "cedar-porch-new-britain-woodsmith",
-  "title": "A Cedar Porch — New Britain",
+  "title": "A Timber-Framed Cedar Porch — New Britain",
   "type": "Commercial",
   "locality": "New Britain, PA",
   "client": {
@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A covered cedar porch in New Britain by Woodsmith Construction.",
+  "description": "Outdoor living photography of a covered cedar porch in New Britain, PA, built by Woodsmith Construction and photographed by OM Media.",
   "intro": [
-    "Warm cedar ceilings and posts on a new porch across the back of the house."
+    "OM Media photographed this New Britain cedar porch by Woodsmith Construction in July 2022.",
+    "The photos show a timber-framed porch with exposed cedar beams and trusses, stone steps, lantern lighting and views into the surrounding garden."
   ],
   "shoots": [
     {
@@ -31,32 +32,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Cedar Porch — New Britain — photo 1"
+          "alt": "Cedar porch across the front of the house"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A Cedar Porch — New Britain — photo 2"
+          "alt": "Porch entrance with cedar posts and stone steps"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "A Cedar Porch — New Britain — photo 3"
+          "alt": "Exposed cedar beams and trusses overhead"
         },
         {
           "n": 5,
           "name": "photo-04",
-          "alt": "A Cedar Porch — New Britain — photo 4"
+          "alt": "Porch corner framed by garden plantings"
         },
         {
           "n": 7,
           "name": "photo-05",
-          "alt": "A Cedar Porch — New Britain — photo 5"
+          "alt": "Porch interior with a lantern and wood ceiling"
         },
         {
           "n": 8,
           "name": "photo-06",
-          "alt": "A Cedar Porch — New Britain — photo 6"
+          "alt": "Gabled cedar porch seen across the lawn"
         }
       ]
     }

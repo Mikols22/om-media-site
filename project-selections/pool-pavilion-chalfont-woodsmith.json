@@ -1,6 +1,6 @@
 {
   "slug": "pool-pavilion-chalfont-woodsmith",
-  "title": "A Pool Pavilion — Chalfont",
+  "title": "A Timber Pool Pavilion — Chalfont",
   "type": "Commercial",
   "locality": "Chalfont, PA",
   "client": {
@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A timber pool pavilion with an outdoor kitchen in Chalfont by Woodsmith Construction.",
+  "description": "Outdoor living photography of a timber pool pavilion with an outdoor kitchen in Chalfont, PA, built by Woodsmith Construction and photographed by OM Media.",
   "intro": [
-    "A cedar pavilion beside the pool with a fireplace, kitchen and lounge, photographed from the air and inside."
+    "OM Media photographed this Chalfont pool pavilion by Woodsmith Construction in July 2022.",
+    "The photos show a freeform pool with a paver deck, a cedar-framed pavilion with exposed trusses, outdoor dining and lounge seating and an outdoor kitchen."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Pool Pavilion — Chalfont — photo 1"
+          "alt": "Aerial view of the pool and pavilion in a meadow"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A Pool Pavilion — Chalfont — photo 2"
+          "alt": "Timber pavilion beside the fenced pool"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A Pool Pavilion — Chalfont — photo 3"
+          "alt": "Pool and pavilion among trees"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A Pool Pavilion — Chalfont — photo 4"
+          "alt": "Freeform pool in front of the pavilion"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "A Pool Pavilion — Chalfont — photo 5"
+          "alt": "Exposed timber trusses of the pavilion"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "A Pool Pavilion — Chalfont — photo 6"
+          "alt": "Dining and lounge seating under the pavilion"
         },
         {
           "n": 24,
           "name": "photo-07",
-          "alt": "A Pool Pavilion — Chalfont — photo 7"
+          "alt": "Pavilion beyond the pool and patio"
         },
         {
           "n": 28,
           "name": "photo-08",
-          "alt": "A Pool Pavilion — Chalfont — photo 8"
+          "alt": "Outdoor kitchen and seating beneath the timber roof"
         }
       ]
     }

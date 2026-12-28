@@ -15,9 +15,10 @@
     "Food photography",
     "Restaurant photography"
   ],
-  "description": "Food and cocktail photography for Vela in Doylestown — bright, styled plates and drinks for the menu and social.",
+  "description": "Food and cocktail photography for Vela, a restaurant and bar in Doylestown, PA, photographed by OM Media.",
   "intro": [
-    "Shot against light backgrounds for a clean, modern look: the cocktails, the shared plates and the table settings."
+    "OM Media photographed Vela in June 2022.",
+    "The photos show bright cocktails, a bartender garnishing a drink, a rooftop-view cocktail, plated pasta, steak and salad and the moody bar at night."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Vela — photo 1"
+          "alt": "Row of colourful cocktails with fresh flowers"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "Vela — photo 2"
+          "alt": "Cocktail beside a window with a city view"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "Vela — photo 3"
+          "alt": "Bartender garnishing a cocktail at the bar"
         },
         {
           "n": 27,
           "name": "photo-04",
-          "alt": "Vela — photo 4"
+          "alt": "Dessert in a glass with a small bowl of nuts"
         },
         {
           "n": 35,
           "name": "photo-05",
-          "alt": "Vela — photo 5"
+          "alt": "Pasta in a blue bowl with cutlery"
         },
         {
           "n": 44,
           "name": "photo-06",
-          "alt": "Vela — photo 6"
+          "alt": "Steak with vegetables on a white plate"
         },
         {
           "n": 52,
           "name": "photo-07",
-          "alt": "Vela — photo 7"
+          "alt": "Fresh salad on a white plate"
         },
         {
           "n": 61,
           "name": "photo-08",
-          "alt": "Vela — photo 8"
+          "alt": "Bar with backlit shelves and pumpkins on the counter"
         }
       ]
     }

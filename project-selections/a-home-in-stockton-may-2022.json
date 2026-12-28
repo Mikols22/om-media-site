@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-stockton-may-2022",
-  "title": "A Home in Stockton — May 2022",
+  "title": "A Stone Cottage in a Woodland Garden — Stockton",
   "type": "Commercial",
   "locality": "Stockton, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Stockton, photographed in May 2022.",
+  "description": "Interior, exterior and aerial photography of a stone home with a pool and woodland gardens in Stockton, NJ, photographed by OM Media.",
   "intro": [
-    "Residential photography in Stockton: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Stockton home in May 2022.",
+    "The photos show the property tucked in the woods, a pool terrace, stone garden steps, a vaulted stone-walled great room, a dining room with a stone hearth, exposed beams and a bright sunroom."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Stockton — photo 1"
+          "alt": "Aerial view of the home among the trees"
         },
         {
           "n": 14,
           "name": "photo-02",
-          "alt": "A home in Stockton — photo 2"
+          "alt": "Pool and stone terrace surrounded by greenery"
         },
         {
           "n": 26,
           "name": "photo-03",
-          "alt": "A home in Stockton — photo 3"
+          "alt": "Stone cottage with garden steps"
         },
         {
           "n": 39,
           "name": "photo-04",
-          "alt": "A home in Stockton — photo 4"
+          "alt": "Vaulted great room with stone walls and a fireplace"
         },
         {
           "n": 51,
           "name": "photo-05",
-          "alt": "A home in Stockton — photo 5"
+          "alt": "Dining room with a stone hearth and wood stove"
         },
         {
           "n": 64,
           "name": "photo-06",
-          "alt": "A home in Stockton — photo 6"
+          "alt": "Room with exposed beams and hardwood floors"
         },
         {
           "n": 76,
           "name": "photo-07",
-          "alt": "A home in Stockton — photo 7"
+          "alt": "Sunroom with windows and a long table"
         },
         {
           "n": 89,
           "name": "photo-08",
-          "alt": "A home in Stockton — photo 8"
+          "alt": "Lawn and gardens beside the home"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1711-canal-ln-upper-black-eddy",
   title: "1711 Canal Ln, Upper Black Eddy",
   description:
-    "1711 Canal Ln in Upper Black Eddy — listing photography for Stefan Dahlmark, May 2022.",
+    "Real estate photography of 1711 Canal Ln, a historic brick farmhouse with a front porch and gardens in Upper Black Eddy, PA, listed by Stefan Dahlmark and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stefan Dahlmark's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1711 Canal Ln in May 2022.",
+    "The photos show a red brick farmhouse with a porch, a walk-in brick hearth, a beamed dining room, a bright bath, original door hardware and lush lawns and gardens.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1711 Canal Ln, Upper Black Eddy — photo 1"),
-    image("main", "02-photo-02.jpg", "1711 Canal Ln, Upper Black Eddy — photo 2"),
-    image("main", "03-photo-03.jpg", "1711 Canal Ln, Upper Black Eddy — photo 3"),
-    image("main", "04-photo-04.jpg", "1711 Canal Ln, Upper Black Eddy — photo 4"),
-    image("main", "05-photo-05.jpg", "1711 Canal Ln, Upper Black Eddy — photo 5"),
-    image("main", "06-photo-06.jpg", "1711 Canal Ln, Upper Black Eddy — photo 6"),
-    image("main", "07-photo-07.jpg", "1711 Canal Ln, Upper Black Eddy — photo 7"),
-    image("main", "08-photo-08.jpg", "1711 Canal Ln, Upper Black Eddy — photo 8"),
+    image("main", "01-photo-01.jpg", "Red brick farmhouse with a front porch"),
+    image("main", "02-photo-02.jpg", "Walk-in brick hearth beside a ladder"),
+    image("main", "03-photo-03.jpg", "Dining room under exposed wood beams"),
+    image("main", "04-photo-04.jpg", "Bathroom with a white tub and window"),
+    image("main", "05-photo-05.jpg", "Hallway with white doors"),
+    image("main", "06-photo-06.jpg", "Antique latch on a white door"),
+    image("main", "07-photo-07.jpg", "Farmhouse beyond a green lawn and trees"),
+    image("main", "08-photo-08.jpg", "Garden path and stone wall"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "520-madison-ave-fort-washington",
   title: "520 Madison Ave, Fort Washington",
   description:
-    "520 Madison Ave in Fort Washington — listing photography for Caryn Black, May 2022.",
+    "Real estate photography of 520 Madison Ave, a ranch home on a wide lawn in Fort Washington, PA, listed by Caryn Black and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Caryn Black's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 520 Madison Ave in May 2022.",
+    "The photos show a ranch home on a broad lawn, a dining area with a chandelier, a family room with a leather sectional, a bright bath, a seafoam bedroom and a lower-level game room.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "520 Madison Ave, Fort Washington — photo 1"),
-    image("main", "02-photo-02.jpg", "520 Madison Ave, Fort Washington — photo 2"),
-    image("main", "03-photo-03.jpg", "520 Madison Ave, Fort Washington — photo 3"),
-    image("main", "04-photo-04.jpg", "520 Madison Ave, Fort Washington — photo 4"),
-    image("main", "05-photo-05.jpg", "520 Madison Ave, Fort Washington — photo 5"),
-    image("main", "06-photo-06.jpg", "520 Madison Ave, Fort Washington — photo 6"),
-    image("main", "07-photo-07.jpg", "520 Madison Ave, Fort Washington — photo 7"),
-    image("main", "08-photo-08.jpg", "520 Madison Ave, Fort Washington — photo 8"),
+    image("main", "01-photo-01.jpg", "Ranch home on a broad lawn"),
+    image("main", "02-photo-02.jpg", "Backyard lawn and trees"),
+    image("main", "03-photo-03.jpg", "Dining area with a chandelier"),
+    image("main", "04-photo-04.jpg", "Family room with a leather sectional"),
+    image("main", "05-photo-05.jpg", "Living room with a wood coffee table"),
+    image("main", "06-photo-06.jpg", "Bathroom with a glass shower"),
+    image("main", "07-photo-07.jpg", "Bedroom with seafoam walls and ceiling fan"),
+    image("main", "08-photo-08.jpg", "Lower-level game room with a pool table"),
   ],
 };

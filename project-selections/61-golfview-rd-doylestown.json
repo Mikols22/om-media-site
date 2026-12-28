@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "61 Golfview Rd in Doylestown — listing photography for Dana Lansing, August 2022.",
+  "description": "Real estate photography of 61 Golfview Rd, a home with an in-ground pool, lush gardens and a wraparound deck in Doylestown, PA, listed by Dana Lansing and photographed by OM Media.",
   "intro": [
-    "Photographed for Dana Lansing's listing in August 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 61 Golfview Rd in August 2022.",
+    "Highlights include a backyard pool, a twilight view of the lit gardens, a home gym, stone garden steps and a wide wooden deck."
   ],
   "shoots": [
     {
@@ -32,37 +33,37 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "61 Golfview Rd, Doylestown — photo 1"
+          "alt": "In-ground pool with a green umbrella and lounge seating"
         },
         {
           "n": 18,
           "name": "photo-02",
-          "alt": "61 Golfview Rd, Doylestown — photo 2"
+          "alt": "Twilight view of the home and lit gardens with fireworks overhead"
         },
         {
           "n": 35,
           "name": "photo-03",
-          "alt": "61 Golfview Rd, Doylestown — photo 3"
+          "alt": "Home gym with a treadmill and exercise bike"
         },
         {
           "n": 52,
           "name": "photo-04",
-          "alt": "61 Golfview Rd, Doylestown — photo 4"
+          "alt": "Stone steps through flowering garden beds"
         },
         {
           "n": 68,
           "name": "photo-05",
-          "alt": "61 Golfview Rd, Doylestown — photo 5"
+          "alt": "Tiled shower with a glass door and wood cabinetry"
         },
         {
           "n": 85,
           "name": "photo-06",
-          "alt": "61 Golfview Rd, Doylestown — photo 6"
+          "alt": "Wooden deck leading to the grey-shingled home"
         },
         {
           "n": 102,
           "name": "photo-07",
-          "alt": "61 Golfview Rd, Doylestown — photo 7"
+          "alt": "Bathroom with a pedestal sink and an ornate iron mirror"
         }
       ]
     }

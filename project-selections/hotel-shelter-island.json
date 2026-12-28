@@ -14,9 +14,10 @@
     "Hotel photography",
     "Interior photography"
   ],
-  "description": "A waterfront hotel on Shelter Island — guest rooms, the gym and the views over the water.",
+  "description": "Hospitality photography of a waterfront hotel on Shelter Island, NY, for Cape Resorts, photographed by OM Media.",
   "intro": [
-    "Bright, airy rooms in sea-glass tones, photographed for Cape Resorts' booking pages."
+    "OM Media photographed this Shelter Island hotel for Cape Resorts in June 2022.",
+    "The photos show airy guest rooms with painted floors, a white-tiled shower, poolside loungers, a cosy lounge with a fireplace, morning yoga by the water and a deck with rocking chairs at sunset."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Waterfront Hotel — Shelter Island — photo 1"
+          "alt": "Guest room with a green painted floor and white bedding"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "A Waterfront Hotel — Shelter Island — photo 2"
+          "alt": "Bathroom with a white-tiled glass shower"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "A Waterfront Hotel — Shelter Island — photo 3"
+          "alt": "Headboard detail in a bright guest room"
         },
         {
           "n": 29,
           "name": "photo-04",
-          "alt": "A Waterfront Hotel — Shelter Island — photo 4"
+          "alt": "Poolside loungers under white umbrellas"
         },
         {
           "n": 38,
           "name": "photo-05",
-          "alt": "A Waterfront Hotel — Shelter Island — photo 5"
+          "alt": "Guest stretching on the lawn beside the water"
         },
         {
           "n": 47,
           "name": "photo-06",
-          "alt": "A Waterfront Hotel — Shelter Island — photo 6"
+          "alt": "Lounge with a fireplace, wingback chairs and bookshelves"
         },
         {
           "n": 57,
           "name": "photo-07",
-          "alt": "A Waterfront Hotel — Shelter Island — photo 7"
+          "alt": "Aerial view of the pool among trees"
         },
         {
           "n": 66,
           "name": "photo-08",
-          "alt": "A Waterfront Hotel — Shelter Island — photo 8"
+          "alt": "Deck with rocking chairs overlooking the water at sunset"
         }
       ]
     }

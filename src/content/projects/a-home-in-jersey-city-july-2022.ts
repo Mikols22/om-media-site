@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-jersey-city-july-2022",
-  title: "A Home in Jersey City — July 2022",
+  title: "A Sunny Family Home — Jersey City",
   description:
-    "A home in Jersey City, photographed in July 2022.",
+    "Interior and exterior photography of a two-story home with hardwood floors and a backyard patio in Jersey City, NJ, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Jersey City: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Jersey City home in July 2022.",
+    "The photos show a soft green living room, a dining room with a crystal chandelier, a colourful family room and a patio set among greenery.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Jersey City — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Jersey City — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Jersey City — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Jersey City — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Jersey City — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Jersey City — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Jersey City — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Jersey City — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-story home with a front garden and fence"),
+    image("main", "02-photo-02.jpg", "Living room with pale green walls and hardwood floors"),
+    image("main", "03-photo-03.jpg", "Dining room with a crystal chandelier and kitchen beyond"),
+    image("main", "04-photo-04.jpg", "Wood staircase with white walls"),
+    image("main", "05-photo-05.jpg", "Bedroom with a yellow-and-purple bedspread"),
+    image("main", "06-photo-06.jpg", "Family room with a colourful rug and toy shelves"),
+    image("main", "07-photo-07.jpg", "Backyard patio with a dining set and umbrella"),
+    image("main", "08-photo-08.jpg", "Rear of the home with a deck and greenery"),
   ],
 };

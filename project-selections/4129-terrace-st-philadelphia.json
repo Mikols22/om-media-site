@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "4129 Terrace St in Philadelphia — listing photography for Team Whetzel, July 2022.",
+  "description": "Real estate photography of 4129 Terrace St, a renovated stone twin with dormer windows in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in July 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 4129 Terrace St in July 2022.",
+    "The photos show bright, freshly finished rooms with light wood floors, a grey-and-white kitchen, a wood-look tiled bath, a fenced backyard and a fieldstone facade."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "4129 Terrace St, Philadelphia — photo 1"
+          "alt": "Open living room with light wood floors and a black-railed staircase"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "4129 Terrace St, Philadelphia — photo 2"
+          "alt": "Kitchen with grey lower cabinets and stainless appliances"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "4129 Terrace St, Philadelphia — photo 3"
+          "alt": "Bright empty room with a single window"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "4129 Terrace St, Philadelphia — photo 4"
+          "alt": "Bathroom with wood-look wall tile and a white vanity"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "4129 Terrace St, Philadelphia — photo 5"
+          "alt": "Fenced backyard behind the home"
         },
         {
           "n": 36,
           "name": "photo-06",
-          "alt": "4129 Terrace St, Philadelphia — photo 6"
+          "alt": "Living room with a ceiling fan and staircase"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "4129 Terrace St, Philadelphia — photo 7"
+          "alt": "Fieldstone facade with dormer windows"
         },
         {
           "n": 46,
           "name": "photo-08",
-          "alt": "4129 Terrace St, Philadelphia — photo 8"
+          "alt": "Bedroom with white bedding and a wall-mounted TV"
         }
       ]
     }

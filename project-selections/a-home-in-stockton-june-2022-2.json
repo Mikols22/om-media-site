@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-stockton-june-2022-2",
-  "title": "A Home in Stockton — June 2022 (2)",
+  "title": "A Country Estate with a Resort Pool — Stockton",
   "type": "Commercial",
   "locality": "Stockton, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Stockton, photographed in June 2022.",
+  "description": "Interior, exterior and aerial photography of a country home with a two-story great room and a pool terrace in Stockton, photographed by OM Media.",
   "intro": [
-    "Residential photography in Stockton: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Stockton home in June 2022.",
+    "The photos show the home among rolling hills, a curved staircase, a two-story living room with a stone fireplace, a bedroom with a fireplace, a covered patio and a freeform pool with a diving board."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Stockton — photo 1"
+          "alt": "Aerial view of the home among trees and hills"
         },
         {
           "n": 13,
           "name": "photo-02",
-          "alt": "A home in Stockton — photo 2"
+          "alt": "Foyer with a curved staircase and dining room"
         },
         {
           "n": 24,
           "name": "photo-03",
-          "alt": "A home in Stockton — photo 3"
+          "alt": "Two-story living room with a stone fireplace"
         },
         {
           "n": 36,
           "name": "photo-04",
-          "alt": "A home in Stockton — photo 4"
+          "alt": "Wood staircase and balcony railing"
         },
         {
           "n": 48,
           "name": "photo-05",
-          "alt": "A home in Stockton — photo 5"
+          "alt": "Bedroom with a fireplace and ceiling fan"
         },
         {
           "n": 60,
           "name": "photo-06",
-          "alt": "A home in Stockton — photo 6"
+          "alt": "Bedroom with blue shelving and fireplace"
         },
         {
           "n": 71,
           "name": "photo-07",
-          "alt": "A home in Stockton — photo 7"
+          "alt": "Patio with an umbrella and outdoor seating"
         },
         {
           "n": 83,
           "name": "photo-08",
-          "alt": "A home in Stockton — photo 8"
+          "alt": "Freeform pool with a diving board"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "slug": "lakeside-house-ocean-view",
-  "title": "A Lakeside House — Ocean View",
+  "title": "A Lakeside Modern Farmhouse — Ocean View",
   "type": "Commercial",
   "locality": "Ocean View, NJ",
   "client": [
@@ -22,9 +22,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A house above a lake in Ocean View, NJ, built by D.L. Miner Construction to a design by Asher Architects — oak kitchen, white baths and the water at sunset.",
+  "description": "Architectural photography of a white house above a lake in Ocean View, NJ, built by D.L. Miner Construction to a design by Asher Architects and photographed by OM Media.",
   "intro": [
-    "Shot twice: interiors in the spring, then again for the architect at sunset from the air, with the lake glowing behind."
+    "OM Media photographed this Ocean View house in May and June 2022.",
+    "The photos show the home above the lake at sunset, aerial views of the water and beach, a white farmhouse exterior, an oak kitchen with a white island, light-filled rooms and white bathrooms with a freestanding tub."
   ],
   "shoots": [
     {
@@ -39,42 +40,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Lakeside House — Ocean View — photo 1"
+          "alt": "House above the lake at sunset"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A Lakeside House — Ocean View — photo 2"
+          "alt": "Rear of the house glowing at dusk"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "A Lakeside House — Ocean View — photo 3"
+          "alt": "Aerial view of the house and lake at sunset"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "A Lakeside House — Ocean View — photo 4"
+          "alt": "Aerial view of the blue lake and shoreline"
         },
         {
           "n": 5,
           "name": "photo-05",
-          "alt": "A Lakeside House — Ocean View — photo 5"
+          "alt": "House above a sandy lakeshore"
         },
         {
           "n": 6,
           "name": "photo-06",
-          "alt": "A Lakeside House — Ocean View — photo 6"
+          "alt": "Aerial view of the green lake curving around the lot"
         },
         {
           "n": 7,
           "name": "photo-07",
-          "alt": "A Lakeside House — Ocean View — photo 7"
+          "alt": "Driveway and garage among trees"
         },
         {
           "n": 8,
           "name": "photo-08",
-          "alt": "A Lakeside House — Ocean View — photo 8"
+          "alt": "White farmhouse exterior with a covered porch"
         }
       ]
     },
@@ -90,42 +91,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Lakeside House — Ocean View — photo 1"
+          "alt": "Kitchen with oak cabinets and a white island"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A Lakeside House — Ocean View — photo 2"
+          "alt": "Kitchen sink beneath tall windows"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "A Lakeside House — Ocean View — photo 3"
+          "alt": "Island seating with pendant lights"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "A Lakeside House — Ocean View — photo 4"
+          "alt": "Hallway with light wood floors"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "A Lakeside House — Ocean View — photo 5"
+          "alt": "Oak cabinetry in a white room"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "A Lakeside House — Ocean View — photo 6"
+          "alt": "Bedroom with white bedding and a ceiling fan"
         },
         {
           "n": 27,
           "name": "photo-07",
-          "alt": "A Lakeside House — Ocean View — photo 7"
+          "alt": "Bathroom with a freestanding tub and wood vanity"
         },
         {
           "n": 31,
           "name": "photo-08",
-          "alt": "A Lakeside House — Ocean View — photo 8"
+          "alt": "Bathroom vanity with a round mirror"
         }
       ]
     }

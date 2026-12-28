@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "211 Bobwhite Rd in New Hope — listing photography for Dana Lansing, May 2022.",
+  "description": "Real estate photography of 211 Bobwhite Rd, a stone-front home with a screened porch in New Hope, PA, listed by Dana Lansing and photographed by OM Media.",
   "intro": [
-    "Photographed for Dana Lansing's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 211 Bobwhite Rd in May 2022.",
+    "The photos show a stone-front home with a landscaped lawn, a bright foyer, a double-sided fireplace, a bath with a stone accent wall, a family room, a screened porch and a stone patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "211 Bobwhite Rd, New Hope — photo 1"
+          "alt": "Stone-front home beside a mailbox and garden"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "211 Bobwhite Rd, New Hope — photo 2"
+          "alt": "Home and front lawn from the street"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "211 Bobwhite Rd, New Hope — photo 3"
+          "alt": "Foyer with a staircase and arched doorway"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "211 Bobwhite Rd, New Hope — photo 4"
+          "alt": "Double-sided fireplace between rooms"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "211 Bobwhite Rd, New Hope — photo 5"
+          "alt": "Bathroom with a stone accent wall"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "211 Bobwhite Rd, New Hope — photo 6"
+          "alt": "Family room with a ceiling fan and desk"
         },
         {
           "n": 36,
           "name": "photo-07",
-          "alt": "211 Bobwhite Rd, New Hope — photo 7"
+          "alt": "Screened porch with a bistro set"
         },
         {
           "n": 42,
           "name": "photo-08",
-          "alt": "211 Bobwhite Rd, New Hope — photo 8"
+          "alt": "Rear of the home with a screened porch and patio"
         }
       ]
     }

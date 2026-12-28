@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-holland-june-2022",
-  "title": "A Home in Holland — June 2022",
+  "title": "A Cosy Split-Level with a Brick Fireplace — Holland",
   "type": "Commercial",
   "locality": "Holland, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Holland, photographed in June 2022.",
+  "description": "Interior and exterior photography of a home with a brick fireplace and a sloping backyard in Holland, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Holland: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Holland home in June 2022.",
+    "The photos show the home among flowering trees, a living room with a grey sofa, a brick fireplace, a white kitchen, a laundry, a home office, a stone-wall accent and a green backyard."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Holland — photo 1"
+          "alt": "Home and driveway among flowering trees"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Holland — photo 2"
+          "alt": "Living room with a grey sofa and patio door"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "A home in Holland — photo 3"
+          "alt": "Brick fireplace with a wood mantel"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "A home in Holland — photo 4"
+          "alt": "White kitchen with a window over the sink"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "A home in Holland — photo 5"
+          "alt": "Laundry room with a washer and dryer"
         },
         {
           "n": 23,
           "name": "photo-06",
-          "alt": "A home in Holland — photo 6"
+          "alt": "Home office with desks and monitors"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "A home in Holland — photo 7"
+          "alt": "Stone accent wall with a lower-level stair"
         },
         {
           "n": 32,
           "name": "photo-08",
-          "alt": "A home in Holland — photo 8"
+          "alt": "Rear of the home with a green lawn"
         }
       ]
     }

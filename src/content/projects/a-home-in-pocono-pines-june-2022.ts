@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-pocono-pines-june-2022",
-  title: "A Home in Pocono Pines — June 2022",
+  title: "A Cedar Retreat in the Woods — Pocono Pines",
   description:
-    "A home in Pocono Pines, photographed in June 2022.",
+    "Interior and exterior photography of a cedar-sided home with a screened porch among the trees in Pocono Pines, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Pocono Pines: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Pocono Pines home in June 2022.",
+    "The photos show a cedar home in the woods, a screened porch with teal seating, a bright bath, a dining room with a scenic mural and a wood-ceilinged sunroom.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Pocono Pines — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Pocono Pines — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Pocono Pines — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Pocono Pines — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Pocono Pines — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Pocono Pines — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Pocono Pines — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Pocono Pines — photo 8"),
+    image("main", "01-photo-01.jpg", "Cedar-sided home among tall trees"),
+    image("main", "02-photo-02.jpg", "Screened porch with a teal dining set"),
+    image("main", "03-photo-03.jpg", "Cedar roofline among the trees"),
+    image("main", "04-photo-04.jpg", "Bathroom with a tiled shower"),
+    image("main", "05-photo-05.jpg", "Dining room with a large scenic artwork"),
+    image("main", "06-photo-06.jpg", "Sunroom with a wood ceiling and windows"),
+    image("main", "07-photo-07.jpg", "Bathroom with a wood vanity and shower"),
+    image("main", "08-photo-08.jpg", "Interior of the Pocono Pines home"),
   ],
 };

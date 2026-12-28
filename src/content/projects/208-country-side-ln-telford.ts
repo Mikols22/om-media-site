@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "208-country-side-ln-telford",
   title: "208 Country Side Ln, Telford",
   description:
-    "208 Country Side Ln in Telford — listing photography for Lisa Povlow, June 2022.",
+    "Real estate photography of 208 Country Side Ln, a colonial with a red garage door and an open floor plan in Telford, PA, listed by Lisa Povlow and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Lisa Povlow's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 208 Country Side Ln in June 2022.",
+    "The photos show a colonial framed by a red-leaf tree, a two-story living room with an open stair, a white kitchen, a breakfast nook with French doors and a fireplace sitting room.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "208 Country Side Ln, Telford — photo 1"),
-    image("main", "02-photo-02.jpg", "208 Country Side Ln, Telford — photo 2"),
-    image("main", "03-photo-03.jpg", "208 Country Side Ln, Telford — photo 3"),
-    image("main", "04-photo-04.jpg", "208 Country Side Ln, Telford — photo 4"),
-    image("main", "05-photo-05.jpg", "208 Country Side Ln, Telford — photo 5"),
-    image("main", "06-photo-06.jpg", "208 Country Side Ln, Telford — photo 6"),
-    image("main", "07-photo-07.jpg", "208 Country Side Ln, Telford — photo 7"),
-    image("main", "08-photo-08.jpg", "208 Country Side Ln, Telford — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial with a red garage door and a red-leaf tree"),
+    image("main", "02-photo-02.jpg", "Two-story living room with an open staircase"),
+    image("main", "03-photo-03.jpg", "White kitchen with a pendant light"),
+    image("main", "04-photo-04.jpg", "Breakfast area with French doors and a chandelier"),
+    image("main", "05-photo-05.jpg", "Sitting room with a fireplace and ceiling fan"),
+    image("main", "06-photo-06.jpg", "Room with a pass-through window and closet"),
+    image("main", "07-photo-07.jpg", "Hallway with white doors and grey floors"),
+    image("main", "08-photo-08.jpg", "Rear of the home and backyard tree"),
   ],
 };

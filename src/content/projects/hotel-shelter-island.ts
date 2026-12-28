@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "hotel-shelter-island",
   title: "A Waterfront Hotel — Shelter Island",
   description:
-    "A waterfront hotel on Shelter Island — guest rooms, the gym and the views over the water.",
+    "Hospitality photography of a waterfront hotel on Shelter Island, NY, for Cape Resorts, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Bright, airy rooms in sea-glass tones, photographed for Cape Resorts' booking pages.",
+    "OM Media photographed this Shelter Island hotel for Cape Resorts in June 2022.",
+    "The photos show airy guest rooms with painted floors, a white-tiled shower, poolside loungers, a cosy lounge with a fireplace, morning yoga by the water and a deck with rocking chairs at sunset.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Waterfront Hotel — Shelter Island — photo 1"),
-    image("main", "02-photo-02.jpg", "A Waterfront Hotel — Shelter Island — photo 2"),
-    image("main", "03-photo-03.jpg", "A Waterfront Hotel — Shelter Island — photo 3"),
-    image("main", "04-photo-04.jpg", "A Waterfront Hotel — Shelter Island — photo 4"),
-    image("main", "05-photo-05.jpg", "A Waterfront Hotel — Shelter Island — photo 5"),
-    image("main", "06-photo-06.jpg", "A Waterfront Hotel — Shelter Island — photo 6"),
-    image("main", "07-photo-07.jpg", "A Waterfront Hotel — Shelter Island — photo 7"),
-    image("main", "08-photo-08.jpg", "A Waterfront Hotel — Shelter Island — photo 8"),
+    image("main", "01-photo-01.jpg", "Guest room with a green painted floor and white bedding"),
+    image("main", "02-photo-02.jpg", "Bathroom with a white-tiled glass shower"),
+    image("main", "03-photo-03.jpg", "Headboard detail in a bright guest room"),
+    image("main", "04-photo-04.jpg", "Poolside loungers under white umbrellas"),
+    image("main", "05-photo-05.jpg", "Guest stretching on the lawn beside the water"),
+    image("main", "06-photo-06.jpg", "Lounge with a fireplace, wingback chairs and bookshelves"),
+    image("main", "07-photo-07.jpg", "Aerial view of the pool among trees"),
+    image("main", "08-photo-08.jpg", "Deck with rocking chairs overlooking the water at sunset"),
   ],
 };

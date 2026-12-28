@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-july-2022-2",
-  "title": "A Home in Philadelphia — July 2022 (2)",
+  "title": "A Bright Boutique Showroom — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in July 2022.",
+  "description": "Interior photography of a white boutique showroom with display walls and a marble reception desk in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia showroom in July 2022.",
+    "The photos show a storefront entrance, white display walls, light wood floors, crystal lighting, open shelving with plants and a reception area with a marble-front desk."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Storefront entrance on a city street"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Showroom with white display walls and crystal chandelier"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Display tables and white wall shelving"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Open shelving with plants and products"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Small display nook with a gold sconce"
         },
         {
           "n": 18,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Reception desk with a marble front and wall TV"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Doorway beside a potted plant"
         },
         {
           "n": 25,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Reception area with a customer walking through"
         }
       ]
     }

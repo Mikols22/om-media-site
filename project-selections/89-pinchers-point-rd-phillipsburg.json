@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "89 Pinchers Point Rd in Phillipsburg — listing photography for Dave Marcolla, May 2022.",
+  "description": "Real estate photography of 89 Pinchers Point Rd, a home on wooded acreage with valley views in Phillipsburg, NJ, listed by Dave Marcolla and photographed by OM Media.",
   "intro": [
-    "Photographed for Dave Marcolla's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 89 Pinchers Point Rd in May 2022.",
+    "The photos show a tree-lined drive, a fire pit with seating, aerial views over forested hills, a cosy bedroom with a sleigh bed, a deck overlooking the yard and a bright bedroom with wood trim."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "89 Pinchers Point Rd, Phillipsburg — photo 1"
+          "alt": "Tree-lined driveway through the woods"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "89 Pinchers Point Rd, Phillipsburg — photo 2"
+          "alt": "Fire pit with seating beside the home"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "89 Pinchers Point Rd, Phillipsburg — photo 3"
+          "alt": "Aerial view of the home among trees"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "89 Pinchers Point Rd, Phillipsburg — photo 4"
+          "alt": "Aerial view over forested hills and valley"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "89 Pinchers Point Rd, Phillipsburg — photo 5"
+          "alt": "Bathroom with a pendant light and flag"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "89 Pinchers Point Rd, Phillipsburg — photo 6"
+          "alt": "Bedroom with a sleigh bed and blue bedding"
         },
         {
           "n": 38,
           "name": "photo-07",
-          "alt": "89 Pinchers Point Rd, Phillipsburg — photo 7"
+          "alt": "Deck overlooking the lawn and woods"
         },
         {
           "n": 44,
           "name": "photo-08",
-          "alt": "89 Pinchers Point Rd, Phillipsburg — photo 8"
+          "alt": "Bedroom with wood trim and twin beds"
         }
       ]
     }

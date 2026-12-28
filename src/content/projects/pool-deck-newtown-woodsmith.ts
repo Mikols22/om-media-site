@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "pool-deck-newtown-woodsmith",
-  title: "A Pool and Deck — Newtown",
+  title: "A Multi-Level Pool Terrace — Newtown",
   description:
-    "A multi-level deck and pool terrace in Newtown by Woodsmith Construction.",
+    "Outdoor living photography of a multi-level deck and pool terrace in Newtown, PA, built by Woodsmith Construction and photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Decks stepping down from the house to a pool and lawn, photographed from the air.",
+    "OM Media photographed this Newtown pool and deck by Woodsmith Construction in July 2022.",
+    "The photos show a rectangular pool with a spa, a covered lower patio with lounge seating, stone-edged planting beds and the deck stepping down from the house to open lawns.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Pool and Deck — Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "A Pool and Deck — Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "A Pool and Deck — Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "A Pool and Deck — Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "A Pool and Deck — Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "A Pool and Deck — Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "A Pool and Deck — Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "A Pool and Deck — Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Pool and deck set among open lawns"),
+    image("main", "02-photo-02.jpg", "Aerial view of the pool beside the house"),
+    image("main", "03-photo-03.jpg", "Multi-level deck above the pool and spa"),
+    image("main", "04-photo-04.jpg", "Covered patio with seating looking out to the pool"),
+    image("main", "05-photo-05.jpg", "Pool with stone edging and landscaped beds"),
+    image("main", "06-photo-06.jpg", "Pool with lounge chairs and an umbrella"),
+    image("main", "07-photo-07.jpg", "Rear of the house with decks above the pool"),
+    image("main", "08-photo-08.jpg", "Pool and lawn seen from across the yard"),
   ],
 };

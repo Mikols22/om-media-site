@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "440 S State St in Newtown — listing photography for Dave Marcolla, May 2022.",
+  "description": "Real estate photography of 440 S State St, a condominium in a garden community in Newtown, PA, listed by Dave Marcolla and photographed by OM Media.",
   "intro": [
-    "Photographed for Dave Marcolla's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 440 S State St in May 2022.",
+    "The photos show the community entrance, buildings with flowering shrubs, a bright open living space, a wood kitchen, a sunny room and patios facing green lawns."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "440 S State St, Newtown — photo 1"
+          "alt": "Community entrance sign with landscaping"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "440 S State St, Newtown — photo 2"
+          "alt": "Condominium buildings with flowering shrubs"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "440 S State St, Newtown — photo 3"
+          "alt": "Open living space with light carpet"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "440 S State St, Newtown — photo 4"
+          "alt": "Kitchen with wood cabinets and a breakfast bar"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "440 S State St, Newtown — photo 5"
+          "alt": "Bright room with a window"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "440 S State St, Newtown — photo 6"
+          "alt": "Lawn and evergreens beside the building"
         },
         {
           "n": 27,
           "name": "photo-07",
-          "alt": "440 S State St, Newtown — photo 7"
+          "alt": "Building with balconies above a lawn"
         },
         {
           "n": 31,
           "name": "photo-08",
-          "alt": "440 S State St, Newtown — photo 8"
+          "alt": "Patio with chairs facing the lawn"
         }
       ]
     }

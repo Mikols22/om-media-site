@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "608 W Hartwell Ln in Philadelphia — listing photography for Kim Whetzel, June 2022.",
+  "description": "Real estate photography of 608 W Hartwell Ln, a home on wooded, garden-filled grounds with a swimming pool in Chestnut Hill, Philadelphia, PA, listed by Kim Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Kim Whetzel's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 608 W Hartwell Ln in June 2022.",
+    "The photos show a home beneath mature trees, a garden water feature, winding paths through lush plantings, a split-rail gate and a sparkling pool set among the greenery."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "608 W Hartwell Ln, Philadelphia — photo 1"
+          "alt": "Home beneath mature trees and a lawn"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "608 W Hartwell Ln, Philadelphia — photo 2"
+          "alt": "Garden water channel beside a wood bridge"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "608 W Hartwell Ln, Philadelphia — photo 3"
+          "alt": "Stone path leading through gardens to the home"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "608 W Hartwell Ln, Philadelphia — photo 4"
+          "alt": "Split-rail gate among flowering shrubs"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "608 W Hartwell Ln, Philadelphia — photo 5"
+          "alt": "Swimming pool surrounded by lush trees"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "608 W Hartwell Ln, Philadelphia — photo 6"
+          "alt": "Pool edge framed by greenery"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "608 W Hartwell Ln, Philadelphia — photo 7"
+          "alt": "Winding path through a shady garden"
         },
         {
           "n": 21,
           "name": "photo-08",
-          "alt": "608 W Hartwell Ln, Philadelphia — photo 8"
+          "alt": "Garden path beneath a green canopy"
         }
       ]
     }

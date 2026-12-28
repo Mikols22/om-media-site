@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-philadelphia-june-2022",
-  title: "A Home in Philadelphia — June 2022",
+  title: "A High-Rise Residence with Skyline Views — Philadelphia",
   description:
-    "A home in Philadelphia, photographed in June 2022.",
+    "Interior and amenity photography of a high-rise residence with a rooftop pool and city views in Philadelphia, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Philadelphia residence in June 2022.",
+    "The photos show the tower and its lobby entrance, a bedroom with a teal bedspread, a balcony over the rooftops, a glass shower, a rooftop pool and a modern kitchen with an island.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "The residential tower against a blue sky"),
+    image("main", "02-photo-02.jpg", "Building entrance with a brick wall and plantings"),
+    image("main", "03-photo-03.jpg", "Bedroom with a teal bedspread and city view"),
+    image("main", "04-photo-04.jpg", "Balcony overlooking the city rooftops"),
+    image("main", "05-photo-05.jpg", "Hallway with white closets and hardwood floors"),
+    image("main", "06-photo-06.jpg", "Bathroom with a glass shower and wood vanity"),
+    image("main", "07-photo-07.jpg", "Rooftop pool and deck"),
+    image("main", "08-photo-08.jpg", "Kitchen with an island and dark cabinets"),
   ],
 };

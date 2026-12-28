@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-pipersville-june-2022",
-  "title": "A Home in Pipersville — June 2022",
+  "title": "A Modern Farmhouse on Open Acreage — Pipersville",
   "type": "Commercial",
   "locality": "Pipersville, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Pipersville, photographed in June 2022.",
+  "description": "Exterior and aerial photography of a white modern farmhouse with stone accents on open acreage in Pipersville, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Pipersville: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Pipersville property in June 2022.",
+    "The photos show a white farmhouse with a metal roof and stone base, its wide drive and grounds, and aerial views over the surrounding Bucks County countryside."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Pipersville — photo 1"
+          "alt": "White farmhouse with a metal roof and wide drive"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A home in Pipersville — photo 2"
+          "alt": "Side of the home and its grounds"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "A home in Pipersville — photo 3"
+          "alt": "Gabled entry with stone accents"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "A home in Pipersville — photo 4"
+          "alt": "Lawn and a large shade tree on the property"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "A home in Pipersville — photo 5"
+          "alt": "Aerial view of the farmhouse and drive"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "A home in Pipersville — photo 6"
+          "alt": "Aerial view of the property among fields and woods"
         },
         {
           "n": 42,
           "name": "photo-07",
-          "alt": "A home in Pipersville — photo 7"
+          "alt": "Overhead view of the house and lot"
         },
         {
           "n": 49,
           "name": "photo-08",
-          "alt": "A home in Pipersville — photo 8"
+          "alt": "Front of the farmhouse with stone base and porch"
         }
       ]
     }

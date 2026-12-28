@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-stockton-may-2022-2",
-  title: "A Home in Stockton — May 2022 (2)",
+  title: "A Waterside Retreat with a Wraparound Porch — Stockton",
   description:
-    "A home in Stockton, photographed in May 2022.",
+    "Interior and exterior photography of a yellow home with a porch overlooking the water in Stockton, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Stockton: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Stockton home in May 2022.",
+    "The photos show a porch with red chairs facing the water, a front entry with double doors, a deck, a stone fireplace, a wood kitchen, a freestanding tub, a bedroom with a plaid quilt and a stone-walled lower level.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Stockton — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Stockton — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Stockton — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Stockton — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Stockton — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Stockton — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Stockton — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Stockton — photo 8"),
+    image("main", "01-photo-01.jpg", "Porch with red chairs overlooking the water"),
+    image("main", "02-photo-02.jpg", "Front porch with double wood doors"),
+    image("main", "03-photo-03.jpg", "Yellow home with a deck"),
+    image("main", "04-photo-04.jpg", "Living room with a stone fireplace"),
+    image("main", "05-photo-05.jpg", "Kitchen with wood cabinets and stainless appliances"),
+    image("main", "06-photo-06.jpg", "Bathroom with a freestanding tub"),
+    image("main", "07-photo-07.jpg", "Bedroom with a plaid quilt and wood trim"),
+    image("main", "08-photo-08.jpg", "Lower level with stone walls"),
   ],
 };

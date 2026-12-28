@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1355-e-columbia-ave-philadelphia",
   title: "1355 E Columbia Ave, Philadelphia",
   description:
-    "1355 E Columbia Ave in Philadelphia — listing photography for Kurt Marhefka, June 2022.",
+    "Real estate photography of 1355 E Columbia Ave, a modern rowhome with exposed brick and a private patio in Fishtown, Philadelphia, PA, listed by Kurt Marhefka and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Kurt Marhefka's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1355 E Columbia Ave in June 2022.",
+    "The photos show a three-story rowhome, an exposed-brick living room with a yellow door, a sculptural light fixture, skylit bedrooms, a laundry, a home gym and a cedar-fenced patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1355 E Columbia Ave, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1355 E Columbia Ave, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1355 E Columbia Ave, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1355 E Columbia Ave, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1355 E Columbia Ave, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1355 E Columbia Ave, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1355 E Columbia Ave, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1355 E Columbia Ave, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Three-story rowhome on a city street"),
+    image("main", "02-photo-02.jpg", "Living room with exposed brick and a yellow door"),
+    image("main", "03-photo-03.jpg", "Modern brass light fixture"),
+    image("main", "04-photo-04.jpg", "Bedroom with a skylight and ceiling fan"),
+    image("main", "05-photo-05.jpg", "Bedroom with hardwood floors and a ceiling fan"),
+    image("main", "06-photo-06.jpg", "Laundry closet with a front-loading washer and dryer"),
+    image("main", "07-photo-07.jpg", "Home gym with a wall-mounted fitness screen"),
+    image("main", "08-photo-08.jpg", "Patio with a cedar fence and outdoor dining"),
   ],
 };

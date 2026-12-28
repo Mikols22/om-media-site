@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "39-wilson-rd-princeton",
   title: "39 Wilson Rd, Princeton",
   description:
-    "39 Wilson Rd in Princeton — listing photography for Yael Zakut, June 2022.",
+    "Real estate photography of 39 Wilson Rd, a white colonial with a wooded backyard in Princeton, NJ, listed by Yael Zakut and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Yael Zakut's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 39 Wilson Rd in June 2022.",
+    "The photos show a white colonial with a brick walk, bright rooms with gleaming hardwood floors, soft blue walls and a lush wooded backyard with a stepping-stone path.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "39 Wilson Rd, Princeton — photo 1"),
-    image("main", "02-photo-02.jpg", "39 Wilson Rd, Princeton — photo 2"),
-    image("main", "03-photo-03.jpg", "39 Wilson Rd, Princeton — photo 3"),
-    image("main", "04-photo-04.jpg", "39 Wilson Rd, Princeton — photo 4"),
-    image("main", "05-photo-05.jpg", "39 Wilson Rd, Princeton — photo 5"),
-    image("main", "06-photo-06.jpg", "39 Wilson Rd, Princeton — photo 6"),
-    image("main", "07-photo-07.jpg", "39 Wilson Rd, Princeton — photo 7"),
-    image("main", "08-photo-08.jpg", "39 Wilson Rd, Princeton — photo 8"),
+    image("main", "01-photo-01.jpg", "White colonial with a brick walk"),
+    image("main", "02-photo-02.jpg", "Bright room with hardwood floors and a doorway to the kitchen"),
+    image("main", "03-photo-03.jpg", "Room with a table and hardwood floors"),
+    image("main", "04-photo-04.jpg", "Backyard lawn bordered by woods"),
+    image("main", "05-photo-05.jpg", "Green lawn and trees behind the home"),
+    image("main", "06-photo-06.jpg", "Room with blue walls and a wall-mounted air unit"),
+    image("main", "07-photo-07.jpg", "Empty room with blue walls and hardwood floors"),
+    image("main", "08-photo-08.jpg", "Stepping-stone path through the woods"),
   ],
 };

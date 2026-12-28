@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "226 W Rittenhouse Square in Philadelphia — listing photography for Caryn Black, July 2022.",
+  "description": "Real estate photography of a residence at 226 W Rittenhouse Square, a high-rise with a rooftop pool and skyline views in Philadelphia, PA, listed by Caryn Black and photographed by OM Media.",
   "intro": [
-    "Photographed for Caryn Black's listing in July 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 226 W Rittenhouse Square in July 2022.",
+    "The photos show a residence with warm wood built-ins, a balcony overlooking Center City, a rooftop pool, a fitness center and the tower rising above the trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "226 W Rittenhouse Square, Philadelphia — photo 1"
+          "alt": "Bathroom with a wood vanity and glass shower"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "226 W Rittenhouse Square, Philadelphia — photo 2"
+          "alt": "Bedroom with a plaid blanket and wood built-in shelves"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "226 W Rittenhouse Square, Philadelphia — photo 3"
+          "alt": "Kitchen with wood cabinets and built-in cabinetry"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "226 W Rittenhouse Square, Philadelphia — photo 4"
+          "alt": "Balcony with views of the Center City skyline"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "226 W Rittenhouse Square, Philadelphia — photo 5"
+          "alt": "Rooftop pool overlooking the city"
         },
         {
           "n": 18,
           "name": "photo-06",
-          "alt": "226 W Rittenhouse Square, Philadelphia — photo 6"
+          "alt": "Panoramic view across Philadelphia"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "226 W Rittenhouse Square, Philadelphia — photo 7"
+          "alt": "Fitness center with weight machines"
         },
         {
           "n": 25,
           "name": "photo-08",
-          "alt": "226 W Rittenhouse Square, Philadelphia — photo 8"
+          "alt": "The residential tower seen from street level"
         }
       ]
     }

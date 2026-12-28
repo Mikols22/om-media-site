@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-perkasie-july-2022",
-  "title": "A Home in Perkasie — July 2022",
+  "title": "A Colourful Colonial on a Wide Lawn — Perkasie",
   "type": "Commercial",
   "locality": "Perkasie, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Perkasie, photographed in July 2022.",
+  "description": "Interior and exterior photography of a two-story colonial with a fireplace and expansive lawn in Perkasie, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Perkasie: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Perkasie home in July 2022.",
+    "The photos show a long driveway up to the house, a gas fireplace with a wood mantel, a sunny yellow kitchen, a bold pink bedroom and a large green backyard."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Perkasie — photo 1"
+          "alt": "Colonial home at the top of a long driveway"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Perkasie — photo 2"
+          "alt": "Entry with a white staircase and oval-glass door"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A home in Perkasie — photo 3"
+          "alt": "Gas fireplace with a wood mantel"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A home in Perkasie — photo 4"
+          "alt": "Yellow kitchen with sliding doors to the yard"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "A home in Perkasie — photo 5"
+          "alt": "Laundry room with a washer and dryer"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "A home in Perkasie — photo 6"
+          "alt": "Bedroom with bright pink walls and a ceiling fan"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "A home in Perkasie — photo 7"
+          "alt": "Rear of the home across the lawn"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "A home in Perkasie — photo 8"
+          "alt": "Backyard with mature trees and garden"
         }
       ]
     }

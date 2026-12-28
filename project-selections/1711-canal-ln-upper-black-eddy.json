@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1711 Canal Ln in Upper Black Eddy — listing photography for Stefan Dahlmark, May 2022.",
+  "description": "Real estate photography of 1711 Canal Ln, a historic brick farmhouse with a front porch and gardens in Upper Black Eddy, PA, listed by Stefan Dahlmark and photographed by OM Media.",
   "intro": [
-    "Photographed for Stefan Dahlmark's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1711 Canal Ln in May 2022.",
+    "The photos show a red brick farmhouse with a porch, a walk-in brick hearth, a beamed dining room, a bright bath, original door hardware and lush lawns and gardens."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1711 Canal Ln, Upper Black Eddy — photo 1"
+          "alt": "Red brick farmhouse with a front porch"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "1711 Canal Ln, Upper Black Eddy — photo 2"
+          "alt": "Walk-in brick hearth beside a ladder"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "1711 Canal Ln, Upper Black Eddy — photo 3"
+          "alt": "Dining room under exposed wood beams"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "1711 Canal Ln, Upper Black Eddy — photo 4"
+          "alt": "Bathroom with a white tub and window"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "1711 Canal Ln, Upper Black Eddy — photo 5"
+          "alt": "Hallway with white doors"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "1711 Canal Ln, Upper Black Eddy — photo 6"
+          "alt": "Antique latch on a white door"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "1711 Canal Ln, Upper Black Eddy — photo 7"
+          "alt": "Farmhouse beyond a green lawn and trees"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "1711 Canal Ln, Upper Black Eddy — photo 8"
+          "alt": "Garden path and stone wall"
         }
       ]
     }

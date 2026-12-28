@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-new-hope-may-2022",
-  "title": "A Home in New Hope — May 2022",
+  "title": "A Bright Family Home with a Garden View — New Hope",
   "type": "Commercial",
   "locality": "New Hope, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in New Hope, photographed in May 2022.",
+  "description": "Interior and exterior photography of a home with a two-car garage and spacious lawn in New Hope, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in New Hope: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this New Hope home in May 2022.",
+    "The photos show the home and its landscaped front, a wood kitchen, a living room with a fireplace, a sage-green bedroom, a bath with a soaking tub, a lower level and a green backyard."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in New Hope — photo 1"
+          "alt": "Home with a two-car garage and landscaped front"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in New Hope — photo 2"
+          "alt": "Kitchen with wood cabinets and white appliances"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A home in New Hope — photo 3"
+          "alt": "Living room with a fireplace and blue carpet"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A home in New Hope — photo 4"
+          "alt": "Bedroom with sage walls and French doors"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "A home in New Hope — photo 5"
+          "alt": "Bathroom with a soaking tub and wood vanities"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "A home in New Hope — photo 6"
+          "alt": "Lower-level room with a sliding door"
         },
         {
           "n": 24,
           "name": "photo-07",
-          "alt": "A home in New Hope — photo 7"
+          "alt": "Kitchenette with grey cabinets"
         },
         {
           "n": 28,
           "name": "photo-08",
-          "alt": "A home in New Hope — photo 8"
+          "alt": "Backyard lawn and evergreens"
         }
       ]
     }

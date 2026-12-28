@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "584 Geigel Hill Rd in Ottsville — listing photography for Nancy Bousum, May 2022.",
+  "description": "Real estate photography of 584 Geigel Hill Rd, a home with an in-ground pool and timber pavilion in Ottsville, PA, listed by Nancy Bousum and photographed by OM Media.",
   "intro": [
-    "Photographed for Nancy Bousum's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 584 Geigel Hill Rd in May 2022.",
+    "The photos show the pool from above, a long drive to the home, a beamed kitchen with a fireplace, a laundry, a bedroom with a fireplace and four-poster bed, and a rustic timber pavilion."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "584 Geigel Hill Rd, Ottsville — photo 1"
+          "alt": "Aerial view of the pool and gazebo"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "584 Geigel Hill Rd, Ottsville — photo 2"
+          "alt": "Driveway leading to the home"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "584 Geigel Hill Rd, Ottsville — photo 3"
+          "alt": "Kitchen with wood beams and a fireplace"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "584 Geigel Hill Rd, Ottsville — photo 4"
+          "alt": "Laundry room with a washer"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "584 Geigel Hill Rd, Ottsville — photo 5"
+          "alt": "Bedroom with a fireplace and four-poster bed"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "584 Geigel Hill Rd, Ottsville — photo 6"
+          "alt": "Bedroom with a ceiling fan and hardwood floors"
         },
         {
           "n": 36,
           "name": "photo-07",
-          "alt": "584 Geigel Hill Rd, Ottsville — photo 7"
+          "alt": "Timber pavilion with a dining table"
         },
         {
           "n": 42,
           "name": "photo-08",
-          "alt": "584 Geigel Hill Rd, Ottsville — photo 8"
+          "alt": "Rustic pavilion interior with wood walls"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1119 Callowhill Rd in Chalfont — listing photography for Georgi Sensing, July 2022.",
+  "description": "Real estate photography of 1119 Callowhill Rd, a stone home on wooded acreage in Chalfont, PA, listed by Georgi Sensing and photographed by OM Media.",
   "intro": [
-    "Photographed for Georgi Sensing's listing in July 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1119 Callowhill Rd in July 2022.",
+    "The photos show the home amid mature trees, a stone facade, a white fireplace mantel, a wood kitchen open to dining, a vaulted family room and a sunny office with garden views."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1119 Callowhill Rd, Chalfont — photo 1"
+          "alt": "Aerial view of the home among mature trees"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "1119 Callowhill Rd, Chalfont — photo 2"
+          "alt": "Stone facade with landscaped lawn"
         },
         {
           "n": 22,
           "name": "photo-03",
-          "alt": "1119 Callowhill Rd, Chalfont — photo 3"
+          "alt": "White fireplace mantel with dark surround"
         },
         {
           "n": 33,
           "name": "photo-04",
-          "alt": "1119 Callowhill Rd, Chalfont — photo 4"
+          "alt": "Kitchen with wood cabinets and pendant lights"
         },
         {
           "n": 44,
           "name": "photo-05",
-          "alt": "1119 Callowhill Rd, Chalfont — photo 5"
+          "alt": "Vaulted family room with built-in shelving"
         },
         {
           "n": 55,
           "name": "photo-06",
-          "alt": "1119 Callowhill Rd, Chalfont — photo 6"
+          "alt": "Lower level with exposed beams and utilities"
         },
         {
           "n": 65,
           "name": "photo-07",
-          "alt": "1119 Callowhill Rd, Chalfont — photo 7"
+          "alt": "Bathroom with a wood vanity"
         },
         {
           "n": 76,
           "name": "photo-08",
-          "alt": "1119 Callowhill Rd, Chalfont — photo 8"
+          "alt": "Office with large windows and blue walls"
         }
       ]
     }

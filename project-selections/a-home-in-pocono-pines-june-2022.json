@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-pocono-pines-june-2022",
-  "title": "A Home in Pocono Pines — June 2022",
+  "title": "A Cedar Retreat in the Woods — Pocono Pines",
   "type": "Commercial",
   "locality": "Pocono Pines, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Pocono Pines, photographed in June 2022.",
+  "description": "Interior and exterior photography of a cedar-sided home with a screened porch among the trees in Pocono Pines, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Pocono Pines: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Pocono Pines home in June 2022.",
+    "The photos show a cedar home in the woods, a screened porch with teal seating, a bright bath, a dining room with a scenic mural and a wood-ceilinged sunroom."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Pocono Pines — photo 1"
+          "alt": "Cedar-sided home among tall trees"
         },
         {
           "n": 15,
           "name": "photo-02",
-          "alt": "A home in Pocono Pines — photo 2"
+          "alt": "Screened porch with a teal dining set"
         },
         {
           "n": 30,
           "name": "photo-03",
-          "alt": "A home in Pocono Pines — photo 3"
+          "alt": "Cedar roofline among the trees"
         },
         {
           "n": 44,
           "name": "photo-04",
-          "alt": "A home in Pocono Pines — photo 4"
+          "alt": "Bathroom with a tiled shower"
         },
         {
           "n": 58,
           "name": "photo-05",
-          "alt": "A home in Pocono Pines — photo 5"
+          "alt": "Dining room with a large scenic artwork"
         },
         {
           "n": 72,
           "name": "photo-06",
-          "alt": "A home in Pocono Pines — photo 6"
+          "alt": "Sunroom with a wood ceiling and windows"
         },
         {
           "n": 87,
           "name": "photo-07",
-          "alt": "A home in Pocono Pines — photo 7"
+          "alt": "Bathroom with a wood vanity and shower"
         },
         {
           "n": 101,
           "name": "photo-08",
-          "alt": "A home in Pocono Pines — photo 8"
+          "alt": "Interior of the Pocono Pines home"
         }
       ]
     }

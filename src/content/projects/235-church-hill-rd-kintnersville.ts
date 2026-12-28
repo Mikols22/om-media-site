@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "235-church-hill-rd-kintnersville",
   title: "235 Church Hill Rd, Kintnersville",
   description:
-    "235 Church Hill Rd in Kintnersville — listing photography for Dana Lansing, May 2022.",
+    "Real estate photography of 235 Church Hill Rd, a farmhouse with a pond, patio and barn on rolling land in Kintnersville, PA, listed by Dana Lansing and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dana Lansing's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 235 Church Hill Rd in May 2022.",
+    "The photos show the farmhouse above a pond, a stone patio, a dining area with a wood door, a kitchen with a breakfast table, a window with countryside views, two bright bedrooms and a timber barn interior.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "235 Church Hill Rd, Kintnersville — photo 1"),
-    image("main", "02-photo-02.jpg", "235 Church Hill Rd, Kintnersville — photo 2"),
-    image("main", "03-photo-03.jpg", "235 Church Hill Rd, Kintnersville — photo 3"),
-    image("main", "04-photo-04.jpg", "235 Church Hill Rd, Kintnersville — photo 4"),
-    image("main", "05-photo-05.jpg", "235 Church Hill Rd, Kintnersville — photo 5"),
-    image("main", "06-photo-06.jpg", "235 Church Hill Rd, Kintnersville — photo 6"),
-    image("main", "07-photo-07.jpg", "235 Church Hill Rd, Kintnersville — photo 7"),
-    image("main", "08-photo-08.jpg", "235 Church Hill Rd, Kintnersville — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the farmhouse above a pond"),
+    image("main", "02-photo-02.jpg", "Farmhouse with a stone patio"),
+    image("main", "03-photo-03.jpg", "Dining area with a wood door and garden view"),
+    image("main", "04-photo-04.jpg", "Kitchen with a breakfast table"),
+    image("main", "05-photo-05.jpg", "Window framing countryside views"),
+    image("main", "06-photo-06.jpg", "Bedroom with a ceiling fan and white bedding"),
+    image("main", "07-photo-07.jpg", "Bedroom with a dresser and patterned rug"),
+    image("main", "08-photo-08.jpg", "Timber barn interior"),
   ],
 };

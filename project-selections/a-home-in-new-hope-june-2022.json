@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-new-hope-june-2022",
-  "title": "A Home in New Hope — June 2022",
+  "title": "A Grand Estate with a Spiral Stair — New Hope",
   "type": "Commercial",
   "locality": "New Hope, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in New Hope, photographed in June 2022.",
+  "description": "Interior and exterior photography of a stately home with a circular drive and arched windows in New Hope, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in New Hope: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this New Hope home in June 2022.",
+    "The photos show the estate and its circular drive from above, sweeping lawns, a vaulted living room, a sitting room with arched windows, a spiral staircase and a timber-framed loft."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "A home in New Hope — photo 1"
+          "alt": "Aerial view of the estate and circular drive"
         },
         {
           "n": 13,
           "name": "photo-02",
-          "alt": "A home in New Hope — photo 2"
+          "alt": "Broad lawn with the home among trees"
         },
         {
           "n": 25,
           "name": "photo-03",
-          "alt": "A home in New Hope — photo 3"
+          "alt": "Front of the home with a paved courtyard"
         },
         {
           "n": 37,
           "name": "photo-04",
-          "alt": "A home in New Hope — photo 4"
+          "alt": "Vaulted living room with an arched window"
         },
         {
           "n": 48,
           "name": "photo-05",
-          "alt": "A home in New Hope — photo 5"
+          "alt": "Sitting room with arched windows and a chandelier"
         },
         {
           "n": 60,
           "name": "photo-06",
-          "alt": "A home in New Hope — photo 6"
+          "alt": "Bedroom with a patterned rug"
         },
         {
           "n": 72,
           "name": "photo-07",
-          "alt": "A home in New Hope — photo 7"
+          "alt": "Spiral staircase beside arched windows"
         },
         {
           "n": 84,
           "name": "photo-08",
-          "alt": "A home in New Hope — photo 8"
+          "alt": "Timber-framed loft space"
         }
       ]
     }

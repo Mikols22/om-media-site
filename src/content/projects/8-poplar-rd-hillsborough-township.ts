@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "8-poplar-rd-hillsborough-township",
   title: "8 Poplar Rd, Hillsborough Township",
   description:
-    "8 Poplar Rd in Hillsborough Township — listing photography for Devon LeCompte, June 2022.",
+    "Real estate photography of 8 Poplar Rd, a large colonial with a stone chimney and patio in Hillsborough Township, NJ, listed by Devon LeCompte and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Devon LeCompte's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 8 Poplar Rd in June 2022.",
+    "The photos show a colonial with a three-car garage, a dining room with wood trim, a family room with a stone fireplace, a kitchen with a tile backsplash, a patio with dining, and bright rooms with oak floors.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "8 Poplar Rd, Hillsborough Township — photo 1"),
-    image("main", "02-photo-02.jpg", "8 Poplar Rd, Hillsborough Township — photo 2"),
-    image("main", "03-photo-03.jpg", "8 Poplar Rd, Hillsborough Township — photo 3"),
-    image("main", "04-photo-04.jpg", "8 Poplar Rd, Hillsborough Township — photo 4"),
-    image("main", "05-photo-05.jpg", "8 Poplar Rd, Hillsborough Township — photo 5"),
-    image("main", "06-photo-06.jpg", "8 Poplar Rd, Hillsborough Township — photo 6"),
-    image("main", "07-photo-07.jpg", "8 Poplar Rd, Hillsborough Township — photo 7"),
-    image("main", "08-photo-08.jpg", "8 Poplar Rd, Hillsborough Township — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial with a three-car garage"),
+    image("main", "02-photo-02.jpg", "Dining room with wood trim and a chandelier"),
+    image("main", "03-photo-03.jpg", "Family room with a stone fireplace"),
+    image("main", "04-photo-04.jpg", "Kitchen with a tiled backsplash and range hood"),
+    image("main", "05-photo-05.jpg", "Patio with a dining table beside the home"),
+    image("main", "06-photo-06.jpg", "Bathroom with a wood vanity and tile floor"),
+    image("main", "07-photo-07.jpg", "Bedroom with oak trim and hardwood floors"),
+    image("main", "08-photo-08.jpg", "Two-story room with a stone chimney"),
   ],
 };

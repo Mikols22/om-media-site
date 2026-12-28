@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "4854 E Blossom Dr in Doylestown — listing photography for Sarah Peters, June 2022.",
+  "description": "Real estate photography of 4854 E Blossom Dr, a newly built colonial with a front porch in Doylestown, PA, listed by Sarah Peters and photographed by OM Media.",
   "intro": [
-    "Photographed for Sarah Peters's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 4854 E Blossom Dr in June 2022.",
+    "The photos show the home within its community, a grey-sided colonial with a porch, a billiards room, a white kitchen with an island, a home gym, a bright bedroom and a bath with a freestanding tub."
   ],
   "shoots": [
     {
@@ -32,37 +33,37 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "4854 E Blossom Dr, Doylestown — photo 1"
+          "alt": "Aerial view of the community and surrounding fields"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "4854 E Blossom Dr, Doylestown — photo 2"
+          "alt": "Grey-sided colonial with a front porch"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "4854 E Blossom Dr, Doylestown — photo 3"
+          "alt": "Billiards room with a sphere chandelier"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "4854 E Blossom Dr, Doylestown — photo 4"
+          "alt": "White kitchen with an island and open living area"
         },
         {
           "n": 31,
           "name": "photo-05",
-          "alt": "4854 E Blossom Dr, Doylestown — photo 5"
+          "alt": "Home gym with a treadmill and blue mats"
         },
         {
           "n": 38,
           "name": "photo-06",
-          "alt": "4854 E Blossom Dr, Doylestown — photo 6"
+          "alt": "Bedroom with a floral bedspread and ceiling fan"
         },
         {
           "n": 46,
           "name": "photo-07",
-          "alt": "4854 E Blossom Dr, Doylestown — photo 7"
+          "alt": "Bathroom with a freestanding tub and glass shower"
         }
       ]
     }

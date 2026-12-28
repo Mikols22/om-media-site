@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "lakeside-house-ocean-view",
-  title: "A Lakeside House — Ocean View",
+  title: "A Lakeside Modern Farmhouse — Ocean View",
   description:
-    "A house above a lake in Ocean View, NJ, built by D.L. Miner Construction to a design by Asher Architects — oak kitchen, white baths and the water at sunset.",
+    "Architectural photography of a white house above a lake in Ocean View, NJ, built by D.L. Miner Construction to a design by Asher Architects and photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -53,25 +53,26 @@ export const project: Project = {
   ],
 
   intro: [
-    "Shot twice: interiors in the spring, then again for the architect at sunset from the air, with the lake glowing behind.",
+    "OM Media photographed this Ocean View house in May and June 2022.",
+    "The photos show the home above the lake at sunset, aerial views of the water and beach, a white farmhouse exterior, an oak kitchen with a white island, light-filled rooms and white bathrooms with a freestanding tub.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Lakeside House — Ocean View — photo 1"),
-    image("main", "02-photo-02.jpg", "A Lakeside House — Ocean View — photo 2"),
-    image("main", "03-photo-03.jpg", "A Lakeside House — Ocean View — photo 3"),
-    image("main", "04-photo-04.jpg", "A Lakeside House — Ocean View — photo 4"),
-    image("main", "05-photo-05.jpg", "A Lakeside House — Ocean View — photo 5"),
-    image("main", "06-photo-06.jpg", "A Lakeside House — Ocean View — photo 6"),
-    image("main", "07-photo-07.jpg", "A Lakeside House — Ocean View — photo 7"),
-    image("main", "08-photo-08.jpg", "A Lakeside House — Ocean View — photo 8"),
-    image("s543793", "01-photo-01.jpg", "A Lakeside House — Ocean View — photo 1"),
-    image("s543793", "02-photo-02.jpg", "A Lakeside House — Ocean View — photo 2"),
-    image("s543793", "03-photo-03.jpg", "A Lakeside House — Ocean View — photo 3"),
-    image("s543793", "04-photo-04.jpg", "A Lakeside House — Ocean View — photo 4"),
-    image("s543793", "05-photo-05.jpg", "A Lakeside House — Ocean View — photo 5"),
-    image("s543793", "06-photo-06.jpg", "A Lakeside House — Ocean View — photo 6"),
-    image("s543793", "07-photo-07.jpg", "A Lakeside House — Ocean View — photo 7"),
-    image("s543793", "08-photo-08.jpg", "A Lakeside House — Ocean View — photo 8"),
+    image("main", "01-photo-01.jpg", "House above the lake at sunset"),
+    image("main", "02-photo-02.jpg", "Rear of the house glowing at dusk"),
+    image("main", "03-photo-03.jpg", "Aerial view of the house and lake at sunset"),
+    image("main", "04-photo-04.jpg", "Aerial view of the blue lake and shoreline"),
+    image("main", "05-photo-05.jpg", "House above a sandy lakeshore"),
+    image("main", "06-photo-06.jpg", "Aerial view of the green lake curving around the lot"),
+    image("main", "07-photo-07.jpg", "Driveway and garage among trees"),
+    image("main", "08-photo-08.jpg", "White farmhouse exterior with a covered porch"),
+    image("s543793", "01-photo-01.jpg", "Kitchen with oak cabinets and a white island"),
+    image("s543793", "02-photo-02.jpg", "Kitchen sink beneath tall windows"),
+    image("s543793", "03-photo-03.jpg", "Island seating with pendant lights"),
+    image("s543793", "04-photo-04.jpg", "Hallway with light wood floors"),
+    image("s543793", "05-photo-05.jpg", "Oak cabinetry in a white room"),
+    image("s543793", "06-photo-06.jpg", "Bedroom with white bedding and a ceiling fan"),
+    image("s543793", "07-photo-07.jpg", "Bathroom with a freestanding tub and wood vanity"),
+    image("s543793", "08-photo-08.jpg", "Bathroom vanity with a round mirror"),
   ],
 };

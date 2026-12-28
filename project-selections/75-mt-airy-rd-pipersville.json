@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "75 Mt Airy Rd in Pipersville — listing photography for Cary Simons, June 2022.",
+  "description": "Real estate photography of 75 Mt Airy Rd, a red-trimmed home with a pergola patio and gardens in Pipersville, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 75 Mt Airy Rd in June 2022.",
+    "The photos show a home among mature trees, a brick fireplace, a vine-covered pergola, a family room with a wood stove, a calm bedroom, a tiled shower and a lower-level game room."
   ],
   "shoots": [
     {
@@ -32,37 +33,37 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "75 Mt Airy Rd, Pipersville — photo 1"
+          "alt": "Home with a red porch roof among mature trees"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "75 Mt Airy Rd, Pipersville — photo 2"
+          "alt": "Brick fireplace with a glowing fire"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "75 Mt Airy Rd, Pipersville — photo 3"
+          "alt": "Vine-covered pergola over a stone patio"
         },
         {
           "n": 24,
           "name": "photo-04",
-          "alt": "75 Mt Airy Rd, Pipersville — photo 4"
+          "alt": "Family room with a wood stove and leather chair"
         },
         {
           "n": 31,
           "name": "photo-05",
-          "alt": "75 Mt Airy Rd, Pipersville — photo 5"
+          "alt": "Bedroom with grey walls and French doors"
         },
         {
           "n": 39,
           "name": "photo-06",
-          "alt": "75 Mt Airy Rd, Pipersville — photo 6"
+          "alt": "White-tiled walk-in shower"
         },
         {
           "n": 46,
           "name": "photo-07",
-          "alt": "75 Mt Airy Rd, Pipersville — photo 7"
+          "alt": "Game room with a pool table and American flag"
         }
       ]
     }

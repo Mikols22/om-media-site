@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "cedar-porch-new-britain-woodsmith",
-  title: "A Cedar Porch — New Britain",
+  title: "A Timber-Framed Cedar Porch — New Britain",
   description:
-    "A covered cedar porch in New Britain by Woodsmith Construction.",
+    "Outdoor living photography of a covered cedar porch in New Britain, PA, built by Woodsmith Construction and photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,15 +42,16 @@ export const project: Project = {
   ],
 
   intro: [
-    "Warm cedar ceilings and posts on a new porch across the back of the house.",
+    "OM Media photographed this New Britain cedar porch by Woodsmith Construction in July 2022.",
+    "The photos show a timber-framed porch with exposed cedar beams and trusses, stone steps, lantern lighting and views into the surrounding garden.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Cedar Porch — New Britain — photo 1"),
-    image("main", "02-photo-02.jpg", "A Cedar Porch — New Britain — photo 2"),
-    image("main", "03-photo-03.jpg", "A Cedar Porch — New Britain — photo 3"),
-    image("main", "04-photo-04.jpg", "A Cedar Porch — New Britain — photo 4"),
-    image("main", "05-photo-05.jpg", "A Cedar Porch — New Britain — photo 5"),
-    image("main", "06-photo-06.jpg", "A Cedar Porch — New Britain — photo 6"),
+    image("main", "01-photo-01.jpg", "Cedar porch across the front of the house"),
+    image("main", "02-photo-02.jpg", "Porch entrance with cedar posts and stone steps"),
+    image("main", "03-photo-03.jpg", "Exposed cedar beams and trusses overhead"),
+    image("main", "04-photo-04.jpg", "Porch corner framed by garden plantings"),
+    image("main", "05-photo-05.jpg", "Porch interior with a lantern and wood ceiling"),
+    image("main", "06-photo-06.jpg", "Gabled cedar porch seen across the lawn"),
   ],
 };

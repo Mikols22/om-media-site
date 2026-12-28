@@ -1,6 +1,6 @@
 {
   "slug": "coastal-interior-avalon",
-  "title": "A Coastal Interior — Avalon",
+  "title": "A Breezy Coastal Interior — Avalon",
   "type": "Commercial",
   "locality": "Avalon, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "Coastal interiors in an Avalon shore house — rattan pendants, a pink refrigerator and soft blues.",
+  "description": "Interior photography of a coastal shore house in Avalon, NJ, with rattan pendants, soft blues and a pink retro refrigerator, photographed by OM Media.",
   "intro": [
-    "Playful, light-filled rooms with a sense of humour, photographed across two visits."
+    "OM Media photographed this Avalon shore house in May and June 2022.",
+    "The photos show light-filled living rooms with blue sofas, a white kitchen with oak accents and rattan pendants, a two-story shore home with porches and a pink retro refrigerator in a blue pantry."
   ],
   "shoots": [
     {
@@ -27,32 +28,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Coastal Interior — Avalon — photo 1"
+          "alt": "Living room with a white sofa and oak shelving"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A Coastal Interior — Avalon — photo 2"
+          "alt": "Living room corner with a TV and sofa"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "A Coastal Interior — Avalon — photo 3"
+          "alt": "Family room with a navy sectional and coffered ceiling"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "A Coastal Interior — Avalon — photo 4"
+          "alt": "Entry with a pink pouf and white door"
         },
         {
           "n": 5,
           "name": "photo-05",
-          "alt": "A Coastal Interior — Avalon — photo 5"
+          "alt": "Blue sofa and colourful rug"
         },
         {
           "n": 6,
           "name": "photo-06",
-          "alt": "A Coastal Interior — Avalon — photo 6"
+          "alt": "Two-story shore house with porches"
         }
       ]
     },
@@ -68,42 +69,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Coastal Interior — Avalon — photo 1"
+          "alt": "Kitchen island beneath rattan pendants"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A Coastal Interior — Avalon — photo 2"
+          "alt": "White kitchen with oak cabinetry and rattan pendants"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "A Coastal Interior — Avalon — photo 3"
+          "alt": "Marble counter with rattan pendants overhead"
         },
         {
           "n": 6,
           "name": "photo-04",
-          "alt": "A Coastal Interior — Avalon — photo 4"
+          "alt": "Living room with soft blues and oak shelving"
         },
         {
           "n": 8,
           "name": "photo-05",
-          "alt": "A Coastal Interior — Avalon — photo 5"
+          "alt": "Window seat with a sage cabinet"
         },
         {
           "n": 10,
           "name": "photo-06",
-          "alt": "A Coastal Interior — Avalon — photo 6"
+          "alt": "Blue pantry cabinets with a pink retro refrigerator"
         },
         {
           "n": 11,
           "name": "photo-07",
-          "alt": "A Coastal Interior — Avalon — photo 7"
+          "alt": "Powder room with an oak vanity"
         },
         {
           "n": 13,
           "name": "photo-08",
-          "alt": "A Coastal Interior — Avalon — photo 8"
+          "alt": "Oak and white built-in detail"
         }
       ]
     }

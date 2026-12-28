@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "521 Championship Dr in Harleysville — listing photography for Cary Simons, August 2022.",
+  "description": "Real estate photography of 521 Championship Dr, a stone-and-siding home with a blue front door and golf course views in Harleysville, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in August 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 521 Championship Dr in August 2022.",
+    "The photos show a white kitchen with a granite island, a deck overlooking open greens, a finished lower level and an aerial view of the home beside the fairways."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "521 Championship Dr, Harleysville — photo 1"
+          "alt": "Stone-and-siding home with a blue front door behind a tree"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "521 Championship Dr, Harleysville — photo 2"
+          "alt": "Dining room with a chandelier and hardwood floors"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "521 Championship Dr, Harleysville — photo 3"
+          "alt": "White kitchen with a granite island and stainless appliances"
         },
         {
           "n": 24,
           "name": "photo-04",
-          "alt": "521 Championship Dr, Harleysville — photo 4"
+          "alt": "Deck with lime-green seating overlooking open greens"
         },
         {
           "n": 31,
           "name": "photo-05",
-          "alt": "521 Championship Dr, Harleysville — photo 5"
+          "alt": "Bathroom vanity with a wood cabinet and wide mirror"
         },
         {
           "n": 39,
           "name": "photo-06",
-          "alt": "521 Championship Dr, Harleysville — photo 6"
+          "alt": "Bright hallway with white trim and grey walls"
         },
         {
           "n": 46,
           "name": "photo-07",
-          "alt": "521 Championship Dr, Harleysville — photo 7"
+          "alt": "Finished lower level with a sectional and wall-mounted TV"
         },
         {
           "n": 54,
           "name": "photo-08",
-          "alt": "521 Championship Dr, Harleysville — photo 8"
+          "alt": "Aerial view of the home beside a golf course"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "135 Saddlebrook Dr in Dublin — listing photography for Robyn O'Hara, July 2022.",
+  "description": "Real estate photography of 135 Saddlebrook Dr, a colonial with a backyard hot tub and covered pavilion in Dublin, PA, listed by Robyn O'Hara and photographed by OM Media.",
   "intro": [
-    "Photographed for Robyn O'Hara's listing in July 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 135 Saddlebrook Dr in July 2022.",
+    "Highlights include a hot tub beside a covered outdoor kitchen, a kitchen with a sunburst-shuttered window, a two-story foyer and an aerial view of the neighbourhood."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "135 Saddlebrook Dr, Dublin — photo 1"
+          "alt": "Colonial home with a two-car garage and front lawn"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "135 Saddlebrook Dr, Dublin — photo 2"
+          "alt": "Backyard hot tub beside a covered pavilion"
         },
         {
           "n": 19,
           "name": "photo-03",
-          "alt": "135 Saddlebrook Dr, Dublin — photo 3"
+          "alt": "Round mirror reflecting the bright breakfast area"
         },
         {
           "n": 28,
           "name": "photo-04",
-          "alt": "135 Saddlebrook Dr, Dublin — photo 4"
+          "alt": "Kitchen with a sunburst-shuttered window over the sink"
         },
         {
           "n": 36,
           "name": "photo-05",
-          "alt": "135 Saddlebrook Dr, Dublin — photo 5"
+          "alt": "Family room with a wood entertainment center"
         },
         {
           "n": 45,
           "name": "photo-06",
-          "alt": "135 Saddlebrook Dr, Dublin — photo 6"
+          "alt": "Two-story foyer with a chandelier and staircase"
         },
         {
           "n": 54,
           "name": "photo-07",
-          "alt": "135 Saddlebrook Dr, Dublin — photo 7"
+          "alt": "Bathroom with a granite vanity and glass shower"
         },
         {
           "n": 63,
           "name": "photo-08",
-          "alt": "135 Saddlebrook Dr, Dublin — photo 8"
+          "alt": "Aerial view of the home and surrounding neighbourhood"
         }
       ]
     }

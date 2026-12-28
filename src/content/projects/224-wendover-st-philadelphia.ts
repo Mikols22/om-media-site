@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "224-wendover-st-philadelphia",
   title: "224 Wendover St, Philadelphia",
   description:
-    "224 Wendover St in Philadelphia — listing photography for Juliana Martell, May 2022.",
+    "Real estate photography of 224 Wendover St, a stone rowhome in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 224 Wendover St in May 2022.",
+    "The photos show a stone rowhome on a tree-lined street, a living room with sports memorabilia, a wood kitchen, two colourful bedrooms and a fenced backyard patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "224 Wendover St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "224 Wendover St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "224 Wendover St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "224 Wendover St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "224 Wendover St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "224 Wendover St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "224 Wendover St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "224 Wendover St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone rowhomes along the street"),
+    image("main", "02-photo-02.jpg", "Front of the stone rowhome"),
+    image("main", "03-photo-03.jpg", "Living room with a sofa and wall pennants"),
+    image("main", "04-photo-04.jpg", "Kitchen with wood cabinets"),
+    image("main", "05-photo-05.jpg", "Bedroom with a Union Jack wall hanging"),
+    image("main", "06-photo-06.jpg", "Bedroom with a bookcase and TV"),
+    image("main", "07-photo-07.jpg", "Fenced backyard patio"),
+    image("main", "08-photo-08.jpg", "Backyard with a wood fence"),
   ],
 };

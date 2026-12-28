@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1609 W Diamond St in Philadelphia — listing photography for Juliana Martell, June 2022.",
+  "description": "Real estate photography of 1609 W Diamond St, a brick rowhome in North Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1609 W Diamond St in June 2022.",
+    "The photos show a classic brick row facade, an open living room with colourful art, a wood kitchen, a teal-accented bedroom and a private backyard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1609 W Diamond St, Philadelphia — photo 1"
+          "alt": "Brick rowhomes along the street"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "1609 W Diamond St, Philadelphia — photo 2"
+          "alt": "Living room with red chairs and colourful art"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "1609 W Diamond St, Philadelphia — photo 3"
+          "alt": "Open living area with a black sofa"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "1609 W Diamond St, Philadelphia — photo 4"
+          "alt": "Kitchen with wood cabinets and black appliances"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "1609 W Diamond St, Philadelphia — photo 5"
+          "alt": "Bedroom with tall windows and sheer curtains"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "1609 W Diamond St, Philadelphia — photo 6"
+          "alt": "Bedroom with a teal blanket and framed prints"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "1609 W Diamond St, Philadelphia — photo 7"
+          "alt": "Bathroom with a pedestal sink"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "1609 W Diamond St, Philadelphia — photo 8"
+          "alt": "Backyard with a vine-covered wall"
         }
       ]
     }

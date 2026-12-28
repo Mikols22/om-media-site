@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "15-henley-dr-glen-mills",
   title: "15 Henley Dr, Glen Mills",
   description:
-    "15 Henley Dr in Glen Mills — listing photography for Jason Kravitz, June 2022.",
+    "Real estate photography of 15 Henley Dr, a townhome with a garage and rear deck in Glen Mills, PA, listed by Jason Kravitz and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jason Kravitz's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 15 Henley Dr in June 2022.",
+    "The photos show a stone-and-siding townhome, warm rooms with hardwood floors, a kitchen with granite counters and stainless appliances, bright bathrooms and a white-railed deck.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "15 Henley Dr, Glen Mills — photo 1"),
-    image("main", "02-photo-02.jpg", "15 Henley Dr, Glen Mills — photo 2"),
-    image("main", "03-photo-03.jpg", "15 Henley Dr, Glen Mills — photo 3"),
-    image("main", "04-photo-04.jpg", "15 Henley Dr, Glen Mills — photo 4"),
-    image("main", "05-photo-05.jpg", "15 Henley Dr, Glen Mills — photo 5"),
-    image("main", "06-photo-06.jpg", "15 Henley Dr, Glen Mills — photo 6"),
-    image("main", "07-photo-07.jpg", "15 Henley Dr, Glen Mills — photo 7"),
-    image("main", "08-photo-08.jpg", "15 Henley Dr, Glen Mills — photo 8"),
+    image("main", "01-photo-01.jpg", "Townhome with a garage beside a red-leaf tree"),
+    image("main", "02-photo-02.jpg", "Living room with hardwood floors and a chandelier"),
+    image("main", "03-photo-03.jpg", "Open kitchen and dining area with a staircase"),
+    image("main", "04-photo-04.jpg", "Kitchen with granite counters and stainless appliances"),
+    image("main", "05-photo-05.jpg", "Bathroom with a double vanity and glass shower"),
+    image("main", "06-photo-06.jpg", "Bedroom with a window and closet doors"),
+    image("main", "07-photo-07.jpg", "Powder room with a white vanity"),
+    image("main", "08-photo-08.jpg", "Deck with white railings and trees beyond"),
   ],
 };

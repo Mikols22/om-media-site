@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1516 River Rd in Upper Black Eddy — listing photography for Stefan Dahlmark, May 2022.",
+  "description": "Real estate photography of 1516 River Rd, a white farmhouse with a porch near the Delaware River in Upper Black Eddy, PA, listed by Stefan Dahlmark and photographed by OM Media.",
   "intro": [
-    "Photographed for Stefan Dahlmark's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1516 River Rd in May 2022.",
+    "The photos show aerial views of the river and village, a white farmhouse with a porch, a winding staircase, a white kitchen with a professional range, a beamed sitting room and a bedroom with a canopy bed."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1516 River Rd, Upper Black Eddy — photo 1"
+          "alt": "Aerial view of the Delaware River and village"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "1516 River Rd, Upper Black Eddy — photo 2"
+          "alt": "White farmhouse with a covered porch"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "1516 River Rd, Upper Black Eddy — photo 3"
+          "alt": "Winding white staircase"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "1516 River Rd, Upper Black Eddy — photo 4"
+          "alt": "White kitchen with a professional range and red pot"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "1516 River Rd, Upper Black Eddy — photo 5"
+          "alt": "Sitting room with ceiling beams and hardwood floors"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "1516 River Rd, Upper Black Eddy — photo 6"
+          "alt": "Bedroom with a black canopy bed"
         },
         {
           "n": 38,
           "name": "photo-07",
-          "alt": "1516 River Rd, Upper Black Eddy — photo 7"
+          "alt": "Bedroom doorways and hardwood floors"
         },
         {
           "n": 44,
           "name": "photo-08",
-          "alt": "1516 River Rd, Upper Black Eddy — photo 8"
+          "alt": "Canopy bed beneath exposed beams"
         }
       ]
     }

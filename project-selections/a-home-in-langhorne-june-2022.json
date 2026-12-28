@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-langhorne-june-2022",
-  "title": "A Home in Langhorne — June 2022",
+  "title": "A Bright Ranch with a Covered Patio — Langhorne",
   "type": "Commercial",
   "locality": "Langhorne, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Langhorne, photographed in June 2022.",
+  "description": "Interior and exterior photography of a brick-and-siding home with a covered back patio in Langhorne, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Langhorne: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Langhorne home in June 2022.",
+    "The photos show a brick front porch with flowers, a white kitchen with a skylight and island seating, a sunny living room, a pastel bedroom and a covered patio overlooking the yard."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Langhorne — photo 1"
+          "alt": "Home set back from a tree-lined road"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Langhorne — photo 2"
+          "alt": "Brick front porch with potted flowers"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A home in Langhorne — photo 3"
+          "alt": "White kitchen with island seating and a dining table"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A home in Langhorne — photo 4"
+          "alt": "Stainless refrigerator beside grey cabinets"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "A home in Langhorne — photo 5"
+          "alt": "Living room with a staircase and large window"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "A home in Langhorne — photo 6"
+          "alt": "Pastel bedroom with white furniture"
         },
         {
           "n": 24,
           "name": "photo-07",
-          "alt": "A home in Langhorne — photo 7"
+          "alt": "Backyard with a lawn and patio"
         },
         {
           "n": 28,
           "name": "photo-08",
-          "alt": "A home in Langhorne — photo 8"
+          "alt": "Covered patio with outdoor seating and plants"
         }
       ]
     }

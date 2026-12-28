@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "584-geigel-hill-rd-ottsville",
   title: "584 Geigel Hill Rd, Ottsville",
   description:
-    "584 Geigel Hill Rd in Ottsville — listing photography for Nancy Bousum, May 2022.",
+    "Real estate photography of 584 Geigel Hill Rd, a home with an in-ground pool and timber pavilion in Ottsville, PA, listed by Nancy Bousum and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Nancy Bousum's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 584 Geigel Hill Rd in May 2022.",
+    "The photos show the pool from above, a long drive to the home, a beamed kitchen with a fireplace, a laundry, a bedroom with a fireplace and four-poster bed, and a rustic timber pavilion.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "584 Geigel Hill Rd, Ottsville — photo 1"),
-    image("main", "02-photo-02.jpg", "584 Geigel Hill Rd, Ottsville — photo 2"),
-    image("main", "03-photo-03.jpg", "584 Geigel Hill Rd, Ottsville — photo 3"),
-    image("main", "04-photo-04.jpg", "584 Geigel Hill Rd, Ottsville — photo 4"),
-    image("main", "05-photo-05.jpg", "584 Geigel Hill Rd, Ottsville — photo 5"),
-    image("main", "06-photo-06.jpg", "584 Geigel Hill Rd, Ottsville — photo 6"),
-    image("main", "07-photo-07.jpg", "584 Geigel Hill Rd, Ottsville — photo 7"),
-    image("main", "08-photo-08.jpg", "584 Geigel Hill Rd, Ottsville — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the pool and gazebo"),
+    image("main", "02-photo-02.jpg", "Driveway leading to the home"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood beams and a fireplace"),
+    image("main", "04-photo-04.jpg", "Laundry room with a washer"),
+    image("main", "05-photo-05.jpg", "Bedroom with a fireplace and four-poster bed"),
+    image("main", "06-photo-06.jpg", "Bedroom with a ceiling fan and hardwood floors"),
+    image("main", "07-photo-07.jpg", "Timber pavilion with a dining table"),
+    image("main", "08-photo-08.jpg", "Rustic pavilion interior with wood walls"),
   ],
 };

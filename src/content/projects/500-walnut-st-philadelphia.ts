@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "500-walnut-st-philadelphia",
   title: "500 Walnut St, Philadelphia",
   description:
-    "500 Walnut St in Philadelphia — listing photography for Valerie Patterson, May 2022.",
+    "Real estate photography of a residence at 500 Walnut St, a modern glass condominium tower on Independence Square in Philadelphia, PA, listed by Valerie Patterson and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Valerie Patterson's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 500 Walnut St in May 2022.",
+    "The photos show the building's landscaped entrance and glass facade, an open living space with floor-to-ceiling windows, a serene bedroom, a dining area on a red rug, a piano by the windows and a private terrace.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "500 Walnut St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "500 Walnut St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "500 Walnut St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "500 Walnut St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "500 Walnut St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "500 Walnut St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "500 Walnut St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "500 Walnut St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Building entrance with stone cladding and plantings"),
+    image("main", "02-photo-02.jpg", "Glass facade with balconies"),
+    image("main", "03-photo-03.jpg", "Living and dining space with floor-to-ceiling windows"),
+    image("main", "04-photo-04.jpg", "Bedroom with a tufted headboard and yellow accents"),
+    image("main", "05-photo-05.jpg", "Hallway with white doors and a TV"),
+    image("main", "06-photo-06.jpg", "Dining area with white chairs and a red rug"),
+    image("main", "07-photo-07.jpg", "Living room with a grand piano and plants"),
+    image("main", "08-photo-08.jpg", "Terrace with seating behind glass doors"),
   ],
 };

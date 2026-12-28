@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "549-berkley-pl-lower-salford-township",
   title: "549 Berkley Pl, Lower Salford Township",
   description:
-    "549 Berkley Pl in Lower Salford Township — listing photography for Cary Simons, June 2022.",
+    "Real estate photography of 549 Berkley Pl, a grey colonial with a front porch and rear deck in Lower Salford Township, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 549 Berkley Pl in June 2022.",
+    "The photos show a grey colonial on a corner lot, a living room with a fireplace and wall clock, an open living and dining area, white bathrooms, a deck with a grill and a calm bedroom.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "549 Berkley Pl, Lower Salford Township — photo 1"),
-    image("main", "02-photo-02.jpg", "549 Berkley Pl, Lower Salford Township — photo 2"),
-    image("main", "03-photo-03.jpg", "549 Berkley Pl, Lower Salford Township — photo 3"),
-    image("main", "04-photo-04.jpg", "549 Berkley Pl, Lower Salford Township — photo 4"),
-    image("main", "05-photo-05.jpg", "549 Berkley Pl, Lower Salford Township — photo 5"),
-    image("main", "06-photo-06.jpg", "549 Berkley Pl, Lower Salford Township — photo 6"),
-    image("main", "07-photo-07.jpg", "549 Berkley Pl, Lower Salford Township — photo 7"),
-    image("main", "08-photo-08.jpg", "549 Berkley Pl, Lower Salford Township — photo 8"),
+    image("main", "01-photo-01.jpg", "Grey colonial with a front porch and garage"),
+    image("main", "02-photo-02.jpg", "Living room with a fireplace and large wall clock"),
+    image("main", "03-photo-03.jpg", "Open living and dining area with hardwood floors"),
+    image("main", "04-photo-04.jpg", "Room with a wall-mounted TV and kitchen beyond"),
+    image("main", "05-photo-05.jpg", "Bathroom with a white vanity and tiled tub"),
+    image("main", "06-photo-06.jpg", "Bathroom with a dark double vanity"),
+    image("main", "07-photo-07.jpg", "Rear deck with a grill and seating"),
+    image("main", "08-photo-08.jpg", "Bedroom with grey bedding and a TV"),
   ],
 };

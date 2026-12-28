@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "153-watercrest-dr-doylestown",
   title: "153 Watercrest Dr, Doylestown",
   description:
-    "153 Watercrest Dr in Doylestown — listing photography for Sarah Peters, July 2022.",
+    "Real estate photography of 153 Watercrest Dr, a home with landscaped gardens and a gourmet kitchen in Doylestown, PA, listed by Sarah Peters and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,16 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Sarah Peters's listing in July 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 153 Watercrest Dr in July 2022.",
+    "The photos show a home framed by mature trees, a garden patio, a finished game room, an open great room and a kitchen with a mosaic tile backsplash and professional range.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "153 Watercrest Dr, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "153 Watercrest Dr, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "153 Watercrest Dr, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "153 Watercrest Dr, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "153 Watercrest Dr, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "153 Watercrest Dr, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "153 Watercrest Dr, Doylestown — photo 7"),
+    image("main", "01-photo-01.jpg", "Home behind mature trees and a front lawn"),
+    image("main", "02-photo-02.jpg", "Landscaped garden patio with an umbrella"),
+    image("main", "03-photo-03.jpg", "Game room with an air hockey table"),
+    image("main", "04-photo-04.jpg", "Bedroom with teal walls and a sitting area"),
+    image("main", "05-photo-05.jpg", "Great room with a fireplace and hardwood floors"),
+    image("main", "06-photo-06.jpg", "Mosaic tile backsplash above a gas cooktop"),
+    image("main", "07-photo-07.jpg", "Professional range and double wall ovens"),
   ],
 };

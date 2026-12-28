@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-stockton-may-2022-2",
-  "title": "A Home in Stockton — May 2022 (2)",
+  "title": "A Waterside Retreat with a Wraparound Porch — Stockton",
   "type": "Commercial",
   "locality": "Stockton, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Stockton, photographed in May 2022.",
+  "description": "Interior and exterior photography of a yellow home with a porch overlooking the water in Stockton, photographed by OM Media.",
   "intro": [
-    "Residential photography in Stockton: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Stockton home in May 2022.",
+    "The photos show a porch with red chairs facing the water, a front entry with double doors, a deck, a stone fireplace, a wood kitchen, a freestanding tub, a bedroom with a plaid quilt and a stone-walled lower level."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Stockton — photo 1"
+          "alt": "Porch with red chairs overlooking the water"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A home in Stockton — photo 2"
+          "alt": "Front porch with double wood doors"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "A home in Stockton — photo 3"
+          "alt": "Yellow home with a deck"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "A home in Stockton — photo 4"
+          "alt": "Living room with a stone fireplace"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "A home in Stockton — photo 5"
+          "alt": "Kitchen with wood cabinets and stainless appliances"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "A home in Stockton — photo 6"
+          "alt": "Bathroom with a freestanding tub"
         },
         {
           "n": 35,
           "name": "photo-07",
-          "alt": "A home in Stockton — photo 7"
+          "alt": "Bedroom with a plaid quilt and wood trim"
         },
         {
           "n": 41,
           "name": "photo-08",
-          "alt": "A home in Stockton — photo 8"
+          "alt": "Lower level with stone walls"
         }
       ]
     }

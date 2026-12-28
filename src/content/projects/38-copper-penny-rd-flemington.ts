@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "38-copper-penny-rd-flemington",
   title: "38 Copper Penny Rd, Flemington",
   description:
-    "38 Copper Penny Rd in Flemington — listing photography for Devon LeCompte, May 2022.",
+    "Real estate photography of 38 Copper Penny Rd, a colonial with a pool and patio in Flemington, NJ, listed by Devon LeCompte and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Devon LeCompte's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 38 Copper Penny Rd in May 2022.",
+    "The photos show a colonial at the end of a long drive, a backyard pool with a patio, a wood staircase, a laundry room, a family room with a loft, a bedroom, a two-story stone fireplace and a workshop.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "38 Copper Penny Rd, Flemington — photo 1"),
-    image("main", "02-photo-02.jpg", "38 Copper Penny Rd, Flemington — photo 2"),
-    image("main", "03-photo-03.jpg", "38 Copper Penny Rd, Flemington — photo 3"),
-    image("main", "04-photo-04.jpg", "38 Copper Penny Rd, Flemington — photo 4"),
-    image("main", "05-photo-05.jpg", "38 Copper Penny Rd, Flemington — photo 5"),
-    image("main", "06-photo-06.jpg", "38 Copper Penny Rd, Flemington — photo 6"),
-    image("main", "07-photo-07.jpg", "38 Copper Penny Rd, Flemington — photo 7"),
-    image("main", "08-photo-08.jpg", "38 Copper Penny Rd, Flemington — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial at the end of a long drive"),
+    image("main", "02-photo-02.jpg", "Backyard pool beside a patio and gazebo"),
+    image("main", "03-photo-03.jpg", "Entry with a wood staircase"),
+    image("main", "04-photo-04.jpg", "Laundry room with a utility sink"),
+    image("main", "05-photo-05.jpg", "Family room with a loft above"),
+    image("main", "06-photo-06.jpg", "Bedroom with a desk and wood furniture"),
+    image("main", "07-photo-07.jpg", "Two-story room with a stone chimney"),
+    image("main", "08-photo-08.jpg", "Workshop with a workbench and hanging tools"),
   ],
 };

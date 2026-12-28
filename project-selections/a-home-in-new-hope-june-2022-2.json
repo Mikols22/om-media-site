@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-new-hope-june-2022-2",
-  "title": "A Home in New Hope — June 2022 (2)",
+  "title": "A Glass-Walled Woodland Contemporary — New Hope",
   "type": "Commercial",
   "locality": "New Hope, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in New Hope, photographed in June 2022.",
+  "description": "Interior and exterior photography of a contemporary home with walls of glass in a wooded setting in New Hope, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in New Hope: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this New Hope home in June 2022.",
+    "The photos show an open living space wrapped in windows, a dining room with teal walls, a glass shower, a wood staircase, a bedroom with woodland views, a freestanding tub and the home among tall trees."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in New Hope — photo 1"
+          "alt": "Living room wrapped in floor-to-ceiling windows"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "A home in New Hope — photo 2"
+          "alt": "Dining area with teal walls and wood floors"
         },
         {
           "n": 22,
           "name": "photo-03",
-          "alt": "A home in New Hope — photo 3"
+          "alt": "Bathroom with a glass shower"
         },
         {
           "n": 33,
           "name": "photo-04",
-          "alt": "A home in New Hope — photo 4"
+          "alt": "Wood staircase beside teal walls"
         },
         {
           "n": 43,
           "name": "photo-05",
-          "alt": "A home in New Hope — photo 5"
+          "alt": "Bedroom with windows facing the woods"
         },
         {
           "n": 54,
           "name": "photo-06",
-          "alt": "A home in New Hope — photo 6"
+          "alt": "Freestanding tub with a towel warmer"
         },
         {
           "n": 64,
           "name": "photo-07",
-          "alt": "A home in New Hope — photo 7"
+          "alt": "Home and driveway among tall trees"
         },
         {
           "n": 75,
           "name": "photo-08",
-          "alt": "A home in New Hope — photo 8"
+          "alt": "Woodland garden around the property"
         }
       ]
     }

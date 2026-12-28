@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "36 Copper Penny Rd in Flemington — listing photography for Devon LeCompte, July 2022.",
+  "description": "Real estate photography of 36 Copper Penny Rd, a home with timber beams, an open staircase and a wooded deck in Flemington, NJ, listed by Devon LeCompte and photographed by OM Media.",
   "intro": [
-    "Photographed for Devon LeCompte's listing in July 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 36 Copper Penny Rd in July 2022.",
+    "The photos show a dining room under exposed beams, a living room with a stone fireplace, a sweeping wood staircase, vaulted bedrooms and a deck backing onto the woods."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "36 Copper Penny Rd, Flemington — photo 1"
+          "alt": "Dining room with exposed beams and a chandelier"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "36 Copper Penny Rd, Flemington — photo 2"
+          "alt": "Living room with a stone fireplace and arched window"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "36 Copper Penny Rd, Flemington — photo 3"
+          "alt": "Wood staircase rising through the foyer"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "36 Copper Penny Rd, Flemington — photo 4"
+          "alt": "Staircase seen from the upper landing"
         },
         {
           "n": 22,
           "name": "photo-05",
-          "alt": "36 Copper Penny Rd, Flemington — photo 5"
+          "alt": "Vaulted bedroom with a ceiling fan"
         },
         {
           "n": 27,
           "name": "photo-06",
-          "alt": "36 Copper Penny Rd, Flemington — photo 6"
+          "alt": "Bedroom with a mint green accent wall"
         },
         {
           "n": 33,
           "name": "photo-07",
-          "alt": "36 Copper Penny Rd, Flemington — photo 7"
+          "alt": "Deck with seating overlooking the woods"
         },
         {
           "n": 38,
           "name": "photo-08",
-          "alt": "36 Copper Penny Rd, Flemington — photo 8"
+          "alt": "Rear of the home with a deck and umbrella"
         }
       ]
     }

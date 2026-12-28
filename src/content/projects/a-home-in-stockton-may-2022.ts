@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-stockton-may-2022",
-  title: "A Home in Stockton — May 2022",
+  title: "A Stone Cottage in a Woodland Garden — Stockton",
   description:
-    "A home in Stockton, photographed in May 2022.",
+    "Interior, exterior and aerial photography of a stone home with a pool and woodland gardens in Stockton, NJ, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Stockton: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Stockton home in May 2022.",
+    "The photos show the property tucked in the woods, a pool terrace, stone garden steps, a vaulted stone-walled great room, a dining room with a stone hearth, exposed beams and a bright sunroom.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Stockton — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Stockton — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Stockton — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Stockton — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Stockton — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Stockton — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Stockton — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Stockton — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the home among the trees"),
+    image("main", "02-photo-02.jpg", "Pool and stone terrace surrounded by greenery"),
+    image("main", "03-photo-03.jpg", "Stone cottage with garden steps"),
+    image("main", "04-photo-04.jpg", "Vaulted great room with stone walls and a fireplace"),
+    image("main", "05-photo-05.jpg", "Dining room with a stone hearth and wood stove"),
+    image("main", "06-photo-06.jpg", "Room with exposed beams and hardwood floors"),
+    image("main", "07-photo-07.jpg", "Sunroom with windows and a long table"),
+    image("main", "08-photo-08.jpg", "Lawn and gardens beside the home"),
   ],
 };

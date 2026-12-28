@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "7508 Woodbine Ave in Philadelphia — listing photography for Juliana Martell, June 2022.",
+  "description": "Real estate photography of 7508 Woodbine Ave, a renovated brick twin in Overbrook, Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 7508 Woodbine Ave in June 2022.",
+    "The photos show a brick home with gardens, freshly finished rooms with light wood floors, a white kitchen with patterned tile, a white bath and a rear garage."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "7508 Woodbine Ave, Philadelphia — photo 1"
+          "alt": "Brick twin with landscaped gardens"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "7508 Woodbine Ave, Philadelphia — photo 2"
+          "alt": "Open room with light wood floors"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "7508 Woodbine Ave, Philadelphia — photo 3"
+          "alt": "Kitchen with white cabinets and open living area"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "7508 Woodbine Ave, Philadelphia — photo 4"
+          "alt": "Kitchen with pendant lights and patterned tile floor"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "7508 Woodbine Ave, Philadelphia — photo 5"
+          "alt": "Lower-level room with light wood floors"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "7508 Woodbine Ave, Philadelphia — photo 6"
+          "alt": "White tiled bathroom with a tub"
         },
         {
           "n": 27,
           "name": "photo-07",
-          "alt": "7508 Woodbine Ave, Philadelphia — photo 7"
+          "alt": "Bedroom with a window and light floors"
         },
         {
           "n": 31,
           "name": "photo-08",
-          "alt": "7508 Woodbine Ave, Philadelphia — photo 8"
+          "alt": "Rear of the brick homes with garages"
         }
       ]
     }

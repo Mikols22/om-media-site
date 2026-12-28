@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "135-saddlebrook-dr-dublin",
   title: "135 Saddlebrook Dr, Dublin",
   description:
-    "135 Saddlebrook Dr in Dublin — listing photography for Robyn O'Hara, July 2022.",
+    "Real estate photography of 135 Saddlebrook Dr, a colonial with a backyard hot tub and covered pavilion in Dublin, PA, listed by Robyn O'Hara and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Robyn O'Hara's listing in July 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 135 Saddlebrook Dr in July 2022.",
+    "Highlights include a hot tub beside a covered outdoor kitchen, a kitchen with a sunburst-shuttered window, a two-story foyer and an aerial view of the neighbourhood.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "135 Saddlebrook Dr, Dublin — photo 1"),
-    image("main", "02-photo-02.jpg", "135 Saddlebrook Dr, Dublin — photo 2"),
-    image("main", "03-photo-03.jpg", "135 Saddlebrook Dr, Dublin — photo 3"),
-    image("main", "04-photo-04.jpg", "135 Saddlebrook Dr, Dublin — photo 4"),
-    image("main", "05-photo-05.jpg", "135 Saddlebrook Dr, Dublin — photo 5"),
-    image("main", "06-photo-06.jpg", "135 Saddlebrook Dr, Dublin — photo 6"),
-    image("main", "07-photo-07.jpg", "135 Saddlebrook Dr, Dublin — photo 7"),
-    image("main", "08-photo-08.jpg", "135 Saddlebrook Dr, Dublin — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home with a two-car garage and front lawn"),
+    image("main", "02-photo-02.jpg", "Backyard hot tub beside a covered pavilion"),
+    image("main", "03-photo-03.jpg", "Round mirror reflecting the bright breakfast area"),
+    image("main", "04-photo-04.jpg", "Kitchen with a sunburst-shuttered window over the sink"),
+    image("main", "05-photo-05.jpg", "Family room with a wood entertainment center"),
+    image("main", "06-photo-06.jpg", "Two-story foyer with a chandelier and staircase"),
+    image("main", "07-photo-07.jpg", "Bathroom with a granite vanity and glass shower"),
+    image("main", "08-photo-08.jpg", "Aerial view of the home and surrounding neighbourhood"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "246 N 3rd St in Philadelphia — listing photography for Juliana Martell, May 2022.",
+  "description": "Real estate photography of residences at 246 N 3rd St, a historic brick loft building in Old City, Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 246 N 3rd St across shoots in October and November 2021 and May 2022.",
+    "The photos show the brick building and its blue-awning entrance, a lobby with mailboxes, open living rooms with fireplaces, a cherry kitchen with stainless appliances, tiled showers and bright units with city views."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "246 N 3rd St, Philadelphia — photo 1"
+          "alt": "Historic brick loft building on a city corner"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "246 N 3rd St, Philadelphia — photo 2"
+          "alt": "Brick facade with a blue awning entrance"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "246 N 3rd St, Philadelphia — photo 3"
+          "alt": "Lobby with glass doors and mailboxes"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "246 N 3rd St, Philadelphia — photo 4"
+          "alt": "Living room with a fireplace and hardwood floors"
         },
         {
           "n": 22,
           "name": "photo-05",
-          "alt": "246 N 3rd St, Philadelphia — photo 5"
+          "alt": "Kitchen with cherry cabinets and stainless appliances"
         },
         {
           "n": 27,
           "name": "photo-06",
-          "alt": "246 N 3rd St, Philadelphia — photo 6"
+          "alt": "Bathroom with a tiled shower and stacked washer"
         },
         {
           "n": 33,
           "name": "photo-07",
-          "alt": "246 N 3rd St, Philadelphia — photo 7"
+          "alt": "Bright room with a window and wood floors"
         },
         {
           "n": 38,
           "name": "photo-08",
-          "alt": "246 N 3rd St, Philadelphia — photo 8"
+          "alt": "Living room with a fireplace and city view"
         }
       ]
     },
@@ -83,42 +84,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "246 N 3rd St, Philadelphia — photo 1"
+          "alt": "Glass shower stall"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "246 N 3rd St, Philadelphia — photo 2"
+          "alt": "Loft space with frosted glass doors"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "246 N 3rd St, Philadelphia — photo 3"
+          "alt": "Living area with an arched window and frosted doors"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "246 N 3rd St, Philadelphia — photo 4"
+          "alt": "Kitchenette with wood cabinets"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "246 N 3rd St, Philadelphia — photo 5"
+          "alt": "Home office with a desk and chair"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "246 N 3rd St, Philadelphia — photo 6"
+          "alt": "Lobby with glass doors and mailboxes"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "246 N 3rd St, Philadelphia — photo 7"
+          "alt": "Brick building seen from the street"
         },
         {
           "n": 29,
           "name": "photo-08",
-          "alt": "246 N 3rd St, Philadelphia — photo 8"
+          "alt": "Parking lot beside the brick building"
         }
       ]
     },
@@ -134,42 +135,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "246 N 3rd St, Philadelphia — photo 1"
+          "alt": "Home office with a desk and framed art"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "246 N 3rd St, Philadelphia — photo 2"
+          "alt": "Bathroom with a glass shower"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "246 N 3rd St, Philadelphia — photo 3"
+          "alt": "Kitchen with a colourful quilt on the wall"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "246 N 3rd St, Philadelphia — photo 4"
+          "alt": "Kitchen with white cabinets and a breakfast bar"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "246 N 3rd St, Philadelphia — photo 5"
+          "alt": "Living room with a leather chair and patterned rug"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "246 N 3rd St, Philadelphia — photo 6"
+          "alt": "Building entrance with a blue awning"
         },
         {
           "n": 29,
           "name": "photo-07",
-          "alt": "246 N 3rd St, Philadelphia — photo 7"
+          "alt": "Brick building on a tree-lined street"
         },
         {
           "n": 34,
           "name": "photo-08",
-          "alt": "246 N 3rd St, Philadelphia — photo 8"
+          "alt": "Brick loft building against a blue sky"
         }
       ]
     }

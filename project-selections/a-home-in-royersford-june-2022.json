@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-royersford-june-2022",
-  "title": "A Home in Royersford — June 2022",
+  "title": "A Bright Townhome with Bay Windows — Royersford",
   "type": "Commercial",
   "locality": "Royersford, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Royersford, photographed in June 2022.",
+  "description": "Interior and exterior photography of a townhome with bay windows and an open living area in Royersford, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Royersford: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Royersford townhome in June 2022.",
+    "The photos show a tree-lined walk, calm bedrooms with wood furniture, a white bathroom, colourful wall art, an open living and dining room and a row of townhomes with bay windows and garages."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Royersford — photo 1"
+          "alt": "Townhome walk with lawns and flowering shrubs"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A home in Royersford — photo 2"
+          "alt": "Bedroom with grey walls and wood furniture"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "A home in Royersford — photo 3"
+          "alt": "Bedroom with a mirrored dresser and leather chair"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "A home in Royersford — photo 4"
+          "alt": "Bathroom with a white tub and vanity"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "A home in Royersford — photo 5"
+          "alt": "Framed colourful wall art"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "A home in Royersford — photo 6"
+          "alt": "Open living and dining room with a ceiling fan"
         },
         {
           "n": 36,
           "name": "photo-07",
-          "alt": "A home in Royersford — photo 7"
+          "alt": "Townhomes with bay windows and garages"
         },
         {
           "n": 42,
           "name": "photo-08",
-          "alt": "A home in Royersford — photo 8"
+          "alt": "Living room with grey sofas and dining area beyond"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "10 Erwinna Valley Way in Erwinna — listing photography for Jeff Lavine, June 2022.",
+  "description": "Real estate photography of 10 Erwinna Valley Way, a colonial on expansive lawns in Erwinna, PA, listed by Jeff Lavine and photographed by OM Media.",
   "intro": [
-    "Photographed for Jeff Lavine's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 10 Erwinna Valley Way in June 2022.",
+    "The photos show a colonial across wide lawns, a kitchen with an island and breakfast area, a stone fireplace, a home office, a bath with a soaking tub and a green backyard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "10 Erwinna Valley Way, Erwinna — photo 1"
+          "alt": "Colonial home across a wide lawn"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "10 Erwinna Valley Way, Erwinna — photo 2"
+          "alt": "Long driveway and lawn"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "10 Erwinna Valley Way, Erwinna — photo 3"
+          "alt": "Kitchen with an island and breakfast area"
         },
         {
           "n": 29,
           "name": "photo-04",
-          "alt": "10 Erwinna Valley Way, Erwinna — photo 4"
+          "alt": "Stone fireplace with a wood mantel"
         },
         {
           "n": 39,
           "name": "photo-05",
-          "alt": "10 Erwinna Valley Way, Erwinna — photo 5"
+          "alt": "Home office with a desk and window"
         },
         {
           "n": 48,
           "name": "photo-06",
-          "alt": "10 Erwinna Valley Way, Erwinna — photo 6"
+          "alt": "Bathroom with a soaking tub and double vanity"
         },
         {
           "n": 58,
           "name": "photo-07",
-          "alt": "10 Erwinna Valley Way, Erwinna — photo 7"
+          "alt": "Landscaped yard with mature trees"
         },
         {
           "n": 67,
           "name": "photo-08",
-          "alt": "10 Erwinna Valley Way, Erwinna — photo 8"
+          "alt": "Open green field behind the property"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "26-hart-ave-hopewell",
   title: "26 Hart Ave, Hopewell",
   description:
-    "26 Hart Ave in Hopewell — listing photography for Yael Zakut, June 2022.",
+    "Real estate photography of 26 Hart Ave, a red Victorian-era home with a front porch and garden in Hopewell, NJ, listed by Yael Zakut and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Yael Zakut's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 26 Hart Ave in June 2022.",
+    "The photos show a red home with a porch, a blue living room with a mustard sofa, a dining room with bay windows, a blue bedroom, a skylit bath and a garden patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "26 Hart Ave, Hopewell — photo 1"),
-    image("main", "02-photo-02.jpg", "26 Hart Ave, Hopewell — photo 2"),
-    image("main", "03-photo-03.jpg", "26 Hart Ave, Hopewell — photo 3"),
-    image("main", "04-photo-04.jpg", "26 Hart Ave, Hopewell — photo 4"),
-    image("main", "05-photo-05.jpg", "26 Hart Ave, Hopewell — photo 5"),
-    image("main", "06-photo-06.jpg", "26 Hart Ave, Hopewell — photo 6"),
-    image("main", "07-photo-07.jpg", "26 Hart Ave, Hopewell — photo 7"),
-    image("main", "08-photo-08.jpg", "26 Hart Ave, Hopewell — photo 8"),
+    image("main", "01-photo-01.jpg", "Red home with a covered front porch"),
+    image("main", "02-photo-02.jpg", "Living room with blue walls and a mustard sofa"),
+    image("main", "03-photo-03.jpg", "Dining room with bay windows and wood trim"),
+    image("main", "04-photo-04.jpg", "Room with an exercise bike and wood door"),
+    image("main", "05-photo-05.jpg", "Bedroom with blue walls and a ceiling fan"),
+    image("main", "06-photo-06.jpg", "Bathroom with a skylight and wood vanity"),
+    image("main", "07-photo-07.jpg", "Garden path beside the garage"),
+    image("main", "08-photo-08.jpg", "Rear of the red home with a stone patio"),
   ],
 };

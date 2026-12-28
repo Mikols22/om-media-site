@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "950 Molly Ct in Rydal — listing photography for Kathy Dirksen, June 2022.",
+  "description": "Real estate photography of 950 Molly Ct, a home with a deck overlooking a green lawn in Rydal, PA, listed by Kathy Dirksen and photographed by OM Media.",
   "intro": [
-    "Photographed for Kathy Dirksen's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 950 Molly Ct in June 2022.",
+    "The photos show a deck facing the lawn, French doors to a library with built-in shelving, a living room with a fireplace, a sitting room with a piano, a calm bedroom, a dressing room and a lower-level gym."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "950 Molly Ct, Rydal — photo 1"
+          "alt": "Deck with seating facing a green lawn"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "950 Molly Ct, Rydal — photo 2"
+          "alt": "Deck dining area with white railings"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "950 Molly Ct, Rydal — photo 3"
+          "alt": "French doors opening to a room with built-in shelves"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "950 Molly Ct, Rydal — photo 4"
+          "alt": "Living room with a fireplace and leather sofa"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "950 Molly Ct, Rydal — photo 5"
+          "alt": "Sitting room with a cream sofa and piano"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "950 Molly Ct, Rydal — photo 6"
+          "alt": "Bedroom with a wood bed and grey walls"
         },
         {
           "n": 42,
           "name": "photo-07",
-          "alt": "950 Molly Ct, Rydal — photo 7"
+          "alt": "Walk-in closet with shelving"
         },
         {
           "n": 49,
           "name": "photo-08",
-          "alt": "950 Molly Ct, Rydal — photo 8"
+          "alt": "Lower level with exercise equipment"
         }
       ]
     }

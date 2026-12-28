@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "7-greenway-dr-doylestown",
   title: "7 Greenway Dr, Doylestown",
   description:
-    "7 Greenway Dr in Doylestown — listing photography for Laurie Dau, July 2022.",
+    "Real estate photography of 7 Greenway Dr, a stone-front colonial with a paver patio in Doylestown, PA, listed by Laurie Dau and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Laurie Dau's listing in July 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 7 Greenway Dr in July 2022.",
+    "The photos show a stone-front home with a two-car garage, a paver patio with an umbrella, a bright open living area, a kitchen with an island and a playful bunk room.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "7 Greenway Dr, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "7 Greenway Dr, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "7 Greenway Dr, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "7 Greenway Dr, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "7 Greenway Dr, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "7 Greenway Dr, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "7 Greenway Dr, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "7 Greenway Dr, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone-front colonial with a two-car garage"),
+    image("main", "02-photo-02.jpg", "Paver patio with an umbrella and outdoor seating"),
+    image("main", "03-photo-03.jpg", "Living room with a white staircase and hardwood floors"),
+    image("main", "04-photo-04.jpg", "Dining area and kitchen with an island"),
+    image("main", "05-photo-05.jpg", "Bathroom with a sliding glass shower door"),
+    image("main", "06-photo-06.jpg", "Two-story foyer with a front door and window"),
+    image("main", "07-photo-07.jpg", "Bedroom with patterned wallpaper and white bunk beds"),
+    image("main", "08-photo-08.jpg", "Kitchen range with a tiled backsplash and hood"),
   ],
 };

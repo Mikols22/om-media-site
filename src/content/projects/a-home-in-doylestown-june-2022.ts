@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-doylestown-june-2022",
-  title: "A Home in Doylestown — June 2022",
+  title: "A Resort-Style Pool Home — Doylestown",
   description:
-    "A home in Doylestown, photographed in June 2022.",
+    "Interior and exterior photography of a colonial with a freeform pool and covered patio in Doylestown, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Doylestown home in June 2022.",
+    "The photos show a colonial with a three-car garage, a staircase with wood treads, a kitchen with an island, a pool with a covered patio, built-in shelving, a finished lower level and a stone pool deck.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial with a three-car garage and front lawn"),
+    image("main", "02-photo-02.jpg", "Wood staircase beside a sliding door"),
+    image("main", "03-photo-03.jpg", "Kitchen with dark counters and stainless appliances"),
+    image("main", "04-photo-04.jpg", "Freeform pool with a covered patio"),
+    image("main", "05-photo-05.jpg", "Built-in shelving and French doors"),
+    image("main", "06-photo-06.jpg", "Lower-level lounge with a sectional"),
+    image("main", "07-photo-07.jpg", "Bedroom with recessed lighting"),
+    image("main", "08-photo-08.jpg", "Pool with stone decking beside the home"),
   ],
 };

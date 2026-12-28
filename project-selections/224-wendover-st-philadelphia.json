@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "224 Wendover St in Philadelphia — listing photography for Juliana Martell, May 2022.",
+  "description": "Real estate photography of 224 Wendover St, a stone rowhome in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 224 Wendover St in May 2022.",
+    "The photos show a stone rowhome on a tree-lined street, a living room with sports memorabilia, a wood kitchen, two colourful bedrooms and a fenced backyard patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "224 Wendover St, Philadelphia — photo 1"
+          "alt": "Stone rowhomes along the street"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "224 Wendover St, Philadelphia — photo 2"
+          "alt": "Front of the stone rowhome"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "224 Wendover St, Philadelphia — photo 3"
+          "alt": "Living room with a sofa and wall pennants"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "224 Wendover St, Philadelphia — photo 4"
+          "alt": "Kitchen with wood cabinets"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "224 Wendover St, Philadelphia — photo 5"
+          "alt": "Bedroom with a Union Jack wall hanging"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "224 Wendover St, Philadelphia — photo 6"
+          "alt": "Bedroom with a bookcase and TV"
         },
         {
           "n": 20,
           "name": "photo-07",
-          "alt": "224 Wendover St, Philadelphia — photo 7"
+          "alt": "Fenced backyard patio"
         },
         {
           "n": 23,
           "name": "photo-08",
-          "alt": "224 Wendover St, Philadelphia — photo 8"
+          "alt": "Backyard with a wood fence"
         }
       ]
     }

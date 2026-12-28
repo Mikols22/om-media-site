@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "549 Berkley Pl in Lower Salford Township — listing photography for Cary Simons, June 2022.",
+  "description": "Real estate photography of 549 Berkley Pl, a grey colonial with a front porch and rear deck in Lower Salford Township, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 549 Berkley Pl in June 2022.",
+    "The photos show a grey colonial on a corner lot, a living room with a fireplace and wall clock, an open living and dining area, white bathrooms, a deck with a grill and a calm bedroom."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "549 Berkley Pl, Lower Salford Township — photo 1"
+          "alt": "Grey colonial with a front porch and garage"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "549 Berkley Pl, Lower Salford Township — photo 2"
+          "alt": "Living room with a fireplace and large wall clock"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "549 Berkley Pl, Lower Salford Township — photo 3"
+          "alt": "Open living and dining area with hardwood floors"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "549 Berkley Pl, Lower Salford Township — photo 4"
+          "alt": "Room with a wall-mounted TV and kitchen beyond"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "549 Berkley Pl, Lower Salford Township — photo 5"
+          "alt": "Bathroom with a white vanity and tiled tub"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "549 Berkley Pl, Lower Salford Township — photo 6"
+          "alt": "Bathroom with a dark double vanity"
         },
         {
           "n": 29,
           "name": "photo-07",
-          "alt": "549 Berkley Pl, Lower Salford Township — photo 7"
+          "alt": "Rear deck with a grill and seating"
         },
         {
           "n": 34,
           "name": "photo-08",
-          "alt": "549 Berkley Pl, Lower Salford Township — photo 8"
+          "alt": "Bedroom with grey bedding and a TV"
         }
       ]
     }

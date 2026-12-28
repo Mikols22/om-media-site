@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3955 Saw Mill Rd in Doylestown — listing photography for Lisa Povlow, June 2022.",
+  "description": "Real estate photography of 3955 Saw Mill Rd, a home with an in-ground pool and pavilion on open acreage in Doylestown, PA, listed by Lisa Povlow and photographed by OM Media.",
   "intro": [
-    "Photographed for Lisa Povlow's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3955 Saw Mill Rd in June 2022.",
+    "The photos show the property from above, a pool with a covered pavilion, a stone-tiled shower, a cherry kitchen with a granite island, a farmhouse-style laundry, a home office and a game room."
   ],
   "shoots": [
     {
@@ -32,37 +33,37 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3955 Saw Mill Rd, Doylestown — photo 1"
+          "alt": "Aerial view of the home and pool on open acreage"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "3955 Saw Mill Rd, Doylestown — photo 2"
+          "alt": "Pool with a covered pavilion and umbrellas"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "3955 Saw Mill Rd, Doylestown — photo 3"
+          "alt": "Shower with stone-look tile and a rainfall head"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "3955 Saw Mill Rd, Doylestown — photo 4"
+          "alt": "Cherry kitchen with a granite island and pendants"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "3955 Saw Mill Rd, Doylestown — photo 5"
+          "alt": "Laundry room with a farmhouse sign"
         },
         {
           "n": 33,
           "name": "photo-06",
-          "alt": "3955 Saw Mill Rd, Doylestown — photo 6"
+          "alt": "Home office with a desk and treadmill"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "3955 Saw Mill Rd, Doylestown — photo 7"
+          "alt": "Game room with a pool table and wood accent wall"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "42-meade-rd-ambler",
   title: "42 Meade Rd, Ambler",
   description:
-    "42 Meade Rd in Ambler — listing photography for Rachel Crowl-McGrath, June 2022.",
+    "Real estate photography of 42 Meade Rd, a stone home with a balcony and garden patio in Ambler, PA, listed by Rachel Crowl-McGrath and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,16 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Rachel Crowl-McGrath's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 42 Meade Rd in June 2022.",
+    "The photos show a fieldstone home, a living room with a fireplace, a kitchen with granite counters and pendants, a warm bedroom, a balcony over the garden and a stone patio with seating.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "42 Meade Rd, Ambler — photo 1"),
-    image("main", "02-photo-02.jpg", "42 Meade Rd, Ambler — photo 2"),
-    image("main", "03-photo-03.jpg", "42 Meade Rd, Ambler — photo 3"),
-    image("main", "04-photo-04.jpg", "42 Meade Rd, Ambler — photo 4"),
-    image("main", "05-photo-05.jpg", "42 Meade Rd, Ambler — photo 5"),
-    image("main", "06-photo-06.jpg", "42 Meade Rd, Ambler — photo 6"),
-    image("main", "07-photo-07.jpg", "42 Meade Rd, Ambler — photo 7"),
+    image("main", "01-photo-01.jpg", "Fieldstone home with a front lawn"),
+    image("main", "02-photo-02.jpg", "Living room with a fireplace and built-in shelves"),
+    image("main", "03-photo-03.jpg", "Kitchen with granite counters and pendant lights"),
+    image("main", "04-photo-04.jpg", "Bedroom with a wood dresser and bed"),
+    image("main", "05-photo-05.jpg", "Balcony overlooking the garden"),
+    image("main", "06-photo-06.jpg", "Bathroom with a pedestal sink"),
+    image("main", "07-photo-07.jpg", "Stone patio with wicker seating and plants"),
   ],
 };

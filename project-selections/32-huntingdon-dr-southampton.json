@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "32 Huntingdon Dr in Southampton — listing photography for Cary Simons, June 2022.",
+  "description": "Real estate photography of 32 Huntingdon Dr, a brick-front colonial with a deck and wooded backyard in Southampton, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in June 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 32 Huntingdon Dr in June 2022.",
+    "The photos show a brick-front colonial with a two-car garage, a living room with a red sectional, a wood kitchen with an island, a home office and a backyard deck bordered by evergreens."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "32 Huntingdon Dr, Southampton — photo 1"
+          "alt": "Brick-front colonial with a two-car garage"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "32 Huntingdon Dr, Southampton — photo 2"
+          "alt": "Living room with a red sectional and patterned rug"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "32 Huntingdon Dr, Southampton — photo 3"
+          "alt": "Kitchen with wood cabinets and a breakfast bar"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "32 Huntingdon Dr, Southampton — photo 4"
+          "alt": "Backyard deck and evergreens"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "32 Huntingdon Dr, Southampton — photo 5"
+          "alt": "Laundry room with a washer and dryer"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "32 Huntingdon Dr, Southampton — photo 6"
+          "alt": "Bathroom with a peach-toned tub"
         },
         {
           "n": 27,
           "name": "photo-07",
-          "alt": "32 Huntingdon Dr, Southampton — photo 7"
+          "alt": "Home office with a desk and pink curtains"
         },
         {
           "n": 31,
           "name": "photo-08",
-          "alt": "32 Huntingdon Dr, Southampton — photo 8"
+          "alt": "Living room with a white sofa and framed art"
         }
       ]
     }

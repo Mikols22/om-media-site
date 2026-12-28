@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "48-brook-drive-doylestown",
   title: "48 Brook Drive, Doylestown",
   description:
-    "48 Brook Drive in Doylestown — listing photography for Sarah Peters, July 2022.",
+    "Real estate photography of 48 Brook Drive, a Cape Cod–style home with a brick walk and a backyard deck in Doylestown, PA, listed by Sarah Peters and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Sarah Peters's listing in July 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 48 Brook Drive in July 2022.",
+    "The photos show a white home with black shutters, a living room with a fireplace, a bright bedroom and a spacious deck with blue cushioned seating.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "48 Brook Drive, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "48 Brook Drive, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "48 Brook Drive, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "48 Brook Drive, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "48 Brook Drive, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "48 Brook Drive, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "48 Brook Drive, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "48 Brook Drive, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Driveway and mature trees at the front of the property"),
+    image("main", "02-photo-02.jpg", "White home with black shutters and a brick walk"),
+    image("main", "03-photo-03.jpg", "White staircase with wood treads"),
+    image("main", "04-photo-04.jpg", "Living room with a fireplace and brown sectional"),
+    image("main", "05-photo-05.jpg", "Bathroom with a wood-framed mirror and sconces"),
+    image("main", "06-photo-06.jpg", "Bedroom with a ceiling fan and wood chest"),
+    image("main", "07-photo-07.jpg", "Deck with blue cushioned seating and greenery"),
+    image("main", "08-photo-08.jpg", "Rear of the home with an elevated deck"),
   ],
 };

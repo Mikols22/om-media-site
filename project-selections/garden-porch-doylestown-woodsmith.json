@@ -1,6 +1,6 @@
 {
   "slug": "garden-porch-doylestown-woodsmith",
-  "title": "A Garden Porch — Doylestown",
+  "title": "A Screened Garden Porch — Doylestown",
   "type": "Commercial",
   "locality": "Doylestown, PA",
   "client": {
@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A screened porch and deck set into a garden in Doylestown by Woodsmith Construction.",
+  "description": "Outdoor living photography of a screened porch and deck set into a garden in Doylestown, PA, built by Woodsmith Construction and photographed by OM Media.",
   "intro": [
-    "A white-trimmed porch with a TV and lounge, surrounded by planting."
+    "OM Media photographed this Doylestown porch by Woodsmith Construction in July 2022.",
+    "The photos show a white screened porch among flowering gardens, a wood-ceilinged interior with navy seating, a deck with dining under string lights and a covered outdoor TV area."
   ],
   "shoots": [
     {
@@ -31,32 +32,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Garden Porch — Doylestown — photo 1"
+          "alt": "Screened porch and deck among garden plantings"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A Garden Porch — Doylestown — photo 2"
+          "alt": "Deck and porch framed by flowering trees"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "A Garden Porch — Doylestown — photo 3"
+          "alt": "White porch above the lawn and garden beds"
         },
         {
           "n": 8,
           "name": "photo-04",
-          "alt": "A Garden Porch — Doylestown — photo 4"
+          "alt": "Porch interior with a wood ceiling and navy seating"
         },
         {
           "n": 10,
           "name": "photo-05",
-          "alt": "A Garden Porch — Doylestown — photo 5"
+          "alt": "Deck with dining set and string lights"
         },
         {
           "n": 12,
           "name": "photo-06",
-          "alt": "A Garden Porch — Doylestown — photo 6"
+          "alt": "Covered outdoor area with a TV and seating"
         }
       ]
     }

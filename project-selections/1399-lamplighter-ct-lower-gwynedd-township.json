@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1399 Lamplighter Ct in Lower Gwynedd Township — listing photography for Wendie Steffens, May 2022.",
+  "description": "Real estate photography of 1399 Lamplighter Ct, a stone-front colonial on a landscaped lot in Lower Gwynedd Township, PA, listed by Wendie Steffens and photographed by OM Media.",
   "intro": [
-    "Photographed for Wendie Steffens's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1399 Lamplighter Ct in May 2022.",
+    "The photos show a stone-front colonial across manicured lawns, an open family room and kitchen, a breakfast area with a chandelier, a white staircase, a bedroom with a bold pink accent wall and a lower-level gym."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1399 Lamplighter Ct, Lower Gwynedd Township — photo 1"
+          "alt": "Colonial among trees and a sweeping lawn"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "1399 Lamplighter Ct, Lower Gwynedd Township — photo 2"
+          "alt": "Stone-front colonial with a circular drive"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "1399 Lamplighter Ct, Lower Gwynedd Township — photo 3"
+          "alt": "Rear of the home and striped lawn"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "1399 Lamplighter Ct, Lower Gwynedd Township — photo 4"
+          "alt": "Family room with a navy sofa and kitchen beyond"
         },
         {
           "n": 42,
           "name": "photo-05",
-          "alt": "1399 Lamplighter Ct, Lower Gwynedd Township — photo 5"
+          "alt": "Breakfast area with a chandelier"
         },
         {
           "n": 52,
           "name": "photo-06",
-          "alt": "1399 Lamplighter Ct, Lower Gwynedd Township — photo 6"
+          "alt": "White staircase with wood treads"
         },
         {
           "n": 62,
           "name": "photo-07",
-          "alt": "1399 Lamplighter Ct, Lower Gwynedd Township — photo 7"
+          "alt": "Bedroom with a pink accent wall"
         },
         {
           "n": 72,
           "name": "photo-08",
-          "alt": "1399 Lamplighter Ct, Lower Gwynedd Township — photo 8"
+          "alt": "Lower-level gym with weight equipment"
         }
       ]
     }

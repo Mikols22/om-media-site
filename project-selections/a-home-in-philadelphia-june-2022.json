@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-june-2022",
-  "title": "A Home in Philadelphia — June 2022",
+  "title": "A High-Rise Residence with Skyline Views — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in June 2022.",
+  "description": "Interior and amenity photography of a high-rise residence with a rooftop pool and city views in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia residence in June 2022.",
+    "The photos show the tower and its lobby entrance, a bedroom with a teal bedspread, a balcony over the rooftops, a glass shower, a rooftop pool and a modern kitchen with an island."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "The residential tower against a blue sky"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Building entrance with a brick wall and plantings"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Bedroom with a teal bedspread and city view"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Balcony overlooking the city rooftops"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Hallway with white closets and hardwood floors"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Bathroom with a glass shower and wood vanity"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Rooftop pool and deck"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Kitchen with an island and dark cabinets"
         }
       ]
     }

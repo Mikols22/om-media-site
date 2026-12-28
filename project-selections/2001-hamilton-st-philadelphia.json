@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2001 Hamilton St in Philadelphia — listing photography for Caryn Black, July 2022.",
+  "description": "Real estate photography of a residence at 2001 Hamilton St, a high-rise with an outdoor pool near the Art Museum in Philadelphia, PA, listed by Caryn Black and photographed by OM Media.",
   "intro": [
-    "Photographed for Caryn Black's listing in July 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2001 Hamilton St in July 2022.",
+    "The photos show a renovated white kitchen, an airy living room, a glass-walled shower, a teal sofa beside floor-to-ceiling windows and the building's outdoor pool."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2001 Hamilton St, Philadelphia — photo 1"
+          "alt": "The residential tower and neighbouring buildings"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "2001 Hamilton St, Philadelphia — photo 2"
+          "alt": "White kitchen with marble-look counters"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "2001 Hamilton St, Philadelphia — photo 3"
+          "alt": "Living room with white sofas and hardwood floors"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "2001 Hamilton St, Philadelphia — photo 4"
+          "alt": "Glass shower with dark tile and white vanity"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "2001 Hamilton St, Philadelphia — photo 5"
+          "alt": "Living area with a teal sofa and floor-to-ceiling windows"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "2001 Hamilton St, Philadelphia — photo 6"
+          "alt": "Hallway with white closet doors"
         },
         {
           "n": 24,
           "name": "photo-07",
-          "alt": "2001 Hamilton St, Philadelphia — photo 7"
+          "alt": "Bedroom with patterned bedding and wood dresser"
         },
         {
           "n": 28,
           "name": "photo-08",
-          "alt": "2001 Hamilton St, Philadelphia — photo 8"
+          "alt": "Outdoor pool with lounge chairs"
         }
       ]
     }
