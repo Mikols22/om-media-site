@@ -48,6 +48,5 @@ export const project: Project = {
     image("main", "05-photo-05.jpg", "Dining room with a large scenic artwork"),
     image("main", "06-photo-06.jpg", "Sunroom with a wood ceiling and windows"),
     image("main", "07-photo-07.jpg", "Bathroom with a wood vanity and shower"),
-    image("main", "08-photo-08.jpg", "Interior of the Pocono Pines home"),
   ],
 };
