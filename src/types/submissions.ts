@@ -84,6 +84,8 @@ export type CreatorApplicationPayload = {
   role?: string;
   /** Free text from a role application: experience, spend managed, results. */
   experience?: string;
+  /** Links to work samples, on roles that ask for them. */
+  workSamples?: string;
 };
 
 // Sent to the CRM's POST /api/promo/claim — see docs/crm-promo-claim-spec.md.

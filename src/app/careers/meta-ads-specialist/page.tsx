@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import RoleApplicationForm from "@/components/RoleApplicationForm";
+import { RoleList, RoleSection } from "@/components/RoleSections";
 import { roleBySlug } from "@/content/openRoles";
 import { LOCAL_BUSINESS_INFO } from "@/content/localSeo";
 import { ogPhoto } from "@/lib/ogImage";
@@ -27,36 +28,6 @@ export const metadata: Metadata = {
     ),
   },
 };
-
-function Section({
-  title,
-  children,
-}: {
-  title: string;
-  children: React.ReactNode;
-}) {
-  return (
-    <section className="border-t border-white/10 pt-10">
-      <h2 className="text-[11px] uppercase tracking-[0.28em] text-white/45">
-        {title}
-      </h2>
-      <div className="mt-6">{children}</div>
-    </section>
-  );
-}
-
-function List({ items }: { items: string[] }) {
-  return (
-    <ul className="space-y-4">
-      {items.map((item) => (
-        <li key={item} className="flex gap-4 text-white/70">
-          <span aria-hidden className="mt-3 h-px w-5 shrink-0 bg-white/30" />
-          <span className="leading-relaxed">{item}</span>
-        </li>
-      ))}
-    </ul>
-  );
-}
 
 export default function MetaAdsSpecialistPage() {
   if (!role) notFound();
@@ -108,33 +79,33 @@ export default function MetaAdsSpecialistPage() {
         </div>
 
         <div className="mt-16 space-y-12">
-          <Section title="What you would do">
-            <List items={role.responsibilities} />
-          </Section>
+          <RoleSection title="What you would do">
+            <RoleList items={role.responsibilities} />
+          </RoleSection>
 
           {/* Its own section on purpose. The single most common reason a good
               ads freelancer turns down agency work is being quietly made
               responsible for creative as well. Saying so plainly is the
               difference between the right applicants and all of them. */}
-          <Section title={role.notYourJob.heading}>
+          <RoleSection title={role.notYourJob.heading}>
             <p className="leading-relaxed text-white/70">{role.notYourJob.detail}</p>
-          </Section>
+          </RoleSection>
 
-          <Section title="What we are looking for">
-            <List items={role.lookingFor} />
-          </Section>
+          <RoleSection title="What we are looking for">
+            <RoleList items={role.lookingFor} />
+          </RoleSection>
 
-          <Section title="How it works">
-            <List items={role.howItWorks} />
-          </Section>
+          <RoleSection title="How it works">
+            <RoleList items={role.howItWorks} />
+          </RoleSection>
 
-          <Section title="Apply">
+          <RoleSection title="Apply">
             <p className="mb-10 leading-relaxed text-white/70">
               Send us the short version. We would rather see one account you
               ran well than a list of everything you have touched.
             </p>
             <RoleApplicationForm role={role.title} />
-          </Section>
+          </RoleSection>
         </div>
       </div>
     </main>

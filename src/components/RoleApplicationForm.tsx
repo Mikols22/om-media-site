@@ -5,28 +5,54 @@ import { SpamGuardFields, useSpamGuard } from "@/components/SpamGuardFields";
 import { markFormSubmitted } from "@/lib/visitorFlags";
 import type { CreatorApplicationPayload } from "@/types/submissions";
 
+type RoleFormCopy = {
+  portfolioLabel: string;
+  /** Set to show a required work-samples box; left out, the box is not shown. */
+  samplesLabel?: string;
+  samplesHint?: string;
+  experienceLabel: string;
+  experienceHint: string;
+  availabilityLabel: string;
+  availabilityHint: string;
+  availabilityRequired?: boolean;
+};
+
+const META_ADS_COPY: RoleFormCopy = {
+  portfolioLabel: "Portfolio, case studies or results",
+  experienceLabel: "Your Meta ads experience",
+  experienceHint:
+    "How long you have run Meta ads, the kind of monthly spend you have managed, the industries, and a result you are proud of.",
+  availabilityLabel: "Availability",
+  availabilityHint:
+    "Roughly how many accounts you could take on, and when you could start.",
+};
+
 /**
  * Applications for an open role.
  *
  * Posts to /api/submit-application, the same route and the same CRM endpoint
- * the creator applications use, with `role` set. That is deliberate: the CRM
- * endpoint takes named fields off the body and ignores anything it does not
- * recognise, so a brand new field would have been silently dropped and these
- * would have arrived indistinguishable from creator applications. `role` is
- * carried into the CRM's note instead — see the matching change in the CRM's
- * app/api/creators/apply/route.ts, which has to ship for the label to appear.
- * Until it does, applications still save; they just arrive unlabelled.
+ * the creator applications use, with `role` set. The CRM endpoint takes named
+ * fields off the body and ignores the rest, `role`, `experience` and
+ * `workSamples` included, so the API route folds those into a field the CRM
+ * does keep. See src/app/api/submit-application/route.ts.
  *
- * serviceAreas is sent empty. An ads freelancer is remote, so the creator
+ * serviceAreas is sent empty. These roles are remote, so the creator
  * form's travel radius means nothing here, and inventing a value for it would
  * put a misleading line in the CRM note.
  */
-export default function RoleApplicationForm({ role }: { role: string }) {
+export default function RoleApplicationForm({
+  role,
+  copy = META_ADS_COPY,
+}: {
+  role: string;
+  copy?: RoleFormCopy;
+}) {
   const [fields, setFields] = useState({
     name: "",
     email: "",
     phone: "",
     portfolioLink: "",
+    workSamples: "",
     experience: "",
     availability: "",
   });
@@ -53,6 +79,7 @@ export default function RoleApplicationForm({ role }: { role: string }) {
         serviceAreas: [],
         role,
         experience: fields.experience,
+        ...(copy.samplesLabel ? { workSamples: fields.workSamples } : {}),
         ...guardFields(),
       };
 
@@ -119,7 +146,7 @@ export default function RoleApplicationForm({ role }: { role: string }) {
         </div>
         <div>
           <label htmlFor="role-portfolio" className={labelClass}>
-            Portfolio, case studies or results
+            {copy.portfolioLabel}
           </label>
           <input id="role-portfolio" name="portfolioLink" type="url" required
             placeholder="https://"
@@ -127,13 +154,24 @@ export default function RoleApplicationForm({ role }: { role: string }) {
         </div>
       </div>
 
+      {copy.samplesLabel && (
+        <div>
+          <label htmlFor="role-samples" className={labelClass}>
+            {copy.samplesLabel}
+          </label>
+          <p className="mt-2 text-sm text-white/40">{copy.samplesHint}</p>
+          <textarea id="role-samples" name="workSamples" required rows={3}
+            value={fields.workSamples} onChange={(e) => set("workSamples", e.target.value)}
+            className={`${input} resize-none`} />
+        </div>
+      )}
+
       <div>
         <label htmlFor="role-experience" className={labelClass}>
-          Your Meta ads experience
+          {copy.experienceLabel}
         </label>
         <p className="mt-2 text-sm text-white/40">
-          How long you have run Meta ads, the kind of monthly spend you have
-          managed, the industries, and a result you are proud of.
+          {copy.experienceHint}
         </p>
         <textarea id="role-experience" name="experience" required rows={5}
           value={fields.experience} onChange={(e) => set("experience", e.target.value)}
@@ -142,12 +180,13 @@ export default function RoleApplicationForm({ role }: { role: string }) {
 
       <div>
         <label htmlFor="role-availability" className={labelClass}>
-          Availability
+          {copy.availabilityLabel}
         </label>
         <p className="mt-2 text-sm text-white/40">
-          Roughly how many accounts you could take on, and when you could start.
+          {copy.availabilityHint}
         </p>
         <input id="role-availability" name="availability" type="text"
+          required={copy.availabilityRequired}
           value={fields.availability} onChange={(e) => set("availability", e.target.value)} className={input} />
       </div>
 

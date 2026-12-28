@@ -21,6 +21,7 @@ const getStartedLinks = [
   { href: "/call", label: "Book a Discovery Call" },
   { href: "/creators", label: "Become a Creator" },
   { href: "/careers/meta-ads-specialist", label: "We're hiring: Meta Ads" },
+  { href: "/careers/photo-editor", label: "We're hiring: Photo Editor" },
 ];
 
 const socialLinks = [
