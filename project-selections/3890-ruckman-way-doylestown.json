@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3890 Ruckman Way in Doylestown — listing photography for Robyn O'Hara, February 2022.",
+  "description": "Real estate photography of 3890 Ruckman Way, a colonial with a fireplace family room, a sunny dining room and a patio in Doylestown, PA, listed by Robyn O'Hara. Photographed by OM Media.",
   "intro": [
-    "Photographed for Robyn O'Hara's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3890 Ruckman Way in February 2022.",
+    "The photos show a winter view of the home, a patio with outdoor dining, a family room with a fireplace, a dining room with a chandelier, a kitchen with a painted tile mural and a two-story foyer."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3890 Ruckman Way, Doylestown — photo 1"
+          "alt": "Colonial home on a winter lawn with mature trees"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "3890 Ruckman Way, Doylestown — photo 2"
+          "alt": "Rear patio with an outdoor dining set"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "3890 Ruckman Way, Doylestown — photo 3"
+          "alt": "Family room with a fireplace and wood floors"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "3890 Ruckman Way, Doylestown — photo 4"
+          "alt": "Dining room with a chandelier and white chairs"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "3890 Ruckman Way, Doylestown — photo 5"
+          "alt": "Kitchen cooktop with a painted floral tile mural"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "3890 Ruckman Way, Doylestown — photo 6"
+          "alt": "Two-story foyer with a staircase and chandelier"
         },
         {
           "n": 60,
           "name": "photo-07",
-          "alt": "3890 Ruckman Way, Doylestown — photo 7"
+          "alt": "Bedroom with blue plaid bedding and warm walls"
         },
         {
           "n": 70,
           "name": "photo-08",
-          "alt": "3890 Ruckman Way, Doylestown — photo 8"
+          "alt": "Bathroom with a wood vanity and hallway beyond"
         }
       ]
     }

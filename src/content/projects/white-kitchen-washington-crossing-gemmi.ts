@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "white-kitchen-washington-crossing-gemmi",
   title: "A White Kitchen — Washington Crossing",
   description:
-    "A white kitchen with a dark island in Washington Crossing by Gemmi Construction, with a brick fireplace and new stair.",
+    "Interior photography of a renovated white kitchen with a dark island, a brick fireplace and a new staircase in Washington Crossing, PA, built by Gemmi Construction. Photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "A bright kitchen with a black island, opening to a breakfast room and a family room with a brick hearth.",
+    "OM Media photographed this Gemmi Construction renovation in March 2022.",
+    "The photos show white shaker cabinetry with subway tile, a black island with a quartz top, a brick fireplace with a timber mantel and a bright breakfast area.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A White Kitchen — Washington Crossing — photo 1"),
-    image("main", "02-photo-02.jpg", "A White Kitchen — Washington Crossing — photo 2"),
-    image("main", "03-photo-03.jpg", "A White Kitchen — Washington Crossing — photo 3"),
-    image("main", "04-photo-04.jpg", "A White Kitchen — Washington Crossing — photo 4"),
-    image("main", "05-photo-05.jpg", "A White Kitchen — Washington Crossing — photo 5"),
-    image("main", "06-photo-06.jpg", "A White Kitchen — Washington Crossing — photo 6"),
-    image("main", "07-photo-07.jpg", "A White Kitchen — Washington Crossing — photo 7"),
-    image("main", "08-photo-08.jpg", "A White Kitchen — Washington Crossing — photo 8"),
+    image("main", "01-photo-01.jpg", "Timber mantel shelf above a brick fireplace"),
+    image("main", "02-photo-02.jpg", "White farmhouse sink below a window"),
+    image("main", "03-photo-03.jpg", "Wood-trimmed cabinet beside white subway tile"),
+    image("main", "04-photo-04.jpg", "White cabinetry with a glass-front upper"),
+    image("main", "05-photo-05.jpg", "Fireplace and living area seen from the hallway"),
+    image("main", "06-photo-06.jpg", "Living room with a brick fireplace, round mirror and plantation shutters"),
+    image("main", "07-photo-07.jpg", "White kitchen with a dark island, pendant lights and stainless range"),
+    image("main", "08-photo-08.jpg", "Kitchen island with a quartz top beside the breakfast table"),
   ],
 };

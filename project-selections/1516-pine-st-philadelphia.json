@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1516 Pine St in Philadelphia — listing photography for Kristen Foote, February 2022.",
+  "description": "Real estate photography of 1516 Pine St, a residence in a classic brick rowhouse block with bold red-accented modern interiors in Philadelphia, PA, listed by Kristen Foote. Photographed by OM Media.",
   "intro": [
-    "Photographed for Kristen Foote's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1516 Pine St in February 2022.",
+    "The photos pair crisp modern interiors with red accents, a skylit stair and a sleek bath with the stately brick facades and stoops of the Pine Street block."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1516 Pine St, Philadelphia — photo 1"
+          "alt": "Pop-art portrait painting beside a doorway"
         },
         {
           "n": 16,
           "name": "photo-02",
-          "alt": "1516 Pine St, Philadelphia — photo 2"
+          "alt": "Skylit space with a white railing and red accent ceiling"
         },
         {
           "n": 30,
           "name": "photo-03",
-          "alt": "1516 Pine St, Philadelphia — photo 3"
+          "alt": "Open living area with red accents and a patterned rug"
         },
         {
           "n": 45,
           "name": "photo-04",
-          "alt": "1516 Pine St, Philadelphia — photo 4"
+          "alt": "Modern bathroom with a floating vanity and dark door"
         },
         {
           "n": 59,
           "name": "photo-05",
-          "alt": "1516 Pine St, Philadelphia — photo 5"
+          "alt": "Dining nook with a brick wall and chairs"
         },
         {
           "n": 74,
           "name": "photo-06",
-          "alt": "1516 Pine St, Philadelphia — photo 6"
+          "alt": "Tall window looking out to neighboring buildings"
         },
         {
           "n": 88,
           "name": "photo-07",
-          "alt": "1516 Pine St, Philadelphia — photo 7"
+          "alt": "Glass shower with white tile"
         },
         {
           "n": 103,
           "name": "photo-08",
-          "alt": "1516 Pine St, Philadelphia — photo 8"
+          "alt": "Long block of brick rowhouses on Pine Street under a blue sky"
         }
       ]
     },
@@ -83,42 +84,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1516 Pine St, Philadelphia — photo 1"
+          "alt": "Brick rowhouse facades with trees and parked cars"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "1516 Pine St, Philadelphia — photo 2"
+          "alt": "Corner view of the brick rowhouse block"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "1516 Pine St, Philadelphia — photo 3"
+          "alt": "Street view of the rowhouses and sidewalk"
         },
         {
           "n": 6,
           "name": "photo-04",
-          "alt": "1516 Pine St, Philadelphia — photo 4"
+          "alt": "Rowhouse facade with arched windows and front stoop"
         },
         {
           "n": 7,
           "name": "photo-05",
-          "alt": "1516 Pine St, Philadelphia — photo 5"
+          "alt": "Angled view down the line of brick facades"
         },
         {
           "n": 9,
           "name": "photo-06",
-          "alt": "1516 Pine St, Philadelphia — photo 6"
+          "alt": "Front entrance with stone steps and iron railings"
         },
         {
           "n": 10,
           "name": "photo-07",
-          "alt": "1516 Pine St, Philadelphia — photo 7"
+          "alt": "Wide view of the Pine Street rowhouse block"
         },
         {
           "n": 12,
           "name": "photo-08",
-          "alt": "1516 Pine St, Philadelphia — photo 8"
+          "alt": "Brick rowhouses lining the street with bare trees"
         }
       ]
     }

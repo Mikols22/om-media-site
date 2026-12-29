@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-new-hope-april-2022",
-  "title": "A Home in New Hope — April 2022",
+  "title": "Rolling Countryside from Above — New Hope",
   "type": "Commercial",
   "locality": "New Hope, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in New Hope, photographed in April 2022.",
+  "description": "Aerial drone photography of rolling wooded countryside, a golf course and secluded homes in New Hope, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in New Hope: the house from outside, the main rooms and the finishes."
+    "OM Media flew this aerial shoot over New Hope in April 2022.",
+    "The photos sweep across fairways, spring woodland, winding lanes and homes tucked into the Bucks County hills."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in New Hope — photo 1"
+          "alt": "Aerial view across a golf course fairway and wooded hills"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A home in New Hope — photo 2"
+          "alt": "Aerial view over spring woodland dotted with homes"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "A home in New Hope — photo 3"
+          "alt": "Aerial view of a wooded valley with scattered houses"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "A home in New Hope — photo 4"
+          "alt": "Aerial view of a clearing and lane among the trees"
         },
         {
           "n": 9,
           "name": "photo-05",
-          "alt": "A home in New Hope — photo 5"
+          "alt": "Aerial view of a property set within dense woodland"
         },
         {
           "n": 11,
           "name": "photo-06",
-          "alt": "A home in New Hope — photo 6"
+          "alt": "Overhead aerial of a winding drive leading to a home and outbuilding"
         },
         {
           "n": 13,
           "name": "photo-07",
-          "alt": "A home in New Hope — photo 7"
+          "alt": "Overhead aerial of a home with a circular drive and lawn"
         },
         {
           "n": 15,
           "name": "photo-08",
-          "alt": "A home in New Hope — photo 8"
+          "alt": "Aerial view of homes along a wooded hillside"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "8729-montgomery-ave-wyndmoor",
   title: "8729 Montgomery Ave, Wyndmoor",
   description:
-    "8729 Montgomery Ave in Wyndmoor — listing photography for Kim Whetzel, April 2022.",
+    "Real estate photography of 8729 Montgomery Ave, a stone-and-shingle home with a vivid green library, stone archways and patio gardens in Wyndmoor, PA, listed by Kim Whetzel. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Kim Whetzel's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 8729 Montgomery Ave in April 2022.",
+    "Standouts include a library with emerald walls and rich wood built-ins, wallpapered rooms full of character and a stone-arched porch opening to a garden patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "8729 Montgomery Ave, Wyndmoor — photo 1"),
-    image("main", "02-photo-02.jpg", "8729 Montgomery Ave, Wyndmoor — photo 2"),
-    image("main", "03-photo-03.jpg", "8729 Montgomery Ave, Wyndmoor — photo 3"),
-    image("main", "04-photo-04.jpg", "8729 Montgomery Ave, Wyndmoor — photo 4"),
-    image("main", "05-photo-05.jpg", "8729 Montgomery Ave, Wyndmoor — photo 5"),
-    image("main", "06-photo-06.jpg", "8729 Montgomery Ave, Wyndmoor — photo 6"),
-    image("main", "07-photo-07.jpg", "8729 Montgomery Ave, Wyndmoor — photo 7"),
-    image("main", "08-photo-08.jpg", "8729 Montgomery Ave, Wyndmoor — photo 8"),
+    image("main", "01-photo-01.jpg", "Home set behind lush landscaping and mature trees"),
+    image("main", "02-photo-02.jpg", "Driveway leading to a two-car garage beneath a shingled gable"),
+    image("main", "03-photo-03.jpg", "Library with emerald green walls, wood built-ins and patterned armchairs"),
+    image("main", "04-photo-04.jpg", "Powder room with teal floral wallpaper and a pedestal sink"),
+    image("main", "05-photo-05.jpg", "Bathroom with a tub and window"),
+    image("main", "06-photo-06.jpg", "Bedroom with striped walls, framed art and an antique vanity"),
+    image("main", "07-photo-07.jpg", "Stone archway framing a patio and wooded garden"),
+    image("main", "08-photo-08.jpg", "Stone lower level with a terrace and garden seating"),
   ],
 };

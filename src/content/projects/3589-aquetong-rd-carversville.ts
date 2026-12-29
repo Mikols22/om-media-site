@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3589-aquetong-rd-carversville",
   title: "3589 Aquetong Rd, Carversville",
   description:
-    "3589 Aquetong Rd in Carversville — listing photography for Ali Jankowski, April 2022.",
+    "Real estate photography of 3589 Aquetong Rd, a white farmhouse with a stone fireplace, pergola-covered patio and creekside acreage in Carversville, PA, listed by Ali Jankowski. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Ali Jankowski's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3589 Aquetong Rd in April 2022.",
+    "Highlights include wide-plank wood floors, a stone fireplace, a string-lit pergola over a stone patio and a stream winding through the wooded grounds.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3589 Aquetong Rd, Carversville — photo 1"),
-    image("main", "02-photo-02.jpg", "3589 Aquetong Rd, Carversville — photo 2"),
-    image("main", "03-photo-03.jpg", "3589 Aquetong Rd, Carversville — photo 3"),
-    image("main", "04-photo-04.jpg", "3589 Aquetong Rd, Carversville — photo 4"),
-    image("main", "05-photo-05.jpg", "3589 Aquetong Rd, Carversville — photo 5"),
-    image("main", "06-photo-06.jpg", "3589 Aquetong Rd, Carversville — photo 6"),
-    image("main", "07-photo-07.jpg", "3589 Aquetong Rd, Carversville — photo 7"),
-    image("main", "08-photo-08.jpg", "3589 Aquetong Rd, Carversville — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the white farmhouse on green, tree-lined acreage"),
+    image("main", "02-photo-02.jpg", "Entry hall with a white staircase, bench and round mirror"),
+    image("main", "03-photo-03.jpg", "Living and dining area with wide-plank floors and warm red walls"),
+    image("main", "04-photo-04.jpg", "Family room with a stone fireplace and seating"),
+    image("main", "05-photo-05.jpg", "Sitting room with a tiled fireplace and leafy plant"),
+    image("main", "06-photo-06.jpg", "Stream running through a grassy, wooded part of the property"),
+    image("main", "07-photo-07.jpg", "Pergola with string lights over a stone patio and outdoor dining table"),
+    image("main", "08-photo-08.jpg", "Green lawn and trees with the farmhouse in the distance"),
   ],
 };

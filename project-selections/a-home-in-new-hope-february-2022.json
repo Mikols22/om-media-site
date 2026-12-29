@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-new-hope-february-2022",
-  "title": "A Home in New Hope — February 2022",
+  "title": "A Stucco Villa with Garden Terraces — New Hope",
   "type": "Commercial",
   "locality": "New Hope, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in New Hope, photographed in February 2022.",
+  "description": "Photography of a stucco villa-style home with terraced gardens, a warm wood-paneled sunroom and twilight views in New Hope, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in New Hope: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this New Hope home in February 2022.",
+    "The photos show a sunroom with warm wood walls and French doors, a bath with a corner tub, an arched hallway, wooded garden terraces and the house glowing at twilight."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in New Hope — photo 1"
+          "alt": "Home with balconies set among trees on a hillside"
         },
         {
           "n": 22,
           "name": "photo-02",
-          "alt": "A home in New Hope — photo 2"
+          "alt": "Sunroom with wood-paneled walls, French doors and armchairs"
         },
         {
           "n": 43,
           "name": "photo-03",
-          "alt": "A home in New Hope — photo 3"
+          "alt": "Bathroom with a corner tub and tall mirror"
         },
         {
           "n": 64,
           "name": "photo-04",
-          "alt": "A home in New Hope — photo 4"
+          "alt": "Arched hallway leading to a sunlit room"
         },
         {
           "n": 84,
           "name": "photo-05",
-          "alt": "A home in New Hope — photo 5"
+          "alt": "Garden terraces with shrubs and trees"
         },
         {
           "n": 105,
           "name": "photo-06",
-          "alt": "A home in New Hope — photo 6"
+          "alt": "Stone terrace and lawn in front of the home at dusk"
         },
         {
           "n": 126,
           "name": "photo-07",
-          "alt": "A home in New Hope — photo 7"
+          "alt": "Stucco home lit at twilight among trees"
         },
         {
           "n": 147,
           "name": "photo-08",
-          "alt": "A home in New Hope — photo 8"
+          "alt": "Twilight view of the home with lit windows"
         }
       ]
     }

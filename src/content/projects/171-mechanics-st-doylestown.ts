@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "171-mechanics-st-doylestown",
   title: "171 Mechanics St, Doylestown",
   description:
-    "171 Mechanics St in Doylestown — listing photography for Lisa Povlow, April 2022.",
+    "Real estate photography of 171 Mechanics St, a charming gambrel-roofed home with a covered front porch, open-shelf kitchen and garden patio in Doylestown, PA, listed by Lisa Povlow. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Lisa Povlow's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 171 Mechanics St in April 2022.",
+    "The photos show a white kitchen with open shelving and a butcher-block island, a bright bathroom, and a welcoming porch and stone patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "171 Mechanics St, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "171 Mechanics St, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "171 Mechanics St, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "171 Mechanics St, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "171 Mechanics St, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "171 Mechanics St, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "171 Mechanics St, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "171 Mechanics St, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "White gambrel-roofed home with a covered front porch among spring trees"),
+    image("main", "02-photo-02.jpg", "White kitchen with open shelving, a wood island and stainless range"),
+    image("main", "03-photo-03.jpg", "Bathroom with a glass shower and wood vanity"),
+    image("main", "04-photo-04.jpg", "Wood front door open to the porch"),
+    image("main", "05-photo-05.jpg", "Basement with exposed wood beams and a column"),
+    image("main", "06-photo-06.jpg", "Hallway with wood floors and soft blue walls"),
+    image("main", "07-photo-07.jpg", "Stone patio and garden beside a purple-painted siding wall"),
+    image("main", "08-photo-08.jpg", "Covered front porch with seating and wood floor"),
   ],
 };

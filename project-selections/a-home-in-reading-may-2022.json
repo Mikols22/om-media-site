@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-reading-may-2022",
-  "title": "A Home in Reading — May 2022",
+  "title": "A Corner Laundromat & Rowhome Block — Reading",
   "type": "Commercial",
   "locality": "Reading, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Reading, photographed in May 2022.",
+  "description": "Photography and aerial views of a brick corner building with a bright laundromat on a colorful rowhome block in Reading, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Reading: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Reading corner property in May 2022.",
+    "The photos show the laundromat's rows of washers, a service counter and seating area, plus drone views over Reading's painted rowhomes and hillsides."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Reading — photo 1"
+          "alt": "Red brick corner building with storefront windows"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A home in Reading — photo 2"
+          "alt": "Service counter with a mirror and wall shelving"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "A home in Reading — photo 3"
+          "alt": "Rows of front-loading washers along a tiled laundromat floor"
         },
         {
           "n": 8,
           "name": "photo-04",
-          "alt": "A home in Reading — photo 4"
+          "alt": "Folding counter beneath posted signs in the laundromat"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "A home in Reading — photo 5"
+          "alt": "Seating area with blue chairs beside washers"
         },
         {
           "n": 13,
           "name": "photo-06",
-          "alt": "A home in Reading — photo 6"
+          "alt": "Aerial view over Reading's rowhome streets toward the hills"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "A home in Reading — photo 7"
+          "alt": "Aerial view of the corner building among colorful rowhomes"
         },
         {
           "n": 18,
           "name": "photo-08",
-          "alt": "A home in Reading — photo 8"
+          "alt": "Aerial view of the block's brightly painted rooftops and facades"
         }
       ]
     }

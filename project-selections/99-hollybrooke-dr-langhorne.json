@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "99 Hollybrooke Dr in Langhorne — listing photography for Robyn O'Hara, May 2022.",
+  "description": "Real estate photography of 99 Hollybrooke Dr, a brick-front townhome with a warm wood kitchen and bright neutral bedrooms in Langhorne, PA, listed by Robyn O'Hara. Photographed by OM Media.",
   "intro": [
-    "Photographed for Robyn O'Hara's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 99 Hollybrooke Dr in May 2022.",
+    "The photos show a staged living room, a kitchen with wood cabinets and black appliances, and freshly carpeted, light-filled bedrooms."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "99 Hollybrooke Dr, Langhorne — photo 1"
+          "alt": "Brick-front townhome with a walkway and for-sale sign"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "99 Hollybrooke Dr, Langhorne — photo 2"
+          "alt": "Living room with a ceiling fan, soft seating and a large window"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "99 Hollybrooke Dr, Langhorne — photo 3"
+          "alt": "Kitchen with honey wood cabinets, black appliances and pendant lights"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "99 Hollybrooke Dr, Langhorne — photo 4"
+          "alt": "Bathroom with a pedestal sink and white fixtures"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "99 Hollybrooke Dr, Langhorne — photo 5"
+          "alt": "Carpeted lower-level room with double closet doors"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "99 Hollybrooke Dr, Langhorne — photo 6"
+          "alt": "Bedroom with a ceiling fan, made bed and armchair"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "99 Hollybrooke Dr, Langhorne — photo 7"
+          "alt": "Empty carpeted bedroom with a ceiling fan and closet"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "99 Hollybrooke Dr, Langhorne — photo 8"
+          "alt": "Bathroom with a wood vanity, large mirror and shower"
         }
       ]
     }

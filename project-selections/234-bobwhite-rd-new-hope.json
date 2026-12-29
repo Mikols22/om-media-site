@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "234 Bobwhite Rd in New Hope — listing photography for Dana Lansing, April 2022.",
+  "description": "Real estate photography of 234 Bobwhite Rd, a cream two-story home with stone accents, a rear balcony and landscaped lawn in a New Hope, PA community, listed by Dana Lansing. Photographed by OM Media.",
   "intro": [
-    "Photographed for Dana Lansing's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 234 Bobwhite Rd in April 2022.",
+    "The photos show a stone-trimmed front with an arched window, a paver driveway, a two-level rear balcony overlooking the lawn and the community's daffodil-lined entrance sign."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "234 Bobwhite Rd, New Hope — photo 1"
+          "alt": "Front of the home with an arched window framed by spring trees"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "234 Bobwhite Rd, New Hope — photo 2"
+          "alt": "Home with a two-car garage and paved driveway"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "234 Bobwhite Rd, New Hope — photo 3"
+          "alt": "Paver driveway leading out between green lawns and trees"
         },
         {
           "n": 5,
           "name": "photo-04",
-          "alt": "234 Bobwhite Rd, New Hope — photo 4"
+          "alt": "Front view of the home with landscaped beds"
         },
         {
           "n": 7,
           "name": "photo-05",
-          "alt": "234 Bobwhite Rd, New Hope — photo 5"
+          "alt": "Side view of the cream home across the lawn"
         },
         {
           "n": 8,
           "name": "photo-06",
-          "alt": "234 Bobwhite Rd, New Hope — photo 6"
+          "alt": "Rear of the home with a balcony over the patio"
         },
         {
           "n": 10,
           "name": "photo-07",
-          "alt": "234 Bobwhite Rd, New Hope — photo 7"
+          "alt": "Stone-accented front with a bay window and shrubs"
         },
         {
           "n": 11,
           "name": "photo-08",
-          "alt": "234 Bobwhite Rd, New Hope — photo 8"
+          "alt": "Community entrance sign surrounded by daffodils"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-levittown-may-2022",
-  "title": "A Home in Levittown — May 2022",
+  "title": "A Cheerful Ranch Home — Levittown",
   "type": "Commercial",
   "locality": "Levittown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Levittown, photographed in May 2022.",
+  "description": "Photography of a cheerful single-story ranch home with an open kitchen, playful kids' rooms and a fenced backyard patio in Levittown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Levittown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Levittown ranch home in May 2022.",
+    "The photos show a long driveway, a warm wood kitchen with a breakfast bar, colorful bedrooms and a patio set up for grilling."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Levittown — photo 1"
+          "alt": "Single-story ranch home with a long driveway and green front lawn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Levittown — photo 2"
+          "alt": "Living room with a leather sofa, wood floors and framed art"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "A home in Levittown — photo 3"
+          "alt": "Kitchen with wood cabinets, stainless appliances and a breakfast bar"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "A home in Levittown — photo 4"
+          "alt": "Bedroom with a clothing rack and colorful wall art"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "A home in Levittown — photo 5"
+          "alt": "Kids' room with bunk beds and bright bedding"
         },
         {
           "n": 19,
           "name": "photo-06",
-          "alt": "A home in Levittown — photo 6"
+          "alt": "Backyard patio with an umbrella table and grill"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "A home in Levittown — photo 7"
+          "alt": "Side of the home and a shed across the fenced lawn"
         },
         {
           "n": 26,
           "name": "photo-08",
-          "alt": "A home in Levittown — photo 8"
+          "alt": "Rear of the home facing the grassy fenced yard"
         }
       ]
     }

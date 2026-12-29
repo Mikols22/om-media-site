@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3786-jacob-stout-rd-doylestown",
   title: "3786 Jacob Stout Rd, Doylestown",
   description:
-    "3786 Jacob Stout Rd in Doylestown — listing photography for Robyn O'Hara, March 2022.",
+    "Real estate photography of 3786 Jacob Stout Rd, a brick-front townhome with a picket fence, dining room with chandelier and bright tray-ceiling bedroom in Doylestown, PA, listed by Robyn O'Hara. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Robyn O'Hara's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3786 Jacob Stout Rd in March 2022.",
+    "The photos show a white picket fence and brick facade, a dining room with grey walls and a colorful rug, a bedroom with a tray ceiling and fireplace and a sunny upstairs suite.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3786 Jacob Stout Rd, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "3786 Jacob Stout Rd, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "3786 Jacob Stout Rd, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "3786 Jacob Stout Rd, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "3786 Jacob Stout Rd, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "3786 Jacob Stout Rd, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "3786 Jacob Stout Rd, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "3786 Jacob Stout Rd, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick-front townhome with a white picket fence"),
+    image("main", "02-photo-02.jpg", "Dining room with a chandelier, grey walls and patterned rug"),
+    image("main", "03-photo-03.jpg", "Kitchen counter with an open cookbook and potted plant"),
+    image("main", "04-photo-04.jpg", "Bedroom with a tray ceiling, pendant light and fireplace"),
+    image("main", "05-photo-05.jpg", "Bathroom with a vanity and window shutters"),
+    image("main", "06-photo-06.jpg", "Bright bedroom with pine furniture and windows"),
+    image("main", "07-photo-07.jpg", "Hallway with framed art beside a carpeted staircase"),
+    image("main", "08-photo-08.jpg", "White garage door beside a picket fence"),
   ],
 };

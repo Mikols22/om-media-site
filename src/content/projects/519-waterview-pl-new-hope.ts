@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "519-waterview-pl-new-hope",
   title: "519 Waterview Pl, New Hope",
   description:
-    "519 Waterview Pl in New Hope — listing photography for Louise Williamson, February 2022.",
+    "Real estate photography of 519 Waterview Pl, a townhome with a fireplace living room, granite kitchen, rich wood doors and balconies in New Hope, PA, listed by Louise Williamson. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Louise Williamson's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 519 Waterview Pl in February 2022.",
+    "The photos show a living room with a white fireplace and colorful art, a granite kitchen with stainless appliances, rich wood double doors and the townhome's stacked balconies.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "519 Waterview Pl, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "519 Waterview Pl, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "519 Waterview Pl, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "519 Waterview Pl, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "519 Waterview Pl, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "519 Waterview Pl, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "519 Waterview Pl, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "519 Waterview Pl, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Row of tan townhomes with balconies behind bare trees"),
+    image("main", "02-photo-02.jpg", "Living room with a lit white fireplace and colorful artwork"),
+    image("main", "03-photo-03.jpg", "Kitchen with granite counters, stainless range and wall ovens"),
+    image("main", "04-photo-04.jpg", "Rich wood double doors"),
+    image("main", "05-photo-05.jpg", "Sitting room with a pink armchair and wood floors"),
+    image("main", "06-photo-06.jpg", "Bedroom with a wood desk and lamp"),
+    image("main", "07-photo-07.jpg", "Bathroom with a pedestal sink and tub"),
+    image("main", "08-photo-08.jpg", "Townhome rear with balconies above a two-car garage"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "8808 1st Ave in Stone Harbor — listing photography for Nicholas Giuffre, May 2022.",
+  "description": "Real estate photography of 8808 1st Ave, a crisp white coastal home with a private pool, rooftop deck and bay views in Stone Harbor, NJ, listed by Nicholas Giuffre. Photographed by OM Media.",
   "intro": [
-    "Photographed for Nicholas Giuffre's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 8808 1st Ave in May 2022.",
+    "The photos capture a pool deck with loungers and a cabana, a bright living room with a linear fireplace, a patterned-tile bar and a furnished rooftop deck."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "8808 1st Ave, Stone Harbor — photo 1"
+          "alt": "White modern coastal home with a garage on a Stone Harbor street"
         },
         {
           "n": 19,
           "name": "photo-02",
-          "alt": "8808 1st Ave, Stone Harbor — photo 2"
+          "alt": "Coastal artwork above white beadboard paneling"
         },
         {
           "n": 37,
           "name": "photo-03",
-          "alt": "8808 1st Ave, Stone Harbor — photo 3"
+          "alt": "Woven chair and basket beside a sunny window"
         },
         {
           "n": 55,
           "name": "photo-04",
-          "alt": "8808 1st Ave, Stone Harbor — photo 4"
+          "alt": "Rear pool and spa with lounge chairs and a white cabana"
         },
         {
           "n": 74,
           "name": "photo-05",
-          "alt": "8808 1st Ave, Stone Harbor — photo 5"
+          "alt": "Living room with a grey sectional, linear fireplace and walls of windows"
         },
         {
           "n": 92,
           "name": "photo-06",
-          "alt": "8808 1st Ave, Stone Harbor — photo 6"
+          "alt": "Balcony seating with a view over the water"
         },
         {
           "n": 110,
           "name": "photo-07",
-          "alt": "8808 1st Ave, Stone Harbor — photo 7"
+          "alt": "Wet bar with navy cabinets and a bold blue-and-white tile backsplash"
         },
         {
           "n": 128,
           "name": "photo-08",
-          "alt": "8808 1st Ave, Stone Harbor — photo 8"
+          "alt": "Rooftop deck with outdoor seating and views over neighboring rooftops"
         }
       ]
     }

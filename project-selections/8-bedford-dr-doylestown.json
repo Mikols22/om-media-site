@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "8 Bedford Dr in Doylestown — listing photography for Dana Lansing, May 2022.",
+  "description": "Real estate photography of 8 Bedford Dr, a white farmhouse-style home on a wooded lot with a brick fireplace and spa-like bath in Doylestown, PA, listed by Dana Lansing. Photographed by OM Media.",
   "intro": [
-    "Photographed for Dana Lansing's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 8 Bedford Dr in May 2022.",
+    "Highlights include a brick fireplace beside the open kitchen, a window-lined landing, a freestanding tub and a lush green yard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "8 Bedford Dr, Doylestown — photo 1"
+          "alt": "White farmhouse-style home with a metal-roofed wing set on a green lawn among tall trees"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "8 Bedford Dr, Doylestown — photo 2"
+          "alt": "Open living area with a brick fireplace and a view through to the kitchen"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "8 Bedford Dr, Doylestown — photo 3"
+          "alt": "Kitchen with white cabinets, a dark island and statement artwork on the wall"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "8 Bedford Dr, Doylestown — photo 4"
+          "alt": "Upper landing with a row of windows looking out to the trees"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "8 Bedford Dr, Doylestown — photo 5"
+          "alt": "Bedroom with a desk, ceiling fan and a window to the woods"
         },
         {
           "n": 34,
           "name": "photo-06",
-          "alt": "8 Bedford Dr, Doylestown — photo 6"
+          "alt": "Bathroom with a freestanding soaking tub, marble tile and brass fixtures"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "8 Bedford Dr, Doylestown — photo 7"
+          "alt": "Unfinished basement with utility shelving and mechanicals"
         },
         {
           "n": 47,
           "name": "photo-08",
-          "alt": "8 Bedford Dr, Doylestown — photo 8"
+          "alt": "Rear of the white home with a deck overlooking the wooded yard"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1903 Rose Valley Way in Ambler — listing photography for Wendie Steffens, March 2022.",
+  "description": "Real estate photography of 1903 Rose Valley Way, a brick colonial with a fireplace living room, bright bedrooms and a garden yard in Ambler, PA, listed by Wendie Steffens. Photographed by OM Media.",
   "intro": [
-    "Photographed for Wendie Steffens's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1903 Rose Valley Way in March 2022.",
+    "The photos show a brick facade with dormers behind a picket fence, a living room with a white fireplace, sunny bedrooms with wood floors and a garden with a tent pavilion."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1903 Rose Valley Way, Ambler — photo 1"
+          "alt": "Brick colonial behind a wood picket fence and evergreens"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "1903 Rose Valley Way, Ambler — photo 2"
+          "alt": "Brick home with dormer windows and a front garden"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "1903 Rose Valley Way, Ambler — photo 3"
+          "alt": "Living room with a white fireplace and armchairs"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "1903 Rose Valley Way, Ambler — photo 4"
+          "alt": "Bedroom with wood floors and blue walls"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "1903 Rose Valley Way, Ambler — photo 5"
+          "alt": "Bedroom with a desk and floral curtains"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "1903 Rose Valley Way, Ambler — photo 6"
+          "alt": "Bathroom with a vanity and floral window treatment"
         },
         {
           "n": 41,
           "name": "photo-07",
-          "alt": "1903 Rose Valley Way, Ambler — photo 7"
+          "alt": "Side garden path leading to a white pavilion tent"
         },
         {
           "n": 48,
           "name": "photo-08",
-          "alt": "1903 Rose Valley Way, Ambler — photo 8"
+          "alt": "Rear of the brick home with a fenced yard"
         }
       ]
     }

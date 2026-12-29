@@ -11,9 +11,10 @@
     "Food photography",
     "Restaurant photography"
   ],
-  "description": "A vintage truck turned into a mobile bar, photographed at a farm in Perkasie.",
+  "description": "Event photography of a vintage truck converted into a mobile bar at Bishop Estate Vineyard and Winery in Perkasie, PA, photographed by OM Media.",
   "intro": [
-    "An old flatbed truck rebuilt as a bar, shot on the farm where it lives — the truck, the setup and the drinks."
+    "OM Media photographed this mobile bar at Bishop Estate Vineyard and Winery in April 2022.",
+    "The photos show the weathered vintage truck, the winery sign, a lively patio crowd and the rustic barn-wood tasting room."
   ],
   "shoots": [
     {
@@ -28,32 +29,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Mobile Bar — Perkasie — photo 1"
+          "alt": "Weathered vintage red truck converted into a mobile bar on the lawn"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A Mobile Bar — Perkasie — photo 2"
+          "alt": "Bishop Estate Vineyard and Winery sign beside an Open flag"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "A Mobile Bar — Perkasie — photo 3"
+          "alt": "Guests gathered at tables on the winery patio"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "A Mobile Bar — Perkasie — photo 4"
+          "alt": "Barn-wood wall with sliding doors and a rustic chandelier"
         },
         {
           "n": 25,
           "name": "photo-05",
-          "alt": "A Mobile Bar — Perkasie — photo 5"
+          "alt": "Dimly lit rustic bar interior"
         },
         {
           "n": 31,
           "name": "photo-06",
-          "alt": "A Mobile Bar — Perkasie — photo 6"
+          "alt": "Guests chatting at a table with the patio and trucks behind them"
         }
       ]
     }

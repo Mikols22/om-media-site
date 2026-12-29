@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "541 Gilbert St in Media — listing photography for Caryn Black, April 2022.",
+  "description": "Real estate photography of 541 Gilbert St, a two-story home with a front porch, white kitchen with granite island and bright bedrooms in Media, PA, listed by Caryn Black. Photographed by OM Media.",
   "intro": [
-    "Photographed for Caryn Black's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 541 Gilbert St in April 2022.",
+    "The photos show a welcoming covered porch, a white kitchen with a stainless hood and granite island, a two-story foyer with a chandelier and a deck overlooking the backyard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "541 Gilbert St, Media — photo 1"
+          "alt": "Covered front porch with white railings and a red door"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "541 Gilbert St, Media — photo 2"
+          "alt": "White kitchen with a stainless range hood and window"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "541 Gilbert St, Media — photo 3"
+          "alt": "Kitchen island with granite counters and stools beside the family room"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "541 Gilbert St, Media — photo 4"
+          "alt": "Two-story foyer with a chandelier and glass-paned doors"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "541 Gilbert St, Media — photo 5"
+          "alt": "Bathroom with a white vanity and black mirror"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "541 Gilbert St, Media — photo 6"
+          "alt": "Bathroom with a tiled shower and tub"
         },
         {
           "n": 41,
           "name": "photo-07",
-          "alt": "541 Gilbert St, Media — photo 7"
+          "alt": "Stairway with white railings and carpeted steps"
         },
         {
           "n": 48,
           "name": "photo-08",
-          "alt": "541 Gilbert St, Media — photo 8"
+          "alt": "Rear of the home with a deck above the green lawn"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "62-dogwood-hill-princeton",
   title: "62 Dogwood Hill, Princeton",
   description:
-    "62 Dogwood Hill in Princeton — listing photography for Amanda Botwood, April 2022.",
+    "Real estate photography of 62 Dogwood Hill, a white colonial with an in-ground pool, skylit kitchen and media room on a wooded lot in Princeton, NJ, listed by Amanda Botwood. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Amanda Botwood's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 62 Dogwood Hill in April 2022.",
+    "Highlights include an aerial view of the pool and grounds, a skylit white kitchen with a beamed ceiling, a living room with a fireplace and a navy-walled media room.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "62 Dogwood Hill, Princeton — photo 1"),
-    image("main", "02-photo-02.jpg", "62 Dogwood Hill, Princeton — photo 2"),
-    image("main", "03-photo-03.jpg", "62 Dogwood Hill, Princeton — photo 3"),
-    image("main", "04-photo-04.jpg", "62 Dogwood Hill, Princeton — photo 4"),
-    image("main", "05-photo-05.jpg", "62 Dogwood Hill, Princeton — photo 5"),
-    image("main", "06-photo-06.jpg", "62 Dogwood Hill, Princeton — photo 6"),
-    image("main", "07-photo-07.jpg", "62 Dogwood Hill, Princeton — photo 7"),
-    image("main", "08-photo-08.jpg", "62 Dogwood Hill, Princeton — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the home and in-ground pool among the trees"),
+    image("main", "02-photo-02.jpg", "White kitchen with skylights, beams and a large island"),
+    image("main", "03-photo-03.jpg", "Breakfast area with a round table and blue velvet chairs"),
+    image("main", "04-photo-04.jpg", "Living room with a wood-paneled ceiling and fireplace"),
+    image("main", "05-photo-05.jpg", "Media room with a navy accent wall and large television"),
+    image("main", "06-photo-06.jpg", "Bathroom with a wood vanity and double mirrors"),
+    image("main", "07-photo-07.jpg", "White colonial with a side garage and landscaped beds"),
+    image("main", "08-photo-08.jpg", "Front of the home across a broad lawn with mature trees"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "225 Rose Ln in Haverford — listing photography for Cary Simons, April 2022.",
+  "description": "Real estate photography of 225 Rose Ln, a brick colonial with a blue fireplace room, marble spa bath and custom walk-in closet on wooded grounds in Haverford, PA, listed by Cary Simons. Photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 225 Rose Ln in April 2022.",
+    "Standouts include a soft blue living room with a white fireplace, a marble shower with a freestanding tub, a fitted walk-in closet and a backyard play set among tall pines."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "225 Rose Ln, Haverford — photo 1"
+          "alt": "Brick colonial behind a green lawn and tall trees"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "225 Rose Ln, Haverford — photo 2"
+          "alt": "Backyard with a wooden play set and the brick home beyond"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "225 Rose Ln, Haverford — photo 3"
+          "alt": "Bathroom corner with a soaking tub and potted plant"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "225 Rose Ln, Haverford — photo 4"
+          "alt": "Living room with blue walls, a white fireplace and wood floors"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "225 Rose Ln, Haverford — photo 5"
+          "alt": "Marble shower with glass door and walk-in closet beyond"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "225 Rose Ln, Haverford — photo 6"
+          "alt": "Main bedroom with white bedding, dresser and television"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "225 Rose Ln, Haverford — photo 7"
+          "alt": "Bathroom with a freestanding tub and marble-look shower"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "225 Rose Ln, Haverford — photo 8"
+          "alt": "Custom walk-in closet with shelving and hanging space"
         }
       ]
     }

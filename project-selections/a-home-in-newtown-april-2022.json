@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-newtown-april-2022",
-  "title": "A Home in Newtown — April 2022",
+  "title": "A Poolside Retreat — Newtown",
   "type": "Commercial",
   "locality": "Newtown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Newtown, photographed in April 2022.",
+  "description": "Photography of a family home with a free-form pool, a cheerful bar with pink stools and a wooded backyard in Newtown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Newtown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Newtown home in April 2022.",
+    "The photos show a kitchen with a stainless range hood, a breakfast bar lined with pink stools, calm bedrooms and a curving pool and spa behind the house."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Newtown — photo 1"
+          "alt": "Home with a three-car garage and curving driveway among spring trees"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A home in Newtown — photo 2"
+          "alt": "Bar area with pink stools, wood stairs and a wall-mounted television"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "A home in Newtown — photo 3"
+          "alt": "Kitchen with a stainless range hood, wood-framed windows and granite counters"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "A home in Newtown — photo 4"
+          "alt": "Bedroom with a pale yellow bed and blue headboard"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "A home in Newtown — photo 5"
+          "alt": "Bedroom with floral bedding and wood furniture"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "A home in Newtown — photo 6"
+          "alt": "Bathroom with a white vanity and walk-in shower"
         },
         {
           "n": 42,
           "name": "photo-07",
-          "alt": "A home in Newtown — photo 7"
+          "alt": "Wooded backyard with green lawn"
         },
         {
           "n": 49,
           "name": "photo-08",
-          "alt": "A home in Newtown — photo 8"
+          "alt": "Free-form pool and spa beside the deck and screened porch"
         }
       ]
     }

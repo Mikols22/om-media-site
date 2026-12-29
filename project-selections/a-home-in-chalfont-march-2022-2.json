@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-chalfont-march-2022-2",
-  "title": "A Home in Chalfont — March 2022 (2)",
+  "title": "A Country Home with Split-Rail Pastures — Chalfont",
   "type": "Commercial",
   "locality": "Chalfont, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Chalfont, photographed in March 2022.",
+  "description": "Photography of a country home with split-rail fenced pastures, a skylit vaulted bedroom and a rich red family room in Chalfont, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Chalfont: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Chalfont country home in March 2022.",
+    "The photos show split-rail fencing along open fields, a sage green bedroom, a vaulted suite with skylights, a kitchen and dining area with a chandelier and a cozy family room with deep red walls."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Chalfont — photo 1"
+          "alt": "Split-rail fence along an open grassy field"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A home in Chalfont — photo 2"
+          "alt": "Entry hallway with wood floors and a door to the yard"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "A home in Chalfont — photo 3"
+          "alt": "Bedroom with sage green walls and a ceiling fan"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "A home in Chalfont — photo 4"
+          "alt": "Vaulted bedroom with skylights and glass doors"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "A home in Chalfont — photo 5"
+          "alt": "Vaulted dressing area with a chandelier and wardrobe"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "A home in Chalfont — photo 6"
+          "alt": "Kitchen and dining area with a wood table and chandelier"
         },
         {
           "n": 38,
           "name": "photo-07",
-          "alt": "A home in Chalfont — photo 7"
+          "alt": "Family room with deep red walls and a leather sofa"
         },
         {
           "n": 44,
           "name": "photo-08",
-          "alt": "A home in Chalfont — photo 8"
+          "alt": "Long tree-lined driveway between fenced fields"
         }
       ]
     }

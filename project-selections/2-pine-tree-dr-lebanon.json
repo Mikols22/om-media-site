@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2 Pine Tree Dr in Lebanon — listing photography for Devon LeCompte, March 2022.",
+  "description": "Real estate photography of 2 Pine Tree Dr, a yellow colonial with a cherry-wood kitchen, a vaulted living room and a large rear deck in Lebanon, NJ, listed by Devon LeCompte. Photographed by OM Media.",
   "intro": [
-    "Photographed for Devon LeCompte's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2 Pine Tree Dr in March 2022.",
+    "The photos show a foyer with a white staircase, a kitchen with cherry cabinets and glass-front uppers, a sunny living room with a grand piano and a wide deck set up for outdoor dining."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2 Pine Tree Dr, Lebanon — photo 1"
+          "alt": "Yellow colonial on a broad lawn"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "2 Pine Tree Dr, Lebanon — photo 2"
+          "alt": "Foyer with a white staircase and wood floors leading to the dining room"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "2 Pine Tree Dr, Lebanon — photo 3"
+          "alt": "Kitchen with cherry cabinets, glass-front uppers and stainless appliances"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "2 Pine Tree Dr, Lebanon — photo 4"
+          "alt": "Living room with leather sofas, a piano and large windows"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "2 Pine Tree Dr, Lebanon — photo 5"
+          "alt": "Main bedroom with wood floors and windows on two sides"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "2 Pine Tree Dr, Lebanon — photo 6"
+          "alt": "Bedroom with a ceiling fan and white bedding"
         },
         {
           "n": 41,
           "name": "photo-07",
-          "alt": "2 Pine Tree Dr, Lebanon — photo 7"
+          "alt": "Bathroom with a long vanity and mirror"
         },
         {
           "n": 48,
           "name": "photo-08",
-          "alt": "2 Pine Tree Dr, Lebanon — photo 8"
+          "alt": "Rear deck with patio furniture beside the yellow siding"
         }
       ]
     }

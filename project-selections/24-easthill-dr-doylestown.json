@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "24 Easthill Dr in Doylestown — listing photography for Amy Emery, April 2022.",
+  "description": "Real estate photography of 24 Easthill Dr, a stone-accented home with a copper-sink kitchen, a fireplace sunroom and a garden water feature in Doylestown, PA, listed by Amy Emery. Photographed by OM Media.",
   "intro": [
-    "Photographed for Amy Emery's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 24 Easthill Dr in April 2022.",
+    "The photos show a kitchen with a copper farmhouse sink and blue island, a screened porch with a beamed ceiling and stone fireplace, and a rock-lined stream garden."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "24 Easthill Dr, Doylestown — photo 1"
+          "alt": "Home with a stone pathway and mature trees"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "24 Easthill Dr, Doylestown — photo 2"
+          "alt": "Laundry room with white cabinets and front-loading machines"
         },
         {
           "n": 24,
           "name": "photo-03",
-          "alt": "24 Easthill Dr, Doylestown — photo 3"
+          "alt": "Bedroom seen through a doorway under a star pendant"
         },
         {
           "n": 35,
           "name": "photo-04",
-          "alt": "24 Easthill Dr, Doylestown — photo 4"
+          "alt": "Powder room with a wood mirror and pendant light"
         },
         {
           "n": 46,
           "name": "photo-05",
-          "alt": "24 Easthill Dr, Doylestown — photo 5"
+          "alt": "Kitchen with a copper farmhouse sink, blue island and wood counters"
         },
         {
           "n": 57,
           "name": "photo-06",
-          "alt": "24 Easthill Dr, Doylestown — photo 6"
+          "alt": "Screened porch with a beamed wood ceiling and stone fireplace"
         },
         {
           "n": 69,
           "name": "photo-07",
-          "alt": "24 Easthill Dr, Doylestown — photo 7"
+          "alt": "Screened porch exterior with a stone chimney"
         },
         {
           "n": 80,
           "name": "photo-08",
-          "alt": "24 Easthill Dr, Doylestown — photo 8"
+          "alt": "Rock-lined stream and stone path in the garden"
         }
       ]
     }

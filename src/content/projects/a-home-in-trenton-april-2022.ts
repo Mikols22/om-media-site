@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-trenton-april-2022",
-  title: "A Home in Trenton — April 2022",
+  title: "A Brick Townhome with a White Kitchen — Trenton",
   description:
-    "A home in Trenton, photographed in April 2022.",
+    "Photography of a brick townhome with a fireplace living room, a white kitchen with a large island and a patio garden in Trenton, NJ, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Trenton: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Trenton townhome in April 2022.",
+    "Highlights include a living room with a white fireplace, a bright white kitchen with an island and pendant lights, a wallpapered powder room and a furnished rear patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Trenton — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Trenton — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Trenton — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Trenton — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Trenton — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Trenton — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Trenton — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Trenton — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick townhome with landscaped front garden"),
+    image("main", "02-photo-02.jpg", "Living room with a white fireplace and wall-mounted television"),
+    image("main", "03-photo-03.jpg", "Dining area beside the white kitchen with a chandelier"),
+    image("main", "04-photo-04.jpg", "White kitchen with a large island, quartz counters and pendant lights"),
+    image("main", "05-photo-05.jpg", "Powder room with birch-tree wallpaper and a vessel sink"),
+    image("main", "06-photo-06.jpg", "Walk-in closet with built-in shelving"),
+    image("main", "07-photo-07.jpg", "Bedroom with soft pink walls and a patterned rug"),
+    image("main", "08-photo-08.jpg", "Rear patio with orange-cushioned chairs"),
   ],
 };

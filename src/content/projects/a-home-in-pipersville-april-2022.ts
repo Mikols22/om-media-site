@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-pipersville-april-2022",
-  title: "A Home in Pipersville — April 2022",
+  title: "A Bright New Farmhouse — Pipersville",
   description:
-    "A home in Pipersville, photographed in April 2022.",
+    "Photography of a bright white new-construction farmhouse with a navy-accented kitchen, freestanding tub and wide lawn in Pipersville, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Pipersville: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Pipersville farmhouse in April 2022.",
+    "Highlights include a white staircase, a kitchen with a navy island, a freestanding soaking tub and a broad green lawn behind the house.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Pipersville — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Pipersville — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Pipersville — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Pipersville — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Pipersville — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Pipersville — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Pipersville — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Pipersville — photo 8"),
+    image("main", "01-photo-01.jpg", "White farmhouse with a covered porch and dark accents set on a wide lawn"),
+    image("main", "02-photo-02.jpg", "White staircase with natural wood treads"),
+    image("main", "03-photo-03.jpg", "White kitchen with a navy island and stainless range hood"),
+    image("main", "04-photo-04.jpg", "Kitchen cabinetry with glass-front uppers and stainless refrigerator"),
+    image("main", "05-photo-05.jpg", "Bathroom vanity with a marble top and mirror"),
+    image("main", "06-photo-06.jpg", "Freestanding oval tub beneath a window looking onto the fields"),
+    image("main", "07-photo-07.jpg", "Laundry room with a window to the lawn"),
+    image("main", "08-photo-08.jpg", "Rear of the white farmhouse across a large green yard"),
   ],
 };

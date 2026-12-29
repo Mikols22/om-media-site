@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "266 Parkridge Dr in Perkasie — listing photography for Clinton Polchan, February 2022.",
+  "description": "Real estate photography of 266 Parkridge Dr, a colonial with a stone fireplace family room, white kitchen and sliding doors to a large yard in Perkasie, PA, listed by Clinton Polchan. Photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 266 Parkridge Dr in February 2022.",
+    "The photos show a bright living room, a white kitchen with black counters, a breakfast area with sliding doors, a family room with a stone fireplace and a spacious backyard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "266 Parkridge Dr, Perkasie — photo 1"
+          "alt": "Colonial home with a two-car garage and front lawn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "266 Parkridge Dr, Perkasie — photo 2"
+          "alt": "Living room with carpet and a staircase"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "266 Parkridge Dr, Perkasie — photo 3"
+          "alt": "White kitchen with black counters and stainless appliances"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "266 Parkridge Dr, Perkasie — photo 4"
+          "alt": "Breakfast area with sliding doors and kitchen"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "266 Parkridge Dr, Perkasie — photo 5"
+          "alt": "Laundry room with white cabinets and washer"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "266 Parkridge Dr, Perkasie — photo 6"
+          "alt": "Family room with a stone fireplace"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "266 Parkridge Dr, Perkasie — photo 7"
+          "alt": "Bedroom with green carpet and two windows"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "266 Parkridge Dr, Perkasie — photo 8"
+          "alt": "Large backyard with mature trees"
         }
       ]
     }

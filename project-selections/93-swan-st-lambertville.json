@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "93 Swan St in Lambertville — listing photography for Stefan Dahlmark, April 2022.",
+  "description": "Real estate photography of 93 Swan St, a modern two-tone home with an open living room, landscaped terraces and a private patio in Lambertville, NJ, listed by Stefan Dahlmark. Photographed by OM Media.",
   "intro": [
-    "Photographed for Stefan Dahlmark's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 93 Swan St in April 2022.",
+    "The photos show a bright open living room with a leather sofa, a fenced patio with blue outdoor seating, timber-terraced gardens and a striking black-and-white exterior."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "93 Swan St, Lambertville — photo 1"
+          "alt": "Open living room with a black leather sofa, a staircase and wood floors"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "93 Swan St, Lambertville — photo 2"
+          "alt": "Fenced patio with a blue outdoor sectional"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "93 Swan St, Lambertville — photo 3"
+          "alt": "Timber-terraced garden steps leading up the hillside"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "93 Swan St, Lambertville — photo 4"
+          "alt": "Living room with a grey sofa and a large orange abstract painting"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "93 Swan St, Lambertville — photo 5"
+          "alt": "Bedroom with white bedding and a wall-mounted television"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "93 Swan St, Lambertville — photo 6"
+          "alt": "Bedroom with a desk, dresser and wood floors"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "93 Swan St, Lambertville — photo 7"
+          "alt": "Modern black-and-white exterior with planters and a stone walkway"
         },
         {
           "n": 27,
           "name": "photo-08",
-          "alt": "93 Swan St, Lambertville — photo 8"
+          "alt": "Two-tone home with a balcony above landscaped garden beds"
         }
       ]
     }

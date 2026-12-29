@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3786 Jacob Stout Rd in Doylestown — listing photography for Robyn O'Hara, March 2022.",
+  "description": "Real estate photography of 3786 Jacob Stout Rd, a brick-front townhome with a picket fence, dining room with chandelier and bright tray-ceiling bedroom in Doylestown, PA, listed by Robyn O'Hara. Photographed by OM Media.",
   "intro": [
-    "Photographed for Robyn O'Hara's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3786 Jacob Stout Rd in March 2022.",
+    "The photos show a white picket fence and brick facade, a dining room with grey walls and a colorful rug, a bedroom with a tray ceiling and fireplace and a sunny upstairs suite."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3786 Jacob Stout Rd, Doylestown — photo 1"
+          "alt": "Brick-front townhome with a white picket fence"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "3786 Jacob Stout Rd, Doylestown — photo 2"
+          "alt": "Dining room with a chandelier, grey walls and patterned rug"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "3786 Jacob Stout Rd, Doylestown — photo 3"
+          "alt": "Kitchen counter with an open cookbook and potted plant"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "3786 Jacob Stout Rd, Doylestown — photo 4"
+          "alt": "Bedroom with a tray ceiling, pendant light and fireplace"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "3786 Jacob Stout Rd, Doylestown — photo 5"
+          "alt": "Bathroom with a vanity and window shutters"
         },
         {
           "n": 24,
           "name": "photo-06",
-          "alt": "3786 Jacob Stout Rd, Doylestown — photo 6"
+          "alt": "Bright bedroom with pine furniture and windows"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "3786 Jacob Stout Rd, Doylestown — photo 7"
+          "alt": "Hallway with framed art beside a carpeted staircase"
         },
         {
           "n": 33,
           "name": "photo-08",
-          "alt": "3786 Jacob Stout Rd, Doylestown — photo 8"
+          "alt": "White garage door beside a picket fence"
         }
       ]
     }

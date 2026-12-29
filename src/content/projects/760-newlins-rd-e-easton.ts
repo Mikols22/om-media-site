@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "760-newlins-rd-e-easton",
   title: "760 Newlins Rd E, Easton",
   description:
-    "760 Newlins Rd E in Easton — listing photography for Katie Werner, March 2022.",
+    "Real estate photography of 760 Newlins Rd E, an estate home with a circular drive, chef's kitchen, two-story arched windows and a tennis court in Easton, PA, listed by Katie Werner. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Katie Werner's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 760 Newlins Rd E in March 2022.",
+    "The photos capture aerial views of the circular drive and grounds, a white kitchen with an island hood, a family room with a fireplace, a two-story great room with arched windows and a private tennis court.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "760 Newlins Rd E, Easton — photo 1"),
-    image("main", "02-photo-02.jpg", "760 Newlins Rd E, Easton — photo 2"),
-    image("main", "03-photo-03.jpg", "760 Newlins Rd E, Easton — photo 3"),
-    image("main", "04-photo-04.jpg", "760 Newlins Rd E, Easton — photo 4"),
-    image("main", "05-photo-05.jpg", "760 Newlins Rd E, Easton — photo 5"),
-    image("main", "06-photo-06.jpg", "760 Newlins Rd E, Easton — photo 6"),
-    image("main", "07-photo-07.jpg", "760 Newlins Rd E, Easton — photo 7"),
-    image("main", "08-photo-08.jpg", "760 Newlins Rd E, Easton — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the estate home with arched windows and a circular drive"),
+    image("main", "02-photo-02.jpg", "Aerial view of the home and grounds in the countryside"),
+    image("main", "03-photo-03.jpg", "White kitchen with a large island, stainless hood and double ovens"),
+    image("main", "04-photo-04.jpg", "Room with French doors to the backyard"),
+    image("main", "05-photo-05.jpg", "Family room with a fireplace and built-in shelving"),
+    image("main", "06-photo-06.jpg", "Bedroom with a canopy bed and pink bedding"),
+    image("main", "07-photo-07.jpg", "Two-story great room with arched windows viewed from above"),
+    image("main", "08-photo-08.jpg", "Aerial view of the home and its tennis court"),
   ],
 };

@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-pipersville-april-2022-2",
-  title: "A Home in Pipersville — April 2022 (2)",
+  title: "A Sunlit Ranch with a Patio — Pipersville",
   description:
-    "A home in Pipersville, photographed in April 2022.",
+    "Photography of a ranch-style home with a vaulted wood ceiling, warm maple kitchen and sunroom patio in Pipersville, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Pipersville: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Pipersville home in April 2022.",
+    "Standouts include a living room under a tongue-and-groove wood ceiling, a maple kitchen with a breakfast area, a bedroom with a bold blue rug and a stone patio off the sunroom.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Pipersville — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Pipersville — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Pipersville — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Pipersville — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Pipersville — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Pipersville — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Pipersville — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Pipersville — photo 8"),
+    image("main", "01-photo-01.jpg", "Ranch-style home with a two-car garage and long driveway"),
+    image("main", "02-photo-02.jpg", "Living room with a vaulted wood ceiling and white sofa"),
+    image("main", "03-photo-03.jpg", "Maple kitchen with stainless appliances and a breakfast table"),
+    image("main", "04-photo-04.jpg", "Bedroom with a blue rug, ceiling fan and checked bedding"),
+    image("main", "05-photo-05.jpg", "Bathroom with a tub and shower"),
+    image("main", "06-photo-06.jpg", "Rear of the home with a patio and green lawn"),
+    image("main", "07-photo-07.jpg", "Sunroom and patio with outdoor furniture"),
+    image("main", "08-photo-08.jpg", "Tree-lined driveway entrance with a mailbox"),
   ],
 };

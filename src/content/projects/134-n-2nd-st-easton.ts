@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "134-n-2nd-st-easton",
   title: "134 N 2nd St, Easton",
   description:
-    "134 N 2nd St in Easton — listing photography for Devon LeCompte, March 2022.",
+    "Real estate photography of 134 N 2nd St, a historic brick rowhome with original woodwork, bold green and blue accent rooms and city views in downtown Easton, PA, listed by Devon LeCompte. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Devon LeCompte's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 134 N 2nd St in March 2022.",
+    "The photos show aerial views over Easton, rich wood trim and pocket doors, a kitchen with a lime green accent wall and chalkboard, a navy bedroom and a bath with green tile.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "134 N 2nd St, Easton — photo 1"),
-    image("main", "02-photo-02.jpg", "134 N 2nd St, Easton — photo 2"),
-    image("main", "03-photo-03.jpg", "134 N 2nd St, Easton — photo 3"),
-    image("main", "04-photo-04.jpg", "134 N 2nd St, Easton — photo 4"),
-    image("main", "05-photo-05.jpg", "134 N 2nd St, Easton — photo 5"),
-    image("main", "06-photo-06.jpg", "134 N 2nd St, Easton — photo 6"),
-    image("main", "07-photo-07.jpg", "134 N 2nd St, Easton — photo 7"),
-    image("main", "08-photo-08.jpg", "134 N 2nd St, Easton — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view over downtown Easton's rooftops toward the hills"),
+    image("main", "02-photo-02.jpg", "Tall brick rowhome facade"),
+    image("main", "03-photo-03.jpg", "Kitchen with a lime green wall, chalkboard and wood staircase"),
+    image("main", "04-photo-04.jpg", "Dining room framed by dark wood trim and pocket doors"),
+    image("main", "05-photo-05.jpg", "Kitchen with stainless counters and open shelving"),
+    image("main", "06-photo-06.jpg", "Bedroom with navy blue walls and bay windows"),
+    image("main", "07-photo-07.jpg", "Bathroom with lime green tile and a wood vanity"),
+    image("main", "08-photo-08.jpg", "Room with wood floors and original dark wood doors"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "105-ballek-rd-riegelsville",
   title: "105 Ballek Rd, Riegelsville",
   description:
-    "105 Ballek Rd in Riegelsville — listing photography for Katie Werner, March 2022.",
+    "Real estate photography of 105 Ballek Rd, a white farmhouse on wooded acreage with a coffered-ceiling kitchen, outbuildings and a rear deck in Riegelsville, PA, listed by Katie Werner. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Katie Werner's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 105 Ballek Rd in March 2022.",
+    "The photos show the farmhouse and outbuildings from the air, a kitchen under a coffered ceiling, sunny rooms with wood floors and a wooden deck tucked against the hillside.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "105 Ballek Rd, Riegelsville — photo 1"),
-    image("main", "02-photo-02.jpg", "105 Ballek Rd, Riegelsville — photo 2"),
-    image("main", "03-photo-03.jpg", "105 Ballek Rd, Riegelsville — photo 3"),
-    image("main", "04-photo-04.jpg", "105 Ballek Rd, Riegelsville — photo 4"),
-    image("main", "05-photo-05.jpg", "105 Ballek Rd, Riegelsville — photo 5"),
-    image("main", "06-photo-06.jpg", "105 Ballek Rd, Riegelsville — photo 6"),
-    image("main", "07-photo-07.jpg", "105 Ballek Rd, Riegelsville — photo 7"),
-    image("main", "08-photo-08.jpg", "105 Ballek Rd, Riegelsville — photo 8"),
+    image("main", "01-photo-01.jpg", "White farmhouse with landscaped gardens and evergreens"),
+    image("main", "02-photo-02.jpg", "Aerial view of the farmhouse, outbuildings and surrounding fields"),
+    image("main", "03-photo-03.jpg", "Kitchen with a coffered ceiling and window"),
+    image("main", "04-photo-04.jpg", "Detached garage and stone outbuilding on the drive"),
+    image("main", "05-photo-05.jpg", "Bathroom with a tub, shower curtain and vanity"),
+    image("main", "06-photo-06.jpg", "Bright room with wood floors and two windows"),
+    image("main", "07-photo-07.jpg", "Bathroom with a pedestal sink and white fixtures"),
+    image("main", "08-photo-08.jpg", "Rear deck and stairs beside a shingled outbuilding"),
   ],
 };

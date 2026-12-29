@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "266-parkridge-dr-perkasie",
   title: "266 Parkridge Dr, Perkasie",
   description:
-    "266 Parkridge Dr in Perkasie — listing photography for Clinton Polchan, February 2022.",
+    "Real estate photography of 266 Parkridge Dr, a colonial with a stone fireplace family room, white kitchen and sliding doors to a large yard in Perkasie, PA, listed by Clinton Polchan. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 266 Parkridge Dr in February 2022.",
+    "The photos show a bright living room, a white kitchen with black counters, a breakfast area with sliding doors, a family room with a stone fireplace and a spacious backyard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "266 Parkridge Dr, Perkasie — photo 1"),
-    image("main", "02-photo-02.jpg", "266 Parkridge Dr, Perkasie — photo 2"),
-    image("main", "03-photo-03.jpg", "266 Parkridge Dr, Perkasie — photo 3"),
-    image("main", "04-photo-04.jpg", "266 Parkridge Dr, Perkasie — photo 4"),
-    image("main", "05-photo-05.jpg", "266 Parkridge Dr, Perkasie — photo 5"),
-    image("main", "06-photo-06.jpg", "266 Parkridge Dr, Perkasie — photo 6"),
-    image("main", "07-photo-07.jpg", "266 Parkridge Dr, Perkasie — photo 7"),
-    image("main", "08-photo-08.jpg", "266 Parkridge Dr, Perkasie — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home with a two-car garage and front lawn"),
+    image("main", "02-photo-02.jpg", "Living room with carpet and a staircase"),
+    image("main", "03-photo-03.jpg", "White kitchen with black counters and stainless appliances"),
+    image("main", "04-photo-04.jpg", "Breakfast area with sliding doors and kitchen"),
+    image("main", "05-photo-05.jpg", "Laundry room with white cabinets and washer"),
+    image("main", "06-photo-06.jpg", "Family room with a stone fireplace"),
+    image("main", "07-photo-07.jpg", "Bedroom with green carpet and two windows"),
+    image("main", "08-photo-08.jpg", "Large backyard with mature trees"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1006 W Oregon Ave in Philadelphia — listing photography for Juliana Martell, February 2022.",
+  "description": "Real estate photography of 1006 W Oregon Ave, a brick rowhome with wood floors, an updated kitchen and a rear deck in South Philadelphia, PA, listed by Juliana Martell. Photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1006 W Oregon Ave in February 2022.",
+    "The photos show a brick facade, bright rooms with wood floors and rich red doors, a kitchen with black appliances and a deck overlooking the neighborhood."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1006 W Oregon Ave, Philadelphia — photo 1"
+          "alt": "Brick rowhome with a front garden and steps"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "1006 W Oregon Ave, Philadelphia — photo 2"
+          "alt": "Brick entry with a glass storm door"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "1006 W Oregon Ave, Philadelphia — photo 3"
+          "alt": "Empty living room with wood floors"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "1006 W Oregon Ave, Philadelphia — photo 4"
+          "alt": "Kitchen with black appliances and wood floors"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "1006 W Oregon Ave, Philadelphia — photo 5"
+          "alt": "Hallway with red wood doors"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "1006 W Oregon Ave, Philadelphia — photo 6"
+          "alt": "Bedroom with wood floors and a window"
         },
         {
           "n": 29,
           "name": "photo-07",
-          "alt": "1006 W Oregon Ave, Philadelphia — photo 7"
+          "alt": "Rear deck with white railings overlooking rowhomes"
         },
         {
           "n": 34,
           "name": "photo-08",
-          "alt": "1006 W Oregon Ave, Philadelphia — photo 8"
+          "alt": "Rear of the home with a deck"
         }
       ]
     }

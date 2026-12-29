@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-doylestown-february-2022",
-  "title": "A Home in Doylestown — February 2022",
+  "title": "A Farmhouse with a Timber-Beamed Kitchen — Doylestown",
   "type": "Commercial",
   "locality": "Doylestown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Doylestown, photographed in February 2022.",
+  "description": "Photography of a classic farmhouse with a timber-beamed kitchen, a red barn, a pergola and gracious lawns in Doylestown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Doylestown farmhouse in February 2022.",
+    "The photos show a kitchen under exposed timber beams with wood cabinets, a vaulted beamed room, a red barn along the drive, the dormered farmhouse across its lawn and a pergola-covered patio."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Doylestown — photo 1"
+          "alt": "Kitchen with wood cabinets, exposed beams and a red door"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A home in Doylestown — photo 2"
+          "alt": "Vaulted room with exposed timber trusses and blue doors"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "A home in Doylestown — photo 3"
+          "alt": "Red barn beside a gravel driveway"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "A home in Doylestown — photo 4"
+          "alt": "Hallway with a glass door to the yard"
         },
         {
           "n": 30,
           "name": "photo-05",
-          "alt": "A home in Doylestown — photo 5"
+          "alt": "Dormered farmhouse across a broad lawn"
         },
         {
           "n": 37,
           "name": "photo-06",
-          "alt": "A home in Doylestown — photo 6"
+          "alt": "Built-in wood cabinetry with glass-front doors"
         },
         {
           "n": 45,
           "name": "photo-07",
-          "alt": "A home in Doylestown — photo 7"
+          "alt": "Farmhouse framed by evergreens"
         },
         {
           "n": 52,
           "name": "photo-08",
-          "alt": "A home in Doylestown — photo 8"
+          "alt": "Pergola over a patio beside the house"
         }
       ]
     }

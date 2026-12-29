@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1010 E Kennedy Rd in North Wales — listing photography for Ryan Cortez, March 2022.",
+  "description": "Real estate photography of 1010 E Kennedy Rd, a Cape Cod-style home with a fireplace family room, a jetted-tub bath and a finished lower level in North Wales, PA, listed by Ryan Cortez. Photographed by OM Media.",
   "intro": [
-    "Photographed for Ryan Cortez's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1010 E Kennedy Rd in March 2022.",
+    "The photos show an arched-window facade with a two-car garage, a family room with a fireplace, a main bath with a corner jetted tub and a finished lower level with a sectional."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1010 E Kennedy Rd, North Wales — photo 1"
+          "alt": "Home with an arched window and two-car garage"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "1010 E Kennedy Rd, North Wales — photo 2"
+          "alt": "Bathroom with a wood vanity and checked shower curtain"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "1010 E Kennedy Rd, North Wales — photo 3"
+          "alt": "Family room with a fireplace and red throw"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "1010 E Kennedy Rd, North Wales — photo 4"
+          "alt": "Main bathroom with a double vanity and corner jetted tub"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "1010 E Kennedy Rd, North Wales — photo 5"
+          "alt": "Bedroom with red striped bedding and a window seat"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "1010 E Kennedy Rd, North Wales — photo 6"
+          "alt": "Finished lower level with a sectional and red curtains"
         },
         {
           "n": 29,
           "name": "photo-07",
-          "alt": "1010 E Kennedy Rd, North Wales — photo 7"
+          "alt": "Powder room with a wood vanity"
         },
         {
           "n": 34,
           "name": "photo-08",
-          "alt": "1010 E Kennedy Rd, North Wales — photo 8"
+          "alt": "Rear of the home with a deck and green lawn"
         }
       ]
     }

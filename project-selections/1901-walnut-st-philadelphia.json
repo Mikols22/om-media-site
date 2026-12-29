@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1901 Walnut St in Philadelphia — listing photography for Valerie Patterson, May 2022.",
+  "description": "Real estate photography of 1901 Walnut St, a classic Rittenhouse-area residence with a grand arched entry, paneled rooms and ornate period detail in Philadelphia, PA, listed by Valerie Patterson. Photographed by OM Media.",
   "intro": [
-    "Photographed for Valerie Patterson's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1901 Walnut St in May 2022.",
+    "The photos capture its awninged arched entrance, wood floors, decorative wallpaper, a crystal chandelier and generous built-in closets."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1901 Walnut St, Philadelphia — photo 1"
+          "alt": "Arched stone entry courtyard of the 1901 Walnut St building looking up at its brick and limestone facade"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "1901 Walnut St, Philadelphia — photo 2"
+          "alt": "Green awning over the building entrance on Walnut Street with a doorman out front"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "1901 Walnut St, Philadelphia — photo 3"
+          "alt": "Panelled living room with wood floors and tall windows"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "1901 Walnut St, Philadelphia — photo 4"
+          "alt": "Entry hall with decorative wallpaper, rose-colored walls and a crystal chandelier"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "1901 Walnut St, Philadelphia — photo 5"
+          "alt": "Narrow hallway with warm walls and a lantern pendant leading to a wooden door"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "1901 Walnut St, Philadelphia — photo 6"
+          "alt": "Bright bedroom with wood floors and a wall of built-in closet doors"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "1901 Walnut St, Philadelphia — photo 7"
+          "alt": "Walk-in closet lined with white shelving"
         },
         {
           "n": 29,
           "name": "photo-08",
-          "alt": "1901 Walnut St, Philadelphia — photo 8"
+          "alt": "Brass lantern pendant against an ornate painted ceiling cornice"
         }
       ]
     }

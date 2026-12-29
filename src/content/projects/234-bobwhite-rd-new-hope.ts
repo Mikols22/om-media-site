@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "234-bobwhite-rd-new-hope",
   title: "234 Bobwhite Rd, New Hope",
   description:
-    "234 Bobwhite Rd in New Hope — listing photography for Dana Lansing, April 2022.",
+    "Real estate photography of 234 Bobwhite Rd, a cream two-story home with stone accents, a rear balcony and landscaped lawn in a New Hope, PA community, listed by Dana Lansing. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dana Lansing's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 234 Bobwhite Rd in April 2022.",
+    "The photos show a stone-trimmed front with an arched window, a paver driveway, a two-level rear balcony overlooking the lawn and the community's daffodil-lined entrance sign.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "234 Bobwhite Rd, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "234 Bobwhite Rd, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "234 Bobwhite Rd, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "234 Bobwhite Rd, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "234 Bobwhite Rd, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "234 Bobwhite Rd, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "234 Bobwhite Rd, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "234 Bobwhite Rd, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Front of the home with an arched window framed by spring trees"),
+    image("main", "02-photo-02.jpg", "Home with a two-car garage and paved driveway"),
+    image("main", "03-photo-03.jpg", "Paver driveway leading out between green lawns and trees"),
+    image("main", "04-photo-04.jpg", "Front view of the home with landscaped beds"),
+    image("main", "05-photo-05.jpg", "Side view of the cream home across the lawn"),
+    image("main", "06-photo-06.jpg", "Rear of the home with a balcony over the patio"),
+    image("main", "07-photo-07.jpg", "Stone-accented front with a bay window and shrubs"),
+    image("main", "08-photo-08.jpg", "Community entrance sign surrounded by daffodils"),
   ],
 };

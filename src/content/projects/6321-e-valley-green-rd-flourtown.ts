@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "6321-e-valley-green-rd-flourtown",
   title: "6321 E Valley Green Rd, Flourtown",
   description:
-    "6321 E Valley Green Rd in Flourtown — listing photography for Team Whetzel, March 2022.",
+    "Real estate photography of 6321 E Valley Green Rd, a white-painted home with a covered front porch, renovated white kitchen and patio in Flourtown, PA, listed by Team Whetzel. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Team Whetzel's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 6321 E Valley Green Rd in March 2022.",
+    "The photos show a columned front porch, bright rooms with wide-plank wood floors, a white kitchen with a farmhouse sink and a patio with an umbrella table.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "6321 E Valley Green Rd, Flourtown — photo 1"),
-    image("main", "02-photo-02.jpg", "6321 E Valley Green Rd, Flourtown — photo 2"),
-    image("main", "03-photo-03.jpg", "6321 E Valley Green Rd, Flourtown — photo 3"),
-    image("main", "04-photo-04.jpg", "6321 E Valley Green Rd, Flourtown — photo 4"),
-    image("main", "05-photo-05.jpg", "6321 E Valley Green Rd, Flourtown — photo 5"),
-    image("main", "06-photo-06.jpg", "6321 E Valley Green Rd, Flourtown — photo 6"),
-    image("main", "07-photo-07.jpg", "6321 E Valley Green Rd, Flourtown — photo 7"),
-    image("main", "08-photo-08.jpg", "6321 E Valley Green Rd, Flourtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Covered front porch with white columns and a grey front door"),
+    image("main", "02-photo-02.jpg", "Living room with wide-plank wood floors and pale blue walls"),
+    image("main", "03-photo-03.jpg", "White kitchen with a stainless range, hood and marble-look counters"),
+    image("main", "04-photo-04.jpg", "Open living area with white armchairs and a staircase"),
+    image("main", "05-photo-05.jpg", "Bathroom with a marble-top double vanity and patterned tile"),
+    image("main", "06-photo-06.jpg", "Main bedroom with an iron bed and home desk"),
+    image("main", "07-photo-07.jpg", "Unfinished basement with open stairs"),
+    image("main", "08-photo-08.jpg", "Rear patio with a red umbrella and dining set"),
   ],
 };

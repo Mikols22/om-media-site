@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "519 Waterview Pl in New Hope — listing photography for Louise Williamson, February 2022.",
+  "description": "Real estate photography of 519 Waterview Pl, a townhome with a fireplace living room, granite kitchen, rich wood doors and balconies in New Hope, PA, listed by Louise Williamson. Photographed by OM Media.",
   "intro": [
-    "Photographed for Louise Williamson's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 519 Waterview Pl in February 2022.",
+    "The photos show a living room with a white fireplace and colorful art, a granite kitchen with stainless appliances, rich wood double doors and the townhome's stacked balconies."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "519 Waterview Pl, New Hope — photo 1"
+          "alt": "Row of tan townhomes with balconies behind bare trees"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "519 Waterview Pl, New Hope — photo 2"
+          "alt": "Living room with a lit white fireplace and colorful artwork"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "519 Waterview Pl, New Hope — photo 3"
+          "alt": "Kitchen with granite counters, stainless range and wall ovens"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "519 Waterview Pl, New Hope — photo 4"
+          "alt": "Rich wood double doors"
         },
         {
           "n": 30,
           "name": "photo-05",
-          "alt": "519 Waterview Pl, New Hope — photo 5"
+          "alt": "Sitting room with a pink armchair and wood floors"
         },
         {
           "n": 37,
           "name": "photo-06",
-          "alt": "519 Waterview Pl, New Hope — photo 6"
+          "alt": "Bedroom with a wood desk and lamp"
         },
         {
           "n": 45,
           "name": "photo-07",
-          "alt": "519 Waterview Pl, New Hope — photo 7"
+          "alt": "Bathroom with a pedestal sink and tub"
         },
         {
           "n": 52,
           "name": "photo-08",
-          "alt": "519 Waterview Pl, New Hope — photo 8"
+          "alt": "Townhome rear with balconies above a two-car garage"
         }
       ]
     }

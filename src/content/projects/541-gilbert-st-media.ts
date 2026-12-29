@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "541-gilbert-st-media",
   title: "541 Gilbert St, Media",
   description:
-    "541 Gilbert St in Media — listing photography for Caryn Black, April 2022.",
+    "Real estate photography of 541 Gilbert St, a two-story home with a front porch, white kitchen with granite island and bright bedrooms in Media, PA, listed by Caryn Black. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Caryn Black's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 541 Gilbert St in April 2022.",
+    "The photos show a welcoming covered porch, a white kitchen with a stainless hood and granite island, a two-story foyer with a chandelier and a deck overlooking the backyard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "541 Gilbert St, Media — photo 1"),
-    image("main", "02-photo-02.jpg", "541 Gilbert St, Media — photo 2"),
-    image("main", "03-photo-03.jpg", "541 Gilbert St, Media — photo 3"),
-    image("main", "04-photo-04.jpg", "541 Gilbert St, Media — photo 4"),
-    image("main", "05-photo-05.jpg", "541 Gilbert St, Media — photo 5"),
-    image("main", "06-photo-06.jpg", "541 Gilbert St, Media — photo 6"),
-    image("main", "07-photo-07.jpg", "541 Gilbert St, Media — photo 7"),
-    image("main", "08-photo-08.jpg", "541 Gilbert St, Media — photo 8"),
+    image("main", "01-photo-01.jpg", "Covered front porch with white railings and a red door"),
+    image("main", "02-photo-02.jpg", "White kitchen with a stainless range hood and window"),
+    image("main", "03-photo-03.jpg", "Kitchen island with granite counters and stools beside the family room"),
+    image("main", "04-photo-04.jpg", "Two-story foyer with a chandelier and glass-paned doors"),
+    image("main", "05-photo-05.jpg", "Bathroom with a white vanity and black mirror"),
+    image("main", "06-photo-06.jpg", "Bathroom with a tiled shower and tub"),
+    image("main", "07-photo-07.jpg", "Stairway with white railings and carpeted steps"),
+    image("main", "08-photo-08.jpg", "Rear of the home with a deck above the green lawn"),
   ],
 };

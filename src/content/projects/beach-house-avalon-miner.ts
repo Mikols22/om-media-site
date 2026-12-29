@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "beach-house-avalon-miner",
   title: "A Beach House — Avalon",
   description:
-    "A beach house in Avalon by D.L. Miner Construction — a sculptural stair, a white kitchen and calm bedrooms.",
+    "Interior photography of a beach house in Avalon, NJ, built by D.L. Miner Construction, featuring a sculptural spiral stair, a white kitchen and calm coastal bedrooms. Photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "The stair is the centrepiece, seen from below as a spiral of white treads; the rest of the house is quiet and light.",
+    "OM Media photographed this D.L. Miner Construction beach house in May 2022.",
+    "The photos highlight a dramatic stairwell seen from below, white shiplap ceilings, a long dining table and serene twin and queen bedrooms.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Beach House — Avalon — photo 1"),
-    image("main", "02-photo-02.jpg", "A Beach House — Avalon — photo 2"),
-    image("main", "03-photo-03.jpg", "A Beach House — Avalon — photo 3"),
-    image("main", "04-photo-04.jpg", "A Beach House — Avalon — photo 4"),
-    image("main", "05-photo-05.jpg", "A Beach House — Avalon — photo 5"),
-    image("main", "06-photo-06.jpg", "A Beach House — Avalon — photo 6"),
-    image("main", "07-photo-07.jpg", "A Beach House — Avalon — photo 7"),
-    image("main", "08-photo-08.jpg", "A Beach House — Avalon — photo 8"),
+    image("main", "01-photo-01.jpg", "Looking up a square spiral staircase toward a round skylight"),
+    image("main", "02-photo-02.jpg", "White shiplap ceiling with a modern ceiling fan"),
+    image("main", "03-photo-03.jpg", "Dining area with a long wood table and staircase beyond"),
+    image("main", "04-photo-04.jpg", "White kitchen with a range hood, subway tile and industrial pendants"),
+    image("main", "05-photo-05.jpg", "Bedroom with a white bed, coastal rug and ceiling fan"),
+    image("main", "06-photo-06.jpg", "Bedroom with twin rattan pendant lights"),
+    image("main", "07-photo-07.jpg", "Bright bedroom with twin beds under a window"),
+    image("main", "08-photo-08.jpg", "Grey cabinetry with brass hardware and a coastal accent"),
   ],
 };

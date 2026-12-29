@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "760 Newlins Rd E in Easton — listing photography for Katie Werner, March 2022.",
+  "description": "Real estate photography of 760 Newlins Rd E, an estate home with a circular drive, chef's kitchen, two-story arched windows and a tennis court in Easton, PA, listed by Katie Werner. Photographed by OM Media.",
   "intro": [
-    "Photographed for Katie Werner's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 760 Newlins Rd E in March 2022.",
+    "The photos capture aerial views of the circular drive and grounds, a white kitchen with an island hood, a family room with a fireplace, a two-story great room with arched windows and a private tennis court."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "760 Newlins Rd E, Easton — photo 1"
+          "alt": "Aerial view of the estate home with arched windows and a circular drive"
         },
         {
           "n": 13,
           "name": "photo-02",
-          "alt": "760 Newlins Rd E, Easton — photo 2"
+          "alt": "Aerial view of the home and grounds in the countryside"
         },
         {
           "n": 26,
           "name": "photo-03",
-          "alt": "760 Newlins Rd E, Easton — photo 3"
+          "alt": "White kitchen with a large island, stainless hood and double ovens"
         },
         {
           "n": 38,
           "name": "photo-04",
-          "alt": "760 Newlins Rd E, Easton — photo 4"
+          "alt": "Room with French doors to the backyard"
         },
         {
           "n": 51,
           "name": "photo-05",
-          "alt": "760 Newlins Rd E, Easton — photo 5"
+          "alt": "Family room with a fireplace and built-in shelving"
         },
         {
           "n": 63,
           "name": "photo-06",
-          "alt": "760 Newlins Rd E, Easton — photo 6"
+          "alt": "Bedroom with a canopy bed and pink bedding"
         },
         {
           "n": 76,
           "name": "photo-07",
-          "alt": "760 Newlins Rd E, Easton — photo 7"
+          "alt": "Two-story great room with arched windows viewed from above"
         },
         {
           "n": 88,
           "name": "photo-08",
-          "alt": "760 Newlins Rd E, Easton — photo 8"
+          "alt": "Aerial view of the home and its tennis court"
         }
       ]
     }

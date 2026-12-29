@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2614-s-bancroft-st-philadelphia",
   title: "2614 S Bancroft St, Philadelphia",
   description:
-    "2614 S Bancroft St in Philadelphia — listing photography for Juliana Martell, February 2022.",
+    "Real estate photography of 2614 S Bancroft St, a brick rowhome with an open living and dining room, a rear patio and a roof deck with skyline views in South Philadelphia, PA, listed by Juliana Martell. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2614 S Bancroft St in February 2022.",
+    "The photos show the Philadelphia skyline from the roof, a brick facade, an open main floor with wood floors, a finished lower level and a furnished roof deck.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2614 S Bancroft St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "2614 S Bancroft St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "2614 S Bancroft St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "2614 S Bancroft St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "2614 S Bancroft St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "2614 S Bancroft St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "2614 S Bancroft St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "2614 S Bancroft St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Philadelphia skyline seen from the rooftop"),
+    image("main", "02-photo-02.jpg", "Brick rowhome facade with a front stoop"),
+    image("main", "03-photo-03.jpg", "Open living and dining room with wood floors and a ceiling fan"),
+    image("main", "04-photo-04.jpg", "Rear patio with a back door and grill"),
+    image("main", "05-photo-05.jpg", "Finished lower level with a bar counter and stairs"),
+    image("main", "06-photo-06.jpg", "Bathroom with a pedestal sink"),
+    image("main", "07-photo-07.jpg", "Bathroom with a vanity, toilet and blue shower curtain"),
+    image("main", "08-photo-08.jpg", "Roof deck with a table overlooking neighboring rooftops"),
   ],
 };

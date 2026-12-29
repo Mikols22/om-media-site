@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "25-eden-roc-new-hope",
-  title: "25 eden roc, New Hope",
+  title: "25 Eden Roc, New Hope",
   description:
-    "25 eden roc in New Hope — listing photography for Beth Danese, April 2022.",
+    "Real estate photography of 25 Eden Roc, a contemporary home with knotty-pine interiors, raised garden beds and a pergola in New Hope, PA, listed by Beth Danese. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Beth Danese's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 25 Eden Roc in April 2022.",
+    "The photos show warm pine-paneled rooms, a kitchen with stainless appliances, a fenced courtyard garden and a pergola among the trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "25 eden roc, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "25 eden roc, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "25 eden roc, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "25 eden roc, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "25 eden roc, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "25 eden roc, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "25 eden roc, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "25 eden roc, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Contemporary brown home with a fenced courtyard and raised garden beds"),
+    image("main", "02-photo-02.jpg", "Courtyard garden with raised beds and a blooming red tree"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets, dark counters and stainless appliances"),
+    image("main", "04-photo-04.jpg", "Open room with knotty-pine walls and ceiling and wood floors"),
+    image("main", "05-photo-05.jpg", "Pine-paneled room with closets and large windows"),
+    image("main", "06-photo-06.jpg", "Laundry closet with washer and dryer in a pine-paneled room"),
+    image("main", "07-photo-07.jpg", "Wooden pergola and deck in a green, wooded yard"),
+    image("main", "08-photo-08.jpg", "Rear of the home with lush trees and lawn"),
   ],
 };

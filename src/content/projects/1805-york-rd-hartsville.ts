@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1805-york-rd-hartsville",
   title: "1805 York Rd., Hartsville",
   description:
-    "1805 York Rd. in Hartsville — listing photography for Sky Kiziltug, April 2022.",
+    "Real estate photography of 1805 York Rd, a three-story home with a spiral staircase, a deck with treetop views and a wood-paneled family room in Hartsville, PA, listed by Sky Kiziltug. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Sky Kiziltug's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1805 York Rd in April 2022.",
+    "Highlights include coral-toned living spaces, a white spiral staircase, a deck looking out over the wooded countryside and a cozy wood-paneled lower level.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1805 York Rd., Hartsville — photo 1"),
-    image("main", "02-photo-02.jpg", "1805 York Rd., Hartsville — photo 2"),
-    image("main", "03-photo-03.jpg", "1805 York Rd., Hartsville — photo 3"),
-    image("main", "04-photo-04.jpg", "1805 York Rd., Hartsville — photo 4"),
-    image("main", "05-photo-05.jpg", "1805 York Rd., Hartsville — photo 5"),
-    image("main", "06-photo-06.jpg", "1805 York Rd., Hartsville — photo 6"),
-    image("main", "07-photo-07.jpg", "1805 York Rd., Hartsville — photo 7"),
-    image("main", "08-photo-08.jpg", "1805 York Rd., Hartsville — photo 8"),
+    image("main", "01-photo-01.jpg", "Three-story home above a stone retaining wall and driveway"),
+    image("main", "02-photo-02.jpg", "Dining area with coral walls and a pendant light"),
+    image("main", "03-photo-03.jpg", "Living room with a white spiral staircase"),
+    image("main", "04-photo-04.jpg", "Deck with an Adirondack chair overlooking treetops and countryside"),
+    image("main", "05-photo-05.jpg", "Kitchen with wood cabinets, blue counters and a white refrigerator"),
+    image("main", "06-photo-06.jpg", "Sitting room with a sunburst mirror and built-in bookshelves"),
+    image("main", "07-photo-07.jpg", "Glass shower with dark stone tile"),
+    image("main", "08-photo-08.jpg", "Wood-paneled family room with a blue sofa and bed"),
   ],
 };

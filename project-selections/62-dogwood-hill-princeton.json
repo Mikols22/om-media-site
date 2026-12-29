@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "62 Dogwood Hill in Princeton — listing photography for Amanda Botwood, April 2022.",
+  "description": "Real estate photography of 62 Dogwood Hill, a white colonial with an in-ground pool, skylit kitchen and media room on a wooded lot in Princeton, NJ, listed by Amanda Botwood. Photographed by OM Media.",
   "intro": [
-    "Photographed for Amanda Botwood's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 62 Dogwood Hill in April 2022.",
+    "Highlights include an aerial view of the pool and grounds, a skylit white kitchen with a beamed ceiling, a living room with a fireplace and a navy-walled media room."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "62 Dogwood Hill, Princeton — photo 1"
+          "alt": "Aerial view of the home and in-ground pool among the trees"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "62 Dogwood Hill, Princeton — photo 2"
+          "alt": "White kitchen with skylights, beams and a large island"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "62 Dogwood Hill, Princeton — photo 3"
+          "alt": "Breakfast area with a round table and blue velvet chairs"
         },
         {
           "n": 29,
           "name": "photo-04",
-          "alt": "62 Dogwood Hill, Princeton — photo 4"
+          "alt": "Living room with a wood-paneled ceiling and fireplace"
         },
         {
           "n": 38,
           "name": "photo-05",
-          "alt": "62 Dogwood Hill, Princeton — photo 5"
+          "alt": "Media room with a navy accent wall and large television"
         },
         {
           "n": 47,
           "name": "photo-06",
-          "alt": "62 Dogwood Hill, Princeton — photo 6"
+          "alt": "Bathroom with a wood vanity and double mirrors"
         },
         {
           "n": 57,
           "name": "photo-07",
-          "alt": "62 Dogwood Hill, Princeton — photo 7"
+          "alt": "White colonial with a side garage and landscaped beds"
         },
         {
           "n": 66,
           "name": "photo-08",
-          "alt": "62 Dogwood Hill, Princeton — photo 8"
+          "alt": "Front of the home across a broad lawn with mature trees"
         }
       ]
     }

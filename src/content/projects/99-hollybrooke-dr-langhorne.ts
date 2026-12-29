@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "99-hollybrooke-dr-langhorne",
   title: "99 Hollybrooke Dr, Langhorne",
   description:
-    "99 Hollybrooke Dr in Langhorne — listing photography for Robyn O'Hara, May 2022.",
+    "Real estate photography of 99 Hollybrooke Dr, a brick-front townhome with a warm wood kitchen and bright neutral bedrooms in Langhorne, PA, listed by Robyn O'Hara. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Robyn O'Hara's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 99 Hollybrooke Dr in May 2022.",
+    "The photos show a staged living room, a kitchen with wood cabinets and black appliances, and freshly carpeted, light-filled bedrooms.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "99 Hollybrooke Dr, Langhorne — photo 1"),
-    image("main", "02-photo-02.jpg", "99 Hollybrooke Dr, Langhorne — photo 2"),
-    image("main", "03-photo-03.jpg", "99 Hollybrooke Dr, Langhorne — photo 3"),
-    image("main", "04-photo-04.jpg", "99 Hollybrooke Dr, Langhorne — photo 4"),
-    image("main", "05-photo-05.jpg", "99 Hollybrooke Dr, Langhorne — photo 5"),
-    image("main", "06-photo-06.jpg", "99 Hollybrooke Dr, Langhorne — photo 6"),
-    image("main", "07-photo-07.jpg", "99 Hollybrooke Dr, Langhorne — photo 7"),
-    image("main", "08-photo-08.jpg", "99 Hollybrooke Dr, Langhorne — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick-front townhome with a walkway and for-sale sign"),
+    image("main", "02-photo-02.jpg", "Living room with a ceiling fan, soft seating and a large window"),
+    image("main", "03-photo-03.jpg", "Kitchen with honey wood cabinets, black appliances and pendant lights"),
+    image("main", "04-photo-04.jpg", "Bathroom with a pedestal sink and white fixtures"),
+    image("main", "05-photo-05.jpg", "Carpeted lower-level room with double closet doors"),
+    image("main", "06-photo-06.jpg", "Bedroom with a ceiling fan, made bed and armchair"),
+    image("main", "07-photo-07.jpg", "Empty carpeted bedroom with a ceiling fan and closet"),
+    image("main", "08-photo-08.jpg", "Bathroom with a wood vanity, large mirror and shower"),
   ],
 };

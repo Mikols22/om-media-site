@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3890-ruckman-way-doylestown",
   title: "3890 Ruckman Way, Doylestown",
   description:
-    "3890 Ruckman Way in Doylestown — listing photography for Robyn O'Hara, February 2022.",
+    "Real estate photography of 3890 Ruckman Way, a colonial with a fireplace family room, a sunny dining room and a patio in Doylestown, PA, listed by Robyn O'Hara. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Robyn O'Hara's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3890 Ruckman Way in February 2022.",
+    "The photos show a winter view of the home, a patio with outdoor dining, a family room with a fireplace, a dining room with a chandelier, a kitchen with a painted tile mural and a two-story foyer.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3890 Ruckman Way, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "3890 Ruckman Way, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "3890 Ruckman Way, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "3890 Ruckman Way, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "3890 Ruckman Way, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "3890 Ruckman Way, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "3890 Ruckman Way, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "3890 Ruckman Way, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home on a winter lawn with mature trees"),
+    image("main", "02-photo-02.jpg", "Rear patio with an outdoor dining set"),
+    image("main", "03-photo-03.jpg", "Family room with a fireplace and wood floors"),
+    image("main", "04-photo-04.jpg", "Dining room with a chandelier and white chairs"),
+    image("main", "05-photo-05.jpg", "Kitchen cooktop with a painted floral tile mural"),
+    image("main", "06-photo-06.jpg", "Two-story foyer with a staircase and chandelier"),
+    image("main", "07-photo-07.jpg", "Bedroom with blue plaid bedding and warm walls"),
+    image("main", "08-photo-08.jpg", "Bathroom with a wood vanity and hallway beyond"),
   ],
 };

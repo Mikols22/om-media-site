@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A renovated Newtown house by Ford 3 Architects — a navy kitchen island, quartz counters and light-filled rooms.",
+  "description": "Architectural photography of a renovated residence in Newtown, PA, designed by Ford 3 Architects, featuring a navy kitchen island, quartz counters and light-filled rooms. Photographed by OM Media.",
   "intro": [
-    "Residential work for the firm: a kitchen built around a deep-blue island, with the counters and finishes photographed close."
+    "OM Media photographed this Ford 3 Architects residence in April 2022.",
+    "The photos highlight a crisp white kitchen with a navy island and blue tile backsplash, built-in double wall ovens, a sunny breakfast nook and a new stone patio."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Residence — Newtown — photo 1"
+          "alt": "White kitchen with a navy island, quartz counters and a blue tile backsplash"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A Residence — Newtown — photo 2"
+          "alt": "Kitchen view with white cabinetry and a window over the sink"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "A Residence — Newtown — photo 3"
+          "alt": "Built-in double wall ovens and stainless refrigerator beside navy cabinets"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "A Residence — Newtown — photo 4"
+          "alt": "Bright laundry area with white cabinets"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "A Residence — Newtown — photo 5"
+          "alt": "Wall sconce against a white mosaic tile wall"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "A Residence — Newtown — photo 6"
+          "alt": "Sunny nook with a window seat and wood floors"
         },
         {
           "n": 21,
           "name": "photo-07",
-          "alt": "A Residence — Newtown — photo 7"
+          "alt": "Stone patio with a low stone wall and green lawn"
         },
         {
           "n": 24,
           "name": "photo-08",
-          "alt": "A Residence — Newtown — photo 8"
+          "alt": "Drum chandelier with a blue-and-white patterned shade"
         }
       ]
     }

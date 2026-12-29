@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1401 Carol Rd in Meadowbrook — listing photography for Nina Furia, April 2022.",
+  "description": "Real estate photography of 1401 Carol Rd, a renovated brick split-level with a chef's kitchen, spa-style bath and terraced patio in Meadowbrook, PA, listed by Nina Furia. Photographed by OM Media.",
   "intro": [
-    "Photographed for Nina Furia's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1401 Carol Rd in April 2022.",
+    "The photos show a white kitchen with a professional range and stone backsplash, a breakfast area with a crystal chandelier, a marble shower bath and a private stone-walled patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1401 Carol Rd, Meadowbrook — photo 1"
+          "alt": "Brick split-level home with a two-car garage and green lawn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "1401 Carol Rd, Meadowbrook — photo 2"
+          "alt": "Front entry with a wreath and outdoor seating"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "1401 Carol Rd, Meadowbrook — photo 3"
+          "alt": "White kitchen with an island and a breakfast area with a chandelier"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "1401 Carol Rd, Meadowbrook — photo 4"
+          "alt": "Professional range with a stainless hood and stone backsplash"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "1401 Carol Rd, Meadowbrook — photo 5"
+          "alt": "Bedroom with plaid bedding and a ceiling fan"
         },
         {
           "n": 23,
           "name": "photo-06",
-          "alt": "1401 Carol Rd, Meadowbrook — photo 6"
+          "alt": "Bathroom with a marble shower and double vanity"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "1401 Carol Rd, Meadowbrook — photo 7"
+          "alt": "Hallway console with an arched mirror"
         },
         {
           "n": 32,
           "name": "photo-08",
-          "alt": "1401 Carol Rd, Meadowbrook — photo 8"
+          "alt": "Terraced stone patio with wicker seating along a fence"
         }
       ]
     }

@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-new-hope-april-2022",
-  title: "A Home in New Hope — April 2022",
+  title: "Rolling Countryside from Above — New Hope",
   description:
-    "A home in New Hope, photographed in April 2022.",
+    "Aerial drone photography of rolling wooded countryside, a golf course and secluded homes in New Hope, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in New Hope: the house from outside, the main rooms and the finishes.",
+    "OM Media flew this aerial shoot over New Hope in April 2022.",
+    "The photos sweep across fairways, spring woodland, winding lanes and homes tucked into the Bucks County hills.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view across a golf course fairway and wooded hills"),
+    image("main", "02-photo-02.jpg", "Aerial view over spring woodland dotted with homes"),
+    image("main", "03-photo-03.jpg", "Aerial view of a wooded valley with scattered houses"),
+    image("main", "04-photo-04.jpg", "Aerial view of a clearing and lane among the trees"),
+    image("main", "05-photo-05.jpg", "Aerial view of a property set within dense woodland"),
+    image("main", "06-photo-06.jpg", "Overhead aerial of a winding drive leading to a home and outbuilding"),
+    image("main", "07-photo-07.jpg", "Overhead aerial of a home with a circular drive and lawn"),
+    image("main", "08-photo-08.jpg", "Aerial view of homes along a wooded hillside"),
   ],
 };

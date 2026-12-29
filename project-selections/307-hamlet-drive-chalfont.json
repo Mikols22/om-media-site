@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "307 Hamlet Drive in Chalfont — listing photography for Caryn Black, March 2022.",
+  "description": "Real estate photography of 307 Hamlet Drive, a brick-front colonial with a red front door, granite kitchen and soaking-tub bath in Chalfont, PA, listed by Caryn Black. Photographed by OM Media.",
   "intro": [
-    "Photographed for Caryn Black's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 307 Hamlet Drive in March 2022.",
+    "The photos show a foyer with a bright red door and chandelier, an open kitchen with granite counters, a main bath with a soaking tub and the home's brick facade and two-car garage."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "307 Hamlet Drive, Chalfont — photo 1"
+          "alt": "Foyer with a red front door and sidelight windows"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "307 Hamlet Drive, Chalfont — photo 2"
+          "alt": "Brass chandelier in the dining room"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "307 Hamlet Drive, Chalfont — photo 3"
+          "alt": "Open kitchen with a granite island and family room beyond"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "307 Hamlet Drive, Chalfont — photo 4"
+          "alt": "Powder room with a pedestal sink and round mirror"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "307 Hamlet Drive, Chalfont — photo 5"
+          "alt": "Main bathroom with a soaking tub and double vanity"
         },
         {
           "n": 28,
           "name": "photo-06",
-          "alt": "307 Hamlet Drive, Chalfont — photo 6"
+          "alt": "Bright empty bedroom with carpet"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "307 Hamlet Drive, Chalfont — photo 7"
+          "alt": "Brick-front colonial with a two-car garage"
         },
         {
           "n": 39,
           "name": "photo-08",
-          "alt": "307 Hamlet Drive, Chalfont — photo 8"
+          "alt": "Front of the home with a landscaped lawn"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "8-bedford-dr-doylestown",
   title: "8 Bedford Dr, Doylestown",
   description:
-    "8 Bedford Dr in Doylestown — listing photography for Dana Lansing, May 2022.",
+    "Real estate photography of 8 Bedford Dr, a white farmhouse-style home on a wooded lot with a brick fireplace and spa-like bath in Doylestown, PA, listed by Dana Lansing. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dana Lansing's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 8 Bedford Dr in May 2022.",
+    "Highlights include a brick fireplace beside the open kitchen, a window-lined landing, a freestanding tub and a lush green yard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "8 Bedford Dr, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "8 Bedford Dr, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "8 Bedford Dr, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "8 Bedford Dr, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "8 Bedford Dr, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "8 Bedford Dr, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "8 Bedford Dr, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "8 Bedford Dr, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "White farmhouse-style home with a metal-roofed wing set on a green lawn among tall trees"),
+    image("main", "02-photo-02.jpg", "Open living area with a brick fireplace and a view through to the kitchen"),
+    image("main", "03-photo-03.jpg", "Kitchen with white cabinets, a dark island and statement artwork on the wall"),
+    image("main", "04-photo-04.jpg", "Upper landing with a row of windows looking out to the trees"),
+    image("main", "05-photo-05.jpg", "Bedroom with a desk, ceiling fan and a window to the woods"),
+    image("main", "06-photo-06.jpg", "Bathroom with a freestanding soaking tub, marble tile and brass fixtures"),
+    image("main", "07-photo-07.jpg", "Unfinished basement with utility shelving and mechanicals"),
+    image("main", "08-photo-08.jpg", "Rear of the white home with a deck overlooking the wooded yard"),
   ],
 };

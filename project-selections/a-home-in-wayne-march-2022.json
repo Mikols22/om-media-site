@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-wayne-march-2022",
-  "title": "A Home in Wayne — March 2022",
+  "title": "A Classic Home with a Stone Fireplace — Wayne",
   "type": "Commercial",
   "locality": "Wayne, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Wayne, photographed in March 2022.",
+  "description": "Photography of a classic Main Line home with a stone fireplace family room, a built-in kitchen and a wallpapered bath in Wayne, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Wayne: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Wayne home in March 2022.",
+    "The photos show a dining room off a white staircase, a kitchen with glass-front cabinets, a family room with a floor-to-ceiling stone fireplace and a bath with botanical wallpaper."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Wayne — photo 1"
+          "alt": "Home set behind mature trees with a curving driveway"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A home in Wayne — photo 2"
+          "alt": "Dining room with wood floors beside a white staircase"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "A home in Wayne — photo 3"
+          "alt": "Kitchen with white cabinetry, glass-front uppers and a breakfast table"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "A home in Wayne — photo 4"
+          "alt": "Family room with a stone fireplace and French doors"
         },
         {
           "n": 29,
           "name": "photo-05",
-          "alt": "A home in Wayne — photo 5"
+          "alt": "Hallway with wood floors and a window seat"
         },
         {
           "n": 36,
           "name": "photo-06",
-          "alt": "A home in Wayne — photo 6"
+          "alt": "Bedroom with a pink armchair and wood dresser"
         },
         {
           "n": 43,
           "name": "photo-07",
-          "alt": "A home in Wayne — photo 7"
+          "alt": "Bathroom with green-and-white botanical wallpaper"
         },
         {
           "n": 50,
           "name": "photo-08",
-          "alt": "A home in Wayne — photo 8"
+          "alt": "Side of the home with a turret and garden beds"
         }
       ]
     }

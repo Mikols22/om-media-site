@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "90-roy-ln-huntingdon-valley",
   title: "90 Roy Ln, Huntingdon Valley",
   description:
-    "90 Roy Ln in Huntingdon Valley — listing photography for Cary Simons, March 2022.",
+    "Real estate photography of 90 Roy Ln, a colonial with a red front door, formal dining room, vaulted breakfast room and wooded backyard in Huntingdon Valley, PA, listed by Cary Simons. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 90 Roy Ln in March 2022.",
+    "The photos show a dining room with a china hutch, a breakfast area under a vaulted ceiling with sliding doors, bright blue bedrooms and a backyard bordered by tall trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "90 Roy Ln, Huntingdon Valley — photo 1"),
-    image("main", "02-photo-02.jpg", "90 Roy Ln, Huntingdon Valley — photo 2"),
-    image("main", "03-photo-03.jpg", "90 Roy Ln, Huntingdon Valley — photo 3"),
-    image("main", "04-photo-04.jpg", "90 Roy Ln, Huntingdon Valley — photo 4"),
-    image("main", "05-photo-05.jpg", "90 Roy Ln, Huntingdon Valley — photo 5"),
-    image("main", "06-photo-06.jpg", "90 Roy Ln, Huntingdon Valley — photo 6"),
-    image("main", "07-photo-07.jpg", "90 Roy Ln, Huntingdon Valley — photo 7"),
-    image("main", "08-photo-08.jpg", "90 Roy Ln, Huntingdon Valley — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial with a red front door and landscaped lawn"),
+    image("main", "02-photo-02.jpg", "Dining room with a wood table and china hutch"),
+    image("main", "03-photo-03.jpg", "Breakfast area with a vaulted ceiling and sliding doors to the yard"),
+    image("main", "04-photo-04.jpg", "Bedroom with soft blue walls and a ceiling fan"),
+    image("main", "05-photo-05.jpg", "Bedroom with a wood bed and television"),
+    image("main", "06-photo-06.jpg", "Bathroom with mustard walls and a tub"),
+    image("main", "07-photo-07.jpg", "Backyard with tall pines and trees"),
+    image("main", "08-photo-08.jpg", "Bathroom with a glass shower and blue walls"),
   ],
 };

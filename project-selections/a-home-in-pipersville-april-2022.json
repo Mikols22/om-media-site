@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-pipersville-april-2022",
-  "title": "A Home in Pipersville — April 2022",
+  "title": "A Bright New Farmhouse — Pipersville",
   "type": "Commercial",
   "locality": "Pipersville, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Pipersville, photographed in April 2022.",
+  "description": "Photography of a bright white new-construction farmhouse with a navy-accented kitchen, freestanding tub and wide lawn in Pipersville, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Pipersville: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Pipersville farmhouse in April 2022.",
+    "Highlights include a white staircase, a kitchen with a navy island, a freestanding soaking tub and a broad green lawn behind the house."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Pipersville — photo 1"
+          "alt": "White farmhouse with a covered porch and dark accents set on a wide lawn"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "A home in Pipersville — photo 2"
+          "alt": "White staircase with natural wood treads"
         },
         {
           "n": 19,
           "name": "photo-03",
-          "alt": "A home in Pipersville — photo 3"
+          "alt": "White kitchen with a navy island and stainless range hood"
         },
         {
           "n": 28,
           "name": "photo-04",
-          "alt": "A home in Pipersville — photo 4"
+          "alt": "Kitchen cabinetry with glass-front uppers and stainless refrigerator"
         },
         {
           "n": 37,
           "name": "photo-05",
-          "alt": "A home in Pipersville — photo 5"
+          "alt": "Bathroom vanity with a marble top and mirror"
         },
         {
           "n": 46,
           "name": "photo-06",
-          "alt": "A home in Pipersville — photo 6"
+          "alt": "Freestanding oval tub beneath a window looking onto the fields"
         },
         {
           "n": 55,
           "name": "photo-07",
-          "alt": "A home in Pipersville — photo 7"
+          "alt": "Laundry room with a window to the lawn"
         },
         {
           "n": 64,
           "name": "photo-08",
-          "alt": "A home in Pipersville — photo 8"
+          "alt": "Rear of the white farmhouse across a large green yard"
         }
       ]
     }

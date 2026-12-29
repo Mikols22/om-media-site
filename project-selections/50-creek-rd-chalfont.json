@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "50 Creek Rd in Chalfont — listing photography for Clinton Polchan, April 2022.",
+  "description": "Real estate photography of 50 Creek Rd, a classic ranch-style home on wide, open acreage with a wood kitchen and sunny bedrooms in Chalfont, PA, listed by Clinton Polchan. Photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 50 Creek Rd in April 2022.",
+    "The photos show a long front lawn, a living room with a pink velvet sofa, a cherry-wood kitchen and an aerial view of the rolling grounds."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "50 Creek Rd, Chalfont — photo 1"
+          "alt": "Ranch-style home with a long porch across a broad green lawn"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "50 Creek Rd, Chalfont — photo 2"
+          "alt": "Living room with a pink velvet sofa, ceiling fan and large windows"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "50 Creek Rd, Chalfont — photo 3"
+          "alt": "Kitchen with cherry cabinets, white counters and stainless range"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "50 Creek Rd, Chalfont — photo 4"
+          "alt": "Laundry area beside a half bath with patterned tile"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "50 Creek Rd, Chalfont — photo 5"
+          "alt": "Bathroom vanity with a large mirror"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "50 Creek Rd, Chalfont — photo 6"
+          "alt": "Bedroom with floral bedding and wood dresser"
         },
         {
           "n": 29,
           "name": "photo-07",
-          "alt": "50 Creek Rd, Chalfont — photo 7"
+          "alt": "Open lawn and trees stretching behind the property"
         },
         {
           "n": 34,
           "name": "photo-08",
-          "alt": "50 Creek Rd, Chalfont — photo 8"
+          "alt": "Aerial view over the green lawns and pine trees"
         }
       ]
     }

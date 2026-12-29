@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1006-w-oregon-ave-philadelphia",
   title: "1006 W Oregon Ave, Philadelphia",
   description:
-    "1006 W Oregon Ave in Philadelphia — listing photography for Juliana Martell, February 2022.",
+    "Real estate photography of 1006 W Oregon Ave, a brick rowhome with wood floors, an updated kitchen and a rear deck in South Philadelphia, PA, listed by Juliana Martell. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1006 W Oregon Ave in February 2022.",
+    "The photos show a brick facade, bright rooms with wood floors and rich red doors, a kitchen with black appliances and a deck overlooking the neighborhood.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1006 W Oregon Ave, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1006 W Oregon Ave, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1006 W Oregon Ave, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1006 W Oregon Ave, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1006 W Oregon Ave, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1006 W Oregon Ave, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1006 W Oregon Ave, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1006 W Oregon Ave, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick rowhome with a front garden and steps"),
+    image("main", "02-photo-02.jpg", "Brick entry with a glass storm door"),
+    image("main", "03-photo-03.jpg", "Empty living room with wood floors"),
+    image("main", "04-photo-04.jpg", "Kitchen with black appliances and wood floors"),
+    image("main", "05-photo-05.jpg", "Hallway with red wood doors"),
+    image("main", "06-photo-06.jpg", "Bedroom with wood floors and a window"),
+    image("main", "07-photo-07.jpg", "Rear deck with white railings overlooking rowhomes"),
+    image("main", "08-photo-08.jpg", "Rear of the home with a deck"),
   ],
 };

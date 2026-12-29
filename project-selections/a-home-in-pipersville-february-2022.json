@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-pipersville-february-2022",
-  "title": "A Home in Pipersville — February 2022",
+  "title": "A Country Tavern with a Classic Bar — Pipersville",
   "type": "Commercial",
   "locality": "Pipersville, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Pipersville, photographed in February 2022.",
+  "description": "Photography and aerial views of a country tavern with a long wood bar, a professional kitchen and sweeping Bucks County countryside in Pipersville, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Pipersville: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Pipersville property in February 2022.",
+    "The photos show aerial views over rolling fields and woods, the dormered building, a long wooden bar lined with stools and screens, and a stainless commercial kitchen."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Pipersville — photo 1"
+          "alt": "Aerial view over rolling fields and woodland at sunrise"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A home in Pipersville — photo 2"
+          "alt": "Aerial view of the building among the trees"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "A home in Pipersville — photo 3"
+          "alt": "Aerial view over wooded hills and a creek valley"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "A home in Pipersville — photo 4"
+          "alt": "Dormered building with stone and siding beside the road"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "A home in Pipersville — photo 5"
+          "alt": "Long wooden bar with stools and televisions"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "A home in Pipersville — photo 6"
+          "alt": "Bar area with wood paneling and pub seating"
         },
         {
           "n": 21,
           "name": "photo-07",
-          "alt": "A home in Pipersville — photo 7"
+          "alt": "Commercial kitchen with stainless counters and equipment"
         },
         {
           "n": 24,
           "name": "photo-08",
-          "alt": "A home in Pipersville — photo 8"
+          "alt": "Commercial kitchen prep line with stainless sinks"
         }
       ]
     }

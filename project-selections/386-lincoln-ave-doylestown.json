@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "386 Lincoln Ave in Doylestown — listing photography for Jeff Lavine, April 2022.",
+  "description": "Real estate photography of 386 Lincoln Ave, a brick and cedar home with a wood kitchen, sage green rooms and a large deck in Doylestown, PA, listed by Jeff Lavine. Photographed by OM Media.",
   "intro": [
-    "Photographed for Jeff Lavine's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 386 Lincoln Ave in April 2022.",
+    "The photos show the home framed by spring blossoms, a dining area beside a warm wood kitchen, sage green accent walls, a vaulted bedroom and a bright bathroom."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "386 Lincoln Ave, Doylestown — photo 1"
+          "alt": "Brick and cedar home with landscaped beds"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "386 Lincoln Ave, Doylestown — photo 2"
+          "alt": "Rear of the home with a large deck under blossoming trees"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "386 Lincoln Ave, Doylestown — photo 3"
+          "alt": "Hallway with sage green walls and a door"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "386 Lincoln Ave, Doylestown — photo 4"
+          "alt": "Dining area with a wood table beside the kitchen"
         },
         {
           "n": 22,
           "name": "photo-05",
-          "alt": "386 Lincoln Ave, Doylestown — photo 5"
+          "alt": "Kitchen sink with a stainless faucet and stone counters"
         },
         {
           "n": 27,
           "name": "photo-06",
-          "alt": "386 Lincoln Ave, Doylestown — photo 6"
+          "alt": "Vaulted bedroom with a ceiling fan and armchair"
         },
         {
           "n": 33,
           "name": "photo-07",
-          "alt": "386 Lincoln Ave, Doylestown — photo 7"
+          "alt": "Decorative gold mirror and wall sconce"
         },
         {
           "n": 38,
           "name": "photo-08",
-          "alt": "386 Lincoln Ave, Doylestown — photo 8"
+          "alt": "Bathroom with a double vanity and glass shower"
         }
       ]
     }

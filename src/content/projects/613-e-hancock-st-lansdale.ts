@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "613-e-hancock-st-lansdale",
   title: "613 E Hancock St, Lansdale",
   description:
-    "613 E Hancock St in Lansdale — listing photography for Katy Keyes, April 2022.",
+    "Real estate photography of 613 E Hancock St, a renovated brick colonial with refinished wood floors, a white kitchen and a two-car garage in Lansdale, PA, listed by Katy Keyes. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Katy Keyes's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 613 E Hancock St in April 2022.",
+    "Standouts include gleaming hardwood throughout, a white kitchen with a marble-look island, a modern tiled bath and a spacious open basement.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "613 E Hancock St, Lansdale — photo 1"),
-    image("main", "02-photo-02.jpg", "613 E Hancock St, Lansdale — photo 2"),
-    image("main", "03-photo-03.jpg", "613 E Hancock St, Lansdale — photo 3"),
-    image("main", "04-photo-04.jpg", "613 E Hancock St, Lansdale — photo 4"),
-    image("main", "05-photo-05.jpg", "613 E Hancock St, Lansdale — photo 5"),
-    image("main", "06-photo-06.jpg", "613 E Hancock St, Lansdale — photo 6"),
-    image("main", "07-photo-07.jpg", "613 E Hancock St, Lansdale — photo 7"),
-    image("main", "08-photo-08.jpg", "613 E Hancock St, Lansdale — photo 8"),
+    image("main", "01-photo-01.jpg", "Red brick colonial with a front lawn and mature trees"),
+    image("main", "02-photo-02.jpg", "Open living room with refinished wood floors and recessed lighting"),
+    image("main", "03-photo-03.jpg", "White kitchen with a marble-look island and stainless appliances"),
+    image("main", "04-photo-04.jpg", "Mudroom with a door open to the backyard"),
+    image("main", "05-photo-05.jpg", "Bright empty bedroom with wood floors"),
+    image("main", "06-photo-06.jpg", "Bathroom with large grey tile and a walk-in shower"),
+    image("main", "07-photo-07.jpg", "Unfinished basement with exposed joists and stairs"),
+    image("main", "08-photo-08.jpg", "Side of the home with a two-car garage and driveway"),
   ],
 };

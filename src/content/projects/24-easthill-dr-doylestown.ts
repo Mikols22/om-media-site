@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "24-easthill-dr-doylestown",
   title: "24 Easthill Dr, Doylestown",
   description:
-    "24 Easthill Dr in Doylestown — listing photography for Amy Emery, April 2022.",
+    "Real estate photography of 24 Easthill Dr, a stone-accented home with a copper-sink kitchen, a fireplace sunroom and a garden water feature in Doylestown, PA, listed by Amy Emery. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Amy Emery's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 24 Easthill Dr in April 2022.",
+    "The photos show a kitchen with a copper farmhouse sink and blue island, a screened porch with a beamed ceiling and stone fireplace, and a rock-lined stream garden.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "24 Easthill Dr, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "24 Easthill Dr, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "24 Easthill Dr, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "24 Easthill Dr, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "24 Easthill Dr, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "24 Easthill Dr, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "24 Easthill Dr, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "24 Easthill Dr, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Home with a stone pathway and mature trees"),
+    image("main", "02-photo-02.jpg", "Laundry room with white cabinets and front-loading machines"),
+    image("main", "03-photo-03.jpg", "Bedroom seen through a doorway under a star pendant"),
+    image("main", "04-photo-04.jpg", "Powder room with a wood mirror and pendant light"),
+    image("main", "05-photo-05.jpg", "Kitchen with a copper farmhouse sink, blue island and wood counters"),
+    image("main", "06-photo-06.jpg", "Screened porch with a beamed wood ceiling and stone fireplace"),
+    image("main", "07-photo-07.jpg", "Screened porch exterior with a stone chimney"),
+    image("main", "08-photo-08.jpg", "Rock-lined stream and stone path in the garden"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "203-log-pond-ln-newtown",
   title: "203 Log Pond Ln, Newtown",
   description:
-    "203 Log Pond Ln in Newtown — listing photography for Dana Lansing, February 2022.",
+    "Real estate photography of 203 Log Pond Ln, a contemporary home with a round-window fireplace, beamed kitchen, walls of glass to the woods and a landscaped courtyard in Newtown, PA, listed by Dana Lansing. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dana Lansing's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 203 Log Pond Ln in February 2022.",
+    "Highlights include a modern exterior with a cedar overhang, a living room with a sculptural fireplace, a beamed kitchen facing the trees, a fitted closet and bedrooms with sliding glass walls.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "203 Log Pond Ln, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "203 Log Pond Ln, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "203 Log Pond Ln, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "203 Log Pond Ln, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "203 Log Pond Ln, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "203 Log Pond Ln, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "203 Log Pond Ln, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "203 Log Pond Ln, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Contemporary home with a cedar overhang and evergreens"),
+    image("main", "02-photo-02.jpg", "Living room with a modern fireplace with a round window"),
+    image("main", "03-photo-03.jpg", "Fitted walk-in closet with shelving and drawers"),
+    image("main", "04-photo-04.jpg", "Living room with exposed beams and a fireplace"),
+    image("main", "05-photo-05.jpg", "Kitchen with a granite island and exposed beams facing the woods"),
+    image("main", "06-photo-06.jpg", "Bedroom with sliding glass doors to the trees"),
+    image("main", "07-photo-07.jpg", "Bedroom with a yellow rug and wall of glass"),
+    image("main", "08-photo-08.jpg", "Landscaped courtyard with stone paving"),
   ],
 };

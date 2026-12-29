@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1401-carol-rd-meadowbrook",
   title: "1401 Carol Rd, Meadowbrook",
   description:
-    "1401 Carol Rd in Meadowbrook — listing photography for Nina Furia, April 2022.",
+    "Real estate photography of 1401 Carol Rd, a renovated brick split-level with a chef's kitchen, spa-style bath and terraced patio in Meadowbrook, PA, listed by Nina Furia. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Nina Furia's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1401 Carol Rd in April 2022.",
+    "The photos show a white kitchen with a professional range and stone backsplash, a breakfast area with a crystal chandelier, a marble shower bath and a private stone-walled patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1401 Carol Rd, Meadowbrook — photo 1"),
-    image("main", "02-photo-02.jpg", "1401 Carol Rd, Meadowbrook — photo 2"),
-    image("main", "03-photo-03.jpg", "1401 Carol Rd, Meadowbrook — photo 3"),
-    image("main", "04-photo-04.jpg", "1401 Carol Rd, Meadowbrook — photo 4"),
-    image("main", "05-photo-05.jpg", "1401 Carol Rd, Meadowbrook — photo 5"),
-    image("main", "06-photo-06.jpg", "1401 Carol Rd, Meadowbrook — photo 6"),
-    image("main", "07-photo-07.jpg", "1401 Carol Rd, Meadowbrook — photo 7"),
-    image("main", "08-photo-08.jpg", "1401 Carol Rd, Meadowbrook — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick split-level home with a two-car garage and green lawn"),
+    image("main", "02-photo-02.jpg", "Front entry with a wreath and outdoor seating"),
+    image("main", "03-photo-03.jpg", "White kitchen with an island and a breakfast area with a chandelier"),
+    image("main", "04-photo-04.jpg", "Professional range with a stainless hood and stone backsplash"),
+    image("main", "05-photo-05.jpg", "Bedroom with plaid bedding and a ceiling fan"),
+    image("main", "06-photo-06.jpg", "Bathroom with a marble shower and double vanity"),
+    image("main", "07-photo-07.jpg", "Hallway console with an arched mirror"),
+    image("main", "08-photo-08.jpg", "Terraced stone patio with wicker seating along a fence"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "mobile-bar-perkasie",
   title: "A Mobile Bar — Perkasie",
   description:
-    "A vintage truck turned into a mobile bar, photographed at a farm in Perkasie.",
+    "Event photography of a vintage truck converted into a mobile bar at Bishop Estate Vineyard and Winery in Perkasie, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,15 +36,16 @@ export const project: Project = {
 
 
   intro: [
-    "An old flatbed truck rebuilt as a bar, shot on the farm where it lives — the truck, the setup and the drinks.",
+    "OM Media photographed this mobile bar at Bishop Estate Vineyard and Winery in April 2022.",
+    "The photos show the weathered vintage truck, the winery sign, a lively patio crowd and the rustic barn-wood tasting room.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Mobile Bar — Perkasie — photo 1"),
-    image("main", "02-photo-02.jpg", "A Mobile Bar — Perkasie — photo 2"),
-    image("main", "03-photo-03.jpg", "A Mobile Bar — Perkasie — photo 3"),
-    image("main", "04-photo-04.jpg", "A Mobile Bar — Perkasie — photo 4"),
-    image("main", "05-photo-05.jpg", "A Mobile Bar — Perkasie — photo 5"),
-    image("main", "06-photo-06.jpg", "A Mobile Bar — Perkasie — photo 6"),
+    image("main", "01-photo-01.jpg", "Weathered vintage red truck converted into a mobile bar on the lawn"),
+    image("main", "02-photo-02.jpg", "Bishop Estate Vineyard and Winery sign beside an Open flag"),
+    image("main", "03-photo-03.jpg", "Guests gathered at tables on the winery patio"),
+    image("main", "04-photo-04.jpg", "Barn-wood wall with sliding doors and a rustic chandelier"),
+    image("main", "05-photo-05.jpg", "Dimly lit rustic bar interior"),
+    image("main", "06-photo-06.jpg", "Guests chatting at a table with the patio and trucks behind them"),
   ],
 };

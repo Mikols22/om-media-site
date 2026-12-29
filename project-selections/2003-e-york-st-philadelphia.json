@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2003 E York St in Philadelphia — listing photography for Nina Furia, April 2022.",
+  "description": "Real estate photography of 2003 E York St, a modern new-build rowhome with a rooftop deck, dark wood floors and a bright open living area in Philadelphia, PA, listed by Nina Furia. Photographed by OM Media.",
   "intro": [
-    "Photographed for Nina Furia's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2003 E York St in April 2022.",
+    "The photos show a sleek grey facade, an open living room with dark wood floors, a floating-vanity bath, airy bedrooms and a furnished rooftop deck with skyline views."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2003 E York St, Philadelphia — photo 1"
+          "alt": "Modern grey rowhome between neighboring homes on E York Street"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "2003 E York St, Philadelphia — photo 2"
+          "alt": "Open living room with a grey sofa and dark wood floors"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "2003 E York St, Philadelphia — photo 3"
+          "alt": "Stacked washer and dryer beside a bathroom with a floating vanity"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "2003 E York St, Philadelphia — photo 4"
+          "alt": "Bedroom with white bedding and artwork"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "2003 E York St, Philadelphia — photo 5"
+          "alt": "Sitting area with a cowhide rug and armchair"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "2003 E York St, Philadelphia — photo 6"
+          "alt": "Bedroom with a ceiling fan, desk and large windows"
         },
         {
           "n": 39,
           "name": "photo-07",
-          "alt": "2003 E York St, Philadelphia — photo 7"
+          "alt": "Rooftop deck with blue outdoor seating and city views"
         },
         {
           "n": 45,
           "name": "photo-08",
-          "alt": "2003 E York St, Philadelphia — photo 8"
+          "alt": "Rear patio with fencing and outdoor seating"
         }
       ]
     }

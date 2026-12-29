@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "12-evergreen-dr-hardwick-township",
   title: "12 Evergreen Dr, Hardwick Township",
   description:
-    "12 Evergreen Dr in Hardwick Township — listing photography for Evelyn Tilney, May 2022.",
+    "Real estate photography of 12 Evergreen Dr, a grey colonial on a wooded hillside lot with a stone fireplace and games room in Hardwick Township, NJ, listed by Evelyn Tilney. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Evelyn Tilney's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 12 Evergreen Dr in May 2022.",
+    "The photos show aerial views over the surrounding forest, a stone fireplace in the family room, a lower-level games room and a deck overlooking the trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "12 Evergreen Dr, Hardwick Township — photo 1"),
-    image("main", "02-photo-02.jpg", "12 Evergreen Dr, Hardwick Township — photo 2"),
-    image("main", "03-photo-03.jpg", "12 Evergreen Dr, Hardwick Township — photo 3"),
-    image("main", "04-photo-04.jpg", "12 Evergreen Dr, Hardwick Township — photo 4"),
-    image("main", "05-photo-05.jpg", "12 Evergreen Dr, Hardwick Township — photo 5"),
-    image("main", "06-photo-06.jpg", "12 Evergreen Dr, Hardwick Township — photo 6"),
-    image("main", "07-photo-07.jpg", "12 Evergreen Dr, Hardwick Township — photo 7"),
-    image("main", "08-photo-08.jpg", "12 Evergreen Dr, Hardwick Township — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the home within a forested landscape"),
+    image("main", "02-photo-02.jpg", "Grey colonial with a covered entry and white trim"),
+    image("main", "03-photo-03.jpg", "Family room with a stone fireplace and ceiling fan"),
+    image("main", "04-photo-04.jpg", "Laundry room with front-loading machines and shelving"),
+    image("main", "05-photo-05.jpg", "Bedroom with a ceiling fan, blue bedding and wood furniture"),
+    image("main", "06-photo-06.jpg", "Lower-level games room with a foosball table"),
+    image("main", "07-photo-07.jpg", "Lower-level space with a large aquarium and wood cabinets"),
+    image("main", "08-photo-08.jpg", "Deck view over the treetops of the wooded lot"),
   ],
 };

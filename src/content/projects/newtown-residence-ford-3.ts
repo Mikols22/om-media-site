@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "newtown-residence-ford-3",
   title: "A Residence — Newtown",
   description:
-    "A renovated Newtown house by Ford 3 Architects — a navy kitchen island, quartz counters and light-filled rooms.",
+    "Architectural photography of a renovated residence in Newtown, PA, designed by Ford 3 Architects, featuring a navy kitchen island, quartz counters and light-filled rooms. Photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Residential work for the firm: a kitchen built around a deep-blue island, with the counters and finishes photographed close.",
+    "OM Media photographed this Ford 3 Architects residence in April 2022.",
+    "The photos highlight a crisp white kitchen with a navy island and blue tile backsplash, built-in double wall ovens, a sunny breakfast nook and a new stone patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Residence — Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "A Residence — Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "A Residence — Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "A Residence — Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "A Residence — Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "A Residence — Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "A Residence — Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "A Residence — Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "White kitchen with a navy island, quartz counters and a blue tile backsplash"),
+    image("main", "02-photo-02.jpg", "Kitchen view with white cabinetry and a window over the sink"),
+    image("main", "03-photo-03.jpg", "Built-in double wall ovens and stainless refrigerator beside navy cabinets"),
+    image("main", "04-photo-04.jpg", "Bright laundry area with white cabinets"),
+    image("main", "05-photo-05.jpg", "Wall sconce against a white mosaic tile wall"),
+    image("main", "06-photo-06.jpg", "Sunny nook with a window seat and wood floors"),
+    image("main", "07-photo-07.jpg", "Stone patio with a low stone wall and green lawn"),
+    image("main", "08-photo-08.jpg", "Drum chandelier with a blue-and-white patterned shade"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "93-swan-st-lambertville",
   title: "93 Swan St, Lambertville",
   description:
-    "93 Swan St in Lambertville — listing photography for Stefan Dahlmark, April 2022.",
+    "Real estate photography of 93 Swan St, a modern two-tone home with an open living room, landscaped terraces and a private patio in Lambertville, NJ, listed by Stefan Dahlmark. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stefan Dahlmark's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 93 Swan St in April 2022.",
+    "The photos show a bright open living room with a leather sofa, a fenced patio with blue outdoor seating, timber-terraced gardens and a striking black-and-white exterior.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "93 Swan St, Lambertville — photo 1"),
-    image("main", "02-photo-02.jpg", "93 Swan St, Lambertville — photo 2"),
-    image("main", "03-photo-03.jpg", "93 Swan St, Lambertville — photo 3"),
-    image("main", "04-photo-04.jpg", "93 Swan St, Lambertville — photo 4"),
-    image("main", "05-photo-05.jpg", "93 Swan St, Lambertville — photo 5"),
-    image("main", "06-photo-06.jpg", "93 Swan St, Lambertville — photo 6"),
-    image("main", "07-photo-07.jpg", "93 Swan St, Lambertville — photo 7"),
-    image("main", "08-photo-08.jpg", "93 Swan St, Lambertville — photo 8"),
+    image("main", "01-photo-01.jpg", "Open living room with a black leather sofa, a staircase and wood floors"),
+    image("main", "02-photo-02.jpg", "Fenced patio with a blue outdoor sectional"),
+    image("main", "03-photo-03.jpg", "Timber-terraced garden steps leading up the hillside"),
+    image("main", "04-photo-04.jpg", "Living room with a grey sofa and a large orange abstract painting"),
+    image("main", "05-photo-05.jpg", "Bedroom with white bedding and a wall-mounted television"),
+    image("main", "06-photo-06.jpg", "Bedroom with a desk, dresser and wood floors"),
+    image("main", "07-photo-07.jpg", "Modern black-and-white exterior with planters and a stone walkway"),
+    image("main", "08-photo-08.jpg", "Two-tone home with a balcony above landscaped garden beds"),
   ],
 };

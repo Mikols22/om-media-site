@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A beach house in Avalon by D.L. Miner Construction — a sculptural stair, a white kitchen and calm bedrooms.",
+  "description": "Interior photography of a beach house in Avalon, NJ, built by D.L. Miner Construction, featuring a sculptural spiral stair, a white kitchen and calm coastal bedrooms. Photographed by OM Media.",
   "intro": [
-    "The stair is the centrepiece, seen from below as a spiral of white treads; the rest of the house is quiet and light."
+    "OM Media photographed this D.L. Miner Construction beach house in May 2022.",
+    "The photos highlight a dramatic stairwell seen from below, white shiplap ceilings, a long dining table and serene twin and queen bedrooms."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Beach House — Avalon — photo 1"
+          "alt": "Looking up a square spiral staircase toward a round skylight"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A Beach House — Avalon — photo 2"
+          "alt": "White shiplap ceiling with a modern ceiling fan"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A Beach House — Avalon — photo 3"
+          "alt": "Dining area with a long wood table and staircase beyond"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A Beach House — Avalon — photo 4"
+          "alt": "White kitchen with a range hood, subway tile and industrial pendants"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "A Beach House — Avalon — photo 5"
+          "alt": "Bedroom with a white bed, coastal rug and ceiling fan"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "A Beach House — Avalon — photo 6"
+          "alt": "Bedroom with twin rattan pendant lights"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "A Beach House — Avalon — photo 7"
+          "alt": "Bright bedroom with twin beds under a window"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "A Beach House — Avalon — photo 8"
+          "alt": "Grey cabinetry with brass hardware and a coastal accent"
         }
       ]
     }

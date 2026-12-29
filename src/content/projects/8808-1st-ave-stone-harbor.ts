@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "8808-1st-ave-stone-harbor",
   title: "8808 1st Ave, Stone Harbor",
   description:
-    "8808 1st Ave in Stone Harbor — listing photography for Nicholas Giuffre, May 2022.",
+    "Real estate photography of 8808 1st Ave, a crisp white coastal home with a private pool, rooftop deck and bay views in Stone Harbor, NJ, listed by Nicholas Giuffre. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Nicholas Giuffre's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 8808 1st Ave in May 2022.",
+    "The photos capture a pool deck with loungers and a cabana, a bright living room with a linear fireplace, a patterned-tile bar and a furnished rooftop deck.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "8808 1st Ave, Stone Harbor — photo 1"),
-    image("main", "02-photo-02.jpg", "8808 1st Ave, Stone Harbor — photo 2"),
-    image("main", "03-photo-03.jpg", "8808 1st Ave, Stone Harbor — photo 3"),
-    image("main", "04-photo-04.jpg", "8808 1st Ave, Stone Harbor — photo 4"),
-    image("main", "05-photo-05.jpg", "8808 1st Ave, Stone Harbor — photo 5"),
-    image("main", "06-photo-06.jpg", "8808 1st Ave, Stone Harbor — photo 6"),
-    image("main", "07-photo-07.jpg", "8808 1st Ave, Stone Harbor — photo 7"),
-    image("main", "08-photo-08.jpg", "8808 1st Ave, Stone Harbor — photo 8"),
+    image("main", "01-photo-01.jpg", "White modern coastal home with a garage on a Stone Harbor street"),
+    image("main", "02-photo-02.jpg", "Coastal artwork above white beadboard paneling"),
+    image("main", "03-photo-03.jpg", "Woven chair and basket beside a sunny window"),
+    image("main", "04-photo-04.jpg", "Rear pool and spa with lounge chairs and a white cabana"),
+    image("main", "05-photo-05.jpg", "Living room with a grey sectional, linear fireplace and walls of windows"),
+    image("main", "06-photo-06.jpg", "Balcony seating with a view over the water"),
+    image("main", "07-photo-07.jpg", "Wet bar with navy cabinets and a bold blue-and-white tile backsplash"),
+    image("main", "08-photo-08.jpg", "Rooftop deck with outdoor seating and views over neighboring rooftops"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2614 S Bancroft St in Philadelphia — listing photography for Juliana Martell, February 2022.",
+  "description": "Real estate photography of 2614 S Bancroft St, a brick rowhome with an open living and dining room, a rear patio and a roof deck with skyline views in South Philadelphia, PA, listed by Juliana Martell. Photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2614 S Bancroft St in February 2022.",
+    "The photos show the Philadelphia skyline from the roof, a brick facade, an open main floor with wood floors, a finished lower level and a furnished roof deck."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2614 S Bancroft St, Philadelphia — photo 1"
+          "alt": "Philadelphia skyline seen from the rooftop"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "2614 S Bancroft St, Philadelphia — photo 2"
+          "alt": "Brick rowhome facade with a front stoop"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "2614 S Bancroft St, Philadelphia — photo 3"
+          "alt": "Open living and dining room with wood floors and a ceiling fan"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "2614 S Bancroft St, Philadelphia — photo 4"
+          "alt": "Rear patio with a back door and grill"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "2614 S Bancroft St, Philadelphia — photo 5"
+          "alt": "Finished lower level with a bar counter and stairs"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "2614 S Bancroft St, Philadelphia — photo 6"
+          "alt": "Bathroom with a pedestal sink"
         },
         {
           "n": 24,
           "name": "photo-07",
-          "alt": "2614 S Bancroft St, Philadelphia — photo 7"
+          "alt": "Bathroom with a vanity, toilet and blue shower curtain"
         },
         {
           "n": 28,
           "name": "photo-08",
-          "alt": "2614 S Bancroft St, Philadelphia — photo 8"
+          "alt": "Roof deck with a table overlooking neighboring rooftops"
         }
       ]
     }

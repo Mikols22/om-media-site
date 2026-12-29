@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2-peachtree-ln-lebanon",
   title: "2 Peachtree Ln, Lebanon",
   description:
-    "2 Peachtree Ln in Lebanon — listing photography for Stefan Dahlmark, March 2022.",
+    "Real estate photography of 2 Peachtree Ln, a white colonial with a covered porch, a sunny breakfast room, a jetted tub and an in-ground pool in Lebanon, NJ, listed by Stefan Dahlmark. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stefan Dahlmark's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2 Peachtree Ln in March 2022.",
+    "Highlights include a breakfast room with a crystal chandelier, a living room with a white fireplace, a bath with a black-and-white checkered floor and a pool visible from the upstairs windows.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2 Peachtree Ln, Lebanon — photo 1"),
-    image("main", "02-photo-02.jpg", "2 Peachtree Ln, Lebanon — photo 2"),
-    image("main", "03-photo-03.jpg", "2 Peachtree Ln, Lebanon — photo 3"),
-    image("main", "04-photo-04.jpg", "2 Peachtree Ln, Lebanon — photo 4"),
-    image("main", "05-photo-05.jpg", "2 Peachtree Ln, Lebanon — photo 5"),
-    image("main", "06-photo-06.jpg", "2 Peachtree Ln, Lebanon — photo 6"),
-    image("main", "07-photo-07.jpg", "2 Peachtree Ln, Lebanon — photo 7"),
-    image("main", "08-photo-08.jpg", "2 Peachtree Ln, Lebanon — photo 8"),
+    image("main", "01-photo-01.jpg", "White colonial with a covered porch set on a broad lawn"),
+    image("main", "02-photo-02.jpg", "Breakfast room with a crystal chandelier and windows to the yard"),
+    image("main", "03-photo-03.jpg", "Living room with a white fireplace and decorative plates"),
+    image("main", "04-photo-04.jpg", "Laundry room with front-loading machines and cabinets"),
+    image("main", "05-photo-05.jpg", "Bathroom with a jetted tub and black-and-white checkered floor"),
+    image("main", "06-photo-06.jpg", "View from an upstairs window down to the in-ground pool"),
+    image("main", "07-photo-07.jpg", "Lower-level kitchenette with white cabinets and blue tile"),
+    image("main", "08-photo-08.jpg", "Bedroom with an arched window and patterned bedding"),
   ],
 };

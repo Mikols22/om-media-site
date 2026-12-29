@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-chalfont-march-2022",
-  "title": "A Home in Chalfont — March 2022",
+  "title": "A Porch-Wrapped Brick Colonial — Chalfont",
   "type": "Commercial",
   "locality": "Chalfont, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Chalfont, photographed in March 2022.",
+  "description": "Photography of a brick colonial with a wraparound porch, white picket fence and island kitchen in Chalfont, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Chalfont: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Chalfont colonial in March 2022.",
+    "The photos show a deep covered porch, a kitchen with a grey island and family room beyond, calm bedrooms with ceiling fans and a detached garage behind the picket fence."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Chalfont — photo 1"
+          "alt": "Brick colonial with a wraparound porch and white picket fence"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A home in Chalfont — photo 2"
+          "alt": "Covered porch with columns looking out over the lawn"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "A home in Chalfont — photo 3"
+          "alt": "Powder room with a pedestal sink and round mirror"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "A home in Chalfont — photo 4"
+          "alt": "Kitchen with a grey island open to the family room"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "A home in Chalfont — photo 5"
+          "alt": "Bedroom with white bedding and a ceiling fan"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "A home in Chalfont — photo 6"
+          "alt": "Bedroom with red and blue bedding and a ceiling fan"
         },
         {
           "n": 35,
           "name": "photo-07",
-          "alt": "A home in Chalfont — photo 7"
+          "alt": "Staircase with white railings"
         },
         {
           "n": 41,
           "name": "photo-08",
-          "alt": "A home in Chalfont — photo 8"
+          "alt": "Detached garage beside the picket fence"
         }
       ]
     }

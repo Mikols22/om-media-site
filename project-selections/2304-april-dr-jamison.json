@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2304 April Dr in Jamison — listing photography for Lisa Povlow, May 2022.",
+  "description": "Real estate photography of 2304 April Dr, a grey shingle colonial with a two-story arched window, home theatre and covered deck in Jamison, PA, listed by Lisa Povlow. Photographed by OM Media.",
   "intro": [
-    "Photographed for Lisa Povlow's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2304 April Dr in May 2022.",
+    "Highlights include a bright breakfast room, a glass-walled shower beside a freestanding tub, a lower-level theatre and a covered outdoor living deck."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2304 April Dr, Jamison — photo 1"
+          "alt": "Grey shingle colonial with a manicured lawn and long driveway"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "2304 April Dr, Jamison — photo 2"
+          "alt": "Foyer with a white staircase and wood floors"
         },
         {
           "n": 19,
           "name": "photo-03",
-          "alt": "2304 April Dr, Jamison — photo 3"
+          "alt": "Breakfast room with a round table, lantern pendant and white kitchen beyond"
         },
         {
           "n": 28,
           "name": "photo-04",
-          "alt": "2304 April Dr, Jamison — photo 4"
+          "alt": "Laundry room with grey cabinets and front-loading washer and dryer"
         },
         {
           "n": 38,
           "name": "photo-05",
-          "alt": "2304 April Dr, Jamison — photo 5"
+          "alt": "Bathroom with a glass shower, marble tile and freestanding tub"
         },
         {
           "n": 47,
           "name": "photo-06",
-          "alt": "2304 April Dr, Jamison — photo 6"
+          "alt": "Upper landing overlooking a two-story arched window"
         },
         {
           "n": 56,
           "name": "photo-07",
-          "alt": "2304 April Dr, Jamison — photo 7"
+          "alt": "Home theatre with a projector screen and bar-height seating"
         },
         {
           "n": 65,
           "name": "photo-08",
-          "alt": "2304 April Dr, Jamison — photo 8"
+          "alt": "Covered deck with outdoor seating, a television and fire table"
         }
       ]
     }

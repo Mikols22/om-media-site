@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "18-seagull-drive-avalon",
   title: "18 Seagull Drive, Avalon",
   description:
-    "18 Seagull Drive in Avalon — listing photography for Nicholas Giuffre, April 2022.",
+    "Real estate photography of 18 Seagull Drive, a modern coastal home with a vaulted great room, white kitchen and bunk-loft bedroom in Avalon, NJ, listed by Nicholas Giuffre. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,13 +43,14 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Nicholas Giuffre's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 18 Seagull Drive in April 2022.",
+    "The photos show a playful loft bunk room, a vaulted living room with a linear fireplace and walls of glass, and a bright kitchen with a curved-chair dining table.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "18 Seagull Drive, Avalon — photo 1"),
-    image("main", "02-photo-02.jpg", "18 Seagull Drive, Avalon — photo 2"),
-    image("main", "03-photo-03.jpg", "18 Seagull Drive, Avalon — photo 3"),
-    image("main", "04-photo-04.jpg", "18 Seagull Drive, Avalon — photo 4"),
+    image("main", "01-photo-01.jpg", "Bedroom with twin beds beneath a built-in loft bunk and ladder"),
+    image("main", "02-photo-02.jpg", "Vaulted living room with a linear fireplace, grey sofas and tall windows"),
+    image("main", "03-photo-03.jpg", "Open kitchen with grey cabinets and a dining table with curved white chairs"),
+    image("main", "04-photo-04.jpg", "Great room with exposed beams, a sputnik chandelier and water views"),
   ],
 };

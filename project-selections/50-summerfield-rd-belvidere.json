@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "50 Summerfield Rd in Belvidere — listing photography for Devon LeCompte, April 2022.",
+  "description": "Real estate photography of 50 Summerfield Rd, a contemporary home with a stone fireplace, skylit great room, hot tub and in-ground pool in Belvidere, NJ, listed by Devon LeCompte. Photographed by OM Media.",
   "intro": [
-    "Photographed for Devon LeCompte's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 50 Summerfield Rd in April 2022.",
+    "The photos capture a great room with skylights and a floor-to-ceiling stone fireplace, a natural-wood kitchen, a billiards room, a hot tub and pool, and the home glowing at twilight."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "50 Summerfield Rd, Belvidere — photo 1"
+          "alt": "Contemporary home set among bare spring trees"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "50 Summerfield Rd, Belvidere — photo 2"
+          "alt": "Great room with skylights, a stone fireplace and built-in shelving"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "50 Summerfield Rd, Belvidere — photo 3"
+          "alt": "Kitchen with natural wood cabinets and a breakfast bar with stools"
         },
         {
           "n": 29,
           "name": "photo-04",
-          "alt": "50 Summerfield Rd, Belvidere — photo 4"
+          "alt": "Billiards room seen through French doors"
         },
         {
           "n": 38,
           "name": "photo-05",
-          "alt": "50 Summerfield Rd, Belvidere — photo 5"
+          "alt": "Bathroom with a stone tile wall and vanity"
         },
         {
           "n": 47,
           "name": "photo-06",
-          "alt": "50 Summerfield Rd, Belvidere — photo 6"
+          "alt": "Hot tub on the patio beside the home"
         },
         {
           "n": 57,
           "name": "photo-07",
-          "alt": "50 Summerfield Rd, Belvidere — photo 7"
+          "alt": "In-ground pool with a diving board in the wooded backyard"
         },
         {
           "n": 66,
           "name": "photo-08",
-          "alt": "50 Summerfield Rd, Belvidere — photo 8"
+          "alt": "Home lit up at twilight under a colorful sky"
         }
       ]
     }

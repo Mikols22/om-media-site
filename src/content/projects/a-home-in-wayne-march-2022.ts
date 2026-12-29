@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-wayne-march-2022",
-  title: "A Home in Wayne — March 2022",
+  title: "A Classic Home with a Stone Fireplace — Wayne",
   description:
-    "A home in Wayne, photographed in March 2022.",
+    "Photography of a classic Main Line home with a stone fireplace family room, a built-in kitchen and a wallpapered bath in Wayne, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Wayne: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Wayne home in March 2022.",
+    "The photos show a dining room off a white staircase, a kitchen with glass-front cabinets, a family room with a floor-to-ceiling stone fireplace and a bath with botanical wallpaper.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Wayne — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Wayne — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Wayne — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Wayne — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Wayne — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Wayne — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Wayne — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Wayne — photo 8"),
+    image("main", "01-photo-01.jpg", "Home set behind mature trees with a curving driveway"),
+    image("main", "02-photo-02.jpg", "Dining room with wood floors beside a white staircase"),
+    image("main", "03-photo-03.jpg", "Kitchen with white cabinetry, glass-front uppers and a breakfast table"),
+    image("main", "04-photo-04.jpg", "Family room with a stone fireplace and French doors"),
+    image("main", "05-photo-05.jpg", "Hallway with wood floors and a window seat"),
+    image("main", "06-photo-06.jpg", "Bedroom with a pink armchair and wood dresser"),
+    image("main", "07-photo-07.jpg", "Bathroom with green-and-white botanical wallpaper"),
+    image("main", "08-photo-08.jpg", "Side of the home with a turret and garden beds"),
   ],
 };

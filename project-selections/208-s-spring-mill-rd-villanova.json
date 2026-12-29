@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "208 S Spring Mill Rd in Villanova — listing photography for Cary Simons, May 2022.",
+  "description": "Real estate photography of 208 S Spring Mill Rd, a brick colonial with a wood-burning fireplace, granite kitchen and sunroom in Villanova, PA, listed by Cary Simons. Photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 208 S Spring Mill Rd in May 2022.",
+    "Standouts include a glowing brick fireplace, a warm wood kitchen with granite counters and a window-wrapped sunroom."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "208 S Spring Mill Rd, Villanova — photo 1"
+          "alt": "Brick colonial home behind a sloping lawn and mature trees"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "208 S Spring Mill Rd, Villanova — photo 2"
+          "alt": "Living room with a lit brick fireplace, white mantel and blue accent chair"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "208 S Spring Mill Rd, Villanova — photo 3"
+          "alt": "Kitchen with cherry cabinets, granite island and stainless range"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "208 S Spring Mill Rd, Villanova — photo 4"
+          "alt": "Sunroom with walls of windows, a red accent wall and glass dining table"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "208 S Spring Mill Rd, Villanova — photo 5"
+          "alt": "Powder room with a dark vanity and decorative mirror"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "208 S Spring Mill Rd, Villanova — photo 6"
+          "alt": "Bedroom painted bright turquoise with wood floors"
         },
         {
           "n": 39,
           "name": "photo-07",
-          "alt": "208 S Spring Mill Rd, Villanova — photo 7"
+          "alt": "Carpeted bedroom under a sloped ceiling with a small window"
         },
         {
           "n": 45,
           "name": "photo-08",
-          "alt": "208 S Spring Mill Rd, Villanova — photo 8"
+          "alt": "Main bedroom with a white bed, blue accents and a ceiling fan"
         }
       ]
     }

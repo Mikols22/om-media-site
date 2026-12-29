@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "505 Pine St in Philadelphia — listing photography for Melanie Stecura, February 2022.",
+  "description": "Real estate photography of 505 Pine St, a Society Hill home with an exposed-brick living room, a private walled garden and a tree-lined historic street in Philadelphia, PA, listed by Melanie Stecura. Photographed by OM Media.",
   "intro": [
-    "Photographed for Melanie Stecura's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 505 Pine St in February 2022.",
+    "The photos show a living room with exposed brick, a walled brick garden patio, a kitchen with a breakfast table and the charming streetscape of Pine Street."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "505 Pine St, Philadelphia — photo 1"
+          "alt": "Living room with a television and plants by the window"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "505 Pine St, Philadelphia — photo 2"
+          "alt": "Brick-walled garden patio with a grill"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "505 Pine St, Philadelphia — photo 3"
+          "alt": "Bathroom with a white vanity and mirror"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "505 Pine St, Philadelphia — photo 4"
+          "alt": "Living room with an exposed brick wall and seating"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "505 Pine St, Philadelphia — photo 5"
+          "alt": "Bathroom with a floral shower curtain"
         },
         {
           "n": 29,
           "name": "photo-06",
-          "alt": "505 Pine St, Philadelphia — photo 6"
+          "alt": "Bedroom with a clothing rack and red rug"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "505 Pine St, Philadelphia — photo 7"
+          "alt": "Kitchen with a breakfast table and stainless refrigerator"
         },
         {
           "n": 40,
           "name": "photo-08",
-          "alt": "505 Pine St, Philadelphia — photo 8"
+          "alt": "Tree-lined Pine Street with historic brick homes"
         }
       ]
     }

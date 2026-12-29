@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A beach house in Stone Harbor by D.L. Miner Construction — bunk rooms, a white kitchen and timber shelving.",
+  "description": "Interior photography of a coastal beach house in Stone Harbor, NJ, built by D.L. Miner Construction, with blue-and-white bunk rooms, a white kitchen and airy living spaces. Photographed by OM Media.",
   "intro": [
-    "A family shore house built to sleep a crowd: bunk rooms, a laundry with open shelves and a bright kitchen."
+    "OM Media photographed this D.L. Miner Construction beach house in May 2022.",
+    "Standouts include gingham-dressed bunk beds, a bright open kitchen and living room, and a wallpapered powder room."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Beach House — Stone Harbor — photo 1"
+          "alt": "Bedroom with tall windows, a round mirror and white bedding"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A Beach House — Stone Harbor — photo 2"
+          "alt": "Sitting nook with a blue armchair and patterned ottoman"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "A Beach House — Stone Harbor — photo 3"
+          "alt": "Built-in bunk beds with blue gingham bedding"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "A Beach House — Stone Harbor — photo 4"
+          "alt": "Bedroom with a white upholstered headboard and wicker sconces"
         },
         {
           "n": 22,
           "name": "photo-05",
-          "alt": "A Beach House — Stone Harbor — photo 5"
+          "alt": "Open kitchen and living area with white cabinetry and pendant lights"
         },
         {
           "n": 27,
           "name": "photo-06",
-          "alt": "A Beach House — Stone Harbor — photo 6"
+          "alt": "Living room with white sofas, a kitchen island and large windows"
         },
         {
           "n": 33,
           "name": "photo-07",
-          "alt": "A Beach House — Stone Harbor — photo 7"
+          "alt": "Powder room with blue wallpaper, a rattan mirror and white sink"
         },
         {
           "n": 38,
           "name": "photo-08",
-          "alt": "A Beach House — Stone Harbor — photo 8"
+          "alt": "Glass-enclosed shower with white tile"
         }
       ]
     }

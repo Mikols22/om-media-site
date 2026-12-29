@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "126-rolling-hill-ct-new-hope",
   title: "126 Rolling Hill Ct, New Hope",
   description:
-    "126 Rolling Hill Ct in New Hope — listing photography for Stefan Dahlmark, April 2022.",
+    "Real estate photography of 126 Rolling Hill Ct, a colonial with a sunroom, open family room and deck overlooking woods in New Hope, PA, listed by Stefan Dahlmark. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stefan Dahlmark's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 126 Rolling Hill Ct in April 2022.",
+    "The photos show a bright family room with built-in shelving, a window-wrapped sunroom with a pink sectional, a finished lower level and a deck facing the trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "126 Rolling Hill Ct, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "126 Rolling Hill Ct, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "126 Rolling Hill Ct, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "126 Rolling Hill Ct, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "126 Rolling Hill Ct, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "126 Rolling Hill Ct, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "126 Rolling Hill Ct, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "126 Rolling Hill Ct, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home on a sloping green lawn with trees"),
+    image("main", "02-photo-02.jpg", "Family room with built-in cube shelving and wood floors"),
+    image("main", "03-photo-03.jpg", "Sunroom with walls of windows, a chandelier and pink sectional"),
+    image("main", "04-photo-04.jpg", "Bathroom with a glass shower and granite vanity"),
+    image("main", "05-photo-05.jpg", "Bedroom with a ceiling fan and wicker chair"),
+    image("main", "06-photo-06.jpg", "Finished lower level with a sofa, television and stairs"),
+    image("main", "07-photo-07.jpg", "Deck with outdoor seating overlooking wooded land"),
+    image("main", "08-photo-08.jpg", "Rear of the home with a two-level deck and lawn"),
   ],
 };

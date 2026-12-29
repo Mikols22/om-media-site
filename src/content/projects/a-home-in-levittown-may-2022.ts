@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-levittown-may-2022",
-  title: "A Home in Levittown — May 2022",
+  title: "A Cheerful Ranch Home — Levittown",
   description:
-    "A home in Levittown, photographed in May 2022.",
+    "Photography of a cheerful single-story ranch home with an open kitchen, playful kids' rooms and a fenced backyard patio in Levittown, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Levittown: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Levittown ranch home in May 2022.",
+    "The photos show a long driveway, a warm wood kitchen with a breakfast bar, colorful bedrooms and a patio set up for grilling.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Levittown — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Levittown — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Levittown — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Levittown — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Levittown — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Levittown — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Levittown — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Levittown — photo 8"),
+    image("main", "01-photo-01.jpg", "Single-story ranch home with a long driveway and green front lawn"),
+    image("main", "02-photo-02.jpg", "Living room with a leather sofa, wood floors and framed art"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets, stainless appliances and a breakfast bar"),
+    image("main", "04-photo-04.jpg", "Bedroom with a clothing rack and colorful wall art"),
+    image("main", "05-photo-05.jpg", "Kids' room with bunk beds and bright bedding"),
+    image("main", "06-photo-06.jpg", "Backyard patio with an umbrella table and grill"),
+    image("main", "07-photo-07.jpg", "Side of the home and a shed across the fenced lawn"),
+    image("main", "08-photo-08.jpg", "Rear of the home facing the grassy fenced yard"),
   ],
 };

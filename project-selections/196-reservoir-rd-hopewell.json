@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "196 Reservoir Rd in Hopewell — listing photography for Yael Zakut, April 2022.",
+  "description": "Real estate photography of 196 Reservoir Rd, a country home with a rectangular in-ground pool, stone patio, home gym and boutique-style walk-in closet in Hopewell, NJ, listed by Yael Zakut. Photographed by OM Media.",
   "intro": [
-    "Photographed for Yael Zakut's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 196 Reservoir Rd in April 2022.",
+    "Standouts include a pool framed by wooded grounds, a stone-accented entry with lion statues, a brick fireplace, a large walk-in closet with a center island and a home gym."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "196 Reservoir Rd, Hopewell — photo 1"
+          "alt": "Home with a long driveway on a wooded lot"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "196 Reservoir Rd, Hopewell — photo 2"
+          "alt": "Rectangular in-ground pool with a stone surround"
         },
         {
           "n": 19,
           "name": "photo-03",
-          "alt": "196 Reservoir Rd, Hopewell — photo 3"
+          "alt": "Stone-accented entry with a lion statue on the patio"
         },
         {
           "n": 28,
           "name": "photo-04",
-          "alt": "196 Reservoir Rd, Hopewell — photo 4"
+          "alt": "Living room with a brick fireplace and colorful artwork"
         },
         {
           "n": 38,
           "name": "photo-05",
-          "alt": "196 Reservoir Rd, Hopewell — photo 5"
+          "alt": "Bathroom with a dark vanity and glass shower"
         },
         {
           "n": 47,
           "name": "photo-06",
-          "alt": "196 Reservoir Rd, Hopewell — photo 6"
+          "alt": "Large walk-in closet with a center island"
         },
         {
           "n": 56,
           "name": "photo-07",
-          "alt": "196 Reservoir Rd, Hopewell — photo 7"
+          "alt": "Home gym with weight equipment and an exercise bike"
         },
         {
           "n": 65,
           "name": "photo-08",
-          "alt": "196 Reservoir Rd, Hopewell — photo 8"
+          "alt": "Deck and hot tub overlooking the backyard"
         }
       ]
     }

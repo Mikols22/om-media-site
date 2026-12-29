@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1901-walnut-st-philadelphia",
   title: "1901 Walnut St, Philadelphia",
   description:
-    "1901 Walnut St in Philadelphia — listing photography for Valerie Patterson, May 2022.",
+    "Real estate photography of 1901 Walnut St, a classic Rittenhouse-area residence with a grand arched entry, paneled rooms and ornate period detail in Philadelphia, PA, listed by Valerie Patterson. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Valerie Patterson's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1901 Walnut St in May 2022.",
+    "The photos capture its awninged arched entrance, wood floors, decorative wallpaper, a crystal chandelier and generous built-in closets.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1901 Walnut St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1901 Walnut St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1901 Walnut St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1901 Walnut St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1901 Walnut St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1901 Walnut St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1901 Walnut St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1901 Walnut St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Arched stone entry courtyard of the 1901 Walnut St building looking up at its brick and limestone facade"),
+    image("main", "02-photo-02.jpg", "Green awning over the building entrance on Walnut Street with a doorman out front"),
+    image("main", "03-photo-03.jpg", "Panelled living room with wood floors and tall windows"),
+    image("main", "04-photo-04.jpg", "Entry hall with decorative wallpaper, rose-colored walls and a crystal chandelier"),
+    image("main", "05-photo-05.jpg", "Narrow hallway with warm walls and a lantern pendant leading to a wooden door"),
+    image("main", "06-photo-06.jpg", "Bright bedroom with wood floors and a wall of built-in closet doors"),
+    image("main", "07-photo-07.jpg", "Walk-in closet lined with white shelving"),
+    image("main", "08-photo-08.jpg", "Brass lantern pendant against an ornate painted ceiling cornice"),
   ],
 };

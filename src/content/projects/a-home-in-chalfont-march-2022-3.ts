@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-chalfont-march-2022-3",
-  title: "A Home in Chalfont — March 2022 (3)",
+  title: "A Wooded Hillside Home with a Grand Deck — Chalfont",
   description:
-    "A home in Chalfont, photographed in March 2022.",
+    "Photography of a hillside home on a wooded lot with a cherry kitchen, a wood-paneled fireplace room and a large multi-level deck in Chalfont, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Chalfont: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Chalfont home in March 2022.",
+    "Highlights include an aerial view of the wooded lot, a foyer with a black front door, a cherry-wood kitchen, a brick fireplace set in rich wood paneling and an expansive deck among the trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Chalfont — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Chalfont — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Chalfont — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Chalfont — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Chalfont — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Chalfont — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Chalfont — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Chalfont — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the home on a wooded hillside"),
+    image("main", "02-photo-02.jpg", "Foyer with a staircase, black front door and chandelier"),
+    image("main", "03-photo-03.jpg", "Kitchen with cherry cabinets and a white island"),
+    image("main", "04-photo-04.jpg", "Kitchen counter with cherry cabinetry and stainless refrigerator"),
+    image("main", "05-photo-05.jpg", "Family room with a brick fireplace surrounded by wood paneling"),
+    image("main", "06-photo-06.jpg", "Home office with mint green walls and a desk"),
+    image("main", "07-photo-07.jpg", "Bathroom with green tile and a wood vanity"),
+    image("main", "08-photo-08.jpg", "Large deck with a dining table overlooking the woods"),
   ],
 };

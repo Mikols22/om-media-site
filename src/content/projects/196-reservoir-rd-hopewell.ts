@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "196-reservoir-rd-hopewell",
   title: "196 Reservoir Rd, Hopewell",
   description:
-    "196 Reservoir Rd in Hopewell — listing photography for Yael Zakut, April 2022.",
+    "Real estate photography of 196 Reservoir Rd, a country home with a rectangular in-ground pool, stone patio, home gym and boutique-style walk-in closet in Hopewell, NJ, listed by Yael Zakut. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Yael Zakut's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 196 Reservoir Rd in April 2022.",
+    "Standouts include a pool framed by wooded grounds, a stone-accented entry with lion statues, a brick fireplace, a large walk-in closet with a center island and a home gym.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "196 Reservoir Rd, Hopewell — photo 1"),
-    image("main", "02-photo-02.jpg", "196 Reservoir Rd, Hopewell — photo 2"),
-    image("main", "03-photo-03.jpg", "196 Reservoir Rd, Hopewell — photo 3"),
-    image("main", "04-photo-04.jpg", "196 Reservoir Rd, Hopewell — photo 4"),
-    image("main", "05-photo-05.jpg", "196 Reservoir Rd, Hopewell — photo 5"),
-    image("main", "06-photo-06.jpg", "196 Reservoir Rd, Hopewell — photo 6"),
-    image("main", "07-photo-07.jpg", "196 Reservoir Rd, Hopewell — photo 7"),
-    image("main", "08-photo-08.jpg", "196 Reservoir Rd, Hopewell — photo 8"),
+    image("main", "01-photo-01.jpg", "Home with a long driveway on a wooded lot"),
+    image("main", "02-photo-02.jpg", "Rectangular in-ground pool with a stone surround"),
+    image("main", "03-photo-03.jpg", "Stone-accented entry with a lion statue on the patio"),
+    image("main", "04-photo-04.jpg", "Living room with a brick fireplace and colorful artwork"),
+    image("main", "05-photo-05.jpg", "Bathroom with a dark vanity and glass shower"),
+    image("main", "06-photo-06.jpg", "Large walk-in closet with a center island"),
+    image("main", "07-photo-07.jpg", "Home gym with weight equipment and an exercise bike"),
+    image("main", "08-photo-08.jpg", "Deck and hot tub overlooking the backyard"),
   ],
 };

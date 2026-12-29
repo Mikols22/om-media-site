@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2-belcher-rd-blairstown",
   title: "2 Belcher Rd, Blairstown",
   description:
-    "2 Belcher Rd in Blairstown — listing photography for Evelyn Tilney, March 2022.",
+    "Real estate photography of 2 Belcher Rd, a white country home with exposed timber beams, a skylit loft and a deck overlooking the woods in Blairstown, NJ, listed by Evelyn Tilney. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Evelyn Tilney's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2 Belcher Rd in March 2022.",
+    "Highlights include an aerial view of the wooded setting, an open living space with exposed timber framing, a skylit upper room and a deck with views over the trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2 Belcher Rd, Blairstown — photo 1"),
-    image("main", "02-photo-02.jpg", "2 Belcher Rd, Blairstown — photo 2"),
-    image("main", "03-photo-03.jpg", "2 Belcher Rd, Blairstown — photo 3"),
-    image("main", "04-photo-04.jpg", "2 Belcher Rd, Blairstown — photo 4"),
-    image("main", "05-photo-05.jpg", "2 Belcher Rd, Blairstown — photo 5"),
-    image("main", "06-photo-06.jpg", "2 Belcher Rd, Blairstown — photo 6"),
-    image("main", "07-photo-07.jpg", "2 Belcher Rd, Blairstown — photo 7"),
-    image("main", "08-photo-08.jpg", "2 Belcher Rd, Blairstown — photo 8"),
+    image("main", "01-photo-01.jpg", "White country home with stairs leading to the entry"),
+    image("main", "02-photo-02.jpg", "Aerial view of the home within wooded land"),
+    image("main", "03-photo-03.jpg", "Open living and dining area with exposed timber beams"),
+    image("main", "04-photo-04.jpg", "Skylit upper room with a sloped ceiling"),
+    image("main", "05-photo-05.jpg", "Bedroom with timber beams and plaid bedding"),
+    image("main", "06-photo-06.jpg", "Side of the home along a wooded yard"),
+    image("main", "07-photo-07.jpg", "Kitchen with wood cabinets and a red door"),
+    image("main", "08-photo-08.jpg", "Deck overlooking woodland and distant hills"),
   ],
 };

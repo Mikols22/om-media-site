@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "203 Log Pond Ln in Newtown — listing photography for Dana Lansing, February 2022.",
+  "description": "Real estate photography of 203 Log Pond Ln, a contemporary home with a round-window fireplace, beamed kitchen, walls of glass to the woods and a landscaped courtyard in Newtown, PA, listed by Dana Lansing. Photographed by OM Media.",
   "intro": [
-    "Photographed for Dana Lansing's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 203 Log Pond Ln in February 2022.",
+    "Highlights include a modern exterior with a cedar overhang, a living room with a sculptural fireplace, a beamed kitchen facing the trees, a fitted closet and bedrooms with sliding glass walls."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "203 Log Pond Ln, Newtown — photo 1"
+          "alt": "Contemporary home with a cedar overhang and evergreens"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "203 Log Pond Ln, Newtown — photo 2"
+          "alt": "Living room with a modern fireplace with a round window"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "203 Log Pond Ln, Newtown — photo 3"
+          "alt": "Fitted walk-in closet with shelving and drawers"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "203 Log Pond Ln, Newtown — photo 4"
+          "alt": "Living room with exposed beams and a fireplace"
         },
         {
           "n": 32,
           "name": "photo-05",
-          "alt": "203 Log Pond Ln, Newtown — photo 5"
+          "alt": "Kitchen with a granite island and exposed beams facing the woods"
         },
         {
           "n": 40,
           "name": "photo-06",
-          "alt": "203 Log Pond Ln, Newtown — photo 6"
+          "alt": "Bedroom with sliding glass doors to the trees"
         },
         {
           "n": 48,
           "name": "photo-07",
-          "alt": "203 Log Pond Ln, Newtown — photo 7"
+          "alt": "Bedroom with a yellow rug and wall of glass"
         },
         {
           "n": 56,
           "name": "photo-08",
-          "alt": "203 Log Pond Ln, Newtown — photo 8"
+          "alt": "Landscaped courtyard with stone paving"
         }
       ]
     }

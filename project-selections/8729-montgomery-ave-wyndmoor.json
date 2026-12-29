@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "8729 Montgomery Ave in Wyndmoor — listing photography for Kim Whetzel, April 2022.",
+  "description": "Real estate photography of 8729 Montgomery Ave, a stone-and-shingle home with a vivid green library, stone archways and patio gardens in Wyndmoor, PA, listed by Kim Whetzel. Photographed by OM Media.",
   "intro": [
-    "Photographed for Kim Whetzel's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 8729 Montgomery Ave in April 2022.",
+    "Standouts include a library with emerald walls and rich wood built-ins, wallpapered rooms full of character and a stone-arched porch opening to a garden patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "8729 Montgomery Ave, Wyndmoor — photo 1"
+          "alt": "Home set behind lush landscaping and mature trees"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "8729 Montgomery Ave, Wyndmoor — photo 2"
+          "alt": "Driveway leading to a two-car garage beneath a shingled gable"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "8729 Montgomery Ave, Wyndmoor — photo 3"
+          "alt": "Library with emerald green walls, wood built-ins and patterned armchairs"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "8729 Montgomery Ave, Wyndmoor — photo 4"
+          "alt": "Powder room with teal floral wallpaper and a pedestal sink"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "8729 Montgomery Ave, Wyndmoor — photo 5"
+          "alt": "Bathroom with a tub and window"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "8729 Montgomery Ave, Wyndmoor — photo 6"
+          "alt": "Bedroom with striped walls, framed art and an antique vanity"
         },
         {
           "n": 36,
           "name": "photo-07",
-          "alt": "8729 Montgomery Ave, Wyndmoor — photo 7"
+          "alt": "Stone archway framing a patio and wooded garden"
         },
         {
           "n": 42,
           "name": "photo-08",
-          "alt": "8729 Montgomery Ave, Wyndmoor — photo 8"
+          "alt": "Stone lower level with a terrace and garden seating"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-franklin-park-march-2022",
-  "title": "A Home in Franklin Park — March 2022",
+  "title": "A Townhome with a Fireside Patio — Franklin Park",
   "type": "Commercial",
   "locality": "Franklin Park, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Franklin Park, photographed in March 2022.",
+  "description": "Photography of a townhome with a two-sided fireplace, a maple kitchen and a fenced patio in Franklin Park, NJ, photographed by OM Media.",
   "intro": [
-    "Residential photography in Franklin Park: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Franklin Park townhome in March 2022.",
+    "Highlights include a glowing fireplace, a two-story entry hall, a maple kitchen with stainless appliances, a vaulted bedroom and a patio with an umbrella table."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Franklin Park — photo 1"
+          "alt": "Row of townhomes along a residential street"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Franklin Park — photo 2"
+          "alt": "Entry hall with warm walls and a console table"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A home in Franklin Park — photo 3"
+          "alt": "Lit fireplace with a brass surround"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A home in Franklin Park — photo 4"
+          "alt": "Kitchen with maple cabinets and stainless range"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "A home in Franklin Park — photo 5"
+          "alt": "Vaulted bedroom with grey walls and a wall-mounted television"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "A home in Franklin Park — photo 6"
+          "alt": "Bathroom with a blue shower curtain and vanity"
         },
         {
           "n": 24,
           "name": "photo-07",
-          "alt": "A home in Franklin Park — photo 7"
+          "alt": "Rear of the townhomes with a white vinyl fence"
         },
         {
           "n": 28,
           "name": "photo-08",
-          "alt": "A home in Franklin Park — photo 8"
+          "alt": "Patio with an umbrella table, chairs and grill"
         }
       ]
     }

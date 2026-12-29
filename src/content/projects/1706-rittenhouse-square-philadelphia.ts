@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1706-rittenhouse-square-philadelphia",
   title: "1706 Rittenhouse Square, Philadelphia",
   description:
-    "1706 Rittenhouse Square in Philadelphia — listing photography for Kristen Foote, March 2022.",
+    "Real estate photography of 1706 Rittenhouse Square, a luxury high-rise residence with floor-to-ceiling skyline views, a coffered-ceiling living room and walk-in closets in Philadelphia, PA, listed by Kristen Foote. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -49,25 +49,26 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Kristen Foote's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1706 Rittenhouse Square in January and March 2022.",
+    "The photos capture sweeping Center City views by day and at night, elegant living rooms with a gas fireplace, a sleek dark kitchen, serene bedrooms and fitted walk-in closets.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1706 Rittenhouse Square, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1706 Rittenhouse Square, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1706 Rittenhouse Square, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1706 Rittenhouse Square, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1706 Rittenhouse Square, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1706 Rittenhouse Square, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1706 Rittenhouse Square, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1706 Rittenhouse Square, Philadelphia — photo 8"),
-    image("s454579", "01-photo-01.jpg", "1706 Rittenhouse Square, Philadelphia — photo 1"),
-    image("s454579", "02-photo-02.jpg", "1706 Rittenhouse Square, Philadelphia — photo 2"),
-    image("s454579", "03-photo-03.jpg", "1706 Rittenhouse Square, Philadelphia — photo 3"),
-    image("s454579", "04-photo-04.jpg", "1706 Rittenhouse Square, Philadelphia — photo 4"),
-    image("s454579", "05-photo-05.jpg", "1706 Rittenhouse Square, Philadelphia — photo 5"),
-    image("s454579", "06-photo-06.jpg", "1706 Rittenhouse Square, Philadelphia — photo 6"),
-    image("s454579", "07-photo-07.jpg", "1706 Rittenhouse Square, Philadelphia — photo 7"),
-    image("s454579", "08-photo-08.jpg", "1706 Rittenhouse Square, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Panoramic view of the Philadelphia skyline from the residence"),
+    image("main", "02-photo-02.jpg", "Living room with a coffered ceiling and wood floors"),
+    image("main", "03-photo-03.jpg", "Kitchen with dark cabinetry, an island and city views"),
+    image("main", "04-photo-04.jpg", "Balcony view down over Center City buildings"),
+    image("main", "05-photo-05.jpg", "Bathroom with a soaking tub and city window"),
+    image("main", "06-photo-06.jpg", "Bedroom with white bedding and grey walls"),
+    image("main", "07-photo-07.jpg", "Bedroom with skyline views and a patterned ottoman"),
+    image("main", "08-photo-08.jpg", "1706 Rittenhouse Square tower lit at dusk"),
+    image("s454579", "01-photo-01.jpg", "Window seat overlooking the skyline"),
+    image("s454579", "02-photo-02.jpg", "Living room with a light sectional and wall-mounted television"),
+    image("s454579", "03-photo-03.jpg", "Living room with neutral sofas and floor-to-ceiling windows"),
+    image("s454579", "04-photo-04.jpg", "Walk-in closet with custom shelving and hanging space"),
+    image("s454579", "05-photo-05.jpg", "Bedroom with white bedding beside floor-to-ceiling windows"),
+    image("s454579", "06-photo-06.jpg", "Dining nook with a pendant light"),
+    image("s454579", "07-photo-07.jpg", "Gas fireplace set in a modern wall"),
+    image("s454579", "08-photo-08.jpg", "Night view over the illuminated city streets"),
   ],
 };

@@ -1,6 +1,6 @@
 {
   "slug": "25-eden-roc-new-hope",
-  "title": "25 eden roc, New Hope",
+  "title": "25 Eden Roc, New Hope",
   "type": "Real Estate",
   "address": "25 eden roc, New Hope, PA",
   "locality": "New Hope, PA",
@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "25 eden roc in New Hope — listing photography for Beth Danese, April 2022.",
+  "description": "Real estate photography of 25 Eden Roc, a contemporary home with knotty-pine interiors, raised garden beds and a pergola in New Hope, PA, listed by Beth Danese. Photographed by OM Media.",
   "intro": [
-    "Photographed for Beth Danese's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 25 Eden Roc in April 2022.",
+    "The photos show warm pine-paneled rooms, a kitchen with stainless appliances, a fenced courtyard garden and a pergola among the trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "25 eden roc, New Hope — photo 1"
+          "alt": "Contemporary brown home with a fenced courtyard and raised garden beds"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "25 eden roc, New Hope — photo 2"
+          "alt": "Courtyard garden with raised beds and a blooming red tree"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "25 eden roc, New Hope — photo 3"
+          "alt": "Kitchen with wood cabinets, dark counters and stainless appliances"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "25 eden roc, New Hope — photo 4"
+          "alt": "Open room with knotty-pine walls and ceiling and wood floors"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "25 eden roc, New Hope — photo 5"
+          "alt": "Pine-paneled room with closets and large windows"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "25 eden roc, New Hope — photo 6"
+          "alt": "Laundry closet with washer and dryer in a pine-paneled room"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "25 eden roc, New Hope — photo 7"
+          "alt": "Wooden pergola and deck in a green, wooded yard"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "25 eden roc, New Hope — photo 8"
+          "alt": "Rear of the home with lush trees and lawn"
         }
       ]
     }

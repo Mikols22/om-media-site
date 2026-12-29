@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "245 Ripka St in Philadelphia — listing photography for Rachel Crowl-McGrath, May 2022.",
+  "description": "Real estate photography of 245 Ripka St, a brick townhome with a deck, sunny bay windows and city views in Philadelphia, PA, listed by Rachel Crowl-McGrath. Photographed by OM Media.",
   "intro": [
-    "Photographed for Rachel Crowl-McGrath's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 245 Ripka St in May 2022.",
+    "The photos show a wood-cabinet kitchen opening to a deck, bright rooms with wood floors and tall windows looking out over the hillside neighborhood."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "245 Ripka St, Philadelphia — photo 1"
+          "alt": "Row of brick and siding townhomes with ground-level garages"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "245 Ripka St, Philadelphia — photo 2"
+          "alt": "Garage with laundry machines and storage shelving"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "245 Ripka St, Philadelphia — photo 3"
+          "alt": "Kitchen with wood cabinets and stainless appliances beside sliding doors to the deck"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "245 Ripka St, Philadelphia — photo 4"
+          "alt": "Rear deck running along the back of the townhome among spring trees"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "245 Ripka St, Philadelphia — photo 5"
+          "alt": "Sunlit living space with wood floors, a ceiling fan and bay windows"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "245 Ripka St, Philadelphia — photo 6"
+          "alt": "Double windows looking out over neighboring rooftops"
         },
         {
           "n": 24,
           "name": "photo-07",
-          "alt": "245 Ripka St, Philadelphia — photo 7"
+          "alt": "Bathroom with a tiled shower and white door"
         },
         {
           "n": 28,
           "name": "photo-08",
-          "alt": "245 Ripka St, Philadelphia — photo 8"
+          "alt": "Bedroom with a grey bed, soft rug and corner windows"
         }
       ]
     }

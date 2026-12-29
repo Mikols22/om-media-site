@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-newtown-february-2022",
-  "title": "A Home in Newtown — February 2022",
+  "title": "A Stone-and-Brick Townhome — Newtown",
   "type": "Commercial",
   "locality": "Newtown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Newtown, photographed in February 2022.",
+  "description": "Photography of a stone-and-brick townhome with a black front door, a stone-backsplash kitchen and an arched balcony in Newtown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Newtown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Newtown townhome in February 2022.",
+    "The photos show a stone entry with a lantern, a kitchen with a stone backsplash and stainless hood, an open living room with wood floors and an arched balcony overlooking the street."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "A home in Newtown — photo 1"
+          "alt": "Row of brick and stone townhomes with garages"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A home in Newtown — photo 2"
+          "alt": "Black front door with a stone surround and lantern"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "A home in Newtown — photo 3"
+          "alt": "Kitchen with a stone backsplash and stainless hood"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "A home in Newtown — photo 4"
+          "alt": "Open living room with wood floors and a large television"
         },
         {
           "n": 30,
           "name": "photo-05",
-          "alt": "A home in Newtown — photo 5"
+          "alt": "Bathroom with a glass shower and white vanity"
         },
         {
           "n": 37,
           "name": "photo-06",
-          "alt": "A home in Newtown — photo 6"
+          "alt": "Arched balcony doorway looking out to the townhomes across the street"
         },
         {
           "n": 45,
           "name": "photo-07",
-          "alt": "A home in Newtown — photo 7"
+          "alt": "Powder room with a dark vanity and wall decor"
         },
         {
           "n": 52,
           "name": "photo-08",
-          "alt": "A home in Newtown — photo 8"
+          "alt": "Rear of the townhomes with decks"
         }
       ]
     }

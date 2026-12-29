@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1810-supplee-rd-lansdale",
   title: "1810 Supplee Rd, Lansdale",
   description:
-    "1810 Supplee Rd in Lansdale — listing photography for Cary Simons, April 2022.",
+    "Real estate photography of 1810 Supplee Rd, a freshly updated Cape Cod with gleaming wood floors, a built-in library wall and bright bedrooms in Lansdale, PA, listed by Cary Simons. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1810 Supplee Rd in April 2022.",
+    "The photos show a cheerful dining room with a modern chandelier, sunny living spaces with new wood floors, a home office lined with bookshelves and airy dormer bedrooms.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1810 Supplee Rd, Lansdale — photo 1"),
-    image("main", "02-photo-02.jpg", "1810 Supplee Rd, Lansdale — photo 2"),
-    image("main", "03-photo-03.jpg", "1810 Supplee Rd, Lansdale — photo 3"),
-    image("main", "04-photo-04.jpg", "1810 Supplee Rd, Lansdale — photo 4"),
-    image("main", "05-photo-05.jpg", "1810 Supplee Rd, Lansdale — photo 5"),
-    image("main", "06-photo-06.jpg", "1810 Supplee Rd, Lansdale — photo 6"),
-    image("main", "07-photo-07.jpg", "1810 Supplee Rd, Lansdale — photo 7"),
-    image("main", "08-photo-08.jpg", "1810 Supplee Rd, Lansdale — photo 8"),
+    image("main", "01-photo-01.jpg", "Cape Cod home with a detached garage under blossoming spring trees"),
+    image("main", "02-photo-02.jpg", "Dining area with white chairs and a modern chandelier"),
+    image("main", "03-photo-03.jpg", "Empty living room with wood floors and large windows to the trees"),
+    image("main", "04-photo-04.jpg", "Home office with a full wall of bookshelves and a desk"),
+    image("main", "05-photo-05.jpg", "Bright carpeted bedroom with two windows"),
+    image("main", "06-photo-06.jpg", "Dormer bedroom with a sloped ceiling and carpet"),
+    image("main", "07-photo-07.jpg", "Unfinished basement with stairs and a water heater"),
+    image("main", "08-photo-08.jpg", "Hallway with a built-in linen cabinet and wood floors"),
   ],
 };

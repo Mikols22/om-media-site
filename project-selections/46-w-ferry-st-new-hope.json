@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "46 W Ferry St in New Hope — listing photography for Stefan Dahlmark, March 2022.",
+  "description": "Real estate photography of 46 W Ferry St, a historic home with a covered front porch, white kitchen with a red backsplash and private stone patio in New Hope, PA, listed by Stefan Dahlmark. Photographed by OM Media.",
   "intro": [
-    "Photographed for Stefan Dahlmark's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 46 W Ferry St in March 2022.",
+    "The photos show the home on a village street, a porch with blue outdoor seating, a white kitchen with a farmhouse sink and red tile, pine-ceilinged bedrooms and a fenced patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "46 W Ferry St, New Hope — photo 1"
+          "alt": "Historic home on a tree-lined New Hope street"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "46 W Ferry St, New Hope — photo 2"
+          "alt": "Covered front porch with blue cushioned seating and dark trim"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "46 W Ferry St, New Hope — photo 3"
+          "alt": "Bathroom with a white vanity and wall art"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "46 W Ferry St, New Hope — photo 4"
+          "alt": "White kitchen with a farmhouse sink, black counters and red tile backsplash"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "46 W Ferry St, New Hope — photo 5"
+          "alt": "Bedroom with floral bedding and a ceiling light"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "46 W Ferry St, New Hope — photo 6"
+          "alt": "Brass fixture on a pale wall"
         },
         {
           "n": 27,
           "name": "photo-07",
-          "alt": "46 W Ferry St, New Hope — photo 7"
+          "alt": "Bedroom with a knotty-pine ceiling"
         },
         {
           "n": 31,
           "name": "photo-08",
-          "alt": "46 W Ferry St, New Hope — photo 8"
+          "alt": "Fenced stone patio with a bistro table"
         }
       ]
     }

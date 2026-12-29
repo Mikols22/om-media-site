@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "126 Rolling Hill Ct in New Hope — listing photography for Stefan Dahlmark, April 2022.",
+  "description": "Real estate photography of 126 Rolling Hill Ct, a colonial with a sunroom, open family room and deck overlooking woods in New Hope, PA, listed by Stefan Dahlmark. Photographed by OM Media.",
   "intro": [
-    "Photographed for Stefan Dahlmark's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 126 Rolling Hill Ct in April 2022.",
+    "The photos show a bright family room with built-in shelving, a window-wrapped sunroom with a pink sectional, a finished lower level and a deck facing the trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "126 Rolling Hill Ct, New Hope — photo 1"
+          "alt": "Colonial home on a sloping green lawn with trees"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "126 Rolling Hill Ct, New Hope — photo 2"
+          "alt": "Family room with built-in cube shelving and wood floors"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "126 Rolling Hill Ct, New Hope — photo 3"
+          "alt": "Sunroom with walls of windows, a chandelier and pink sectional"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "126 Rolling Hill Ct, New Hope — photo 4"
+          "alt": "Bathroom with a glass shower and granite vanity"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "126 Rolling Hill Ct, New Hope — photo 5"
+          "alt": "Bedroom with a ceiling fan and wicker chair"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "126 Rolling Hill Ct, New Hope — photo 6"
+          "alt": "Finished lower level with a sofa, television and stairs"
         },
         {
           "n": 21,
           "name": "photo-07",
-          "alt": "126 Rolling Hill Ct, New Hope — photo 7"
+          "alt": "Deck with outdoor seating overlooking wooded land"
         },
         {
           "n": 24,
           "name": "photo-08",
-          "alt": "126 Rolling Hill Ct, New Hope — photo 8"
+          "alt": "Rear of the home with a two-level deck and lawn"
         }
       ]
     }

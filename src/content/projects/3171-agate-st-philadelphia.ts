@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3171-agate-st-philadelphia",
   title: "3171 Agate St, Philadelphia",
   description:
-    "3171 Agate St in Philadelphia — listing photography for Juliana Martell, April 2022.",
+    "Real estate photography of 3171 Agate St, a freshly renovated rowhome with soft blue walls, wood-look floors and a clawfoot tub in Philadelphia, PA, listed by Juliana Martell. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3171 Agate St in April 2022.",
+    "The photos show a bright, updated interior with stainless kitchen appliances, a private rear patio and a bathroom with a freestanding tub.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3171 Agate St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "3171 Agate St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "3171 Agate St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "3171 Agate St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "3171 Agate St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "3171 Agate St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "3171 Agate St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "3171 Agate St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Row of brick and stone rowhomes on Agate Street"),
+    image("main", "02-photo-02.jpg", "Living room with pale blue walls and wood-look floors"),
+    image("main", "03-photo-03.jpg", "Open front room with double windows"),
+    image("main", "04-photo-04.jpg", "Kitchen with a stainless refrigerator and range"),
+    image("main", "05-photo-05.jpg", "Rear patio with fencing and a wood door"),
+    image("main", "06-photo-06.jpg", "Bedroom with cream walls and wood-look floor"),
+    image("main", "07-photo-07.jpg", "Bathroom with a clawfoot tub and white vanity"),
+    image("main", "08-photo-08.jpg", "Basement with laundry machines and stairs"),
   ],
 };

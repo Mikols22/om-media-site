@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "155-hopewell-princeton-rd-hopewell",
   title: "155 Hopewell Princeton Rd, Hopewell",
   description:
-    "155 Hopewell Princeton Rd in Hopewell — listing photography for Yael Zakut, March 2022.",
+    "Real estate photography of 155 Hopewell Princeton Rd, a slate-blue Cape Cod with a brick fireplace, chevron-tiled bath and detached garage on wooded grounds in Hopewell, NJ, listed by Yael Zakut. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Yael Zakut's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 155 Hopewell Princeton Rd in March 2022.",
+    "The photos show a slate-blue exterior with a brick chimney, a bright living room with a fireplace, a bathroom with chevron tile, a laundry room with butcher-block counters and a detached garage among the trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "155 Hopewell Princeton Rd, Hopewell — photo 1"),
-    image("main", "02-photo-02.jpg", "155 Hopewell Princeton Rd, Hopewell — photo 2"),
-    image("main", "03-photo-03.jpg", "155 Hopewell Princeton Rd, Hopewell — photo 3"),
-    image("main", "04-photo-04.jpg", "155 Hopewell Princeton Rd, Hopewell — photo 4"),
-    image("main", "05-photo-05.jpg", "155 Hopewell Princeton Rd, Hopewell — photo 5"),
-    image("main", "06-photo-06.jpg", "155 Hopewell Princeton Rd, Hopewell — photo 6"),
-    image("main", "07-photo-07.jpg", "155 Hopewell Princeton Rd, Hopewell — photo 7"),
-    image("main", "08-photo-08.jpg", "155 Hopewell Princeton Rd, Hopewell — photo 8"),
+    image("main", "01-photo-01.jpg", "Slate-blue Cape Cod with a brick chimney on a green lawn"),
+    image("main", "02-photo-02.jpg", "Dining area with a pendant light and glass door"),
+    image("main", "03-photo-03.jpg", "Living room with a brick fireplace and white sofa"),
+    image("main", "04-photo-04.jpg", "Bathroom with chevron-patterned tile and a wood vanity"),
+    image("main", "05-photo-05.jpg", "Laundry room with butcher-block counters and front-loading machines"),
+    image("main", "06-photo-06.jpg", "Room with shelving and a large window"),
+    image("main", "07-photo-07.jpg", "Rear of the home with a brick chimney and backyard"),
+    image("main", "08-photo-08.jpg", "Detached garage at the end of a gravel drive among trees"),
   ],
 };

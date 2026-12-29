@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2 Peachtree Ln in Lebanon — listing photography for Stefan Dahlmark, March 2022.",
+  "description": "Real estate photography of 2 Peachtree Ln, a white colonial with a covered porch, a sunny breakfast room, a jetted tub and an in-ground pool in Lebanon, NJ, listed by Stefan Dahlmark. Photographed by OM Media.",
   "intro": [
-    "Photographed for Stefan Dahlmark's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2 Peachtree Ln in March 2022.",
+    "Highlights include a breakfast room with a crystal chandelier, a living room with a white fireplace, a bath with a black-and-white checkered floor and a pool visible from the upstairs windows."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2 Peachtree Ln, Lebanon — photo 1"
+          "alt": "White colonial with a covered porch set on a broad lawn"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "2 Peachtree Ln, Lebanon — photo 2"
+          "alt": "Breakfast room with a crystal chandelier and windows to the yard"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "2 Peachtree Ln, Lebanon — photo 3"
+          "alt": "Living room with a white fireplace and decorative plates"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "2 Peachtree Ln, Lebanon — photo 4"
+          "alt": "Laundry room with front-loading machines and cabinets"
         },
         {
           "n": 31,
           "name": "photo-05",
-          "alt": "2 Peachtree Ln, Lebanon — photo 5"
+          "alt": "Bathroom with a jetted tub and black-and-white checkered floor"
         },
         {
           "n": 38,
           "name": "photo-06",
-          "alt": "2 Peachtree Ln, Lebanon — photo 6"
+          "alt": "View from an upstairs window down to the in-ground pool"
         },
         {
           "n": 46,
           "name": "photo-07",
-          "alt": "2 Peachtree Ln, Lebanon — photo 7"
+          "alt": "Lower-level kitchenette with white cabinets and blue tile"
         },
         {
           "n": 53,
           "name": "photo-08",
-          "alt": "2 Peachtree Ln, Lebanon — photo 8"
+          "alt": "Bedroom with an arched window and patterned bedding"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2304-april-dr-jamison",
   title: "2304 April Dr, Jamison",
   description:
-    "2304 April Dr in Jamison — listing photography for Lisa Povlow, May 2022.",
+    "Real estate photography of 2304 April Dr, a grey shingle colonial with a two-story arched window, home theatre and covered deck in Jamison, PA, listed by Lisa Povlow. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Lisa Povlow's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2304 April Dr in May 2022.",
+    "Highlights include a bright breakfast room, a glass-walled shower beside a freestanding tub, a lower-level theatre and a covered outdoor living deck.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2304 April Dr, Jamison — photo 1"),
-    image("main", "02-photo-02.jpg", "2304 April Dr, Jamison — photo 2"),
-    image("main", "03-photo-03.jpg", "2304 April Dr, Jamison — photo 3"),
-    image("main", "04-photo-04.jpg", "2304 April Dr, Jamison — photo 4"),
-    image("main", "05-photo-05.jpg", "2304 April Dr, Jamison — photo 5"),
-    image("main", "06-photo-06.jpg", "2304 April Dr, Jamison — photo 6"),
-    image("main", "07-photo-07.jpg", "2304 April Dr, Jamison — photo 7"),
-    image("main", "08-photo-08.jpg", "2304 April Dr, Jamison — photo 8"),
+    image("main", "01-photo-01.jpg", "Grey shingle colonial with a manicured lawn and long driveway"),
+    image("main", "02-photo-02.jpg", "Foyer with a white staircase and wood floors"),
+    image("main", "03-photo-03.jpg", "Breakfast room with a round table, lantern pendant and white kitchen beyond"),
+    image("main", "04-photo-04.jpg", "Laundry room with grey cabinets and front-loading washer and dryer"),
+    image("main", "05-photo-05.jpg", "Bathroom with a glass shower, marble tile and freestanding tub"),
+    image("main", "06-photo-06.jpg", "Upper landing overlooking a two-story arched window"),
+    image("main", "07-photo-07.jpg", "Home theatre with a projector screen and bar-height seating"),
+    image("main", "08-photo-08.jpg", "Covered deck with outdoor seating, a television and fire table"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "613 E Hancock St in Lansdale — listing photography for Katy Keyes, April 2022.",
+  "description": "Real estate photography of 613 E Hancock St, a renovated brick colonial with refinished wood floors, a white kitchen and a two-car garage in Lansdale, PA, listed by Katy Keyes. Photographed by OM Media.",
   "intro": [
-    "Photographed for Katy Keyes's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 613 E Hancock St in April 2022.",
+    "Standouts include gleaming hardwood throughout, a white kitchen with a marble-look island, a modern tiled bath and a spacious open basement."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "613 E Hancock St, Lansdale — photo 1"
+          "alt": "Red brick colonial with a front lawn and mature trees"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "613 E Hancock St, Lansdale — photo 2"
+          "alt": "Open living room with refinished wood floors and recessed lighting"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "613 E Hancock St, Lansdale — photo 3"
+          "alt": "White kitchen with a marble-look island and stainless appliances"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "613 E Hancock St, Lansdale — photo 4"
+          "alt": "Mudroom with a door open to the backyard"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "613 E Hancock St, Lansdale — photo 5"
+          "alt": "Bright empty bedroom with wood floors"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "613 E Hancock St, Lansdale — photo 6"
+          "alt": "Bathroom with large grey tile and a walk-in shower"
         },
         {
           "n": 30,
           "name": "photo-07",
-          "alt": "613 E Hancock St, Lansdale — photo 7"
+          "alt": "Unfinished basement with exposed joists and stairs"
         },
         {
           "n": 35,
           "name": "photo-08",
-          "alt": "613 E Hancock St, Lansdale — photo 8"
+          "alt": "Side of the home with a two-car garage and driveway"
         }
       ]
     }

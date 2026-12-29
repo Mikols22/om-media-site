@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "902-n-16th-st-philadelphia",
   title: "902 N 16th St, Philadelphia",
   description:
-    "902 N 16th St in Philadelphia — listing photography for Juliana Martell, April 2022.",
+    "Real estate photography of 902 N 16th St, a modern brick townhome with a granite kitchen island, colorful accent walls and a roof deck with Center City skyline views in Philadelphia, PA, listed by Juliana Martell. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 902 N 16th St in April 2022.",
+    "Highlights include an open living room and kitchen with a breakfast-bar island, blue and sage accent walls, a frameless glass shower and a rooftop view of the Philadelphia skyline.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "902 N 16th St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "902 N 16th St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "902 N 16th St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "902 N 16th St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "902 N 16th St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "902 N 16th St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "902 N 16th St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "902 N 16th St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Dark brick facade with twin front entrances"),
+    image("main", "02-photo-02.jpg", "Living room with a grey sofa and large windows"),
+    image("main", "03-photo-03.jpg", "Open kitchen with dark cabinets and a granite island with stools"),
+    image("main", "04-photo-04.jpg", "Kitchen with a blue accent wall, granite island and stainless appliances"),
+    image("main", "05-photo-05.jpg", "Bedroom with sage green walls and wood floors"),
+    image("main", "06-photo-06.jpg", "Bedroom with white patterned bedding and an en-suite bath"),
+    image("main", "07-photo-07.jpg", "Bathroom with a vessel sink and frameless glass shower"),
+    image("main", "08-photo-08.jpg", "Roof deck view of the Center City Philadelphia skyline"),
   ],
 };

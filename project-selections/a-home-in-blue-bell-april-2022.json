@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-blue-bell-april-2022",
-  "title": "A Home in Blue Bell — April 2022",
+  "title": "A Stately Stone Manor — Blue Bell",
   "type": "Commercial",
   "locality": "Blue Bell, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Blue Bell, photographed in April 2022.",
+  "description": "Photography of a stately stone and siding manor home with a gracious entry, home gym and expansive wooded grounds in Blue Bell, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Blue Bell: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Blue Bell manor in April 2022.",
+    "The photos capture blooming spring landscaping, a stone-columned front entry, a lower-level gym and wide lawns ringed by mature trees."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Blue Bell — photo 1"
+          "alt": "Stone mailbox post at the end of a long lawn with the manor beyond"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Blue Bell — photo 2"
+          "alt": "Stone manor home framed by blooming red trees"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A home in Blue Bell — photo 3"
+          "alt": "Front entry with a wooden door, stone columns and lantern"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A home in Blue Bell — photo 4"
+          "alt": "Lower-level home gym with a treadmill and coffered ceiling"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "A home in Blue Bell — photo 5"
+          "alt": "Expansive green lawn with spring trees"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "A home in Blue Bell — photo 6"
+          "alt": "Side of the home with a two-car garage and paved drive"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "A home in Blue Bell — photo 7"
+          "alt": "Rear view of the home across a wide lawn"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "A home in Blue Bell — photo 8"
+          "alt": "Open wooded grounds behind the house"
         }
       ]
     }

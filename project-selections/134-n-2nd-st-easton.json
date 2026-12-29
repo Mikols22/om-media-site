@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "134 N 2nd St in Easton — listing photography for Devon LeCompte, March 2022.",
+  "description": "Real estate photography of 134 N 2nd St, a historic brick rowhome with original woodwork, bold green and blue accent rooms and city views in downtown Easton, PA, listed by Devon LeCompte. Photographed by OM Media.",
   "intro": [
-    "Photographed for Devon LeCompte's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 134 N 2nd St in March 2022.",
+    "The photos show aerial views over Easton, rich wood trim and pocket doors, a kitchen with a lime green accent wall and chalkboard, a navy bedroom and a bath with green tile."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "134 N 2nd St, Easton — photo 1"
+          "alt": "Aerial view over downtown Easton's rooftops toward the hills"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "134 N 2nd St, Easton — photo 2"
+          "alt": "Tall brick rowhome facade"
         },
         {
           "n": 19,
           "name": "photo-03",
-          "alt": "134 N 2nd St, Easton — photo 3"
+          "alt": "Kitchen with a lime green wall, chalkboard and wood staircase"
         },
         {
           "n": 28,
           "name": "photo-04",
-          "alt": "134 N 2nd St, Easton — photo 4"
+          "alt": "Dining room framed by dark wood trim and pocket doors"
         },
         {
           "n": 37,
           "name": "photo-05",
-          "alt": "134 N 2nd St, Easton — photo 5"
+          "alt": "Kitchen with stainless counters and open shelving"
         },
         {
           "n": 46,
           "name": "photo-06",
-          "alt": "134 N 2nd St, Easton — photo 6"
+          "alt": "Bedroom with navy blue walls and bay windows"
         },
         {
           "n": 55,
           "name": "photo-07",
-          "alt": "134 N 2nd St, Easton — photo 7"
+          "alt": "Bathroom with lime green tile and a wood vanity"
         },
         {
           "n": 64,
           "name": "photo-08",
-          "alt": "134 N 2nd St, Easton — photo 8"
+          "alt": "Room with wood floors and original dark wood doors"
         }
       ]
     }

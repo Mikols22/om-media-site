@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-march-2022",
-  "title": "A Home in Philadelphia — March 2022",
+  "title": "An Art-Filled Home with Jewel-Toned Rooms — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in March 2022.",
+  "description": "Photography of an art-filled home with jewel-toned rooms, a brick fireplace and a blue-tiled bath in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia home in March 2022.",
+    "The photos show a living room with a fireplace and gallery walls, a kitchen with fresh flowers, a teal library with built-in shelves and a dramatic blue-tiled bathroom."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Bathroom with deep blue tile and a gold mirror"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Living room with a fireplace, leather chairs and framed art"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Kitchen island with a vase of flowers and colorful artwork"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Dining area with built-in shelving and tall windows"
         },
         {
           "n": 9,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Family room with a lit fireplace and gallery wall"
         },
         {
           "n": 11,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Sitting room with a teal accent wall and artwork"
         },
         {
           "n": 13,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Library with deep blue built-in shelves and an armchair"
         },
         {
           "n": 15,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Gold starburst light fixture on a white ceiling"
         }
       ]
     }

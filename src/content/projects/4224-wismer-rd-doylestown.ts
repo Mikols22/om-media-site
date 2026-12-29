@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "4224-wismer-rd-doylestown",
   title: "4224 Wismer Rd, Doylestown",
   description:
-    "4224 Wismer Rd in Doylestown — listing photography for Valerie Patterson, May 2022.",
+    "Real estate photography of 4224 Wismer Rd, a cream stone-and-stucco country home with a creekside garden and renovated white kitchen in Doylestown, PA, listed by Valerie Patterson. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Valerie Patterson's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 4224 Wismer Rd in May 2022.",
+    "The photos show a stream running past stone walls, a bright white kitchen with a professional range, and attic rooms full of character.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "4224 Wismer Rd, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "4224 Wismer Rd, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "4224 Wismer Rd, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "4224 Wismer Rd, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "4224 Wismer Rd, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "4224 Wismer Rd, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "4224 Wismer Rd, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "4224 Wismer Rd, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Cream country home seen across a creek and stone wall surrounded by spring greenery"),
+    image("main", "02-photo-02.jpg", "Antique brass door knocker on a cream front door"),
+    image("main", "03-photo-03.jpg", "Side view of the home above a stone retaining wall and lawn"),
+    image("main", "04-photo-04.jpg", "White kitchen with stainless appliances, open shelving and wood floors"),
+    image("main", "05-photo-05.jpg", "Kitchen range with red knobs beneath a stainless hood beside white cabinets"),
+    image("main", "06-photo-06.jpg", "Attic bedroom with a sloped ceiling, wood floor and small window"),
+    image("main", "07-photo-07.jpg", "Stair rail overlooking an attic loft with exposed rafters"),
+    image("main", "08-photo-08.jpg", "Basement with exposed wood joists and a stone wall"),
   ],
 };

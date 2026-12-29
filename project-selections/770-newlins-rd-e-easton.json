@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "770 Newlins Rd E in Easton — listing photography for Devon LeCompte, April 2022.",
+  "description": "Real estate photography of 770 Newlins Rd E, a spacious home with a two-story foyer, white kitchen with a black granite island and golf course views in Easton, PA, listed by Devon LeCompte. Photographed by OM Media.",
   "intro": [
-    "Photographed for Devon LeCompte's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 770 Newlins Rd E in April 2022.",
+    "The photos show a sunny home office, a white kitchen with double wall ovens, a dramatic staircase overlooking a stone fireplace, a vaulted bath and a patio facing open fairways."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "770 Newlins Rd E, Easton — photo 1"
+          "alt": "Home office with a desk and large windows to the yard"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "770 Newlins Rd E, Easton — photo 2"
+          "alt": "White kitchen with double wall ovens, pendant lights and a black granite island"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "770 Newlins Rd E, Easton — photo 3"
+          "alt": "Two-story living room with a stone fireplace and curved staircase"
         },
         {
           "n": 27,
           "name": "photo-04",
-          "alt": "770 Newlins Rd E, Easton — photo 4"
+          "alt": "Bedroom with turquoise walls seen through a gold-framed mirror"
         },
         {
           "n": 35,
           "name": "photo-05",
-          "alt": "770 Newlins Rd E, Easton — photo 5"
+          "alt": "Vaulted bathroom with a skylight, round mirrors and long wood vanity"
         },
         {
           "n": 44,
           "name": "photo-06",
-          "alt": "770 Newlins Rd E, Easton — photo 6"
+          "alt": "Breakfast room with an arched window and wood dining set"
         },
         {
           "n": 52,
           "name": "photo-07",
-          "alt": "770 Newlins Rd E, Easton — photo 7"
+          "alt": "Patio with a striped umbrella overlooking the backyard"
         },
         {
           "n": 61,
           "name": "photo-08",
-          "alt": "770 Newlins Rd E, Easton — photo 8"
+          "alt": "Golf course fairway and sand trap behind the property"
         }
       ]
     }

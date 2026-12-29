@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "bayside-shore-house-avalon-miner",
   title: "A Bayside Shore House — Avalon",
   description:
-    "A new shore house in Avalon by D.L. Miner Construction — white shingle, open baths and porches to the bay.",
+    "Architectural photography of a new white-shingle shore house on the bay in Avalon, NJ, built by D.L. Miner Construction, with a sculptural stair, wine wall and navy kitchen bar. Photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Built by D.L. Miner and photographed for the firm's portfolio: the front at sunset, then the baths, kitchen and porches.",
+    "OM Media photographed this D.L. Miner Construction shore house in April 2022.",
+    "The photos show a crisp white exterior with stacked porches, a double-vanity bath, a glass-front wine wall, a square spiral stair seen from below and a kitchen island with navy cabinetry.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Bayside Shore House — Avalon — photo 1"),
-    image("main", "02-photo-02.jpg", "A Bayside Shore House — Avalon — photo 2"),
-    image("main", "03-photo-03.jpg", "A Bayside Shore House — Avalon — photo 3"),
-    image("main", "04-photo-04.jpg", "A Bayside Shore House — Avalon — photo 4"),
-    image("main", "05-photo-05.jpg", "A Bayside Shore House — Avalon — photo 5"),
-    image("main", "06-photo-06.jpg", "A Bayside Shore House — Avalon — photo 6"),
-    image("main", "07-photo-07.jpg", "A Bayside Shore House — Avalon — photo 7"),
-    image("main", "08-photo-08.jpg", "A Bayside Shore House — Avalon — photo 8"),
+    image("main", "01-photo-01.jpg", "Bathroom with a double vanity and white shiplap walls"),
+    image("main", "02-photo-02.jpg", "White staircase with railings"),
+    image("main", "03-photo-03.jpg", "White-shingle shore house with stacked porches and a garage"),
+    image("main", "04-photo-04.jpg", "Street view of the three-story white shore house"),
+    image("main", "05-photo-05.jpg", "Glass-front wine wall with display shelving"),
+    image("main", "06-photo-06.jpg", "Looking up a square spiral staircase"),
+    image("main", "07-photo-07.jpg", "Kitchen island with stools and navy cabinetry"),
+    image("main", "08-photo-08.jpg", "Rear of the shore house with porches above bayside grasses"),
   ],
 };

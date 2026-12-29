@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "171 Mechanics St in Doylestown — listing photography for Lisa Povlow, April 2022.",
+  "description": "Real estate photography of 171 Mechanics St, a charming gambrel-roofed home with a covered front porch, open-shelf kitchen and garden patio in Doylestown, PA, listed by Lisa Povlow. Photographed by OM Media.",
   "intro": [
-    "Photographed for Lisa Povlow's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 171 Mechanics St in April 2022.",
+    "The photos show a white kitchen with open shelving and a butcher-block island, a bright bathroom, and a welcoming porch and stone patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "171 Mechanics St, Doylestown — photo 1"
+          "alt": "White gambrel-roofed home with a covered front porch among spring trees"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "171 Mechanics St, Doylestown — photo 2"
+          "alt": "White kitchen with open shelving, a wood island and stainless range"
         },
         {
           "n": 19,
           "name": "photo-03",
-          "alt": "171 Mechanics St, Doylestown — photo 3"
+          "alt": "Bathroom with a glass shower and wood vanity"
         },
         {
           "n": 28,
           "name": "photo-04",
-          "alt": "171 Mechanics St, Doylestown — photo 4"
+          "alt": "Wood front door open to the porch"
         },
         {
           "n": 38,
           "name": "photo-05",
-          "alt": "171 Mechanics St, Doylestown — photo 5"
+          "alt": "Basement with exposed wood beams and a column"
         },
         {
           "n": 47,
           "name": "photo-06",
-          "alt": "171 Mechanics St, Doylestown — photo 6"
+          "alt": "Hallway with wood floors and soft blue walls"
         },
         {
           "n": 56,
           "name": "photo-07",
-          "alt": "171 Mechanics St, Doylestown — photo 7"
+          "alt": "Stone patio and garden beside a purple-painted siding wall"
         },
         {
           "n": 65,
           "name": "photo-08",
-          "alt": "171 Mechanics St, Doylestown — photo 8"
+          "alt": "Covered front porch with seating and wood floor"
         }
       ]
     }

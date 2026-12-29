@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3171 Agate St in Philadelphia — listing photography for Juliana Martell, April 2022.",
+  "description": "Real estate photography of 3171 Agate St, a freshly renovated rowhome with soft blue walls, wood-look floors and a clawfoot tub in Philadelphia, PA, listed by Juliana Martell. Photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3171 Agate St in April 2022.",
+    "The photos show a bright, updated interior with stainless kitchen appliances, a private rear patio and a bathroom with a freestanding tub."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3171 Agate St, Philadelphia — photo 1"
+          "alt": "Row of brick and stone rowhomes on Agate Street"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "3171 Agate St, Philadelphia — photo 2"
+          "alt": "Living room with pale blue walls and wood-look floors"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "3171 Agate St, Philadelphia — photo 3"
+          "alt": "Open front room with double windows"
         },
         {
           "n": 11,
           "name": "photo-04",
-          "alt": "3171 Agate St, Philadelphia — photo 4"
+          "alt": "Kitchen with a stainless refrigerator and range"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "3171 Agate St, Philadelphia — photo 5"
+          "alt": "Rear patio with fencing and a wood door"
         },
         {
           "n": 18,
           "name": "photo-06",
-          "alt": "3171 Agate St, Philadelphia — photo 6"
+          "alt": "Bedroom with cream walls and wood-look floor"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "3171 Agate St, Philadelphia — photo 7"
+          "alt": "Bathroom with a clawfoot tub and white vanity"
         },
         {
           "n": 25,
           "name": "photo-08",
-          "alt": "3171 Agate St, Philadelphia — photo 8"
+          "alt": "Basement with laundry machines and stairs"
         }
       ]
     }

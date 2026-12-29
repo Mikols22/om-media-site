@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "245-ripka-st-philadelphia",
   title: "245 Ripka St, Philadelphia",
   description:
-    "245 Ripka St in Philadelphia — listing photography for Rachel Crowl-McGrath, May 2022.",
+    "Real estate photography of 245 Ripka St, a brick townhome with a deck, sunny bay windows and city views in Philadelphia, PA, listed by Rachel Crowl-McGrath. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Rachel Crowl-McGrath's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 245 Ripka St in May 2022.",
+    "The photos show a wood-cabinet kitchen opening to a deck, bright rooms with wood floors and tall windows looking out over the hillside neighborhood.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "245 Ripka St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "245 Ripka St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "245 Ripka St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "245 Ripka St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "245 Ripka St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "245 Ripka St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "245 Ripka St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "245 Ripka St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Row of brick and siding townhomes with ground-level garages"),
+    image("main", "02-photo-02.jpg", "Garage with laundry machines and storage shelving"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets and stainless appliances beside sliding doors to the deck"),
+    image("main", "04-photo-04.jpg", "Rear deck running along the back of the townhome among spring trees"),
+    image("main", "05-photo-05.jpg", "Sunlit living space with wood floors, a ceiling fan and bay windows"),
+    image("main", "06-photo-06.jpg", "Double windows looking out over neighboring rooftops"),
+    image("main", "07-photo-07.jpg", "Bathroom with a tiled shower and white door"),
+    image("main", "08-photo-08.jpg", "Bedroom with a grey bed, soft rug and corner windows"),
   ],
 };

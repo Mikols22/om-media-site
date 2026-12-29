@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6202 Sheaff Ln in Fort Washington — listing photography for Wendie Steffens, February 2022.",
+  "description": "Real estate photography of 6202 Sheaff Ln, a stately home with a wood-paneled den, timber-trussed great room and wooded grounds in Fort Washington, PA, listed by Wendie Steffens. Photographed by OM Media.",
   "intro": [
-    "Photographed for Wendie Steffens's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 6202 Sheaff Ln in February 2022.",
+    "The photos show an aerial view of the home, a wood-paneled den with leather chairs, an open living and dining room, a great room under exposed timber trusses and a path through the wooded grounds."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "6202 Sheaff Ln, Fort Washington — photo 1"
+          "alt": "Aerial view of the home among trees"
         },
         {
           "n": 13,
           "name": "photo-02",
-          "alt": "6202 Sheaff Ln, Fort Washington — photo 2"
+          "alt": "Wood-paneled den with leather chairs and a fireplace"
         },
         {
           "n": 25,
           "name": "photo-03",
-          "alt": "6202 Sheaff Ln, Fort Washington — photo 3"
+          "alt": "Open living and dining room with wood floors"
         },
         {
           "n": 37,
           "name": "photo-04",
-          "alt": "6202 Sheaff Ln, Fort Washington — photo 4"
+          "alt": "Living room with a stone fireplace and dining table"
         },
         {
           "n": 50,
           "name": "photo-05",
-          "alt": "6202 Sheaff Ln, Fort Washington — photo 5"
+          "alt": "Great room with exposed timber trusses"
         },
         {
           "n": 62,
           "name": "photo-06",
-          "alt": "6202 Sheaff Ln, Fort Washington — photo 6"
+          "alt": "Kitchen with blue cabinetry"
         },
         {
           "n": 74,
           "name": "photo-07",
-          "alt": "6202 Sheaff Ln, Fort Washington — photo 7"
+          "alt": "Sliding barn-style door"
         },
         {
           "n": 86,
           "name": "photo-08",
-          "alt": "6202 Sheaff Ln, Fort Washington — photo 8"
+          "alt": "Paved path through the wooded grounds"
         }
       ]
     }

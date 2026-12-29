@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "16001 Locust St in Philadelphia — listing photography for Kristen Foote, February 2022.",
+  "description": "Real estate photography of a residence on Locust St in a historic Center City high-rise with an ornate stone facade and canopied entry in Philadelphia, PA, listed by Kristen Foote. Photographed by OM Media.",
   "intro": [
-    "Photographed for Kristen Foote's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Locust St residence in February 2022.",
+    "The photos capture the building's ornate limestone facade, its glass-canopied entrance and the tower rising above the Center City streetscape."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "16001 Locust St, Philadelphia — photo 1"
+          "alt": "Ornate stone facade of the building with flags"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "16001 Locust St, Philadelphia — photo 2"
+          "alt": "Glass-canopied entrance on Locust Street"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "16001 Locust St, Philadelphia — photo 3"
+          "alt": "Building entrance along the city street"
         },
         {
           "n": 6,
           "name": "photo-04",
-          "alt": "16001 Locust St, Philadelphia — photo 4"
+          "alt": "Tower facade with flags and neighboring buildings"
         },
         {
           "n": 8,
           "name": "photo-05",
-          "alt": "16001 Locust St, Philadelphia — photo 5"
+          "alt": "Street view of the high-rise tower"
         },
         {
           "n": 10,
           "name": "photo-06",
-          "alt": "16001 Locust St, Philadelphia — photo 6"
+          "alt": "High-rise tower rising against a blue sky"
         },
         {
           "n": 11,
           "name": "photo-07",
-          "alt": "16001 Locust St, Philadelphia — photo 7"
+          "alt": "Upward view of the stone tower"
         },
         {
           "n": 13,
           "name": "photo-08",
-          "alt": "16001 Locust St, Philadelphia — photo 8"
+          "alt": "Rear of the building with its upper floors"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "37 Gordon Way in Princeton — listing photography for Yael Zakut, March 2022.",
+  "description": "Real estate photography of 37 Gordon Way, a townhome with a fireplace living room, maple kitchen and backyard patio in Princeton, NJ, listed by Yael Zakut. Photographed by OM Media.",
   "intro": [
-    "Photographed for Yael Zakut's listing in March 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 37 Gordon Way in March 2022.",
+    "The photos show an open living and dining room with a fireplace, a maple kitchen, a sitting room with a piano, bright bedrooms with built-ins and the rear of the home facing a green yard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "37 Gordon Way, Princeton — photo 1"
+          "alt": "Townhome row with landscaped front walkway and mature tree"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "37 Gordon Way, Princeton — photo 2"
+          "alt": "Living and dining room with a fireplace and wood floors"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "37 Gordon Way, Princeton — photo 3"
+          "alt": "Kitchen with maple cabinets and white appliances"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "37 Gordon Way, Princeton — photo 4"
+          "alt": "Sitting room with a piano and plaid sofa"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "37 Gordon Way, Princeton — photo 5"
+          "alt": "Bedroom with white bedding and a closet"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "37 Gordon Way, Princeton — photo 6"
+          "alt": "Room with built-in wood shelving"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "37 Gordon Way, Princeton — photo 7"
+          "alt": "Unfinished basement with storage shelving"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "37 Gordon Way, Princeton — photo 8"
+          "alt": "Rear of the townhome with large windows and a patio"
         }
       ]
     }

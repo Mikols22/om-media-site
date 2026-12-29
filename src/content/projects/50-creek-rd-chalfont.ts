@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "50-creek-rd-chalfont",
   title: "50 Creek Rd, Chalfont",
   description:
-    "50 Creek Rd in Chalfont — listing photography for Clinton Polchan, April 2022.",
+    "Real estate photography of 50 Creek Rd, a classic ranch-style home on wide, open acreage with a wood kitchen and sunny bedrooms in Chalfont, PA, listed by Clinton Polchan. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 50 Creek Rd in April 2022.",
+    "The photos show a long front lawn, a living room with a pink velvet sofa, a cherry-wood kitchen and an aerial view of the rolling grounds.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "50 Creek Rd, Chalfont — photo 1"),
-    image("main", "02-photo-02.jpg", "50 Creek Rd, Chalfont — photo 2"),
-    image("main", "03-photo-03.jpg", "50 Creek Rd, Chalfont — photo 3"),
-    image("main", "04-photo-04.jpg", "50 Creek Rd, Chalfont — photo 4"),
-    image("main", "05-photo-05.jpg", "50 Creek Rd, Chalfont — photo 5"),
-    image("main", "06-photo-06.jpg", "50 Creek Rd, Chalfont — photo 6"),
-    image("main", "07-photo-07.jpg", "50 Creek Rd, Chalfont — photo 7"),
-    image("main", "08-photo-08.jpg", "50 Creek Rd, Chalfont — photo 8"),
+    image("main", "01-photo-01.jpg", "Ranch-style home with a long porch across a broad green lawn"),
+    image("main", "02-photo-02.jpg", "Living room with a pink velvet sofa, ceiling fan and large windows"),
+    image("main", "03-photo-03.jpg", "Kitchen with cherry cabinets, white counters and stainless range"),
+    image("main", "04-photo-04.jpg", "Laundry area beside a half bath with patterned tile"),
+    image("main", "05-photo-05.jpg", "Bathroom vanity with a large mirror"),
+    image("main", "06-photo-06.jpg", "Bedroom with floral bedding and wood dresser"),
+    image("main", "07-photo-07.jpg", "Open lawn and trees stretching behind the property"),
+    image("main", "08-photo-08.jpg", "Aerial view over the green lawns and pine trees"),
   ],
 };

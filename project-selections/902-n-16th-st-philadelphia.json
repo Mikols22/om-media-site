@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "902 N 16th St in Philadelphia — listing photography for Juliana Martell, April 2022.",
+  "description": "Real estate photography of 902 N 16th St, a modern brick townhome with a granite kitchen island, colorful accent walls and a roof deck with Center City skyline views in Philadelphia, PA, listed by Juliana Martell. Photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 902 N 16th St in April 2022.",
+    "Highlights include an open living room and kitchen with a breakfast-bar island, blue and sage accent walls, a frameless glass shower and a rooftop view of the Philadelphia skyline."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "902 N 16th St, Philadelphia — photo 1"
+          "alt": "Dark brick facade with twin front entrances"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "902 N 16th St, Philadelphia — photo 2"
+          "alt": "Living room with a grey sofa and large windows"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "902 N 16th St, Philadelphia — photo 3"
+          "alt": "Open kitchen with dark cabinets and a granite island with stools"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "902 N 16th St, Philadelphia — photo 4"
+          "alt": "Kitchen with a blue accent wall, granite island and stainless appliances"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "902 N 16th St, Philadelphia — photo 5"
+          "alt": "Bedroom with sage green walls and wood floors"
         },
         {
           "n": 14,
           "name": "photo-06",
-          "alt": "902 N 16th St, Philadelphia — photo 6"
+          "alt": "Bedroom with white patterned bedding and an en-suite bath"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "902 N 16th St, Philadelphia — photo 7"
+          "alt": "Bathroom with a vessel sink and frameless glass shower"
         },
         {
           "n": 19,
           "name": "photo-08",
-          "alt": "902 N 16th St, Philadelphia — photo 8"
+          "alt": "Roof deck view of the Center City Philadelphia skyline"
         }
       ]
     }

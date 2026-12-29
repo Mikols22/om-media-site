@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-philadelphia-march-2022",
-  title: "A Home in Philadelphia — March 2022",
+  title: "An Art-Filled Home with Jewel-Toned Rooms — Philadelphia",
   description:
-    "A home in Philadelphia, photographed in March 2022.",
+    "Photography of an art-filled home with jewel-toned rooms, a brick fireplace and a blue-tiled bath in Philadelphia, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Philadelphia home in March 2022.",
+    "The photos show a living room with a fireplace and gallery walls, a kitchen with fresh flowers, a teal library with built-in shelves and a dramatic blue-tiled bathroom.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Bathroom with deep blue tile and a gold mirror"),
+    image("main", "02-photo-02.jpg", "Living room with a fireplace, leather chairs and framed art"),
+    image("main", "03-photo-03.jpg", "Kitchen island with a vase of flowers and colorful artwork"),
+    image("main", "04-photo-04.jpg", "Dining area with built-in shelving and tall windows"),
+    image("main", "05-photo-05.jpg", "Family room with a lit fireplace and gallery wall"),
+    image("main", "06-photo-06.jpg", "Sitting room with a teal accent wall and artwork"),
+    image("main", "07-photo-07.jpg", "Library with deep blue built-in shelves and an armchair"),
+    image("main", "08-photo-08.jpg", "Gold starburst light fixture on a white ceiling"),
   ],
 };

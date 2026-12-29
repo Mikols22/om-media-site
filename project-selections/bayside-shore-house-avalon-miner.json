@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A new shore house in Avalon by D.L. Miner Construction — white shingle, open baths and porches to the bay.",
+  "description": "Architectural photography of a new white-shingle shore house on the bay in Avalon, NJ, built by D.L. Miner Construction, with a sculptural stair, wine wall and navy kitchen bar. Photographed by OM Media.",
   "intro": [
-    "Built by D.L. Miner and photographed for the firm's portfolio: the front at sunset, then the baths, kitchen and porches."
+    "OM Media photographed this D.L. Miner Construction shore house in April 2022.",
+    "The photos show a crisp white exterior with stacked porches, a double-vanity bath, a glass-front wine wall, a square spiral stair seen from below and a kitchen island with navy cabinetry."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "A Bayside Shore House — Avalon — photo 1"
+          "alt": "Bathroom with a double vanity and white shiplap walls"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A Bayside Shore House — Avalon — photo 2"
+          "alt": "White staircase with railings"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "A Bayside Shore House — Avalon — photo 3"
+          "alt": "White-shingle shore house with stacked porches and a garage"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "A Bayside Shore House — Avalon — photo 4"
+          "alt": "Street view of the three-story white shore house"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "A Bayside Shore House — Avalon — photo 5"
+          "alt": "Glass-front wine wall with display shelving"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "A Bayside Shore House — Avalon — photo 6"
+          "alt": "Looking up a square spiral staircase"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "A Bayside Shore House — Avalon — photo 7"
+          "alt": "Kitchen island with stools and navy cabinetry"
         },
         {
           "n": 21,
           "name": "photo-08",
-          "alt": "A Bayside Shore House — Avalon — photo 8"
+          "alt": "Rear of the shore house with porches above bayside grasses"
         }
       ]
     }

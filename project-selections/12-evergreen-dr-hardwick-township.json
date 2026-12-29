@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "12 Evergreen Dr in Hardwick Township — listing photography for Evelyn Tilney, May 2022.",
+  "description": "Real estate photography of 12 Evergreen Dr, a grey colonial on a wooded hillside lot with a stone fireplace and games room in Hardwick Township, NJ, listed by Evelyn Tilney. Photographed by OM Media.",
   "intro": [
-    "Photographed for Evelyn Tilney's listing in May 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 12 Evergreen Dr in May 2022.",
+    "The photos show aerial views over the surrounding forest, a stone fireplace in the family room, a lower-level games room and a deck overlooking the trees."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "12 Evergreen Dr, Hardwick Township — photo 1"
+          "alt": "Aerial view of the home within a forested landscape"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "12 Evergreen Dr, Hardwick Township — photo 2"
+          "alt": "Grey colonial with a covered entry and white trim"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "12 Evergreen Dr, Hardwick Township — photo 3"
+          "alt": "Family room with a stone fireplace and ceiling fan"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "12 Evergreen Dr, Hardwick Township — photo 4"
+          "alt": "Laundry room with front-loading machines and shelving"
         },
         {
           "n": 29,
           "name": "photo-05",
-          "alt": "12 Evergreen Dr, Hardwick Township — photo 5"
+          "alt": "Bedroom with a ceiling fan, blue bedding and wood furniture"
         },
         {
           "n": 36,
           "name": "photo-06",
-          "alt": "12 Evergreen Dr, Hardwick Township — photo 6"
+          "alt": "Lower-level games room with a foosball table"
         },
         {
           "n": 43,
           "name": "photo-07",
-          "alt": "12 Evergreen Dr, Hardwick Township — photo 7"
+          "alt": "Lower-level space with a large aquarium and wood cabinets"
         },
         {
           "n": 50,
           "name": "photo-08",
-          "alt": "12 Evergreen Dr, Hardwick Township — photo 8"
+          "alt": "Deck view over the treetops of the wooded lot"
         }
       ]
     }

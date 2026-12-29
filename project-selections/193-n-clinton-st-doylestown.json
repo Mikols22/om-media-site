@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "193 N Clinton St in Doylestown — listing photography for Jeff Lavine, April 2022.",
+  "description": "Real estate photography of 193 N Clinton St, a storybook cottage-style home with a white picket fence, a red-walled fireplace room and a stone patio garden in Doylestown, PA, listed by Jeff Lavine. Photographed by OM Media.",
   "intro": [
-    "Photographed for Jeff Lavine's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 193 N Clinton St in April 2022.",
+    "The photos capture a brick path through a picket fence, a vaulted family room with a red accent wall and fireplace, a planked wooden door with iron strap hinges and a terraced stone patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "193 N Clinton St, Doylestown — photo 1"
+          "alt": "Cottage-style home behind a white picket fence and brick path"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "193 N Clinton St, Doylestown — photo 2"
+          "alt": "Sitting room with warm yellow walls and wood floors"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "193 N Clinton St, Doylestown — photo 3"
+          "alt": "Vaulted family room with a red accent wall and fireplace"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "193 N Clinton St, Doylestown — photo 4"
+          "alt": "Planked wood door with a diamond window and iron strap hinges"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "193 N Clinton St, Doylestown — photo 5"
+          "alt": "Bedroom with golden walls and a black dresser"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "193 N Clinton St, Doylestown — photo 6"
+          "alt": "Antique brass door knocker"
         },
         {
           "n": 36,
           "name": "photo-07",
-          "alt": "193 N Clinton St, Doylestown — photo 7"
+          "alt": "Rear of the home with a stone chimney and patio"
         },
         {
           "n": 42,
           "name": "photo-08",
-          "alt": "193 N Clinton St, Doylestown — photo 8"
+          "alt": "Terraced stone patio and lawn behind the home"
         }
       ]
     }

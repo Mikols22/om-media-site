@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-reading-may-2022",
-  title: "A Home in Reading — May 2022",
+  title: "A Corner Laundromat & Rowhome Block — Reading",
   description:
-    "A home in Reading, photographed in May 2022.",
+    "Photography and aerial views of a brick corner building with a bright laundromat on a colorful rowhome block in Reading, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Reading: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Reading corner property in May 2022.",
+    "The photos show the laundromat's rows of washers, a service counter and seating area, plus drone views over Reading's painted rowhomes and hillsides.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Reading — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Reading — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Reading — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Reading — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Reading — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Reading — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Reading — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Reading — photo 8"),
+    image("main", "01-photo-01.jpg", "Red brick corner building with storefront windows"),
+    image("main", "02-photo-02.jpg", "Service counter with a mirror and wall shelving"),
+    image("main", "03-photo-03.jpg", "Rows of front-loading washers along a tiled laundromat floor"),
+    image("main", "04-photo-04.jpg", "Folding counter beneath posted signs in the laundromat"),
+    image("main", "05-photo-05.jpg", "Seating area with blue chairs beside washers"),
+    image("main", "06-photo-06.jpg", "Aerial view over Reading's rowhome streets toward the hills"),
+    image("main", "07-photo-07.jpg", "Aerial view of the corner building among colorful rowhomes"),
+    image("main", "08-photo-08.jpg", "Aerial view of the block's brightly painted rooftops and facades"),
   ],
 };

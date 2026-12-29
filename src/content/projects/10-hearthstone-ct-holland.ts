@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "10-hearthstone-ct-holland",
   title: "10 Hearthstone Ct, Holland",
   description:
-    "10 Hearthstone Ct in Holland — listing photography for Clinton Polchan, April 2022.",
+    "Real estate photography of 10 Hearthstone Ct, a colonial with a wood stove family room, formal dining room and backyard patio in Holland, PA, listed by Clinton Polchan. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in April 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 10 Hearthstone Ct in April 2022.",
+    "The photos show a foyer with a red front door, a dining room with a china cabinet, a two-story family room with a wood stove and a stone patio off the back of the house.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "10 Hearthstone Ct, Holland — photo 1"),
-    image("main", "02-photo-02.jpg", "10 Hearthstone Ct, Holland — photo 2"),
-    image("main", "03-photo-03.jpg", "10 Hearthstone Ct, Holland — photo 3"),
-    image("main", "04-photo-04.jpg", "10 Hearthstone Ct, Holland — photo 4"),
-    image("main", "05-photo-05.jpg", "10 Hearthstone Ct, Holland — photo 5"),
-    image("main", "06-photo-06.jpg", "10 Hearthstone Ct, Holland — photo 6"),
-    image("main", "07-photo-07.jpg", "10 Hearthstone Ct, Holland — photo 7"),
-    image("main", "08-photo-08.jpg", "10 Hearthstone Ct, Holland — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home across a broad green lawn"),
+    image("main", "02-photo-02.jpg", "Foyer with wood floors, staircase and a red front door"),
+    image("main", "03-photo-03.jpg", "Dining room with a wood table and china cabinet"),
+    image("main", "04-photo-04.jpg", "Family room with a wood stove, tall windows and leather sofas"),
+    image("main", "05-photo-05.jpg", "Door opening to a garden patio"),
+    image("main", "06-photo-06.jpg", "Bedroom with a ceiling fan, blue bedding and wood floors"),
+    image("main", "07-photo-07.jpg", "Bathroom with a vanity and dark-tiled shower"),
+    image("main", "08-photo-08.jpg", "Rear patio with outdoor furniture and lawn"),
   ],
 };

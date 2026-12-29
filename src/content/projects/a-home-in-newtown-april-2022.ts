@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-newtown-april-2022",
-  title: "A Home in Newtown — April 2022",
+  title: "A Poolside Retreat — Newtown",
   description:
-    "A home in Newtown, photographed in April 2022.",
+    "Photography of a family home with a free-form pool, a cheerful bar with pink stools and a wooded backyard in Newtown, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Newtown: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Newtown home in April 2022.",
+    "The photos show a kitchen with a stainless range hood, a breakfast bar lined with pink stools, calm bedrooms and a curving pool and spa behind the house.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Home with a three-car garage and curving driveway among spring trees"),
+    image("main", "02-photo-02.jpg", "Bar area with pink stools, wood stairs and a wall-mounted television"),
+    image("main", "03-photo-03.jpg", "Kitchen with a stainless range hood, wood-framed windows and granite counters"),
+    image("main", "04-photo-04.jpg", "Bedroom with a pale yellow bed and blue headboard"),
+    image("main", "05-photo-05.jpg", "Bedroom with floral bedding and wood furniture"),
+    image("main", "06-photo-06.jpg", "Bathroom with a white vanity and walk-in shower"),
+    image("main", "07-photo-07.jpg", "Wooded backyard with green lawn"),
+    image("main", "08-photo-08.jpg", "Free-form pool and spa beside the deck and screened porch"),
   ],
 };

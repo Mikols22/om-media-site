@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-havertown-march-2022",
-  "title": "A Home in Havertown — March 2022",
+  "title": "A Charming Cottage with a Knotty-Pine Sunroom — Havertown",
   "type": "Commercial",
   "locality": "Havertown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Havertown, photographed in March 2022.",
+  "description": "Photography of a charming cottage-style home with a knotty-pine sunroom, a bright dining room and a green, tree-lined backyard in Havertown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Havertown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Havertown home in March 2022.",
+    "Standouts include a light-filled dining room, a white-tiled bath and a sunroom wrapped in knotty-pine paneling and windows that looks out to a lush lawn."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Havertown — photo 1"
+          "alt": "Lamp post and house sign in front of spring shrubs"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "A home in Havertown — photo 2"
+          "alt": "Front of the cottage-style home with a gabled roof"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "A home in Havertown — photo 3"
+          "alt": "Dining room with a long table and white chairs by tall windows"
         },
         {
           "n": 24,
           "name": "photo-04",
-          "alt": "A home in Havertown — photo 4"
+          "alt": "White tiled shower with chrome fixtures"
         },
         {
           "n": 32,
           "name": "photo-05",
-          "alt": "A home in Havertown — photo 5"
+          "alt": "Knotty-pine sunroom with windows on three sides"
         },
         {
           "n": 40,
           "name": "photo-06",
-          "alt": "A home in Havertown — photo 6"
+          "alt": "Green backyard lawn lined with tall evergreens"
         },
         {
           "n": 47,
           "name": "photo-07",
-          "alt": "A home in Havertown — photo 7"
+          "alt": "Rear of the home across the lawn"
         },
         {
           "n": 55,
           "name": "photo-08",
-          "alt": "A home in Havertown — photo 8"
+          "alt": "Knotty-pine sunroom furnished with a cushioned sofa"
         }
       ]
     }

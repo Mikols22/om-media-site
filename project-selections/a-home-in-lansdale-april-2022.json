@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-lansdale-april-2022",
-  "title": "A Home in Lansdale — April 2022",
+  "title": "A Poolside Colonial — Lansdale",
   "type": "Commercial",
   "locality": "Lansdale, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Lansdale, photographed in April 2022.",
+  "description": "Photography and aerial views of a white colonial with an in-ground pool, leather-furnished family room and landscaped backyard in Lansdale, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Lansdale: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Lansdale colonial in April 2022.",
+    "The photos show a leather sectional family room, a dining room with marble columns, a sparkling pool behind the house and drone views over the neighborhood."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Lansdale — photo 1"
+          "alt": "White colonial with a two-car garage and green lawn"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "A home in Lansdale — photo 2"
+          "alt": "Family room with a brown leather sofa and ottoman"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "A home in Lansdale — photo 3"
+          "alt": "Dining room with a marble column and decorative sculpture"
         },
         {
           "n": 29,
           "name": "photo-04",
-          "alt": "A home in Lansdale — photo 4"
+          "alt": "Bedroom with a wood dresser and grey bedding"
         },
         {
           "n": 38,
           "name": "photo-05",
-          "alt": "A home in Lansdale — photo 5"
+          "alt": "Rear of the home with an in-ground pool and patio"
         },
         {
           "n": 47,
           "name": "photo-06",
-          "alt": "A home in Lansdale — photo 6"
+          "alt": "Aerial view of the neighborhood street and homes"
         },
         {
           "n": 57,
           "name": "photo-07",
-          "alt": "A home in Lansdale — photo 7"
+          "alt": "Aerial view of the home and pool among neighboring yards"
         },
         {
           "n": 66,
           "name": "photo-08",
-          "alt": "A home in Lansdale — photo 8"
+          "alt": "Overhead view of the pool, patio and fenced yard"
         }
       ]
     }
