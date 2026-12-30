@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "village-centre-washington-crossing-zaveta",
-  title: "A Village Centre — Washington Crossing",
+  title: "A Village Centre from Above — Washington Crossing",
   description:
-    "Aerial photographs of a village centre in Washington Crossing for Zaveta Custom Homes.",
+    "Aerial drone photography of a village centre in Washington Crossing, PA, for Zaveta Custom Homes, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,15 +42,15 @@ export const project: Project = {
   ],
 
   intro: [
-    "Drone views over the commercial centre and its surroundings.",
+    "OM Media photographed this Washington Crossing village centre from the air for Zaveta Custom Homes in February 2022. The photos show its gabled buildings, landscaped parking and the wooded Bucks County countryside rolling out behind it.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Village Centre — Washington Crossing — photo 1"),
-    image("main", "02-photo-02.jpg", "A Village Centre — Washington Crossing — photo 2"),
-    image("main", "03-photo-03.jpg", "A Village Centre — Washington Crossing — photo 3"),
-    image("main", "04-photo-04.jpg", "A Village Centre — Washington Crossing — photo 4"),
-    image("main", "05-photo-05.jpg", "A Village Centre — Washington Crossing — photo 5"),
-    image("main", "06-photo-06.jpg", "A Village Centre — Washington Crossing — photo 6"),
+    image("main", "01-photo-01.jpg", "Aerial view of gabled village buildings and parking in morning light"),
+    image("main", "02-photo-02.jpg", "Low aerial view of the buildings with sun glowing over the trees"),
+    image("main", "03-photo-03.jpg", "Wide aerial view of the village centre and surrounding woods"),
+    image("main", "04-photo-04.jpg", "Aerial view of the village centre beside the road"),
+    image("main", "05-photo-05.jpg", "Aerial view of the buildings and parking lot at an angle"),
+    image("main", "06-photo-06.jpg", "High aerial view over Washington Crossing and the hills beyond"),
   ],
 };

@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1927 Hoffman St in Philadelphia — listing photography for Jay Spaziano, December 2021.",
+  "description": "Real estate photography of 1927 Hoffman St, a renovated rowhome with an open kitchen and a finished basement gym in Philadelphia, PA, listed by Jay Spaziano and photographed by OM Media.",
   "intro": [
-    "Photographed for Jay Spaziano's listing in December 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1927 Hoffman St for Jay Spaziano in December 2021. The listing shows a renovated rowhome with an open living and kitchen floor, a kitchen with stainless appliances and a quartz island, a finished basement and a private rear patio."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1927 Hoffman St, Philadelphia — photo 1"
+          "alt": "Rowhomes along Hoffman St"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "1927 Hoffman St, Philadelphia — photo 2"
+          "alt": "Living room with hardwood floors, a staircase and a Christmas tree"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "1927 Hoffman St, Philadelphia — photo 3"
+          "alt": "Open living room and kitchen island with stools"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "1927 Hoffman St, Philadelphia — photo 4"
+          "alt": "Kitchen with dark cabinets, stainless appliances and a quartz island"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "1927 Hoffman St, Philadelphia — photo 5"
+          "alt": "Finished basement with exercise equipment"
         },
         {
           "n": 23,
           "name": "photo-06",
-          "alt": "1927 Hoffman St, Philadelphia — photo 6"
+          "alt": "Room with a leather sofa and a desk"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "1927 Hoffman St, Philadelphia — photo 7"
+          "alt": "Bathroom with a dark vanity and a toilet"
         },
         {
           "n": 32,
           "name": "photo-08",
-          "alt": "1927 Hoffman St, Philadelphia — photo 8"
+          "alt": "Rear patio with a privacy fence"
         }
       ]
     }

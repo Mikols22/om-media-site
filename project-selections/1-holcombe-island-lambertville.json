@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1 Holcombe Island in Lambertville — listing photography for Caryn Black, October 2021.",
+  "description": "Real estate photography of 1 Holcombe Island, a wooded island setting on the Delaware River in Lambertville, NJ, listed by Caryn Black and photographed by OM Media.",
   "intro": [
-    "Photographed for Caryn Black's listing in October 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1 Holcombe Island for Caryn Black in October 2021. The aerial photos show the island's lush green woods surrounded by the Delaware River, with Lambertville and the river bridges beyond."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1 Holcombe Island, Lambertville — photo 1"
+          "alt": "Aerial view of the wooded island along the Delaware River"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "1 Holcombe Island, Lambertville — photo 2"
+          "alt": "Aerial view of the island and riverbank town"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "1 Holcombe Island, Lambertville — photo 3"
+          "alt": "Aerial view of the island's woods and the river"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "1 Holcombe Island, Lambertville — photo 4"
+          "alt": "Aerial view over Lambertville toward the river and bridge"
         },
         {
           "n": 9,
           "name": "photo-05",
-          "alt": "1 Holcombe Island, Lambertville — photo 5"
+          "alt": "River view toward the bridge and wooded banks"
         },
         {
           "n": 11,
           "name": "photo-06",
-          "alt": "1 Holcombe Island, Lambertville — photo 6"
+          "alt": "Delaware River under blue sky and clouds"
         },
         {
           "n": 13,
           "name": "photo-07",
-          "alt": "1 Holcombe Island, Lambertville — photo 7"
+          "alt": "Calm river reflecting the wooded banks"
         },
         {
           "n": 15,
           "name": "photo-08",
-          "alt": "1 Holcombe Island, Lambertville — photo 8"
+          "alt": "River at sunset with the sun glinting on the water"
         }
       ]
     }

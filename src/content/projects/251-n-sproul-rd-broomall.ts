@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "251-n-sproul-rd-broomall",
   title: "251 N Sproul Rd, Broomall",
   description:
-    "251 N Sproul Rd in Broomall — listing photography for Mark Hildebrand, October 2021.",
+    "Real estate photography of 251 N Sproul Rd, a stone farmhouse with a garden patio and a loft-style great room in Broomall, PA, listed by Mark Hildebrand and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Mark Hildebrand's listing in October 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 251 N Sproul Rd for Mark Hildebrand in October 2021. The listing shows a fieldstone house with a flagstone garden patio, an elegant dining room, a two-story great room with a spiral stair and a timber-framed attic.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "251 N Sproul Rd, Broomall — photo 1"),
-    image("main", "02-photo-02.jpg", "251 N Sproul Rd, Broomall — photo 2"),
-    image("main", "03-photo-03.jpg", "251 N Sproul Rd, Broomall — photo 3"),
-    image("main", "04-photo-04.jpg", "251 N Sproul Rd, Broomall — photo 4"),
-    image("main", "05-photo-05.jpg", "251 N Sproul Rd, Broomall — photo 5"),
-    image("main", "06-photo-06.jpg", "251 N Sproul Rd, Broomall — photo 6"),
-    image("main", "07-photo-07.jpg", "251 N Sproul Rd, Broomall — photo 7"),
-    image("main", "08-photo-08.jpg", "251 N Sproul Rd, Broomall — photo 8"),
+    image("main", "01-photo-01.jpg", "Flagstone patio in a leafy garden"),
+    image("main", "02-photo-02.jpg", "Fieldstone house with a flagstone courtyard"),
+    image("main", "03-photo-03.jpg", "Dining room with a chandelier and blue walls"),
+    image("main", "04-photo-04.jpg", "Two-story great room with a spiral staircase and loft"),
+    image("main", "05-photo-05.jpg", "Laundry room with white appliances"),
+    image("main", "06-photo-06.jpg", "Attic with exposed timber rafters"),
+    image("main", "07-photo-07.jpg", "Bedroom with twin beds and a ceiling fan"),
+    image("main", "08-photo-08.jpg", "Home and driveway on a sunny lawn"),
   ],
 };

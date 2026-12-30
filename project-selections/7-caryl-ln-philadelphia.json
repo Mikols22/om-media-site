@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "7 Caryl Ln in Philadelphia — listing photography for Team Whetzel, February 2022.",
+  "description": "Real estate photography of 7 Caryl Ln, a stone home with brick archways and a hillside garden in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 7 Caryl Ln for Team Whetzel in February 2022. The listing shows a stone house set into a wooded hillside, exposed brick archways, a coffered-ceiling living room and stone garden walls with a lantern-lit gate."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "7 Caryl Ln, Philadelphia — photo 1"
+          "alt": "Aerial view of the home tucked into a wooded hillside"
         },
         {
           "n": 13,
           "name": "photo-02",
-          "alt": "7 Caryl Ln, Philadelphia — photo 2"
+          "alt": "Aerial view of the stone terraces and rooftop deck"
         },
         {
           "n": 25,
           "name": "photo-03",
-          "alt": "7 Caryl Ln, Philadelphia — photo 3"
+          "alt": "Hallway framed by exposed brick archways leading to the living room"
         },
         {
           "n": 37,
           "name": "photo-04",
-          "alt": "7 Caryl Ln, Philadelphia — photo 4"
+          "alt": "Living room with a coffered white ceiling, hardwood floors and an area rug"
         },
         {
           "n": 50,
           "name": "photo-05",
-          "alt": "7 Caryl Ln, Philadelphia — photo 5"
+          "alt": "Children's bedroom with bookshelves, artwork and a white crib"
         },
         {
           "n": 62,
           "name": "photo-06",
-          "alt": "7 Caryl Ln, Philadelphia — photo 6"
+          "alt": "Bathroom with a white vanity, mirrored cabinets and glass shelving"
         },
         {
           "n": 74,
           "name": "photo-07",
-          "alt": "7 Caryl Ln, Philadelphia — photo 7"
+          "alt": "Stone pillars and a wrought-iron gate with a lantern"
         },
         {
           "n": 86,
           "name": "photo-08",
-          "alt": "7 Caryl Ln, Philadelphia — photo 8"
+          "alt": "Stone house with a dormered roof above a rocky garden wall"
         }
       ]
     }

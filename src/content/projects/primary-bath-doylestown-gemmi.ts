@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "primary-bath-doylestown-gemmi",
-  title: "A Marble Bath — Doylestown",
+  title: "A Marble Primary Suite — Doylestown",
   description:
-    "A marble primary bath and dressing room in Doylestown by Gemmi Construction.",
+    "Photography of a marble primary bath and bedroom suite in Doylestown, PA, by Gemmi Construction — a black vanity, brass fixtures and a marble shower — photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "A freestanding tub, marble floors and a dressing room beyond, photographed in soft light.",
+    "OM Media photographed this Doylestown primary suite for John Gemmi of Gemmi Construction in November 2021. The photos show a black vanity with brass hardware, a marble walk-in shower, a sculptural chandelier and a sitting area with an orange velvet chaise.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Marble Bath — Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "A Marble Bath — Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "A Marble Bath — Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "A Marble Bath — Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "A Marble Bath — Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "A Marble Bath — Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "A Marble Bath — Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "A Marble Bath — Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Primary bedroom with grey panelled walls and a chandelier"),
+    image("main", "02-photo-02.jpg", "Brass toilet-paper holder against white marble"),
+    image("main", "03-photo-03.jpg", "Bathroom doorway with a black vanity and round mirror"),
+    image("main", "04-photo-04.jpg", "Marble walk-in shower with brass fixtures"),
+    image("main", "05-photo-05.jpg", "Bedroom seen through a doorway under a chandelier"),
+    image("main", "06-photo-06.jpg", "Black vanity with brass pulls, a round mirror and sconces"),
+    image("main", "07-photo-07.jpg", "Orange velvet chaise beneath abstract artwork"),
+    image("main", "08-photo-08.jpg", "Brass door hardware detail"),
   ],
 };

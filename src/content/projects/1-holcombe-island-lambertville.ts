@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1-holcombe-island-lambertville",
   title: "1 Holcombe Island, Lambertville",
   description:
-    "1 Holcombe Island in Lambertville — listing photography for Caryn Black, October 2021.",
+    "Real estate photography of 1 Holcombe Island, a wooded island setting on the Delaware River in Lambertville, NJ, listed by Caryn Black and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Caryn Black's listing in October 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1 Holcombe Island for Caryn Black in October 2021. The aerial photos show the island's lush green woods surrounded by the Delaware River, with Lambertville and the river bridges beyond.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1 Holcombe Island, Lambertville — photo 1"),
-    image("main", "02-photo-02.jpg", "1 Holcombe Island, Lambertville — photo 2"),
-    image("main", "03-photo-03.jpg", "1 Holcombe Island, Lambertville — photo 3"),
-    image("main", "04-photo-04.jpg", "1 Holcombe Island, Lambertville — photo 4"),
-    image("main", "05-photo-05.jpg", "1 Holcombe Island, Lambertville — photo 5"),
-    image("main", "06-photo-06.jpg", "1 Holcombe Island, Lambertville — photo 6"),
-    image("main", "07-photo-07.jpg", "1 Holcombe Island, Lambertville — photo 7"),
-    image("main", "08-photo-08.jpg", "1 Holcombe Island, Lambertville — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the wooded island along the Delaware River"),
+    image("main", "02-photo-02.jpg", "Aerial view of the island and riverbank town"),
+    image("main", "03-photo-03.jpg", "Aerial view of the island's woods and the river"),
+    image("main", "04-photo-04.jpg", "Aerial view over Lambertville toward the river and bridge"),
+    image("main", "05-photo-05.jpg", "River view toward the bridge and wooded banks"),
+    image("main", "06-photo-06.jpg", "Delaware River under blue sky and clouds"),
+    image("main", "07-photo-07.jpg", "Calm river reflecting the wooded banks"),
+    image("main", "08-photo-08.jpg", "River at sunset with the sun glinting on the water"),
   ],
 };

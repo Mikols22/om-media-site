@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "320-e-dark-hollow-rd-pipersville",
   title: "320 E Dark Hollow Rd, Pipersville",
   description:
-    "320 E Dark Hollow Rd in Pipersville — listing photography for Lisa Povlow, October 2021.",
+    "Real estate photography of 320 E Dark Hollow Rd, a stone estate with a pool and a billiards room on rolling grounds in Pipersville, PA, listed by Lisa Povlow and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Lisa Povlow's listing in October 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 320 E Dark Hollow Rd for Lisa Povlow in October 2021. The listing shows a stone-and-stucco estate on rolling lawns, an in-ground pool with a pergola, a kitchen with wood cabinetry and a billiards room with a red-felt table.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "320 E Dark Hollow Rd, Pipersville — photo 1"),
-    image("main", "02-photo-02.jpg", "320 E Dark Hollow Rd, Pipersville — photo 2"),
-    image("main", "03-photo-03.jpg", "320 E Dark Hollow Rd, Pipersville — photo 3"),
-    image("main", "04-photo-04.jpg", "320 E Dark Hollow Rd, Pipersville — photo 4"),
-    image("main", "05-photo-05.jpg", "320 E Dark Hollow Rd, Pipersville — photo 5"),
-    image("main", "06-photo-06.jpg", "320 E Dark Hollow Rd, Pipersville — photo 6"),
-    image("main", "07-photo-07.jpg", "320 E Dark Hollow Rd, Pipersville — photo 7"),
-    image("main", "08-photo-08.jpg", "320 E Dark Hollow Rd, Pipersville — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the estate and grounds in autumn"),
+    image("main", "02-photo-02.jpg", "Stone-front house with a gravel drive"),
+    image("main", "03-photo-03.jpg", "Pool with a pergola beside the house"),
+    image("main", "04-photo-04.jpg", "Pool terrace and lawn"),
+    image("main", "05-photo-05.jpg", "Kitchen with wood cabinets and a sink beneath windows"),
+    image("main", "06-photo-06.jpg", "Billiards room with a red-felt table and a piano"),
+    image("main", "07-photo-07.jpg", "Blue bedroom with a sleigh bed"),
+    image("main", "08-photo-08.jpg", "Breakfast area with a chandelier and round table"),
   ],
 };

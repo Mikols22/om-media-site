@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "10-bailey-farm-rd-pittstown",
   title: "10 Bailey Farm Rd, Pittstown",
   description:
-    "10 Bailey Farm Rd in Pittstown — listing photography for Stefan Dahlmark, November 2021.",
+    "Real estate photography of 10 Bailey Farm Rd, a country home with a picket-fenced garden and a patio in Pittstown, NJ, listed by Stefan Dahlmark and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stefan Dahlmark's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 10 Bailey Farm Rd for Stefan Dahlmark in November 2021. The listing shows a home on rolling green land, a white picket-fenced garden, a patio overlooking the fields and a vaulted family room with hardwood floors.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "10 Bailey Farm Rd, Pittstown — photo 1"),
-    image("main", "02-photo-02.jpg", "10 Bailey Farm Rd, Pittstown — photo 2"),
-    image("main", "03-photo-03.jpg", "10 Bailey Farm Rd, Pittstown — photo 3"),
-    image("main", "04-photo-04.jpg", "10 Bailey Farm Rd, Pittstown — photo 4"),
-    image("main", "05-photo-05.jpg", "10 Bailey Farm Rd, Pittstown — photo 5"),
-    image("main", "06-photo-06.jpg", "10 Bailey Farm Rd, Pittstown — photo 6"),
-    image("main", "07-photo-07.jpg", "10 Bailey Farm Rd, Pittstown — photo 7"),
-    image("main", "08-photo-08.jpg", "10 Bailey Farm Rd, Pittstown — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the home on rolling green land"),
+    image("main", "02-photo-02.jpg", "Entry with a wood door and a wreath"),
+    image("main", "03-photo-03.jpg", "White picket-fenced garden"),
+    image("main", "04-photo-04.jpg", "Patio beside the home overlooking the lawn"),
+    image("main", "05-photo-05.jpg", "Bedroom with a ceiling fan and grey bedding"),
+    image("main", "06-photo-06.jpg", "Hallway with hardwood floors and white wainscoting"),
+    image("main", "07-photo-07.jpg", "Vaulted family room with hardwood floors"),
+    image("main", "08-photo-08.jpg", "Lower-level game room with a foosball table"),
   ],
 };

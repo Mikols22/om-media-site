@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "114-devonshire-way-sellersville",
   title: "114 Devonshire Way, Sellersville",
   description:
-    "114 Devonshire Way in Sellersville — listing photography for Caryn Black, October 2021.",
+    "Real estate photography of 114 Devonshire Way, a carriage home with a red-roofed portico and a flower-lined courtyard entry in Sellersville, PA, listed by Caryn Black and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Caryn Black's listing in October 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 114 Devonshire Way for Caryn Black in October 2021. The listing shows a carriage home with a standing-seam red portico roof, a flower-filled entry courtyard, a dining room with a wood hutch and a kitchen with granite counters.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "114 Devonshire Way, Sellersville — photo 1"),
-    image("main", "02-photo-02.jpg", "114 Devonshire Way, Sellersville — photo 2"),
-    image("main", "03-photo-03.jpg", "114 Devonshire Way, Sellersville — photo 3"),
-    image("main", "04-photo-04.jpg", "114 Devonshire Way, Sellersville — photo 4"),
-    image("main", "05-photo-05.jpg", "114 Devonshire Way, Sellersville — photo 5"),
-    image("main", "06-photo-06.jpg", "114 Devonshire Way, Sellersville — photo 6"),
-    image("main", "07-photo-07.jpg", "114 Devonshire Way, Sellersville — photo 7"),
-    image("main", "08-photo-08.jpg", "114 Devonshire Way, Sellersville — photo 8"),
+    image("main", "01-photo-01.jpg", "Carriage home with a red portico roof and white garage"),
+    image("main", "02-photo-02.jpg", "Courtyard entry walk lined with flowers"),
+    image("main", "03-photo-03.jpg", "Dining room with a wood hutch and chandelier"),
+    image("main", "04-photo-04.jpg", "Walk-in closet with built-in drawers"),
+    image("main", "05-photo-05.jpg", "Laundry room with orange walls and white machines"),
+    image("main", "06-photo-06.jpg", "Kitchen with maple cabinets and a red accent wall"),
+    image("main", "07-photo-07.jpg", "Aerial view of the carriage-home community and green fields"),
+    image("main", "08-photo-08.jpg", "Front of the home with a white picket fence"),
   ],
 };

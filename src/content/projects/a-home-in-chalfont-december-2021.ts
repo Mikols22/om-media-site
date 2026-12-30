@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-chalfont-december-2021",
-  title: "A Home in Chalfont — December 2021",
+  title: "A Welcoming Townhome — Chalfont",
   description:
-    "A home in Chalfont, photographed in December 2021.",
+    "Photography of a townhome in Chalfont, PA, with a fireplace living room, a sage-green dining nook and a backyard deck, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,17 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Chalfont: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Chalfont townhome in December 2021. The photos show a row of townhomes with blue shutters, a bright living room with a white fireplace and grey sectional, and a cozy dining nook painted soft sage.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Chalfont — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Chalfont — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Chalfont — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Chalfont — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Chalfont — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Chalfont — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Chalfont — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Chalfont — photo 8"),
+    image("main", "01-photo-01.jpg", "Row of townhomes with blue shutters and a parking area"),
+    image("main", "02-photo-02.jpg", "Aerial view of the townhomes and backyard decks"),
+    image("main", "03-photo-03.jpg", "Townhome front with blue shutters and evergreens"),
+    image("main", "04-photo-04.jpg", "Living room with a grey sectional and a white closet"),
+    image("main", "05-photo-05.jpg", "Living room with a white fireplace, mounted TV and grey sectional"),
+    image("main", "06-photo-06.jpg", "Dining nook with sage walls and a round table"),
+    image("main", "07-photo-07.jpg", "Hallway with blue walls leading to the front door"),
+    image("main", "08-photo-08.jpg", "Bedroom with a wood desk hutch and a window"),
   ],
 };

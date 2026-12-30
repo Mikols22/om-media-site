@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1729 Wallace St in Philadelphia — listing photography for Allen Kravitz, November 2021.",
+  "description": "Real estate photography of 1729 Wallace St, a brick home with arched teal doors and a garden courtyard in Philadelphia, PA, listed by Allen Kravitz and photographed by OM Media.",
   "intro": [
-    "Photographed for Allen Kravitz's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1729 Wallace St for Allen Kravitz in November 2021. The listing shows a brick facade with arched teal double doors, a leafy brick-paved courtyard and bright rooms with hardwood floors and a fireplace."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1729 Wallace St, Philadelphia — photo 1"
+          "alt": "Brick-paved courtyard garden with magnolia trees"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "1729 Wallace St, Philadelphia — photo 2"
+          "alt": "Room with hardwood floors and white doors"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "1729 Wallace St, Philadelphia — photo 3"
+          "alt": "Living room with a fireplace and hardwood floors"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "1729 Wallace St, Philadelphia — photo 4"
+          "alt": "Kitchen with a stainless microwave and range and a quartz counter"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "1729 Wallace St, Philadelphia — photo 5"
+          "alt": "White fireplace mantel detail"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "1729 Wallace St, Philadelphia — photo 6"
+          "alt": "Brick building with teal shutters along the street"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "1729 Wallace St, Philadelphia — photo 7"
+          "alt": "Arched teal double doors with ornate trim"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "1729 Wallace St, Philadelphia — photo 8"
+          "alt": "Street and parking near the property"
         }
       ]
     }

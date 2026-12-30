@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1704-folsom-st-philadelphia",
   title: "1704 Folsom St, Philadelphia",
   description:
-    "1704 Folsom St in Philadelphia — listing photography for Martin Millner, October 2021.",
+    "Real estate photography of 1704 Folsom St, a modern townhome with a garage and skyline views in Philadelphia, PA, listed by Martin Millner and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Martin Millner's listing in October 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1704 Folsom St for Martin Millner in October 2021. The listing shows a modern townhome with rich hardwood floors, a kitchen with stainless appliances, a wet bar and a private garage, with sweeping views of the Center City skyline.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1704 Folsom St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1704 Folsom St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1704 Folsom St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1704 Folsom St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1704 Folsom St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1704 Folsom St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1704 Folsom St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1704 Folsom St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Center City skyline seen from above the neighbourhood"),
+    image("main", "02-photo-02.jpg", "Living room with a grey sectional and hardwood floors"),
+    image("main", "03-photo-03.jpg", "Kitchen with stainless appliances and grey cabinets"),
+    image("main", "04-photo-04.jpg", "Bedroom with hardwood floors and a desk"),
+    image("main", "05-photo-05.jpg", "Wet bar with floating shelves and a beverage fridge"),
+    image("main", "06-photo-06.jpg", "Sitting room with two recliners"),
+    image("main", "07-photo-07.jpg", "Bathroom with a tub and patterned shower curtain"),
+    image("main", "08-photo-08.jpg", "Private garage with a parked car"),
   ],
 };

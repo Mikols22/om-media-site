@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "kitchen-hearth-room-new-hope-bogle",
-  title: "A Kitchen and Hearth Room — New Hope",
+  title: "A White Kitchen and Stone Hearth Room — New Hope",
   description:
-    "A white kitchen with a big island and a stone-fireplace hearth room in New Hope, by Bogle Design Group.",
+    "Interior photography of a white kitchen with a large island and a stone-fireplace hearth room in New Hope, PA, designed by Bogle Design Group and photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,15 +42,15 @@ export const project: Project = {
   ],
 
   intro: [
-    "A kitchen designed around family life: a long island, a coffee bar, and a sitting area by the stone fireplace.",
+    "OM Media photographed this New Hope kitchen for Bogle Design Group in October 2021. The photos show white cabinetry with a hexagon tile backsplash, a long marble island with seating, a professional range and a hearth room anchored by a stone fireplace.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Kitchen and Hearth Room — New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "A Kitchen and Hearth Room — New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "A Kitchen and Hearth Room — New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "A Kitchen and Hearth Room — New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "A Kitchen and Hearth Room — New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "A Kitchen and Hearth Room — New Hope — photo 6"),
+    image("main", "01-photo-01.jpg", "Kitchen sink with a hexagon tile backsplash and a view to the dining room"),
+    image("main", "02-photo-02.jpg", "White kitchen with a professional range and twin islands"),
+    image("main", "03-photo-03.jpg", "Kitchen island facing the stone fireplace in the hearth room"),
+    image("main", "04-photo-04.jpg", "Long white island with three stools under a beamed ceiling"),
+    image("main", "05-photo-05.jpg", "Breakfast room with a round table and lantern chandelier"),
+    image("main", "06-photo-06.jpg", "Farmhouse sink with brass faucet beneath a window"),
   ],
 };

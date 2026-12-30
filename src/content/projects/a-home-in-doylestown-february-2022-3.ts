@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-doylestown-february-2022-3",
-  title: "A Home in Doylestown — February 2022 (3)",
+  title: "A Crisp White Chef's Kitchen — Doylestown",
   description:
-    "A home in Doylestown, photographed in February 2022.",
+    "Photography of a renovated white chef's kitchen in Doylestown, PA — white shaker cabinets, quartz counters, a professional range and a large island — photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,16 +36,16 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Doylestown kitchen in February 2022. The photos show white shaker cabinetry, a pot filler over a professional range, built-in wall ovens and a long island with seating for the whole family.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Doylestown — photo 7"),
+    image("main", "01-photo-01.jpg", "White kitchen with a black faucet, open shelves and a stainless range hood"),
+    image("main", "02-photo-02.jpg", "Wood-toned island with a white quartz top across from built-in wall ovens"),
+    image("main", "03-photo-03.jpg", "Professional gas range with red knobs and a pot filler beneath a stainless hood"),
+    image("main", "04-photo-04.jpg", "Open drawer fitted with pegs for stacked dishes beside the dishwasher"),
+    image("main", "05-photo-05.jpg", "Island seating with leather stools beside a beverage fridge"),
+    image("main", "06-photo-06.jpg", "Long view of the kitchen with a dark island, pendant lantern and built-in shelving"),
+    image("main", "07-photo-07.jpg", "Kitchen island with a built-in microwave drawer and stools facing the family room"),
   ],
 };

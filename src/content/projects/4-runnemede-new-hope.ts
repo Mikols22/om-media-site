@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "4-runnemede-new-hope",
   title: "4 Runnemede, New Hope",
   description:
-    "4 Runnemede in New Hope — listing photography for Stefan Dahlmark, January 2022.",
+    "Real estate photography of 4 Runnemede, a contemporary townhome with a spiral staircase and a stone patio in New Hope, PA, listed by Stefan Dahlmark and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stefan Dahlmark's listing in January 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 4 Runnemede for Stefan Dahlmark in January 2022. The listing shows a wood-clad townhome with a private stone patio, a modern kitchen with a waterfall-style island and a sculptural spiral staircase.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "4 Runnemede, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "4 Runnemede, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "4 Runnemede, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "4 Runnemede, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "4 Runnemede, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "4 Runnemede, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "4 Runnemede, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "4 Runnemede, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Wood-clad townhome entrance with a garden and steps"),
+    image("main", "02-photo-02.jpg", "Stone patio with an umbrella, fire pit and trees"),
+    image("main", "03-photo-03.jpg", "Living room with a fireplace, a round rug and a red front door"),
+    image("main", "04-photo-04.jpg", "Kitchen with a grey island, pendant lights and stainless appliances"),
+    image("main", "05-photo-05.jpg", "Long kitchen and dining area with white stools and pendants"),
+    image("main", "06-photo-06.jpg", "Bathroom with a rustic wood vanity and a round wood mirror"),
+    image("main", "07-photo-07.jpg", "Bedroom with a navy accent wall and windows onto the trees"),
+    image("main", "08-photo-08.jpg", "Spiral staircase with white railings seen from above"),
   ],
 };

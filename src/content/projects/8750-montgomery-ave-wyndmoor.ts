@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "8750-montgomery-ave-wyndmoor",
   title: "8750 Montgomery Ave, Wyndmoor",
   description:
-    "8750 Montgomery Ave in Wyndmoor — listing photography for Team Whetzel, December 2021.",
+    "Real estate photography of 8750 Montgomery Ave, a stone Tudor-style manor with a white chef's kitchen and landscaped terraces in Wyndmoor, PA, listed by Team Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -49,25 +49,25 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Team Whetzel's listing in December 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 8750 Montgomery Ave for Team Whetzel in May and December 2021. The photos show a grand stone house with slate roofs and an arched porte-cochère, a white kitchen with a large marble island, airy bedrooms and stone-walled gardens behind wrought-iron gates.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "8750 Montgomery Ave, Wyndmoor — photo 1"),
-    image("main", "02-photo-02.jpg", "8750 Montgomery Ave, Wyndmoor — photo 2"),
-    image("main", "03-photo-03.jpg", "8750 Montgomery Ave, Wyndmoor — photo 3"),
-    image("main", "04-photo-04.jpg", "8750 Montgomery Ave, Wyndmoor — photo 4"),
-    image("main", "05-photo-05.jpg", "8750 Montgomery Ave, Wyndmoor — photo 5"),
-    image("main", "06-photo-06.jpg", "8750 Montgomery Ave, Wyndmoor — photo 6"),
-    image("main", "07-photo-07.jpg", "8750 Montgomery Ave, Wyndmoor — photo 7"),
-    image("main", "08-photo-08.jpg", "8750 Montgomery Ave, Wyndmoor — photo 8"),
-    image("s264427", "01-photo-01.jpg", "8750 Montgomery Ave, Wyndmoor — photo 1"),
-    image("s264427", "02-photo-02.jpg", "8750 Montgomery Ave, Wyndmoor — photo 2"),
-    image("s264427", "03-photo-03.jpg", "8750 Montgomery Ave, Wyndmoor — photo 3"),
-    image("s264427", "04-photo-04.jpg", "8750 Montgomery Ave, Wyndmoor — photo 4"),
-    image("s264427", "05-photo-05.jpg", "8750 Montgomery Ave, Wyndmoor — photo 5"),
-    image("s264427", "06-photo-06.jpg", "8750 Montgomery Ave, Wyndmoor — photo 6"),
-    image("s264427", "07-photo-07.jpg", "8750 Montgomery Ave, Wyndmoor — photo 7"),
-    image("s264427", "08-photo-08.jpg", "8750 Montgomery Ave, Wyndmoor — photo 8"),
+    image("main", "01-photo-01.jpg", "Entry with a wood door and a jute rug"),
+    image("main", "02-photo-02.jpg", "Hallway with a white staircase and radiator"),
+    image("main", "03-photo-03.jpg", "Pair of mirrored wall panels"),
+    image("main", "04-photo-04.jpg", "White kitchen with a marble island, pendants and a professional range"),
+    image("main", "05-photo-05.jpg", "Bedroom with white bedding and blue patterned pillows"),
+    image("main", "06-photo-06.jpg", "Bedroom with a red upholstered bed under a sloped ceiling"),
+    image("main", "07-photo-07.jpg", "Primary bedroom with a wood armoire and paned windows"),
+    image("main", "08-photo-08.jpg", "Stone house with a screened porch and a terrace with lounge chairs"),
+    image("s264427", "01-photo-01.jpg", "Stone manor with slate roofs and tall paned windows"),
+    image("s264427", "02-photo-02.jpg", "Looking down a white stairwell with a wood handrail"),
+    image("s264427", "03-photo-03.jpg", "Stone walls and a wrought-iron gate in the courtyard"),
+    image("s264427", "04-photo-04.jpg", "Ornate wrought-iron gate opening to a stone terrace"),
+    image("s264427", "05-photo-05.jpg", "Aerial view of the stone manor among mature trees"),
+    image("s264427", "06-photo-06.jpg", "Arched stone porte-cochère over the driveway"),
+    image("s264427", "07-photo-07.jpg", "Aerial view of the lawn and garden path beside the house"),
+    image("s264427", "08-photo-08.jpg", "Arched stone entry with a black door"),
   ],
 };

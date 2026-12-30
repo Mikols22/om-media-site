@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "31 Orange Ave in Ambler — listing photography for Katy Keyes, November 2021.",
+  "description": "Real estate photography of 31 Orange Ave, a freshly renovated twin home with new floors and a fenced yard in Ambler, PA, listed by Katy Keyes and photographed by OM Media.",
   "intro": [
-    "Photographed for Katy Keyes's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 31 Orange Ave for Katy Keyes in November 2021. The listing shows bright grey-and-white rooms with new wood-look floors, a renovated staircase and a newly fenced backyard behind a home with a blue front door."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "31 Orange Ave, Ambler — photo 1"
+          "alt": "Room with grey walls, a triple window and new floors"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "31 Orange Ave, Ambler — photo 2"
+          "alt": "Hallway with white double doors and wood-look floors"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "31 Orange Ave, Ambler — photo 3"
+          "alt": "Room with a door to the yard and new flooring"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "31 Orange Ave, Ambler — photo 4"
+          "alt": "Open room with a staircase and wood-look floors"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "31 Orange Ave, Ambler — photo 5"
+          "alt": "Rear of the home with a new privacy fence"
         },
         {
           "n": 23,
           "name": "photo-06",
-          "alt": "31 Orange Ave, Ambler — photo 6"
+          "alt": "Fenced backyard ready for a garden"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "31 Orange Ave, Ambler — photo 7"
+          "alt": "Side yard with a new fence and a mature tree"
         },
         {
           "n": 32,
           "name": "photo-08",
-          "alt": "31 Orange Ave, Ambler — photo 8"
+          "alt": "Front porch with a blue door"
         }
       ]
     }

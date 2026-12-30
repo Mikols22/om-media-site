@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "30 W Bells Mill Rd in Philadelphia — listing photography for Team Whetzel, October 2021.",
+  "description": "Real estate photography of 30 W Bells Mill Rd, a stone home with a lap pool and parquet floors in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in October 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 30 W Bells Mill Rd for Team Whetzel in October 2021. The listing shows a stone home on terraced, wooded grounds, a long lap pool, a dining room with herringbone parquet and a primary bedroom with a fireplace."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "30 W Bells Mill Rd, Philadelphia — photo 1"
+          "alt": "Aerial view of the house and terraced garden"
         },
         {
           "n": 16,
           "name": "photo-02",
-          "alt": "30 W Bells Mill Rd, Philadelphia — photo 2"
+          "alt": "Overhead view of a lap pool in the lawn"
         },
         {
           "n": 31,
           "name": "photo-03",
-          "alt": "30 W Bells Mill Rd, Philadelphia — photo 3"
+          "alt": "Stone single-story wing with a lawn and trees"
         },
         {
           "n": 46,
           "name": "photo-04",
-          "alt": "30 W Bells Mill Rd, Philadelphia — photo 4"
+          "alt": "Kitchen with wood cabinets and black appliances"
         },
         {
           "n": 62,
           "name": "photo-05",
-          "alt": "30 W Bells Mill Rd, Philadelphia — photo 5"
+          "alt": "Dining room with herringbone parquet floors and a long table"
         },
         {
           "n": 77,
           "name": "photo-06",
-          "alt": "30 W Bells Mill Rd, Philadelphia — photo 6"
+          "alt": "Mudroom with a laundry and coat hooks"
         },
         {
           "n": 92,
           "name": "photo-07",
-          "alt": "30 W Bells Mill Rd, Philadelphia — photo 7"
+          "alt": "Office with a desk and sofa"
         },
         {
           "n": 107,
           "name": "photo-08",
-          "alt": "30 W Bells Mill Rd, Philadelphia — photo 8"
+          "alt": "Primary bedroom with a canopy bed and fireplace"
         }
       ]
     }

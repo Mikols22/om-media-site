@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-new-hope-november-2021-2",
-  "title": "A Home in New Hope — November 2021 (2)",
+  "title": "A White Farmhouse at Twilight — New Hope",
   "type": "Commercial",
   "locality": "New Hope, PA",
   "industries": [
@@ -10,9 +10,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in New Hope, photographed in November 2021.",
+  "description": "Twilight photography of a white modern farmhouse with stone terraces and a garden fountain in New Hope, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in New Hope: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this New Hope home at dusk in November 2021. The photos show a white board-and-batten farmhouse glowing under a pink sky, with stone retaining walls, a tiered fountain and a three-car garage."
   ],
   "shoots": [
     {
@@ -27,27 +27,27 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in New Hope — photo 1"
+          "alt": "White farmhouse seen through trees at twilight"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "A home in New Hope — photo 2"
+          "alt": "Farmhouse with lit windows above a stone terrace and fountain"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "A home in New Hope — photo 3"
+          "alt": "Garden fountain and stone wall in front of the house at dusk"
         },
         {
           "n": 4,
           "name": "photo-04",
-          "alt": "A home in New Hope — photo 4"
+          "alt": "Tiered fountain on a stone terrace in front of the farmhouse"
         },
         {
           "n": 5,
           "name": "photo-05",
-          "alt": "A home in New Hope — photo 5"
+          "alt": "Three-car garage wing of the white farmhouse at dusk"
         }
       ]
     }

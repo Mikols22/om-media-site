@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "37 W Springfield Ave in Philadelphia — listing photography for Team Whetzel, January 2022.",
+  "description": "Real estate photography of 37 W Springfield Ave, a brick colonial with a screened porch and a walled garden in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in January 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 37 W Springfield Ave for Team Whetzel in January 2022. The listing shows a dormered brick colonial behind clipped hedges, a wallpapered dining room with built-in cabinets, a white kitchen with an island and a brick-paved garden beside a screened porch."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "37 W Springfield Ave, Philadelphia — photo 1"
+          "alt": "Brick colonial with dormers behind clipped hedges"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "37 W Springfield Ave, Philadelphia — photo 2"
+          "alt": "Entry hall with hardwood floors"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "37 W Springfield Ave, Philadelphia — photo 3"
+          "alt": "Dining room with patterned wallpaper, a long wood table and built-in cabinets"
         },
         {
           "n": 26,
           "name": "photo-04",
-          "alt": "37 W Springfield Ave, Philadelphia — photo 4"
+          "alt": "White kitchen with a gas range, island and pendant light"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "37 W Springfield Ave, Philadelphia — photo 5"
+          "alt": "Bedroom with white bookshelves and a reading chair"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "37 W Springfield Ave, Philadelphia — photo 6"
+          "alt": "Walled garden with mature trees"
         },
         {
           "n": 51,
           "name": "photo-07",
-          "alt": "37 W Springfield Ave, Philadelphia — photo 7"
+          "alt": "Brick-paved garden path beside a screened porch"
         },
         {
           "n": 59,
           "name": "photo-08",
-          "alt": "37 W Springfield Ave, Philadelphia — photo 8"
+          "alt": "Front of the brick colonial with landscaped beds"
         }
       ]
     }

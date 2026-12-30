@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "estate-indoor-pool-new-hope-zaveta",
-  title: "An Estate with an Indoor Pool — New Hope",
+  title: "A Grand Estate with an Indoor Pool — New Hope",
   description:
-    "An estate in New Hope by Zaveta Custom Homes — the house across its lawns, an indoor pool under timber and a panelled office.",
+    "Photography of a custom estate in New Hope, PA, built by Zaveta Custom Homes — manicured lawns, a double-height foyer, a blue built-in media wall and a luxurious primary suite — photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "A big house photographed in full: the grounds from the air, the pool hall under a timber roof and the finished rooms.",
+    "OM Media photographed this New Hope estate for Zaveta Custom Homes in October 2021. The photos show the house across its sweeping lawns and circular drive, a double-height foyer with an iron railing, a blue built-in media wall and an airy primary suite.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "An Estate with an Indoor Pool — New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "An Estate with an Indoor Pool — New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "An Estate with an Indoor Pool — New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "An Estate with an Indoor Pool — New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "An Estate with an Indoor Pool — New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "An Estate with an Indoor Pool — New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "An Estate with an Indoor Pool — New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "An Estate with an Indoor Pool — New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the estate across sweeping lawns and a circular drive"),
+    image("main", "02-photo-02.jpg", "Double-height foyer with a lantern and iron railing"),
+    image("main", "03-photo-03.jpg", "White kitchen with a large pendant light"),
+    image("main", "04-photo-04.jpg", "Room with tall windows and a blue built-in media wall"),
+    image("main", "05-photo-05.jpg", "Exterior corner of the estate overlooking the lawn"),
+    image("main", "06-photo-06.jpg", "Primary suite with a sitting area and a view into the dressing room"),
+    image("main", "07-photo-07.jpg", "Double-height living space with tall windows"),
+    image("main", "08-photo-08.jpg", "Hallway with a view toward a window"),
   ],
 };

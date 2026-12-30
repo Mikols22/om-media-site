@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-doylestown-september-2021",
-  title: "A Home in Doylestown — September 2021",
+  title: "A Bright Office Suite in Downtown Doylestown",
   description:
-    "A home in Doylestown, photographed in September 2021.",
+    "Photography of a bright office suite in a brick building in downtown Doylestown, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,17 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this downtown Doylestown office suite in September 2021. The photos show the brick building on a busy corner of the historic town centre and its fresh interiors with hardwood floors, navy carpet and big windows over the street.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Downtown Doylestown corner with brick buildings and a traffic light"),
+    image("main", "02-photo-02.jpg", "Red-brick building along the street"),
+    image("main", "03-photo-03.jpg", "Office with hardwood floors and white walls"),
+    image("main", "04-photo-04.jpg", "Glass storefront entrance looking out to the street"),
+    image("main", "05-photo-05.jpg", "Office room with navy carpet"),
+    image("main", "06-photo-06.jpg", "Office with navy carpet and windows over the street"),
+    image("main", "07-photo-07.jpg", "Corner office with a row of windows"),
+    image("main", "08-photo-08.jpg", "Office suite with navy carpet and a restroom"),
   ],
 };

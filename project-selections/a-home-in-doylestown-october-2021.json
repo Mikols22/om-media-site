@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-doylestown-october-2021",
-  "title": "A Home in Doylestown — October 2021",
+  "title": "Rolling Farmland at Harvest — Doylestown",
   "type": "Commercial",
   "locality": "Doylestown, PA",
   "industries": [
@@ -10,9 +10,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Doylestown, photographed in October 2021.",
+  "description": "Aerial photography of rolling Bucks County farmland at harvest time in Doylestown, PA, with tractors at work in the fields, photographed by OM Media.",
   "intro": [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Doylestown farmland in October 2021. The photos sweep across patchwork fields at harvest, with tractors and a red grain cart working the land and green pastures stretching to the horizon."
   ],
   "shoots": [
     {
@@ -27,42 +27,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Doylestown — photo 1"
+          "alt": "Aerial view of patchwork fields and woods"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A home in Doylestown — photo 2"
+          "alt": "Aerial view of harvested fields and a tree line"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "A home in Doylestown — photo 3"
+          "alt": "Wide fields rolling toward the horizon"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "A home in Doylestown — photo 4"
+          "alt": "Tractors working a field"
         },
         {
           "n": 9,
           "name": "photo-05",
-          "alt": "A home in Doylestown — photo 5"
+          "alt": "Red grain cart parked in a harvested field"
         },
         {
           "n": 11,
           "name": "photo-06",
-          "alt": "A home in Doylestown — photo 6"
+          "alt": "Aerial view of fields and farmhouses"
         },
         {
           "n": 13,
           "name": "photo-07",
-          "alt": "A home in Doylestown — photo 7"
+          "alt": "Patchwork fields and woods in autumn"
         },
         {
           "n": 15,
           "name": "photo-08",
-          "alt": "A home in Doylestown — photo 8"
+          "alt": "Fields with a barn and a tractor"
         }
       ]
     }

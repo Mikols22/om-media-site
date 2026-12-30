@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-jenkintown-october-2021",
-  "title": "A Home in Jenkintown — October 2021",
+  "title": "A Mid-Century Modern Retreat — Jenkintown",
   "type": "Commercial",
   "locality": "Jenkintown, PA",
   "industries": [
@@ -10,9 +10,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Jenkintown, photographed in October 2021.",
+  "description": "Photography of a mid-century modern stone home with a fireplace, a jetted tub and wooded gardens in Jenkintown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Jenkintown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Jenkintown home in October 2021. The photos show a low stone and wood house among mature trees, a living room with a picture window and fireplace, a spa-style bath and a starburst door detail."
   ],
   "shoots": [
     {
@@ -27,42 +27,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Jenkintown — photo 1"
+          "alt": "Low stone and wood home with a driveway"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "A home in Jenkintown — photo 2"
+          "alt": "House number plaque on a stone wall"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "A home in Jenkintown — photo 3"
+          "alt": "Garden path between trees and shrubs"
         },
         {
           "n": 29,
           "name": "photo-04",
-          "alt": "A home in Jenkintown — photo 4"
+          "alt": "Living room with a picture window, fireplace and wood panelling"
         },
         {
           "n": 39,
           "name": "photo-05",
-          "alt": "A home in Jenkintown — photo 5"
+          "alt": "Bathroom with a jetted tub and wood cabinetry"
         },
         {
           "n": 48,
           "name": "photo-06",
-          "alt": "A home in Jenkintown — photo 6"
+          "alt": "Kitchen sink beneath a window with hanging plants"
         },
         {
           "n": 58,
           "name": "photo-07",
-          "alt": "A home in Jenkintown — photo 7"
+          "alt": "Utility room with mechanical equipment"
         },
         {
           "n": 67,
           "name": "photo-08",
-          "alt": "A home in Jenkintown — photo 8"
+          "alt": "Wood door with a starburst ornament"
         }
       ]
     }

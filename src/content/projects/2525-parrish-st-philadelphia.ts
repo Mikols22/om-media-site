@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2525-parrish-st-philadelphia",
   title: "2525 Parrish St, Philadelphia",
   description:
-    "2525 Parrish St in Philadelphia — listing photography for Team Whetzel, February 2022.",
+    "Real estate photography of 2525 Parrish St, a brick rowhome with a green front door, built-in shelving and a storage-rich basement in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Team Whetzel's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2525 Parrish St for Team Whetzel in February 2022. The listing shows a brick facade with a green front door, a living room lined with built-in shelving, a white kitchen with stainless appliances and a clever under-stair reading nook.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2525 Parrish St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "2525 Parrish St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "2525 Parrish St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "2525 Parrish St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "2525 Parrish St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "2525 Parrish St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "2525 Parrish St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "2525 Parrish St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick facade with a green front door and black iron railing"),
+    image("main", "02-photo-02.jpg", "Living room with a white sofa and built-in grey shelving around the TV"),
+    image("main", "03-photo-03.jpg", "Dining room with a wood table opening to the living room"),
+    image("main", "04-photo-04.jpg", "White kitchen with stainless appliances and dark counters"),
+    image("main", "05-photo-05.jpg", "Bedroom with grey bedding and green curtains"),
+    image("main", "06-photo-06.jpg", "Bathroom with a toilet, tiled tub and patterned shower curtain"),
+    image("main", "07-photo-07.jpg", "Under-stair reading nook with built-in drawers beside a yellow door"),
+    image("main", "08-photo-08.jpg", "Basement workshop with a workbench and storage shelves"),
   ],
 };

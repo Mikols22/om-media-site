@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-mendham-october-2021",
-  title: "A Home in Mendham — October 2021",
+  title: "Classic White Colonials — Mendham",
   description:
-    "A home in Mendham, photographed in October 2021.",
+    "Exterior photography of classic white colonial homes on wooded lots in Mendham, NJ, photographed by OM Media in autumn.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,17 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Mendham: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed these Mendham homes in October 2021. The photos show crisp white colonials with black shutters set on broad green lawns, framed by tall trees just turning to autumn colour.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Mendham — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Mendham — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Mendham — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Mendham — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Mendham — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Mendham — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Mendham — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Mendham — photo 8"),
+    image("main", "01-photo-01.jpg", "White colonial with black shutters and a red front door on a green lawn"),
+    image("main", "02-photo-02.jpg", "White colonial and driveway with a red door and landscaped beds"),
+    image("main", "03-photo-03.jpg", "White colonial seen through tall trees"),
+    image("main", "04-photo-04.jpg", "White colonial beyond a leaf-covered lawn"),
+    image("main", "05-photo-05.jpg", "White colonial among mature trees in early autumn"),
+    image("main", "06-photo-06.jpg", "White colonial framed by tall tree trunks"),
+    image("main", "07-photo-07.jpg", "Large white colonial with dormers on a striped lawn"),
+    image("main", "08-photo-08.jpg", "Front of the large white colonial with a covered porch"),
   ],
 };

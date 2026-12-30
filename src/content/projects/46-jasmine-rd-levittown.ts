@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "46-jasmine-rd-levittown",
   title: "46 Jasmine Rd, Levittown",
   description:
-    "46 Jasmine Rd in Levittown — listing photography for Madeline Jones, January 2022.",
+    "Real estate photography of 46 Jasmine Rd, a cape-style home with a bright open living area and a fitted garage in Levittown, PA, listed by Madeline Jones and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Madeline Jones's listing in January 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 46 Jasmine Rd for Madeline Jones in January 2022. The listing shows a cape-style home on a corner lawn, a living room with a wall of windows, an open kitchen and dining area and a garage fitted out with storage.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "46 Jasmine Rd, Levittown — photo 1"),
-    image("main", "02-photo-02.jpg", "46 Jasmine Rd, Levittown — photo 2"),
-    image("main", "03-photo-03.jpg", "46 Jasmine Rd, Levittown — photo 3"),
-    image("main", "04-photo-04.jpg", "46 Jasmine Rd, Levittown — photo 4"),
-    image("main", "05-photo-05.jpg", "46 Jasmine Rd, Levittown — photo 5"),
-    image("main", "06-photo-06.jpg", "46 Jasmine Rd, Levittown — photo 6"),
-    image("main", "07-photo-07.jpg", "46 Jasmine Rd, Levittown — photo 7"),
-    image("main", "08-photo-08.jpg", "46 Jasmine Rd, Levittown — photo 8"),
+    image("main", "01-photo-01.jpg", "Cape-style home with a garage and a curving driveway"),
+    image("main", "02-photo-02.jpg", "Living room with a brown sectional and a wall of windows"),
+    image("main", "03-photo-03.jpg", "Dining area with globe pendants open to the kitchen"),
+    image("main", "04-photo-04.jpg", "Bedroom with grey bedding and a leather sofa"),
+    image("main", "05-photo-05.jpg", "Hallway with a dark dresser and framed art"),
+    image("main", "06-photo-06.jpg", "Home office under a sloped ceiling with framed displays"),
+    image("main", "07-photo-07.jpg", "Backyard view of the home with a patio"),
+    image("main", "08-photo-08.jpg", "Garage with cabinets, a workbench and bikes on the wall"),
   ],
 };

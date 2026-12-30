@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "30-w-bells-mill-rd-philadelphia",
   title: "30 W Bells Mill Rd, Philadelphia",
   description:
-    "30 W Bells Mill Rd in Philadelphia — listing photography for Team Whetzel, October 2021.",
+    "Real estate photography of 30 W Bells Mill Rd, a stone home with a lap pool and parquet floors in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Team Whetzel's listing in October 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 30 W Bells Mill Rd for Team Whetzel in October 2021. The listing shows a stone home on terraced, wooded grounds, a long lap pool, a dining room with herringbone parquet and a primary bedroom with a fireplace.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "30 W Bells Mill Rd, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "30 W Bells Mill Rd, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "30 W Bells Mill Rd, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "30 W Bells Mill Rd, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "30 W Bells Mill Rd, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "30 W Bells Mill Rd, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "30 W Bells Mill Rd, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "30 W Bells Mill Rd, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the house and terraced garden"),
+    image("main", "02-photo-02.jpg", "Overhead view of a lap pool in the lawn"),
+    image("main", "03-photo-03.jpg", "Stone single-story wing with a lawn and trees"),
+    image("main", "04-photo-04.jpg", "Kitchen with wood cabinets and black appliances"),
+    image("main", "05-photo-05.jpg", "Dining room with herringbone parquet floors and a long table"),
+    image("main", "06-photo-06.jpg", "Mudroom with a laundry and coat hooks"),
+    image("main", "07-photo-07.jpg", "Office with a desk and sofa"),
+    image("main", "08-photo-08.jpg", "Primary bedroom with a canopy bed and fireplace"),
   ],
 };

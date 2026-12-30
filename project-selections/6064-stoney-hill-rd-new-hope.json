@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6064 Stoney Hill Rd in New Hope — listing photography for Caryn Black, November 2021.",
+  "description": "Real estate photography of 6064 Stoney Hill Rd, a wooded retreat with a wood-ceilinged sunroom and a home gym in New Hope, PA, listed by Caryn Black and photographed by OM Media.",
   "intro": [
-    "Photographed for Caryn Black's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 6064 Stoney Hill Rd for Caryn Black in November 2021. The listing shows a home set in autumn woods, a sunroom with a tongue-and-groove wood ceiling, a lower-level media room, a kitchen with open wood shelving and a spacious primary bedroom."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "6064 Stoney Hill Rd, New Hope — photo 1"
+          "alt": "Aerial view of the home among autumn woods"
         },
         {
           "n": 22,
           "name": "photo-02",
-          "alt": "6064 Stoney Hill Rd, New Hope — photo 2"
+          "alt": "Wooded grounds in autumn"
         },
         {
           "n": 44,
           "name": "photo-03",
-          "alt": "6064 Stoney Hill Rd, New Hope — photo 3"
+          "alt": "Sunroom with a wood ceiling and a wall of windows"
         },
         {
           "n": 65,
           "name": "photo-04",
-          "alt": "6064 Stoney Hill Rd, New Hope — photo 4"
+          "alt": "Bathroom with a glass shower and a wood door"
         },
         {
           "n": 87,
           "name": "photo-05",
-          "alt": "6064 Stoney Hill Rd, New Hope — photo 5"
+          "alt": "Media room with built-in shelving around a TV"
         },
         {
           "n": 108,
           "name": "photo-06",
-          "alt": "6064 Stoney Hill Rd, New Hope — photo 6"
+          "alt": "Kitchen with open wood shelving and a gas range"
         },
         {
           "n": 130,
           "name": "photo-07",
-          "alt": "6064 Stoney Hill Rd, New Hope — photo 7"
+          "alt": "Home gym with exercise equipment"
         },
         {
           "n": 151,
           "name": "photo-08",
-          "alt": "6064 Stoney Hill Rd, New Hope — photo 8"
+          "alt": "Primary bedroom with hardwood floors and a ceiling fan"
         }
       ]
     }

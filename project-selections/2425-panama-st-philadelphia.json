@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2425 Panama St in Philadelphia — listing photography for Team Whetzel, November 2021.",
+  "description": "Real estate photography of 2425 Panama St, a renovated Rittenhouse-area rowhome with a fireplace and a white chef's kitchen in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2425 Panama St for Team Whetzel in November 2021. The listing shows a charcoal-painted rowhome with a black front door, a living room with a wood-burning fireplace, a white kitchen with open shelves and a pro-style range, and a bold geometric-wallpapered powder room."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2425 Panama St, Philadelphia — photo 1"
+          "alt": "Living room with a fireplace, mounted TV and cream sofa beside the staircase"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "2425 Panama St, Philadelphia — photo 2"
+          "alt": "Fireplace with a fire burning below a mounted TV"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "2425 Panama St, Philadelphia — photo 3"
+          "alt": "Kitchen with white cabinets, open shelves and a stainless range"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "2425 Panama St, Philadelphia — photo 4"
+          "alt": "White kitchen corner with open shelving and a window"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "2425 Panama St, Philadelphia — photo 5"
+          "alt": "Powder room with geometric black-and-white wallpaper and a pedestal sink"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "2425 Panama St, Philadelphia — photo 6"
+          "alt": "Hallway with a framed mirror and hardwood floors"
         },
         {
           "n": 36,
           "name": "photo-07",
-          "alt": "2425 Panama St, Philadelphia — photo 7"
+          "alt": "Charcoal rowhome facade with a black door and wreath"
         },
         {
           "n": 42,
           "name": "photo-08",
-          "alt": "2425 Panama St, Philadelphia — photo 8"
+          "alt": "Fireplace and mounted TV with a potted plant"
         }
       ]
     }

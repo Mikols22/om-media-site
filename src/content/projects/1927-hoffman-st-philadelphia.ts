@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1927-hoffman-st-philadelphia",
   title: "1927 Hoffman St, Philadelphia",
   description:
-    "1927 Hoffman St in Philadelphia — listing photography for Jay Spaziano, December 2021.",
+    "Real estate photography of 1927 Hoffman St, a renovated rowhome with an open kitchen and a finished basement gym in Philadelphia, PA, listed by Jay Spaziano and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jay Spaziano's listing in December 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1927 Hoffman St for Jay Spaziano in December 2021. The listing shows a renovated rowhome with an open living and kitchen floor, a kitchen with stainless appliances and a quartz island, a finished basement and a private rear patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1927 Hoffman St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1927 Hoffman St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1927 Hoffman St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1927 Hoffman St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1927 Hoffman St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1927 Hoffman St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1927 Hoffman St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1927 Hoffman St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Rowhomes along Hoffman St"),
+    image("main", "02-photo-02.jpg", "Living room with hardwood floors, a staircase and a Christmas tree"),
+    image("main", "03-photo-03.jpg", "Open living room and kitchen island with stools"),
+    image("main", "04-photo-04.jpg", "Kitchen with dark cabinets, stainless appliances and a quartz island"),
+    image("main", "05-photo-05.jpg", "Finished basement with exercise equipment"),
+    image("main", "06-photo-06.jpg", "Room with a leather sofa and a desk"),
+    image("main", "07-photo-07.jpg", "Bathroom with a dark vanity and a toilet"),
+    image("main", "08-photo-08.jpg", "Rear patio with a privacy fence"),
   ],
 };

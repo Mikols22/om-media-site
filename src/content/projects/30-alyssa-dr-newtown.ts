@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "30-alyssa-dr-newtown",
   title: "30 Alyssa Dr, Newtown",
   description:
-    "30 Alyssa Dr in Newtown — listing photography for Dave Marcolla, January 2022.",
+    "Real estate photography of 30 Alyssa Dr, a stone farmhouse with a long covered porch and a pergola garden in Newtown, PA, listed by Dave Marcolla and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dave Marcolla's listing in January 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 30 Alyssa Dr for Dave Marcolla in January 2022. The listing shows a stone farmhouse with a long front porch, a dining room with an exposed stone wall, a jetted soaking tub and a wooden pergola walkway.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "30 Alyssa Dr, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "30 Alyssa Dr, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "30 Alyssa Dr, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "30 Alyssa Dr, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "30 Alyssa Dr, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "30 Alyssa Dr, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "30 Alyssa Dr, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "30 Alyssa Dr, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone farmhouse on a rolling lawn with a long front porch"),
+    image("main", "02-photo-02.jpg", "Covered porch with white railings along the stone facade"),
+    image("main", "03-photo-03.jpg", "Bar sink with a granite counter and glass shelving"),
+    image("main", "04-photo-04.jpg", "Dining room with an exposed stone wall, chandelier and Persian rug"),
+    image("main", "05-photo-05.jpg", "Staircase with white risers and wood treads"),
+    image("main", "06-photo-06.jpg", "Bathroom with a black jetted tub and a double vanity"),
+    image("main", "07-photo-07.jpg", "Home office with a wood executive desk and leather chair"),
+    image("main", "08-photo-08.jpg", "Wooden pergola walkway beside the stone house"),
   ],
 };

@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "10 Bailey Farm Rd in Pittstown — listing photography for Stefan Dahlmark, November 2021.",
+  "description": "Real estate photography of 10 Bailey Farm Rd, a country home with a picket-fenced garden and a patio in Pittstown, NJ, listed by Stefan Dahlmark and photographed by OM Media.",
   "intro": [
-    "Photographed for Stefan Dahlmark's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 10 Bailey Farm Rd for Stefan Dahlmark in November 2021. The listing shows a home on rolling green land, a white picket-fenced garden, a patio overlooking the fields and a vaulted family room with hardwood floors."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "10 Bailey Farm Rd, Pittstown — photo 1"
+          "alt": "Aerial view of the home on rolling green land"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "10 Bailey Farm Rd, Pittstown — photo 2"
+          "alt": "Entry with a wood door and a wreath"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "10 Bailey Farm Rd, Pittstown — photo 3"
+          "alt": "White picket-fenced garden"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "10 Bailey Farm Rd, Pittstown — photo 4"
+          "alt": "Patio beside the home overlooking the lawn"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "10 Bailey Farm Rd, Pittstown — photo 5"
+          "alt": "Bedroom with a ceiling fan and grey bedding"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "10 Bailey Farm Rd, Pittstown — photo 6"
+          "alt": "Hallway with hardwood floors and white wainscoting"
         },
         {
           "n": 50,
           "name": "photo-07",
-          "alt": "10 Bailey Farm Rd, Pittstown — photo 7"
+          "alt": "Vaulted family room with hardwood floors"
         },
         {
           "n": 58,
           "name": "photo-08",
-          "alt": "10 Bailey Farm Rd, Pittstown — photo 8"
+          "alt": "Lower-level game room with a foosball table"
         }
       ]
     }

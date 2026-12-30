@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-souderton-november-2021",
-  "title": "A Home in Souderton — November 2021",
+  "title": "A Cozy Ranch with Autumn Gardens — Souderton",
   "type": "Commercial",
   "locality": "Souderton, PA",
   "industries": [
@@ -10,9 +10,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Souderton, photographed in November 2021.",
+  "description": "Photography of a ranch home with a garage, a brick walkway and warm wood interiors in Souderton, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Souderton: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Souderton home in November 2021. The photos show a cream ranch on a green lawn under red autumn trees, a kitchen with wood cabinetry and a bright family room filled with collected treasures."
   ],
   "shoots": [
     {
@@ -27,42 +27,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Souderton — photo 1"
+          "alt": "Front door with a storm door and an armchair"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A home in Souderton — photo 2"
+          "alt": "Sitting room with framed photos and a red armchair"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "A home in Souderton — photo 3"
+          "alt": "Bedroom with a blue quilt and wood furniture"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "A home in Souderton — photo 4"
+          "alt": "Hobby room with shelves of models"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "A home in Souderton — photo 5"
+          "alt": "Kitchen with wood cabinets and stainless appliances"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "A home in Souderton — photo 6"
+          "alt": "Family room with a blue sofa and ceiling fan"
         },
         {
           "n": 30,
           "name": "photo-07",
-          "alt": "A home in Souderton — photo 7"
+          "alt": "Ranch home on a lawn with red autumn trees"
         },
         {
           "n": 35,
           "name": "photo-08",
-          "alt": "A home in Souderton — photo 8"
+          "alt": "Brick walkway and white railing leading to the front door"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "6-candlewyck-ct-new-hope",
   title: "6 Candlewyck Ct, New Hope",
   description:
-    "6 Candlewyck Ct in New Hope — listing photography for Caryn Black, October 2021.",
+    "Real estate photography of 6 Candlewyck Ct, a hilltop home with a two-story great room and a wraparound deck in New Hope, PA, listed by Caryn Black and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Caryn Black's listing in October 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 6 Candlewyck Ct for Caryn Black in October 2021. The listing shows a sunlit dining room with skylights, a vaulted primary bedroom, a two-story great room with a fireplace and a deck overlooking rolling hills, captured at sunset from the air.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "6 Candlewyck Ct, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "6 Candlewyck Ct, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "6 Candlewyck Ct, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "6 Candlewyck Ct, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "6 Candlewyck Ct, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "6 Candlewyck Ct, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "6 Candlewyck Ct, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "6 Candlewyck Ct, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Dining room with a chandelier and a wall of windows"),
+    image("main", "02-photo-02.jpg", "Vaulted primary bedroom with skylights and a four-poster bed"),
+    image("main", "03-photo-03.jpg", "Family room with leather seating and a ceiling fan"),
+    image("main", "04-photo-04.jpg", "Two-story great room with a fireplace and balcony"),
+    image("main", "05-photo-05.jpg", "Deck with an umbrella table and autumn views"),
+    image("main", "06-photo-06.jpg", "Rear of the home with a deck and lawn"),
+    image("main", "07-photo-07.jpg", "Aerial view of the home and circular drive at sunset"),
+    image("main", "08-photo-08.jpg", "Aerial view of the home among trees under a pink sky"),
   ],
 };

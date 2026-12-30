@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "62 Midwood Terrace in Madison — listing photography for Kathleen Boyd, October 2021.",
+  "description": "Real estate photography of 62 Midwood Terrace, a white shingle-style home with a gourmet kitchen and a sweeping spiral staircase in Madison, NJ, listed by Kathleen Boyd and photographed by OM Media.",
   "intro": [
-    "Photographed for Kathleen Boyd's listing in October 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 62 Midwood Terrace for Kathleen Boyd in October 2021. The listing shows a white shingle-style home with a yellow front door, a cream kitchen with a large granite island, a red dining room with a crystal chandelier and a graceful spiral staircase."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "62 Midwood Terrace, Madison — photo 1"
+          "alt": "White shingle-style home on a green lawn"
         },
         {
           "n": 21,
           "name": "photo-02",
-          "alt": "62 Midwood Terrace, Madison — photo 2"
+          "alt": "Entry with a yellow front door and lush plantings"
         },
         {
           "n": 42,
           "name": "photo-03",
-          "alt": "62 Midwood Terrace, Madison — photo 3"
+          "alt": "Laundry room with white cabinets and shelving"
         },
         {
           "n": 62,
           "name": "photo-04",
-          "alt": "62 Midwood Terrace, Madison — photo 4"
+          "alt": "Cream kitchen with a large granite island and range hood"
         },
         {
           "n": 82,
           "name": "photo-05",
-          "alt": "62 Midwood Terrace, Madison — photo 5"
+          "alt": "Bathroom with floral wallpaper and a soaking tub"
         },
         {
           "n": 102,
           "name": "photo-06",
-          "alt": "62 Midwood Terrace, Madison — photo 6"
+          "alt": "Breakfast nook with a built-in hutch and chandelier"
         },
         {
           "n": 123,
           "name": "photo-07",
-          "alt": "62 Midwood Terrace, Madison — photo 7"
+          "alt": "Red dining room with a crystal chandelier and upholstered chairs"
         },
         {
           "n": 143,
           "name": "photo-08",
-          "alt": "62 Midwood Terrace, Madison — photo 8"
+          "alt": "Spiral staircase seen from above"
         }
       ]
     }

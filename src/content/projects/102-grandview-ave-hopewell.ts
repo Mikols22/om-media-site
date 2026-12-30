@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "102-grandview-ave-hopewell",
   title: "102 Grandview Ave, Hopewell",
   description:
-    "102 Grandview Ave in Hopewell — listing photography for Yael Zakut, October 2021.",
+    "Real estate photography of 102 Grandview Ave, an elegant home with a library, a curved iron staircase and a gourmet kitchen in Hopewell, NJ, listed by Yael Zakut and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Yael Zakut's listing in October 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 102 Grandview Ave for Yael Zakut in October 2021. The listing shows a two-story library with a fireplace and balcony, a curved staircase with an ornate iron railing, a kitchen with a granite island and a foyer with an arched wood door and crystal chandelier.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "102 Grandview Ave, Hopewell — photo 1"),
-    image("main", "02-photo-02.jpg", "102 Grandview Ave, Hopewell — photo 2"),
-    image("main", "03-photo-03.jpg", "102 Grandview Ave, Hopewell — photo 3"),
-    image("main", "04-photo-04.jpg", "102 Grandview Ave, Hopewell — photo 4"),
-    image("main", "05-photo-05.jpg", "102 Grandview Ave, Hopewell — photo 5"),
-    image("main", "06-photo-06.jpg", "102 Grandview Ave, Hopewell — photo 6"),
-    image("main", "07-photo-07.jpg", "102 Grandview Ave, Hopewell — photo 7"),
-    image("main", "08-photo-08.jpg", "102 Grandview Ave, Hopewell — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-story library with bookshelves, a fireplace and balcony"),
+    image("main", "02-photo-02.jpg", "Dining room with hardwood floors opening to the living room"),
+    image("main", "03-photo-03.jpg", "Kitchen with a granite island, range hood and wall ovens"),
+    image("main", "04-photo-04.jpg", "Curved staircase with an ornate iron railing"),
+    image("main", "05-photo-05.jpg", "Crystal chandelier against a green wall"),
+    image("main", "06-photo-06.jpg", "Close-up of an ornate carved stone counter edge"),
+    image("main", "07-photo-07.jpg", "Kitchen range hood framed by cream cabinetry"),
+    image("main", "08-photo-08.jpg", "Foyer with an arched wood door, crystal chandelier and curved staircase"),
   ],
 };

@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-new-hope-november-2021-2",
-  title: "A Home in New Hope — November 2021 (2)",
+  title: "A White Farmhouse at Twilight — New Hope",
   description:
-    "A home in New Hope, photographed in November 2021.",
+    "Twilight photography of a white modern farmhouse with stone terraces and a garden fountain in New Hope, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,14 +36,14 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in New Hope: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this New Hope home at dusk in November 2021. The photos show a white board-and-batten farmhouse glowing under a pink sky, with stone retaining walls, a tiered fountain and a three-car garage.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in New Hope — photo 5"),
+    image("main", "01-photo-01.jpg", "White farmhouse seen through trees at twilight"),
+    image("main", "02-photo-02.jpg", "Farmhouse with lit windows above a stone terrace and fountain"),
+    image("main", "03-photo-03.jpg", "Garden fountain and stone wall in front of the house at dusk"),
+    image("main", "04-photo-04.jpg", "Tiered fountain on a stone terrace in front of the farmhouse"),
+    image("main", "05-photo-05.jpg", "Three-car garage wing of the white farmhouse at dusk"),
   ],
 };

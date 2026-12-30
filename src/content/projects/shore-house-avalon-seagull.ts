@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "shore-house-avalon-seagull",
   title: "A Bright Shore House — Avalon",
   description:
-    "A bright shore house in Avalon — a white living room with a fireplace wall and a bedroom over the bay.",
+    "Interior photography of a bright shore house in Avalon, NJ — white shiplap, a linear fireplace and a primary bedroom with a balcony over the bay — photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,15 +36,15 @@ export const project: Project = {
 
 
   intro: [
-    "Light, layered interiors photographed for the client.",
+    "OM Media photographed this Avalon shore house in April 2022. The photos show a vaulted living room under a starburst of timber beams, a glass-railed staircase and a bedroom that opens straight onto the water.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Bright Shore House — Avalon — photo 1"),
-    image("main", "02-photo-02.jpg", "A Bright Shore House — Avalon — photo 2"),
-    image("main", "03-photo-03.jpg", "A Bright Shore House — Avalon — photo 3"),
-    image("main", "04-photo-04.jpg", "A Bright Shore House — Avalon — photo 4"),
-    image("main", "05-photo-05.jpg", "A Bright Shore House — Avalon — photo 5"),
-    image("main", "06-photo-06.jpg", "A Bright Shore House — Avalon — photo 6"),
+    image("main", "01-photo-01.jpg", "Loft bedroom with a navy patterned rug, black stair treads, a white dresser and a round mirror"),
+    image("main", "02-photo-02.jpg", "Glass-railed staircase landing looking down into a bright white living space"),
+    image("main", "03-photo-03.jpg", "Vaulted living room with grey sofas, a linear fireplace below a mounted TV and sliding doors to the deck"),
+    image("main", "04-photo-04.jpg", "Living room corner with a fiddle-leaf fig beside the white shiplap fireplace wall"),
+    image("main", "05-photo-05.jpg", "Vaulted white shiplap ceiling with wood beams meeting at a gold starburst light"),
+    image("main", "06-photo-06.jpg", "Primary bedroom with a built-in arched shelf, a mounted TV and a glass wall onto a balcony over the bay"),
   ],
 };

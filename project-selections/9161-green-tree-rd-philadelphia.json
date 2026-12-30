@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "9161 Green Tree Rd in Philadelphia — listing photography for Cary Simons, November 2021.",
+  "description": "Real estate photography of 9161 Green Tree Rd, a storybook A-frame home with a white kitchen and wooded grounds in Philadelphia, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 9161 Green Tree Rd for Cary Simons in November 2021. The listing shows a steep-roofed A-frame home among autumn trees, a white kitchen with a red backsplash, a loft with timber railings and built-in shelving."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "9161 Green Tree Rd, Philadelphia — photo 1"
+          "alt": "A-frame home with a steep roof among autumn trees"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "9161 Green Tree Rd, Philadelphia — photo 2"
+          "alt": "Garden and patio behind the home"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "9161 Green Tree Rd, Philadelphia — photo 3"
+          "alt": "White kitchen with a red backsplash and an island cooktop"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "9161 Green Tree Rd, Philadelphia — photo 4"
+          "alt": "Bathroom with a wood door and a skylight"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "9161 Green Tree Rd, Philadelphia — photo 5"
+          "alt": "Lawn seen from the steep A-frame roofline"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "9161 Green Tree Rd, Philadelphia — photo 6"
+          "alt": "Loft with timber railings and a desk"
         },
         {
           "n": 50,
           "name": "photo-07",
-          "alt": "9161 Green Tree Rd, Philadelphia — photo 7"
+          "alt": "Aerial view of the home among autumn foliage"
         },
         {
           "n": 58,
           "name": "photo-08",
-          "alt": "9161 Green Tree Rd, Philadelphia — photo 8"
+          "alt": "Built-in white shelving with displayed pottery"
         }
       ]
     }

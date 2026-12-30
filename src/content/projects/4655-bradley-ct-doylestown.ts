@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "4655-bradley-ct-doylestown",
   title: "4655 Bradley Ct, Doylestown",
   description:
-    "4655 Bradley Ct in Doylestown — listing photography for Dana Lansing, January 2022.",
+    "Real estate photography of 4655 Bradley Ct, a two-story home with a fireplace family room and an open staircase in Doylestown, PA, listed by Dana Lansing and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dana Lansing's listing in January 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 4655 Bradley Ct for Dana Lansing in January 2022. The listing shows warm living spaces with hardwood floors, a gas fireplace family room, a sunlit staircase landing and a primary bath with a soaking tub.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "4655 Bradley Ct, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "4655 Bradley Ct, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "4655 Bradley Ct, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "4655 Bradley Ct, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "4655 Bradley Ct, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "4655 Bradley Ct, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "4655 Bradley Ct, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "4655 Bradley Ct, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Living room with hardwood floors beside the front staircase"),
+    image("main", "02-photo-02.jpg", "Living room with a grey sofa and bay window"),
+    image("main", "03-photo-03.jpg", "Family room with a gas fireplace, mounted TV and round ottoman"),
+    image("main", "04-photo-04.jpg", "Powder room with a dark wood vanity"),
+    image("main", "05-photo-05.jpg", "Staircase landing looking down to the family room"),
+    image("main", "06-photo-06.jpg", "Bathroom with a dark vanity and a plaid shower curtain"),
+    image("main", "07-photo-07.jpg", "Primary bath with a soaking tub, glass shower and double vanity"),
+    image("main", "08-photo-08.jpg", "Front of the home with a driveway and garden"),
   ],
 };

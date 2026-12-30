@@ -15,9 +15,9 @@
     "Food photography",
     "Restaurant photography"
   ],
-  "description": "Plates and cocktails at Baci Ristorante in Doylestown.",
+  "description": "Food and venue photography for Baci Ristorante in Doylestown, PA — salads, fried calamari, cocktails and the stone patio — photographed by OM Media.",
   "intro": [
-    "A menu shoot at Baci: salads, mains and drinks styled on the bar and the dark-wood tables."
+    "OM Media photographed Baci Ristorante in February 2022. The photos show a fresh garden salad, golden fried calamari with dipping sauces, a cocktail at the bar and the restaurant's leafy stone patio and neon-lit interior."
   ],
   "shoots": [
     {
@@ -32,32 +32,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Baci Ristorante — The Menu — photo 1"
+          "alt": "Garden salad with tomatoes, feta and dressing on a white plate"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "Baci Ristorante — The Menu — photo 2"
+          "alt": "Fried calamari strips with marinara, ranch and cocktail sauce"
         },
         {
           "n": 3,
           "name": "photo-03",
-          "alt": "Baci Ristorante — The Menu — photo 3"
+          "alt": "Iced cocktail on a dark wood bar"
         },
         {
           "n": 5,
           "name": "photo-04",
-          "alt": "Baci Ristorante — The Menu — photo 4"
+          "alt": "Bar interior with a neon sign and a stone wall"
         },
         {
           "n": 6,
           "name": "photo-05",
-          "alt": "Baci Ristorante — The Menu — photo 5"
+          "alt": "Restaurant entrance with flowers, a stone path and greenery"
         },
         {
           "n": 7,
           "name": "photo-06",
-          "alt": "Baci Ristorante — The Menu — photo 6"
+          "alt": "Covered stone patio with tables and flowering plants"
         }
       ]
     }

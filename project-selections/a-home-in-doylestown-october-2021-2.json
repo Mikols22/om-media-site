@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-doylestown-october-2021-2",
-  "title": "A Home in Doylestown — October 2021 (2)",
+  "title": "A Farmstead Among Golden Fields — Doylestown",
   "type": "Commercial",
   "locality": "Doylestown, PA",
   "industries": [
@@ -10,9 +10,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Doylestown, photographed in October 2021.",
+  "description": "Aerial photography of a farmstead with silos, a white cape house and golden harvested fields in Doylestown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Doylestown farmstead from the air in October 2021. The photos show patchwork fields at harvest, a cluster of silos and farm buildings, and a white dormered cape tucked among the trees."
   ],
   "shoots": [
     {
@@ -27,42 +27,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Doylestown — photo 1"
+          "alt": "Aerial view of golden fields bordered by woods"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A home in Doylestown — photo 2"
+          "alt": "Aerial view of farm fields stretching to the horizon"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "A home in Doylestown — photo 3"
+          "alt": "Farm buildings and silos beside the fields"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "A home in Doylestown — photo 4"
+          "alt": "White dormered cape house among trees"
         },
         {
           "n": 9,
           "name": "photo-05",
-          "alt": "A home in Doylestown — photo 5"
+          "alt": "Aerial view of a field and farm buildings"
         },
         {
           "n": 11,
           "name": "photo-06",
-          "alt": "A home in Doylestown — photo 6"
+          "alt": "Long golden field edged with autumn trees"
         },
         {
           "n": 13,
           "name": "photo-07",
-          "alt": "A home in Doylestown — photo 7"
+          "alt": "Fields and woods under a pale sky"
         },
         {
           "n": 15,
           "name": "photo-08",
-          "alt": "A home in Doylestown — photo 8"
+          "alt": "Overhead view of silos and farm buildings beside a field"
         }
       ]
     }

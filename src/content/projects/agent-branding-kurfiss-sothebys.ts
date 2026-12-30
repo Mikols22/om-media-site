@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "agent-branding-kurfiss-sothebys",
   title: "Agent Branding — Kurfiss Sotheby's",
   description:
-    "Personal-branding portraits for Kurfiss Sotheby's agents — on the Delaware riverfront and in the woods.",
+    "Personal-branding portraits of Kurfiss Sotheby's International Realty agents in New Hope, PA — on the Delaware riverfront, against stone walls and walking dogs through the woods — photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -48,19 +48,19 @@ export const project: Project = {
   ],
 
   intro: [
-    "Real-estate agents sell themselves as much as the houses, so these sessions were made outdoors in places that feel like the area they work: the riverfront at New Hope and a wooded lane in autumn.",
+    "OM Media photographed these branding portraits for Kurfiss Sotheby's agents in October 2021. The sessions mix polished riverfront headshots with relaxed outdoor scenes, walking dogs down a tree-lined path and posing beside a fieldstone barn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Agent Branding — Kurfiss Sotheby's — photo 1"),
-    image("main", "02-photo-02.jpg", "Agent Branding — Kurfiss Sotheby's — photo 2"),
-    image("main", "03-photo-03.jpg", "Agent Branding — Kurfiss Sotheby's — photo 3"),
-    image("main", "04-photo-04.jpg", "Agent Branding — Kurfiss Sotheby's — photo 4"),
-    image("main", "05-photo-05.jpg", "Agent Branding — Kurfiss Sotheby's — photo 5"),
-    image("s400185", "01-photo-01.jpg", "Agent Branding — Kurfiss Sotheby's — photo 1"),
-    image("s400185", "02-photo-02.jpg", "Agent Branding — Kurfiss Sotheby's — photo 2"),
-    image("s400185", "03-photo-03.jpg", "Agent Branding — Kurfiss Sotheby's — photo 3"),
-    image("s400185", "04-photo-04.jpg", "Agent Branding — Kurfiss Sotheby's — photo 4"),
-    image("s400185", "05-photo-05.jpg", "Agent Branding — Kurfiss Sotheby's — photo 5"),
+    image("main", "01-photo-01.jpg", "Two agents smiling by the Delaware River"),
+    image("main", "02-photo-02.jpg", "Two agents standing together outdoors"),
+    image("main", "03-photo-03.jpg", "Agent seated on a bench against a stone wall"),
+    image("main", "04-photo-04.jpg", "Agent in a blue blouse smiling outdoors"),
+    image("main", "05-photo-05.jpg", "Close portrait of two agents in front of a white house"),
+    image("s400185", "01-photo-01.jpg", "Agents walking dogs across a park"),
+    image("s400185", "02-photo-02.jpg", "Black-and-white portrait of agents with their dogs on a path"),
+    image("s400185", "03-photo-03.jpg", "Agents walking dogs along a tree-lined path"),
+    image("s400185", "04-photo-04.jpg", "Agents leaning on a wooden fence"),
+    image("s400185", "05-photo-05.jpg", "Agents with their dogs in front of a fieldstone wall"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "569-conestoga-rd-villanova",
   title: "569 Conestoga Rd, Villanova",
   description:
-    "569 Conestoga Rd in Villanova — listing photography for Mark Hildebrand, October 2021.",
+    "Real estate photography of 569 Conestoga Rd, a classic home with a fireplace, a screened porch and a garden pool in Villanova, PA, listed by Mark Hildebrand and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Mark Hildebrand's listing in October 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 569 Conestoga Rd for Mark Hildebrand in October 2021. The listing shows a dining room with a deep fireplace, a wood-panelled fireplace wall, a long screened porch and a rectangular pool set in lush gardens.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "569 Conestoga Rd, Villanova — photo 1"),
-    image("main", "02-photo-02.jpg", "569 Conestoga Rd, Villanova — photo 2"),
-    image("main", "03-photo-03.jpg", "569 Conestoga Rd, Villanova — photo 3"),
-    image("main", "04-photo-04.jpg", "569 Conestoga Rd, Villanova — photo 4"),
-    image("main", "05-photo-05.jpg", "569 Conestoga Rd, Villanova — photo 5"),
-    image("main", "06-photo-06.jpg", "569 Conestoga Rd, Villanova — photo 6"),
-    image("main", "07-photo-07.jpg", "569 Conestoga Rd, Villanova — photo 7"),
-    image("main", "08-photo-08.jpg", "569 Conestoga Rd, Villanova — photo 8"),
+    image("main", "01-photo-01.jpg", "Dining room with a large fireplace and hardwood floors"),
+    image("main", "02-photo-02.jpg", "Living room fireplace with wood panelling and built-in shelves"),
+    image("main", "03-photo-03.jpg", "Long screened porch with a blue floor and seating"),
+    image("main", "04-photo-04.jpg", "Sitting room with a teal door and armchair"),
+    image("main", "05-photo-05.jpg", "Bedroom with a dormer window and teal doors"),
+    image("main", "06-photo-06.jpg", "Rectangular pool in a lush garden"),
+    image("main", "07-photo-07.jpg", "Aerial view of the home, pool and grounds"),
+    image("main", "08-photo-08.jpg", "Brick path through gardens beside the house"),
   ],
 };

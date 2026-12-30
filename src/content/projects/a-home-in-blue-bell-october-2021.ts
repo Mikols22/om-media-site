@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-blue-bell-october-2021",
-  title: "A Home in Blue Bell — October 2021",
+  title: "A Gracious White Colonial — Blue Bell",
   description:
-    "A home in Blue Bell, photographed in October 2021.",
+    "Photography of a white colonial home with two fireplaces and classic millwork in Blue Bell, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,17 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Blue Bell: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Blue Bell home in October 2021. The photos show a stately white colonial on a landscaped lawn, a dining room with wainscoting, cozy fireplace sitting rooms and a kitchen island with Windsor stools.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Blue Bell — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Blue Bell — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Blue Bell — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Blue Bell — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Blue Bell — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Blue Bell — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Blue Bell — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Blue Bell — photo 8"),
+    image("main", "01-photo-01.jpg", "White colonial with black shutters and a curving front walk"),
+    image("main", "02-photo-02.jpg", "Lawn and large tree beside the home"),
+    image("main", "03-photo-03.jpg", "Entry hall with wainscoting opening to the dining room"),
+    image("main", "04-photo-04.jpg", "Sitting room with a fireplace and a white armchair"),
+    image("main", "05-photo-05.jpg", "Family room with a plaid ottoman and built-in shelving"),
+    image("main", "06-photo-06.jpg", "Fireplace beside a staircase"),
+    image("main", "07-photo-07.jpg", "Kitchen island with a Windsor stool"),
+    image("main", "08-photo-08.jpg", "Bathroom with a tub and tile floor"),
   ],
 };

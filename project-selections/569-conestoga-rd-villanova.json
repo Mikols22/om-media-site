@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "569 Conestoga Rd in Villanova — listing photography for Mark Hildebrand, October 2021.",
+  "description": "Real estate photography of 569 Conestoga Rd, a classic home with a fireplace, a screened porch and a garden pool in Villanova, PA, listed by Mark Hildebrand and photographed by OM Media.",
   "intro": [
-    "Photographed for Mark Hildebrand's listing in October 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 569 Conestoga Rd for Mark Hildebrand in October 2021. The listing shows a dining room with a deep fireplace, a wood-panelled fireplace wall, a long screened porch and a rectangular pool set in lush gardens."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "569 Conestoga Rd, Villanova — photo 1"
+          "alt": "Dining room with a large fireplace and hardwood floors"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "569 Conestoga Rd, Villanova — photo 2"
+          "alt": "Living room fireplace with wood panelling and built-in shelves"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "569 Conestoga Rd, Villanova — photo 3"
+          "alt": "Long screened porch with a blue floor and seating"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "569 Conestoga Rd, Villanova — photo 4"
+          "alt": "Sitting room with a teal door and armchair"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "569 Conestoga Rd, Villanova — photo 5"
+          "alt": "Bedroom with a dormer window and teal doors"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "569 Conestoga Rd, Villanova — photo 6"
+          "alt": "Rectangular pool in a lush garden"
         },
         {
           "n": 50,
           "name": "photo-07",
-          "alt": "569 Conestoga Rd, Villanova — photo 7"
+          "alt": "Aerial view of the home, pool and grounds"
         },
         {
           "n": 58,
           "name": "photo-08",
-          "alt": "569 Conestoga Rd, Villanova — photo 8"
+          "alt": "Brick path through gardens beside the house"
         }
       ]
     }

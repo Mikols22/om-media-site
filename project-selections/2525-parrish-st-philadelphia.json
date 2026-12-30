@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2525 Parrish St in Philadelphia — listing photography for Team Whetzel, February 2022.",
+  "description": "Real estate photography of 2525 Parrish St, a brick rowhome with a green front door, built-in shelving and a storage-rich basement in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2525 Parrish St for Team Whetzel in February 2022. The listing shows a brick facade with a green front door, a living room lined with built-in shelving, a white kitchen with stainless appliances and a clever under-stair reading nook."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2525 Parrish St, Philadelphia — photo 1"
+          "alt": "Brick facade with a green front door and black iron railing"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "2525 Parrish St, Philadelphia — photo 2"
+          "alt": "Living room with a white sofa and built-in grey shelving around the TV"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "2525 Parrish St, Philadelphia — photo 3"
+          "alt": "Dining room with a wood table opening to the living room"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "2525 Parrish St, Philadelphia — photo 4"
+          "alt": "White kitchen with stainless appliances and dark counters"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "2525 Parrish St, Philadelphia — photo 5"
+          "alt": "Bedroom with grey bedding and green curtains"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "2525 Parrish St, Philadelphia — photo 6"
+          "alt": "Bathroom with a toilet, tiled tub and patterned shower curtain"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "2525 Parrish St, Philadelphia — photo 7"
+          "alt": "Under-stair reading nook with built-in drawers beside a yellow door"
         },
         {
           "n": 29,
           "name": "photo-08",
-          "alt": "2525 Parrish St, Philadelphia — photo 8"
+          "alt": "Basement workshop with a workbench and storage shelves"
         }
       ]
     }

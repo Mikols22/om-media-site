@@ -1,6 +1,6 @@
 {
   "slug": "farmhouse-washington-crossing-petty",
-  "title": "A Farmhouse — Washington Crossing",
+  "title": "A Modern Farmhouse — Washington Crossing",
   "type": "Commercial",
   "locality": "Washington Crossing, PA",
   "client": {
@@ -14,9 +14,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A farmhouse in Washington Crossing by Joel Petty — a timber stair, a tiled bath and wide-board floors.",
+  "description": "Architectural photography of a modern farmhouse in Washington Crossing, PA, by Joel Petty — white siding, a timber-clad entry, a tiled shower and wide-board hardwood floors — photographed by OM Media.",
   "intro": [
-    "A white farmhouse with a deep porch, photographed inside and out."
+    "OM Media photographed this Washington Crossing farmhouse for Joel Petty in December 2021. The photos show a crisp white exterior with a standing-seam porch roof, a warm wood-panelled entry, a stone-tiled walk-in shower and open rooms with honey hardwood floors."
   ],
   "shoots": [
     {
@@ -31,42 +31,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Farmhouse — Washington Crossing — photo 1"
+          "alt": "White farmhouse with a standing-seam porch roof seen from the road"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A Farmhouse — Washington Crossing — photo 2"
+          "alt": "Side view of the white farmhouse on a green lawn"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "A Farmhouse — Washington Crossing — photo 3"
+          "alt": "Entry with wood-panelled walls and a glass-paned door"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "A Farmhouse — Washington Crossing — photo 4"
+          "alt": "Hallway with wide-board floors and a runner"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "A Farmhouse — Washington Crossing — photo 5"
+          "alt": "Compact kitchen with white cabinets and a stainless refrigerator"
         },
         {
           "n": 28,
           "name": "photo-06",
-          "alt": "A Farmhouse — Washington Crossing — photo 6"
+          "alt": "Walk-in shower with stone tile and a pebble floor"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "A Farmhouse — Washington Crossing — photo 7"
+          "alt": "Open room with honey hardwood floors and a white column"
         },
         {
           "n": 39,
           "name": "photo-08",
-          "alt": "A Farmhouse — Washington Crossing — photo 8"
+          "alt": "Bright open room with hardwood floors and paired windows"
         }
       ]
     }

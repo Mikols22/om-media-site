@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "45-david-dr-newtown",
   title: "45 David Dr, Newtown",
   description:
-    "45 David Dr in Newtown — listing photography for Martin Millner, December 2021.",
+    "Real estate photography of 45 David Dr, a brick-front townhome with a gourmet kitchen and a rear deck in Newtown, PA, listed by Martin Millner and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Martin Millner's listing in December 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 45 David Dr for Martin Millner in December 2021. The listing shows a brick-front townhome with a two-car garage, an elegant living room with hardwood floors, a kitchen with espresso cabinets and a farmhouse sink, and a primary suite with a glass shower.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "45 David Dr, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "45 David Dr, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "45 David Dr, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "45 David Dr, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "45 David Dr, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "45 David Dr, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "45 David Dr, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "45 David Dr, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick-front townhome with a two-car garage under a blue sky"),
+    image("main", "02-photo-02.jpg", "Rear of the townhomes with a deck and lawn"),
+    image("main", "03-photo-03.jpg", "Living room with hardwood floors, a navy rug and leather sofa"),
+    image("main", "04-photo-04.jpg", "Kitchen with espresso cabinets, a farmhouse sink and stainless wall ovens"),
+    image("main", "05-photo-05.jpg", "Primary bath with a frosted glass shower and a soaking tub"),
+    image("main", "06-photo-06.jpg", "Primary bedroom with white bedding and a walk-in closet"),
+    image("main", "07-photo-07.jpg", "Aerial view of the brick-front townhome and driveway"),
+    image("main", "08-photo-08.jpg", "Aerial view of the townhome row and landscaping"),
   ],
 };

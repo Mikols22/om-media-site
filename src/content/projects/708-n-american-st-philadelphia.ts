@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "708-n-american-st-philadelphia",
   title: "708 N American St, Philadelphia",
   description:
-    "708 N American St in Philadelphia — listing photography for Alon Seltzer, January 2022.",
+    "Real estate photography of 708 N American St in Philadelphia, PA, with skyline views across Northern Liberties, listed by Alon Seltzer and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,14 +43,14 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Alon Seltzer's listing in January 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 708 N American St for Alon Seltzer in January 2022. The photos capture sweeping views of the Center City skyline over the rooftops of the neighbourhood and the street around the property.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "708 N American St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "708 N American St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "708 N American St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "708 N American St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "708 N American St, Philadelphia — photo 5"),
+    image("main", "01-photo-01.jpg", "Elevated view across rooftops to the Center City skyline"),
+    image("main", "02-photo-02.jpg", "Aerial view of the block and garage buildings with the skyline beyond"),
+    image("main", "03-photo-03.jpg", "Rooftops of the neighbourhood stretching toward the city towers"),
+    image("main", "04-photo-04.jpg", "Wide view of the Philadelphia skyline under scattered clouds"),
+    image("main", "05-photo-05.jpg", "Street view of N American St with brick and stucco buildings"),
   ],
 };

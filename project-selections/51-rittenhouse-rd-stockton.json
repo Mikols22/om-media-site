@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "51 Rittenhouse Rd in Stockton — listing photography for Stefan Dahlmark, January 2022.",
+  "description": "Real estate photography of 51 Rittenhouse Rd, a ranch home on a wooded lot in Stockton, NJ, listed by Stefan Dahlmark and photographed by OM Media.",
   "intro": [
-    "Photographed for Stefan Dahlmark's listing in January 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 51 Rittenhouse Rd for Stefan Dahlmark in January 2022. The listing shows a ranch home among tall trees, honey-toned hardwood floors, a wood-panelled den with a brick fireplace and wide picture windows onto the woods."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "51 Rittenhouse Rd, Stockton — photo 1"
+          "alt": "Ranch home set back on a wooded lot"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "51 Rittenhouse Rd, Stockton — photo 2"
+          "alt": "Living room with hardwood floors and a large picture window"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "51 Rittenhouse Rd, Stockton — photo 3"
+          "alt": "Dining area with a dark table, chandelier and hardwood floors"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "51 Rittenhouse Rd, Stockton — photo 4"
+          "alt": "Wood-panelled den with a brick fireplace"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "51 Rittenhouse Rd, Stockton — photo 5"
+          "alt": "Bedroom with hardwood floors and white closet doors"
         },
         {
           "n": 24,
           "name": "photo-06",
-          "alt": "51 Rittenhouse Rd, Stockton — photo 6"
+          "alt": "Bedroom with hardwood floors and windows onto the trees"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "51 Rittenhouse Rd, Stockton — photo 7"
+          "alt": "Long driveway through the woods"
         },
         {
           "n": 33,
           "name": "photo-08",
-          "alt": "51 Rittenhouse Rd, Stockton — photo 8"
+          "alt": "Wooded grounds with long shadows and the home in the distance"
         }
       ]
     }

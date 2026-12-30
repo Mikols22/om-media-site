@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6 Candlewyck Ct in New Hope — listing photography for Caryn Black, October 2021.",
+  "description": "Real estate photography of 6 Candlewyck Ct, a hilltop home with a two-story great room and a wraparound deck in New Hope, PA, listed by Caryn Black and photographed by OM Media.",
   "intro": [
-    "Photographed for Caryn Black's listing in October 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 6 Candlewyck Ct for Caryn Black in October 2021. The listing shows a sunlit dining room with skylights, a vaulted primary bedroom, a two-story great room with a fireplace and a deck overlooking rolling hills, captured at sunset from the air."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "6 Candlewyck Ct, New Hope — photo 1"
+          "alt": "Dining room with a chandelier and a wall of windows"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "6 Candlewyck Ct, New Hope — photo 2"
+          "alt": "Vaulted primary bedroom with skylights and a four-poster bed"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "6 Candlewyck Ct, New Hope — photo 3"
+          "alt": "Family room with leather seating and a ceiling fan"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "6 Candlewyck Ct, New Hope — photo 4"
+          "alt": "Two-story great room with a fireplace and balcony"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "6 Candlewyck Ct, New Hope — photo 5"
+          "alt": "Deck with an umbrella table and autumn views"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "6 Candlewyck Ct, New Hope — photo 6"
+          "alt": "Rear of the home with a deck and lawn"
         },
         {
           "n": 60,
           "name": "photo-07",
-          "alt": "6 Candlewyck Ct, New Hope — photo 7"
+          "alt": "Aerial view of the home and circular drive at sunset"
         },
         {
           "n": 70,
           "name": "photo-08",
-          "alt": "6 Candlewyck Ct, New Hope — photo 8"
+          "alt": "Aerial view of the home among trees under a pink sky"
         }
       ]
     }

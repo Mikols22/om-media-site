@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-bryn-mawr-september-2021",
-  title: "A Home in Bryn Mawr — September 2021",
+  title: "A Garden Retreat with a Pool — Bryn Mawr",
   description:
-    "A home in Bryn Mawr, photographed in September 2021.",
+    "Photography of a white home with a free-form pool, lush gardens and built-in bookshelves in Bryn Mawr, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,17 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Bryn Mawr: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Bryn Mawr home in September 2021. The photos show a white house among mature trees, a free-form swimming pool set in a green garden, a library wall of built-ins and a powder room with red wainscoting.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Bryn Mawr — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Bryn Mawr — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Bryn Mawr — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Bryn Mawr — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Bryn Mawr — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Bryn Mawr — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Bryn Mawr — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Bryn Mawr — photo 8"),
+    image("main", "01-photo-01.jpg", "White home with a gabled entry and brick walkway"),
+    image("main", "02-photo-02.jpg", "Room with hardwood floors and built-in shelving"),
+    image("main", "03-photo-03.jpg", "Side lawn and gardens beside the home"),
+    image("main", "04-photo-04.jpg", "Aerial view of the home and pool among trees"),
+    image("main", "05-photo-05.jpg", "Overhead view of the free-form pool"),
+    image("main", "06-photo-06.jpg", "Built-in bookshelves around a painting"),
+    image("main", "07-photo-07.jpg", "Powder room with red wainscoting and a pedestal sink"),
+    image("main", "08-photo-08.jpg", "Room with wood-panelled doors and a stone wall"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2832-s-beulah-st-philadelphia",
   title: "2832 S Beulah St, Philadelphia",
   description:
-    "2832 S Beulah St in Philadelphia — listing photography for Juliana Martell, December 2021.",
+    "Real estate photography of 2832 S Beulah St, a rowhome with hardwood floors and a renovated tiled bath in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in December 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2832 S Beulah St for Juliana Martell in December 2021. The listing shows a South Philadelphia rowhome with a living room of leather sofas on hardwood floors, comfortable bedrooms and a modern grey-tiled shower.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2832 S Beulah St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "2832 S Beulah St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "2832 S Beulah St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "2832 S Beulah St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "2832 S Beulah St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "2832 S Beulah St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "2832 S Beulah St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "2832 S Beulah St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Powder room with a dark vanity, round mirror and grey tile"),
+    image("main", "02-photo-02.jpg", "Finished lower level with white closet doors and carpet"),
+    image("main", "03-photo-03.jpg", "Rear alley behind the row of homes"),
+    image("main", "04-photo-04.jpg", "Living room with leather sofas, hardwood floors and a staircase"),
+    image("main", "05-photo-05.jpg", "Bedroom with a ceiling fan and white closet doors"),
+    image("main", "06-photo-06.jpg", "Bedroom with a wood sleigh bed and hardwood floors"),
+    image("main", "07-photo-07.jpg", "Row of homes along S Beulah St"),
+    image("main", "08-photo-08.jpg", "Grey-tiled shower with a pebble floor and mosaic stripe"),
   ],
 };

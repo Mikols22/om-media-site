@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "260-w-ashland-st-doylestown",
   title: "260 W Ashland St, Doylestown",
   description:
-    "260 W Ashland St in Doylestown — listing photography for Clinton Polchan, February 2022.",
+    "Real estate photography of 260 W Ashland St, new-construction townhomes with hardwood floors and white kitchens in Doylestown, PA, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -49,25 +49,25 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 260 W Ashland St for Clinton Polchan in August 2021 and February 2022. The photos show new townhomes with wide-plank hardwood floors, tiled glass showers, a gas fireplace and white kitchens with stainless appliances.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "260 W Ashland St, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "260 W Ashland St, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "260 W Ashland St, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "260 W Ashland St, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "260 W Ashland St, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "260 W Ashland St, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "260 W Ashland St, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "260 W Ashland St, Doylestown — photo 8"),
-    image("s338295", "01-photo-01.jpg", "260 W Ashland St, Doylestown — photo 1"),
-    image("s338295", "02-photo-02.jpg", "260 W Ashland St, Doylestown — photo 2"),
-    image("s338295", "03-photo-03.jpg", "260 W Ashland St, Doylestown — photo 3"),
-    image("s338295", "04-photo-04.jpg", "260 W Ashland St, Doylestown — photo 4"),
-    image("s338295", "05-photo-05.jpg", "260 W Ashland St, Doylestown — photo 5"),
-    image("s338295", "06-photo-06.jpg", "260 W Ashland St, Doylestown — photo 6"),
-    image("s338295", "07-photo-07.jpg", "260 W Ashland St, Doylestown — photo 7"),
-    image("s338295", "08-photo-08.jpg", "260 W Ashland St, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Tan townhomes with balconies and garages in winter"),
+    image("main", "02-photo-02.jpg", "Open living area with dark hardwood floors flowing to the kitchen"),
+    image("main", "03-photo-03.jpg", "Powder room with a pedestal sink and round mirror"),
+    image("main", "04-photo-04.jpg", "Living space with hardwood floors and a staircase"),
+    image("main", "05-photo-05.jpg", "Glass-enclosed shower with a tiled bench"),
+    image("main", "06-photo-06.jpg", "Bedroom with a ceiling fan and double closet doors"),
+    image("main", "07-photo-07.jpg", "Bedroom with a ceiling fan and a large window"),
+    image("main", "08-photo-08.jpg", "Room with double doors and a built-in wet bar"),
+    image("s338295", "01-photo-01.jpg", "Brick townhomes along a tree-lined street"),
+    image("s338295", "02-photo-02.jpg", "Front entry with a black railing and a wood door"),
+    image("s338295", "03-photo-03.jpg", "Bright room with honey hardwood floors and large windows"),
+    image("s338295", "04-photo-04.jpg", "Glass shower stall beside a doorway"),
+    image("s338295", "05-photo-05.jpg", "Long open floor with hardwood floors and a staircase"),
+    image("s338295", "06-photo-06.jpg", "Lower-level room with hardwood floors and a stair"),
+    image("s338295", "07-photo-07.jpg", "Living room with a gas fireplace and a wood front door"),
+    image("s338295", "08-photo-08.jpg", "White kitchen with a gas cooktop, pendants and stainless appliances"),
   ],
 };

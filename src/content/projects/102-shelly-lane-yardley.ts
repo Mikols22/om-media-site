@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "102-shelly-lane-yardley",
   title: "102 Shelly Lane, Yardley",
   description:
-    "102 Shelly Lane in Yardley — listing photography for Martin Millner, February 2022.",
+    "Real estate photography of 102 Shelly Lane, a split-level home on a wooded lot with a screened porch in Yardley, PA, listed by Martin Millner and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Martin Millner's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 102 Shelly Lane for Martin Millner in February 2022. The listing shows a split-level home on a large wooded lot, an open living and dining area with hardwood floors, and a screened porch under a wood-plank ceiling.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "102 Shelly Lane, Yardley — photo 1"),
-    image("main", "02-photo-02.jpg", "102 Shelly Lane, Yardley — photo 2"),
-    image("main", "03-photo-03.jpg", "102 Shelly Lane, Yardley — photo 3"),
-    image("main", "04-photo-04.jpg", "102 Shelly Lane, Yardley — photo 4"),
-    image("main", "05-photo-05.jpg", "102 Shelly Lane, Yardley — photo 5"),
-    image("main", "06-photo-06.jpg", "102 Shelly Lane, Yardley — photo 6"),
-    image("main", "07-photo-07.jpg", "102 Shelly Lane, Yardley — photo 7"),
-    image("main", "08-photo-08.jpg", "102 Shelly Lane, Yardley — photo 8"),
+    image("main", "01-photo-01.jpg", "Front of the split-level home with an attached garage and mature trees under a blue sky"),
+    image("main", "02-photo-02.jpg", "Wide lawn and tall trees around the property"),
+    image("main", "03-photo-03.jpg", "Aerial view of the wooded land and a trail behind the home"),
+    image("main", "04-photo-04.jpg", "Bathroom with a deep soaking tub and charcoal grey tile walls"),
+    image("main", "05-photo-05.jpg", "Living room with a sage sofa and wood coffee table opening to the dining area"),
+    image("main", "06-photo-06.jpg", "Laundry room with red front-loading washer and dryer and wood cabinets"),
+    image("main", "07-photo-07.jpg", "Screened porch with a wood-plank ceiling, ceiling fan and French doors"),
+    image("main", "08-photo-08.jpg", "Aerial view of the home among bare winter trees"),
   ],
 };

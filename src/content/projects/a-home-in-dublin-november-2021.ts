@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-dublin-november-2021",
-  title: "A Home in Dublin — November 2021",
+  title: "A Family Colonial with a Bright Kitchen — Dublin",
   description:
-    "A home in Dublin, photographed in November 2021.",
+    "Photography of a two-story colonial home with an open kitchen, a home office and a backyard play set in Dublin, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,17 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Dublin: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Dublin home in November 2021. The photos show a two-story colonial with a front porch, an open kitchen and dining area with hardwood floors and cheerful bedrooms in yellow and turquoise.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Dublin — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Dublin — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Dublin — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Dublin — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Dublin — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Dublin — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Dublin — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Dublin — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-story colonial with a front porch and garage"),
+    image("main", "02-photo-02.jpg", "Office with a desk, an aquarium and a staircase"),
+    image("main", "03-photo-03.jpg", "Kitchen with white cabinets and an island open to the dining area"),
+    image("main", "04-photo-04.jpg", "Laundry room with a white washer and dryer"),
+    image("main", "05-photo-05.jpg", "Yellow bedroom with a wooden bunk bed"),
+    image("main", "06-photo-06.jpg", "Bedroom with a turquoise accent wall"),
+    image("main", "07-photo-07.jpg", "Bathroom with a dark vanity and framed mirror"),
+    image("main", "08-photo-08.jpg", "Rear of the home with a play set and lawn"),
   ],
 };

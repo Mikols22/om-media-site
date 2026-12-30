@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1304-fairhill-st-philadelphia",
   title: "1304 Fairhill St, Philadelphia",
   description:
-    "1304 Fairhill St in Philadelphia — listing photography for Jason Kravitz, November 2021.",
+    "Real estate photography of 1304 Fairhill St, a brick rowhome with an exposed-brick staircase and a renovated kitchen in Philadelphia, PA, listed by Jason Kravitz and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jason Kravitz's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1304 Fairhill St for Jason Kravitz in November 2021. The listing shows a red-brick rowhome with an exposed-brick wall along the staircase, a kitchen with wood cabinets and stainless appliances and a modern bath with a floating vanity.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1304 Fairhill St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1304 Fairhill St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1304 Fairhill St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1304 Fairhill St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1304 Fairhill St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1304 Fairhill St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1304 Fairhill St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1304 Fairhill St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Living area with an exposed-brick wall, staircase and breakfast bar"),
+    image("main", "02-photo-02.jpg", "Bathroom with a floating dark vanity and patterned curtain"),
+    image("main", "03-photo-03.jpg", "Room with a bookshelf, a desk and framed prints"),
+    image("main", "04-photo-04.jpg", "Bathroom with a white sink and blue walls"),
+    image("main", "05-photo-05.jpg", "Basement laundry with a washer and dryer"),
+    image("main", "06-photo-06.jpg", "Kitchen with wood cabinets and stainless appliances"),
+    image("main", "07-photo-07.jpg", "Red-brick rowhome on the corner"),
+    image("main", "08-photo-08.jpg", "Front of the brick rowhome with window boxes"),
   ],
 };

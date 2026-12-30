@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-furlong-january-2022",
-  title: "A Home in Furlong — January 2022",
+  title: "A Classic Brick Colonial — Furlong",
   description:
-    "A home in Furlong, photographed in January 2022.",
+    "Photography of a brick colonial home in Furlong, PA, with a finished lower level, a soft blue family room and a light-filled primary bedroom, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,17 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Furlong: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Furlong home in January 2022. The photos show a brick colonial facade in the snow, a finished lower level with a fireplace media wall and calm blue-grey bedrooms with vaulted ceilings.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Furlong — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Furlong — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Furlong — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Furlong — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Furlong — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Furlong — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Furlong — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Furlong — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick colonial home with black shutters on a snowy street"),
+    image("main", "02-photo-02.jpg", "Finished lower level with a media wall, fireplace and sectional sofa"),
+    image("main", "03-photo-03.jpg", "Blue family room with a grey sectional and a tufted ottoman"),
+    image("main", "04-photo-04.jpg", "Home office with a white desk under a vaulted ceiling"),
+    image("main", "05-photo-05.jpg", "Primary bedroom with soft blue walls and a mounted TV"),
+    image("main", "06-photo-06.jpg", "Laundry area with stacked machines beside a hallway"),
+    image("main", "07-photo-07.jpg", "Bathroom with a wood vanity and patterned shower curtain"),
+    image("main", "08-photo-08.jpg", "Detached garage with a white door and a driveway"),
   ],
 };

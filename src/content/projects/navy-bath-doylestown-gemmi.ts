@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "navy-bath-doylestown-gemmi",
-  title: "A Navy Bath — Doylestown",
+  title: "A Navy and White Spa Bath — Doylestown",
   description:
-    "A bathroom in Doylestown by Gemmi Construction — navy vanities, a stone shower and white panelling.",
+    "Photography of a navy and white bathroom renovation in Doylestown, PA, by Gemmi Construction — navy vanities, a frameless glass shower and a freestanding tub — photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "A crisp, tailored bath: navy cabinets, nickel fittings and a slate-grey shower.",
+    "OM Media photographed this Doylestown bath for John Gemmi of Gemmi Construction in December 2021. The photos show navy vanities, a frameless glass shower with a mosaic accent strip, a freestanding soaking tub and a charcoal tile floor.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Navy Bath — Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "A Navy Bath — Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "A Navy Bath — Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "A Navy Bath — Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "A Navy Bath — Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "A Navy Bath — Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "A Navy Bath — Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "A Navy Bath — Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Navy vanity with a framed mirror beside a glass shower"),
+    image("main", "02-photo-02.jpg", "Bathroom with a frameless shower and a window"),
+    image("main", "03-photo-03.jpg", "Shower with a vertical mosaic strip and rain head"),
+    image("main", "04-photo-04.jpg", "Shower niche with a patterned tile inset"),
+    image("main", "05-photo-05.jpg", "Dark vanity and glass shower on a charcoal tile floor"),
+    image("main", "06-photo-06.jpg", "Freestanding soaking tub beneath a window"),
+    image("main", "07-photo-07.jpg", "Close-up of penny mosaic tile beside charcoal tile"),
+    image("main", "08-photo-08.jpg", "Shower with a rain head and a recessed niche"),
   ],
 };

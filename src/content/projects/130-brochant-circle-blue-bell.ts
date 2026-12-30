@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "130-brochant-circle-blue-bell",
   title: "130 Brochant Circle, Blue Bell",
   description:
-    "130 Brochant Circle in Blue Bell — listing photography for Rachel Crowl-McGrath, November 2021.",
+    "Real estate photography of 130 Brochant Circle, a stucco colonial with a white kitchen and a brick fireplace in Blue Bell, PA, listed by Rachel Crowl-McGrath and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Rachel Crowl-McGrath's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 130 Brochant Circle for Rachel Crowl-McGrath in November 2021. The listing shows a two-story colonial among autumn trees, a white kitchen with a gas range, a sunny family room and a primary bath with a jetted tub and glass shower.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "130 Brochant Circle, Blue Bell — photo 1"),
-    image("main", "02-photo-02.jpg", "130 Brochant Circle, Blue Bell — photo 2"),
-    image("main", "03-photo-03.jpg", "130 Brochant Circle, Blue Bell — photo 3"),
-    image("main", "04-photo-04.jpg", "130 Brochant Circle, Blue Bell — photo 4"),
-    image("main", "05-photo-05.jpg", "130 Brochant Circle, Blue Bell — photo 5"),
-    image("main", "06-photo-06.jpg", "130 Brochant Circle, Blue Bell — photo 6"),
-    image("main", "07-photo-07.jpg", "130 Brochant Circle, Blue Bell — photo 7"),
-    image("main", "08-photo-08.jpg", "130 Brochant Circle, Blue Bell — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-story colonial with a manicured lawn and autumn trees"),
+    image("main", "02-photo-02.jpg", "Aerial view of the home and neighbourhood in autumn colour"),
+    image("main", "03-photo-03.jpg", "White kitchen with a gas range and tile floor"),
+    image("main", "04-photo-04.jpg", "Family room with navy velvet armchairs and a wood table"),
+    image("main", "05-photo-05.jpg", "Primary bath with a jetted tub, glass shower and skylight"),
+    image("main", "06-photo-06.jpg", "Bedroom with hardwood floors and a ceiling fan"),
+    image("main", "07-photo-07.jpg", "Brick fireplace with a white mantel and decorative screen"),
+    image("main", "08-photo-08.jpg", "Jetted tub with folded white towels"),
   ],
 };

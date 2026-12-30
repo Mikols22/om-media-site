@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "62-midwood-terrace-madison",
   title: "62 Midwood Terrace, Madison",
   description:
-    "62 Midwood Terrace in Madison — listing photography for Kathleen Boyd, October 2021.",
+    "Real estate photography of 62 Midwood Terrace, a white shingle-style home with a gourmet kitchen and a sweeping spiral staircase in Madison, NJ, listed by Kathleen Boyd and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Kathleen Boyd's listing in October 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 62 Midwood Terrace for Kathleen Boyd in October 2021. The listing shows a white shingle-style home with a yellow front door, a cream kitchen with a large granite island, a red dining room with a crystal chandelier and a graceful spiral staircase.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "62 Midwood Terrace, Madison — photo 1"),
-    image("main", "02-photo-02.jpg", "62 Midwood Terrace, Madison — photo 2"),
-    image("main", "03-photo-03.jpg", "62 Midwood Terrace, Madison — photo 3"),
-    image("main", "04-photo-04.jpg", "62 Midwood Terrace, Madison — photo 4"),
-    image("main", "05-photo-05.jpg", "62 Midwood Terrace, Madison — photo 5"),
-    image("main", "06-photo-06.jpg", "62 Midwood Terrace, Madison — photo 6"),
-    image("main", "07-photo-07.jpg", "62 Midwood Terrace, Madison — photo 7"),
-    image("main", "08-photo-08.jpg", "62 Midwood Terrace, Madison — photo 8"),
+    image("main", "01-photo-01.jpg", "White shingle-style home on a green lawn"),
+    image("main", "02-photo-02.jpg", "Entry with a yellow front door and lush plantings"),
+    image("main", "03-photo-03.jpg", "Laundry room with white cabinets and shelving"),
+    image("main", "04-photo-04.jpg", "Cream kitchen with a large granite island and range hood"),
+    image("main", "05-photo-05.jpg", "Bathroom with floral wallpaper and a soaking tub"),
+    image("main", "06-photo-06.jpg", "Breakfast nook with a built-in hutch and chandelier"),
+    image("main", "07-photo-07.jpg", "Red dining room with a crystal chandelier and upholstered chairs"),
+    image("main", "08-photo-08.jpg", "Spiral staircase seen from above"),
   ],
 };

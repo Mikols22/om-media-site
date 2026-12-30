@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "503-kane-drive-ambler",
   title: "503 Kane Drive, Ambler",
   description:
-    "503 Kane Drive in Ambler — listing photography for Rachel Crowl-McGrath, November 2021.",
+    "Real estate photography of 503 Kane Drive, a brick ranch with a screened porch and a garden shed in Ambler, PA, listed by Rachel Crowl-McGrath and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Rachel Crowl-McGrath's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 503 Kane Drive for Rachel Crowl-McGrath in November 2021. The listing shows a brick ranch on a sunny lawn, a bright dining room with a picture window, a screened porch with wicker seating and a home office.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "503 Kane Drive, Ambler — photo 1"),
-    image("main", "02-photo-02.jpg", "503 Kane Drive, Ambler — photo 2"),
-    image("main", "03-photo-03.jpg", "503 Kane Drive, Ambler — photo 3"),
-    image("main", "04-photo-04.jpg", "503 Kane Drive, Ambler — photo 4"),
-    image("main", "05-photo-05.jpg", "503 Kane Drive, Ambler — photo 5"),
-    image("main", "06-photo-06.jpg", "503 Kane Drive, Ambler — photo 6"),
-    image("main", "07-photo-07.jpg", "503 Kane Drive, Ambler — photo 7"),
-    image("main", "08-photo-08.jpg", "503 Kane Drive, Ambler — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick ranch home with a lawn and trees"),
+    image("main", "02-photo-02.jpg", "Garden shed with a patio and table"),
+    image("main", "03-photo-03.jpg", "Bedroom with a striped quilt and a ceiling fan"),
+    image("main", "04-photo-04.jpg", "Bathroom with vintage tile and a framed mirror"),
+    image("main", "05-photo-05.jpg", "Dining room with a wood table and a picture window"),
+    image("main", "06-photo-06.jpg", "Room with a drop-leaf table opening to the den"),
+    image("main", "07-photo-07.jpg", "Screened porch with wicker chairs and a lattice ceiling"),
+    image("main", "08-photo-08.jpg", "Home office with desks and a skylight"),
   ],
 };

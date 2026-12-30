@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "45 David Dr in Newtown — listing photography for Martin Millner, December 2021.",
+  "description": "Real estate photography of 45 David Dr, a brick-front townhome with a gourmet kitchen and a rear deck in Newtown, PA, listed by Martin Millner and photographed by OM Media.",
   "intro": [
-    "Photographed for Martin Millner's listing in December 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 45 David Dr for Martin Millner in December 2021. The listing shows a brick-front townhome with a two-car garage, an elegant living room with hardwood floors, a kitchen with espresso cabinets and a farmhouse sink, and a primary suite with a glass shower."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "45 David Dr, Newtown — photo 1"
+          "alt": "Brick-front townhome with a two-car garage under a blue sky"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "45 David Dr, Newtown — photo 2"
+          "alt": "Rear of the townhomes with a deck and lawn"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "45 David Dr, Newtown — photo 3"
+          "alt": "Living room with hardwood floors, a navy rug and leather sofa"
         },
         {
           "n": 26,
           "name": "photo-04",
-          "alt": "45 David Dr, Newtown — photo 4"
+          "alt": "Kitchen with espresso cabinets, a farmhouse sink and stainless wall ovens"
         },
         {
           "n": 35,
           "name": "photo-05",
-          "alt": "45 David Dr, Newtown — photo 5"
+          "alt": "Primary bath with a frosted glass shower and a soaking tub"
         },
         {
           "n": 43,
           "name": "photo-06",
-          "alt": "45 David Dr, Newtown — photo 6"
+          "alt": "Primary bedroom with white bedding and a walk-in closet"
         },
         {
           "n": 52,
           "name": "photo-07",
-          "alt": "45 David Dr, Newtown — photo 7"
+          "alt": "Aerial view of the brick-front townhome and driveway"
         },
         {
           "n": 60,
           "name": "photo-08",
-          "alt": "45 David Dr, Newtown — photo 8"
+          "alt": "Aerial view of the townhome row and landscaping"
         }
       ]
     }

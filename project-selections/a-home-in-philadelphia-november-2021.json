@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-november-2021",
-  "title": "A Home in Philadelphia — November 2021",
+  "title": "A Modern Treetop Home — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in November 2021.",
+  "description": "Photography of a modern home with a stone fireplace, floating stairs and a treetop deck in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia home in November 2021. The photos show a floating wood staircase against stone, a crisp white kitchen, a double-height stone fireplace and a deck looking out over the treetops."
   ],
   "shoots": [
     {
@@ -27,42 +27,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Floating wood staircase beside a stone wall"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Dining area with a round white table beside the kitchen island"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Bedroom with a built-in bed and a window"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Front entry with wood panelling and a glass door"
         },
         {
           "n": 8,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Deck overlooking the treetops"
         },
         {
           "n": 10,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Living room with a double-height stone fireplace and leather chairs"
         },
         {
           "n": 12,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "White kitchen with a long island and bar stools"
         },
         {
           "n": 14,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Primary bedroom with a wood accent wall and sliding doors"
         }
       ]
     }

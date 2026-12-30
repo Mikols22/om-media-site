@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "31-orange-ave-ambler",
   title: "31 Orange Ave, Ambler",
   description:
-    "31 Orange Ave in Ambler — listing photography for Katy Keyes, November 2021.",
+    "Real estate photography of 31 Orange Ave, a freshly renovated twin home with new floors and a fenced yard in Ambler, PA, listed by Katy Keyes and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Katy Keyes's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 31 Orange Ave for Katy Keyes in November 2021. The listing shows bright grey-and-white rooms with new wood-look floors, a renovated staircase and a newly fenced backyard behind a home with a blue front door.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "31 Orange Ave, Ambler — photo 1"),
-    image("main", "02-photo-02.jpg", "31 Orange Ave, Ambler — photo 2"),
-    image("main", "03-photo-03.jpg", "31 Orange Ave, Ambler — photo 3"),
-    image("main", "04-photo-04.jpg", "31 Orange Ave, Ambler — photo 4"),
-    image("main", "05-photo-05.jpg", "31 Orange Ave, Ambler — photo 5"),
-    image("main", "06-photo-06.jpg", "31 Orange Ave, Ambler — photo 6"),
-    image("main", "07-photo-07.jpg", "31 Orange Ave, Ambler — photo 7"),
-    image("main", "08-photo-08.jpg", "31 Orange Ave, Ambler — photo 8"),
+    image("main", "01-photo-01.jpg", "Room with grey walls, a triple window and new floors"),
+    image("main", "02-photo-02.jpg", "Hallway with white double doors and wood-look floors"),
+    image("main", "03-photo-03.jpg", "Room with a door to the yard and new flooring"),
+    image("main", "04-photo-04.jpg", "Open room with a staircase and wood-look floors"),
+    image("main", "05-photo-05.jpg", "Rear of the home with a new privacy fence"),
+    image("main", "06-photo-06.jpg", "Fenced backyard ready for a garden"),
+    image("main", "07-photo-07.jpg", "Side yard with a new fence and a mature tree"),
+    image("main", "08-photo-08.jpg", "Front porch with a blue door"),
   ],
 };

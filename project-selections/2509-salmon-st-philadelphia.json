@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2509 Salmon St in Philadelphia — listing photography for Sky Kiziltug, December 2021.",
+  "description": "Real estate photography of 2509 Salmon St, a renovated brick rowhome with a garage and an ornate iron staircase in Philadelphia, PA, listed by Sky Kiziltug and photographed by OM Media.",
   "intro": [
-    "Photographed for Sky Kiziltug's listing in December 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2509 Salmon St for Sky Kiziltug in December 2021. The listing shows a red-brick rowhome with a garage, an open living area with wood-look floors, a kitchen with stainless appliances and a staircase with a decorative iron railing."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2509 Salmon St, Philadelphia — photo 1"
+          "alt": "Garage with exposed brick walls and an open door"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "2509 Salmon St, Philadelphia — photo 2"
+          "alt": "Kitchen with stainless appliances and dark wood-look floors"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "2509 Salmon St, Philadelphia — photo 3"
+          "alt": "Open living area with a staircase and wood-look floors"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "2509 Salmon St, Philadelphia — photo 4"
+          "alt": "Staircase with a decorative black iron railing"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "2509 Salmon St, Philadelphia — photo 5"
+          "alt": "Bedroom with carpet and a ceiling fan"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "2509 Salmon St, Philadelphia — photo 6"
+          "alt": "Bedroom with carpet, two windows and a ceiling fan"
         },
         {
           "n": 27,
           "name": "photo-07",
-          "alt": "2509 Salmon St, Philadelphia — photo 7"
+          "alt": "Built-in shelving niche and desk"
         },
         {
           "n": 31,
           "name": "photo-08",
-          "alt": "2509 Salmon St, Philadelphia — photo 8"
+          "alt": "Red-brick rowhome on Salmon St"
         }
       ]
     }

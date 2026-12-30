@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1215-yardley-morrisville-rd-yardley",
   title: "1215 Yardley Morrisville Rd, Yardley",
   description:
-    "1215 Yardley Morrisville Rd in Yardley — listing photography for Madeline Jones, November 2021.",
+    "Real estate photography of 1215 Yardley Morrisville Rd, a ranch home with a garage and a garden shed on a large lot in Yardley, PA, listed by Madeline Jones and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Madeline Jones's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1215 Yardley Morrisville Rd for Madeline Jones in November 2021. The listing shows a ranch home among red autumn trees, a kitchen with white cabinets and an island, and a bath with a soaking tub and hexagon tile floor.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1215 Yardley Morrisville Rd, Yardley — photo 1"),
-    image("main", "02-photo-02.jpg", "1215 Yardley Morrisville Rd, Yardley — photo 2"),
-    image("main", "03-photo-03.jpg", "1215 Yardley Morrisville Rd, Yardley — photo 3"),
-    image("main", "04-photo-04.jpg", "1215 Yardley Morrisville Rd, Yardley — photo 4"),
-    image("main", "05-photo-05.jpg", "1215 Yardley Morrisville Rd, Yardley — photo 5"),
-    image("main", "06-photo-06.jpg", "1215 Yardley Morrisville Rd, Yardley — photo 6"),
-    image("main", "07-photo-07.jpg", "1215 Yardley Morrisville Rd, Yardley — photo 7"),
-    image("main", "08-photo-08.jpg", "1215 Yardley Morrisville Rd, Yardley — photo 8"),
+    image("main", "01-photo-01.jpg", "Ranch home on a lawn framed by red autumn trees"),
+    image("main", "02-photo-02.jpg", "Two-car garage at sunset"),
+    image("main", "03-photo-03.jpg", "Backyard with a red garden shed and a woodpile"),
+    image("main", "04-photo-04.jpg", "Kitchen with white cabinets and a beadboard island"),
+    image("main", "05-photo-05.jpg", "Kitchen with a wood island beside a stone wall"),
+    image("main", "06-photo-06.jpg", "Bathroom with a dark counter, soaking tub and hexagon tile floor"),
+    image("main", "07-photo-07.jpg", "White soaking tub"),
+    image("main", "08-photo-08.jpg", "Room in progress with green moisture-resistant drywall"),
   ],
 };

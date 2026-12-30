@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "151 Sullivan Rd in Wayne — listing photography for Ali Ogelsby, November 2021.",
+  "description": "Real estate photography of 151 Sullivan Rd, a brick ranch with a green front door, a detached garage and wide lawns in Wayne, PA, listed by Ali Ogelsby and photographed by OM Media.",
   "intro": [
-    "Photographed for Ali Ogelsby's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 151 Sullivan Rd for Ali Ogelsby in November 2021. The listing shows a brick ranch with a green front door on broad lawns with autumn trees, a cheerful red powder room and a kitchen with a wood island."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "151 Sullivan Rd, Wayne — photo 1"
+          "alt": "Brick ranch home across a wide lawn"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "151 Sullivan Rd, Wayne — photo 2"
+          "alt": "Garden shed and lawn with mature trees"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "151 Sullivan Rd, Wayne — photo 3"
+          "alt": "Brick home and walkway framed by autumn trees"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "151 Sullivan Rd, Wayne — photo 4"
+          "alt": "Brick entry with a green front door"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "151 Sullivan Rd, Wayne — photo 5"
+          "alt": "Powder room with red walls and white wainscoting"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "151 Sullivan Rd, Wayne — photo 6"
+          "alt": "Bedroom with a floral bedspread and a red rug"
         },
         {
           "n": 50,
           "name": "photo-07",
-          "alt": "151 Sullivan Rd, Wayne — photo 7"
+          "alt": "Kitchen with a wood island and white cabinets"
         },
         {
           "n": 58,
           "name": "photo-08",
-          "alt": "151 Sullivan Rd, Wayne — photo 8"
+          "alt": "Detached red garage and autumn trees"
         }
       ]
     }

@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "102 Grandview Ave in Hopewell — listing photography for Yael Zakut, October 2021.",
+  "description": "Real estate photography of 102 Grandview Ave, an elegant home with a library, a curved iron staircase and a gourmet kitchen in Hopewell, NJ, listed by Yael Zakut and photographed by OM Media.",
   "intro": [
-    "Photographed for Yael Zakut's listing in October 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 102 Grandview Ave for Yael Zakut in October 2021. The listing shows a two-story library with a fireplace and balcony, a curved staircase with an ornate iron railing, a kitchen with a granite island and a foyer with an arched wood door and crystal chandelier."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "102 Grandview Ave, Hopewell — photo 1"
+          "alt": "Two-story library with bookshelves, a fireplace and balcony"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "102 Grandview Ave, Hopewell — photo 2"
+          "alt": "Dining room with hardwood floors opening to the living room"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "102 Grandview Ave, Hopewell — photo 3"
+          "alt": "Kitchen with a granite island, range hood and wall ovens"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "102 Grandview Ave, Hopewell — photo 4"
+          "alt": "Curved staircase with an ornate iron railing"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "102 Grandview Ave, Hopewell — photo 5"
+          "alt": "Crystal chandelier against a green wall"
         },
         {
           "n": 23,
           "name": "photo-06",
-          "alt": "102 Grandview Ave, Hopewell — photo 6"
+          "alt": "Close-up of an ornate carved stone counter edge"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "102 Grandview Ave, Hopewell — photo 7"
+          "alt": "Kitchen range hood framed by cream cabinetry"
         },
         {
           "n": 32,
           "name": "photo-08",
-          "alt": "102 Grandview Ave, Hopewell — photo 8"
+          "alt": "Foyer with an arched wood door, crystal chandelier and curved staircase"
         }
       ]
     }

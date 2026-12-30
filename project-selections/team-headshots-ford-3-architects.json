@@ -15,9 +15,9 @@
     "Headshots",
     "Portrait photography"
   ],
-  "description": "Outdoor portraits for Ford 3 Architects in the autumn light at Lambertville.",
+  "description": "Team headshots and group portraits for Ford 3 Architects, photographed outdoors in autumn light in Lambertville, NJ, by OM Media.",
   "intro": [
-    "Shot outside rather than in a studio, with autumn colour behind — portraits that feel like the firm rather than like an office."
+    "OM Media photographed the Ford 3 Architects team in Lambertville in October 2021. The portraits use warm autumn foliage as a backdrop, with individual headshots, a candid black-and-white moment and a full team photo on the lawn."
   ],
   "shoots": [
     {
@@ -32,22 +32,22 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "Team Headshots — Ford 3 Architects — photo 1"
+          "alt": "Headshot of a team member in a navy blazer against golden foliage"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "Team Headshots — Ford 3 Architects — photo 2"
+          "alt": "Headshot of a smiling team member in a dark jacket with autumn colour behind"
         },
         {
           "n": 24,
           "name": "photo-03",
-          "alt": "Team Headshots — Ford 3 Architects — photo 3"
+          "alt": "Black-and-white candid of team members talking outdoors"
         },
         {
           "n": 35,
           "name": "photo-04",
-          "alt": "Team Headshots — Ford 3 Architects — photo 4"
+          "alt": "Full team standing in a line on a lawn before autumn trees"
         }
       ]
     }

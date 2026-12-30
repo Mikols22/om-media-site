@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-new-hope-november-2021",
-  "title": "A Home in New Hope — November 2021",
+  "title": "A Contemporary Retreat by a Stream — New Hope",
   "type": "Commercial",
   "locality": "New Hope, PA",
   "industries": [
@@ -10,9 +10,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in New Hope, photographed in November 2021.",
+  "description": "Photography of a contemporary wood-sided home on wooded, stream-side grounds in New Hope, PA, photographed by OM Media at twilight.",
   "intro": [
-    "Residential photography in New Hope: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this New Hope home in November 2021. The photos show a grey board-and-batten contemporary glowing at dusk, a stone entry with a red door and lush grounds with a rocky stream and weeping willows."
   ],
   "shoots": [
     {
@@ -27,42 +27,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in New Hope — photo 1"
+          "alt": "Long driveway leading to the home at twilight"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A home in New Hope — photo 2"
+          "alt": "Grey contemporary home with a garage and lit windows"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "A home in New Hope — photo 3"
+          "alt": "Wide view of the home and driveway at dusk"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "A home in New Hope — photo 4"
+          "alt": "Board-and-batten home with red doors and a deck"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "A home in New Hope — photo 5"
+          "alt": "Home seen through the trees at twilight"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "A home in New Hope — photo 6"
+          "alt": "Stone entry with a red front door and lanterns"
         },
         {
           "n": 30,
           "name": "photo-07",
-          "alt": "A home in New Hope — photo 7"
+          "alt": "Rocky stream winding through green lawns"
         },
         {
           "n": 35,
           "name": "photo-08",
-          "alt": "A home in New Hope — photo 8"
+          "alt": "Weeping willows and lawn beside the stream"
         }
       ]
     }

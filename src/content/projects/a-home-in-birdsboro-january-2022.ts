@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-birdsboro-january-2022",
-  title: "A Home in Birdsboro — January 2022",
+  title: "A Fresh Two-Story Colonial — Birdsboro",
   description:
-    "A home in Birdsboro, photographed in January 2022.",
+    "Photography of a two-story colonial home in Birdsboro, PA, with new wood-look floors, bright white rooms and a staged dining room, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,17 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Birdsboro: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Birdsboro home in January 2022. The photos show a dormered colonial facade, freshly painted white rooms with new flooring and an open dining area under a modern rectangular pendant.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Birdsboro — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Birdsboro — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Birdsboro — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Birdsboro — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Birdsboro — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Birdsboro — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Birdsboro — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Birdsboro — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-story colonial with dormers, a red front door and a light dusting of snow"),
+    image("main", "02-photo-02.jpg", "Empty dining room with wood-look flooring and a rectangular pendant"),
+    image("main", "03-photo-03.jpg", "Dining room with a door to the backyard and a view into the kitchen"),
+    image("main", "04-photo-04.jpg", "Walk-in closet with white walls and grey carpet"),
+    image("main", "05-photo-05.jpg", "Bedroom with grey carpet and white closet doors"),
+    image("main", "06-photo-06.jpg", "Staged dining room with a dark table and white chairs open to the kitchen"),
+    image("main", "07-photo-07.jpg", "Walk-in closet with hanging rods on both sides"),
+    image("main", "08-photo-08.jpg", "Finished attic room with a sloped ceiling and grey carpet"),
   ],
 };

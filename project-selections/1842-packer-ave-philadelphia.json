@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1842 Packer Ave in Philadelphia — listing photography for Juliana Martell, December 2021.",
+  "description": "Real estate photography of 1842 Packer Ave, a brick rowhome with a finished basement and an open kitchen in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   "intro": [
-    "Photographed for Juliana Martell's listing in December 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1842 Packer Ave for Juliana Martell in December 2021. The listing shows a brick rowhome with a garage, an open-tread staircase into the living room, a dining area beside the kitchen and a cozy finished basement."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1842 Packer Ave, Philadelphia — photo 1"
+          "alt": "Brick rowhomes with garages and cars along the street"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "1842 Packer Ave, Philadelphia — photo 2"
+          "alt": "Hallway with a powder room and bedroom beyond"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "1842 Packer Ave, Philadelphia — photo 3"
+          "alt": "Shower with a gold-framed glass door beside a mirror"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "1842 Packer Ave, Philadelphia — photo 4"
+          "alt": "Finished basement with leather sofas and a staircase"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "1842 Packer Ave, Philadelphia — photo 5"
+          "alt": "Dining area with a dark table and chairs and framed art"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "1842 Packer Ave, Philadelphia — photo 6"
+          "alt": "Kitchen with a stainless refrigerator and wine fridge"
         },
         {
           "n": 29,
           "name": "photo-07",
-          "alt": "1842 Packer Ave, Philadelphia — photo 7"
+          "alt": "Living room with an open-tread staircase and a mounted TV"
         },
         {
           "n": 34,
           "name": "photo-08",
-          "alt": "1842 Packer Ave, Philadelphia — photo 8"
+          "alt": "Rear view of the brick rowhomes and gardens"
         }
       ]
     }

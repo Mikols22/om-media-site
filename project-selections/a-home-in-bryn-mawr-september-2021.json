@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-bryn-mawr-september-2021",
-  "title": "A Home in Bryn Mawr — September 2021",
+  "title": "A Garden Retreat with a Pool — Bryn Mawr",
   "type": "Commercial",
   "locality": "Bryn Mawr, PA",
   "industries": [
@@ -10,9 +10,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Bryn Mawr, photographed in September 2021.",
+  "description": "Photography of a white home with a free-form pool, lush gardens and built-in bookshelves in Bryn Mawr, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Bryn Mawr: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Bryn Mawr home in September 2021. The photos show a white house among mature trees, a free-form swimming pool set in a green garden, a library wall of built-ins and a powder room with red wainscoting."
   ],
   "shoots": [
     {
@@ -27,42 +27,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Bryn Mawr — photo 1"
+          "alt": "White home with a gabled entry and brick walkway"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "A home in Bryn Mawr — photo 2"
+          "alt": "Room with hardwood floors and built-in shelving"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "A home in Bryn Mawr — photo 3"
+          "alt": "Side lawn and gardens beside the home"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "A home in Bryn Mawr — photo 4"
+          "alt": "Aerial view of the home and pool among trees"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "A home in Bryn Mawr — photo 5"
+          "alt": "Overhead view of the free-form pool"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "A home in Bryn Mawr — photo 6"
+          "alt": "Built-in bookshelves around a painting"
         },
         {
           "n": 50,
           "name": "photo-07",
-          "alt": "A home in Bryn Mawr — photo 7"
+          "alt": "Powder room with red wainscoting and a pedestal sink"
         },
         {
           "n": 58,
           "name": "photo-08",
-          "alt": "A home in Bryn Mawr — photo 8"
+          "alt": "Room with wood-panelled doors and a stone wall"
         }
       ]
     }

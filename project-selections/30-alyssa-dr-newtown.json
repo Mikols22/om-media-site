@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "30 Alyssa Dr in Newtown — listing photography for Dave Marcolla, January 2022.",
+  "description": "Real estate photography of 30 Alyssa Dr, a stone farmhouse with a long covered porch and a pergola garden in Newtown, PA, listed by Dave Marcolla and photographed by OM Media.",
   "intro": [
-    "Photographed for Dave Marcolla's listing in January 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 30 Alyssa Dr for Dave Marcolla in January 2022. The listing shows a stone farmhouse with a long front porch, a dining room with an exposed stone wall, a jetted soaking tub and a wooden pergola walkway."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "30 Alyssa Dr, Newtown — photo 1"
+          "alt": "Stone farmhouse on a rolling lawn with a long front porch"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "30 Alyssa Dr, Newtown — photo 2"
+          "alt": "Covered porch with white railings along the stone facade"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "30 Alyssa Dr, Newtown — photo 3"
+          "alt": "Bar sink with a granite counter and glass shelving"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "30 Alyssa Dr, Newtown — photo 4"
+          "alt": "Dining room with an exposed stone wall, chandelier and Persian rug"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "30 Alyssa Dr, Newtown — photo 5"
+          "alt": "Staircase with white risers and wood treads"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "30 Alyssa Dr, Newtown — photo 6"
+          "alt": "Bathroom with a black jetted tub and a double vanity"
         },
         {
           "n": 39,
           "name": "photo-07",
-          "alt": "30 Alyssa Dr, Newtown — photo 7"
+          "alt": "Home office with a wood executive desk and leather chair"
         },
         {
           "n": 45,
           "name": "photo-08",
-          "alt": "30 Alyssa Dr, Newtown — photo 8"
+          "alt": "Wooden pergola walkway beside the stone house"
         }
       ]
     }

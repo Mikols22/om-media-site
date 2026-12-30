@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "708-s-perth-st-philadelphia",
   title: "708 S Perth St, Philadelphia",
   description:
-    "708 S Perth St in Philadelphia — listing photography for Sky Kiziltug, October 2021.",
+    "Real estate photography of 708 S Perth St, a rowhome with a spiral staircase and a brick fireplace near a neighbourhood park in Philadelphia, PA, listed by Sky Kiziltug and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Sky Kiziltug's listing in October 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 708 S Perth St for Sky Kiziltug in October 2021. The listing shows a living room with a black spiral staircase and an exposed-brick fireplace, hardwood floors, a bath with a jetted tub and a leafy brick-paved park nearby.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "708 S Perth St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "708 S Perth St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "708 S Perth St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "708 S Perth St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "708 S Perth St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "708 S Perth St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "708 S Perth St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "708 S Perth St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Living room with a spiral staircase, brick fireplace and hardwood floors"),
+    image("main", "02-photo-02.jpg", "Living room with a brick fireplace and a door to the rear"),
+    image("main", "03-photo-03.jpg", "Laundry nook with a washer and red tile floor"),
+    image("main", "04-photo-04.jpg", "Bedroom with a black iron bed and hardwood floors"),
+    image("main", "05-photo-05.jpg", "Bathroom with a jetted tub and white tile"),
+    image("main", "06-photo-06.jpg", "Hallway with a glass-paned door and tile floor"),
+    image("main", "07-photo-07.jpg", "Tree-lined street and garden nearby"),
+    image("main", "08-photo-08.jpg", "Brick-paved park with benches and trees"),
   ],
 };

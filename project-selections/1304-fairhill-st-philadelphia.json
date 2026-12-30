@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1304 Fairhill St in Philadelphia — listing photography for Jason Kravitz, November 2021.",
+  "description": "Real estate photography of 1304 Fairhill St, a brick rowhome with an exposed-brick staircase and a renovated kitchen in Philadelphia, PA, listed by Jason Kravitz and photographed by OM Media.",
   "intro": [
-    "Photographed for Jason Kravitz's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1304 Fairhill St for Jason Kravitz in November 2021. The listing shows a red-brick rowhome with an exposed-brick wall along the staircase, a kitchen with wood cabinets and stainless appliances and a modern bath with a floating vanity."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1304 Fairhill St, Philadelphia — photo 1"
+          "alt": "Living area with an exposed-brick wall, staircase and breakfast bar"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "1304 Fairhill St, Philadelphia — photo 2"
+          "alt": "Bathroom with a floating dark vanity and patterned curtain"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "1304 Fairhill St, Philadelphia — photo 3"
+          "alt": "Room with a bookshelf, a desk and framed prints"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "1304 Fairhill St, Philadelphia — photo 4"
+          "alt": "Bathroom with a white sink and blue walls"
         },
         {
           "n": 22,
           "name": "photo-05",
-          "alt": "1304 Fairhill St, Philadelphia — photo 5"
+          "alt": "Basement laundry with a washer and dryer"
         },
         {
           "n": 27,
           "name": "photo-06",
-          "alt": "1304 Fairhill St, Philadelphia — photo 6"
+          "alt": "Kitchen with wood cabinets and stainless appliances"
         },
         {
           "n": 33,
           "name": "photo-07",
-          "alt": "1304 Fairhill St, Philadelphia — photo 7"
+          "alt": "Red-brick rowhome on the corner"
         },
         {
           "n": 38,
           "name": "photo-08",
-          "alt": "1304 Fairhill St, Philadelphia — photo 8"
+          "alt": "Front of the brick rowhome with window boxes"
         }
       ]
     }

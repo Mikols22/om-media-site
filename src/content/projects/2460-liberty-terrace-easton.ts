@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2460-liberty-terrace-easton",
   title: "2460 Liberty Terrace, Easton",
   description:
-    "2460 Liberty Terrace in Easton — listing photography for Devon LeCompte, November 2021.",
+    "Real estate photography of 2460 Liberty Terrace, a new-construction home with a fireplace and an open kitchen near downtown Easton, PA, listed by Devon LeCompte and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Devon LeCompte's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2460 Liberty Terrace for Devon LeCompte in November 2021. The listing shows a new home with wood-look floors, a white kitchen island and a gas fireplace, alongside views of downtown Easton and its historic State Theatre.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2460 Liberty Terrace, Easton — photo 1"),
-    image("main", "02-photo-02.jpg", "2460 Liberty Terrace, Easton — photo 2"),
-    image("main", "03-photo-03.jpg", "2460 Liberty Terrace, Easton — photo 3"),
-    image("main", "04-photo-04.jpg", "2460 Liberty Terrace, Easton — photo 4"),
-    image("main", "05-photo-05.jpg", "2460 Liberty Terrace, Easton — photo 5"),
-    image("main", "06-photo-06.jpg", "2460 Liberty Terrace, Easton — photo 6"),
-    image("main", "07-photo-07.jpg", "2460 Liberty Terrace, Easton — photo 7"),
-    image("main", "08-photo-08.jpg", "2460 Liberty Terrace, Easton — photo 8"),
+    image("main", "01-photo-01.jpg", "View over Easton's rooftops and church steeple in autumn"),
+    image("main", "02-photo-02.jpg", "Downtown Easton street with the historic State Theatre"),
+    image("main", "03-photo-03.jpg", "Front door open to the street"),
+    image("main", "04-photo-04.jpg", "Gas fireplace with a white mantel"),
+    image("main", "05-photo-05.jpg", "White kitchen with an island and pendants open to the living room"),
+    image("main", "06-photo-06.jpg", "Unfinished basement ready to be finished"),
+    image("main", "07-photo-07.jpg", "Walk-in closet with shelving"),
+    image("main", "08-photo-08.jpg", "Rear of the grey home and backyard lawn"),
   ],
 };

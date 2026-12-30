@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "110 S Franklin St in Doylestown — listing photography for Clinton Polchan, October 2021.",
+  "description": "Real estate photography of 110 S Franklin St, a Victorian home with a turret, a wraparound porch and stained glass in Doylestown, PA, listed by Clinton Polchan and photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in October 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 110 S Franklin St for Clinton Polchan in October 2021. The listing shows a yellow Victorian with a corner turret and wraparound porch, a formal dining room with an arched doorway, a colourful stained-glass window and a garden deck under a red umbrella."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "110 S Franklin St, Doylestown — photo 1"
+          "alt": "Yellow Victorian home with a turret and wraparound porch"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "110 S Franklin St, Doylestown — photo 2"
+          "alt": "Garden deck with a red umbrella and dining table"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "110 S Franklin St, Doylestown — photo 3"
+          "alt": "Rear of the home with a deck and garden"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "110 S Franklin St, Doylestown — photo 4"
+          "alt": "Dining room with an arched doorway and chandelier"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "110 S Franklin St, Doylestown — photo 5"
+          "alt": "Living room with a chandelier, fireplace and leather armchair"
         },
         {
           "n": 34,
           "name": "photo-06",
-          "alt": "110 S Franklin St, Doylestown — photo 6"
+          "alt": "Hallway with yellow walls and hardwood floors"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "110 S Franklin St, Doylestown — photo 7"
+          "alt": "Stained-glass window beside a walk-in closet"
         },
         {
           "n": 47,
           "name": "photo-08",
-          "alt": "110 S Franklin St, Doylestown — photo 8"
+          "alt": "Bathroom with yellow beadboard wainscoting"
         }
       ]
     }

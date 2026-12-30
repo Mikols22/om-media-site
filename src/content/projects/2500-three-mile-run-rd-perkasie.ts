@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2500-three-mile-run-rd-perkasie",
   title: "2500 Three Mile Run Rd, Perkasie",
   description:
-    "2500 Three Mile Run Rd in Perkasie — listing photography for Dana Lansing, November 2021.",
+    "Real estate photography of 2500 Three Mile Run Rd, a stone farmhouse with a converted barn and gardens in Perkasie, PA, listed by Dana Lansing and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dana Lansing's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2500 Three Mile Run Rd for Dana Lansing in November 2021. The listing shows a fieldstone farmhouse with a red bank barn, a converted barn interior with soaring timber beams, a screened porch and a patio framed by autumn gardens.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2500 Three Mile Run Rd, Perkasie — photo 1"),
-    image("main", "02-photo-02.jpg", "2500 Three Mile Run Rd, Perkasie — photo 2"),
-    image("main", "03-photo-03.jpg", "2500 Three Mile Run Rd, Perkasie — photo 3"),
-    image("main", "04-photo-04.jpg", "2500 Three Mile Run Rd, Perkasie — photo 4"),
-    image("main", "05-photo-05.jpg", "2500 Three Mile Run Rd, Perkasie — photo 5"),
-    image("main", "06-photo-06.jpg", "2500 Three Mile Run Rd, Perkasie — photo 6"),
-    image("main", "07-photo-07.jpg", "2500 Three Mile Run Rd, Perkasie — photo 7"),
-    image("main", "08-photo-08.jpg", "2500 Three Mile Run Rd, Perkasie — photo 8"),
+    image("main", "01-photo-01.jpg", "Fieldstone farmhouse with a tall chimney on a sunny lawn"),
+    image("main", "02-photo-02.jpg", "Red barn with a lantern post and autumn shrubs"),
+    image("main", "03-photo-03.jpg", "Patio with dining sets behind the stone farmhouse"),
+    image("main", "04-photo-04.jpg", "Converted barn interior with a stone wall and timber stair"),
+    image("main", "05-photo-05.jpg", "Barn loft bedroom under exposed timber beams"),
+    image("main", "06-photo-06.jpg", "Screened porch with a dining table and wicker seating"),
+    image("main", "07-photo-07.jpg", "Rear of the stone farmhouse with a patio and garden"),
+    image("main", "08-photo-08.jpg", "Aerial view of the red barn and gardens"),
   ],
 };

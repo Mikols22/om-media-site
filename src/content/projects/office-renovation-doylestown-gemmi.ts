@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "office-renovation-doylestown-gemmi",
-  title: "An Office Building — Doylestown",
+  title: "A Renovated Office Building — Doylestown",
   description:
-    "A renovated office building in Doylestown by Gemmi Construction — the brick front and the finished interiors.",
+    "Photography of a renovated brick office building in Doylestown, PA, by Gemmi Construction, with a new kitchen and bright finished rooms, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "A commercial renovation photographed for the builder: the exterior and the clean, bright offices inside.",
+    "OM Media photographed this Doylestown office renovation for John Gemmi of Gemmi Construction in February 2022. The photos show the red brick exterior and a crisp interior of white walls, wood-look floors and a kitchen with stainless appliances and black counters.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "An Office Building — Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "An Office Building — Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "An Office Building — Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "An Office Building — Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "An Office Building — Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "An Office Building — Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "An Office Building — Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "An Office Building — Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Red brick office building with a parking lot and tall evergreens"),
+    image("main", "02-photo-02.jpg", "Brick facade with a long covered walkway"),
+    image("main", "03-photo-03.jpg", "Powder room with a black-framed mirror and black counter"),
+    image("main", "04-photo-04.jpg", "White kitchen with stainless appliances and black counters"),
+    image("main", "05-photo-05.jpg", "White staircase with wood treads beside a stainless refrigerator"),
+    image("main", "06-photo-06.jpg", "Deep-set window looking out to trees"),
+    image("main", "07-photo-07.jpg", "White hallway with wood-look flooring"),
+    image("main", "08-photo-08.jpg", "Empty white office with a window and ceiling fan"),
   ],
 };

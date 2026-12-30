@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "5-kensington-ct-princeton",
   title: "5 Kensington Ct, Princeton",
   description:
-    "5 Kensington Ct in Princeton — listing photography for Yael Zakut, October 2021.",
+    "Real estate photography of 5 Kensington Ct, a townhome with a two-story living room and a granite-island kitchen in Princeton, NJ, listed by Yael Zakut and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Yael Zakut's listing in October 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 5 Kensington Ct for Yael Zakut in October 2021. The listing shows a light-filled two-story living and dining room with hardwood floors, a kitchen with a granite island and stainless appliances, and a landscaped community entrance.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "5 Kensington Ct, Princeton — photo 1"),
-    image("main", "02-photo-02.jpg", "5 Kensington Ct, Princeton — photo 2"),
-    image("main", "03-photo-03.jpg", "5 Kensington Ct, Princeton — photo 3"),
-    image("main", "04-photo-04.jpg", "5 Kensington Ct, Princeton — photo 4"),
-    image("main", "05-photo-05.jpg", "5 Kensington Ct, Princeton — photo 5"),
-    image("main", "06-photo-06.jpg", "5 Kensington Ct, Princeton — photo 6"),
-    image("main", "07-photo-07.jpg", "5 Kensington Ct, Princeton — photo 7"),
-    image("main", "08-photo-08.jpg", "5 Kensington Ct, Princeton — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-story entry and dining area with a plum accent wall"),
+    image("main", "02-photo-02.jpg", "Living and dining room with hardwood floors and tall windows"),
+    image("main", "03-photo-03.jpg", "Kitchen with a granite island, purple accent wall and stainless appliances"),
+    image("main", "04-photo-04.jpg", "Bathroom with a double vanity and white door"),
+    image("main", "05-photo-05.jpg", "Glass globe pendant beside a window"),
+    image("main", "06-photo-06.jpg", "Wood-bladed ceiling fan"),
+    image("main", "07-photo-07.jpg", "Townhome entry with a covered porch and plantings"),
+    image("main", "08-photo-08.jpg", "Community entrance with a brick sign and mature trees"),
   ],
 };

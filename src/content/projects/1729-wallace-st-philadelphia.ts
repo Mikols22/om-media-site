@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1729-wallace-st-philadelphia",
   title: "1729 Wallace St, Philadelphia",
   description:
-    "1729 Wallace St in Philadelphia — listing photography for Allen Kravitz, November 2021.",
+    "Real estate photography of 1729 Wallace St, a brick home with arched teal doors and a garden courtyard in Philadelphia, PA, listed by Allen Kravitz and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Allen Kravitz's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1729 Wallace St for Allen Kravitz in November 2021. The listing shows a brick facade with arched teal double doors, a leafy brick-paved courtyard and bright rooms with hardwood floors and a fireplace.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1729 Wallace St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1729 Wallace St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1729 Wallace St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1729 Wallace St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1729 Wallace St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1729 Wallace St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1729 Wallace St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1729 Wallace St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick-paved courtyard garden with magnolia trees"),
+    image("main", "02-photo-02.jpg", "Room with hardwood floors and white doors"),
+    image("main", "03-photo-03.jpg", "Living room with a fireplace and hardwood floors"),
+    image("main", "04-photo-04.jpg", "Kitchen with a stainless microwave and range and a quartz counter"),
+    image("main", "05-photo-05.jpg", "White fireplace mantel detail"),
+    image("main", "06-photo-06.jpg", "Brick building with teal shutters along the street"),
+    image("main", "07-photo-07.jpg", "Arched teal double doors with ornate trim"),
+    image("main", "08-photo-08.jpg", "Street and parking near the property"),
   ],
 };

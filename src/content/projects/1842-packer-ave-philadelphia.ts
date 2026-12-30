@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1842-packer-ave-philadelphia",
   title: "1842 Packer Ave, Philadelphia",
   description:
-    "1842 Packer Ave in Philadelphia — listing photography for Juliana Martell, December 2021.",
+    "Real estate photography of 1842 Packer Ave, a brick rowhome with a finished basement and an open kitchen in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in December 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1842 Packer Ave for Juliana Martell in December 2021. The listing shows a brick rowhome with a garage, an open-tread staircase into the living room, a dining area beside the kitchen and a cozy finished basement.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1842 Packer Ave, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1842 Packer Ave, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1842 Packer Ave, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1842 Packer Ave, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1842 Packer Ave, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1842 Packer Ave, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1842 Packer Ave, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1842 Packer Ave, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick rowhomes with garages and cars along the street"),
+    image("main", "02-photo-02.jpg", "Hallway with a powder room and bedroom beyond"),
+    image("main", "03-photo-03.jpg", "Shower with a gold-framed glass door beside a mirror"),
+    image("main", "04-photo-04.jpg", "Finished basement with leather sofas and a staircase"),
+    image("main", "05-photo-05.jpg", "Dining area with a dark table and chairs and framed art"),
+    image("main", "06-photo-06.jpg", "Kitchen with a stainless refrigerator and wine fridge"),
+    image("main", "07-photo-07.jpg", "Living room with an open-tread staircase and a mounted TV"),
+    image("main", "08-photo-08.jpg", "Rear view of the brick rowhomes and gardens"),
   ],
 };

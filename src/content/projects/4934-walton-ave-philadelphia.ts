@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "4934-walton-ave-philadelphia",
   title: "4934 Walton Ave, Philadelphia",
   description:
-    "4934 Walton Ave in Philadelphia — listing photography for Melanie Stecura, February 2022.",
+    "Real estate photography of 4934 Walton Ave, a refreshed brick rowhome with hardwood floors and a decorative fireplace in Philadelphia, PA, listed by Melanie Stecura and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Melanie Stecura's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 4934 Walton Ave for Melanie Stecura in February 2022. The listing shows a brick front porch, bright white rooms with gleaming hardwood floors, a decorative fireplace mantel and a fenced backyard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "4934 Walton Ave, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "4934 Walton Ave, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "4934 Walton Ave, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "4934 Walton Ave, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "4934 Walton Ave, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "4934 Walton Ave, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "4934 Walton Ave, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "4934 Walton Ave, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick front porch with a security door and a turquoise planter"),
+    image("main", "02-photo-02.jpg", "Brick rowhomes along the block in the snow"),
+    image("main", "03-photo-03.jpg", "Long white hallway with hardwood floors"),
+    image("main", "04-photo-04.jpg", "Bathroom with a white tub, orchids and a window"),
+    image("main", "05-photo-05.jpg", "Living room with hardwood floors and a decorative fireplace opening to the kitchen"),
+    image("main", "06-photo-06.jpg", "Front room with hardwood floors and a wood entry door"),
+    image("main", "07-photo-07.jpg", "Fenced backyard covered in snow"),
+    image("main", "08-photo-08.jpg", "Open living and kitchen area with a ceiling fan and hardwood floors"),
   ],
 };

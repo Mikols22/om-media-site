@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "team-headshots-ford-3-architects",
   title: "Team Headshots — Ford 3 Architects",
   description:
-    "Outdoor portraits for Ford 3 Architects in the autumn light at Lambertville.",
+    "Team headshots and group portraits for Ford 3 Architects, photographed outdoors in autumn light in Lambertville, NJ, by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,13 +42,13 @@ export const project: Project = {
   ],
 
   intro: [
-    "Shot outside rather than in a studio, with autumn colour behind — portraits that feel like the firm rather than like an office.",
+    "OM Media photographed the Ford 3 Architects team in Lambertville in October 2021. The portraits use warm autumn foliage as a backdrop, with individual headshots, a candid black-and-white moment and a full team photo on the lawn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Team Headshots — Ford 3 Architects — photo 1"),
-    image("main", "02-photo-02.jpg", "Team Headshots — Ford 3 Architects — photo 2"),
-    image("main", "03-photo-03.jpg", "Team Headshots — Ford 3 Architects — photo 3"),
-    image("main", "04-photo-04.jpg", "Team Headshots — Ford 3 Architects — photo 4"),
+    image("main", "01-photo-01.jpg", "Headshot of a team member in a navy blazer against golden foliage"),
+    image("main", "02-photo-02.jpg", "Headshot of a smiling team member in a dark jacket with autumn colour behind"),
+    image("main", "03-photo-03.jpg", "Black-and-white candid of team members talking outdoors"),
+    image("main", "04-photo-04.jpg", "Full team standing in a line on a lawn before autumn trees"),
   ],
 };

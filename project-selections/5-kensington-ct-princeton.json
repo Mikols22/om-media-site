@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "5 Kensington Ct in Princeton — listing photography for Yael Zakut, October 2021.",
+  "description": "Real estate photography of 5 Kensington Ct, a townhome with a two-story living room and a granite-island kitchen in Princeton, NJ, listed by Yael Zakut and photographed by OM Media.",
   "intro": [
-    "Photographed for Yael Zakut's listing in October 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 5 Kensington Ct for Yael Zakut in October 2021. The listing shows a light-filled two-story living and dining room with hardwood floors, a kitchen with a granite island and stainless appliances, and a landscaped community entrance."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "5 Kensington Ct, Princeton — photo 1"
+          "alt": "Two-story entry and dining area with a plum accent wall"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "5 Kensington Ct, Princeton — photo 2"
+          "alt": "Living and dining room with hardwood floors and tall windows"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "5 Kensington Ct, Princeton — photo 3"
+          "alt": "Kitchen with a granite island, purple accent wall and stainless appliances"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "5 Kensington Ct, Princeton — photo 4"
+          "alt": "Bathroom with a double vanity and white door"
         },
         {
           "n": 25,
           "name": "photo-05",
-          "alt": "5 Kensington Ct, Princeton — photo 5"
+          "alt": "Glass globe pendant beside a window"
         },
         {
           "n": 31,
           "name": "photo-06",
-          "alt": "5 Kensington Ct, Princeton — photo 6"
+          "alt": "Wood-bladed ceiling fan"
         },
         {
           "n": 37,
           "name": "photo-07",
-          "alt": "5 Kensington Ct, Princeton — photo 7"
+          "alt": "Townhome entry with a covered porch and plantings"
         },
         {
           "n": 43,
           "name": "photo-08",
-          "alt": "5 Kensington Ct, Princeton — photo 8"
+          "alt": "Community entrance with a brick sign and mature trees"
         }
       ]
     }

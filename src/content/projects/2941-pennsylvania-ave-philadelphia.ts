@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2941-pennsylvania-ave-philadelphia",
   title: "2941 Pennsylvania Ave, Philadelphia",
   description:
-    "2941 Pennsylvania Ave in Philadelphia — listing photography for Melanie Stecura, February 2022.",
+    "Real estate photography of 2941 Pennsylvania Ave, a brick rowhome in Philadelphia, PA, listed by Melanie Stecura and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Melanie Stecura's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2941 Pennsylvania Ave for Melanie Stecura in February 2022. The listing shows a classic brick facade, a cozy living room with hardwood floors, a kitchen with a hand-painted floral tile backsplash and a canopy bed in the main bedroom.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2941 Pennsylvania Ave, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "2941 Pennsylvania Ave, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "2941 Pennsylvania Ave, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "2941 Pennsylvania Ave, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "2941 Pennsylvania Ave, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "2941 Pennsylvania Ave, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "2941 Pennsylvania Ave, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "2941 Pennsylvania Ave, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick rowhome facade with arched doorways and a bare tree in front"),
+    image("main", "02-photo-02.jpg", "Living room with a beige sofa set, round coffee table and hardwood floors"),
+    image("main", "03-photo-03.jpg", "Kitchen with a hand-painted floral tile backsplash above a gas cooktop"),
+    image("main", "04-photo-04.jpg", "Home office with a desk, a green card table and two wooden chairs"),
+    image("main", "05-photo-05.jpg", "Bedroom with a blue quilt, wood dresser and navy rug"),
+    image("main", "06-photo-06.jpg", "Bedroom with a four-poster canopy bed and a white wardrobe"),
+    image("main", "07-photo-07.jpg", "Bathroom with a tub, wood vanity and pink flowers"),
+    image("main", "08-photo-08.jpg", "Rear parking area behind the row of homes"),
   ],
 };

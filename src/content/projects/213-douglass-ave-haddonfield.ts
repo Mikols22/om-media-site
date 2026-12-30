@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "213-douglass-ave-haddonfield",
   title: "213 Douglass Ave, Haddonfield",
   description:
-    "213 Douglass Ave in Haddonfield — listing photography for Allen Kravitz, November 2021.",
+    "Real estate photography of 213 Douglass Ave, a renovated two-story home with a front porch and new hardwood floors in Haddonfield, NJ, listed by Allen Kravitz and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Allen Kravitz's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 213 Douglass Ave for Allen Kravitz in November 2021. The listing shows a grey two-story home with a covered front porch, bright open rooms with new honey-toned floors and a freshly finished lower level.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "213 Douglass Ave, Haddonfield — photo 1"),
-    image("main", "02-photo-02.jpg", "213 Douglass Ave, Haddonfield — photo 2"),
-    image("main", "03-photo-03.jpg", "213 Douglass Ave, Haddonfield — photo 3"),
-    image("main", "04-photo-04.jpg", "213 Douglass Ave, Haddonfield — photo 4"),
-    image("main", "05-photo-05.jpg", "213 Douglass Ave, Haddonfield — photo 5"),
-    image("main", "06-photo-06.jpg", "213 Douglass Ave, Haddonfield — photo 6"),
-    image("main", "07-photo-07.jpg", "213 Douglass Ave, Haddonfield — photo 7"),
-    image("main", "08-photo-08.jpg", "213 Douglass Ave, Haddonfield — photo 8"),
+    image("main", "01-photo-01.jpg", "Grey two-story home with a covered front porch"),
+    image("main", "02-photo-02.jpg", "Front yard with large trees"),
+    image("main", "03-photo-03.jpg", "Open living area with new hardwood floors"),
+    image("main", "04-photo-04.jpg", "Living room with a chandelier and white kitchen cabinets"),
+    image("main", "05-photo-05.jpg", "Staircase with white balusters and wood treads"),
+    image("main", "06-photo-06.jpg", "Hallway with white doors and hardwood floors"),
+    image("main", "07-photo-07.jpg", "Bathroom with a white vanity and oval mirror"),
+    image("main", "08-photo-08.jpg", "Finished lower level with wood-look floors"),
   ],
 };

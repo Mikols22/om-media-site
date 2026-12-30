@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "9161-green-tree-rd-philadelphia",
   title: "9161 Green Tree Rd, Philadelphia",
   description:
-    "9161 Green Tree Rd in Philadelphia — listing photography for Cary Simons, November 2021.",
+    "Real estate photography of 9161 Green Tree Rd, a storybook A-frame home with a white kitchen and wooded grounds in Philadelphia, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 9161 Green Tree Rd for Cary Simons in November 2021. The listing shows a steep-roofed A-frame home among autumn trees, a white kitchen with a red backsplash, a loft with timber railings and built-in shelving.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "9161 Green Tree Rd, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "9161 Green Tree Rd, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "9161 Green Tree Rd, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "9161 Green Tree Rd, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "9161 Green Tree Rd, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "9161 Green Tree Rd, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "9161 Green Tree Rd, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "9161 Green Tree Rd, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "A-frame home with a steep roof among autumn trees"),
+    image("main", "02-photo-02.jpg", "Garden and patio behind the home"),
+    image("main", "03-photo-03.jpg", "White kitchen with a red backsplash and an island cooktop"),
+    image("main", "04-photo-04.jpg", "Bathroom with a wood door and a skylight"),
+    image("main", "05-photo-05.jpg", "Lawn seen from the steep A-frame roofline"),
+    image("main", "06-photo-06.jpg", "Loft with timber railings and a desk"),
+    image("main", "07-photo-07.jpg", "Aerial view of the home among autumn foliage"),
+    image("main", "08-photo-08.jpg", "Built-in white shelving with displayed pottery"),
   ],
 };

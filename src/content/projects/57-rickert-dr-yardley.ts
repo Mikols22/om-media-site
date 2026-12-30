@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "57-rickert-dr-yardley",
   title: "57 Rickert Dr, Yardley",
   description:
-    "57 Rickert Dr in Yardley — listing photography for Martin Millner, November 2021.",
+    "Real estate photography of 57 Rickert Dr, a brick-front colonial with a sunroom and a pool in Yardley, PA, listed by Martin Millner and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Martin Millner's listing in November 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 57 Rickert Dr for Martin Millner in November 2021. The listing shows a brick-front colonial among autumn trees, sage and turquoise bedrooms with hardwood floors, a sunroom looking out to the pool and a kitchen with cherry cabinets.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "57 Rickert Dr, Yardley — photo 1"),
-    image("main", "02-photo-02.jpg", "57 Rickert Dr, Yardley — photo 2"),
-    image("main", "03-photo-03.jpg", "57 Rickert Dr, Yardley — photo 3"),
-    image("main", "04-photo-04.jpg", "57 Rickert Dr, Yardley — photo 4"),
-    image("main", "05-photo-05.jpg", "57 Rickert Dr, Yardley — photo 5"),
-    image("main", "06-photo-06.jpg", "57 Rickert Dr, Yardley — photo 6"),
-    image("main", "07-photo-07.jpg", "57 Rickert Dr, Yardley — photo 7"),
-    image("main", "08-photo-08.jpg", "57 Rickert Dr, Yardley — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the brick colonial among autumn trees"),
+    image("main", "02-photo-02.jpg", "Brick-front colonial with a chimney and garden walk"),
+    image("main", "03-photo-03.jpg", "Sage-green bedroom with white closet doors and hardwood floors"),
+    image("main", "04-photo-04.jpg", "Bedroom with grey bedding and a mounted TV"),
+    image("main", "05-photo-05.jpg", "Family room with a grey sofa and built-in shelving"),
+    image("main", "06-photo-06.jpg", "Sunroom with a ceiling fan and sliding doors to the pool"),
+    image("main", "07-photo-07.jpg", "Turquoise bedroom with patterned bedding"),
+    image("main", "08-photo-08.jpg", "Kitchen with cherry cabinets and a mosaic backsplash"),
   ],
 };

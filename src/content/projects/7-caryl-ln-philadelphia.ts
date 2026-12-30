@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "7-caryl-ln-philadelphia",
   title: "7 Caryl Ln, Philadelphia",
   description:
-    "7 Caryl Ln in Philadelphia — listing photography for Team Whetzel, February 2022.",
+    "Real estate photography of 7 Caryl Ln, a stone home with brick archways and a hillside garden in Philadelphia, PA, listed by Team Whetzel and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Team Whetzel's listing in February 2022: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 7 Caryl Ln for Team Whetzel in February 2022. The listing shows a stone house set into a wooded hillside, exposed brick archways, a coffered-ceiling living room and stone garden walls with a lantern-lit gate.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "7 Caryl Ln, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "7 Caryl Ln, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "7 Caryl Ln, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "7 Caryl Ln, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "7 Caryl Ln, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "7 Caryl Ln, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "7 Caryl Ln, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "7 Caryl Ln, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the home tucked into a wooded hillside"),
+    image("main", "02-photo-02.jpg", "Aerial view of the stone terraces and rooftop deck"),
+    image("main", "03-photo-03.jpg", "Hallway framed by exposed brick archways leading to the living room"),
+    image("main", "04-photo-04.jpg", "Living room with a coffered white ceiling, hardwood floors and an area rug"),
+    image("main", "05-photo-05.jpg", "Children's bedroom with bookshelves, artwork and a white crib"),
+    image("main", "06-photo-06.jpg", "Bathroom with a white vanity, mirrored cabinets and glass shelving"),
+    image("main", "07-photo-07.jpg", "Stone pillars and a wrought-iron gate with a lantern"),
+    image("main", "08-photo-08.jpg", "Stone house with a dormered roof above a rocky garden wall"),
   ],
 };

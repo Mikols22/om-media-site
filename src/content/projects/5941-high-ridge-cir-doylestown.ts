@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "5941-high-ridge-cir-doylestown",
   title: "5941 High Ridge Cir, Doylestown",
   description:
-    "5941 High Ridge Cir in Doylestown — listing photography for Dana Lansing, October 2021.",
+    "Real estate photography of 5941 High Ridge Cir, a red colonial with a fireplace family room on broad lawns in Doylestown, PA, listed by Dana Lansing and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dana Lansing's listing in October 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 5941 High Ridge Cir for Dana Lansing in October 2021. The listing shows a classic red colonial with white trim set on a wide lawn, a kitchen with a walk-in pantry, a family room with a fireplace and a bedroom with its own fireplace.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "5941 High Ridge Cir, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "5941 High Ridge Cir, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "5941 High Ridge Cir, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "5941 High Ridge Cir, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "5941 High Ridge Cir, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "5941 High Ridge Cir, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "5941 High Ridge Cir, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "5941 High Ridge Cir, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Kitchen with a walk-in pantry, open shelving and a stainless refrigerator"),
+    image("main", "02-photo-02.jpg", "Breakfast area with a round table and hardwood floors"),
+    image("main", "03-photo-03.jpg", "Family room with a fireplace and hardwood floors"),
+    image("main", "04-photo-04.jpg", "Office with a desk and colourful artwork"),
+    image("main", "05-photo-05.jpg", "Bedroom with a fireplace and mounted TV"),
+    image("main", "06-photo-06.jpg", "Bathroom with a white vanity and windows"),
+    image("main", "07-photo-07.jpg", "Red colonial with white trim and landscaped beds"),
+    image("main", "08-photo-08.jpg", "Red colonial across a broad lawn"),
   ],
 };

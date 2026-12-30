@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "addition-in-progress-new-hope-gemmi",
   title: "A New Addition Taking Shape — New Hope",
   description:
-    "A large addition under construction in New Hope by Gemmi Construction, photographed from the air in autumn.",
+    "Aerial and construction photography of a large home addition taking shape in New Hope, PA, built by Gemmi Construction and photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Progress aerials: the existing house, the new frame and the site among the autumn trees.",
+    "OM Media photographed this New Hope addition for John Gemmi of Gemmi Construction in December 2021. The photos follow the new timber framing rising beside a stone house with a copper-green cupola, set in wooded grounds glowing with autumn colour.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A New Addition Taking Shape — New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "A New Addition Taking Shape — New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "A New Addition Taking Shape — New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "A New Addition Taking Shape — New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "A New Addition Taking Shape — New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "A New Addition Taking Shape — New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "A New Addition Taking Shape — New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "A New Addition Taking Shape — New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the stone house with blue-grey roofs among autumn trees"),
+    image("main", "02-photo-02.jpg", "Aerial view of the house and red maples in full colour"),
+    image("main", "03-photo-03.jpg", "Copper-green cupola and weathervane against the woods"),
+    image("main", "04-photo-04.jpg", "Timber framing of the new addition rising from the roofline"),
+    image("main", "05-photo-05.jpg", "Wide view of the house and construction among bare trees"),
+    image("main", "06-photo-06.jpg", "Stone and siding wing of the house in winter light"),
+    image("main", "07-photo-07.jpg", "New addition sheathed and framed beside the existing house"),
+    image("main", "08-photo-08.jpg", "Aerial view of the sheathed addition and its new roof framing"),
   ],
 };
