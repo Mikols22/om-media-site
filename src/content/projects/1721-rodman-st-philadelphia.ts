@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1721-rodman-st-philadelphia",
   title: "1721 Rodman St, Philadelphia",
   description:
-    "1721 Rodman St in Philadelphia — listing photography for Patricia Royston, September 2021.",
+    "Real estate photography of 1721 Rodman St, a city home with an exposed-brick living room, private balcony and skyline views in Philadelphia, PA, listed by Patricia Royston and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Patricia Royston's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Philadelphia listing in September 2021. The photos pair an exposed-brick living room and four-poster bedroom with a leafy balcony, city skyline views and the historic streets nearby.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1721 Rodman St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1721 Rodman St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1721 Rodman St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1721 Rodman St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1721 Rodman St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1721 Rodman St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1721 Rodman St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1721 Rodman St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Small balcony with a hanging hammock chair and lush potted plants"),
+    image("main", "02-photo-02.jpg", "Elevated view over Philadelphia rooftops toward the city skyline"),
+    image("main", "03-photo-03.jpg", "Living room with an exposed brick wall, teal sofa, cowhide rug and hardwood floors"),
+    image("main", "04-photo-04.jpg", "Bathroom with a dark wood vanity, white sink and oval framed mirror"),
+    image("main", "05-photo-05.jpg", "Bedroom with a four-poster bed, hardwood floors and a bright window"),
+    image("main", "06-photo-06.jpg", "Brick-lined residential street with trees and window boxes"),
+    image("main", "07-photo-07.jpg", "Nearby city street lined with historic stone buildings and green banners"),
+    image("main", "08-photo-08.jpg", "Street corner with a historic building and hanging banners under a blue sky"),
   ],
 };

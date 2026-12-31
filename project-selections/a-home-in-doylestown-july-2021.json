@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-doylestown-july-2021",
-  "title": "A Home in Doylestown — July 2021",
+  "title": "A Garden Hideaway With a Pool — Doylestown",
   "type": "Commercial",
   "locality": "Doylestown, PA",
   "industries": [
@@ -10,9 +10,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Doylestown, photographed in July 2021.",
+  "description": "Real estate photography of a home with a free-form pool, covered deck and lush woodland gardens in Doylestown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Doylestown home in July 2021. The photos show a winding drive through mature trees, a sparkling free-form pool, a canopied deck for outdoor dining and garden arbors."
   ],
   "shoots": [
     {
@@ -27,42 +27,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Doylestown — photo 1"
+          "alt": "Driveway winding through mature trees to the house"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A home in Doylestown — photo 2"
+          "alt": "Home with a steep roofline among greenery"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "A home in Doylestown — photo 3"
+          "alt": "Lush wooded garden beside the house"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "A home in Doylestown — photo 4"
+          "alt": "Free-form pool with the home beyond"
         },
         {
           "n": 14,
           "name": "photo-05",
-          "alt": "A home in Doylestown — photo 5"
+          "alt": "Pool steps with potted plants and stone surround"
         },
         {
           "n": 17,
           "name": "photo-06",
-          "alt": "A home in Doylestown — photo 6"
+          "alt": "Canopied deck with outdoor dining overlooking the pool"
         },
         {
           "n": 20,
           "name": "photo-07",
-          "alt": "A home in Doylestown — photo 7"
+          "alt": "Garden arbor and gate"
         },
         {
           "n": 23,
           "name": "photo-08",
-          "alt": "A home in Doylestown — photo 8"
+          "alt": "Garden beds along a red fence"
         }
       ]
     }

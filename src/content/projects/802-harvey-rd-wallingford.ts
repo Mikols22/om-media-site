@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "802-harvey-rd-wallingford",
   title: "802 Harvey Rd, Wallingford",
   description:
-    "802 Harvey Rd in Wallingford — listing photography for Caryn Black, July 2021.",
+    "Real estate photography of 802 Harvey Rd, a historic stone home with a clawfoot tub and stone cottage in Wallingford, PA, listed by Caryn Black and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Caryn Black's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Wallingford listing in July 2021. The photos show a stone home with dormers above stone steps, a white-tiled bath with a clawfoot tub, rustic plank doors, deep-set windows and a stone cottage on the lawn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "802 Harvey Rd, Wallingford — photo 1"),
-    image("main", "02-photo-02.jpg", "802 Harvey Rd, Wallingford — photo 2"),
-    image("main", "03-photo-03.jpg", "802 Harvey Rd, Wallingford — photo 3"),
-    image("main", "04-photo-04.jpg", "802 Harvey Rd, Wallingford — photo 4"),
-    image("main", "05-photo-05.jpg", "802 Harvey Rd, Wallingford — photo 5"),
-    image("main", "06-photo-06.jpg", "802 Harvey Rd, Wallingford — photo 6"),
-    image("main", "07-photo-07.jpg", "802 Harvey Rd, Wallingford — photo 7"),
-    image("main", "08-photo-08.jpg", "802 Harvey Rd, Wallingford — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone home with dormers at the top of stone steps"),
+    image("main", "02-photo-02.jpg", "Stone home with a steep roof among trees"),
+    image("main", "03-photo-03.jpg", "Bathroom with a clawfoot tub and white subway tile"),
+    image("main", "04-photo-04.jpg", "Rustic wood plank doors in a white wall"),
+    image("main", "05-photo-05.jpg", "Deep window with green trim and a table lamp"),
+    image("main", "06-photo-06.jpg", "Stone cottage on a green lawn"),
+    image("main", "07-photo-07.jpg", "Kitchen with an island and breakfast table"),
+    image("main", "08-photo-08.jpg", "Bathroom vanity with lights and a mirror"),
   ],
 };

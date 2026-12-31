@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-devon-august-2021",
-  "title": "A Home in Devon — August 2021",
+  "title": "A Leafy Garden Condo — Devon",
   "type": "Commercial",
   "locality": "Devon, PA",
   "industries": [
@@ -10,9 +10,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Devon, photographed in August 2021.",
+  "description": "Real estate photography of a bright condo with a treetop balcony in a landscaped community with garden plots in Devon, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Devon: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Devon home in August 2021. The photos show an open living and dining space, a covered balcony looking into the trees, a warm wood kitchen and a leafy community with garden plots."
   ],
   "shoots": [
     {
@@ -27,42 +27,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Devon — photo 1"
+          "alt": "Two-storey building among lush trees with a green lawn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Devon — photo 2"
+          "alt": "Open living and dining room with a grey sectional and light floors"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "A home in Devon — photo 3"
+          "alt": "Covered balcony with a black railing overlooking treetops"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "A home in Devon — photo 4"
+          "alt": "Kitchen with honey wood cabinets and white appliances"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "A home in Devon — photo 5"
+          "alt": "Bedroom with a cushioned bed, dresser and bright window"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "A home in Devon — photo 6"
+          "alt": "Home office with a desk, monitor and wall banners"
         },
         {
           "n": 23,
           "name": "photo-07",
-          "alt": "A home in Devon — photo 7"
+          "alt": "Community garden plots beside the residential buildings"
         },
         {
           "n": 27,
           "name": "photo-08",
-          "alt": "A home in Devon — photo 8"
+          "alt": "Landscaped community entrance with a stone sign and lamp post"
         }
       ]
     }

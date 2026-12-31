@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "river-house-new-hope-zaveta",
   title: "A River House — New Hope",
   description:
-    "A house above the river in New Hope by Zaveta Custom Homes — a carriage lantern, a covered terrace and the garage pavilion.",
+    "Architectural photography of a classic river house above the Delaware in New Hope, PA, built by Zaveta Custom Homes and photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Exteriors and details for the builder: the lantern at the door, a deck over the trees and the outbuilding.",
+    "OM Media photographed this New Hope home for Zaveta Custom Homes in September 2021. The photos follow a carriage lantern and brick walkways to a covered terrace and a board-and-batten garage pavilion, all set above sweeping river views.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A River House — New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "A River House — New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "A River House — New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "A River House — New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "A River House — New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "A River House — New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "A River House — New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "A River House — New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Black carriage lantern and house sign against a bright blue sky"),
+    image("main", "02-photo-02.jpg", "Wide view of the Delaware River with white-water riffles and wooded hills beyond"),
+    image("main", "03-photo-03.jpg", "Tree-lined gravel path running beside the river"),
+    image("main", "04-photo-04.jpg", "Cream two-storey house with black shutters behind landscaped gardens"),
+    image("main", "05-photo-05.jpg", "Narrow brick walkway leading along the side of the house"),
+    image("main", "06-photo-06.jpg", "Board-and-batten garage pavilion with an open carriage bay and river hills behind"),
+    image("main", "07-photo-07.jpg", "Stone steps with a curved black iron handrail through planted gardens"),
+    image("main", "08-photo-08.jpg", "Covered terrace with railings and seating looking out to the trees"),
   ],
 };

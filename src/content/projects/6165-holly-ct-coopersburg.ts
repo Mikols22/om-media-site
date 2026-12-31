@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "6165-holly-ct-coopersburg",
   title: "6165 Holly Ct, Coopersburg",
   description:
-    "6165 Holly Ct in Coopersburg — listing photography for Sky Kiziltug, August 2021.",
+    "Real estate photography of 6165 Holly Ct, a home with a two-storey foyer, walk-in closet and large garage in Coopersburg, PA, listed by Sky Kiziltug and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Sky Kiziltug's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Coopersburg listing in August 2021. The photos show a curving wood staircase in a two-storey foyer, a dining room, a large walk-in closet, bright bedrooms and a spacious garage.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "6165 Holly Ct, Coopersburg — photo 1"),
-    image("main", "02-photo-02.jpg", "6165 Holly Ct, Coopersburg — photo 2"),
-    image("main", "03-photo-03.jpg", "6165 Holly Ct, Coopersburg — photo 3"),
-    image("main", "04-photo-04.jpg", "6165 Holly Ct, Coopersburg — photo 4"),
-    image("main", "05-photo-05.jpg", "6165 Holly Ct, Coopersburg — photo 5"),
-    image("main", "06-photo-06.jpg", "6165 Holly Ct, Coopersburg — photo 6"),
-    image("main", "07-photo-07.jpg", "6165 Holly Ct, Coopersburg — photo 7"),
-    image("main", "08-photo-08.jpg", "6165 Holly Ct, Coopersburg — photo 8"),
+    image("main", "01-photo-01.jpg", "Foyer with a curved wood staircase and view to the dining room"),
+    image("main", "02-photo-02.jpg", "Powder room with a pedestal sink and oval mirror"),
+    image("main", "03-photo-03.jpg", "Two-storey foyer with a staircase and tall windows"),
+    image("main", "04-photo-04.jpg", "Laundry room with a front-loading washer and pantry shelving"),
+    image("main", "05-photo-05.jpg", "Large walk-in closet with hanging rails"),
+    image("main", "06-photo-06.jpg", "Bedroom with a ceiling fan and pennant flag decor"),
+    image("main", "07-photo-07.jpg", "Bedroom with a ceiling fan and bright windows"),
+    image("main", "08-photo-08.jpg", "Spacious garage with white storage cabinets"),
   ],
 };

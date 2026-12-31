@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "8500-seminole-st-philadelphia",
   title: "8500 Seminole St, Philadelphia",
   description:
-    "8500 Seminole St in Philadelphia — listing photography for Nina Furia, July 2021.",
+    "Real estate photography of 8500 Seminole St, a stone home with a pool and parklike gardens in Philadelphia, PA, listed by Nina Furia and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Nina Furia's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Philadelphia listing in July 2021. The photos show a pool beside a garden, a stone home at dusk with a courtyard, sunlit interiors and sweeping lawns under mature trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "8500 Seminole St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "8500 Seminole St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "8500 Seminole St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "8500 Seminole St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "8500 Seminole St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "8500 Seminole St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "8500 Seminole St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "8500 Seminole St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Pool and lawn beside the house"),
+    image("main", "02-photo-02.jpg", "Stone home and courtyard at dusk"),
+    image("main", "03-photo-03.jpg", "Sitting room with a fireplace and window seat"),
+    image("main", "04-photo-04.jpg", "Garden path beneath tall trees"),
+    image("main", "05-photo-05.jpg", "Bright sitting room with blue accents"),
+    image("main", "06-photo-06.jpg", "Sweeping lawn bordered by mature trees"),
+    image("main", "07-photo-07.jpg", "Large shade tree on the lawn"),
+    image("main", "08-photo-08.jpg", "Stone home lit at dusk"),
   ],
 };

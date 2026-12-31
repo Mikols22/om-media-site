@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3579-wellsford-ln-doylestown",
   title: "3579 Wellsford Ln, Doylestown",
   description:
-    "3579 Wellsford Ln in Doylestown — listing photography for Kurt Marhefka, July 2021.",
+    "Real estate photography of 3579 Wellsford Ln, a stone manor home with a free-form pool and cherry kitchen in Doylestown, PA, listed by Kurt Marhefka and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Kurt Marhefka's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Doylestown listing in July 2021. The photos show a stone manor on manicured grounds, a free-form pool with a stone terrace, an ornate fireplace, a cherry kitchen and a spa-like primary bath.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3579 Wellsford Ln, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "3579 Wellsford Ln, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "3579 Wellsford Ln, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "3579 Wellsford Ln, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "3579 Wellsford Ln, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "3579 Wellsford Ln, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "3579 Wellsford Ln, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "3579 Wellsford Ln, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone manor home on manicured grounds"),
+    image("main", "02-photo-02.jpg", "Aerial view of the pool terrace beside the house"),
+    image("main", "03-photo-03.jpg", "Free-form pool with a stone terrace"),
+    image("main", "04-photo-04.jpg", "Ornate fireplace mantel with brick surround"),
+    image("main", "05-photo-05.jpg", "Kitchen with a cherry island and chandeliers"),
+    image("main", "06-photo-06.jpg", "Family room with leather sofas and patterned rug"),
+    image("main", "07-photo-07.jpg", "Bathroom with a glass shower and cherry vanity"),
+    image("main", "08-photo-08.jpg", "Primary bath with a long cherry double vanity"),
   ],
 };

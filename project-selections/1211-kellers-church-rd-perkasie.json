@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1211 Kellers Church Rd in Perkasie — listing photography for Amy Emery, August 2021.",
+  "description": "Real estate photography of 1211 Kellers Church Rd, a stone home with a wood-beamed dining room and views over rolling farmland in Perkasie, PA, listed by Amy Emery and photographed by OM Media.",
   "intro": [
-    "Photographed for Amy Emery's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Perkasie listing in August 2021. The photos show a long tree-lined drive, sweeping countryside views, a dining room under a warm wood ceiling and a lower-level game room."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1211 Kellers Church Rd, Perkasie — photo 1"
+          "alt": "Long driveway through a tree-dotted lawn to the house"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "1211 Kellers Church Rd, Perkasie — photo 2"
+          "alt": "Rolling green farmland stretching to the horizon"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "1211 Kellers Church Rd, Perkasie — photo 3"
+          "alt": "Dining room with a wood-beamed ceiling, china cabinet and area rug"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "1211 Kellers Church Rd, Perkasie — photo 4"
+          "alt": "View through a wood-framed window to a patio dining set"
         },
         {
           "n": 41,
           "name": "photo-05",
-          "alt": "1211 Kellers Church Rd, Perkasie — photo 5"
+          "alt": "Bedroom with a wood bed, dresser and countryside views"
         },
         {
           "n": 51,
           "name": "photo-06",
-          "alt": "1211 Kellers Church Rd, Perkasie — photo 6"
+          "alt": "Game room with a pool table and air hockey table"
         },
         {
           "n": 61,
           "name": "photo-07",
-          "alt": "1211 Kellers Church Rd, Perkasie — photo 7"
+          "alt": "Garden path beside the stone home looking toward the fields"
         },
         {
           "n": 71,
           "name": "photo-08",
-          "alt": "1211 Kellers Church Rd, Perkasie — photo 8"
+          "alt": "Stone home on a broad lawn under a blue sky"
         }
       ]
     }

@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3579 Wellsford Ln in Doylestown — listing photography for Kurt Marhefka, July 2021.",
+  "description": "Real estate photography of 3579 Wellsford Ln, a stone manor home with a free-form pool and cherry kitchen in Doylestown, PA, listed by Kurt Marhefka and photographed by OM Media.",
   "intro": [
-    "Photographed for Kurt Marhefka's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Doylestown listing in July 2021. The photos show a stone manor on manicured grounds, a free-form pool with a stone terrace, an ornate fireplace, a cherry kitchen and a spa-like primary bath."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3579 Wellsford Ln, Doylestown — photo 1"
+          "alt": "Stone manor home on manicured grounds"
         },
         {
           "n": 14,
           "name": "photo-02",
-          "alt": "3579 Wellsford Ln, Doylestown — photo 2"
+          "alt": "Aerial view of the pool terrace beside the house"
         },
         {
           "n": 27,
           "name": "photo-03",
-          "alt": "3579 Wellsford Ln, Doylestown — photo 3"
+          "alt": "Free-form pool with a stone terrace"
         },
         {
           "n": 40,
           "name": "photo-04",
-          "alt": "3579 Wellsford Ln, Doylestown — photo 4"
+          "alt": "Ornate fireplace mantel with brick surround"
         },
         {
           "n": 53,
           "name": "photo-05",
-          "alt": "3579 Wellsford Ln, Doylestown — photo 5"
+          "alt": "Kitchen with a cherry island and chandeliers"
         },
         {
           "n": 66,
           "name": "photo-06",
-          "alt": "3579 Wellsford Ln, Doylestown — photo 6"
+          "alt": "Family room with leather sofas and patterned rug"
         },
         {
           "n": 79,
           "name": "photo-07",
-          "alt": "3579 Wellsford Ln, Doylestown — photo 7"
+          "alt": "Bathroom with a glass shower and cherry vanity"
         },
         {
           "n": 92,
           "name": "photo-08",
-          "alt": "3579 Wellsford Ln, Doylestown — photo 8"
+          "alt": "Primary bath with a long cherry double vanity"
         }
       ]
     }

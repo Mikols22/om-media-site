@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-bernardsville-july-2021",
-  title: "A Home in Bernardsville — July 2021",
+  title: "A Sunny Ranch With a Pool — Bernardsville",
   description:
-    "A home in Bernardsville, photographed in July 2021.",
+    "Real estate photography of a home with brick fireplaces, hardwood floors and an in-ground pool on wooded grounds in Bernardsville, NJ, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,17 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Bernardsville: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Bernardsville home in July 2021. The photos show a home under tall shade trees, a white kitchen with an island, rooms with brick fireplaces and a pool surrounded by lawn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Bernardsville — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Bernardsville — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Bernardsville — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Bernardsville — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Bernardsville — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Bernardsville — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Bernardsville — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Bernardsville — photo 8"),
+    image("main", "01-photo-01.jpg", "Home set beneath tall shade trees"),
+    image("main", "02-photo-02.jpg", "White kitchen with an island and pendant lights"),
+    image("main", "03-photo-03.jpg", "Living room with a brick fireplace and columns"),
+    image("main", "04-photo-04.jpg", "Room with a brick fireplace and French doors"),
+    image("main", "05-photo-05.jpg", "Room with blue walls and a row of windows"),
+    image("main", "06-photo-06.jpg", "Bedroom with carpet and white closet doors"),
+    image("main", "07-photo-07.jpg", "Deck with a white railing overlooking the trees"),
+    image("main", "08-photo-08.jpg", "In-ground pool with a patio and lawn"),
   ],
 };

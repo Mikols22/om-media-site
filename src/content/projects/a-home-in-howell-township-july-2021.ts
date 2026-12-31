@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-howell-township-july-2021",
-  title: "A Home in Howell Township — July 2021",
+  title: "A Garden Estate With a Greenhouse — Howell Township",
   description:
-    "A home in Howell Township, photographed in July 2021.",
+    "Real estate photography of a property with formal gardens, a long glass greenhouse and wooded acreage in Howell Township, NJ, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,17 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Howell Township: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Howell Township property in July 2021. The photos show a shingled house surrounded by planted beds, a glass greenhouse with a long dining table, formal garden paths and an aerial view of the land.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Howell Township — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Howell Township — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Howell Township — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Howell Township — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Howell Township — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Howell Township — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Howell Township — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Howell Township — photo 8"),
+    image("main", "01-photo-01.jpg", "Shingled house with a gravel drive and gardens"),
+    image("main", "02-photo-02.jpg", "Garden beds and a hoop house on the grounds"),
+    image("main", "03-photo-03.jpg", "Stone patio with a fountain and potted plants"),
+    image("main", "04-photo-04.jpg", "Glass greenhouse with a long dining table among plants"),
+    image("main", "05-photo-05.jpg", "Formal garden with a trellis obelisk and clipped hedges"),
+    image("main", "06-photo-06.jpg", "Garden rows and greenhouse beside the shingled house"),
+    image("main", "07-photo-07.jpg", "Living room with a fireplace and wall-mounted TV"),
+    image("main", "08-photo-08.jpg", "Aerial view of the property surrounded by woods"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "6357-old-carversville-rd-lumberville",
   title: "6357 Old Carversville Rd, Lumberville",
   description:
-    "6357 Old Carversville Rd in Lumberville — listing photography for Caryn Black, September 2021.",
+    "Real estate photography of 6357 Old Carversville Rd, a wooded retreat with a creek and a book-lined study in Lumberville, PA, listed by Caryn Black and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Caryn Black's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Lumberville listing in September 2021. The photos show a winding drive through the woods, a red study with floor-to-ceiling bookshelves, a rocky creek and autumn colour on the grounds.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "6357 Old Carversville Rd, Lumberville — photo 1"),
-    image("main", "02-photo-02.jpg", "6357 Old Carversville Rd, Lumberville — photo 2"),
-    image("main", "03-photo-03.jpg", "6357 Old Carversville Rd, Lumberville — photo 3"),
-    image("main", "04-photo-04.jpg", "6357 Old Carversville Rd, Lumberville — photo 4"),
-    image("main", "05-photo-05.jpg", "6357 Old Carversville Rd, Lumberville — photo 5"),
-    image("main", "06-photo-06.jpg", "6357 Old Carversville Rd, Lumberville — photo 6"),
-    image("main", "07-photo-07.jpg", "6357 Old Carversville Rd, Lumberville — photo 7"),
-    image("main", "08-photo-08.jpg", "6357 Old Carversville Rd, Lumberville — photo 8"),
+    image("main", "01-photo-01.jpg", "Winding driveway through lush woods to the house"),
+    image("main", "02-photo-02.jpg", "Study with red walls, floor-to-ceiling wood bookshelves and a built-in desk"),
+    image("main", "03-photo-03.jpg", "Sitting room with slate-blue walls and natural light"),
+    image("main", "04-photo-04.jpg", "House set into the green woodland"),
+    image("main", "05-photo-05.jpg", "Spacious lower level with a beamed ceiling"),
+    image("main", "06-photo-06.jpg", "Side entrance with a small porch and red door"),
+    image("main", "07-photo-07.jpg", "Rocky creek running through the wooded property"),
+    image("main", "08-photo-08.jpg", "Autumn woods with golden leaves on the grounds"),
   ],
 };

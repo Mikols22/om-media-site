@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-newtown-upper-makefield-august-2021",
-  title: "A Home in Newtown, Upper Makefield — August 2021",
+  title: "A Garden Retreat With a Pool — Upper Makefield",
   description:
-    "A home in Newtown, Upper Makefield, photographed in August 2021.",
+    "Real estate photography of a home with an in-ground pool, wooded gardens and a stone-floored porch in Newtown, Upper Makefield, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,17 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Newtown, Upper Makefield: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Upper Makefield home in August 2021. The photos show lush wooded gardens, a free-form pool with a stone surround, a long covered porch and a view across treetops to the hills.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Newtown, Upper Makefield — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Newtown, Upper Makefield — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Newtown, Upper Makefield — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Newtown, Upper Makefield — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Newtown, Upper Makefield — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Newtown, Upper Makefield — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Newtown, Upper Makefield — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Newtown, Upper Makefield — photo 8"),
+    image("main", "01-photo-01.jpg", "Meadow beneath tall trees on the wooded property"),
+    image("main", "02-photo-02.jpg", "In-ground pool framed by lush greenery"),
+    image("main", "03-photo-03.jpg", "Garden path through trees with a birdhouse"),
+    image("main", "04-photo-04.jpg", "Home and pergola seen across the gardens"),
+    image("main", "05-photo-05.jpg", "Free-form pool with a stone patio and umbrellas"),
+    image("main", "06-photo-06.jpg", "Long covered porch with a stone floor and lanterns"),
+    image("main", "07-photo-07.jpg", "Lawn path through the trees"),
+    image("main", "08-photo-08.jpg", "Treetop view toward rolling hills beyond a cupola roof"),
   ],
 };

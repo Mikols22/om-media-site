@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3291-church-school-rd-doylestown",
   title: "3291 Church School Rd, Doylestown",
   description:
-    "3291 Church School Rd in Doylestown — listing photography for Lisa Povlow, September 2021.",
+    "Real estate photography of 3291 Church School Rd, a stone farmhouse on open farmland with a patio and garden cottage in Doylestown, PA, listed by Lisa Povlow and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Lisa Povlow's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Doylestown listing in September 2021. The photos pair a classic stone farmhouse and ivy-covered garden cottage with a stone patio and sweeping aerial views of golden fields.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3291 Church School Rd, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "3291 Church School Rd, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "3291 Church School Rd, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "3291 Church School Rd, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "3291 Church School Rd, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "3291 Church School Rd, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "3291 Church School Rd, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "3291 Church School Rd, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Ivy-covered garden cottage with a pale blue door"),
+    image("main", "02-photo-02.jpg", "Bathroom with a tiled walk-in shower and double vanity"),
+    image("main", "03-photo-03.jpg", "Bathroom vanity with a round mirror and stone accent wall"),
+    image("main", "04-photo-04.jpg", "Stone patio with outdoor dining furniture beside the house"),
+    image("main", "05-photo-05.jpg", "Aerial view of golden fields stretching to the horizon"),
+    image("main", "06-photo-06.jpg", "Stone farmhouse with a porch set among mature trees"),
+    image("main", "07-photo-07.jpg", "Aerial view of the farmhouse grounds bordered by fields and woods"),
+    image("main", "08-photo-08.jpg", "Aerial view of a harvested field and surrounding countryside"),
   ],
 };

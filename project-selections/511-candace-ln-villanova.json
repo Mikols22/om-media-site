@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "511 Candace Ln in Villanova — listing photography for Cary Simons, July 2021.",
+  "description": "Real estate photography of 511 Candace Ln, a yellow colonial with hardwood floors and gardens in Villanova, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Villanova listing in July 2021. The photos show bright rooms with hardwood floors, a staircase foyer, a picture window onto the garden and a sunny yellow colonial on a green lawn."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "511 Candace Ln, Villanova — photo 1"
+          "alt": "Living room with a fireplace and hardwood floors"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "511 Candace Ln, Villanova — photo 2"
+          "alt": "Foyer with a staircase and hardwood floors"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "511 Candace Ln, Villanova — photo 3"
+          "alt": "Room with built-in shelves and a ceiling fan"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "511 Candace Ln, Villanova — photo 4"
+          "alt": "Room with built-in shelving and wallpaper accent"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "511 Candace Ln, Villanova — photo 5"
+          "alt": "Yellow colonial behind a landscaped lawn"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "511 Candace Ln, Villanova — photo 6"
+          "alt": "Picture window looking out to the garden"
         },
         {
           "n": 41,
           "name": "photo-07",
-          "alt": "511 Candace Ln, Villanova — photo 7"
+          "alt": "Yellow colonial framed by lush gardens"
         },
         {
           "n": 48,
           "name": "photo-08",
-          "alt": "511 Candace Ln, Villanova — photo 8"
+          "alt": "Yellow colonial on a broad lawn with trees"
         }
       ]
     }

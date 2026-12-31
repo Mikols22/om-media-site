@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "624 High St in Bethlehem — listing photography for Sky Kiziltug, July 2021.",
+  "description": "Real estate photography of 624 High St, a white Victorian with bay windows and deep gardens in Bethlehem, PA, listed by Sky Kiziltug and photographed by OM Media.",
   "intro": [
-    "Photographed for Sky Kiziltug's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Bethlehem listing in July 2021. Aerial and ground views show a crisp white Victorian with gables, columns and bay windows on a leafy street, with a long garden lawn behind."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "624 High St, Bethlehem — photo 1"
+          "alt": "Aerial view of the neighbourhood rooftops and trees"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "624 High St, Bethlehem — photo 2"
+          "alt": "Aerial view of the street of historic homes"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "624 High St, Bethlehem — photo 3"
+          "alt": "Aerial view of the white Victorian among trees"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "624 High St, Bethlehem — photo 4"
+          "alt": "White Victorian with a front porch on High St"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "624 High St, Bethlehem — photo 5"
+          "alt": "Columned porch and gable of the white Victorian"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "624 High St, Bethlehem — photo 6"
+          "alt": "Bay windows and side porch"
         },
         {
           "n": 27,
           "name": "photo-07",
-          "alt": "624 High St, Bethlehem — photo 7"
+          "alt": "Rear of the house with a long garden lawn"
         },
         {
           "n": 31,
           "name": "photo-08",
-          "alt": "624 High St, Bethlehem — photo 8"
+          "alt": "Back of the Victorian with gables and garden"
         }
       ]
     }

@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1510 State Rd in Phoenixville — listing photography for Mark Hildebrand, August 2021.",
+  "description": "Real estate photography of 1510 State Rd, a white farmhouse with multi-level decks overlooking green hills in Phoenixville, PA, listed by Mark Hildebrand and photographed by OM Media.",
   "intro": [
-    "Photographed for Mark Hildebrand's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Phoenixville listing in August 2021. Aerial and ground views show a crisp white farmhouse with a screened porch and wooden decks, surrounded by rolling green hills and woods."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1510 State Rd, Phoenixville — photo 1"
+          "alt": "Aerial view of the home among dense trees"
         },
         {
           "n": 2,
           "name": "photo-02",
-          "alt": "1510 State Rd, Phoenixville — photo 2"
+          "alt": "White farmhouse with a wooden staircase to the side entry"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "1510 State Rd, Phoenixville — photo 3"
+          "alt": "Rear of the farmhouse with a screened porch and decks"
         },
         {
           "n": 5,
           "name": "photo-04",
-          "alt": "1510 State Rd, Phoenixville — photo 4"
+          "alt": "Aerial view over rolling green hills and meadows"
         },
         {
           "n": 7,
           "name": "photo-05",
-          "alt": "1510 State Rd, Phoenixville — photo 5"
+          "alt": "Aerial view of the property and surrounding countryside"
         },
         {
           "n": 8,
           "name": "photo-06",
-          "alt": "1510 State Rd, Phoenixville — photo 6"
+          "alt": "Multi-level wooden deck on the back of the house"
         },
         {
           "n": 10,
           "name": "photo-07",
-          "alt": "1510 State Rd, Phoenixville — photo 7"
+          "alt": "Aerial view of green hills and a winding lane"
         },
         {
           "n": 11,
           "name": "photo-08",
-          "alt": "1510 State Rd, Phoenixville — photo 8"
+          "alt": "Garden steps leading up to the house through the trees"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1565-forest-creek-dr-blue-bell",
   title: "1565 Forest Creek Dr, Blue Bell",
   description:
-    "1565 Forest Creek Dr in Blue Bell — listing photography for Rachel Crowl-McGrath, September 2021.",
+    "Real estate photography of 1565 Forest Creek Dr, a colonial with an in-ground pool and expansive lawns in Blue Bell, PA, listed by Rachel Crowl-McGrath and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Rachel Crowl-McGrath's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Blue Bell listing in September 2021. Aerial and ground views show a broad, tree-ringed lawn, a long driveway and a curved in-ground pool with a deck overlooking it.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1565 Forest Creek Dr, Blue Bell — photo 1"),
-    image("main", "02-photo-02.jpg", "1565 Forest Creek Dr, Blue Bell — photo 2"),
-    image("main", "03-photo-03.jpg", "1565 Forest Creek Dr, Blue Bell — photo 3"),
-    image("main", "04-photo-04.jpg", "1565 Forest Creek Dr, Blue Bell — photo 4"),
-    image("main", "05-photo-05.jpg", "1565 Forest Creek Dr, Blue Bell — photo 5"),
-    image("main", "06-photo-06.jpg", "1565 Forest Creek Dr, Blue Bell — photo 6"),
-    image("main", "07-photo-07.jpg", "1565 Forest Creek Dr, Blue Bell — photo 7"),
-    image("main", "08-photo-08.jpg", "1565 Forest Creek Dr, Blue Bell — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the property with its curved in-ground pool"),
+    image("main", "02-photo-02.jpg", "Aerial view of the home and neighbouring tree-lined lots"),
+    image("main", "03-photo-03.jpg", "Colonial home behind a wide, freshly striped lawn"),
+    image("main", "04-photo-04.jpg", "Long driveway leading up to the house through open lawn"),
+    image("main", "05-photo-05.jpg", "Expansive green lawn bordered by mature trees"),
+    image("main", "06-photo-06.jpg", "Open yard with evergreens along the property line"),
+    image("main", "07-photo-07.jpg", "Rear of the home with an in-ground pool and patio"),
+    image("main", "08-photo-08.jpg", "Deck view over flowering plants toward the pool"),
   ],
 };

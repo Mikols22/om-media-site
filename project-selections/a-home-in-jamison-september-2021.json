@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-jamison-september-2021",
-  "title": "A Home in Jamison — September 2021",
+  "title": "A Country Farmhouse and Barn — Jamison",
   "type": "Commercial",
   "locality": "Jamison, PA",
   "industries": [
@@ -10,9 +10,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Jamison, photographed in September 2021.",
+  "description": "Real estate photography of a white country farmhouse with a barn, rolling pastures and stone garden paths in Jamison, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Jamison: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Jamison farmhouse in September 2021. Aerial views show rolling green pastures around the house, and inside there is a checkerboard-floored dining room, a barn with wooden stalls and bright, airy bedrooms."
   ],
   "shoots": [
     {
@@ -27,42 +27,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Jamison — photo 1"
+          "alt": "Aerial view of the farmhouse among rolling green fields and tree lines"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "A home in Jamison — photo 2"
+          "alt": "Aerial view of the white farmhouse with gardens and a circular drive"
         },
         {
           "n": 22,
           "name": "photo-03",
-          "alt": "A home in Jamison — photo 3"
+          "alt": "Aerial view across open pastures and hedgerows"
         },
         {
           "n": 32,
           "name": "photo-04",
-          "alt": "A home in Jamison — photo 4"
+          "alt": "Flagstone garden path with flowering plants overlooking open meadow"
         },
         {
           "n": 42,
           "name": "photo-05",
-          "alt": "A home in Jamison — photo 5"
+          "alt": "Barn interior with wooden stalls and a concrete aisle"
         },
         {
           "n": 52,
           "name": "photo-06",
-          "alt": "A home in Jamison — photo 6"
+          "alt": "Dining room with a black-and-white checkerboard floor and brass chandelier"
         },
         {
           "n": 63,
           "name": "photo-07",
-          "alt": "A home in Jamison — photo 7"
+          "alt": "Bedroom with a quilted bed, wood trim and a wall-mounted TV"
         },
         {
           "n": 73,
           "name": "photo-08",
-          "alt": "A home in Jamison — photo 8"
+          "alt": "Bedroom with tall windows, grey curtains and a ceiling fan"
         }
       ]
     }

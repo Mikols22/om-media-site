@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2810-s-darien-st-philadelphia",
   title: "2810 S Darien St, Philadelphia",
   description:
-    "2810 S Darien St in Philadelphia — listing photography for Juliana Martell, July 2021.",
+    "Real estate photography of 2810 S Darien St, a brick home with a grey kitchen and back patio in Philadelphia, PA, listed by Juliana Martell and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Philadelphia listing in July 2021. The photos show a back patio with an above-ground pool, a grey kitchen with a quartz island, a living room with leather seating and a finished lower level.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2810 S Darien St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "2810 S Darien St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "2810 S Darien St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "2810 S Darien St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "2810 S Darien St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "2810 S Darien St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "2810 S Darien St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "2810 S Darien St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Back patio with an above-ground pool and red umbrella"),
+    image("main", "02-photo-02.jpg", "Brick home with a landscaped rear yard"),
+    image("main", "03-photo-03.jpg", "Dining area with a wood table and grey kitchen"),
+    image("main", "04-photo-04.jpg", "Grey kitchen with a quartz island and pendant lights"),
+    image("main", "05-photo-05.jpg", "Living room with leather sofas and a ceiling fan"),
+    image("main", "06-photo-06.jpg", "Bedroom with a loft bed"),
+    image("main", "07-photo-07.jpg", "Bedroom with a ceiling fan and wood bed"),
+    image("main", "08-photo-08.jpg", "Finished lower level with a sectional sofa"),
   ],
 };

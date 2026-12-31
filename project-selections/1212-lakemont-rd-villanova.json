@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1212 Lakemont Rd in Villanova — listing photography for Ali Ogelsby, July 2021.",
+  "description": "Real estate photography of 1212 Lakemont Rd, a brick home with a covered porch, hot tub deck and terraced grounds in Villanova, PA, listed by Ali Ogelsby and photographed by OM Media.",
   "intro": [
-    "Photographed for Ali Ogelsby's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Villanova listing in July 2021. The photos show a covered dining porch, a hot tub on the deck, a large wood deck with lounge seating and aerial views of the brick home amid lush landscaping."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "1212 Lakemont Rd, Villanova — photo 1"
+          "alt": "Covered porch with a long dining table and ceiling fans"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "1212 Lakemont Rd, Villanova — photo 2"
+          "alt": "Deck with a hot tub overlooking the garden"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "1212 Lakemont Rd, Villanova — photo 3"
+          "alt": "Sitting room with a chaise and bright window"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "1212 Lakemont Rd, Villanova — photo 4"
+          "alt": "Large wood deck with lounge seating beneath a balcony"
         },
         {
           "n": 42,
           "name": "photo-05",
-          "alt": "1212 Lakemont Rd, Villanova — photo 5"
+          "alt": "Aerial view of the home and landscaped grounds"
         },
         {
           "n": 52,
           "name": "photo-06",
-          "alt": "1212 Lakemont Rd, Villanova — photo 6"
+          "alt": "Living room with hardwood floors, a staircase and sofas"
         },
         {
           "n": 62,
           "name": "photo-07",
-          "alt": "1212 Lakemont Rd, Villanova — photo 7"
+          "alt": "Aerial view of the brick home among trees"
         },
         {
           "n": 72,
           "name": "photo-08",
-          "alt": "1212 Lakemont Rd, Villanova — photo 8"
+          "alt": "Bedroom with soft pink walls and a ceiling fan"
         }
       ]
     }

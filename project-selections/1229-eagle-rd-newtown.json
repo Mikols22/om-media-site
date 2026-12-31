@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1229 Eagle Rd in Newtown — listing photography for Gina Spaziano, August 2021.",
+  "description": "Real estate photography of 1229 Eagle Rd, a white farmhouse with a pool, carriage barn and coffered ceilings in Newtown, PA, listed by Gina Spaziano and photographed by OM Media.",
   "intro": [
-    "Photographed for Gina Spaziano's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Newtown listing in August 2021. The photos show a white farmhouse among trees, a stone patio, coffered-ceiling rooms and a pool beside a dark carriage barn."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1229 Eagle Rd, Newtown — photo 1"
+          "alt": "White farmhouse among trees on a curving drive"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "1229 Eagle Rd, Newtown — photo 2"
+          "alt": "Teal bar stools beside a dark wood cabinet"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "1229 Eagle Rd, Newtown — photo 3"
+          "alt": "Stone patio and wall with seating beside the house"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "1229 Eagle Rd, Newtown — photo 4"
+          "alt": "Breakfast nook with a round table and coffered ceiling"
         },
         {
           "n": 42,
           "name": "photo-05",
-          "alt": "1229 Eagle Rd, Newtown — photo 5"
+          "alt": "Bedroom with a coffered ceiling and upholstered headboard"
         },
         {
           "n": 52,
           "name": "photo-06",
-          "alt": "1229 Eagle Rd, Newtown — photo 6"
+          "alt": "Pool in front of a dark carriage barn"
         },
         {
           "n": 62,
           "name": "photo-07",
-          "alt": "1229 Eagle Rd, Newtown — photo 7"
+          "alt": "Carriage barn with a cupola and garage doors"
         },
         {
           "n": 72,
           "name": "photo-08",
-          "alt": "1229 Eagle Rd, Newtown — photo 8"
+          "alt": "Aerial view of the farmhouse and its curving drive"
         }
       ]
     }

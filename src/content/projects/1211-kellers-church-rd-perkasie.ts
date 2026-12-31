@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1211-kellers-church-rd-perkasie",
   title: "1211 Kellers Church Rd, Perkasie",
   description:
-    "1211 Kellers Church Rd in Perkasie — listing photography for Amy Emery, August 2021.",
+    "Real estate photography of 1211 Kellers Church Rd, a stone home with a wood-beamed dining room and views over rolling farmland in Perkasie, PA, listed by Amy Emery and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Amy Emery's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Perkasie listing in August 2021. The photos show a long tree-lined drive, sweeping countryside views, a dining room under a warm wood ceiling and a lower-level game room.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1211 Kellers Church Rd, Perkasie — photo 1"),
-    image("main", "02-photo-02.jpg", "1211 Kellers Church Rd, Perkasie — photo 2"),
-    image("main", "03-photo-03.jpg", "1211 Kellers Church Rd, Perkasie — photo 3"),
-    image("main", "04-photo-04.jpg", "1211 Kellers Church Rd, Perkasie — photo 4"),
-    image("main", "05-photo-05.jpg", "1211 Kellers Church Rd, Perkasie — photo 5"),
-    image("main", "06-photo-06.jpg", "1211 Kellers Church Rd, Perkasie — photo 6"),
-    image("main", "07-photo-07.jpg", "1211 Kellers Church Rd, Perkasie — photo 7"),
-    image("main", "08-photo-08.jpg", "1211 Kellers Church Rd, Perkasie — photo 8"),
+    image("main", "01-photo-01.jpg", "Long driveway through a tree-dotted lawn to the house"),
+    image("main", "02-photo-02.jpg", "Rolling green farmland stretching to the horizon"),
+    image("main", "03-photo-03.jpg", "Dining room with a wood-beamed ceiling, china cabinet and area rug"),
+    image("main", "04-photo-04.jpg", "View through a wood-framed window to a patio dining set"),
+    image("main", "05-photo-05.jpg", "Bedroom with a wood bed, dresser and countryside views"),
+    image("main", "06-photo-06.jpg", "Game room with a pool table and air hockey table"),
+    image("main", "07-photo-07.jpg", "Garden path beside the stone home looking toward the fields"),
+    image("main", "08-photo-08.jpg", "Stone home on a broad lawn under a blue sky"),
   ],
 };

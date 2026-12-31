@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "Santee Mill Rd in Bethlehem — listing photography for Petrina Unger, July 2021.",
+  "description": "Real estate photography of a home with an in-ground pool and diving board on wooded acreage along Santee Mill Rd in Bethlehem, PA, listed by Petrina Unger and photographed by OM Media.",
   "intro": [
-    "Photographed for Petrina Unger's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Bethlehem listing in July 2021. Aerial views show the house tucked into dense woods, with a large pool, patio and lawn surrounding it."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Santee Mill Rd, Bethlehem — photo 1"
+          "alt": "Aerial view of the home surrounded by dense woods"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "Santee Mill Rd, Bethlehem — photo 2"
+          "alt": "Aerial view of the property and wooded hills"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "Santee Mill Rd, Bethlehem — photo 3"
+          "alt": "Aerial view across the treetops to the horizon"
         },
         {
           "n": 6,
           "name": "photo-04",
-          "alt": "Santee Mill Rd, Bethlehem — photo 4"
+          "alt": "Home with a large in-ground pool and patio"
         },
         {
           "n": 8,
           "name": "photo-05",
-          "alt": "Santee Mill Rd, Bethlehem — photo 5"
+          "alt": "Aerial view of the home and pool in the trees"
         },
         {
           "n": 10,
           "name": "photo-06",
-          "alt": "Santee Mill Rd, Bethlehem — photo 6"
+          "alt": "Aerial view of the pool and rear of the house"
         },
         {
           "n": 11,
           "name": "photo-07",
-          "alt": "Santee Mill Rd, Bethlehem — photo 7"
+          "alt": "Lawn and mature trees on the grounds"
         },
         {
           "n": 13,
           "name": "photo-08",
-          "alt": "Santee Mill Rd, Bethlehem — photo 8"
+          "alt": "Pool with diving board and the rear of the home"
         }
       ]
     }

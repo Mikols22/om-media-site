@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "28-w-bridge-st-new-hope",
   title: "28 W Bridge St, New Hope",
   description:
-    "28 W Bridge St in New Hope — listing photography for Caryn Black, August 2021.",
+    "Real estate photography of 28 W Bridge St, a mixed-use building with an outdoor dining patio and Delaware River views in the heart of New Hope, PA, listed by Caryn Black and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -49,25 +49,25 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Caryn Black's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this New Hope listing in June and August 2021. The photos show the white building with its balconies and garden patio, aerial views over town, and the New Hope–Lambertville bridge across the Delaware River.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "28 W Bridge St, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "28 W Bridge St, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "28 W Bridge St, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "28 W Bridge St, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "28 W Bridge St, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "28 W Bridge St, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "28 W Bridge St, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "28 W Bridge St, New Hope — photo 8"),
-    image("s307606", "01-photo-01.jpg", "28 W Bridge St, New Hope — photo 1"),
-    image("s307606", "02-photo-02.jpg", "28 W Bridge St, New Hope — photo 2"),
-    image("s307606", "03-photo-03.jpg", "28 W Bridge St, New Hope — photo 3"),
-    image("s307606", "04-photo-04.jpg", "28 W Bridge St, New Hope — photo 4"),
-    image("s307606", "05-photo-05.jpg", "28 W Bridge St, New Hope — photo 5"),
-    image("s307606", "06-photo-06.jpg", "28 W Bridge St, New Hope — photo 6"),
-    image("s307606", "07-photo-07.jpg", "28 W Bridge St, New Hope — photo 7"),
-    image("s307606", "08-photo-08.jpg", "28 W Bridge St, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "White building with balconies and an awning on W Bridge St"),
+    image("main", "02-photo-02.jpg", "Aerial view of the Delaware River and bridge with wooded hills"),
+    image("main", "03-photo-03.jpg", "Aerial view of the building and its outdoor dining patio"),
+    image("main", "04-photo-04.jpg", "Aerial view over New Hope rooftops toward the river"),
+    image("main", "05-photo-05.jpg", "Storefront with large windows and planters along the sidewalk"),
+    image("main", "06-photo-06.jpg", "Brick patio with a red wooden bench and railings"),
+    image("main", "07-photo-07.jpg", "Outdoor dining patio with umbrellas and a white staircase"),
+    image("main", "08-photo-08.jpg", "Exterior staircase and balconies on the side of the building"),
+    image("s307606", "01-photo-01.jpg", "Delaware River and bridge from above on a sunny day"),
+    image("s307606", "02-photo-02.jpg", "Aerial view of the bridge spanning the river into town"),
+    image("s307606", "03-photo-03.jpg", "Aerial view of the building and surrounding streets"),
+    image("s307606", "04-photo-04.jpg", "Balcony and black awning on the white facade"),
+    image("s307606", "05-photo-05.jpg", "Aerial view of the patio and building from above"),
+    image("s307606", "06-photo-06.jpg", "Building exterior beside the parking area"),
+    image("s307606", "07-photo-07.jpg", "Garden patio with umbrellas and planters"),
+    image("s307606", "08-photo-08.jpg", "Patio and exterior staircase in afternoon sun"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "624-high-st-bethlehem",
   title: "624 High St, Bethlehem",
   description:
-    "624 High St in Bethlehem — listing photography for Sky Kiziltug, July 2021.",
+    "Real estate photography of 624 High St, a white Victorian with bay windows and deep gardens in Bethlehem, PA, listed by Sky Kiziltug and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Sky Kiziltug's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Bethlehem listing in July 2021. Aerial and ground views show a crisp white Victorian with gables, columns and bay windows on a leafy street, with a long garden lawn behind.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "624 High St, Bethlehem — photo 1"),
-    image("main", "02-photo-02.jpg", "624 High St, Bethlehem — photo 2"),
-    image("main", "03-photo-03.jpg", "624 High St, Bethlehem — photo 3"),
-    image("main", "04-photo-04.jpg", "624 High St, Bethlehem — photo 4"),
-    image("main", "05-photo-05.jpg", "624 High St, Bethlehem — photo 5"),
-    image("main", "06-photo-06.jpg", "624 High St, Bethlehem — photo 6"),
-    image("main", "07-photo-07.jpg", "624 High St, Bethlehem — photo 7"),
-    image("main", "08-photo-08.jpg", "624 High St, Bethlehem — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the neighbourhood rooftops and trees"),
+    image("main", "02-photo-02.jpg", "Aerial view of the street of historic homes"),
+    image("main", "03-photo-03.jpg", "Aerial view of the white Victorian among trees"),
+    image("main", "04-photo-04.jpg", "White Victorian with a front porch on High St"),
+    image("main", "05-photo-05.jpg", "Columned porch and gable of the white Victorian"),
+    image("main", "06-photo-06.jpg", "Bay windows and side porch"),
+    image("main", "07-photo-07.jpg", "Rear of the house with a long garden lawn"),
+    image("main", "08-photo-08.jpg", "Back of the Victorian with gables and garden"),
   ],
 };

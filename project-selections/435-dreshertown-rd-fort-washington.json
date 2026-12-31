@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "435 Dreshertown Rd in Fort Washington — listing photography for Wendie Steffens, July 2021.",
+  "description": "Real estate photography of 435 Dreshertown Rd, a stone home with a sunroom overlooking a golf course and a billiards room in Fort Washington, PA, listed by Wendie Steffens and photographed by OM Media.",
   "intro": [
-    "Photographed for Wendie Steffens's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Fort Washington listing in July 2021. The photos show golf course views, a sunroom with a wall of windows, a bedroom under a large arched window and a lower level with a pool table."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "435 Dreshertown Rd, Fort Washington — photo 1"
+          "alt": "Aerial view over a golf course and green landscape"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "435 Dreshertown Rd, Fort Washington — photo 2"
+          "alt": "Sunroom with a wall of windows overlooking the greens"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "435 Dreshertown Rd, Fort Washington — photo 3"
+          "alt": "Bathroom with wood cabinetry and a glass shower"
         },
         {
           "n": 29,
           "name": "photo-04",
-          "alt": "435 Dreshertown Rd, Fort Washington — photo 4"
+          "alt": "Bedroom with a large arched window and patterned quilt"
         },
         {
           "n": 38,
           "name": "photo-05",
-          "alt": "435 Dreshertown Rd, Fort Washington — photo 5"
+          "alt": "Billiards room with a red pool table and tile floor"
         },
         {
           "n": 47,
           "name": "photo-06",
-          "alt": "435 Dreshertown Rd, Fort Washington — photo 6"
+          "alt": "Tiled shower with a rainfall showerhead"
         },
         {
           "n": 57,
           "name": "photo-07",
-          "alt": "435 Dreshertown Rd, Fort Washington — photo 7"
+          "alt": "Stone home with a red front door and gardens"
         },
         {
           "n": 66,
           "name": "photo-08",
-          "alt": "435 Dreshertown Rd, Fort Washington — photo 8"
+          "alt": "Home and garage set among tall trees"
         }
       ]
     }

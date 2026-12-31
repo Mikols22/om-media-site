@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2324-parrish-st-philadelphia",
   title: "2324 Parrish St, Philadelphia",
   description:
-    "2324 Parrish St in Philadelphia — listing photography for Sky Kiziltug, August 2021.",
+    "Real estate photography of 2324 Parrish St, a brick rowhome with a spiral staircase, exposed brick and bay windows in Philadelphia, PA, listed by Sky Kiziltug and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Sky Kiziltug's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Philadelphia listing in August 2021. The photos show a classic brick exterior, an open living space with a black spiral staircase and exposed brick, and teal-walled rooms with bright bay windows.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2324 Parrish St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "2324 Parrish St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "2324 Parrish St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "2324 Parrish St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "2324 Parrish St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "2324 Parrish St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "2324 Parrish St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "2324 Parrish St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick rowhome entry with a pale green door"),
+    image("main", "02-photo-02.jpg", "Bedroom with knotty pine cabinetry and a green bedspread"),
+    image("main", "03-photo-03.jpg", "Open living area with exposed brick, a black spiral staircase and track lighting"),
+    image("main", "04-photo-04.jpg", "Sitting room with teal walls, a bay window and ceiling fan"),
+    image("main", "05-photo-05.jpg", "Brick corner exterior on a neighbourhood street"),
+    image("main", "06-photo-06.jpg", "Teal room with a bay window and a reading chair"),
+    image("main", "07-photo-07.jpg", "Kitchen with wood cabinets and white appliances"),
+    image("main", "08-photo-08.jpg", "Living room with guitars on the wall and a leather chair"),
   ],
 };

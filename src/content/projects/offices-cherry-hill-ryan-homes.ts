@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "offices-cherry-hill-ryan-homes",
   title: "Offices — Cherry Hill",
   description:
-    "A regional office in Cherry Hill for Ryan Homes — the building, the workspaces and the warehouse.",
+    "Commercial photography of the Ryan Homes regional office in Cherry Hill, NJ — the building, workspaces and warehouse — photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "A practical record of a working office: the frontage, the desks and the storage behind.",
+    "OM Media photographed this Ryan Homes office in Cherry Hill in September 2021. The photos cover the brick building and grounds, a bright reception area, colourful private offices and a well-organised warehouse.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Offices — Cherry Hill — photo 1"),
-    image("main", "02-photo-02.jpg", "Offices — Cherry Hill — photo 2"),
-    image("main", "03-photo-03.jpg", "Offices — Cherry Hill — photo 3"),
-    image("main", "04-photo-04.jpg", "Offices — Cherry Hill — photo 4"),
-    image("main", "05-photo-05.jpg", "Offices — Cherry Hill — photo 5"),
-    image("main", "06-photo-06.jpg", "Offices — Cherry Hill — photo 6"),
-    image("main", "07-photo-07.jpg", "Offices — Cherry Hill — photo 7"),
-    image("main", "08-photo-08.jpg", "Offices — Cherry Hill — photo 8"),
+    image("main", "01-photo-01.jpg", "Single-storey brick office building with a landscaped lawn and walkway"),
+    image("main", "02-photo-02.jpg", "Reception area with a curved desk and office chairs"),
+    image("main", "03-photo-03.jpg", "Private office with vivid green walls and pink filing cabinets"),
+    image("main", "04-photo-04.jpg", "Office with dark filing cabinets, a wood door and a wall calendar"),
+    image("main", "05-photo-05.jpg", "Warehouse with metal shelving, supply carts and storage bins"),
+    image("main", "06-photo-06.jpg", "Workstation with dual computer monitors and an orange accent wall"),
+    image("main", "07-photo-07.jpg", "Private office with an L-shaped desk, office chair and filing cabinet"),
+    image("main", "08-photo-08.jpg", "Side of the brick building with a large warehouse door under tall trees"),
   ],
 };

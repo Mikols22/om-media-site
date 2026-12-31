@@ -1,6 +1,6 @@
 {
   "slug": "woodworking-shop-washington-crossing",
-  "title": "A Woodworking Shop — Washington Crossing",
+  "title": "A Custom Woodworking Studio — Washington Crossing",
   "type": "Commercial",
   "locality": "Washington Crossing, PA",
   "industries": [
@@ -10,9 +10,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A woodworker's shop in Washington Crossing — the benches, the machines and the maker at work.",
+  "description": "Commercial photography of a custom woodworking studio in Washington Crossing, PA — the benches, machinery and craftsman at work — photographed by OM Media.",
   "intro": [
-    "A workshop photographed for the craftsman who runs it: the space, the tools and the hands-on work."
+    "OM Media photographed this Washington Crossing woodworking shop in August 2021. The photos show a bright, organised workshop with industrial machinery, a CNC router and the maker assembling and finishing pieces by hand."
   ],
   "shoots": [
     {
@@ -27,42 +27,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Woodworking Shop — Washington Crossing — photo 1"
+          "alt": "Bright workshop with workbenches, tool walls and a polished floor"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A Woodworking Shop — Washington Crossing — photo 2"
+          "alt": "Shop floor with machinery, dust collection and storage"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "A Woodworking Shop — Washington Crossing — photo 3"
+          "alt": "Industrial edgebanding machine in the workshop"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "A Woodworking Shop — Washington Crossing — photo 4"
+          "alt": "CNC router table with blue gantry and vacuum hoses"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "A Woodworking Shop — Washington Crossing — photo 5"
+          "alt": "Craftsman assembling a white cabinet box"
         },
         {
           "n": 24,
           "name": "photo-06",
-          "alt": "A Woodworking Shop — Washington Crossing — photo 6"
+          "alt": "Edgebander and work area with wood panels"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "A Woodworking Shop — Washington Crossing — photo 7"
+          "alt": "Craftsman finishing a white panel at the bench"
         },
         {
           "n": 33,
           "name": "photo-08",
-          "alt": "A Woodworking Shop — Washington Crossing — photo 8"
+          "alt": "Craftsman at work in a side room of the shop"
         }
       ]
     }

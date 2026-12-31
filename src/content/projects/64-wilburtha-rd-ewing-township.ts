@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "64-wilburtha-rd-ewing-township",
   title: "64 Wilburtha Rd, Ewing Township",
   description:
-    "64 Wilburtha Rd in Ewing Township — listing photography for Stefan Dahlmark, August 2021.",
+    "Real estate photography of 64 Wilburtha Rd, a home with an in-ground pool, garden cottage and wooded lot in Ewing Township, NJ, listed by Stefan Dahlmark and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stefan Dahlmark's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Ewing Township listing in August 2021. The photos show a tree-lined drive, a stone path to a charming garden cottage, an open kitchen and living space and a pool patio with umbrella dining.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "64 Wilburtha Rd, Ewing Township — photo 1"),
-    image("main", "02-photo-02.jpg", "64 Wilburtha Rd, Ewing Township — photo 2"),
-    image("main", "03-photo-03.jpg", "64 Wilburtha Rd, Ewing Township — photo 3"),
-    image("main", "04-photo-04.jpg", "64 Wilburtha Rd, Ewing Township — photo 4"),
-    image("main", "05-photo-05.jpg", "64 Wilburtha Rd, Ewing Township — photo 5"),
-    image("main", "06-photo-06.jpg", "64 Wilburtha Rd, Ewing Township — photo 6"),
-    image("main", "07-photo-07.jpg", "64 Wilburtha Rd, Ewing Township — photo 7"),
-    image("main", "08-photo-08.jpg", "64 Wilburtha Rd, Ewing Township — photo 8"),
+    image("main", "01-photo-01.jpg", "Bedroom with a canopy bed and sitting area"),
+    image("main", "02-photo-02.jpg", "Driveway curving through mature trees"),
+    image("main", "03-photo-03.jpg", "Tree-shaded lane leading onto the property"),
+    image("main", "04-photo-04.jpg", "Stone path to a garden cottage with a red door"),
+    image("main", "05-photo-05.jpg", "Open kitchen and living space with a dark beamed ceiling"),
+    image("main", "06-photo-06.jpg", "Bedroom with hardwood floors and a dresser"),
+    image("main", "07-photo-07.jpg", "Home office with black-framed windows and a ceiling fan"),
+    image("main", "08-photo-08.jpg", "Pool patio with an umbrella dining set"),
   ],
 };

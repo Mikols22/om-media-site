@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "396-king-rd-doylestown",
   title: "396 King Rd, Doylestown",
   description:
-    "396 King Rd in Doylestown — listing photography for Kurt Marhefka, August 2021.",
+    "Real estate photography of 396 King Rd, a stone home with an in-ground pool and countryside views in Doylestown, PA, listed by Kurt Marhefka and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Kurt Marhefka's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Doylestown listing in August 2021. The photos show a stone-columned entry, an aerial of the home and its free-form pool, a white kitchen with a statement hood and a lawn that opens to rolling fields.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "396 King Rd, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "396 King Rd, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "396 King Rd, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "396 King Rd, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "396 King Rd, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "396 King Rd, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "396 King Rd, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "396 King Rd, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the home with its free-form in-ground pool and landscaping"),
+    image("main", "02-photo-02.jpg", "Stone-columned covered entry with a wide walkway"),
+    image("main", "03-photo-03.jpg", "Kitchen with light wood cabinets and a sliding glass door"),
+    image("main", "04-photo-04.jpg", "Kitchen with white cabinets, a dark range hood and window valance"),
+    image("main", "05-photo-05.jpg", "Room with a pool table and large windows"),
+    image("main", "06-photo-06.jpg", "Bathroom with a white vanity, mirror and wall art"),
+    image("main", "07-photo-07.jpg", "In-ground pool with lounge chairs and a yellow umbrella"),
+    image("main", "08-photo-08.jpg", "Green lawn opening to rolling fields and distant trees"),
   ],
 };

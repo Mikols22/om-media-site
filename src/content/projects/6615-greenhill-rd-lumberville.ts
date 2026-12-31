@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "6615-greenhill-rd-lumberville",
   title: "6615 Greenhill Rd, Lumberville",
   description:
-    "6615 Greenhill Rd in Lumberville — listing photography for Beth Danese, September 2021.",
+    "Real estate photography of 6615 Greenhill Rd, a white farmhouse with a pool and Delaware River views in Lumberville, PA, listed by Beth Danese and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Beth Danese's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Lumberville listing in September 2021. Highlights include sweeping river-valley views, a sleek pool, a black-and-white modern farmhouse interior and a tiled walk-in shower.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "6615 Greenhill Rd, Lumberville — photo 1"),
-    image("main", "02-photo-02.jpg", "6615 Greenhill Rd, Lumberville — photo 2"),
-    image("main", "03-photo-03.jpg", "6615 Greenhill Rd, Lumberville — photo 3"),
-    image("main", "04-photo-04.jpg", "6615 Greenhill Rd, Lumberville — photo 4"),
-    image("main", "05-photo-05.jpg", "6615 Greenhill Rd, Lumberville — photo 5"),
-    image("main", "06-photo-06.jpg", "6615 Greenhill Rd, Lumberville — photo 6"),
-    image("main", "07-photo-07.jpg", "6615 Greenhill Rd, Lumberville — photo 7"),
-    image("main", "08-photo-08.jpg", "6615 Greenhill Rd, Lumberville — photo 8"),
+    image("main", "01-photo-01.jpg", "White farmhouse with a covered front porch among mature trees"),
+    image("main", "02-photo-02.jpg", "Aerial view of the Delaware River winding through the valley"),
+    image("main", "03-photo-03.jpg", "Aerial view of the home with its rectangular pool and gardens"),
+    image("main", "04-photo-04.jpg", "Dining room with a modern chandelier and black-framed doors"),
+    image("main", "05-photo-05.jpg", "Living room with white sofas, blue pillows and black window frames"),
+    image("main", "06-photo-06.jpg", "Bedroom with a vaulted ceiling, chandelier and black-framed doors"),
+    image("main", "07-photo-07.jpg", "Walk-in shower with white subway tile and brass fixtures"),
+    image("main", "08-photo-08.jpg", "Front of the farmhouse and attached garage under bare branches"),
   ],
 };

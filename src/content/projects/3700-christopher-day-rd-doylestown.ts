@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3700-christopher-day-rd-doylestown",
   title: "3700 Christopher Day Rd, Doylestown",
   description:
-    "3700 Christopher Day Rd in Doylestown — listing photography for Robyn O'Hara, September 2021.",
+    "Real estate photography of 3700 Christopher Day Rd, a colonial with a front porch and white picket fence in Doylestown, PA, listed by Robyn O'Hara and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Robyn O'Hara's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Doylestown listing in September 2021. The photos show a crisp white kitchen, a shuttered dining room under a chandelier, a finished lower-level family room and a string-lit back patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3700 Christopher Day Rd, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "3700 Christopher Day Rd, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "3700 Christopher Day Rd, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "3700 Christopher Day Rd, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "3700 Christopher Day Rd, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "3700 Christopher Day Rd, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "3700 Christopher Day Rd, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "3700 Christopher Day Rd, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-storey colonial with a covered front porch and white picket fence on a quiet Doylestown street"),
+    image("main", "02-photo-02.jpg", "Dining room with a chandelier, hardwood floors and white plantation shutters"),
+    image("main", "03-photo-03.jpg", "White kitchen with a stone tile backsplash, gas cooktop and stainless range hood"),
+    image("main", "04-photo-04.jpg", "Paved back patio with outdoor seating under string lights beside vinyl siding"),
+    image("main", "05-photo-05.jpg", "Finished lower-level family room with a sectional sofa and built-in bookshelves"),
+    image("main", "06-photo-06.jpg", "Bathroom with a dark wood vanity, white countertop and glass-enclosed shower"),
+    image("main", "07-photo-07.jpg", "Laundry room with a front-loading washer, white cabinetry and open shelving"),
+    image("main", "08-photo-08.jpg", "Rear driveway leading to a detached two-car garage behind a white vinyl fence"),
   ],
 };

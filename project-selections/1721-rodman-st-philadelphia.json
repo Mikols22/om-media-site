@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1721 Rodman St in Philadelphia — listing photography for Patricia Royston, September 2021.",
+  "description": "Real estate photography of 1721 Rodman St, a city home with an exposed-brick living room, private balcony and skyline views in Philadelphia, PA, listed by Patricia Royston and photographed by OM Media.",
   "intro": [
-    "Photographed for Patricia Royston's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Philadelphia listing in September 2021. The photos pair an exposed-brick living room and four-poster bedroom with a leafy balcony, city skyline views and the historic streets nearby."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1721 Rodman St, Philadelphia — photo 1"
+          "alt": "Small balcony with a hanging hammock chair and lush potted plants"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "1721 Rodman St, Philadelphia — photo 2"
+          "alt": "Elevated view over Philadelphia rooftops toward the city skyline"
         },
         {
           "n": 21,
           "name": "photo-03",
-          "alt": "1721 Rodman St, Philadelphia — photo 3"
+          "alt": "Living room with an exposed brick wall, teal sofa, cowhide rug and hardwood floors"
         },
         {
           "n": 31,
           "name": "photo-04",
-          "alt": "1721 Rodman St, Philadelphia — photo 4"
+          "alt": "Bathroom with a dark wood vanity, white sink and oval framed mirror"
         },
         {
           "n": 41,
           "name": "photo-05",
-          "alt": "1721 Rodman St, Philadelphia — photo 5"
+          "alt": "Bedroom with a four-poster bed, hardwood floors and a bright window"
         },
         {
           "n": 51,
           "name": "photo-06",
-          "alt": "1721 Rodman St, Philadelphia — photo 6"
+          "alt": "Brick-lined residential street with trees and window boxes"
         },
         {
           "n": 61,
           "name": "photo-07",
-          "alt": "1721 Rodman St, Philadelphia — photo 7"
+          "alt": "Nearby city street lined with historic stone buildings and green banners"
         },
         {
           "n": 71,
           "name": "photo-08",
-          "alt": "1721 Rodman St, Philadelphia — photo 8"
+          "alt": "Street corner with a historic building and hanging banners under a blue sky"
         }
       ]
     }

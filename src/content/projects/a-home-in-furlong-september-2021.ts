@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-furlong-september-2021",
-  title: "A Home in Furlong — September 2021",
+  title: "A Light-Filled Townhome — Furlong",
   description:
-    "A home in Furlong, photographed in September 2021.",
+    "Real estate photography of a light-filled townhome with two fireplaces and a finished lower level in Furlong, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,17 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Furlong: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Furlong townhome in September 2021. The photos show a chandelier-lit dining room, a home office and family room each with a fireplace, a sunny breakfast nook and a finished lower level.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Furlong — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Furlong — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Furlong — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Furlong — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Furlong — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Furlong — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Furlong — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Furlong — photo 8"),
+    image("main", "01-photo-01.jpg", "Row of townhomes with two-car garages and a paved drive"),
+    image("main", "02-photo-02.jpg", "Dining room with a chandelier, wainscoting and hardwood floors"),
+    image("main", "03-photo-03.jpg", "Home office with a white fireplace mantel and tall windows"),
+    image("main", "04-photo-04.jpg", "Breakfast nook with white cabinetry, a round table and garden views"),
+    image("main", "05-photo-05.jpg", "Family room with a corner fireplace, ceiling fan and large windows"),
+    image("main", "06-photo-06.jpg", "Bedroom with a ceiling fan and a wall of bright windows"),
+    image("main", "07-photo-07.jpg", "Bedroom with a deep teal accent wall and wooden furniture"),
+    image("main", "08-photo-08.jpg", "Finished lower level with carpet, a staircase and open play space"),
   ],
 };

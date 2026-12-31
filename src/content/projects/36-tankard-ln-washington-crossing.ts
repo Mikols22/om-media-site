@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "36-tankard-ln-washington-crossing",
   title: "36 Tankard Ln, Washington Crossing",
   description:
-    "36 Tankard Ln in Washington Crossing — listing photography for Cary Simons, September 2021.",
+    "Real estate photography of 36 Tankard Ln, a home with a finished lower-level bar and family room in Washington Crossing, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,16 +43,16 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Washington Crossing listing in September 2021. The photos show a dining room with a chandelier, a cosy bedroom and a finished lower level with a wood-ceilinged bar and family room, plus a deck over the back lawn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "36 Tankard Ln, Washington Crossing — photo 1"),
-    image("main", "02-photo-02.jpg", "36 Tankard Ln, Washington Crossing — photo 2"),
-    image("main", "03-photo-03.jpg", "36 Tankard Ln, Washington Crossing — photo 3"),
-    image("main", "04-photo-04.jpg", "36 Tankard Ln, Washington Crossing — photo 4"),
-    image("main", "05-photo-05.jpg", "36 Tankard Ln, Washington Crossing — photo 5"),
-    image("main", "06-photo-06.jpg", "36 Tankard Ln, Washington Crossing — photo 6"),
-    image("main", "07-photo-07.jpg", "36 Tankard Ln, Washington Crossing — photo 7"),
+    image("main", "01-photo-01.jpg", "Dining room with a round table, chandelier and dark wood floors"),
+    image("main", "02-photo-02.jpg", "Bathroom with white wainscoting, a vanity and shower"),
+    image("main", "03-photo-03.jpg", "Bedroom with a ceiling fan, blue bedding and wall-mounted TV"),
+    image("main", "04-photo-04.jpg", "Upstairs hallway with a dark wood stair railing and pendant light"),
+    image("main", "05-photo-05.jpg", "Lower-level family room with leather sofas and a wall-mounted TV"),
+    image("main", "06-photo-06.jpg", "Basement bar with a wood-plank ceiling, bar stools and lounge area"),
+    image("main", "07-photo-07.jpg", "Rear of the home with twin chimneys, a deck and back lawn"),
   ],
 };

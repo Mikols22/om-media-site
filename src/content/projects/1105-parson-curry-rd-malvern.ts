@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1105-parson-curry-rd-malvern",
   title: "1105 Parson Curry Rd, Malvern",
   description:
-    "1105 Parson Curry Rd in Malvern — listing photography for Mark Hildebrand, August 2021.",
+    "Real estate photography of 1105 Parson Curry Rd, a colonial with a wood-cabinet chef's kitchen and spa bath on landscaped grounds in Malvern, PA, listed by Mark Hildebrand and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Mark Hildebrand's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Malvern listing in August 2021. The photos show an arched portico entry, a kitchen with warm wood cabinetry and a professional range, a soaking tub beside a glass shower and the home set above a curving drive.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1105 Parson Curry Rd, Malvern — photo 1"),
-    image("main", "02-photo-02.jpg", "1105 Parson Curry Rd, Malvern — photo 2"),
-    image("main", "03-photo-03.jpg", "1105 Parson Curry Rd, Malvern — photo 3"),
-    image("main", "04-photo-04.jpg", "1105 Parson Curry Rd, Malvern — photo 4"),
-    image("main", "05-photo-05.jpg", "1105 Parson Curry Rd, Malvern — photo 5"),
-    image("main", "06-photo-06.jpg", "1105 Parson Curry Rd, Malvern — photo 6"),
-    image("main", "07-photo-07.jpg", "1105 Parson Curry Rd, Malvern — photo 7"),
-    image("main", "08-photo-08.jpg", "1105 Parson Curry Rd, Malvern — photo 8"),
+    image("main", "01-photo-01.jpg", "Arched portico entry with a wood front door and ornamental grasses"),
+    image("main", "02-photo-02.jpg", "Kitchen with warm wood cabinetry, a plate rack and professional range"),
+    image("main", "03-photo-03.jpg", "Kitchen with dark granite counters, wood cabinets and large windows"),
+    image("main", "04-photo-04.jpg", "Bright empty room with carpet and white trim"),
+    image("main", "05-photo-05.jpg", "Home office with French doors and hardwood floors"),
+    image("main", "06-photo-06.jpg", "Office with a wood desk, large windows and wall-mounted TV"),
+    image("main", "07-photo-07.jpg", "Soaking tub beneath tall windows beside a glass shower"),
+    image("main", "08-photo-08.jpg", "Colonial with a wraparound porch and garage above a curving drive"),
   ],
 };

@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1105 Parson Curry Rd in Malvern — listing photography for Mark Hildebrand, August 2021.",
+  "description": "Real estate photography of 1105 Parson Curry Rd, a colonial with a wood-cabinet chef's kitchen and spa bath on landscaped grounds in Malvern, PA, listed by Mark Hildebrand and photographed by OM Media.",
   "intro": [
-    "Photographed for Mark Hildebrand's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Malvern listing in August 2021. The photos show an arched portico entry, a kitchen with warm wood cabinetry and a professional range, a soaking tub beside a glass shower and the home set above a curving drive."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1105 Parson Curry Rd, Malvern — photo 1"
+          "alt": "Arched portico entry with a wood front door and ornamental grasses"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "1105 Parson Curry Rd, Malvern — photo 2"
+          "alt": "Kitchen with warm wood cabinetry, a plate rack and professional range"
         },
         {
           "n": 23,
           "name": "photo-03",
-          "alt": "1105 Parson Curry Rd, Malvern — photo 3"
+          "alt": "Kitchen with dark granite counters, wood cabinets and large windows"
         },
         {
           "n": 34,
           "name": "photo-04",
-          "alt": "1105 Parson Curry Rd, Malvern — photo 4"
+          "alt": "Bright empty room with carpet and white trim"
         },
         {
           "n": 46,
           "name": "photo-05",
-          "alt": "1105 Parson Curry Rd, Malvern — photo 5"
+          "alt": "Home office with French doors and hardwood floors"
         },
         {
           "n": 57,
           "name": "photo-06",
-          "alt": "1105 Parson Curry Rd, Malvern — photo 6"
+          "alt": "Office with a wood desk, large windows and wall-mounted TV"
         },
         {
           "n": 68,
           "name": "photo-07",
-          "alt": "1105 Parson Curry Rd, Malvern — photo 7"
+          "alt": "Soaking tub beneath tall windows beside a glass shower"
         },
         {
           "n": 79,
           "name": "photo-08",
-          "alt": "1105 Parson Curry Rd, Malvern — photo 8"
+          "alt": "Colonial with a wraparound porch and garage above a curving drive"
         }
       ]
     }

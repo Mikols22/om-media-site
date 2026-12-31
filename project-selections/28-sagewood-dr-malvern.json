@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "28 Sagewood Dr in Malvern — listing photography for Cary Simons, August 2021.",
+  "description": "Real estate photography of 28 Sagewood Dr, a home with a two-storey living room, stone fireplace and community tennis and fitness amenities in Malvern, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Malvern listing in August 2021. The photos show a soaring two-storey living room with hardwood floors, a stone fireplace, a blue-walled bath with a soaking tub and the community's tennis court and fitness centre."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "28 Sagewood Dr, Malvern — photo 1"
+          "alt": "Community tennis court bordered by trees"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "28 Sagewood Dr, Malvern — photo 2"
+          "alt": "Front entry with a dark door opening onto hardwood floors"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "28 Sagewood Dr, Malvern — photo 3"
+          "alt": "Two-storey living room with hardwood floors and tall windows"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "28 Sagewood Dr, Malvern — photo 4"
+          "alt": "Bedroom with blue walls and grey carpet"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "28 Sagewood Dr, Malvern — photo 5"
+          "alt": "Bedroom with a ceiling fan and double closet"
         },
         {
           "n": 33,
           "name": "photo-06",
-          "alt": "28 Sagewood Dr, Malvern — photo 6"
+          "alt": "Bathroom with blue walls, a soaking tub and double vanity"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "28 Sagewood Dr, Malvern — photo 7"
+          "alt": "Living room with a stone fireplace and vaulted ceiling"
         },
         {
           "n": 46,
           "name": "photo-08",
-          "alt": "28 Sagewood Dr, Malvern — photo 8"
+          "alt": "Community fitness centre with weights and benches"
         }
       ]
     }

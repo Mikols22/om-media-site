@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "402-washington-crossing-pennington-rd-titusville",
   title: "402 Washington Crossing Pennington Rd, Titusville",
   description:
-    "402 Washington Crossing Pennington Rd in Titusville — listing photography for Gina Spaziano, July 2021.",
+    "Real estate photography of 402 Washington Crossing Pennington Rd, a brick ranch with a sunroom and pool in Titusville, NJ, listed by Gina Spaziano and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Gina Spaziano's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Titusville listing in July 2021. The photos show a brick ranch on a green lawn, a dining room with garden views, a cosy family room and an aerial of the in-ground pool.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "402 Washington Crossing Pennington Rd, Titusville — photo 1"),
-    image("main", "02-photo-02.jpg", "402 Washington Crossing Pennington Rd, Titusville — photo 2"),
-    image("main", "03-photo-03.jpg", "402 Washington Crossing Pennington Rd, Titusville — photo 3"),
-    image("main", "04-photo-04.jpg", "402 Washington Crossing Pennington Rd, Titusville — photo 4"),
-    image("main", "05-photo-05.jpg", "402 Washington Crossing Pennington Rd, Titusville — photo 5"),
-    image("main", "06-photo-06.jpg", "402 Washington Crossing Pennington Rd, Titusville — photo 6"),
-    image("main", "07-photo-07.jpg", "402 Washington Crossing Pennington Rd, Titusville — photo 7"),
-    image("main", "08-photo-08.jpg", "402 Washington Crossing Pennington Rd, Titusville — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick ranch home on a sloping green lawn"),
+    image("main", "02-photo-02.jpg", "Entry with a chandelier and view to a brick fireplace"),
+    image("main", "03-photo-03.jpg", "Dining room with a ceiling fan and bright windows"),
+    image("main", "04-photo-04.jpg", "Bathroom with pink tile and a wood door"),
+    image("main", "05-photo-05.jpg", "Family room with a recliner sofa and ceiling fan"),
+    image("main", "06-photo-06.jpg", "Brick ranch with a sunroom and lawn"),
+    image("main", "07-photo-07.jpg", "Side lawn with trees and a garden"),
+    image("main", "08-photo-08.jpg", "Overhead aerial view of the home and pool"),
   ],
 };

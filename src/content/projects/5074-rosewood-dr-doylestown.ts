@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "5074-rosewood-dr-doylestown",
   title: "5074 Rosewood Dr, Doylestown",
   description:
-    "5074 Rosewood Dr in Doylestown — listing photography for Robyn O'Hara, September 2021.",
+    "Real estate photography of 5074 Rosewood Dr, a stone-front townhome with hardwood floors and a patio overlooking open space in Doylestown, PA, listed by Robyn O'Hara and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Robyn O'Hara's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Doylestown listing in September 2021. The photos show a stone-faced entry, an open kitchen and family room with hardwood floors, comfortable bedrooms and a patio looking out to green open space.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "5074 Rosewood Dr, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "5074 Rosewood Dr, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "5074 Rosewood Dr, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "5074 Rosewood Dr, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "5074 Rosewood Dr, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "5074 Rosewood Dr, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "5074 Rosewood Dr, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "5074 Rosewood Dr, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone-front townhome with a garage and landscaped front walk"),
+    image("main", "02-photo-02.jpg", "Stone entry with a dark green door framed by shrubs"),
+    image("main", "03-photo-03.jpg", "Dining area with a wood table beside a bright open kitchen"),
+    image("main", "04-photo-04.jpg", "Family room with a ceiling fan, sofas and hardwood floors"),
+    image("main", "05-photo-05.jpg", "Primary bedroom with a ceiling fan, patterned bedding and carpet"),
+    image("main", "06-photo-06.jpg", "Bedroom with a ceiling fan, wood dresser and closet"),
+    image("main", "07-photo-07.jpg", "Bathroom with a soaking tub, vanity and patterned shower curtain"),
+    image("main", "08-photo-08.jpg", "Side patio with a blue umbrella overlooking open green space"),
   ],
 };

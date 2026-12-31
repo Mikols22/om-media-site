@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "river-rd-new-hope",
   title: "River Rd, New Hope",
   description:
-    "River Rd in New Hope — listing photography for Louise Williamson, July 2021.",
+    "Real estate photography of a home on River Rd near the Delaware River with a fireplace living room and garden paths in New Hope, PA, listed by Louise Williamson and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Louise Williamson's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this New Hope listing in July 2021. The photos show the Delaware River nearby, a garden gate, a blue living room with a fireplace and built-ins, and bright rooms with hardwood floors.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "River Rd, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "River Rd, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "River Rd, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "River Rd, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "River Rd, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "River Rd, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "River Rd, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "River Rd, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Delaware River curving between wooded banks"),
+    image("main", "02-photo-02.jpg", "Garden gate and path beside the house"),
+    image("main", "03-photo-03.jpg", "Wooded view toward the river"),
+    image("main", "04-photo-04.jpg", "Built-in shelves and white cabinetry"),
+    image("main", "05-photo-05.jpg", "Living room with a fireplace, built-in bookshelves and blue walls"),
+    image("main", "06-photo-06.jpg", "Dining area with a round table and garden views"),
+    image("main", "07-photo-07.jpg", "Bedroom with white bedding and a rocking chair"),
+    image("main", "08-photo-08.jpg", "Sitting area with a stone wall and patterned rug"),
   ],
 };

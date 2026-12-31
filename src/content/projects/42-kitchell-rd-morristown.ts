@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "42-kitchell-rd-morristown",
   title: "42 Kitchell Rd, Morristown",
   description:
-    "42 Kitchell Rd in Morristown — listing photography for Jon Buryk, June 2021.",
+    "Real estate photography of 42 Kitchell Rd, a colonial with a chef's kitchen and stone patio on parklike grounds in Morristown, NJ, listed by Jon Buryk and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jon Buryk's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Morristown listing in June 2021. The photos show the home behind a striped lawn, a kitchen with a professional range and island, elegant living spaces and a stone patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "42 Kitchell Rd, Morristown — photo 1"),
-    image("main", "02-photo-02.jpg", "42 Kitchell Rd, Morristown — photo 2"),
-    image("main", "03-photo-03.jpg", "42 Kitchell Rd, Morristown — photo 3"),
-    image("main", "04-photo-04.jpg", "42 Kitchell Rd, Morristown — photo 4"),
-    image("main", "05-photo-05.jpg", "42 Kitchell Rd, Morristown — photo 5"),
-    image("main", "06-photo-06.jpg", "42 Kitchell Rd, Morristown — photo 6"),
-    image("main", "07-photo-07.jpg", "42 Kitchell Rd, Morristown — photo 7"),
-    image("main", "08-photo-08.jpg", "42 Kitchell Rd, Morristown — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home behind a freshly striped lawn"),
+    image("main", "02-photo-02.jpg", "Living room with a built-in bar cabinet and French doors"),
+    image("main", "03-photo-03.jpg", "Kitchen with a professional range and island"),
+    image("main", "04-photo-04.jpg", "Sitting room with green walls and a pendant light"),
+    image("main", "05-photo-05.jpg", "Hallway view to a dining area"),
+    image("main", "06-photo-06.jpg", "Decorative ceiling medallion and pendant"),
+    image("main", "07-photo-07.jpg", "Home behind mature trees and lawn"),
+    image("main", "08-photo-08.jpg", "Stone patio with a white railing"),
   ],
 };

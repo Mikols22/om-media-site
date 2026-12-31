@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1212 Township Line Rd in Hilltown Township — listing photography for Sky Kiziltug, September 2021.",
+  "description": "Real estate photography of 1212 Township Line Rd, a stone manor home with a pool, pond and game room in Hilltown Township, PA, listed by Sky Kiziltug and photographed by OM Media.",
   "intro": [
-    "Photographed for Sky Kiziltug's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Hilltown Township listing in September 2021. The photos range from a dusk view of the illuminated stone manor and an aerial of its pool and pond to a billiards room, an ornate fireplace and a chef's kitchen."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1212 Township Line Rd, Hilltown Township — photo 1"
+          "alt": "Living room with a vaulted ceiling, ceiling fan and black leather seating"
         },
         {
           "n": 16,
           "name": "photo-02",
-          "alt": "1212 Township Line Rd, Hilltown Township — photo 2"
+          "alt": "Game room with a pool table, patterned rug and columns"
         },
         {
           "n": 31,
           "name": "photo-03",
-          "alt": "1212 Township Line Rd, Hilltown Township — photo 3"
+          "alt": "Bedroom with a ceiling fan, wall-mounted TV and soft green walls"
         },
         {
           "n": 46,
           "name": "photo-04",
-          "alt": "1212 Township Line Rd, Hilltown Township — photo 4"
+          "alt": "Bathroom vanity with a dark countertop, framed mirror and window"
         },
         {
           "n": 61,
           "name": "photo-05",
-          "alt": "1212 Township Line Rd, Hilltown Township — photo 5"
+          "alt": "Ornate white fireplace mantel beneath a gold sunburst mirror"
         },
         {
           "n": 76,
           "name": "photo-06",
-          "alt": "1212 Township Line Rd, Hilltown Township — photo 6"
+          "alt": "Kitchen with dark cabinetry, a large island and stainless appliances"
         },
         {
           "n": 91,
           "name": "photo-07",
-          "alt": "1212 Township Line Rd, Hilltown Township — photo 7"
+          "alt": "Aerial view of the property with a swimming pool, pond and wooded grounds"
         },
         {
           "n": 106,
           "name": "photo-08",
-          "alt": "1212 Township Line Rd, Hilltown Township — photo 8"
+          "alt": "Stone manor home lit up at dusk with a circular drive"
         }
       ]
     }

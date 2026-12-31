@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-newtown-august-2021",
-  "title": "A Home in Newtown — August 2021",
+  "title": "A Country Estate With Barn and Pool — Newtown",
   "type": "Commercial",
   "locality": "Newtown, PA",
   "industries": [
@@ -10,9 +10,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Newtown, photographed in August 2021.",
+  "description": "Real estate photography of a country estate with a red barn, fenced paddocks, in-ground pool and rolling farmland in Newtown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Newtown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Newtown estate in August 2021. Ground and aerial views show a red-roofed barn, post-and-rail fenced paddocks, a pool beside the barn and green fields rolling off into the distance."
   ],
   "shoots": [
     {
@@ -27,42 +27,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Newtown — photo 1"
+          "alt": "Red-roofed barn beyond fenced paddocks and a long drive"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A home in Newtown — photo 2"
+          "alt": "Aerial view of green fields and hedgerows"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "A home in Newtown — photo 3"
+          "alt": "Overhead aerial view of the house, pool and grounds"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "A home in Newtown — photo 4"
+          "alt": "In-ground pool with the red barn behind a post-and-rail fence"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "A home in Newtown — photo 5"
+          "alt": "Paved drive with a stone wall leading to the home"
         },
         {
           "n": 24,
           "name": "photo-06",
-          "alt": "A home in Newtown — photo 6"
+          "alt": "Aerial view of the estate among farmland"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "A home in Newtown — photo 7"
+          "alt": "Aerial view of fields and tree lines"
         },
         {
           "n": 33,
           "name": "photo-08",
-          "alt": "A home in Newtown — photo 8"
+          "alt": "Aerial view of rolling countryside to the horizon"
         }
       ]
     }

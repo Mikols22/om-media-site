@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "435-dreshertown-rd-fort-washington",
   title: "435 Dreshertown Rd, Fort Washington",
   description:
-    "435 Dreshertown Rd in Fort Washington — listing photography for Wendie Steffens, July 2021.",
+    "Real estate photography of 435 Dreshertown Rd, a stone home with a sunroom overlooking a golf course and a billiards room in Fort Washington, PA, listed by Wendie Steffens and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Wendie Steffens's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Fort Washington listing in July 2021. The photos show golf course views, a sunroom with a wall of windows, a bedroom under a large arched window and a lower level with a pool table.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "435 Dreshertown Rd, Fort Washington — photo 1"),
-    image("main", "02-photo-02.jpg", "435 Dreshertown Rd, Fort Washington — photo 2"),
-    image("main", "03-photo-03.jpg", "435 Dreshertown Rd, Fort Washington — photo 3"),
-    image("main", "04-photo-04.jpg", "435 Dreshertown Rd, Fort Washington — photo 4"),
-    image("main", "05-photo-05.jpg", "435 Dreshertown Rd, Fort Washington — photo 5"),
-    image("main", "06-photo-06.jpg", "435 Dreshertown Rd, Fort Washington — photo 6"),
-    image("main", "07-photo-07.jpg", "435 Dreshertown Rd, Fort Washington — photo 7"),
-    image("main", "08-photo-08.jpg", "435 Dreshertown Rd, Fort Washington — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view over a golf course and green landscape"),
+    image("main", "02-photo-02.jpg", "Sunroom with a wall of windows overlooking the greens"),
+    image("main", "03-photo-03.jpg", "Bathroom with wood cabinetry and a glass shower"),
+    image("main", "04-photo-04.jpg", "Bedroom with a large arched window and patterned quilt"),
+    image("main", "05-photo-05.jpg", "Billiards room with a red pool table and tile floor"),
+    image("main", "06-photo-06.jpg", "Tiled shower with a rainfall showerhead"),
+    image("main", "07-photo-07.jpg", "Stone home with a red front door and gardens"),
+    image("main", "08-photo-08.jpg", "Home and garage set among tall trees"),
   ],
 };

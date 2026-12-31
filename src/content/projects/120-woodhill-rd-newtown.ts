@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "120-woodhill-rd-newtown",
   title: "120 Woodhill Rd, Newtown",
   description:
-    "120 Woodhill Rd in Newtown — listing photography for Jay Spaziano, September 2021.",
+    "Real estate photography of 120 Woodhill Rd, a home with a sage-and-wood kitchen, stone patio and spacious back yard in Newtown, PA, listed by Jay Spaziano and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jay Spaziano's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Newtown listing in September 2021. Standouts include a kitchen with a warm wood island and sage cabinetry, a fresh green bathroom and a stone patio leading out to a deep lawn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "120 Woodhill Rd, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "120 Woodhill Rd, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "120 Woodhill Rd, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "120 Woodhill Rd, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "120 Woodhill Rd, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "120 Woodhill Rd, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "120 Woodhill Rd, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "120 Woodhill Rd, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Light-coloured home with a detached garage and paved driveway"),
+    image("main", "02-photo-02.jpg", "Entry hall with a wood console table and wall art"),
+    image("main", "03-photo-03.jpg", "Kitchen with a wood island, sage-green cabinetry and pendant lights"),
+    image("main", "04-photo-04.jpg", "Kitchen with a stainless refrigerator, wood cabinets and stone countertops"),
+    image("main", "05-photo-05.jpg", "Bathroom with soft green walls, a soaking tub and white vanity"),
+    image("main", "06-photo-06.jpg", "Child's bedroom with a play teepee and hardwood floors"),
+    image("main", "07-photo-07.jpg", "Stone patio with Adirondack chairs beside the house"),
+    image("main", "08-photo-08.jpg", "Spacious back yard lawn with a garden shed and mature trees"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "121-blackfriars-cir-doylestown",
   title: "121 Blackfriars Cir, Doylestown",
   description:
-    "121 Blackfriars Cir in Doylestown — listing photography for Georgi Sensing, August 2021.",
+    "Real estate photography of 121 Blackfriars Cir, a brick-front townhome with a fireplace living room and white kitchen in Doylestown, PA, listed by Georgi Sensing and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Georgi Sensing's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Doylestown listing in August 2021. The photos show a brick-front exterior, hardwood floors, a living room with a fireplace, a white kitchen and a spacious primary bedroom.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "121 Blackfriars Cir, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "121 Blackfriars Cir, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "121 Blackfriars Cir, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "121 Blackfriars Cir, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "121 Blackfriars Cir, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "121 Blackfriars Cir, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "121 Blackfriars Cir, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "121 Blackfriars Cir, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick-front townhome with a garage and green lawn"),
+    image("main", "02-photo-02.jpg", "Dining area with a pendant light and hardwood floors"),
+    image("main", "03-photo-03.jpg", "Living room with a fireplace, wall-mounted TV and plantation shutters"),
+    image("main", "04-photo-04.jpg", "White kitchen with subway tile and stainless appliances"),
+    image("main", "05-photo-05.jpg", "Primary bedroom with a vaulted ceiling and bright windows"),
+    image("main", "06-photo-06.jpg", "Bedroom with dark carpet and a ceiling fan"),
+    image("main", "07-photo-07.jpg", "Laundry room with a washer, dryer and shelving"),
+    image("main", "08-photo-08.jpg", "Rear of the townhomes with a deck and wide lawn"),
   ],
 };

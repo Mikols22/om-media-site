@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "8500 Seminole St in Philadelphia — listing photography for Nina Furia, July 2021.",
+  "description": "Real estate photography of 8500 Seminole St, a stone home with a pool and parklike gardens in Philadelphia, PA, listed by Nina Furia and photographed by OM Media.",
   "intro": [
-    "Photographed for Nina Furia's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Philadelphia listing in July 2021. The photos show a pool beside a garden, a stone home at dusk with a courtyard, sunlit interiors and sweeping lawns under mature trees."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "8500 Seminole St, Philadelphia — photo 1"
+          "alt": "Pool and lawn beside the house"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "8500 Seminole St, Philadelphia — photo 2"
+          "alt": "Stone home and courtyard at dusk"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "8500 Seminole St, Philadelphia — photo 3"
+          "alt": "Sitting room with a fireplace and window seat"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "8500 Seminole St, Philadelphia — photo 4"
+          "alt": "Garden path beneath tall trees"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "8500 Seminole St, Philadelphia — photo 5"
+          "alt": "Bright sitting room with blue accents"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "8500 Seminole St, Philadelphia — photo 6"
+          "alt": "Sweeping lawn bordered by mature trees"
         },
         {
           "n": 41,
           "name": "photo-07",
-          "alt": "8500 Seminole St, Philadelphia — photo 7"
+          "alt": "Large shade tree on the lawn"
         },
         {
           "n": 48,
           "name": "photo-08",
-          "alt": "8500 Seminole St, Philadelphia — photo 8"
+          "alt": "Stone home lit at dusk"
         }
       ]
     }

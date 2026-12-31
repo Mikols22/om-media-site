@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "264-w-ashland-st-doylestown",
   title: "264 W Ashland St, Doylestown",
   description:
-    "264 W Ashland St in Doylestown — listing photography for Clinton Polchan, September 2021.",
+    "Real estate photography of 264 W Ashland St, a red-brick townhome with dormers, hardwood floors and a white kitchen in Doylestown, PA, listed by Clinton Polchan and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Doylestown listing in September 2021. The photos show a handsome red-brick facade with dormer windows, bright hardwood-floored rooms, a white kitchen with a chimney hood and a rear deck above the garages.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "264 W Ashland St, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "264 W Ashland St, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "264 W Ashland St, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "264 W Ashland St, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "264 W Ashland St, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "264 W Ashland St, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "264 W Ashland St, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "264 W Ashland St, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Red-brick townhomes with dormer windows and a front porch"),
+    image("main", "02-photo-02.jpg", "Open living space with hardwood floors, chandelier and staircase"),
+    image("main", "03-photo-03.jpg", "White kitchen with a chimney range hood, granite counters and double wall ovens"),
+    image("main", "04-photo-04.jpg", "Deck off the living area with a black railing and large windows"),
+    image("main", "05-photo-05.jpg", "Bright room with hardwood floors and white trim"),
+    image("main", "06-photo-06.jpg", "Empty bedroom with carpet and a single window"),
+    image("main", "07-photo-07.jpg", "Open room with a staircase and hardwood floors"),
+    image("main", "08-photo-08.jpg", "Rear of the townhomes with decks above two-car garages"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "916-brushtown-rd-ambler",
   title: "916 Brushtown Rd, Ambler",
   description:
-    "916 Brushtown Rd in Ambler — listing photography for Wendie Steffens, September 2021.",
+    "Real estate photography of 916 Brushtown Rd, a home with a beamed-ceiling white kitchen, a two-storey great room and rich wood millwork in Ambler, PA, listed by Wendie Steffens and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Wendie Steffens's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Ambler listing in September 2021. The photos show an arched entry with an inlaid floor, a white kitchen under dark wood beams, a professional range and a soaring great room with a fireplace and balcony.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "916 Brushtown Rd, Ambler — photo 1"),
-    image("main", "02-photo-02.jpg", "916 Brushtown Rd, Ambler — photo 2"),
-    image("main", "03-photo-03.jpg", "916 Brushtown Rd, Ambler — photo 3"),
-    image("main", "04-photo-04.jpg", "916 Brushtown Rd, Ambler — photo 4"),
-    image("main", "05-photo-05.jpg", "916 Brushtown Rd, Ambler — photo 5"),
-    image("main", "06-photo-06.jpg", "916 Brushtown Rd, Ambler — photo 6"),
-    image("main", "07-photo-07.jpg", "916 Brushtown Rd, Ambler — photo 7"),
-    image("main", "08-photo-08.jpg", "916 Brushtown Rd, Ambler — photo 8"),
+    image("main", "01-photo-01.jpg", "Entry foyer with an arched doorway, inlaid hardwood floor and wreath-hung door"),
+    image("main", "02-photo-02.jpg", "Open white kitchen with a patterned backsplash leading to the family room"),
+    image("main", "03-photo-03.jpg", "Kitchen island with bar seating beneath dark exposed beams"),
+    image("main", "04-photo-04.jpg", "Kitchen sink area with white cabinetry and quartz countertops"),
+    image("main", "05-photo-05.jpg", "Professional stainless range with a patterned tile backsplash"),
+    image("main", "06-photo-06.jpg", "Two-storey great room with a fireplace, chandelier and upper balcony"),
+    image("main", "07-photo-07.jpg", "Bathroom with warm wood cabinetry and a crystal chandelier"),
+    image("main", "08-photo-08.jpg", "Bedroom with an arched window, colourful quilt and window seat"),
   ],
 };

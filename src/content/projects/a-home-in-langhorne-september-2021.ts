@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-langhorne-september-2021",
-  title: "A Home in Langhorne — September 2021",
+  title: "A Charming Cape Cod With a Home Gym — Langhorne",
   description:
-    "A home in Langhorne, photographed in September 2021.",
+    "Real estate photography of a charming Cape Cod-style home with a home gym, open living spaces and a large yard in Langhorne, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,17 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Langhorne: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Langhorne home in September 2021. The photos show a welcoming wood staircase, a bright dining area, an open living room with a home office nook, a dedicated gym and a sunny yard with a garden shed.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Langhorne — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Langhorne — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Langhorne — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Langhorne — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Langhorne — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Langhorne — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Langhorne — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Langhorne — photo 8"),
+    image("main", "01-photo-01.jpg", "Cape Cod-style home with a long driveway and tall trees"),
+    image("main", "02-photo-02.jpg", "Entry with a wood staircase and white spindles"),
+    image("main", "03-photo-03.jpg", "Dining area with a farmhouse table and grey accent wall"),
+    image("main", "04-photo-04.jpg", "Open living room with a sectional sofa and home office desk"),
+    image("main", "05-photo-05.jpg", "Back yard with a garden shed and green lawn"),
+    image("main", "06-photo-06.jpg", "Home gym with an exercise bike, weights and kettlebells"),
+    image("main", "07-photo-07.jpg", "Bedroom with a wall-mounted TV and white bedding"),
+    image("main", "08-photo-08.jpg", "Nursery with grey walls, a white crib and natural light"),
   ],
 };

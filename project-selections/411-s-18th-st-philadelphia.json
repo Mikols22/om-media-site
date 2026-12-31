@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "411 S 18th St in Philadelphia — listing photography for Cary Simons, September 2021.",
+  "description": "Real estate photography of 411 S 18th St, a brick city rowhome with a green front door and dark wood kitchen in Philadelphia, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Philadelphia listing in September 2021. The photos show a classic brick facade with a deep green door and window boxes, a kitchen with dark wood cabinetry and green walls, and bright, freshly painted rooms."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "411 S 18th St, Philadelphia — photo 1"
+          "alt": "Green front door with brass house number 411 on a historic city street"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "411 S 18th St, Philadelphia — photo 2"
+          "alt": "Room with green-painted wainscoting, carpet and a ceiling fan"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "411 S 18th St, Philadelphia — photo 3"
+          "alt": "View through doorways to a bright window and white trim"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "411 S 18th St, Philadelphia — photo 4"
+          "alt": "Kitchen with dark wood cabinets, green walls and a centre island"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "411 S 18th St, Philadelphia — photo 5"
+          "alt": "Kitchen with stainless appliances, dark cabinetry and under-cabinet lighting"
         },
         {
           "n": 24,
           "name": "photo-06",
-          "alt": "411 S 18th St, Philadelphia — photo 6"
+          "alt": "Bright room with light wood floors and a wall-mounted TV"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "411 S 18th St, Philadelphia — photo 7"
+          "alt": "Brick rowhome facade with window boxes and a green door"
         },
         {
           "n": 33,
           "name": "photo-08",
-          "alt": "411 S 18th St, Philadelphia — photo 8"
+          "alt": "Brick front stoop and green door with the city skyline beyond"
         }
       ]
     }

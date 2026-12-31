@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1546-makefield-rd-yardley",
   title: "1546 Makefield Rd, Yardley",
   description:
-    "1546 Makefield Rd in Yardley — listing photography for Martin Millner, September 2021.",
+    "Real estate photography of 1546 Makefield Rd, a brick home with an in-ground pool and cherry kitchen in Yardley, PA, listed by Martin Millner and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Martin Millner's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Yardley listing in September 2021. Highlights include a sparkling in-ground pool, a cherry-wood kitchen with granite counters, a sunny dining area and a broad green lawn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1546 Makefield Rd, Yardley — photo 1"),
-    image("main", "02-photo-02.jpg", "1546 Makefield Rd, Yardley — photo 2"),
-    image("main", "03-photo-03.jpg", "1546 Makefield Rd, Yardley — photo 3"),
-    image("main", "04-photo-04.jpg", "1546 Makefield Rd, Yardley — photo 4"),
-    image("main", "05-photo-05.jpg", "1546 Makefield Rd, Yardley — photo 5"),
-    image("main", "06-photo-06.jpg", "1546 Makefield Rd, Yardley — photo 6"),
-    image("main", "07-photo-07.jpg", "1546 Makefield Rd, Yardley — photo 7"),
-    image("main", "08-photo-08.jpg", "1546 Makefield Rd, Yardley — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick home with a paved driveway, lawn and mature trees"),
+    image("main", "02-photo-02.jpg", "In-ground swimming pool surrounded by a patio and greenery"),
+    image("main", "03-photo-03.jpg", "Kitchen with cherry cabinets, granite countertops and a pendant light"),
+    image("main", "04-photo-04.jpg", "Dining area with a wood table, chandelier and garden views"),
+    image("main", "05-photo-05.jpg", "Primary bedroom with hardwood floors and a patterned area rug"),
+    image("main", "06-photo-06.jpg", "Kitchen with cherry cabinetry, granite counters and stainless appliances"),
+    image("main", "07-photo-07.jpg", "Bathroom with a white shower curtain, vanity and window"),
+    image("main", "08-photo-08.jpg", "Wide back lawn with a tree and the brick home beyond"),
   ],
 };

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-dublin-july-2021",
-  "title": "A Home in Dublin — July 2021",
+  "title": "A Cheerful Cape Cod — Dublin",
   "type": "Commercial",
   "locality": "Dublin, PA",
   "industries": [
@@ -10,9 +10,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Dublin, photographed in July 2021.",
+  "description": "Real estate photography of a Cape Cod-style home with colourful rooms and a large back yard in Dublin, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Dublin: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Dublin home in July 2021. The photos show a welcoming front stoop with flowers, a red-walled office, a sunny yellow kitchen and a spacious, tree-shaded yard."
   ],
   "shoots": [
     {
@@ -27,42 +27,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Dublin — photo 1"
+          "alt": "Cape Cod-style home with a flower-lined front walk"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Dublin — photo 2"
+          "alt": "Front lawn with mature trees"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A home in Dublin — photo 3"
+          "alt": "Home office with red walls and wood furniture"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A home in Dublin — photo 4"
+          "alt": "Yellow kitchen with white appliances"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "A home in Dublin — photo 5"
+          "alt": "Bathroom with a tiled shower and vanity"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "A home in Dublin — photo 6"
+          "alt": "Finished lower level with carpet"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "A home in Dublin — photo 7"
+          "alt": "Spacious back yard with shade trees"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "A home in Dublin — photo 8"
+          "alt": "Back yard with a play set beside the house"
         }
       ]
     }

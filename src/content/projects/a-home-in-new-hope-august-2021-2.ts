@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-new-hope-august-2021-2",
-  title: "A Home in New Hope — August 2021 (2)",
+  title: "A Contemporary Woodland Home — New Hope",
   description:
-    "A home in New Hope, photographed in August 2021.",
+    "Real estate photography of a contemporary home with wood-beamed ceilings, a stone fireplace and wooded grounds in New Hope, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,17 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in New Hope: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this New Hope home in August 2021. The photos show the house glowing at sunset, aerial views over the surrounding woods, a stone fireplace and rooms finished with warm wood-plank ceilings.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Contemporary home glowing at sunset under a dramatic sky"),
+    image("main", "02-photo-02.jpg", "Aerial view of the home surrounded by dense woods"),
+    image("main", "03-photo-03.jpg", "Front of the home with a two-car garage and landscaped boulders"),
+    image("main", "04-photo-04.jpg", "Sunlit meadow path through the trees"),
+    image("main", "05-photo-05.jpg", "Sitting area with a stone fireplace and leather chair"),
+    image("main", "06-photo-06.jpg", "Bedroom with a patterned bedspread, dresser and narrow window"),
+    image("main", "07-photo-07.jpg", "Sitting room with exposed beams and colourful artwork"),
+    image("main", "08-photo-08.jpg", "Bedroom with a wood-plank ceiling and an exercise machine"),
   ],
 };

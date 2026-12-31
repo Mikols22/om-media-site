@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "Irish Meetinghouse Rd in Bedminster Township — listing photography for Cary Simons, August 2021.",
+  "description": "Aerial land photography of open farmland and hedgerows along Irish Meetinghouse Rd in Bedminster Township, PA, listed by Cary Simons and photographed by OM Media.",
   "intro": [
-    "Photographed for Cary Simons's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Bedminster Township land listing from the air in August 2021. The drone views show a patchwork of green and golden fields divided by wooded hedgerows, rolling off toward the horizon."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Irish Meetinghouse Rd, Bedminster Township — photo 1"
+          "alt": "Aerial view of woodland bordering open fields"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "Irish Meetinghouse Rd, Bedminster Township — photo 2"
+          "alt": "Aerial view of fields divided by tree-lined hedgerows"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "Irish Meetinghouse Rd, Bedminster Township — photo 3"
+          "alt": "Aerial view of a patchwork of green and golden fields"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "Irish Meetinghouse Rd, Bedminster Township — photo 4"
+          "alt": "High aerial view of farmland stretching to the horizon"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "Irish Meetinghouse Rd, Bedminster Township — photo 5"
+          "alt": "Aerial view of rolling fields and wooded borders"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "Irish Meetinghouse Rd, Bedminster Township — photo 6"
+          "alt": "Aerial view of hedgerows framing open pasture"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "Irish Meetinghouse Rd, Bedminster Township — photo 7"
+          "alt": "Aerial view of farmland under a blue sky"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "Irish Meetinghouse Rd, Bedminster Township — photo 8"
+          "alt": "Aerial view of a long field between wooded hedgerows"
         }
       ]
     }

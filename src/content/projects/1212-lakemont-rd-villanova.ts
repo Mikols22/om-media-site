@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1212-lakemont-rd-villanova",
   title: "1212 Lakemont Rd, Villanova",
   description:
-    "1212 Lakemont Rd in Villanova — listing photography for Ali Ogelsby, July 2021.",
+    "Real estate photography of 1212 Lakemont Rd, a brick home with a covered porch, hot tub deck and terraced grounds in Villanova, PA, listed by Ali Ogelsby and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Ali Ogelsby's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Villanova listing in July 2021. The photos show a covered dining porch, a hot tub on the deck, a large wood deck with lounge seating and aerial views of the brick home amid lush landscaping.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1212 Lakemont Rd, Villanova — photo 1"),
-    image("main", "02-photo-02.jpg", "1212 Lakemont Rd, Villanova — photo 2"),
-    image("main", "03-photo-03.jpg", "1212 Lakemont Rd, Villanova — photo 3"),
-    image("main", "04-photo-04.jpg", "1212 Lakemont Rd, Villanova — photo 4"),
-    image("main", "05-photo-05.jpg", "1212 Lakemont Rd, Villanova — photo 5"),
-    image("main", "06-photo-06.jpg", "1212 Lakemont Rd, Villanova — photo 6"),
-    image("main", "07-photo-07.jpg", "1212 Lakemont Rd, Villanova — photo 7"),
-    image("main", "08-photo-08.jpg", "1212 Lakemont Rd, Villanova — photo 8"),
+    image("main", "01-photo-01.jpg", "Covered porch with a long dining table and ceiling fans"),
+    image("main", "02-photo-02.jpg", "Deck with a hot tub overlooking the garden"),
+    image("main", "03-photo-03.jpg", "Sitting room with a chaise and bright window"),
+    image("main", "04-photo-04.jpg", "Large wood deck with lounge seating beneath a balcony"),
+    image("main", "05-photo-05.jpg", "Aerial view of the home and landscaped grounds"),
+    image("main", "06-photo-06.jpg", "Living room with hardwood floors, a staircase and sofas"),
+    image("main", "07-photo-07.jpg", "Aerial view of the brick home among trees"),
+    image("main", "08-photo-08.jpg", "Bedroom with soft pink walls and a ceiling fan"),
   ],
 };

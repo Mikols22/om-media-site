@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "irish-meetinghouse-rd-bedminster-township",
   title: "Irish Meetinghouse Rd, Bedminster Township",
   description:
-    "Irish Meetinghouse Rd in Bedminster Township — listing photography for Cary Simons, August 2021.",
+    "Aerial land photography of open farmland and hedgerows along Irish Meetinghouse Rd in Bedminster Township, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Bedminster Township land listing from the air in August 2021. The drone views show a patchwork of green and golden fields divided by wooded hedgerows, rolling off toward the horizon.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Irish Meetinghouse Rd, Bedminster Township — photo 1"),
-    image("main", "02-photo-02.jpg", "Irish Meetinghouse Rd, Bedminster Township — photo 2"),
-    image("main", "03-photo-03.jpg", "Irish Meetinghouse Rd, Bedminster Township — photo 3"),
-    image("main", "04-photo-04.jpg", "Irish Meetinghouse Rd, Bedminster Township — photo 4"),
-    image("main", "05-photo-05.jpg", "Irish Meetinghouse Rd, Bedminster Township — photo 5"),
-    image("main", "06-photo-06.jpg", "Irish Meetinghouse Rd, Bedminster Township — photo 6"),
-    image("main", "07-photo-07.jpg", "Irish Meetinghouse Rd, Bedminster Township — photo 7"),
-    image("main", "08-photo-08.jpg", "Irish Meetinghouse Rd, Bedminster Township — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of woodland bordering open fields"),
+    image("main", "02-photo-02.jpg", "Aerial view of fields divided by tree-lined hedgerows"),
+    image("main", "03-photo-03.jpg", "Aerial view of a patchwork of green and golden fields"),
+    image("main", "04-photo-04.jpg", "High aerial view of farmland stretching to the horizon"),
+    image("main", "05-photo-05.jpg", "Aerial view of rolling fields and wooded borders"),
+    image("main", "06-photo-06.jpg", "Aerial view of hedgerows framing open pasture"),
+    image("main", "07-photo-07.jpg", "Aerial view of farmland under a blue sky"),
+    image("main", "08-photo-08.jpg", "Aerial view of a long field between wooded hedgerows"),
   ],
 };

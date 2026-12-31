@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "305-williams-rd-fort-washington",
   title: "305 Williams Rd, Fort Washington",
   description:
-    "305 Williams Rd in Fort Washington — listing photography for Wendie Steffens, September 2021.",
+    "Real estate photography of 305 Williams Rd, a white colonial with a stone chimney on wooded grounds in Fort Washington, PA, listed by Wendie Steffens and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Wendie Steffens's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Fort Washington listing in September 2021. Standouts include a formal dining room with a long table and chandelier, a bright kitchen with a wood-topped island and an aerial view of the leafy, private lot.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "305 Williams Rd, Fort Washington — photo 1"),
-    image("main", "02-photo-02.jpg", "305 Williams Rd, Fort Washington — photo 2"),
-    image("main", "03-photo-03.jpg", "305 Williams Rd, Fort Washington — photo 3"),
-    image("main", "04-photo-04.jpg", "305 Williams Rd, Fort Washington — photo 4"),
-    image("main", "05-photo-05.jpg", "305 Williams Rd, Fort Washington — photo 5"),
-    image("main", "06-photo-06.jpg", "305 Williams Rd, Fort Washington — photo 6"),
-    image("main", "07-photo-07.jpg", "305 Williams Rd, Fort Washington — photo 7"),
-    image("main", "08-photo-08.jpg", "305 Williams Rd, Fort Washington — photo 8"),
+    image("main", "01-photo-01.jpg", "Formal dining room with a long wood table, upholstered chairs and chandelier"),
+    image("main", "02-photo-02.jpg", "Aerial view of the home surrounded by mature trees and lawn"),
+    image("main", "03-photo-03.jpg", "Entry hall with a staircase, framed artwork and oriental rug"),
+    image("main", "04-photo-04.jpg", "Kitchen with a wood-topped island, white cabinets and hardwood floors"),
+    image("main", "05-photo-05.jpg", "Bright kitchen and breakfast area with French doors"),
+    image("main", "06-photo-06.jpg", "Bedroom with a four-poster bed and oriental rug"),
+    image("main", "07-photo-07.jpg", "White home with a tall stone chimney and stepping-stone path"),
+    image("main", "08-photo-08.jpg", "Detached garage beside the house under tall trees"),
   ],
 };

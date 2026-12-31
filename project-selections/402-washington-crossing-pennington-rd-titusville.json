@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "402 Washington Crossing Pennington Rd in Titusville — listing photography for Gina Spaziano, July 2021.",
+  "description": "Real estate photography of 402 Washington Crossing Pennington Rd, a brick ranch with a sunroom and pool in Titusville, NJ, listed by Gina Spaziano and photographed by OM Media.",
   "intro": [
-    "Photographed for Gina Spaziano's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Titusville listing in July 2021. The photos show a brick ranch on a green lawn, a dining room with garden views, a cosy family room and an aerial of the in-ground pool."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "402 Washington Crossing Pennington Rd, Titusville — photo 1"
+          "alt": "Brick ranch home on a sloping green lawn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "402 Washington Crossing Pennington Rd, Titusville — photo 2"
+          "alt": "Entry with a chandelier and view to a brick fireplace"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "402 Washington Crossing Pennington Rd, Titusville — photo 3"
+          "alt": "Dining room with a ceiling fan and bright windows"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "402 Washington Crossing Pennington Rd, Titusville — photo 4"
+          "alt": "Bathroom with pink tile and a wood door"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "402 Washington Crossing Pennington Rd, Titusville — photo 5"
+          "alt": "Family room with a recliner sofa and ceiling fan"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "402 Washington Crossing Pennington Rd, Titusville — photo 6"
+          "alt": "Brick ranch with a sunroom and lawn"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "402 Washington Crossing Pennington Rd, Titusville — photo 7"
+          "alt": "Side lawn with trees and a garden"
         },
         {
           "n": 29,
           "name": "photo-08",
-          "alt": "402 Washington Crossing Pennington Rd, Titusville — photo 8"
+          "alt": "Overhead aerial view of the home and pool"
         }
       ]
     }

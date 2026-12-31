@@ -1,6 +1,6 @@
 {
   "slug": "restaurant-plainsboro",
-  "title": "A Restaurant — Plainsboro",
+  "title": "A Vibrant Modern Restaurant — Plainsboro",
   "type": "Commercial",
   "locality": "Plainsboro, NJ",
   "industries": [
@@ -11,9 +11,9 @@
     "Food photography",
     "Restaurant photography"
   ],
-  "description": "A modern restaurant in Plainsboro — the dining room, the bar and the counter seating.",
+  "description": "Interior photography of a vibrant modern restaurant in Plainsboro, NJ, with orange banquettes, a mural wall and counter seating, photographed by OM Media.",
   "intro": [
-    "A contemporary room of warm light and dark finishes, photographed empty and ready for service."
+    "OM Media photographed this Plainsboro restaurant in August 2021. The photos capture bold orange booths, a hand-painted mural, a counter with bright bar stools and sculptural pendant lighting."
   ],
   "shoots": [
     {
@@ -28,32 +28,32 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Restaurant — Plainsboro — photo 1"
+          "alt": "Dining room with orange booths, high-top seating and pendant lights"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A Restaurant — Plainsboro — photo 2"
+          "alt": "Orange banquette seating beneath a large painted mural"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "A Restaurant — Plainsboro — photo 3"
+          "alt": "Counter seating with orange stools beneath woven pendant lights"
         },
         {
           "n": 8,
           "name": "photo-04",
-          "alt": "A Restaurant — Plainsboro — photo 4"
+          "alt": "Mural detail above an orange banquette"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "A Restaurant — Plainsboro — photo 5"
+          "alt": "Black dome pendant lights against an orange wall"
         },
         {
           "n": 13,
           "name": "photo-06",
-          "alt": "A Restaurant — Plainsboro — photo 6"
+          "alt": "Close-up of a sculptural copper light fixture"
         }
       ]
     }

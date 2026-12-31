@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "restaurant-plainsboro",
-  title: "A Restaurant — Plainsboro",
+  title: "A Vibrant Modern Restaurant — Plainsboro",
   description:
-    "A modern restaurant in Plainsboro — the dining room, the bar and the counter seating.",
+    "Interior photography of a vibrant modern restaurant in Plainsboro, NJ, with orange banquettes, a mural wall and counter seating, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,15 +36,15 @@ export const project: Project = {
 
 
   intro: [
-    "A contemporary room of warm light and dark finishes, photographed empty and ready for service.",
+    "OM Media photographed this Plainsboro restaurant in August 2021. The photos capture bold orange booths, a hand-painted mural, a counter with bright bar stools and sculptural pendant lighting.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Restaurant — Plainsboro — photo 1"),
-    image("main", "02-photo-02.jpg", "A Restaurant — Plainsboro — photo 2"),
-    image("main", "03-photo-03.jpg", "A Restaurant — Plainsboro — photo 3"),
-    image("main", "04-photo-04.jpg", "A Restaurant — Plainsboro — photo 4"),
-    image("main", "05-photo-05.jpg", "A Restaurant — Plainsboro — photo 5"),
-    image("main", "06-photo-06.jpg", "A Restaurant — Plainsboro — photo 6"),
+    image("main", "01-photo-01.jpg", "Dining room with orange booths, high-top seating and pendant lights"),
+    image("main", "02-photo-02.jpg", "Orange banquette seating beneath a large painted mural"),
+    image("main", "03-photo-03.jpg", "Counter seating with orange stools beneath woven pendant lights"),
+    image("main", "04-photo-04.jpg", "Mural detail above an orange banquette"),
+    image("main", "05-photo-05.jpg", "Black dome pendant lights against an orange wall"),
+    image("main", "06-photo-06.jpg", "Close-up of a sculptural copper light fixture"),
   ],
 };

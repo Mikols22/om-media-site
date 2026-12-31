@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1229-eagle-rd-newtown",
   title: "1229 Eagle Rd, Newtown",
   description:
-    "1229 Eagle Rd in Newtown — listing photography for Gina Spaziano, August 2021.",
+    "Real estate photography of 1229 Eagle Rd, a white farmhouse with a pool, carriage barn and coffered ceilings in Newtown, PA, listed by Gina Spaziano and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Gina Spaziano's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Newtown listing in August 2021. The photos show a white farmhouse among trees, a stone patio, coffered-ceiling rooms and a pool beside a dark carriage barn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1229 Eagle Rd, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "1229 Eagle Rd, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "1229 Eagle Rd, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "1229 Eagle Rd, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "1229 Eagle Rd, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "1229 Eagle Rd, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "1229 Eagle Rd, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "1229 Eagle Rd, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "White farmhouse among trees on a curving drive"),
+    image("main", "02-photo-02.jpg", "Teal bar stools beside a dark wood cabinet"),
+    image("main", "03-photo-03.jpg", "Stone patio and wall with seating beside the house"),
+    image("main", "04-photo-04.jpg", "Breakfast nook with a round table and coffered ceiling"),
+    image("main", "05-photo-05.jpg", "Bedroom with a coffered ceiling and upholstered headboard"),
+    image("main", "06-photo-06.jpg", "Pool in front of a dark carriage barn"),
+    image("main", "07-photo-07.jpg", "Carriage barn with a cupola and garage doors"),
+    image("main", "08-photo-08.jpg", "Aerial view of the farmhouse and its curving drive"),
   ],
 };

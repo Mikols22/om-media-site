@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1234-hamilton-st-philadelphia",
   title: "1234 Hamilton St, Philadelphia",
   description:
-    "1234 Hamilton St in Philadelphia — listing photography for Jason Kravitz, July 2021.",
+    "Real estate photography of 1234 Hamilton St, a loft in a converted brick building with exposed brick and timber beams in Philadelphia, PA, listed by Jason Kravitz and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jason Kravitz's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Philadelphia listing in July 2021. The photos show open loft spaces with exposed brick, timber ceilings and big factory windows, a stainless kitchen and the red-brick building outside.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1234 Hamilton St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1234 Hamilton St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1234 Hamilton St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1234 Hamilton St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1234 Hamilton St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1234 Hamilton St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1234 Hamilton St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1234 Hamilton St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Loft room with an exposed brick wall and big window"),
+    image("main", "02-photo-02.jpg", "Bathroom with a stacked washer and dryer"),
+    image("main", "03-photo-03.jpg", "Open loft with timber ceiling beams and exposed brick"),
+    image("main", "04-photo-04.jpg", "White tub and shower"),
+    image("main", "05-photo-05.jpg", "Kitchen with stainless appliances and a steel prep table"),
+    image("main", "06-photo-06.jpg", "Red-brick converted building with gardens"),
+    image("main", "07-photo-07.jpg", "Loft room with a timber column and hardwood floors"),
+    image("main", "08-photo-08.jpg", "Loft with exposed brick and tall windows"),
   ],
 };

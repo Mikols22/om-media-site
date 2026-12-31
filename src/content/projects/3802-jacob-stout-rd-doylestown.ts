@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3802-jacob-stout-rd-doylestown",
   title: "3802 Jacob Stout Rd, Doylestown",
   description:
-    "3802 Jacob Stout Rd in Doylestown — listing photography for Robyn O'Hara, September 2021.",
+    "Real estate photography of 3802 Jacob Stout Rd, a stone-and-siding townhome with a white picket fence and a fireplace living room in Doylestown, PA, listed by Robyn O'Hara and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Robyn O'Hara's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Doylestown listing in September 2021. The photos show a classic streetscape with a picket fence, a bright dining room under a chandelier, a living room with a fireplace and an airy primary suite.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3802 Jacob Stout Rd, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "3802 Jacob Stout Rd, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "3802 Jacob Stout Rd, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "3802 Jacob Stout Rd, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "3802 Jacob Stout Rd, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "3802 Jacob Stout Rd, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "3802 Jacob Stout Rd, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "3802 Jacob Stout Rd, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Row of stone and siding townhomes with white picket fences and flower beds"),
+    image("main", "02-photo-02.jpg", "Dining room with a long table, chandelier and tall windows"),
+    image("main", "03-photo-03.jpg", "Living room with a fireplace, wall-mounted TV and plush carpet"),
+    image("main", "04-photo-04.jpg", "Entry hall with a carpeted staircase and white trim"),
+    image("main", "05-photo-05.jpg", "Primary bedroom with a tray ceiling, ceiling fan and bright windows"),
+    image("main", "06-photo-06.jpg", "Nursery with a white crib, glider chair and blue curtains"),
+    image("main", "07-photo-07.jpg", "Bedroom with a skylight, tall windows and soft carpet"),
+    image("main", "08-photo-08.jpg", "Rear garage and driveway with landscaped shrubs"),
   ],
 };

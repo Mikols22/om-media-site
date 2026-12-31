@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "602-platte-rd-fairless-hills",
   title: "602 Platte Rd, Fairless Hills",
   description:
-    "602 Platte Rd in Fairless Hills — listing photography for Madeline Jones, August 2021.",
+    "Real estate photography of 602 Platte Rd, a two-storey home with a warm wood kitchen and fenced yard in Fairless Hills, PA, listed by Madeline Jones and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Madeline Jones's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Fairless Hills listing in August 2021. The photos show a bright entry with glossy tile, a dining area with a lantern pendant, a wood-cabinet kitchen, a comfortable living room and a fenced yard with a garden shed.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "602 Platte Rd, Fairless Hills — photo 1"),
-    image("main", "02-photo-02.jpg", "602 Platte Rd, Fairless Hills — photo 2"),
-    image("main", "03-photo-03.jpg", "602 Platte Rd, Fairless Hills — photo 3"),
-    image("main", "04-photo-04.jpg", "602 Platte Rd, Fairless Hills — photo 4"),
-    image("main", "05-photo-05.jpg", "602 Platte Rd, Fairless Hills — photo 5"),
-    image("main", "06-photo-06.jpg", "602 Platte Rd, Fairless Hills — photo 6"),
-    image("main", "07-photo-07.jpg", "602 Platte Rd, Fairless Hills — photo 7"),
-    image("main", "08-photo-08.jpg", "602 Platte Rd, Fairless Hills — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-storey home with an attached garage and front lawn"),
+    image("main", "02-photo-02.jpg", "Bright entry with glossy tile floors and a framed mirror"),
+    image("main", "03-photo-03.jpg", "Dining area with a white table, lantern pendant and wine rack"),
+    image("main", "04-photo-04.jpg", "Kitchen with warm wood cabinets and a sink beneath a window"),
+    image("main", "05-photo-05.jpg", "Living room with a sofa, armchair and hardwood floors"),
+    image("main", "06-photo-06.jpg", "Bedroom with a wall-mounted TV, ceiling fan and dresser"),
+    image("main", "07-photo-07.jpg", "Room with built-in shelving and a ceiling fan"),
+    image("main", "08-photo-08.jpg", "Fenced back yard with a garden shed"),
   ],
 };

@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-wynnewood-september-2021",
-  title: "A Home in Wynnewood — September 2021",
+  title: "A Mid-Century Retreat With Pool and Tennis Court — Wynnewood",
   description:
-    "A home in Wynnewood, photographed in September 2021.",
+    "Real estate photography of a mid-century style home with an indoor pool, private tennis court and wooded grounds in Wynnewood, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,17 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Wynnewood: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Wynnewood home in September 2021. The photos show a circular drive, slate floors and warm wood trim, a glass-walled indoor pool and a private tennis court among the trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Wynnewood — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Wynnewood — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Wynnewood — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Wynnewood — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Wynnewood — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Wynnewood — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Wynnewood — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Wynnewood — photo 8"),
+    image("main", "01-photo-01.jpg", "Circular driveway with a landscaped island in front of the home"),
+    image("main", "02-photo-02.jpg", "Open living area with slate floors and walls of windows"),
+    image("main", "03-photo-03.jpg", "Indoor swimming pool under a glass gable wall"),
+    image("main", "04-photo-04.jpg", "Kitchen and dining area with warm wood cabinetry and orange chairs"),
+    image("main", "05-photo-05.jpg", "Bedroom with wood-trimmed windows and a wooden bed frame"),
+    image("main", "06-photo-06.jpg", "Bright open room with carpet and a row of windows"),
+    image("main", "07-photo-07.jpg", "Private tennis court surrounded by tall trees"),
+    image("main", "08-photo-08.jpg", "Driveway and garage wing set among mature trees"),
   ],
 };

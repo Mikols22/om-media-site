@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "735-brunswick-pike-lambertville",
   title: "735 Brunswick Pike, Lambertville",
   description:
-    "735 Brunswick Pike in Lambertville — listing photography for Caryn Black, August 2021.",
+    "Land photography of a wooded parcel at 735 Brunswick Pike in Lambertville, NJ, listed by Caryn Black and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Caryn Black's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Lambertville land listing in August 2021. Ground and drone views show the road frontage, dense green woodland, meadow grasses and a trail through the trees.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "735 Brunswick Pike, Lambertville — photo 1"),
-    image("main", "02-photo-02.jpg", "735 Brunswick Pike, Lambertville — photo 2"),
-    image("main", "03-photo-03.jpg", "735 Brunswick Pike, Lambertville — photo 3"),
-    image("main", "04-photo-04.jpg", "735 Brunswick Pike, Lambertville — photo 4"),
-    image("main", "05-photo-05.jpg", "735 Brunswick Pike, Lambertville — photo 5"),
-    image("main", "06-photo-06.jpg", "735 Brunswick Pike, Lambertville — photo 6"),
-    image("main", "07-photo-07.jpg", "735 Brunswick Pike, Lambertville — photo 7"),
-    image("main", "08-photo-08.jpg", "735 Brunswick Pike, Lambertville — photo 8"),
+    image("main", "01-photo-01.jpg", "Road frontage along Brunswick Pike bordered by trees"),
+    image("main", "02-photo-02.jpg", "Dense green woodland on the parcel"),
+    image("main", "03-photo-03.jpg", "Meadow grasses beneath tall trees in sunshine"),
+    image("main", "04-photo-04.jpg", "Paved trail curving through the woods"),
+    image("main", "05-photo-05.jpg", "Aerial view over the wooded parcel and the road"),
+    image("main", "06-photo-06.jpg", "Aerial view of thick tree canopy across the land"),
+    image("main", "07-photo-07.jpg", "Aerial view of the woodland stretching toward the road"),
+    image("main", "08-photo-08.jpg", "Brunswick Pike curving past the wooded property"),
   ],
 };

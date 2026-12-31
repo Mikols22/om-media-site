@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-dublin-july-2021",
-  title: "A Home in Dublin — July 2021",
+  title: "A Cheerful Cape Cod — Dublin",
   description:
-    "A home in Dublin, photographed in July 2021.",
+    "Real estate photography of a Cape Cod-style home with colourful rooms and a large back yard in Dublin, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,17 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Dublin: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Dublin home in July 2021. The photos show a welcoming front stoop with flowers, a red-walled office, a sunny yellow kitchen and a spacious, tree-shaded yard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Dublin — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Dublin — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Dublin — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Dublin — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Dublin — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Dublin — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Dublin — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Dublin — photo 8"),
+    image("main", "01-photo-01.jpg", "Cape Cod-style home with a flower-lined front walk"),
+    image("main", "02-photo-02.jpg", "Front lawn with mature trees"),
+    image("main", "03-photo-03.jpg", "Home office with red walls and wood furniture"),
+    image("main", "04-photo-04.jpg", "Yellow kitchen with white appliances"),
+    image("main", "05-photo-05.jpg", "Bathroom with a tiled shower and vanity"),
+    image("main", "06-photo-06.jpg", "Finished lower level with carpet"),
+    image("main", "07-photo-07.jpg", "Spacious back yard with shade trees"),
+    image("main", "08-photo-08.jpg", "Back yard with a play set beside the house"),
   ],
 };

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-august-2021",
-  "title": "A Home in Philadelphia — August 2021",
+  "title": "A Gracious Colonial With a Long Porch — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in August 2021.",
+  "description": "Real estate photography of a white colonial with a long covered porch, hardwood floors and fireplaces on wooded grounds in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia home in August 2021. The photos show a curving drive to a white colonial, a wood kitchen with dark counters, fireplace rooms with built-ins and a long porch overlooking the lawn."
   ],
   "shoots": [
     {
@@ -27,42 +27,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "White colonial at the end of a curving drive among trees"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Entry hall with hardwood floors and a pendant light"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Kitchen with wood cabinetry, dark countertops and pendant lights"
         },
         {
           "n": 27,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Room with a fireplace and built-in shelving"
         },
         {
           "n": 35,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Bright room with a fireplace and hardwood floors"
         },
         {
           "n": 44,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Bedroom with white walls and carpet"
         },
         {
           "n": 52,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Long covered porch with patio dining"
         },
         {
           "n": 61,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Aerial view of the home and pool surrounded by trees"
         }
       ]
     }

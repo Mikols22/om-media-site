@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "7640-tohickon-hill-rd-point-pleasant",
   title: "7640 Tohickon Hill Rd, Point Pleasant",
   description:
-    "7640 Tohickon Hill Rd in Point Pleasant — listing photography for Dana Lansing, September 2021.",
+    "Real estate photography of 7640 Tohickon Hill Rd, a wooded contemporary home with tiered decks and an open wood staircase in Point Pleasant, PA, listed by Dana Lansing and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dana Lansing's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Point Pleasant listing in September 2021. The photos show a home tucked into a dense tree canopy, with exposed wood beams, gallery walls of art and a shaded garden patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "7640 Tohickon Hill Rd, Point Pleasant — photo 1"),
-    image("main", "02-photo-02.jpg", "7640 Tohickon Hill Rd, Point Pleasant — photo 2"),
-    image("main", "03-photo-03.jpg", "7640 Tohickon Hill Rd, Point Pleasant — photo 3"),
-    image("main", "04-photo-04.jpg", "7640 Tohickon Hill Rd, Point Pleasant — photo 4"),
-    image("main", "05-photo-05.jpg", "7640 Tohickon Hill Rd, Point Pleasant — photo 5"),
-    image("main", "06-photo-06.jpg", "7640 Tohickon Hill Rd, Point Pleasant — photo 6"),
-    image("main", "07-photo-07.jpg", "7640 Tohickon Hill Rd, Point Pleasant — photo 7"),
-    image("main", "08-photo-08.jpg", "7640 Tohickon Hill Rd, Point Pleasant — photo 8"),
+    image("main", "01-photo-01.jpg", "Contemporary wood-sided home with multiple tiered decks set among mature trees"),
+    image("main", "02-photo-02.jpg", "Open living area with exposed wood beams, a wooden staircase and walls of windows"),
+    image("main", "03-photo-03.jpg", "Sunlit sitting room with a gallery wall of artwork and hardwood floors"),
+    image("main", "04-photo-04.jpg", "Aerial view over a dense green tree canopy surrounding the property"),
+    image("main", "05-photo-05.jpg", "Aerial view of the house and its rooftops nestled in the woods"),
+    image("main", "06-photo-06.jpg", "Garden patio with an umbrella table and chairs beneath tall trees"),
+    image("main", "07-photo-07.jpg", "Entry gallery with slate tile flooring, framed art and a glass door"),
+    image("main", "08-photo-08.jpg", "Open wood staircase beside a slate-blue accent wall and built-in desk"),
   ],
 };

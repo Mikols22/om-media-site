@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "802 Harvey Rd in Wallingford — listing photography for Caryn Black, July 2021.",
+  "description": "Real estate photography of 802 Harvey Rd, a historic stone home with a clawfoot tub and stone cottage in Wallingford, PA, listed by Caryn Black and photographed by OM Media.",
   "intro": [
-    "Photographed for Caryn Black's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Wallingford listing in July 2021. The photos show a stone home with dormers above stone steps, a white-tiled bath with a clawfoot tub, rustic plank doors, deep-set windows and a stone cottage on the lawn."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "802 Harvey Rd, Wallingford — photo 1"
+          "alt": "Stone home with dormers at the top of stone steps"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "802 Harvey Rd, Wallingford — photo 2"
+          "alt": "Stone home with a steep roof among trees"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "802 Harvey Rd, Wallingford — photo 3"
+          "alt": "Bathroom with a clawfoot tub and white subway tile"
         },
         {
           "n": 27,
           "name": "photo-04",
-          "alt": "802 Harvey Rd, Wallingford — photo 4"
+          "alt": "Rustic wood plank doors in a white wall"
         },
         {
           "n": 35,
           "name": "photo-05",
-          "alt": "802 Harvey Rd, Wallingford — photo 5"
+          "alt": "Deep window with green trim and a table lamp"
         },
         {
           "n": 44,
           "name": "photo-06",
-          "alt": "802 Harvey Rd, Wallingford — photo 6"
+          "alt": "Stone cottage on a green lawn"
         },
         {
           "n": 52,
           "name": "photo-07",
-          "alt": "802 Harvey Rd, Wallingford — photo 7"
+          "alt": "Kitchen with an island and breakfast table"
         },
         {
           "n": 61,
           "name": "photo-08",
-          "alt": "802 Harvey Rd, Wallingford — photo 8"
+          "alt": "Bathroom vanity with lights and a mirror"
         }
       ]
     }

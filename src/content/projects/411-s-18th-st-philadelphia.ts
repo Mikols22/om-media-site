@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "411-s-18th-st-philadelphia",
   title: "411 S 18th St, Philadelphia",
   description:
-    "411 S 18th St in Philadelphia — listing photography for Cary Simons, September 2021.",
+    "Real estate photography of 411 S 18th St, a brick city rowhome with a green front door and dark wood kitchen in Philadelphia, PA, listed by Cary Simons and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in September 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Philadelphia listing in September 2021. The photos show a classic brick facade with a deep green door and window boxes, a kitchen with dark wood cabinetry and green walls, and bright, freshly painted rooms.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "411 S 18th St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "411 S 18th St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "411 S 18th St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "411 S 18th St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "411 S 18th St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "411 S 18th St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "411 S 18th St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "411 S 18th St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Green front door with brass house number 411 on a historic city street"),
+    image("main", "02-photo-02.jpg", "Room with green-painted wainscoting, carpet and a ceiling fan"),
+    image("main", "03-photo-03.jpg", "View through doorways to a bright window and white trim"),
+    image("main", "04-photo-04.jpg", "Kitchen with dark wood cabinets, green walls and a centre island"),
+    image("main", "05-photo-05.jpg", "Kitchen with stainless appliances, dark cabinetry and under-cabinet lighting"),
+    image("main", "06-photo-06.jpg", "Bright room with light wood floors and a wall-mounted TV"),
+    image("main", "07-photo-07.jpg", "Brick rowhome facade with window boxes and a green door"),
+    image("main", "08-photo-08.jpg", "Brick front stoop and green door with the city skyline beyond"),
   ],
 };

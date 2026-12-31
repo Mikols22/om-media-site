@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "74-david-dr-newtown",
   title: "74 David Dr, Newtown",
   description:
-    "74 David Dr in Newtown — listing photography for Martin Millner, August 2021.",
+    "Real estate photography of 74 David Dr, a brick-and-stone home with a stone fireplace, spa bath and deck in Newtown, PA, listed by Martin Millner and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Martin Millner's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Newtown listing in August 2021. Highlights include a family room with a stone fireplace, a marble bath with a soaking tub and glass shower, a crystal-chandelier dining room and a deck over the back yard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "74 David Dr, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "74 David Dr, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "74 David Dr, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "74 David Dr, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "74 David Dr, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "74 David Dr, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "74 David Dr, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "74 David Dr, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick and stone home with a two-car garage"),
+    image("main", "02-photo-02.jpg", "Aerial view of the cul-de-sac neighbourhood"),
+    image("main", "03-photo-03.jpg", "Family room with a stone fireplace and kitchen beyond"),
+    image("main", "04-photo-04.jpg", "Deck with wicker seating and a grill overlooking the yard"),
+    image("main", "05-photo-05.jpg", "Primary bath with a soaking tub, glass shower and double vanity"),
+    image("main", "06-photo-06.jpg", "Dining room with a crystal chandelier and navy accent wall"),
+    image("main", "07-photo-07.jpg", "Lower-level family room with carpet and sofas"),
+    image("main", "08-photo-08.jpg", "Rear of the home with a deck and green lawn"),
   ],
 };

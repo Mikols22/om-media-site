@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "15 Ginger Ct in Newtown — listing photography for Gina Spaziano, July 2021.",
+  "description": "Real estate photography of 15 Ginger Ct, a brick colonial with a stone patio and bright kitchen in Newtown, PA, listed by Gina Spaziano and photographed by OM Media.",
   "intro": [
-    "Photographed for Gina Spaziano's listing in July 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Newtown listing in July 2021. The photos show a classic brick colonial with black shutters, a stone patio under a shade tree, a kitchen with an island and a four-poster bedroom."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "15 Ginger Ct, Newtown — photo 1"
+          "alt": "Brick colonial with black shutters on a green lawn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "15 Ginger Ct, Newtown — photo 2"
+          "alt": "Brick front with an American flag and shrubs"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "15 Ginger Ct, Newtown — photo 3"
+          "alt": "Stone patio with an umbrella table under a shade tree"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "15 Ginger Ct, Newtown — photo 4"
+          "alt": "Foyer with a wood staircase and dark front door"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "15 Ginger Ct, Newtown — photo 5"
+          "alt": "Powder room with green walls and a pedestal sink"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "15 Ginger Ct, Newtown — photo 6"
+          "alt": "Kitchen with an island and view to the family room"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "15 Ginger Ct, Newtown — photo 7"
+          "alt": "Bathroom with a glass shower and vanity"
         },
         {
           "n": 29,
           "name": "photo-08",
-          "alt": "15 Ginger Ct, Newtown — photo 8"
+          "alt": "Bedroom with a four-poster bed"
         }
       ]
     }

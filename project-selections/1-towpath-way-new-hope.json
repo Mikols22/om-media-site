@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1 Towpath Way in New Hope — listing photography for Stefan Dahlmark, August 2021.",
+  "description": "Real estate photography of 1 Towpath Way, a brick colonial with a two-storey foyer and lush gardens in New Hope, PA, listed by Stefan Dahlmark and photographed by OM Media.",
   "intro": [
-    "Photographed for Stefan Dahlmark's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this New Hope listing in August 2021. The photos show a sunny two-storey foyer with a curved staircase, a cherry kitchen with breakfast nook, a wainscoted dining room and landscaped gardens."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1 Towpath Way, New Hope — photo 1"
+          "alt": "Two-storey foyer with a staircase and aqua walls"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "1 Towpath Way, New Hope — photo 2"
+          "alt": "Staircase with white spindles and hardwood floors"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "1 Towpath Way, New Hope — photo 3"
+          "alt": "Brick colonial with a garage and landscaped lawn"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "1 Towpath Way, New Hope — photo 4"
+          "alt": "Kitchen with cherry cabinets and a breakfast nook"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "1 Towpath Way, New Hope — photo 5"
+          "alt": "Dining room with wainscoting, a chandelier and china cabinet"
         },
         {
           "n": 28,
           "name": "photo-06",
-          "alt": "1 Towpath Way, New Hope — photo 6"
+          "alt": "Bedroom with yellow walls and a four-poster bed"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "1 Towpath Way, New Hope — photo 7"
+          "alt": "Garden with a red shed among evergreens"
         },
         {
           "n": 39,
           "name": "photo-08",
-          "alt": "1 Towpath Way, New Hope — photo 8"
+          "alt": "Brick colonial framed by flowering shrubs"
         }
       ]
     }

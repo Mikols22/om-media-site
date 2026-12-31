@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "103 Conestoga Dr in Doylestown — listing photography for Clinton Polchan, August 2021.",
+  "description": "Real estate photography of 103 Conestoga Dr, a ranch home with an open kitchen and family room and a fenced yard in Doylestown, PA, listed by Clinton Polchan and photographed by OM Media.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Doylestown listing in August 2021. The photos show a tidy ranch with a front lawn, an open kitchen and living space with hardwood floors and a fenced back yard with a shed."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "103 Conestoga Dr, Doylestown — photo 1"
+          "alt": "Single-storey ranch home with a front lawn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "103 Conestoga Dr, Doylestown — photo 2"
+          "alt": "Open living room with hardwood floors and the kitchen beyond"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "103 Conestoga Dr, Doylestown — photo 3"
+          "alt": "Living area with a wood pantry cabinet"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "103 Conestoga Dr, Doylestown — photo 4"
+          "alt": "Kitchen with a breakfast bar, pendant lights and dark appliances"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "103 Conestoga Dr, Doylestown — photo 5"
+          "alt": "Bathroom with a vanity and tub"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "103 Conestoga Dr, Doylestown — photo 6"
+          "alt": "Bedroom with a wall-mounted TV and closet"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "103 Conestoga Dr, Doylestown — photo 7"
+          "alt": "Driveway with a shed and side of the house"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "103 Conestoga Dr, Doylestown — photo 8"
+          "alt": "Fenced back yard with a side path"
         }
       ]
     }

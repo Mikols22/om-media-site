@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1510-state-rd-phoenixville",
   title: "1510 State Rd, Phoenixville",
   description:
-    "1510 State Rd in Phoenixville — listing photography for Mark Hildebrand, August 2021.",
+    "Real estate photography of 1510 State Rd, a white farmhouse with multi-level decks overlooking green hills in Phoenixville, PA, listed by Mark Hildebrand and photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,17 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Mark Hildebrand's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed this Phoenixville listing in August 2021. Aerial and ground views show a crisp white farmhouse with a screened porch and wooden decks, surrounded by rolling green hills and woods.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1510 State Rd, Phoenixville — photo 1"),
-    image("main", "02-photo-02.jpg", "1510 State Rd, Phoenixville — photo 2"),
-    image("main", "03-photo-03.jpg", "1510 State Rd, Phoenixville — photo 3"),
-    image("main", "04-photo-04.jpg", "1510 State Rd, Phoenixville — photo 4"),
-    image("main", "05-photo-05.jpg", "1510 State Rd, Phoenixville — photo 5"),
-    image("main", "06-photo-06.jpg", "1510 State Rd, Phoenixville — photo 6"),
-    image("main", "07-photo-07.jpg", "1510 State Rd, Phoenixville — photo 7"),
-    image("main", "08-photo-08.jpg", "1510 State Rd, Phoenixville — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the home among dense trees"),
+    image("main", "02-photo-02.jpg", "White farmhouse with a wooden staircase to the side entry"),
+    image("main", "03-photo-03.jpg", "Rear of the farmhouse with a screened porch and decks"),
+    image("main", "04-photo-04.jpg", "Aerial view over rolling green hills and meadows"),
+    image("main", "05-photo-05.jpg", "Aerial view of the property and surrounding countryside"),
+    image("main", "06-photo-06.jpg", "Multi-level wooden deck on the back of the house"),
+    image("main", "07-photo-07.jpg", "Aerial view of green hills and a winding lane"),
+    image("main", "08-photo-08.jpg", "Garden steps leading up to the house through the trees"),
   ],
 };

@@ -15,9 +15,9 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "74 David Dr in Newtown — listing photography for Martin Millner, August 2021.",
+  "description": "Real estate photography of 74 David Dr, a brick-and-stone home with a stone fireplace, spa bath and deck in Newtown, PA, listed by Martin Millner and photographed by OM Media.",
   "intro": [
-    "Photographed for Martin Millner's listing in August 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed this Newtown listing in August 2021. Highlights include a family room with a stone fireplace, a marble bath with a soaking tub and glass shower, a crystal-chandelier dining room and a deck over the back yard."
   ],
   "shoots": [
     {
@@ -32,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "74 David Dr, Newtown — photo 1"
+          "alt": "Brick and stone home with a two-car garage"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "74 David Dr, Newtown — photo 2"
+          "alt": "Aerial view of the cul-de-sac neighbourhood"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "74 David Dr, Newtown — photo 3"
+          "alt": "Family room with a stone fireplace and kitchen beyond"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "74 David Dr, Newtown — photo 4"
+          "alt": "Deck with wicker seating and a grill overlooking the yard"
         },
         {
           "n": 31,
           "name": "photo-05",
-          "alt": "74 David Dr, Newtown — photo 5"
+          "alt": "Primary bath with a soaking tub, glass shower and double vanity"
         },
         {
           "n": 38,
           "name": "photo-06",
-          "alt": "74 David Dr, Newtown — photo 6"
+          "alt": "Dining room with a crystal chandelier and navy accent wall"
         },
         {
           "n": 46,
           "name": "photo-07",
-          "alt": "74 David Dr, Newtown — photo 7"
+          "alt": "Lower-level family room with carpet and sofas"
         },
         {
           "n": 53,
           "name": "photo-08",
-          "alt": "74 David Dr, Newtown — photo 8"
+          "alt": "Rear of the home with a deck and green lawn"
         }
       ]
     }
