@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { CREATOR_APPLICATIONS_OPEN } from "@/content/creatorApplications";
 import { submitOrStoreLocally } from "@/lib/submissions";
 import { checkSubmission, withoutGuardFields } from "@/lib/spamGuard";
 import type { CreatorApplicationPayload } from "@/types/submissions";
@@ -38,6 +39,15 @@ export async function POST(request: Request) {
     // Reported as success on purpose: a bot told which check it failed can
     // tune against it, and the submission is discarded either way.
     return NextResponse.json({ ok: true });
+  }
+
+  // Hiding the page does not stop scripts, or tabs left open on the old form,
+  // from posting here directly.
+  if (!CREATOR_APPLICATIONS_OPEN && !body.role) {
+    return NextResponse.json(
+      { error: "We're not taking creator applications right now." },
+      { status: 403 },
+    );
   }
 
   try {

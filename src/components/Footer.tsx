@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { CREATOR_APPLICATIONS_OPEN } from "@/content/creatorApplications";
 import { LOCAL_BUSINESS_INFO } from "@/content/localSeo";
 import { serviceAreaOptions } from "@/content/serviceAreas";
 import { serviceLines } from "@/content/services";
@@ -19,7 +20,9 @@ const exploreLinks = [
 const getStartedLinks = [
   { href: "/book", label: "Book a Shoot" },
   { href: "/call", label: "Book a Discovery Call" },
-  { href: "/creators", label: "Become a Creator" },
+  ...(CREATOR_APPLICATIONS_OPEN
+    ? [{ href: "/creators", label: "Become a Creator" }]
+    : []),
   { href: "/careers/meta-ads-specialist", label: "We're hiring: Meta Ads" },
   { href: "/careers/photo-editor", label: "We're hiring: Photo Editor" },
 ];
