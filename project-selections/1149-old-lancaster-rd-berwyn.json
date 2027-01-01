@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1149 Old Lancaster Rd in Berwyn — listing photography for Ali Ogelsby, June 2021.",
+  "description": "Real estate photography of 1149 Old Lancaster Rd, a stone storybook cottage with a fenced lawn in Berwyn, PA, listed by Ali Ogelsby.",
   "intro": [
-    "Photographed for Ali Ogelsby's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1149 Old Lancaster Rd in Berwyn in June 2021.",
+    "A stone facade with a steep gabled roof, a brick front walk, a white picket-fenced yard and bright bedrooms with hardwood floors stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1149 Old Lancaster Rd, Berwyn — photo 1"
+          "alt": "Stone cottage with a steep roof and brick front walk"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "1149 Old Lancaster Rd, Berwyn — photo 2"
+          "alt": "Side view of the stone home and its gable"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "1149 Old Lancaster Rd, Berwyn — photo 3"
+          "alt": "Fenced backyard lawn with a white picket fence"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "1149 Old Lancaster Rd, Berwyn — photo 4"
+          "alt": "Bathroom with a pedestal sink and grey walls"
         },
         {
           "n": 32,
           "name": "photo-05",
-          "alt": "1149 Old Lancaster Rd, Berwyn — photo 5"
+          "alt": "Lower level with a washer and dryer"
         },
         {
           "n": 40,
           "name": "photo-06",
-          "alt": "1149 Old Lancaster Rd, Berwyn — photo 6"
+          "alt": "Bedroom with a white bed, ceiling fan and hardwood floors"
         },
         {
           "n": 48,
           "name": "photo-07",
-          "alt": "1149 Old Lancaster Rd, Berwyn — photo 7"
+          "alt": "Stone home seen from the driveway beside a large tree"
         },
         {
           "n": 56,
           "name": "photo-08",
-          "alt": "1149 Old Lancaster Rd, Berwyn — photo 8"
+          "alt": "Living room with white sofas and a ceiling fan"
         }
       ]
     }

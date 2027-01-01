@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-easton-may-2021",
-  title: "A Home in Easton — May 2021",
+  title: "A Classic Home with a Pergola Porch — Easton",
   description:
-    "A home in Easton, photographed in May 2021.",
+    "Photography of a classic white home with a columned pergola porch, curved staircase and wooded hillside grounds in Easton, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Easton: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Easton home in May 2021.",
+    "A columned pergola porch, a curving wood staircase, stone steps up a green hillside and lush woodland views stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Easton — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Easton — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Easton — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Easton — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Easton — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Easton — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Easton — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Easton — photo 8"),
+    image("main", "01-photo-01.jpg", "White home framed by mature trees and gardens"),
+    image("main", "02-photo-02.jpg", "Kitchen with white cabinets and whimsical wall art"),
+    image("main", "03-photo-03.jpg", "Wooded view through lush green trees"),
+    image("main", "04-photo-04.jpg", "Upstairs hallway with a curved wood railing"),
+    image("main", "05-photo-05.jpg", "Columned pergola porch surrounded by greenery"),
+    image("main", "06-photo-06.jpg", "Stone steps rising up the lawn to the house"),
+    image("main", "07-photo-07.jpg", "Home above a sloping green hillside"),
+    image("main", "08-photo-08.jpg", "Bright room with hardwood floors and radiators under the windows"),
   ],
 };

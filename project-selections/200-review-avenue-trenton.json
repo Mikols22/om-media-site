@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "200 Review Avenue in Trenton — listing photography for Beth Danese, May 2021.",
+  "description": "Real estate photography of 200 Review Avenue, a white colonial with a refreshed kitchen and hardwood floors throughout in Trenton, NJ, listed by Beth Danese.",
   "intro": [
-    "Photographed for Beth Danese's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 200 Review Avenue in Trenton in May 2021.",
+    "A white colonial with a garage and spring blooms, a kitchen with a black range, arched doorways and bright rooms with hardwood floors stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "200 Review Avenue, Trenton — photo 1"
+          "alt": "White colonial with a garage and flowering trees"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "200 Review Avenue, Trenton — photo 2"
+          "alt": "Backyard lawn surrounded by greenery"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "200 Review Avenue, Trenton — photo 3"
+          "alt": "Kitchen with white cabinets and a black range"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "200 Review Avenue, Trenton — photo 4"
+          "alt": "Dining room with a chandelier and arched doorway"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "200 Review Avenue, Trenton — photo 5"
+          "alt": "Living room with hardwood floors and staircase"
         },
         {
           "n": 24,
           "name": "photo-06",
-          "alt": "200 Review Avenue, Trenton — photo 6"
+          "alt": "Empty bedroom with hardwood floors and a window"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "200 Review Avenue, Trenton — photo 7"
+          "alt": "Bathroom with a white vanity and tub"
         },
         {
           "n": 33,
           "name": "photo-08",
-          "alt": "200 Review Avenue, Trenton — photo 8"
+          "alt": "Bedroom with a ceiling fan and hardwood floors"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "7-sprucefield-ct-new-hope",
   title: "7 Sprucefield Ct, New Hope",
   description:
-    "7 Sprucefield Ct in New Hope — listing photography for Gina Spaziano, April 2021.",
+    "Real estate photography of 7 Sprucefield Ct, a colonial with a circular drive, Palladian-windowed family room and hillside views in New Hope, PA, listed by Gina Spaziano.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Gina Spaziano's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 7 Sprucefield Ct in New Hope in April 2021.",
+    "A circular drive around a flowering tree, a family room with a wall of arched windows, a primary bath with a soaking tub and aerial views over wooded hills stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "7 Sprucefield Ct, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "7 Sprucefield Ct, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "7 Sprucefield Ct, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "7 Sprucefield Ct, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "7 Sprucefield Ct, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "7 Sprucefield Ct, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "7 Sprucefield Ct, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "7 Sprucefield Ct, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial with a front porch and circular drive"),
+    image("main", "02-photo-02.jpg", "Circular drive around a flowering tree"),
+    image("main", "03-photo-03.jpg", "Bathroom with a gold-framed mirror"),
+    image("main", "04-photo-04.jpg", "Breakfast nook with a chandelier and bay window"),
+    image("main", "05-photo-05.jpg", "Family room with arched Palladian windows"),
+    image("main", "06-photo-06.jpg", "Primary bath with a soaking tub under windows"),
+    image("main", "07-photo-07.jpg", "Rear of the colonial with a deck"),
+    image("main", "08-photo-08.jpg", "Aerial of the home with wooded hills beyond"),
   ],
 };

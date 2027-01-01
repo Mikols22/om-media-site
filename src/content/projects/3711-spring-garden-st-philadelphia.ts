@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3711-spring-garden-st-philadelphia",
   title: "3711 Spring Garden St, Philadelphia",
   description:
-    "3711 Spring Garden St in Philadelphia — listing photography for Melanie Stecura, April 2021.",
+    "Real estate photography of 3711 Spring Garden St, a Victorian rowhome with a garden pergola, library dining room and tiled bath in Philadelphia, PA, listed by Melanie Stecura.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Melanie Stecura's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3711 Spring Garden St in Philadelphia in April 2021.",
+    "A wrought-iron fenced garden, a dining room lined with bookshelves, a patio under a wood pergola and a white bath with hex-tile floors stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3711 Spring Garden St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "3711 Spring Garden St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "3711 Spring Garden St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "3711 Spring Garden St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "3711 Spring Garden St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "3711 Spring Garden St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "3711 Spring Garden St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "3711 Spring Garden St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Victorian rowhome with a porch and wrought-iron fence"),
+    image("main", "02-photo-02.jpg", "Dining room with bookshelves and a globe pendant"),
+    image("main", "03-photo-03.jpg", "Patio with chairs under a wood pergola"),
+    image("main", "04-photo-04.jpg", "Bathroom with hex-tile floors and a glass shower"),
+    image("main", "05-photo-05.jpg", "Office with a desk and hardwood floors"),
+    image("main", "06-photo-06.jpg", "Bedroom with a dresser and white bedding"),
+    image("main", "07-photo-07.jpg", "Hallway with a framed landscape view"),
+    image("main", "08-photo-08.jpg", "Entry with a tall wood door and staircase"),
   ],
 };

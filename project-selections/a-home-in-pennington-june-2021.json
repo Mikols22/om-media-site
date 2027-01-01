@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-pennington-june-2021",
-  "title": "A Home in Pennington — June 2021",
+  "title": "A Stone Farmhouse with Rolling Fields — Pennington",
   "type": "Commercial",
   "locality": "Pennington, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Pennington, photographed in June 2021.",
+  "description": "Aerial and property photography of a stone farmhouse set among rolling fields, lawns and a pond in Pennington, NJ, photographed by OM Media.",
   "intro": [
-    "Residential photography in Pennington: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Pennington property in June 2021.",
+    "Aerial views show sweeping green farmland, while the ground-level photos capture a stone farmhouse, broad lawns and a tree-lined pond."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 2,
           "name": "photo-01",
-          "alt": "A home in Pennington — photo 1"
+          "alt": "Aerial view of rolling green farmland and wooded hedgerows around the property"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A home in Pennington — photo 2"
+          "alt": "Wide aerial view of fields stretching to the horizon under a blue sky"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "A home in Pennington — photo 3"
+          "alt": "Open meadow with a fence line and distant trees"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "A home in Pennington — photo 4"
+          "alt": "Gravel path through tall trees toward the house"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "A home in Pennington — photo 5"
+          "alt": "Stone farmhouse set back across a wide mown lawn"
         },
         {
           "n": 33,
           "name": "photo-06",
-          "alt": "A home in Pennington — photo 6"
+          "alt": "Pond framed by trees and tall grasses"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "A home in Pennington — photo 7"
+          "alt": "Stone farmhouse with a covered porch beside mature trees"
         },
         {
           "n": 46,
           "name": "photo-08",
-          "alt": "A home in Pennington — photo 8"
+          "alt": "Still pond reflecting the blue sky, surrounded by greenery"
         }
       ]
     }

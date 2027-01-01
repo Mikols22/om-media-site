@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "200-review-avenue-trenton",
   title: "200 Review Avenue, Trenton",
   description:
-    "200 Review Avenue in Trenton — listing photography for Beth Danese, May 2021.",
+    "Real estate photography of 200 Review Avenue, a white colonial with a refreshed kitchen and hardwood floors throughout in Trenton, NJ, listed by Beth Danese.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Beth Danese's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 200 Review Avenue in Trenton in May 2021.",
+    "A white colonial with a garage and spring blooms, a kitchen with a black range, arched doorways and bright rooms with hardwood floors stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "200 Review Avenue, Trenton — photo 1"),
-    image("main", "02-photo-02.jpg", "200 Review Avenue, Trenton — photo 2"),
-    image("main", "03-photo-03.jpg", "200 Review Avenue, Trenton — photo 3"),
-    image("main", "04-photo-04.jpg", "200 Review Avenue, Trenton — photo 4"),
-    image("main", "05-photo-05.jpg", "200 Review Avenue, Trenton — photo 5"),
-    image("main", "06-photo-06.jpg", "200 Review Avenue, Trenton — photo 6"),
-    image("main", "07-photo-07.jpg", "200 Review Avenue, Trenton — photo 7"),
-    image("main", "08-photo-08.jpg", "200 Review Avenue, Trenton — photo 8"),
+    image("main", "01-photo-01.jpg", "White colonial with a garage and flowering trees"),
+    image("main", "02-photo-02.jpg", "Backyard lawn surrounded by greenery"),
+    image("main", "03-photo-03.jpg", "Kitchen with white cabinets and a black range"),
+    image("main", "04-photo-04.jpg", "Dining room with a chandelier and arched doorway"),
+    image("main", "05-photo-05.jpg", "Living room with hardwood floors and staircase"),
+    image("main", "06-photo-06.jpg", "Empty bedroom with hardwood floors and a window"),
+    image("main", "07-photo-07.jpg", "Bathroom with a white vanity and tub"),
+    image("main", "08-photo-08.jpg", "Bedroom with a ceiling fan and hardwood floors"),
   ],
 };

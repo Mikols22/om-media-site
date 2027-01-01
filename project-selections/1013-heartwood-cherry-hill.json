@@ -1,6 +1,6 @@
 {
   "slug": "1013-heartwood-cherry-hill",
-  "title": "1013 heartwood, Cherry hill",
+  "title": "1013 Heartwood, Cherry Hill",
   "type": "Real Estate",
   "address": "1013 heartwood, Cherry hill, NJ",
   "locality": "Cherry hill, NJ",
@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1013 heartwood in Cherry hill — listing photography for Juliana Martell, April 2021.",
+  "description": "Real estate photography of 1013 Heartwood, a colonial with a two-car garage, screened porch and cherry hardwood floors in Cherry Hill, NJ, listed by Juliana Martell.",
   "intro": [
-    "Photographed for Juliana Martell's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1013 Heartwood in Cherry Hill in April 2021.",
+    "A colonial framed by spring blooms, cherry hardwood floors, a living room with yellow ottomans and a screened porch stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1013 heartwood, Cherry hill — photo 1"
+          "alt": "Colonial with a two-car garage and flowering tree"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "1013 heartwood, Cherry hill — photo 2"
+          "alt": "Entry with French doors and a staircase"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "1013 heartwood, Cherry hill — photo 3"
+          "alt": "Living space with a white railing and recessed lights"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "1013 heartwood, Cherry hill — photo 4"
+          "alt": "Living room with cherry floors and yellow ottomans"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "1013 heartwood, Cherry hill — photo 5"
+          "alt": "Bedroom with a sleigh bed and blue curtains"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "1013 heartwood, Cherry hill — photo 6"
+          "alt": "Child's bedroom with polka-dot walls and bunting"
         },
         {
           "n": 36,
           "name": "photo-07",
-          "alt": "1013 heartwood, Cherry hill — photo 7"
+          "alt": "Bathroom and hallway with a stair railing"
         },
         {
           "n": 42,
           "name": "photo-08",
-          "alt": "1013 heartwood, Cherry hill — photo 8"
+          "alt": "Rear of the home with a screened porch"
         }
       ]
     }

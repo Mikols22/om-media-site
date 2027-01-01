@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "16 Barley Cone Ln in Bryn Mawr — listing photography for Ali Ogelsby, April 2021.",
+  "description": "Real estate photography of 16 Barley Cone Ln, a brick colonial with an arched doorway, marble kitchen and walled garden in Bryn Mawr, PA, listed by Ali Ogelsby.",
   "intro": [
-    "Photographed for Ali Ogelsby's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 16 Barley Cone Ln in Bryn Mawr in April 2021.",
+    "A painted-brick facade, an arched front door, a marble-topped kitchen with pendant lights, a checkerboard-floor laundry and a brick-walled garden stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "16 Barley Cone Ln, Bryn Mawr — photo 1"
+          "alt": "Brick colonial with a long driveway and flagpole"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "16 Barley Cone Ln, Bryn Mawr — photo 2"
+          "alt": "Arched front doorway set in brick"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "16 Barley Cone Ln, Bryn Mawr — photo 3"
+          "alt": "Living room seen through an arched doorway"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "16 Barley Cone Ln, Bryn Mawr — photo 4"
+          "alt": "Kitchen with a marble island and pendant lights"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "16 Barley Cone Ln, Bryn Mawr — photo 5"
+          "alt": "Laundry room with a checkerboard floor"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "16 Barley Cone Ln, Bryn Mawr — photo 6"
+          "alt": "Bedroom with a window and soft blue accents"
         },
         {
           "n": 27,
           "name": "photo-07",
-          "alt": "16 Barley Cone Ln, Bryn Mawr — photo 7"
+          "alt": "Brick garden wall with a black gate"
         },
         {
           "n": 31,
           "name": "photo-08",
-          "alt": "16 Barley Cone Ln, Bryn Mawr — photo 8"
+          "alt": "Rear of the home with a green lawn"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3600-jacob-stout-rd-unit-7-doylestown",
   title: "3600 Jacob Stout Rd. Unit 7, Doylestown",
   description:
-    "3600 Jacob Stout Rd. Unit 7 in Doylestown — listing photography for Robyn O'Hara, May 2021.",
+    "Real estate photography of 3600 Jacob Stout Rd Unit 7, a townhome with a fireplace living room, granite kitchen and private patio in Doylestown, PA, listed by Robyn O'Hara.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Robyn O'Hara's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3600 Jacob Stout Rd Unit 7 in Doylestown in May 2021.",
+    "A living room with a white fireplace and arched mirror, a granite island kitchen, a bold blue bedroom and a flower-edged patio stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Townhome entry with a black railing and walkway"),
+    image("main", "02-photo-02.jpg", "Bedroom with deep blue walls and a ceiling fan"),
+    image("main", "03-photo-03.jpg", "Bathroom with a glass shower and white vanity"),
+    image("main", "04-photo-04.jpg", "Walk-in closet with colourful shelving"),
+    image("main", "05-photo-05.jpg", "Living room with a white fireplace and sectional"),
+    image("main", "06-photo-06.jpg", "Kitchen island with granite and a dining area"),
+    image("main", "07-photo-07.jpg", "Powder room with a pedestal sink"),
+    image("main", "08-photo-08.jpg", "Rear patio with flowers and white fencing"),
   ],
 };

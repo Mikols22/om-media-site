@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-pennington-may-2021",
-  "title": "A Home in Pennington — May 2021",
+  "title": "A Sunny Ranch with a Big Deck — Pennington",
   "type": "Commercial",
   "locality": "Pennington, NJ",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Pennington, photographed in May 2021.",
+  "description": "Photography of a ranch home with an open living space, white-railed deck and blooming rhododendrons in Pennington, NJ, photographed by OM Media.",
   "intro": [
-    "Residential photography in Pennington: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Pennington home in May 2021.",
+    "An open kitchen and living room with a vaulted ceiling, a large white-railed deck, a wide green yard and pink rhododendrons in bloom stand out."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Pennington — photo 1"
+          "alt": "Ranch home with a long driveway and detached garage"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A home in Pennington — photo 2"
+          "alt": "Bathroom with green walls and white wainscoting"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "A home in Pennington — photo 3"
+          "alt": "Open kitchen and living room with a vaulted ceiling"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "A home in Pennington — photo 4"
+          "alt": "Kitchen with white cabinets and stools"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "A home in Pennington — photo 5"
+          "alt": "Front entry with a glass-panel door"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "A home in Pennington — photo 6"
+          "alt": "Large deck with white lattice railing and seating"
         },
         {
           "n": 42,
           "name": "photo-07",
-          "alt": "A home in Pennington — photo 7"
+          "alt": "Wide green backyard with mature trees"
         },
         {
           "n": 49,
           "name": "photo-08",
-          "alt": "A home in Pennington — photo 8"
+          "alt": "Pink rhododendrons in bloom in the yard"
         }
       ]
     }

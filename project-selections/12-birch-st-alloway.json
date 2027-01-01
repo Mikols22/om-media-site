@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "12 Birch St in Alloway — listing photography for Juliana Martell, May 2021.",
+  "description": "Real estate photography of 12 Birch St, a bungalow with a wood-ceilinged living room, white kitchen and porch swing in Alloway, NJ, listed by Juliana Martell.",
   "intro": [
-    "Photographed for Juliana Martell's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 12 Birch St in Alloway in May 2021.",
+    "A bungalow with a front porch, a living room under a warm wood-plank ceiling, a white kitchen with an island and a porch swing stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "12 Birch St, Alloway — photo 1"
+          "alt": "Bungalow with a front porch and lawn"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "12 Birch St, Alloway — photo 2"
+          "alt": "Living room with a wood-plank ceiling and ceiling fan"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "12 Birch St, Alloway — photo 3"
+          "alt": "White kitchen with an island and stainless appliances"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "12 Birch St, Alloway — photo 4"
+          "alt": "Kitchen with white cabinets and glass door"
         },
         {
           "n": 21,
           "name": "photo-05",
-          "alt": "12 Birch St, Alloway — photo 5"
+          "alt": "Bedroom with a grey upholstered bed"
         },
         {
           "n": 26,
           "name": "photo-06",
-          "alt": "12 Birch St, Alloway — photo 6"
+          "alt": "Nursery with a white crib and dresser"
         },
         {
           "n": 31,
           "name": "photo-07",
-          "alt": "12 Birch St, Alloway — photo 7"
+          "alt": "Rear of the home with a green lawn"
         },
         {
           "n": 36,
           "name": "photo-08",
-          "alt": "12 Birch St, Alloway — photo 8"
+          "alt": "Porch swing on the covered porch"
         }
       ]
     }

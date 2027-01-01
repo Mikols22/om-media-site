@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1490-granary-rd-blue-bell",
   title: "1490 Granary Rd, Blue Bell",
   description:
-    "1490 Granary Rd in Blue Bell — listing photography for Wendie Steffens, April 2021.",
+    "Real estate photography of 1490 Granary Rd, a large colonial with a curved staircase, library game room and wooded grounds in Blue Bell, PA, listed by Wendie Steffens.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Wendie Steffens's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1490 Granary Rd in Blue Bell in April 2021.",
+    "A curving staircase with a blue front door, a yellow library with built-in bookshelves, a cherry kitchen with a breakfast bar and a wide back lawn stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1490 Granary Rd, Blue Bell — photo 1"),
-    image("main", "02-photo-02.jpg", "1490 Granary Rd, Blue Bell — photo 2"),
-    image("main", "03-photo-03.jpg", "1490 Granary Rd, Blue Bell — photo 3"),
-    image("main", "04-photo-04.jpg", "1490 Granary Rd, Blue Bell — photo 4"),
-    image("main", "05-photo-05.jpg", "1490 Granary Rd, Blue Bell — photo 5"),
-    image("main", "06-photo-06.jpg", "1490 Granary Rd, Blue Bell — photo 6"),
-    image("main", "07-photo-07.jpg", "1490 Granary Rd, Blue Bell — photo 7"),
-    image("main", "08-photo-08.jpg", "1490 Granary Rd, Blue Bell — photo 8"),
+    image("main", "01-photo-01.jpg", "Large colonial on a landscaped hillside"),
+    image("main", "02-photo-02.jpg", "Curved staircase beside a blue front door"),
+    image("main", "03-photo-03.jpg", "Yellow room with built-in bookshelves and a ping-pong table"),
+    image("main", "04-photo-04.jpg", "Kitchen with cherry cabinets and a breakfast bar"),
+    image("main", "05-photo-05.jpg", "Sunroom with a window seat and foosball table"),
+    image("main", "06-photo-06.jpg", "Bathroom with a navy-framed mirror and striped curtain"),
+    image("main", "07-photo-07.jpg", "Front of the colonial with a long drive"),
+    image("main", "08-photo-08.jpg", "Back lawn and patio bordered by trees"),
   ],
 };

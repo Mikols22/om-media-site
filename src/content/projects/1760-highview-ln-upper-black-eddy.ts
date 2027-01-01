@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1760-highview-ln-upper-black-eddy",
   title: "1760 Highview Ln, Upper Black Eddy",
   description:
-    "1760 Highview Ln in Upper Black Eddy — listing photography for Amy Emery, May 2021.",
+    "Real estate photography of 1760 Highview Ln, a wooded hillside home with a glass solarium and vaulted kitchen in Upper Black Eddy, PA, listed by Amy Emery.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Amy Emery's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1760 Highview Ln in Upper Black Eddy in May 2021.",
+    "A terraced hillside garden, a vaulted kitchen with a breakfast bar, a glass-walled solarium and a screened gazebo among the trees stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1760 Highview Ln, Upper Black Eddy — photo 1"),
-    image("main", "02-photo-02.jpg", "1760 Highview Ln, Upper Black Eddy — photo 2"),
-    image("main", "03-photo-03.jpg", "1760 Highview Ln, Upper Black Eddy — photo 3"),
-    image("main", "04-photo-04.jpg", "1760 Highview Ln, Upper Black Eddy — photo 4"),
-    image("main", "05-photo-05.jpg", "1760 Highview Ln, Upper Black Eddy — photo 5"),
-    image("main", "06-photo-06.jpg", "1760 Highview Ln, Upper Black Eddy — photo 6"),
-    image("main", "07-photo-07.jpg", "1760 Highview Ln, Upper Black Eddy — photo 7"),
-    image("main", "08-photo-08.jpg", "1760 Highview Ln, Upper Black Eddy — photo 8"),
+    image("main", "01-photo-01.jpg", "Hillside home above terraced stone gardens"),
+    image("main", "02-photo-02.jpg", "Dining area with green chairs and wood beams"),
+    image("main", "03-photo-03.jpg", "Bedroom with a four-poster bed and ceiling fan"),
+    image("main", "04-photo-04.jpg", "Screened gazebo among sunlit trees"),
+    image("main", "05-photo-05.jpg", "Glass solarium with plants"),
+    image("main", "06-photo-06.jpg", "Entry with a light wood floor and white walls"),
+    image("main", "07-photo-07.jpg", "Vaulted kitchen with a breakfast bar and stools"),
+    image("main", "08-photo-08.jpg", "Glass-roofed solarium overlooking the woods"),
   ],
 };

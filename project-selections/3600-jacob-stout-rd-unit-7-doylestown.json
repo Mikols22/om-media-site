@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3600 Jacob Stout Rd. Unit 7 in Doylestown — listing photography for Robyn O'Hara, May 2021.",
+  "description": "Real estate photography of 3600 Jacob Stout Rd Unit 7, a townhome with a fireplace living room, granite kitchen and private patio in Doylestown, PA, listed by Robyn O'Hara.",
   "intro": [
-    "Photographed for Robyn O'Hara's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3600 Jacob Stout Rd Unit 7 in Doylestown in May 2021.",
+    "A living room with a white fireplace and arched mirror, a granite island kitchen, a bold blue bedroom and a flower-edged patio stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 1"
+          "alt": "Townhome entry with a black railing and walkway"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 2"
+          "alt": "Bedroom with deep blue walls and a ceiling fan"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 3"
+          "alt": "Bathroom with a glass shower and white vanity"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 4"
+          "alt": "Walk-in closet with colourful shelving"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 5"
+          "alt": "Living room with a white fireplace and sectional"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 6"
+          "alt": "Kitchen island with granite and a dining area"
         },
         {
           "n": 30,
           "name": "photo-07",
-          "alt": "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 7"
+          "alt": "Powder room with a pedestal sink"
         },
         {
           "n": 35,
           "name": "photo-08",
-          "alt": "3600 Jacob Stout Rd. Unit 7, Doylestown — photo 8"
+          "alt": "Rear patio with flowers and white fencing"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "100-fox-hill-dr-newtown",
   title: "100 Fox Hill Dr, Newtown",
   description:
-    "100 Fox Hill Dr in Newtown — listing photography for Gina Spaziano, April 2021.",
+    "Real estate photography of 100 Fox Hill Dr, a brick colonial with a fireplace, finished basement and big backyard play area in Newtown, PA, listed by Gina Spaziano.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Gina Spaziano's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 100 Fox Hill Dr in Newtown in April 2021.",
+    "A brick colonial on a wide lawn, a white fireplace mantel, a mudroom with cubbies, a canopy nursery and a backyard with a playset stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "100 Fox Hill Dr, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "100 Fox Hill Dr, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "100 Fox Hill Dr, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "100 Fox Hill Dr, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "100 Fox Hill Dr, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "100 Fox Hill Dr, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "100 Fox Hill Dr, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "100 Fox Hill Dr, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick colonial on a wide green lawn"),
+    image("main", "02-photo-02.jpg", "White fireplace mantel with a screen"),
+    image("main", "03-photo-03.jpg", "Dining room with grey walls and a large window"),
+    image("main", "04-photo-04.jpg", "Mudroom with white cubbies and a bench"),
+    image("main", "05-photo-05.jpg", "Upstairs hallway with an arched window and railing"),
+    image("main", "06-photo-06.jpg", "Nursery with a canopy crib and grey walls"),
+    image("main", "07-photo-07.jpg", "Finished basement with light wood-look floors"),
+    image("main", "08-photo-08.jpg", "Backyard with a playset and trampoline"),
   ],
 };

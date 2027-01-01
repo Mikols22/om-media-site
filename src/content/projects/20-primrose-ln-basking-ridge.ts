@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "20-primrose-ln-basking-ridge",
   title: "20 Primrose Ln, Basking Ridge",
   description:
-    "20 Primrose Ln in Basking Ridge — listing photography for Jon Buryk, May 2021.",
+    "Real estate photography of 20 Primrose Ln, a colonial with a large wooded backyard, deck and island kitchen in Basking Ridge, NJ, listed by Jon Buryk.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jon Buryk's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 20 Primrose Ln in Basking Ridge in May 2021.",
+    "An aerial of the home among trees, sunny rooms with hardwood floors, a maple kitchen with an island and a backyard with a playset stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "20 Primrose Ln, Basking Ridge — photo 1"),
-    image("main", "02-photo-02.jpg", "20 Primrose Ln, Basking Ridge — photo 2"),
-    image("main", "03-photo-03.jpg", "20 Primrose Ln, Basking Ridge — photo 3"),
-    image("main", "04-photo-04.jpg", "20 Primrose Ln, Basking Ridge — photo 4"),
-    image("main", "05-photo-05.jpg", "20 Primrose Ln, Basking Ridge — photo 5"),
-    image("main", "06-photo-06.jpg", "20 Primrose Ln, Basking Ridge — photo 6"),
-    image("main", "07-photo-07.jpg", "20 Primrose Ln, Basking Ridge — photo 7"),
-    image("main", "08-photo-08.jpg", "20 Primrose Ln, Basking Ridge — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial of the colonial on a wooded lot with a curving drive"),
+    image("main", "02-photo-02.jpg", "Living room with hardwood floors and a bay window"),
+    image("main", "03-photo-03.jpg", "Open room with hardwood floors and white doors"),
+    image("main", "04-photo-04.jpg", "Bright room with hardwood floors and windows on two sides"),
+    image("main", "05-photo-05.jpg", "Bedroom with an iron bed frame"),
+    image("main", "06-photo-06.jpg", "Kitchen with maple cabinets, an island and an arched window"),
+    image("main", "07-photo-07.jpg", "Deck with seating off the rear of the home"),
+    image("main", "08-photo-08.jpg", "Backyard lawn with a wooden playset and mature trees"),
   ],
 };

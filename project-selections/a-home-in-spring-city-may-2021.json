@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-spring-city-may-2021",
-  "title": "A Home in Spring City — May 2021",
+  "title": "A Colourful Brick Twin with a Porch — Spring City",
   "type": "Commercial",
   "locality": "Spring City, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Spring City, photographed in May 2021.",
+  "description": "Photography of a brick twin home with a covered front porch and boldly coloured rooms in Spring City, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Spring City: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Spring City home in May 2021.",
+    "A raspberry-red dining room, a long covered porch, bright bedrooms with ceiling fans and cheerful accent colours throughout stand out."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Spring City — photo 1"
+          "alt": "Brick twin home with a covered porch above a sloping front yard"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A home in Spring City — photo 2"
+          "alt": "Dining room with raspberry-red walls and a wood table"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "A home in Spring City — photo 3"
+          "alt": "White stairwell with a window"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "A home in Spring City — photo 4"
+          "alt": "Covered front porch with a stone wall and railing"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "A home in Spring City — photo 5"
+          "alt": "Hallway with a patterned runner and wall hooks"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "A home in Spring City — photo 6"
+          "alt": "Bedroom with lavender walls and a ceiling fan"
         },
         {
           "n": 29,
           "name": "photo-07",
-          "alt": "A home in Spring City — photo 7"
+          "alt": "Bedroom with yellow curtains and grey walls"
         },
         {
           "n": 34,
           "name": "photo-08",
-          "alt": "A home in Spring City — photo 8"
+          "alt": "Bathroom with a window and warm tan walls"
         }
       ]
     }

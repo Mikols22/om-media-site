@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "12-hansel-rd-newtown",
   title: "12 Hansel Rd, Newtown",
   description:
-    "12 Hansel Rd in Newtown — listing photography for Gina Spaziano, May 2021.",
+    "Real estate photography of 12 Hansel Rd, a colonial with an inground pool, two-story family room and twilight exterior in Newtown, PA, listed by Gina Spaziano.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Gina Spaziano's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 12 Hansel Rd in Newtown in May 2021.",
+    "An aerial of the pool and patio, a two-story family room with a fireplace, a game room with a pool table and a glowing twilight exterior stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "12 Hansel Rd, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "12 Hansel Rd, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "12 Hansel Rd, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "12 Hansel Rd, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "12 Hansel Rd, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "12 Hansel Rd, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "12 Hansel Rd, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "12 Hansel Rd, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-story colonial with a green front lawn"),
+    image("main", "02-photo-02.jpg", "Aerial of the inground pool and patio behind the home"),
+    image("main", "03-photo-03.jpg", "Sitting room with a blue cabinet and wicker chairs"),
+    image("main", "04-photo-04.jpg", "Two-story family room with a fireplace and tall windows"),
+    image("main", "05-photo-05.jpg", "Office with a view through French doors to a pool table"),
+    image("main", "06-photo-06.jpg", "Bedroom with a sleigh bed and brick fireplace"),
+    image("main", "07-photo-07.jpg", "Rectangular pool and patio bordered by trees"),
+    image("main", "08-photo-08.jpg", "Home lit at twilight under a pink sky"),
   ],
 };

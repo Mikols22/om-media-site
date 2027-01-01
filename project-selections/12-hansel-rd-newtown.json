@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "12 Hansel Rd in Newtown — listing photography for Gina Spaziano, May 2021.",
+  "description": "Real estate photography of 12 Hansel Rd, a colonial with an inground pool, two-story family room and twilight exterior in Newtown, PA, listed by Gina Spaziano.",
   "intro": [
-    "Photographed for Gina Spaziano's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 12 Hansel Rd in Newtown in May 2021.",
+    "An aerial of the pool and patio, a two-story family room with a fireplace, a game room with a pool table and a glowing twilight exterior stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "12 Hansel Rd, Newtown — photo 1"
+          "alt": "Two-story colonial with a green front lawn"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "12 Hansel Rd, Newtown — photo 2"
+          "alt": "Aerial of the inground pool and patio behind the home"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "12 Hansel Rd, Newtown — photo 3"
+          "alt": "Sitting room with a blue cabinet and wicker chairs"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "12 Hansel Rd, Newtown — photo 4"
+          "alt": "Two-story family room with a fireplace and tall windows"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "12 Hansel Rd, Newtown — photo 5"
+          "alt": "Office with a view through French doors to a pool table"
         },
         {
           "n": 33,
           "name": "photo-06",
-          "alt": "12 Hansel Rd, Newtown — photo 6"
+          "alt": "Bedroom with a sleigh bed and brick fireplace"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "12 Hansel Rd, Newtown — photo 7"
+          "alt": "Rectangular pool and patio bordered by trees"
         },
         {
           "n": 46,
           "name": "photo-08",
-          "alt": "12 Hansel Rd, Newtown — photo 8"
+          "alt": "Home lit at twilight under a pink sky"
         }
       ]
     }

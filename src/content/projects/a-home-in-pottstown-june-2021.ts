@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-pottstown-june-2021",
-  title: "A Home in Pottstown — June 2021",
+  title: "A Softly Staged Two-Story Home — Pottstown",
   description:
-    "A home in Pottstown, photographed in June 2021.",
+    "Photography of a beautifully staged Pottstown, PA home with a chandelier-lit dining room, airy living spaces and serene neutral bedrooms, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,16 +36,17 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Pottstown: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Pottstown home in June 2021.",
+    "A glass dining table under a crystal chandelier, a vaulted primary suite, a styled living room and calm tufted-headboard bedrooms stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Pottstown — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Pottstown — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Pottstown — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Pottstown — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Pottstown — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Pottstown — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Pottstown — photo 7"),
+    image("main", "01-photo-01.jpg", "Dining room with a glass table, upholstered chairs and a crystal chandelier"),
+    image("main", "02-photo-02.jpg", "Open living space with light carpet and a ceiling fan"),
+    image("main", "03-photo-03.jpg", "Vaulted primary bedroom with a sitting area"),
+    image("main", "04-photo-04.jpg", "Living room with a light sofa and a modern TV console"),
+    image("main", "05-photo-05.jpg", "Bedroom with a tufted headboard and two windows"),
+    image("main", "06-photo-06.jpg", "Bedroom with a sunburst mirror and neutral bedding"),
+    image("main", "07-photo-07.jpg", "Bedroom with a tufted headboard and a potted plant"),
   ],
 };

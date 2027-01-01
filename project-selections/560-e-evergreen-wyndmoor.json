@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "560 E Evergreen in Wyndmoor — listing photography for Nina Furia, May 2021.",
+  "description": "Real estate photography of 560 E Evergreen, a classic colonial with a fireplace living room and private patio in Wyndmoor, PA, listed by Nina Furia.",
   "intro": [
-    "Photographed for Nina Furia's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 560 E Evergreen in Wyndmoor in May 2021.",
+    "A welcoming front porch with planters, a living room with a white fireplace, a sunny window-lined sitting room and a shaded patio stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "560 E Evergreen, Wyndmoor — photo 1"
+          "alt": "Colonial home with shutters behind landscaped beds"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "560 E Evergreen, Wyndmoor — photo 2"
+          "alt": "Front porch with white columns and potted plants"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "560 E Evergreen, Wyndmoor — photo 3"
+          "alt": "Bedroom with a ceiling fan and hardwood floors"
         },
         {
           "n": 26,
           "name": "photo-04",
-          "alt": "560 E Evergreen, Wyndmoor — photo 4"
+          "alt": "Living room with a white fireplace and light sofas"
         },
         {
           "n": 35,
           "name": "photo-05",
-          "alt": "560 E Evergreen, Wyndmoor — photo 5"
+          "alt": "Powder room with blue patterned wallpaper"
         },
         {
           "n": 43,
           "name": "photo-06",
-          "alt": "560 E Evergreen, Wyndmoor — photo 6"
+          "alt": "Sitting room lined with windows and a ceiling fan"
         },
         {
           "n": 52,
           "name": "photo-07",
-          "alt": "560 E Evergreen, Wyndmoor — photo 7"
+          "alt": "Rear lawn with mature trees and the home beyond"
         },
         {
           "n": 60,
           "name": "photo-08",
-          "alt": "560 E Evergreen, Wyndmoor — photo 8"
+          "alt": "Patio dining set beside the garage"
         }
       ]
     }

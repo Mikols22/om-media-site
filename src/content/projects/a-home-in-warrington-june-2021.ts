@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-warrington-june-2021",
-  title: "A Home in Warrington — June 2021",
+  title: "A Brick-Front Colonial with a Home Gym — Warrington",
   description:
-    "A home in Warrington, photographed in June 2021.",
+    "Photography of a brick-front two-story colonial with a wood kitchen, family room and home gym in Warrington, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Warrington: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Warrington colonial in June 2021.",
+    "A red front door framed by hydrangeas, a warm wood kitchen with an island and a family room with a ceiling fan stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Warrington — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Warrington — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Warrington — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Warrington — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Warrington — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Warrington — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Warrington — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Warrington — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick front entry with a red door and blooming hydrangeas"),
+    image("main", "02-photo-02.jpg", "Two-story colonial with a two-car garage and long driveway"),
+    image("main", "03-photo-03.jpg", "Living room with cream sofas and a large window"),
+    image("main", "04-photo-04.jpg", "Kitchen with honey wood cabinets, an island and stainless appliances"),
+    image("main", "05-photo-05.jpg", "Family room with a leather sofa, ceiling fan and view to the kitchen"),
+    image("main", "06-photo-06.jpg", "Home gym with an exercise bike and wood-panelled wall"),
+    image("main", "07-photo-07.jpg", "Built-in wood shelving and desk in a small office nook"),
+    image("main", "08-photo-08.jpg", "Bedroom with a white bed and navy carpet"),
   ],
 };

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-newtown-april-2021",
-  "title": "A Home in Newtown — April 2021",
+  "title": "An Estate Home with a Pool and Panelled Library — Newtown",
   "type": "Commercial",
   "locality": "Newtown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Newtown, photographed in April 2021.",
+  "description": "Photography of a grand estate home with a circular drive, wood-panelled library and inground pool in Newtown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Newtown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Newtown home in April 2021.",
+    "A circular drive around a flower bed, a richly panelled library with a coffered ceiling, a kitchen with a copper hood and a lit pool at twilight stand out."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Newtown — photo 1"
+          "alt": "Estate home with a circular drive and flower garden"
         },
         {
           "n": 16,
           "name": "photo-02",
-          "alt": "A home in Newtown — photo 2"
+          "alt": "Library with wood panelling, coffered ceiling and fireplace"
         },
         {
           "n": 31,
           "name": "photo-03",
-          "alt": "A home in Newtown — photo 3"
+          "alt": "Kitchen with a copper range hood and cream cabinets"
         },
         {
           "n": 46,
           "name": "photo-04",
-          "alt": "A home in Newtown — photo 4"
+          "alt": "Primary bath with a jetted tub and chandelier"
         },
         {
           "n": 62,
           "name": "photo-05",
-          "alt": "A home in Newtown — photo 5"
+          "alt": "Bedroom with blue walls and a wood bed"
         },
         {
           "n": 77,
           "name": "photo-06",
-          "alt": "A home in Newtown — photo 6"
+          "alt": "Kitchen sink beneath a window valance"
         },
         {
           "n": 92,
           "name": "photo-07",
-          "alt": "A home in Newtown — photo 7"
+          "alt": "Inground pool with a gazebo behind the home"
         },
         {
           "n": 107,
           "name": "photo-08",
-          "alt": "A home in Newtown — photo 8"
+          "alt": "Home and pool lit at twilight"
         }
       ]
     }

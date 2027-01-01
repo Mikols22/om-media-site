@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "865 Macclesfield Rd in Furlong — listing photography for Beth Danese, June 2021.",
+  "description": "Real estate photography of 865 Macclesfield Rd, a home with a long lap pool, landscaped gardens and wide lawns in Furlong, PA, listed by Beth Danese.",
   "intro": [
-    "Photographed for Beth Danese's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 865 Macclesfield Rd in Furlong in June 2021.",
+    "A wood-trimmed kitchen with double wall ovens, a rectangular lap pool framed by gardens and a freshly striped lawn at sunset stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "865 Macclesfield Rd, Furlong — photo 1"
+          "alt": "Entry hall with hardwood floors and a runner leading to the front door"
         },
         {
           "n": 13,
           "name": "photo-02",
-          "alt": "865 Macclesfield Rd, Furlong — photo 2"
+          "alt": "Kitchen with wood cabinets, double wall ovens and a stainless refrigerator"
         },
         {
           "n": 24,
           "name": "photo-03",
-          "alt": "865 Macclesfield Rd, Furlong — photo 3"
+          "alt": "Bathroom with a double vanity and wood cabinets"
         },
         {
           "n": 36,
           "name": "photo-04",
-          "alt": "865 Macclesfield Rd, Furlong — photo 4"
+          "alt": "Breakfast area with a wood table beside glass doors"
         },
         {
           "n": 48,
           "name": "photo-05",
-          "alt": "865 Macclesfield Rd, Furlong — photo 5"
+          "alt": "Long rectangular lap pool surrounded by lawn and trees"
         },
         {
           "n": 60,
           "name": "photo-06",
-          "alt": "865 Macclesfield Rd, Furlong — photo 6"
+          "alt": "Orange roses in bloom beside the pool"
         },
         {
           "n": 71,
           "name": "photo-07",
-          "alt": "865 Macclesfield Rd, Furlong — photo 7"
+          "alt": "Red-sided outbuilding among garden plantings"
         },
         {
           "n": 83,
           "name": "photo-08",
-          "alt": "865 Macclesfield Rd, Furlong — photo 8"
+          "alt": "Striped green lawn stretching to trees under a sunset sky"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3927 Lower Saucon Rd in Hellertown — listing photography for Katie Werner, May 2021.",
+  "description": "Real estate photography of 3927 Lower Saucon Rd, a historic stone farmhouse with a stone springhouse, wood stove and countryside views in Hellertown, PA, listed by Katie Werner.",
   "intro": [
-    "Photographed for Katie Werner's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3927 Lower Saucon Rd in Hellertown in May 2021.",
+    "A stone farmhouse and springhouse, exposed stone walls inside, a wood stove set in a stone hearth and aerial views over rolling hills stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3927 Lower Saucon Rd, Hellertown — photo 1"
+          "alt": "Stone farmhouse beside a curving driveway"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "3927 Lower Saucon Rd, Hellertown — photo 2"
+          "alt": "Stone springhouse next to the farmhouse"
         },
         {
           "n": 22,
           "name": "photo-03",
-          "alt": "3927 Lower Saucon Rd, Hellertown — photo 3"
+          "alt": "Bathroom with a wood vanity and stone accent wall"
         },
         {
           "n": 32,
           "name": "photo-04",
-          "alt": "3927 Lower Saucon Rd, Hellertown — photo 4"
+          "alt": "Bathroom with an exposed stone wall and pendant light"
         },
         {
           "n": 43,
           "name": "photo-05",
-          "alt": "3927 Lower Saucon Rd, Hellertown — photo 5"
+          "alt": "Black wood stove in a rustic stone hearth"
         },
         {
           "n": 53,
           "name": "photo-06",
-          "alt": "3927 Lower Saucon Rd, Hellertown — photo 6"
+          "alt": "Dining and living room with a beamed white ceiling"
         },
         {
           "n": 64,
           "name": "photo-07",
-          "alt": "3927 Lower Saucon Rd, Hellertown — photo 7"
+          "alt": "Aerial over rolling green countryside"
         },
         {
           "n": 74,
           "name": "photo-08",
-          "alt": "3927 Lower Saucon Rd, Hellertown — photo 8"
+          "alt": "Aerial of the stone farmhouse and red-roofed outbuilding"
         }
       ]
     }

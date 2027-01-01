@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1868-church-view-rd-coopersburg",
   title: "1868 Church View Rd, Coopersburg",
   description:
-    "1868 Church View Rd in Coopersburg — listing photography for Katie Werner, May 2021.",
+    "Real estate photography of 1868 Church View Rd, a Mediterranean-style villa with a terracotta roof, inground pool and hilltop grounds in Coopersburg, PA, listed by Katie Werner.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Katie Werner's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1868 Church View Rd in Coopersburg in May 2021.",
+    "A white stucco villa with a terracotta tile roof, a bright dining room with a fireplace, a pool terrace and aerial views of the grounds stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1868 Church View Rd, Coopersburg — photo 1"),
-    image("main", "02-photo-02.jpg", "1868 Church View Rd, Coopersburg — photo 2"),
-    image("main", "03-photo-03.jpg", "1868 Church View Rd, Coopersburg — photo 3"),
-    image("main", "04-photo-04.jpg", "1868 Church View Rd, Coopersburg — photo 4"),
-    image("main", "05-photo-05.jpg", "1868 Church View Rd, Coopersburg — photo 5"),
-    image("main", "06-photo-06.jpg", "1868 Church View Rd, Coopersburg — photo 6"),
-    image("main", "07-photo-07.jpg", "1868 Church View Rd, Coopersburg — photo 7"),
-    image("main", "08-photo-08.jpg", "1868 Church View Rd, Coopersburg — photo 8"),
+    image("main", "01-photo-01.jpg", "Bright dining room with a white fireplace and arched French doors"),
+    image("main", "02-photo-02.jpg", "Pool terrace with umbrella-shaded dining sets"),
+    image("main", "03-photo-03.jpg", "Pool and patio beside a terracotta-roofed cabana"),
+    image("main", "04-photo-04.jpg", "Arched window framing the terracotta tile roof"),
+    image("main", "05-photo-05.jpg", "White cabana with terracotta roof tiles"),
+    image("main", "06-photo-06.jpg", "Aerial of the villa, pool and landscaped grounds"),
+    image("main", "07-photo-07.jpg", "Aerial of the terracotta roofline and pool among trees"),
+    image("main", "08-photo-08.jpg", "White stucco villa with a terracotta roof and arched windows"),
   ],
 };

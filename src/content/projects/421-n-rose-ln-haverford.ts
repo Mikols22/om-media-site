@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "421-n-rose-ln-haverford",
   title: "421 N Rose Ln, Haverford",
   description:
-    "421 N Rose Ln in Haverford — listing photography for Cary Simons, June 2021.",
+    "Real estate photography of 421 N Rose Ln, a stately home with a covered stone patio and mature gardens in Haverford, PA, listed by Cary Simons.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 421 N Rose Ln in Haverford in June 2021.",
+    "A stately facade framed by greenery, a soaking tub with garden views, an outdoor dining room on a stone patio and lush landscaping stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "421 N Rose Ln, Haverford — photo 1"),
-    image("main", "02-photo-02.jpg", "421 N Rose Ln, Haverford — photo 2"),
-    image("main", "03-photo-03.jpg", "421 N Rose Ln, Haverford — photo 3"),
-    image("main", "04-photo-04.jpg", "421 N Rose Ln, Haverford — photo 4"),
-    image("main", "05-photo-05.jpg", "421 N Rose Ln, Haverford — photo 5"),
-    image("main", "06-photo-06.jpg", "421 N Rose Ln, Haverford — photo 6"),
-    image("main", "07-photo-07.jpg", "421 N Rose Ln, Haverford — photo 7"),
-    image("main", "08-photo-08.jpg", "421 N Rose Ln, Haverford — photo 8"),
+    image("main", "01-photo-01.jpg", "Stately home partly hidden behind mature trees and gardens"),
+    image("main", "02-photo-02.jpg", "Bathroom detail with a stone counter and wall-mounted faucet"),
+    image("main", "03-photo-03.jpg", "Sunlit living room with light sofas and wood built-ins"),
+    image("main", "04-photo-04.jpg", "Bathroom with a soaking tub beneath large windows"),
+    image("main", "05-photo-05.jpg", "Covered stone patio with a wood dining table"),
+    image("main", "06-photo-06.jpg", "Bathroom with a farmhouse-style sink and grey panelled walls"),
+    image("main", "07-photo-07.jpg", "Bright sitting room with an armchair"),
+    image("main", "08-photo-08.jpg", "Rear of the home among lush trees and plantings"),
   ],
 };

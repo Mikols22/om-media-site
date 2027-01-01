@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "21-w-shore-drive-pennington",
   title: "21 W. Shore Drive, Pennington",
   description:
-    "21 W. Shore Drive in Pennington — listing photography for Dave Marcolla, April 2021.",
+    "Real estate photography of 21 W Shore Drive, a blue home with a wood staircase, island kitchen and wooded lawn in Pennington, NJ, listed by Dave Marcolla.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dave Marcolla's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 21 W Shore Drive in Pennington in April 2021.",
+    "A blue-sided home with stone walls, a bright wood staircase, a white kitchen with a dark island and a wide lawn under mature trees stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "21 W. Shore Drive, Pennington — photo 1"),
-    image("main", "02-photo-02.jpg", "21 W. Shore Drive, Pennington — photo 2"),
-    image("main", "03-photo-03.jpg", "21 W. Shore Drive, Pennington — photo 3"),
-    image("main", "04-photo-04.jpg", "21 W. Shore Drive, Pennington — photo 4"),
-    image("main", "05-photo-05.jpg", "21 W. Shore Drive, Pennington — photo 5"),
-    image("main", "06-photo-06.jpg", "21 W. Shore Drive, Pennington — photo 6"),
-    image("main", "07-photo-07.jpg", "21 W. Shore Drive, Pennington — photo 7"),
-    image("main", "08-photo-08.jpg", "21 W. Shore Drive, Pennington — photo 8"),
+    image("main", "01-photo-01.jpg", "Blue home with a stone retaining wall"),
+    image("main", "02-photo-02.jpg", "Wood staircase in a bright white entry"),
+    image("main", "03-photo-03.jpg", "White kitchen with a dark island and pendant"),
+    image("main", "04-photo-04.jpg", "Home behind a low stone wall and trees"),
+    image("main", "05-photo-05.jpg", "Wide lawn under mature trees"),
+    image("main", "06-photo-06.jpg", "Upstairs landing with wood railings"),
+    image("main", "07-photo-07.jpg", "Bright attic room with wood floors"),
+    image("main", "08-photo-08.jpg", "Detached garage with a long driveway"),
   ],
 };

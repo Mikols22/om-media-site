@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-doylestown-june-2021",
-  title: "A Home in Doylestown — June 2021",
+  title: "A Hilltop Home with a Screened Sunroom — Doylestown",
   description:
-    "A home in Doylestown, photographed in June 2021.",
+    "Photography of a Doylestown, PA home with a wraparound sunroom overlooking the trees, a library-style den and a wide back lawn, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Doylestown home in June 2021.",
+    "A deck with far-reaching views, a furnished sunroom wrapped in windows and a den lined with bookshelves stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Home set on a rise above a broad green lawn"),
+    image("main", "02-photo-02.jpg", "Deck dining table with views over the treetops"),
+    image("main", "03-photo-03.jpg", "Bathroom with a glass shower and framed mirror"),
+    image("main", "04-photo-04.jpg", "Sunroom wrapped in windows with a patterned rug and seating"),
+    image("main", "05-photo-05.jpg", "Sunroom seating area surrounded by greenery"),
+    image("main", "06-photo-06.jpg", "Den with tall bookshelves and a wreath on the window"),
+    image("main", "07-photo-07.jpg", "Rear of the grey home with a large gable window"),
+    image("main", "08-photo-08.jpg", "Back lawn with a picnic table under tall trees"),
   ],
 };

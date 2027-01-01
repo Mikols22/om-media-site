@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-upper-makefield-township-april-2021",
-  "title": "A Home in Upper Makefield Township — April 2021",
+  "title": "A Stone-Front Estate with a Pool — Upper Makefield",
   "type": "Commercial",
   "locality": "Upper Makefield Township, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Upper Makefield Township, photographed in April 2021.",
+  "description": "Photography of a stone-front estate home with an inground pool and sweeping wooded acreage in Upper Makefield Township, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Upper Makefield Township: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Upper Makefield Township home in April 2021.",
+    "A stone-and-siding facade, a bright bedroom with views, a primary bath with a freestanding tub and aerial views of the pool and grounds stand out."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Upper Makefield Township — photo 1"
+          "alt": "Stone-front estate home with landscaped lawn"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "A home in Upper Makefield Township — photo 2"
+          "alt": "Bedroom with large windows and a view"
         },
         {
           "n": 22,
           "name": "photo-03",
-          "alt": "A home in Upper Makefield Township — photo 3"
+          "alt": "Primary bath with a freestanding tub and chandelier"
         },
         {
           "n": 32,
           "name": "photo-04",
-          "alt": "A home in Upper Makefield Township — photo 4"
+          "alt": "Rear of the home with an inground pool"
         },
         {
           "n": 42,
           "name": "photo-05",
-          "alt": "A home in Upper Makefield Township — photo 5"
+          "alt": "Aerial of the home among fields and woods"
         },
         {
           "n": 52,
           "name": "photo-06",
-          "alt": "A home in Upper Makefield Township — photo 6"
+          "alt": "Aerial of the pool and rear lawn"
         },
         {
           "n": 63,
           "name": "photo-07",
-          "alt": "A home in Upper Makefield Township — photo 7"
+          "alt": "Aerial over the property to the treeline"
         },
         {
           "n": 73,
           "name": "photo-08",
-          "alt": "A home in Upper Makefield Township — photo 8"
+          "alt": "Aerial of the home at the edge of wooded hills"
         }
       ]
     }

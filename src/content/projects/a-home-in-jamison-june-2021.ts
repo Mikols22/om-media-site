@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-jamison-june-2021",
-  title: "A Home in Jamison — June 2021",
+  title: "A Classic Colonial with a Stone Fireplace — Jamison",
   description:
-    "A home in Jamison, photographed in June 2021.",
+    "Photography of a classic colonial home with a stone fireplace, knotty-pine family room and wooded lot in Jamison, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Jamison: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Jamison home in June 2021.",
+    "Aerial views of the leafy lot, a knotty-pine family room, a fitness room and a living room anchored by a stone fireplace stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Jamison — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Jamison — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Jamison — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Jamison — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Jamison — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Jamison — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Jamison — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Jamison — photo 8"),
+    image("main", "01-photo-01.jpg", "Overhead aerial of the home on a green lot in a leafy neighbourhood"),
+    image("main", "02-photo-02.jpg", "White siding and side entry beside a landscaped path"),
+    image("main", "03-photo-03.jpg", "Aerial of the home tucked among mature trees"),
+    image("main", "04-photo-04.jpg", "Family room with knotty-pine panelling and leather sofas"),
+    image("main", "05-photo-05.jpg", "Lower-level room with a home gym and kitchenette"),
+    image("main", "06-photo-06.jpg", "Bathroom with a light vanity and a patterned shower curtain"),
+    image("main", "07-photo-07.jpg", "Living room with hardwood floors, a sofa and a piano"),
+    image("main", "08-photo-08.jpg", "Stone fireplace with a wood mantel and white built-in cabinets"),
   ],
 };

@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-lehighton-may-2021",
-  title: "A Home in Lehighton — May 2021",
+  title: "A Mountain-View Ranch with a Big Garage — Lehighton",
   description:
-    "A home in Lehighton, photographed in May 2021.",
+    "Photography of a ranch home with a wraparound deck, oversized garage and wooded mountain views in Lehighton, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Lehighton: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Lehighton home in May 2021.",
+    "A long ranch set against green hills, a spacious deck with picnic seating, a roomy multi-car garage and an open kitchen with a breakfast bar stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Lehighton — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Lehighton — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Lehighton — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Lehighton — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Lehighton — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Lehighton — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Lehighton — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Lehighton — photo 8"),
+    image("main", "01-photo-01.jpg", "Ranch home and garage with green hills behind"),
+    image("main", "02-photo-02.jpg", "Deck with a picnic table beside the grey-sided home"),
+    image("main", "03-photo-03.jpg", "Bathroom with teal curtains and a round mirror"),
+    image("main", "04-photo-04.jpg", "Bathroom with a double vanity and wide mirror"),
+    image("main", "05-photo-05.jpg", "Spacious garage with a pickup truck and workspace"),
+    image("main", "06-photo-06.jpg", "Kitchen with wood cabinets and a breakfast bar"),
+    image("main", "07-photo-07.jpg", "Ranch home with a deck above a sloping lawn"),
+    image("main", "08-photo-08.jpg", "Long ranch home and gravel drive against wooded hills"),
   ],
 };

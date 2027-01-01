@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-may-2021-2",
-  "title": "A Home in Philadelphia — May 2021 (2)",
+  "title": "A Garden Courtyard Townhome — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in May 2021.",
+  "description": "Photography of a brick townhome with a flowering garden courtyard, white kitchen and fireplace in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia townhome in May 2021.",
+    "A private garden courtyard with flowering shrubs, a spa-style bath with a soaking tub, a white kitchen and a living room with a white mantel stand out."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Brick townhome with a garage and tree-shaded front"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Garden courtyard with flowering red shrubs"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Courtyard patio with seating and greenery"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Bathroom with a soaking tub and long white vanity"
         },
         {
           "n": 31,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Hallway with white walls and light wood floors"
         },
         {
           "n": 38,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "White kitchen with a stainless hood and wall TV"
         },
         {
           "n": 46,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Living room with a ceiling fan and hardwood floors"
         },
         {
           "n": 53,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "White fireplace mantel with a black screen"
         }
       ]
     }

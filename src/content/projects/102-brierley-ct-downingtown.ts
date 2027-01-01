@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "102-brierley-ct-downingtown",
   title: "102 Brierley Ct, Downingtown",
   description:
-    "102 Brierley Ct in Downingtown — listing photography for Mark Hildebrand, May 2021.",
+    "Real estate photography of 102 Brierley Ct, a wooded-lot home with a deck, cherry kitchen and stone-wall interior accents in Downingtown, PA, listed by Mark Hildebrand.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Mark Hildebrand's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 102 Brierley Ct in Downingtown in May 2021.",
+    "An aerial of the tree-filled lot, a wide red deck over the yard, a cherry kitchen with stainless appliances and an interior stone wall stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "102 Brierley Ct, Downingtown — photo 1"),
-    image("main", "02-photo-02.jpg", "102 Brierley Ct, Downingtown — photo 2"),
-    image("main", "03-photo-03.jpg", "102 Brierley Ct, Downingtown — photo 3"),
-    image("main", "04-photo-04.jpg", "102 Brierley Ct, Downingtown — photo 4"),
-    image("main", "05-photo-05.jpg", "102 Brierley Ct, Downingtown — photo 5"),
-    image("main", "06-photo-06.jpg", "102 Brierley Ct, Downingtown — photo 6"),
-    image("main", "07-photo-07.jpg", "102 Brierley Ct, Downingtown — photo 7"),
-    image("main", "08-photo-08.jpg", "102 Brierley Ct, Downingtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Overhead aerial of the home among trees"),
+    image("main", "02-photo-02.jpg", "Front of the home surrounded by spring greenery"),
+    image("main", "03-photo-03.jpg", "Home set among mature trees and shrubs"),
+    image("main", "04-photo-04.jpg", "Large red-stained deck overlooking the wooded yard"),
+    image("main", "05-photo-05.jpg", "Powder room with floral wallpaper and an octagonal mirror"),
+    image("main", "06-photo-06.jpg", "Kitchen with cherry cabinets and stainless appliances"),
+    image("main", "07-photo-07.jpg", "Bathroom with a glass shower and tile floor"),
+    image("main", "08-photo-08.jpg", "Entry with a staircase, stone wall and rocking chair"),
   ],
 };

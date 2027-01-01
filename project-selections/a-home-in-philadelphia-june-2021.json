@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-june-2021",
-  "title": "A Home in Philadelphia — June 2021",
+  "title": "A Modern Townhome with a Rooftop Deck — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in June 2021.",
+  "description": "Photography of a modern Philadelphia townhome with a Juliet balcony, a white-and-cherry kitchen and a furnished rooftop deck, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia townhome in June 2021.",
+    "Tall windows with a wrought-iron Juliet balcony, warm hardwood floors and a styled rooftop deck above a planted back garden stand out."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Sunlit room with tall windows opening onto a wrought-iron Juliet balcony"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Open room with hardwood floors, a pendant light and a white staircase rail"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Kitchen with cherry cabinets and a stainless steel French-door refrigerator"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Hallway with hardwood floors leading to a bright window"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Rooftop deck beside the townhome's tan siding and large windows"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Unfinished lower level with the home's utilities and ductwork"
         },
         {
           "n": 41,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Rooftop deck furnished with a white sectional, lounge chair and striped rug"
         },
         {
           "n": 48,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Rear view of the townhome row above a fenced garden with young plantings"
         }
       ]
     }

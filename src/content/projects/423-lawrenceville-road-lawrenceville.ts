@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "423-lawrenceville-road-lawrenceville",
   title: "423 Lawrenceville Road, Lawrenceville",
   description:
-    "423 Lawrenceville Road in Lawrenceville — listing photography for Martin Millner, April 2021.",
+    "Real estate photography of 423 Lawrenceville Road, a brick condo with an open kitchen and ground-floor patio in Lawrenceville, NJ, listed by Martin Millner.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Martin Millner's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 423 Lawrenceville Road in Lawrenceville in April 2021.",
+    "Brick buildings around a landscaped courtyard, a kitchen with wood cabinets and a chandelier, an open living space and a private patio stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "423 Lawrenceville Road, Lawrenceville — photo 1"),
-    image("main", "02-photo-02.jpg", "423 Lawrenceville Road, Lawrenceville — photo 2"),
-    image("main", "03-photo-03.jpg", "423 Lawrenceville Road, Lawrenceville — photo 3"),
-    image("main", "04-photo-04.jpg", "423 Lawrenceville Road, Lawrenceville — photo 4"),
-    image("main", "05-photo-05.jpg", "423 Lawrenceville Road, Lawrenceville — photo 5"),
-    image("main", "06-photo-06.jpg", "423 Lawrenceville Road, Lawrenceville — photo 6"),
-    image("main", "07-photo-07.jpg", "423 Lawrenceville Road, Lawrenceville — photo 7"),
-    image("main", "08-photo-08.jpg", "423 Lawrenceville Road, Lawrenceville — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick condo buildings with exterior stairs"),
+    image("main", "02-photo-02.jpg", "Hallway with a wood door and closet"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets, black appliances and a chandelier"),
+    image("main", "04-photo-04.jpg", "Open living space with light wood floors"),
+    image("main", "05-photo-05.jpg", "Living room with a sliding door to the patio"),
+    image("main", "06-photo-06.jpg", "White tiled shower"),
+    image("main", "07-photo-07.jpg", "Side of the brick building with a garden path"),
+    image("main", "08-photo-08.jpg", "Covered patio beneath a wood deck"),
   ],
 };

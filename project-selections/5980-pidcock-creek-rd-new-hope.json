@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "5980 Pidcock Creek Rd in New Hope — listing photography for Gina Spaziano, May 2021.",
+  "description": "Real estate photography of 5980 Pidcock Creek Rd, a stone-and-stucco estate with a curved staircase, outdoor pavilion and countryside views in New Hope, PA, listed by Gina Spaziano.",
   "intro": [
-    "Photographed for Gina Spaziano's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 5980 Pidcock Creek Rd in New Hope in May 2021.",
+    "A turreted stone facade, a sunroom wrapped in windows, a sweeping curved staircase, a timber outdoor pavilion and aerial views over rolling hills stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "5980 Pidcock Creek Rd, New Hope — photo 1"
+          "alt": "Stone-and-stucco estate with a turret and landscaped front"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "5980 Pidcock Creek Rd, New Hope — photo 2"
+          "alt": "Sunroom wrapped in windows with rattan seating"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "5980 Pidcock Creek Rd, New Hope — photo 3"
+          "alt": "Kitchen with light wood cabinets and a large island"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "5980 Pidcock Creek Rd, New Hope — photo 4"
+          "alt": "Bedroom with a four-poster bed and arched window"
         },
         {
           "n": 32,
           "name": "photo-05",
-          "alt": "5980 Pidcock Creek Rd, New Hope — photo 5"
+          "alt": "Curved white staircase with an arched window"
         },
         {
           "n": 40,
           "name": "photo-06",
-          "alt": "5980 Pidcock Creek Rd, New Hope — photo 6"
+          "alt": "Timber outdoor pavilion with a vaulted wood ceiling"
         },
         {
           "n": 48,
           "name": "photo-07",
-          "alt": "5980 Pidcock Creek Rd, New Hope — photo 7"
+          "alt": "Aerial of the estate among wooded hills"
         },
         {
           "n": 56,
           "name": "photo-08",
-          "alt": "5980 Pidcock Creek Rd, New Hope — photo 8"
+          "alt": "Aerial over rolling green countryside"
         }
       ]
     }

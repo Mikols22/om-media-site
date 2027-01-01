@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2892 Street Rd. in Warrington — listing photography for Robyn O'Hara, May 2021.",
+  "description": "Real estate photography of 2892 Street Rd, a refreshed colonial with a white kitchen, new flooring and a large covered carport in Warrington, PA, listed by Robyn O'Hara.",
   "intro": [
-    "Photographed for Robyn O'Hara's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2892 Street Rd in Warrington in May 2021.",
+    "A white colonial on a leafy lot, a bright white kitchen with granite counters, freshly painted grey rooms with new floors and a spacious covered structure stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2892 Street Rd., Warrington — photo 1"
+          "alt": "White colonial on a wooded lot with a driveway"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "2892 Street Rd., Warrington — photo 2"
+          "alt": "Wide green lawn under mature trees"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "2892 Street Rd., Warrington — photo 3"
+          "alt": "Open living area with new flooring and a staircase"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "2892 Street Rd., Warrington — photo 4"
+          "alt": "White kitchen with granite counters and stainless appliances"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "2892 Street Rd., Warrington — photo 5"
+          "alt": "Bright empty room with grey walls and three windows"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "2892 Street Rd., Warrington — photo 6"
+          "alt": "Bathroom with a white vanity and window"
         },
         {
           "n": 30,
           "name": "photo-07",
-          "alt": "2892 Street Rd., Warrington — photo 7"
+          "alt": "Empty room with grey walls and a window"
         },
         {
           "n": 35,
           "name": "photo-08",
-          "alt": "2892 Street Rd., Warrington — photo 8"
+          "alt": "Large covered open-sided structure with a wood-beamed roof"
         }
       ]
     }

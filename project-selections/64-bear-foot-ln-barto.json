@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "64 Bear Foot Ln in Barto — listing photography for Cary Simons, May 2021.",
+  "description": "Real estate photography of 64 Bear Foot Ln, a craftsman-style home with stone columns and wooded acreage in Barto, PA, listed by Cary Simons.",
   "intro": [
-    "Photographed for Cary Simons's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 64 Bear Foot Ln in Barto in May 2021.",
+    "A craftsman facade with stone porch columns, a kitchen with a professional range, a rustic log bed in the primary bedroom and aerial views over the woods stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "64 Bear Foot Ln, Barto — photo 1"
+          "alt": "Craftsman-style home behind a landscaped lawn"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "64 Bear Foot Ln, Barto — photo 2"
+          "alt": "Kitchen with wood cabinets and a professional-style range"
         },
         {
           "n": 19,
           "name": "photo-03",
-          "alt": "64 Bear Foot Ln, Barto — photo 3"
+          "alt": "Laundry room with white cabinets and dark granite"
         },
         {
           "n": 28,
           "name": "photo-04",
-          "alt": "64 Bear Foot Ln, Barto — photo 4"
+          "alt": "Bedroom with a log bed frame and ceiling fan"
         },
         {
           "n": 37,
           "name": "photo-05",
-          "alt": "64 Bear Foot Ln, Barto — photo 5"
+          "alt": "Covered porch with stone column bases and wood beams"
         },
         {
           "n": 46,
           "name": "photo-06",
-          "alt": "64 Bear Foot Ln, Barto — photo 6"
+          "alt": "Aerial of the home among dense woodland"
         },
         {
           "n": 55,
           "name": "photo-07",
-          "alt": "64 Bear Foot Ln, Barto — photo 7"
+          "alt": "Open living room with a fireplace and French doors"
         },
         {
           "n": 64,
           "name": "photo-08",
-          "alt": "64 Bear Foot Ln, Barto — photo 8"
+          "alt": "Front of the home with a winding drive and gardens"
         }
       ]
     }

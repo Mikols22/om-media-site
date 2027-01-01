@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "8415 Prospect Ave in Philadelphia — listing photography for Nina Furia, April 2021.",
+  "description": "Real estate photography of 8415 Prospect Ave, a stucco home with mature gardens, a coffered living room and island kitchen in Philadelphia, PA, listed by Nina Furia.",
   "intro": [
-    "Photographed for Nina Furia's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 8415 Prospect Ave in Philadelphia in April 2021.",
+    "Garden paths beneath a red Japanese maple, a coffered living room with a fireplace and piano, a white island kitchen and a cosy attic sitting room stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "8415 Prospect Ave, Philadelphia — photo 1"
+          "alt": "Stucco home behind mature trees and a driveway"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "8415 Prospect Ave, Philadelphia — photo 2"
+          "alt": "Entry courtyard beside the house"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "8415 Prospect Ave, Philadelphia — photo 3"
+          "alt": "Garden path beneath a red Japanese maple"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "8415 Prospect Ave, Philadelphia — photo 4"
+          "alt": "Patio dining set in a shaded garden"
         },
         {
           "n": 32,
           "name": "photo-05",
-          "alt": "8415 Prospect Ave, Philadelphia — photo 5"
+          "alt": "Living room with a coffered ceiling, fireplace and piano"
         },
         {
           "n": 40,
           "name": "photo-06",
-          "alt": "8415 Prospect Ave, Philadelphia — photo 6"
+          "alt": "White kitchen with a breakfast bar"
         },
         {
           "n": 48,
           "name": "photo-07",
-          "alt": "8415 Prospect Ave, Philadelphia — photo 7"
+          "alt": "Attic sitting room with pink chairs and a red rug"
         },
         {
           "n": 56,
           "name": "photo-08",
-          "alt": "8415 Prospect Ave, Philadelphia — photo 8"
+          "alt": "Kitchen island with dark counters and dining area"
         }
       ]
     }

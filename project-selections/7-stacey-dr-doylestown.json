@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "7 Stacey Dr in Doylestown — listing photography for Clinton Polchan, June 2021.",
+  "description": "Real estate photography of 7 Stacey Dr, a two-story home with a bright eat-in kitchen and a backyard deck in Doylestown, PA, listed by Clinton Polchan.",
   "intro": [
-    "Photographed for Clinton Polchan's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 7 Stacey Dr in Doylestown in June 2021.",
+    "A sunny front lawn, an eat-in kitchen with a breakfast bar, colourful bedrooms and a deck shaded by a red umbrella stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "7 Stacey Dr, Doylestown — photo 1"
+          "alt": "Two-story home with a front porch behind a green lawn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "7 Stacey Dr, Doylestown — photo 2"
+          "alt": "Eat-in kitchen with a breakfast bar and glass door to the yard"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "7 Stacey Dr, Doylestown — photo 3"
+          "alt": "Bedroom with blue walls and colourful artwork"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "7 Stacey Dr, Doylestown — photo 4"
+          "alt": "Bedroom with a leather armchair and long curtains"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "7 Stacey Dr, Doylestown — photo 5"
+          "alt": "Kitchen with wood cabinets, white appliances and a window over the sink"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "7 Stacey Dr, Doylestown — photo 6"
+          "alt": "Deck with a glass table and red patio umbrella"
         },
         {
           "n": 23,
           "name": "photo-07",
-          "alt": "7 Stacey Dr, Doylestown — photo 7"
+          "alt": "Bedroom with a window seat and navy bedding"
         },
         {
           "n": 27,
           "name": "photo-08",
-          "alt": "7 Stacey Dr, Doylestown — photo 8"
+          "alt": "Bathroom vanity beside a white closet door"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "138-e-3rd-ave-conshohocken",
   title: "138 E 3rd Ave, Conshohocken",
   description:
-    "138 E 3rd Ave in Conshohocken — listing photography for Ryan Cortez, May 2021.",
+    "Real estate photography of 138 E 3rd Ave, a hillside rowhome with an exposed brick kitchen and covered patio in Conshohocken, PA, listed by Ryan Cortez.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Ryan Cortez's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 138 E 3rd Ave in Conshohocken in May 2021.",
+    "A covered patio with a coral door and wood bistro set, an exposed brick kitchen with open shelving and stone steps climbing the hillside stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "138 E 3rd Ave, Conshohocken — photo 1"),
-    image("main", "02-photo-02.jpg", "138 E 3rd Ave, Conshohocken — photo 2"),
-    image("main", "03-photo-03.jpg", "138 E 3rd Ave, Conshohocken — photo 3"),
-    image("main", "04-photo-04.jpg", "138 E 3rd Ave, Conshohocken — photo 4"),
-    image("main", "05-photo-05.jpg", "138 E 3rd Ave, Conshohocken — photo 5"),
-    image("main", "06-photo-06.jpg", "138 E 3rd Ave, Conshohocken — photo 6"),
-    image("main", "07-photo-07.jpg", "138 E 3rd Ave, Conshohocken — photo 7"),
-    image("main", "08-photo-08.jpg", "138 E 3rd Ave, Conshohocken — photo 8"),
+    image("main", "01-photo-01.jpg", "Rowhome on a hillside street"),
+    image("main", "02-photo-02.jpg", "Patio with a wood bistro table and chairs"),
+    image("main", "03-photo-03.jpg", "Covered patio with a coral-red door and mural"),
+    image("main", "04-photo-04.jpg", "Rear of the rowhomes above a green hillside"),
+    image("main", "05-photo-05.jpg", "Bedroom with a dark bed and window"),
+    image("main", "06-photo-06.jpg", "Kitchen and dining area with exposed brick"),
+    image("main", "07-photo-07.jpg", "Kitchen with a skylight and stainless range"),
+    image("main", "08-photo-08.jpg", "Stone steps climbing beside a stone wall"),
   ],
 };

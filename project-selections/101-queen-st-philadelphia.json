@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "101 Queen St in Philadelphia — listing photography for Melanie Stecura, April 2021.",
+  "description": "Real estate photography of 101 Queen St, a brick townhome with a brick fireplace and maple kitchen in Philadelphia, PA, listed by Melanie Stecura.",
   "intro": [
-    "Photographed for Melanie Stecura's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 101 Queen St in Philadelphia in April 2021.",
+    "A brick facade with a tall front door, a maple kitchen with a red backsplash, a brick fireplace and a private parking courtyard stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "101 Queen St, Philadelphia — photo 1"
+          "alt": "Brick townhome entrance with steps"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "101 Queen St, Philadelphia — photo 2"
+          "alt": "Kitchen with maple cabinets and a red backsplash"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "101 Queen St, Philadelphia — photo 3"
+          "alt": "Brick fireplace with a lit fire"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "101 Queen St, Philadelphia — photo 4"
+          "alt": "Kitchen with maple cabinets and white appliances"
         },
         {
           "n": 25,
           "name": "photo-05",
-          "alt": "101 Queen St, Philadelphia — photo 5"
+          "alt": "Bedroom with white bedding and closet"
         },
         {
           "n": 31,
           "name": "photo-06",
-          "alt": "101 Queen St, Philadelphia — photo 6"
+          "alt": "Bedroom with a dark wood bed and dresser"
         },
         {
           "n": 37,
           "name": "photo-07",
-          "alt": "101 Queen St, Philadelphia — photo 7"
+          "alt": "Private parking courtyard beside the building"
         },
         {
           "n": 43,
           "name": "photo-08",
-          "alt": "101 Queen St, Philadelphia — photo 8"
+          "alt": "Brick townhome on a tree-lined corner"
         }
       ]
     }

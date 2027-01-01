@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-doylestown-april-2021",
-  "title": "A Home in Doylestown — April 2021",
+  "title": "A Storybook Tudor with a Beamed Kitchen — Doylestown",
   "type": "Commercial",
   "locality": "Doylestown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Doylestown, photographed in April 2021.",
+  "description": "Photography of a storybook Tudor-style home with a wood-beamed kitchen, floral-papered bath and private patio in Doylestown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Doylestown home in April 2021.",
+    "Half-timbered Tudor details, a kitchen under wood beams, a vaulted bedroom with a wood-plank ceiling and a fenced patio with loungers stand out."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Doylestown — photo 1"
+          "alt": "Tudor-style home with half-timbering and front steps"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A home in Doylestown — photo 2"
+          "alt": "Barn-style door detail"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "A home in Doylestown — photo 3"
+          "alt": "Bathroom with dark floral wallpaper"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "A home in Doylestown — photo 4"
+          "alt": "Kitchen with wood cabinets and a beamed ceiling"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "A home in Doylestown — photo 5"
+          "alt": "Vaulted bedroom with a wood-plank ceiling"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "A home in Doylestown — photo 6"
+          "alt": "Octagonal stained-glass window"
         },
         {
           "n": 29,
           "name": "photo-07",
-          "alt": "A home in Doylestown — photo 7"
+          "alt": "Tudor gable framed by spring trees"
         },
         {
           "n": 34,
           "name": "photo-08",
-          "alt": "A home in Doylestown — photo 8"
+          "alt": "Fenced patio with two lounge chairs"
         }
       ]
     }

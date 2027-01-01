@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-april-2021",
-  "title": "A Home in Philadelphia — April 2021",
+  "title": "A Stylish City Rowhome with a Spiral Stair — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in April 2021.",
+  "description": "Photography of a styled Philadelphia, PA rowhome with a spiral staircase, white kitchen and private patio, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia rowhome in April 2021.",
+    "A long living room with hardwood floors, a white kitchen with a round dining table, a spiral staircase and a private rear patio stand out."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Long living room with a white sofa and hardwood floors"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Bathroom with black-and-white tile and a white sink"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Bathroom with a tub and shelves"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Bedroom with a ceiling fan and wood dresser"
         },
         {
           "n": 22,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Living area with an arched cabinet and staircase"
         },
         {
           "n": 27,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "White kitchen with a round table and pendant light"
         },
         {
           "n": 33,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Private rear patio with seating"
         },
         {
           "n": 38,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Living room with a spiral staircase and leather sofa"
         }
       ]
     }

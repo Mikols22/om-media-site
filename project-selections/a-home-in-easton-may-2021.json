@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-easton-may-2021",
-  "title": "A Home in Easton — May 2021",
+  "title": "A Classic Home with a Pergola Porch — Easton",
   "type": "Commercial",
   "locality": "Easton, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Easton, photographed in May 2021.",
+  "description": "Photography of a classic white home with a columned pergola porch, curved staircase and wooded hillside grounds in Easton, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Easton: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Easton home in May 2021.",
+    "A columned pergola porch, a curving wood staircase, stone steps up a green hillside and lush woodland views stand out."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Easton — photo 1"
+          "alt": "White home framed by mature trees and gardens"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A home in Easton — photo 2"
+          "alt": "Kitchen with white cabinets and whimsical wall art"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "A home in Easton — photo 3"
+          "alt": "Wooded view through lush green trees"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "A home in Easton — photo 4"
+          "alt": "Upstairs hallway with a curved wood railing"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "A home in Easton — photo 5"
+          "alt": "Columned pergola porch surrounded by greenery"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "A home in Easton — photo 6"
+          "alt": "Stone steps rising up the lawn to the house"
         },
         {
           "n": 30,
           "name": "photo-07",
-          "alt": "A home in Easton — photo 7"
+          "alt": "Home above a sloping green hillside"
         },
         {
           "n": 35,
           "name": "photo-08",
-          "alt": "A home in Easton — photo 8"
+          "alt": "Bright room with hardwood floors and radiators under the windows"
         }
       ]
     }

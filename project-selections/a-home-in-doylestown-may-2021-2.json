@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-doylestown-may-2021-2",
-  "title": "A Home in Doylestown — May 2021 (2)",
+  "title": "A Bright, Flexible Office Space — Doylestown",
   "type": "Commercial",
   "locality": "Doylestown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Doylestown, photographed in May 2021.",
+  "description": "Photography of a blue-and-white commercial building with open, light-filled office and studio rooms in Doylestown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Doylestown commercial space in May 2021.",
+    "A crisp blue-and-white exterior with parking, large open rooms with drop ceilings, a hardwood-floored studio and built-in storage stand out."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Doylestown — photo 1"
+          "alt": "Blue-and-white commercial building with a parking lot"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Doylestown — photo 2"
+          "alt": "Large open room with carpet and windows"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A home in Doylestown — photo 3"
+          "alt": "Open office space with drop ceiling lights"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A home in Doylestown — photo 4"
+          "alt": "Room with built-in shelving and a desk counter"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "A home in Doylestown — photo 5"
+          "alt": "Bright studio room with hardwood floors"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "A home in Doylestown — photo 6"
+          "alt": "Open room with a long wall of windows"
         },
         {
           "n": 24,
           "name": "photo-07",
-          "alt": "A home in Doylestown — photo 7"
+          "alt": "Storage room with wood shelving"
         },
         {
           "n": 28,
           "name": "photo-08",
-          "alt": "A home in Doylestown — photo 8"
+          "alt": "Hallway connecting carpeted rooms"
         }
       ]
     }

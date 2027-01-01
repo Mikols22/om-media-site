@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "408 Barbara Ln in Bryn Mawr — listing photography for Franz Rabauer, June 2021.",
+  "description": "Real estate photography of 408 Barbara Ln, a Tudor-style home with a beamed great room and leaded-glass windows in Bryn Mawr, PA, listed by Franz Rabauer.",
   "intro": [
-    "Photographed for Franz Rabauer's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 408 Barbara Ln in Bryn Mawr in June 2021.",
+    "A half-timbered Tudor facade, a great room with a wood-beamed ceiling and a pool table, leaded-glass windows and a marble bath stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "408 Barbara Ln, Bryn Mawr — photo 1"
+          "alt": "Half-timbered Tudor home with a brick walk and landscaped front"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "408 Barbara Ln, Bryn Mawr — photo 2"
+          "alt": "Tudor facade with steep gables among trees"
         },
         {
           "n": 18,
           "name": "photo-03",
-          "alt": "408 Barbara Ln, Bryn Mawr — photo 3"
+          "alt": "Garden seating nook beside the Tudor exterior"
         },
         {
           "n": 26,
           "name": "photo-04",
-          "alt": "408 Barbara Ln, Bryn Mawr — photo 4"
+          "alt": "Great room with a dark wood-beamed ceiling, pool table and stone fireplace"
         },
         {
           "n": 35,
           "name": "photo-05",
-          "alt": "408 Barbara Ln, Bryn Mawr — photo 5"
+          "alt": "Leaded diamond-pane window in a white frame"
         },
         {
           "n": 43,
           "name": "photo-06",
-          "alt": "408 Barbara Ln, Bryn Mawr — photo 6"
+          "alt": "Marble bathroom with a glass shower and double vanity"
         },
         {
           "n": 52,
           "name": "photo-07",
-          "alt": "408 Barbara Ln, Bryn Mawr — photo 7"
+          "alt": "Stone wall detail in a white tiled bathroom"
         },
         {
           "n": 60,
           "name": "photo-08",
-          "alt": "408 Barbara Ln, Bryn Mawr — photo 8"
+          "alt": "Kitchen and dining area with a round table and blue glass-front cabinets"
         }
       ]
     }

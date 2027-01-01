@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "12135-academy-rd-philadelphia",
   title: "12135 Academy Rd, Philadelphia",
   description:
-    "12135 Academy Rd in Philadelphia — listing photography for Martin Millner, May 2021.",
+    "Real estate photography of 12135 Academy Rd, a brick townhome with a white kitchen and warm-toned living spaces in Philadelphia, PA, listed by Martin Millner.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Martin Millner's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 12135 Academy Rd in Philadelphia in May 2021.",
+    "A brick townhome row with a green front lawn, a white kitchen with stainless appliances and warm tan living spaces stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "12135 Academy Rd, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "12135 Academy Rd, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "12135 Academy Rd, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "12135 Academy Rd, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "12135 Academy Rd, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "12135 Academy Rd, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "12135 Academy Rd, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "12135 Academy Rd, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick townhome row behind a green lawn"),
+    image("main", "02-photo-02.jpg", "Townhome entry with front walk and landscaping"),
+    image("main", "03-photo-03.jpg", "Bathroom with tile walls and a pedestal sink"),
+    image("main", "04-photo-04.jpg", "Bedroom with a wood dresser and closet"),
+    image("main", "05-photo-05.jpg", "White kitchen with stainless appliances"),
+    image("main", "06-photo-06.jpg", "Room with a desk beneath a bright window"),
+    image("main", "07-photo-07.jpg", "Living area with a leather sofa and stairs"),
+    image("main", "08-photo-08.jpg", "Living room with a TV and warm tan walls"),
   ],
 };

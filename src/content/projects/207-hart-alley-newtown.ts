@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "207-hart-alley-newtown",
   title: "207 Hart Alley, Newtown",
   description:
-    "207 Hart Alley in Newtown — listing photography for Dave Marcolla, April 2021.",
+    "Real estate photography of 207 Hart Alley, a brick-front townhome with a cherry kitchen, hardwood floors and green common space in Newtown, PA, listed by Dave Marcolla.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dave Marcolla's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 207 Hart Alley in Newtown in April 2021.",
+    "A brick townhome row, a kitchen with cherry cabinets and pendant lights over an island, a bedroom with a ceiling fan and a garage with rear lane access stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "207 Hart Alley, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "207 Hart Alley, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "207 Hart Alley, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "207 Hart Alley, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "207 Hart Alley, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "207 Hart Alley, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "207 Hart Alley, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "207 Hart Alley, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick-front townhome row with a green lawn"),
+    image("main", "02-photo-02.jpg", "Green common lawn with young trees"),
+    image("main", "03-photo-03.jpg", "Bathroom with a teal shower curtain"),
+    image("main", "04-photo-04.jpg", "Bedroom with a wood bed and ceiling fan"),
+    image("main", "05-photo-05.jpg", "Kitchen with cherry cabinets, island and pendant lights"),
+    image("main", "06-photo-06.jpg", "Dining area beside the kitchen"),
+    image("main", "07-photo-07.jpg", "Bathroom and sitting room with hardwood floors"),
+    image("main", "08-photo-08.jpg", "Rear garage with a white door"),
   ],
 };

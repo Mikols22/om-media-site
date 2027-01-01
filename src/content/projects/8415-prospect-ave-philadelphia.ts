@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "8415-prospect-ave-philadelphia",
   title: "8415 Prospect Ave, Philadelphia",
   description:
-    "8415 Prospect Ave in Philadelphia — listing photography for Nina Furia, April 2021.",
+    "Real estate photography of 8415 Prospect Ave, a stucco home with mature gardens, a coffered living room and island kitchen in Philadelphia, PA, listed by Nina Furia.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Nina Furia's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 8415 Prospect Ave in Philadelphia in April 2021.",
+    "Garden paths beneath a red Japanese maple, a coffered living room with a fireplace and piano, a white island kitchen and a cosy attic sitting room stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "8415 Prospect Ave, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "8415 Prospect Ave, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "8415 Prospect Ave, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "8415 Prospect Ave, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "8415 Prospect Ave, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "8415 Prospect Ave, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "8415 Prospect Ave, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "8415 Prospect Ave, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Stucco home behind mature trees and a driveway"),
+    image("main", "02-photo-02.jpg", "Entry courtyard beside the house"),
+    image("main", "03-photo-03.jpg", "Garden path beneath a red Japanese maple"),
+    image("main", "04-photo-04.jpg", "Patio dining set in a shaded garden"),
+    image("main", "05-photo-05.jpg", "Living room with a coffered ceiling, fireplace and piano"),
+    image("main", "06-photo-06.jpg", "White kitchen with a breakfast bar"),
+    image("main", "07-photo-07.jpg", "Attic sitting room with pink chairs and a red rug"),
+    image("main", "08-photo-08.jpg", "Kitchen island with dark counters and dining area"),
   ],
 };

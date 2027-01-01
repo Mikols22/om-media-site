@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "1013-heartwood-cherry-hill",
-  title: "1013 heartwood, Cherry hill",
+  title: "1013 Heartwood, Cherry Hill",
   description:
-    "1013 heartwood in Cherry hill — listing photography for Juliana Martell, April 2021.",
+    "Real estate photography of 1013 Heartwood, a colonial with a two-car garage, screened porch and cherry hardwood floors in Cherry Hill, NJ, listed by Juliana Martell.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1013 Heartwood in Cherry Hill in April 2021.",
+    "A colonial framed by spring blooms, cherry hardwood floors, a living room with yellow ottomans and a screened porch stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1013 heartwood, Cherry hill — photo 1"),
-    image("main", "02-photo-02.jpg", "1013 heartwood, Cherry hill — photo 2"),
-    image("main", "03-photo-03.jpg", "1013 heartwood, Cherry hill — photo 3"),
-    image("main", "04-photo-04.jpg", "1013 heartwood, Cherry hill — photo 4"),
-    image("main", "05-photo-05.jpg", "1013 heartwood, Cherry hill — photo 5"),
-    image("main", "06-photo-06.jpg", "1013 heartwood, Cherry hill — photo 6"),
-    image("main", "07-photo-07.jpg", "1013 heartwood, Cherry hill — photo 7"),
-    image("main", "08-photo-08.jpg", "1013 heartwood, Cherry hill — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial with a two-car garage and flowering tree"),
+    image("main", "02-photo-02.jpg", "Entry with French doors and a staircase"),
+    image("main", "03-photo-03.jpg", "Living space with a white railing and recessed lights"),
+    image("main", "04-photo-04.jpg", "Living room with cherry floors and yellow ottomans"),
+    image("main", "05-photo-05.jpg", "Bedroom with a sleigh bed and blue curtains"),
+    image("main", "06-photo-06.jpg", "Child's bedroom with polka-dot walls and bunting"),
+    image("main", "07-photo-07.jpg", "Bathroom and hallway with a stair railing"),
+    image("main", "08-photo-08.jpg", "Rear of the home with a screened porch"),
   ],
 };

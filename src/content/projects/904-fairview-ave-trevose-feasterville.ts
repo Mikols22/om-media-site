@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "904-fairview-ave-trevose-feasterville",
   title: "904 Fairview Ave, Trevose-Feasterville",
   description:
-    "904 Fairview Ave in Trevose-Feasterville — listing photography for Martin Millner, April 2021.",
+    "Real estate photography of 904 Fairview Ave, a cape-style home with a coffered kitchen, fireplace living room and string-lit patio in Trevose-Feasterville, PA, listed by Martin Millner.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Martin Millner's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 904 Fairview Ave in Trevose-Feasterville in April 2021.",
+    "A blooming front yard, a living room with a fireplace, a coffered-ceiling kitchen with an island and a string-lit backyard patio at night stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "904 Fairview Ave, Trevose-Feasterville — photo 1"),
-    image("main", "02-photo-02.jpg", "904 Fairview Ave, Trevose-Feasterville — photo 2"),
-    image("main", "03-photo-03.jpg", "904 Fairview Ave, Trevose-Feasterville — photo 3"),
-    image("main", "04-photo-04.jpg", "904 Fairview Ave, Trevose-Feasterville — photo 4"),
-    image("main", "05-photo-05.jpg", "904 Fairview Ave, Trevose-Feasterville — photo 5"),
-    image("main", "06-photo-06.jpg", "904 Fairview Ave, Trevose-Feasterville — photo 6"),
-    image("main", "07-photo-07.jpg", "904 Fairview Ave, Trevose-Feasterville — photo 7"),
-    image("main", "08-photo-08.jpg", "904 Fairview Ave, Trevose-Feasterville — photo 8"),
+    image("main", "01-photo-01.jpg", "Cape-style home with a flowering tree and lawn"),
+    image("main", "02-photo-02.jpg", "Living room with a fireplace and white sofas"),
+    image("main", "03-photo-03.jpg", "Kitchen with a coffered ceiling and dark island"),
+    image("main", "04-photo-04.jpg", "Bonus room with a projection screen"),
+    image("main", "05-photo-05.jpg", "Laundry room with red front-loading machines"),
+    image("main", "06-photo-06.jpg", "Bathroom with a patterned shower curtain"),
+    image("main", "07-photo-07.jpg", "Patio with a fire pit and lawn beyond"),
+    image("main", "08-photo-08.jpg", "Backyard patio under string lights at night"),
   ],
 };

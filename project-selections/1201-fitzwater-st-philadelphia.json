@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1201 Fitzwater St in Philadelphia — listing photography for Melanie Stecura, April 2021.",
+  "description": "Real estate photography of 1201 Fitzwater St, a condo with a window seat, espresso kitchen and parking in Philadelphia, PA, listed by Melanie Stecura.",
   "intro": [
-    "Photographed for Melanie Stecura's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1201 Fitzwater St in Philadelphia in April 2021.",
+    "A window seat overlooking the trees, a kitchen with espresso cabinets and stainless appliances, warm hardwood floors and off-street parking stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1201 Fitzwater St, Philadelphia — photo 1"
+          "alt": "Window seat overlooking leafy trees"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "1201 Fitzwater St, Philadelphia — photo 2"
+          "alt": "Bedroom with white closet doors and a vanity beyond"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "1201 Fitzwater St, Philadelphia — photo 3"
+          "alt": "Kitchen with espresso cabinets and stainless range"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "1201 Fitzwater St, Philadelphia — photo 4"
+          "alt": "Brick building with off-street parking"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "1201 Fitzwater St, Philadelphia — photo 5"
+          "alt": "Hallway with blue wainscoting and hardwood floors"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "1201 Fitzwater St, Philadelphia — photo 6"
+          "alt": "Kitchen with a stainless refrigerator and breakfast bar"
         },
         {
           "n": 27,
           "name": "photo-07",
-          "alt": "1201 Fitzwater St, Philadelphia — photo 7"
+          "alt": "Kitchen detail with wall oven and counter"
         },
         {
           "n": 31,
           "name": "photo-08",
-          "alt": "1201 Fitzwater St, Philadelphia — photo 8"
+          "alt": "Bedroom with colourful art and a ceiling fan"
         }
       ]
     }

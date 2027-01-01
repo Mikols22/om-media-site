@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "423 Lawrenceville Road in Lawrenceville — listing photography for Martin Millner, April 2021.",
+  "description": "Real estate photography of 423 Lawrenceville Road, a brick condo with an open kitchen and ground-floor patio in Lawrenceville, NJ, listed by Martin Millner.",
   "intro": [
-    "Photographed for Martin Millner's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 423 Lawrenceville Road in Lawrenceville in April 2021.",
+    "Brick buildings around a landscaped courtyard, a kitchen with wood cabinets and a chandelier, an open living space and a private patio stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "423 Lawrenceville Road, Lawrenceville — photo 1"
+          "alt": "Brick condo buildings with exterior stairs"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "423 Lawrenceville Road, Lawrenceville — photo 2"
+          "alt": "Hallway with a wood door and closet"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "423 Lawrenceville Road, Lawrenceville — photo 3"
+          "alt": "Kitchen with wood cabinets, black appliances and a chandelier"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "423 Lawrenceville Road, Lawrenceville — photo 4"
+          "alt": "Open living space with light wood floors"
         },
         {
           "n": 13,
           "name": "photo-05",
-          "alt": "423 Lawrenceville Road, Lawrenceville — photo 5"
+          "alt": "Living room with a sliding door to the patio"
         },
         {
           "n": 16,
           "name": "photo-06",
-          "alt": "423 Lawrenceville Road, Lawrenceville — photo 6"
+          "alt": "White tiled shower"
         },
         {
           "n": 19,
           "name": "photo-07",
-          "alt": "423 Lawrenceville Road, Lawrenceville — photo 7"
+          "alt": "Side of the brick building with a garden path"
         },
         {
           "n": 22,
           "name": "photo-08",
-          "alt": "423 Lawrenceville Road, Lawrenceville — photo 8"
+          "alt": "Covered patio beneath a wood deck"
         }
       ]
     }

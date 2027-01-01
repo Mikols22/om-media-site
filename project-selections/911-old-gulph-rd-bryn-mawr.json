@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "911 Old Gulph Rd in Bryn Mawr — listing photography for Carol Ogelsby, June 2021.",
+  "description": "Real estate photography of 911 Old Gulph Rd, a stone-and-shingle ranch surrounded by mature gardens in Bryn Mawr, PA, listed by Carol Ogelsby.",
   "intro": [
-    "Photographed for Carol Ogelsby's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 911 Old Gulph Rd in Bryn Mawr in June 2021.",
+    "Aerial views of the gardened grounds, a wood-panelled dining room, a coral-red kitchen and a long covered porch stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "911 Old Gulph Rd, Bryn Mawr — photo 1"
+          "alt": "Aerial of the ranch home nestled among mature gardens"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "911 Old Gulph Rd, Bryn Mawr — photo 2"
+          "alt": "Aerial of clipped hedges and lawn beside the roofline"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "911 Old Gulph Rd, Bryn Mawr — photo 3"
+          "alt": "Stone path winding through garden beds to the house"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "911 Old Gulph Rd, Bryn Mawr — photo 4"
+          "alt": "Dining room with wood panelling and a wall of windows"
         },
         {
           "n": 22,
           "name": "photo-05",
-          "alt": "911 Old Gulph Rd, Bryn Mawr — photo 5"
+          "alt": "Bathroom with a glass shower and white fixtures"
         },
         {
           "n": 27,
           "name": "photo-06",
-          "alt": "911 Old Gulph Rd, Bryn Mawr — photo 6"
+          "alt": "Kitchen with coral-red cabinets and a white range"
         },
         {
           "n": 32,
           "name": "photo-07",
-          "alt": "911 Old Gulph Rd, Bryn Mawr — photo 7"
+          "alt": "Long ranch home across a green lawn"
         },
         {
           "n": 37,
           "name": "photo-08",
-          "alt": "911 Old Gulph Rd, Bryn Mawr — photo 8"
+          "alt": "Covered porch with a white ceiling overlooking the garden"
         }
       ]
     }

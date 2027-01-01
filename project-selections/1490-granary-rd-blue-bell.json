@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1490 Granary Rd in Blue Bell — listing photography for Wendie Steffens, April 2021.",
+  "description": "Real estate photography of 1490 Granary Rd, a large colonial with a curved staircase, library game room and wooded grounds in Blue Bell, PA, listed by Wendie Steffens.",
   "intro": [
-    "Photographed for Wendie Steffens's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1490 Granary Rd in Blue Bell in April 2021.",
+    "A curving staircase with a blue front door, a yellow library with built-in bookshelves, a cherry kitchen with a breakfast bar and a wide back lawn stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1490 Granary Rd, Blue Bell — photo 1"
+          "alt": "Large colonial on a landscaped hillside"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "1490 Granary Rd, Blue Bell — photo 2"
+          "alt": "Curved staircase beside a blue front door"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "1490 Granary Rd, Blue Bell — photo 3"
+          "alt": "Yellow room with built-in bookshelves and a ping-pong table"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "1490 Granary Rd, Blue Bell — photo 4"
+          "alt": "Kitchen with cherry cabinets and a breakfast bar"
         },
         {
           "n": 31,
           "name": "photo-05",
-          "alt": "1490 Granary Rd, Blue Bell — photo 5"
+          "alt": "Sunroom with a window seat and foosball table"
         },
         {
           "n": 38,
           "name": "photo-06",
-          "alt": "1490 Granary Rd, Blue Bell — photo 6"
+          "alt": "Bathroom with a navy-framed mirror and striped curtain"
         },
         {
           "n": 46,
           "name": "photo-07",
-          "alt": "1490 Granary Rd, Blue Bell — photo 7"
+          "alt": "Front of the colonial with a long drive"
         },
         {
           "n": 53,
           "name": "photo-08",
-          "alt": "1490 Granary Rd, Blue Bell — photo 8"
+          "alt": "Back lawn and patio bordered by trees"
         }
       ]
     }

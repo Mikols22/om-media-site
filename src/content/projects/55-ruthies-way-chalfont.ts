@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "55-ruthies-way-chalfont",
   title: "55 Ruthies Way, Chalfont",
   description:
-    "55 Ruthies Way in Chalfont — listing photography for Robyn O'Hara, June 2021.",
+    "Real estate photography of 55 Ruthies Way, a newer two-story home with a covered porch and a finished lower level in Chalfont, PA, listed by Robyn O'Hara.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Robyn O'Hara's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 55 Ruthies Way in Chalfont in June 2021.",
+    "Highlights include a furnished covered porch, a built-in mudroom bench, a bright finished lower level and a kitchen with dark cabinetry and a gas cooktop.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "55 Ruthies Way, Chalfont — photo 1"),
-    image("main", "02-photo-02.jpg", "55 Ruthies Way, Chalfont — photo 2"),
-    image("main", "03-photo-03.jpg", "55 Ruthies Way, Chalfont — photo 3"),
-    image("main", "04-photo-04.jpg", "55 Ruthies Way, Chalfont — photo 4"),
-    image("main", "05-photo-05.jpg", "55 Ruthies Way, Chalfont — photo 5"),
-    image("main", "06-photo-06.jpg", "55 Ruthies Way, Chalfont — photo 6"),
-    image("main", "07-photo-07.jpg", "55 Ruthies Way, Chalfont — photo 7"),
-    image("main", "08-photo-08.jpg", "55 Ruthies Way, Chalfont — photo 8"),
+    image("main", "01-photo-01.jpg", "Covered porch with a navy outdoor sectional, seen through French doors"),
+    image("main", "02-photo-02.jpg", "Mudroom with white built-in cubbies, hooks and a bench"),
+    image("main", "03-photo-03.jpg", "Finished lower level with recessed lighting and colourful modern seating"),
+    image("main", "04-photo-04.jpg", "Walk-in closet lined with white shelving and hanging rails"),
+    image("main", "05-photo-05.jpg", "Bathroom with a double vanity and granite countertop"),
+    image("main", "06-photo-06.jpg", "Hallway with dark hardwood floors leading to a bedroom"),
+    image("main", "07-photo-07.jpg", "Kitchen gas cooktop under a dark wood range hood with a tile backsplash"),
+    image("main", "08-photo-08.jpg", "Front of the two-story home with a covered porch, garage and young landscaping"),
   ],
 };

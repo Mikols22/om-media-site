@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "724 St Andrews Rd in Philadelphia — listing photography for Nina Furia, May 2021.",
+  "description": "Real estate photography of 724 St Andrews Rd, a white farmhouse-style home with a plunge pool and stone patio in Philadelphia, PA, listed by Nina Furia.",
   "intro": [
-    "Photographed for Nina Furia's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 724 St Andrews Rd in Philadelphia in May 2021.",
+    "A white farmhouse facade, a mudroom with built-in cubbies, a dark-tiled shower and a plunge pool beside a stone chimney stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "724 St Andrews Rd, Philadelphia — photo 1"
+          "alt": "White farmhouse-style home on a landscaped lot"
         },
         {
           "n": 15,
           "name": "photo-02",
-          "alt": "724 St Andrews Rd, Philadelphia — photo 2"
+          "alt": "Grey panelled interior door"
         },
         {
           "n": 30,
           "name": "photo-03",
-          "alt": "724 St Andrews Rd, Philadelphia — photo 3"
+          "alt": "Mudroom with built-in cubbies and hardwood floors"
         },
         {
           "n": 44,
           "name": "photo-04",
-          "alt": "724 St Andrews Rd, Philadelphia — photo 4"
+          "alt": "Bathroom with dark tile, a glass shower and black vanity"
         },
         {
           "n": 58,
           "name": "photo-05",
-          "alt": "724 St Andrews Rd, Philadelphia — photo 5"
+          "alt": "Staircase with white railings and a skylight"
         },
         {
           "n": 72,
           "name": "photo-06",
-          "alt": "724 St Andrews Rd, Philadelphia — photo 6"
+          "alt": "White siding and black windows above a small pool"
         },
         {
           "n": 87,
           "name": "photo-07",
-          "alt": "724 St Andrews Rd, Philadelphia — photo 7"
+          "alt": "French doors open to a patio and garden"
         },
         {
           "n": 101,
           "name": "photo-08",
-          "alt": "724 St Andrews Rd, Philadelphia — photo 8"
+          "alt": "Plunge pool beside the white home and a stone chimney"
         }
       ]
     }

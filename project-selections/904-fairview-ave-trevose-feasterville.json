@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "904 Fairview Ave in Trevose-Feasterville — listing photography for Martin Millner, April 2021.",
+  "description": "Real estate photography of 904 Fairview Ave, a cape-style home with a coffered kitchen, fireplace living room and string-lit patio in Trevose-Feasterville, PA, listed by Martin Millner.",
   "intro": [
-    "Photographed for Martin Millner's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 904 Fairview Ave in Trevose-Feasterville in April 2021.",
+    "A blooming front yard, a living room with a fireplace, a coffered-ceiling kitchen with an island and a string-lit backyard patio at night stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "904 Fairview Ave, Trevose-Feasterville — photo 1"
+          "alt": "Cape-style home with a flowering tree and lawn"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "904 Fairview Ave, Trevose-Feasterville — photo 2"
+          "alt": "Living room with a fireplace and white sofas"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "904 Fairview Ave, Trevose-Feasterville — photo 3"
+          "alt": "Kitchen with a coffered ceiling and dark island"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "904 Fairview Ave, Trevose-Feasterville — photo 4"
+          "alt": "Bonus room with a projection screen"
         },
         {
           "n": 25,
           "name": "photo-05",
-          "alt": "904 Fairview Ave, Trevose-Feasterville — photo 5"
+          "alt": "Laundry room with red front-loading machines"
         },
         {
           "n": 31,
           "name": "photo-06",
-          "alt": "904 Fairview Ave, Trevose-Feasterville — photo 6"
+          "alt": "Bathroom with a patterned shower curtain"
         },
         {
           "n": 37,
           "name": "photo-07",
-          "alt": "904 Fairview Ave, Trevose-Feasterville — photo 7"
+          "alt": "Patio with a fire pit and lawn beyond"
         },
         {
           "n": 43,
           "name": "photo-08",
-          "alt": "904 Fairview Ave, Trevose-Feasterville — photo 8"
+          "alt": "Backyard patio under string lights at night"
         }
       ]
     }

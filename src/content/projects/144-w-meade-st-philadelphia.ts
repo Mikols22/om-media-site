@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "144-w-meade-st-philadelphia",
   title: "144 W Meade St, Philadelphia",
   description:
-    "144 W Meade St in Philadelphia — listing photography for Nina Furia, April 2021.",
+    "Real estate photography of 144 W Meade St, a new white home with an open kitchen, fireplace and deck in Philadelphia, PA, listed by Nina Furia.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Nina Furia's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 144 W Meade St in Philadelphia in April 2021.",
+    "A crisp white exterior, an open living room with a fireplace and light wood floors, a white island kitchen and a rear deck over the lawn stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "144 W Meade St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "144 W Meade St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "144 W Meade St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "144 W Meade St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "144 W Meade St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "144 W Meade St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "144 W Meade St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "144 W Meade St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "White home with dark windows above a green lawn"),
+    image("main", "02-photo-02.jpg", "Bathroom with a soaking tub and vanity"),
+    image("main", "03-photo-03.jpg", "Walk-in closet with white shelving and a window"),
+    image("main", "04-photo-04.jpg", "Rear deck and steps down to the lawn"),
+    image("main", "05-photo-05.jpg", "Bathroom with a marble vanity"),
+    image("main", "06-photo-06.jpg", "Open living room with a fireplace and light wood floors"),
+    image("main", "07-photo-07.jpg", "Bathroom with a white tub and tile"),
+    image("main", "08-photo-08.jpg", "White kitchen with a large island and windows"),
   ],
 };

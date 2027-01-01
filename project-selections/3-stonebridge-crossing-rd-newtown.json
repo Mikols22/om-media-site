@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3 Stonebridge Crossing Rd in Newtown — listing photography for Jay Spaziano, April 2021.",
+  "description": "Real estate photography of 3 Stonebridge Crossing Rd, a luxury home with a two-story foyer, panelled study and spa-style primary bath in Newtown, PA, listed by Jay Spaziano.",
   "intro": [
-    "Photographed for Jay Spaziano's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3 Stonebridge Crossing Rd in Newtown in April 2021.",
+    "A wrought-iron front door and curved staircase, a wood-panelled study, a linear fireplace and a primary bath with a soaking tub stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3 Stonebridge Crossing Rd, Newtown — photo 1"
+          "alt": "Two-story foyer with a wrought-iron door and curved staircase"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "3 Stonebridge Crossing Rd, Newtown — photo 2"
+          "alt": "Wood-panelled study with large windows"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "3 Stonebridge Crossing Rd, Newtown — photo 3"
+          "alt": "Living room with a linear fireplace"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "3 Stonebridge Crossing Rd, Newtown — photo 4"
+          "alt": "Kitchen with dark cabinetry"
         },
         {
           "n": 34,
           "name": "photo-05",
-          "alt": "3 Stonebridge Crossing Rd, Newtown — photo 5"
+          "alt": "Bathroom with a glass shower"
         },
         {
           "n": 42,
           "name": "photo-06",
-          "alt": "3 Stonebridge Crossing Rd, Newtown — photo 6"
+          "alt": "Soaking tub beneath a window"
         },
         {
           "n": 50,
           "name": "photo-07",
-          "alt": "3 Stonebridge Crossing Rd, Newtown — photo 7"
+          "alt": "Bathroom with a glass shower and tub"
         },
         {
           "n": 58,
           "name": "photo-08",
-          "alt": "3 Stonebridge Crossing Rd, Newtown — photo 8"
+          "alt": "Primary bath with a chandelier and double vanity"
         }
       ]
     }

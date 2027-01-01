@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "144 Yeates Alley in Newtown — listing photography for Gina Spaziano, May 2021.",
+  "description": "Real estate photography of 144 Yeates Alley, a brick colonial with an open kitchen, finished lower level and corner soaking tub in Newtown, PA, listed by Gina Spaziano.",
   "intro": [
-    "Photographed for Gina Spaziano's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 144 Yeates Alley in Newtown in May 2021.",
+    "A brick facade, an open kitchen with an island and pendant lights, a covered patio and a finished lower level with a bar stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "144 Yeates Alley, Newtown — photo 1"
+          "alt": "Brick colonial with black shutters behind a wide lawn"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "144 Yeates Alley, Newtown — photo 2"
+          "alt": "Living room with a leather sofa and blue rug"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "144 Yeates Alley, Newtown — photo 3"
+          "alt": "Open kitchen with an island, pendant lights and stools"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "144 Yeates Alley, Newtown — photo 4"
+          "alt": "Covered patio with outdoor seating"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "144 Yeates Alley, Newtown — photo 5"
+          "alt": "Finished lower level with a bar and colourful rug"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "144 Yeates Alley, Newtown — photo 6"
+          "alt": "Bedroom with white bedding and light walls"
         },
         {
           "n": 30,
           "name": "photo-07",
-          "alt": "144 Yeates Alley, Newtown — photo 7"
+          "alt": "Primary bath with a corner soaking tub and glass shower"
         },
         {
           "n": 35,
           "name": "photo-08",
-          "alt": "144 Yeates Alley, Newtown — photo 8"
+          "alt": "Landscaped circular walkway in the yard"
         }
       ]
     }

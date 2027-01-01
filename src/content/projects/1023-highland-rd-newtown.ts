@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1023-highland-rd-newtown",
   title: "1023 Highland Rd, Newtown",
   description:
-    "1023 Highland Rd in Newtown — listing photography for Doug Pearson, April 2021.",
+    "Real estate photography of 1023 Highland Rd, a stone-and-stucco home with a curved staircase and formal dining room in Newtown, PA, listed by Doug Pearson.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Doug Pearson's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1023 Highland Rd in Newtown in April 2021.",
+    "A two-story foyer with a curved staircase and chandelier, columned entries, a formal dining room and a finished lower level stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1023 Highland Rd, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "1023 Highland Rd, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "1023 Highland Rd, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "1023 Highland Rd, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "1023 Highland Rd, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "1023 Highland Rd, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "1023 Highland Rd, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "1023 Highland Rd, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-story foyer with a curved staircase and chandelier"),
+    image("main", "02-photo-02.jpg", "Entry with white columns and an armoire"),
+    image("main", "03-photo-03.jpg", "Dining room with white built-ins and a chandelier"),
+    image("main", "04-photo-04.jpg", "Finished lower level with a fireplace and bar"),
+    image("main", "05-photo-05.jpg", "Formal dining room with red walls and a chandelier"),
+    image("main", "06-photo-06.jpg", "Bedroom with a vanity and colourful decor"),
+    image("main", "07-photo-07.jpg", "Bedroom with white built-in drawers"),
+    image("main", "08-photo-08.jpg", "Stone-and-stucco facade with landscaped walkway"),
   ],
 };

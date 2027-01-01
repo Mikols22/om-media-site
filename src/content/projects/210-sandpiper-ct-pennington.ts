@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "210-sandpiper-ct-pennington",
   title: "210 Sandpiper Ct, Pennington",
   description:
-    "210 Sandpiper Ct in Pennington — listing photography for Dave Marcolla, April 2021.",
+    "Real estate photography of 210 Sandpiper Ct, a colonial with a two-story family room, white kitchen and fenced patio in Pennington, NJ, listed by Dave Marcolla.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dave Marcolla's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 210 Sandpiper Ct in Pennington in April 2021.",
+    "A colonial with red shutters, a two-story family room with a wood staircase, a dining room with blue walls and a white kitchen with stainless appliances stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "210 Sandpiper Ct, Pennington — photo 1"),
-    image("main", "02-photo-02.jpg", "210 Sandpiper Ct, Pennington — photo 2"),
-    image("main", "03-photo-03.jpg", "210 Sandpiper Ct, Pennington — photo 3"),
-    image("main", "04-photo-04.jpg", "210 Sandpiper Ct, Pennington — photo 4"),
-    image("main", "05-photo-05.jpg", "210 Sandpiper Ct, Pennington — photo 5"),
-    image("main", "06-photo-06.jpg", "210 Sandpiper Ct, Pennington — photo 6"),
-    image("main", "07-photo-07.jpg", "210 Sandpiper Ct, Pennington — photo 7"),
-    image("main", "08-photo-08.jpg", "210 Sandpiper Ct, Pennington — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial with red shutters and a green lawn"),
+    image("main", "02-photo-02.jpg", "Two-story family room with tall windows and a wood staircase"),
+    image("main", "03-photo-03.jpg", "Dining room with blue walls and a chandelier"),
+    image("main", "04-photo-04.jpg", "White kitchen with an island and stainless appliances"),
+    image("main", "05-photo-05.jpg", "Fenced gravel patio behind the home"),
+    image("main", "06-photo-06.jpg", "Bathroom with a pink vanity"),
+    image("main", "07-photo-07.jpg", "Balcony view over neighbouring homes"),
+    image("main", "08-photo-08.jpg", "Bathroom with a double vanity"),
   ],
 };

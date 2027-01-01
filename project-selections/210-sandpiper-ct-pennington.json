@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "210 Sandpiper Ct in Pennington — listing photography for Dave Marcolla, April 2021.",
+  "description": "Real estate photography of 210 Sandpiper Ct, a colonial with a two-story family room, white kitchen and fenced patio in Pennington, NJ, listed by Dave Marcolla.",
   "intro": [
-    "Photographed for Dave Marcolla's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 210 Sandpiper Ct in Pennington in April 2021.",
+    "A colonial with red shutters, a two-story family room with a wood staircase, a dining room with blue walls and a white kitchen with stainless appliances stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "210 Sandpiper Ct, Pennington — photo 1"
+          "alt": "Colonial with red shutters and a green lawn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "210 Sandpiper Ct, Pennington — photo 2"
+          "alt": "Two-story family room with tall windows and a wood staircase"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "210 Sandpiper Ct, Pennington — photo 3"
+          "alt": "Dining room with blue walls and a chandelier"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "210 Sandpiper Ct, Pennington — photo 4"
+          "alt": "White kitchen with an island and stainless appliances"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "210 Sandpiper Ct, Pennington — photo 5"
+          "alt": "Fenced gravel patio behind the home"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "210 Sandpiper Ct, Pennington — photo 6"
+          "alt": "Bathroom with a pink vanity"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "210 Sandpiper Ct, Pennington — photo 7"
+          "alt": "Balcony view over neighbouring homes"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "210 Sandpiper Ct, Pennington — photo 8"
+          "alt": "Bathroom with a double vanity"
         }
       ]
     }

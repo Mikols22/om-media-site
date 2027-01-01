@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "93 Woosamonsa Rd in Pennington — listing photography for Dave Marcolla, June 2021.",
+  "description": "Real estate photography of 93 Woosamonsa Rd, a ranch-style home on wooded acreage with a pond and a screened porch in Pennington, NJ, listed by Dave Marcolla.",
   "intro": [
-    "Photographed for Dave Marcolla's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 93 Woosamonsa Rd in Pennington in June 2021.",
+    "A twilight aerial, a private pond, a white kitchen and a screened porch overlooking the trees stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "93 Woosamonsa Rd, Pennington — photo 1"
+          "alt": "Twilight aerial of the lit home at the end of a long driveway under a pink sky"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "93 Woosamonsa Rd, Pennington — photo 2"
+          "alt": "Overhead aerial of a pond surrounded by trees"
         },
         {
           "n": 23,
           "name": "photo-03",
-          "alt": "93 Woosamonsa Rd, Pennington — photo 3"
+          "alt": "White kitchen with a long counter, stainless appliances and hardwood floors"
         },
         {
           "n": 34,
           "name": "photo-04",
-          "alt": "93 Woosamonsa Rd, Pennington — photo 4"
+          "alt": "Living room with a grey sofa, wall-mounted TV and glass doors to the yard"
         },
         {
           "n": 44,
           "name": "photo-05",
-          "alt": "93 Woosamonsa Rd, Pennington — photo 5"
+          "alt": "Sitting room with light sofas and a window onto greenery"
         },
         {
           "n": 55,
           "name": "photo-06",
-          "alt": "93 Woosamonsa Rd, Pennington — photo 6"
+          "alt": "Front of the ranch-style home with a paver walkway and landscaped beds"
         },
         {
           "n": 66,
           "name": "photo-07",
-          "alt": "93 Woosamonsa Rd, Pennington — photo 7"
+          "alt": "Side view of the home across a green lawn framed by trees"
         },
         {
           "n": 77,
           "name": "photo-08",
-          "alt": "93 Woosamonsa Rd, Pennington — photo 8"
+          "alt": "Screened porch with a ceiling fan overlooking the wooded yard"
         }
       ]
     }

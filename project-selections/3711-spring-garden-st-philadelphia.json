@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3711 Spring Garden St in Philadelphia — listing photography for Melanie Stecura, April 2021.",
+  "description": "Real estate photography of 3711 Spring Garden St, a Victorian rowhome with a garden pergola, library dining room and tiled bath in Philadelphia, PA, listed by Melanie Stecura.",
   "intro": [
-    "Photographed for Melanie Stecura's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3711 Spring Garden St in Philadelphia in April 2021.",
+    "A wrought-iron fenced garden, a dining room lined with bookshelves, a patio under a wood pergola and a white bath with hex-tile floors stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3711 Spring Garden St, Philadelphia — photo 1"
+          "alt": "Victorian rowhome with a porch and wrought-iron fence"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "3711 Spring Garden St, Philadelphia — photo 2"
+          "alt": "Dining room with bookshelves and a globe pendant"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "3711 Spring Garden St, Philadelphia — photo 3"
+          "alt": "Patio with chairs under a wood pergola"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "3711 Spring Garden St, Philadelphia — photo 4"
+          "alt": "Bathroom with hex-tile floors and a glass shower"
         },
         {
           "n": 30,
           "name": "photo-05",
-          "alt": "3711 Spring Garden St, Philadelphia — photo 5"
+          "alt": "Office with a desk and hardwood floors"
         },
         {
           "n": 37,
           "name": "photo-06",
-          "alt": "3711 Spring Garden St, Philadelphia — photo 6"
+          "alt": "Bedroom with a dresser and white bedding"
         },
         {
           "n": 45,
           "name": "photo-07",
-          "alt": "3711 Spring Garden St, Philadelphia — photo 7"
+          "alt": "Hallway with a framed landscape view"
         },
         {
           "n": 52,
           "name": "photo-08",
-          "alt": "3711 Spring Garden St, Philadelphia — photo 8"
+          "alt": "Entry with a tall wood door and staircase"
         }
       ]
     }

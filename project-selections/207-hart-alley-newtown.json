@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "207 Hart Alley in Newtown — listing photography for Dave Marcolla, April 2021.",
+  "description": "Real estate photography of 207 Hart Alley, a brick-front townhome with a cherry kitchen, hardwood floors and green common space in Newtown, PA, listed by Dave Marcolla.",
   "intro": [
-    "Photographed for Dave Marcolla's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 207 Hart Alley in Newtown in April 2021.",
+    "A brick townhome row, a kitchen with cherry cabinets and pendant lights over an island, a bedroom with a ceiling fan and a garage with rear lane access stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "207 Hart Alley, Newtown — photo 1"
+          "alt": "Brick-front townhome row with a green lawn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "207 Hart Alley, Newtown — photo 2"
+          "alt": "Green common lawn with young trees"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "207 Hart Alley, Newtown — photo 3"
+          "alt": "Bathroom with a teal shower curtain"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "207 Hart Alley, Newtown — photo 4"
+          "alt": "Bedroom with a wood bed and ceiling fan"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "207 Hart Alley, Newtown — photo 5"
+          "alt": "Kitchen with cherry cabinets, island and pendant lights"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "207 Hart Alley, Newtown — photo 6"
+          "alt": "Dining area beside the kitchen"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "207 Hart Alley, Newtown — photo 7"
+          "alt": "Bathroom and sitting room with hardwood floors"
         },
         {
           "n": 29,
           "name": "photo-08",
-          "alt": "207 Hart Alley, Newtown — photo 8"
+          "alt": "Rear garage with a white door"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "302-clifton-ave-collingdale",
   title: "302 Clifton Ave, Collingdale",
   description:
-    "302 Clifton Ave in Collingdale — listing photography for Juliana Martell, June 2021.",
+    "Real estate photography of 302 Clifton Ave, a twin home with a wood-ceilinged sunroom, refreshed kitchen and fenced backyard in Collingdale, PA, listed by Juliana Martell.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 302 Clifton Ave in Collingdale in June 2021.",
+    "A wood-panelled sunroom ceiling, a white kitchen, warm hardwood floors and a fenced backyard patio with an umbrella stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "302 Clifton Ave, Collingdale — photo 1"),
-    image("main", "02-photo-02.jpg", "302 Clifton Ave, Collingdale — photo 2"),
-    image("main", "03-photo-03.jpg", "302 Clifton Ave, Collingdale — photo 3"),
-    image("main", "04-photo-04.jpg", "302 Clifton Ave, Collingdale — photo 4"),
-    image("main", "05-photo-05.jpg", "302 Clifton Ave, Collingdale — photo 5"),
-    image("main", "06-photo-06.jpg", "302 Clifton Ave, Collingdale — photo 6"),
-    image("main", "07-photo-07.jpg", "302 Clifton Ave, Collingdale — photo 7"),
-    image("main", "08-photo-08.jpg", "302 Clifton Ave, Collingdale — photo 8"),
+    image("main", "01-photo-01.jpg", "Front of the twin home on a residential street"),
+    image("main", "02-photo-02.jpg", "Sunroom with a wood-panelled ceiling and windows"),
+    image("main", "03-photo-03.jpg", "White kitchen with a breakfast counter"),
+    image("main", "04-photo-04.jpg", "Hallway with warm wood floors and white doors"),
+    image("main", "05-photo-05.jpg", "Fenced backyard with a patio umbrella and lawn"),
+    image("main", "06-photo-06.jpg", "Staircase and dining area with hardwood floors"),
+    image("main", "07-photo-07.jpg", "Kitchen with blue walls and a stainless refrigerator"),
+    image("main", "08-photo-08.jpg", "Bright finished attic room with carpet"),
   ],
 };

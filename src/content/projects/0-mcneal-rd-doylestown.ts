@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "0-mcneal-rd-doylestown",
   title: "0 McNeal Rd, Doylestown",
   description:
-    "0 McNeal Rd in Doylestown — listing photography for Doug Pearson, June 2021.",
+    "Aerial land photography of 0 McNeal Rd, a wooded parcel with an open meadow in Doylestown, PA, listed by Doug Pearson.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Doug Pearson's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed the land at 0 McNeal Rd in Doylestown in June 2021.",
+    "Drone views from several angles show a golden meadow clearing set within dense green woodland and rolling Bucks County countryside.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "0 McNeal Rd, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "0 McNeal Rd, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "0 McNeal Rd, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "0 McNeal Rd, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "0 McNeal Rd, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "0 McNeal Rd, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "0 McNeal Rd, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "0 McNeal Rd, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of a golden meadow clearing in dense green woodland"),
+    image("main", "02-photo-02.jpg", "Aerial of the meadow surrounded by trees under a clear blue sky"),
+    image("main", "03-photo-03.jpg", "Drone view across the wooded parcel toward the horizon"),
+    image("main", "04-photo-04.jpg", "High aerial showing the meadow at the edge of the woods"),
+    image("main", "05-photo-05.jpg", "Aerial of the long meadow clearing from the side"),
+    image("main", "06-photo-06.jpg", "Close aerial over the treetops and meadow"),
+    image("main", "07-photo-07.jpg", "Aerial of the clearing with rolling countryside beyond"),
+    image("main", "08-photo-08.jpg", "Wide drone view over the woodland canopy to distant hills"),
   ],
 };

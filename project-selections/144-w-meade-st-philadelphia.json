@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "144 W Meade St in Philadelphia — listing photography for Nina Furia, April 2021.",
+  "description": "Real estate photography of 144 W Meade St, a new white home with an open kitchen, fireplace and deck in Philadelphia, PA, listed by Nina Furia.",
   "intro": [
-    "Photographed for Nina Furia's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 144 W Meade St in Philadelphia in April 2021.",
+    "A crisp white exterior, an open living room with a fireplace and light wood floors, a white island kitchen and a rear deck over the lawn stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "144 W Meade St, Philadelphia — photo 1"
+          "alt": "White home with dark windows above a green lawn"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "144 W Meade St, Philadelphia — photo 2"
+          "alt": "Bathroom with a soaking tub and vanity"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "144 W Meade St, Philadelphia — photo 3"
+          "alt": "Walk-in closet with white shelving and a window"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "144 W Meade St, Philadelphia — photo 4"
+          "alt": "Rear deck and steps down to the lawn"
         },
         {
           "n": 25,
           "name": "photo-05",
-          "alt": "144 W Meade St, Philadelphia — photo 5"
+          "alt": "Bathroom with a marble vanity"
         },
         {
           "n": 31,
           "name": "photo-06",
-          "alt": "144 W Meade St, Philadelphia — photo 6"
+          "alt": "Open living room with a fireplace and light wood floors"
         },
         {
           "n": 37,
           "name": "photo-07",
-          "alt": "144 W Meade St, Philadelphia — photo 7"
+          "alt": "Bathroom with a white tub and tile"
         },
         {
           "n": 43,
           "name": "photo-08",
-          "alt": "144 W Meade St, Philadelphia — photo 8"
+          "alt": "White kitchen with a large island and windows"
         }
       ]
     }

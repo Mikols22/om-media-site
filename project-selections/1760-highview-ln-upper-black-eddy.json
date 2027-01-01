@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1760 Highview Ln in Upper Black Eddy — listing photography for Amy Emery, May 2021.",
+  "description": "Real estate photography of 1760 Highview Ln, a wooded hillside home with a glass solarium and vaulted kitchen in Upper Black Eddy, PA, listed by Amy Emery.",
   "intro": [
-    "Photographed for Amy Emery's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1760 Highview Ln in Upper Black Eddy in May 2021.",
+    "A terraced hillside garden, a vaulted kitchen with a breakfast bar, a glass-walled solarium and a screened gazebo among the trees stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1760 Highview Ln, Upper Black Eddy — photo 1"
+          "alt": "Hillside home above terraced stone gardens"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "1760 Highview Ln, Upper Black Eddy — photo 2"
+          "alt": "Dining area with green chairs and wood beams"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "1760 Highview Ln, Upper Black Eddy — photo 3"
+          "alt": "Bedroom with a four-poster bed and ceiling fan"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "1760 Highview Ln, Upper Black Eddy — photo 4"
+          "alt": "Screened gazebo among sunlit trees"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "1760 Highview Ln, Upper Black Eddy — photo 5"
+          "alt": "Glass solarium with plants"
         },
         {
           "n": 34,
           "name": "photo-06",
-          "alt": "1760 Highview Ln, Upper Black Eddy — photo 6"
+          "alt": "Entry with a light wood floor and white walls"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "1760 Highview Ln, Upper Black Eddy — photo 7"
+          "alt": "Vaulted kitchen with a breakfast bar and stools"
         },
         {
           "n": 47,
           "name": "photo-08",
-          "alt": "1760 Highview Ln, Upper Black Eddy — photo 8"
+          "alt": "Glass-roofed solarium overlooking the woods"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "10 Vintage Farm Ln in Newtown — listing photography for Louise Williamson, June 2021.",
+  "description": "Real estate photography of 10 Vintage Farm Ln, a brick colonial with a spa-style primary bath and a stone patio with a fire pit in Newtown, PA, listed by Louise Williamson.",
   "intro": [
-    "Photographed for Louise Williamson's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 10 Vintage Farm Ln in Newtown in June 2021.",
+    "A twilight exterior, a soaking tub in a white marble bath, a clawfoot tub and a garden patio with a fire pit stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "10 Vintage Farm Ln, Newtown — photo 1"
+          "alt": "Brick colonial at twilight with warm lit windows"
         },
         {
           "n": 15,
           "name": "photo-02",
-          "alt": "10 Vintage Farm Ln, Newtown — photo 2"
+          "alt": "Laundry room with wood cabinets and a green utility sink"
         },
         {
           "n": 29,
           "name": "photo-03",
-          "alt": "10 Vintage Farm Ln, Newtown — photo 3"
+          "alt": "Bathroom with horizontal grey stone-look tile and a wall mirror"
         },
         {
           "n": 43,
           "name": "photo-04",
-          "alt": "10 Vintage Farm Ln, Newtown — photo 4"
+          "alt": "Primary bath with a soaking tub and glass shower"
         },
         {
           "n": 56,
           "name": "photo-05",
-          "alt": "10 Vintage Farm Ln, Newtown — photo 5"
+          "alt": "Kitchen detail with a farmhouse sink and glass-front cabinets"
         },
         {
           "n": 70,
           "name": "photo-06",
-          "alt": "10 Vintage Farm Ln, Newtown — photo 6"
+          "alt": "Bathroom with a white clawfoot tub"
         },
         {
           "n": 84,
           "name": "photo-07",
-          "alt": "10 Vintage Farm Ln, Newtown — photo 7"
+          "alt": "Garden patio with Adirondack chairs under mature trees"
         },
         {
           "n": 98,
           "name": "photo-08",
-          "alt": "10 Vintage Farm Ln, Newtown — photo 8"
+          "alt": "Stone patio with a lit fire pit and seating at dusk"
         }
       ]
     }

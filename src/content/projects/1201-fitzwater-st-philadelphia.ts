@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1201-fitzwater-st-philadelphia",
   title: "1201 Fitzwater St, Philadelphia",
   description:
-    "1201 Fitzwater St in Philadelphia — listing photography for Melanie Stecura, April 2021.",
+    "Real estate photography of 1201 Fitzwater St, a condo with a window seat, espresso kitchen and parking in Philadelphia, PA, listed by Melanie Stecura.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Melanie Stecura's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1201 Fitzwater St in Philadelphia in April 2021.",
+    "A window seat overlooking the trees, a kitchen with espresso cabinets and stainless appliances, warm hardwood floors and off-street parking stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1201 Fitzwater St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1201 Fitzwater St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1201 Fitzwater St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1201 Fitzwater St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1201 Fitzwater St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1201 Fitzwater St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1201 Fitzwater St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1201 Fitzwater St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Window seat overlooking leafy trees"),
+    image("main", "02-photo-02.jpg", "Bedroom with white closet doors and a vanity beyond"),
+    image("main", "03-photo-03.jpg", "Kitchen with espresso cabinets and stainless range"),
+    image("main", "04-photo-04.jpg", "Brick building with off-street parking"),
+    image("main", "05-photo-05.jpg", "Hallway with blue wainscoting and hardwood floors"),
+    image("main", "06-photo-06.jpg", "Kitchen with a stainless refrigerator and breakfast bar"),
+    image("main", "07-photo-07.jpg", "Kitchen detail with wall oven and counter"),
+    image("main", "08-photo-08.jpg", "Bedroom with colourful art and a ceiling fan"),
   ],
 };

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3927-lower-saucon-rd-hellertown",
   title: "3927 Lower Saucon Rd, Hellertown",
   description:
-    "3927 Lower Saucon Rd in Hellertown — listing photography for Katie Werner, May 2021.",
+    "Real estate photography of 3927 Lower Saucon Rd, a historic stone farmhouse with a stone springhouse, wood stove and countryside views in Hellertown, PA, listed by Katie Werner.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Katie Werner's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3927 Lower Saucon Rd in Hellertown in May 2021.",
+    "A stone farmhouse and springhouse, exposed stone walls inside, a wood stove set in a stone hearth and aerial views over rolling hills stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3927 Lower Saucon Rd, Hellertown — photo 1"),
-    image("main", "02-photo-02.jpg", "3927 Lower Saucon Rd, Hellertown — photo 2"),
-    image("main", "03-photo-03.jpg", "3927 Lower Saucon Rd, Hellertown — photo 3"),
-    image("main", "04-photo-04.jpg", "3927 Lower Saucon Rd, Hellertown — photo 4"),
-    image("main", "05-photo-05.jpg", "3927 Lower Saucon Rd, Hellertown — photo 5"),
-    image("main", "06-photo-06.jpg", "3927 Lower Saucon Rd, Hellertown — photo 6"),
-    image("main", "07-photo-07.jpg", "3927 Lower Saucon Rd, Hellertown — photo 7"),
-    image("main", "08-photo-08.jpg", "3927 Lower Saucon Rd, Hellertown — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone farmhouse beside a curving driveway"),
+    image("main", "02-photo-02.jpg", "Stone springhouse next to the farmhouse"),
+    image("main", "03-photo-03.jpg", "Bathroom with a wood vanity and stone accent wall"),
+    image("main", "04-photo-04.jpg", "Bathroom with an exposed stone wall and pendant light"),
+    image("main", "05-photo-05.jpg", "Black wood stove in a rustic stone hearth"),
+    image("main", "06-photo-06.jpg", "Dining and living room with a beamed white ceiling"),
+    image("main", "07-photo-07.jpg", "Aerial over rolling green countryside"),
+    image("main", "08-photo-08.jpg", "Aerial of the stone farmhouse and red-roofed outbuilding"),
   ],
 };

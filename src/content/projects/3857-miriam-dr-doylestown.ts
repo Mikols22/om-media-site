@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3857-miriam-dr-doylestown",
   title: "3857 Miriam Dr, Doylestown",
   description:
-    "3857 Miriam Dr in Doylestown — listing photography for Robyn O'Hara, May 2021.",
+    "Real estate photography of 3857 Miriam Dr, a colonial with a flower-lined porch, pergola patio and finished lower level in Doylestown, PA, listed by Robyn O'Hara.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Robyn O'Hara's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3857 Miriam Dr in Doylestown in May 2021.",
+    "A front porch edged with flowers, a family room with a fireplace and built-ins, a lower-level game room and a stone patio under a pergola stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3857 Miriam Dr, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "3857 Miriam Dr, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "3857 Miriam Dr, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "3857 Miriam Dr, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "3857 Miriam Dr, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "3857 Miriam Dr, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "3857 Miriam Dr, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "3857 Miriam Dr, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial with a flower-lined front porch"),
+    image("main", "02-photo-02.jpg", "Living room with blue sofas, a piano and drapes"),
+    image("main", "03-photo-03.jpg", "Family room with leather sofas and a fireplace with built-ins"),
+    image("main", "04-photo-04.jpg", "Finished lower level with a foosball table and TV"),
+    image("main", "05-photo-05.jpg", "Sitting area with a colourful floral painting"),
+    image("main", "06-photo-06.jpg", "Bedroom with a dresser and mirror"),
+    image("main", "07-photo-07.jpg", "Stone patio under a pergola behind the home"),
+    image("main", "08-photo-08.jpg", "Rear of the home with landscaped beds and lawn"),
   ],
 };

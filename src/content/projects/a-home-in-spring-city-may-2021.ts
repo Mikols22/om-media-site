@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-spring-city-may-2021",
-  title: "A Home in Spring City — May 2021",
+  title: "A Colourful Brick Twin with a Porch — Spring City",
   description:
-    "A home in Spring City, photographed in May 2021.",
+    "Photography of a brick twin home with a covered front porch and boldly coloured rooms in Spring City, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Spring City: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Spring City home in May 2021.",
+    "A raspberry-red dining room, a long covered porch, bright bedrooms with ceiling fans and cheerful accent colours throughout stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Spring City — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Spring City — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Spring City — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Spring City — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Spring City — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Spring City — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Spring City — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Spring City — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick twin home with a covered porch above a sloping front yard"),
+    image("main", "02-photo-02.jpg", "Dining room with raspberry-red walls and a wood table"),
+    image("main", "03-photo-03.jpg", "White stairwell with a window"),
+    image("main", "04-photo-04.jpg", "Covered front porch with a stone wall and railing"),
+    image("main", "05-photo-05.jpg", "Hallway with a patterned runner and wall hooks"),
+    image("main", "06-photo-06.jpg", "Bedroom with lavender walls and a ceiling fan"),
+    image("main", "07-photo-07.jpg", "Bedroom with yellow curtains and grey walls"),
+    image("main", "08-photo-08.jpg", "Bathroom with a window and warm tan walls"),
   ],
 };

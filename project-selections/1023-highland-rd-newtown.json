@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1023 Highland Rd in Newtown — listing photography for Doug Pearson, April 2021.",
+  "description": "Real estate photography of 1023 Highland Rd, a stone-and-stucco home with a curved staircase and formal dining room in Newtown, PA, listed by Doug Pearson.",
   "intro": [
-    "Photographed for Doug Pearson's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1023 Highland Rd in Newtown in April 2021.",
+    "A two-story foyer with a curved staircase and chandelier, columned entries, a formal dining room and a finished lower level stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1023 Highland Rd, Newtown — photo 1"
+          "alt": "Two-story foyer with a curved staircase and chandelier"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "1023 Highland Rd, Newtown — photo 2"
+          "alt": "Entry with white columns and an armoire"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "1023 Highland Rd, Newtown — photo 3"
+          "alt": "Dining room with white built-ins and a chandelier"
         },
         {
           "n": 30,
           "name": "photo-04",
-          "alt": "1023 Highland Rd, Newtown — photo 4"
+          "alt": "Finished lower level with a fireplace and bar"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "1023 Highland Rd, Newtown — photo 5"
+          "alt": "Formal dining room with red walls and a chandelier"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "1023 Highland Rd, Newtown — photo 6"
+          "alt": "Bedroom with a vanity and colourful decor"
         },
         {
           "n": 59,
           "name": "photo-07",
-          "alt": "1023 Highland Rd, Newtown — photo 7"
+          "alt": "Bedroom with white built-in drawers"
         },
         {
           "n": 69,
           "name": "photo-08",
-          "alt": "1023 Highland Rd, Newtown — photo 8"
+          "alt": "Stone-and-stucco facade with landscaped walkway"
         }
       ]
     }

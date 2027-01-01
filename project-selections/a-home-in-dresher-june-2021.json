@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-dresher-june-2021",
-  "title": "A Home in Dresher — June 2021",
+  "title": "A Split-Level Home with a Marble Bath — Dresher",
   "type": "Commercial",
   "locality": "Dresher, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Dresher, photographed in June 2021.",
+  "description": "Photography of a split-level home with a hillside lawn, bright living space and marble-tiled bathrooms in Dresher, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Dresher: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Dresher home in June 2021.",
+    "A white hanging egg chair on the porch, an open kitchen and living area, and two marble-tiled bathrooms stand out."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Dresher — photo 1"
+          "alt": "Split-level home above a sloping green lawn"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A home in Dresher — photo 2"
+          "alt": "White hanging egg chair on the porch"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "A home in Dresher — photo 3"
+          "alt": "Kitchen with light cabinets, stainless appliances and an armchair"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "A home in Dresher — photo 4"
+          "alt": "Stairway with wood treads and white railings"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "A home in Dresher — photo 5"
+          "alt": "Walk-in shower with marble tile and a niche"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "A home in Dresher — photo 6"
+          "alt": "Side view of the home among mature trees"
         },
         {
           "n": 38,
           "name": "photo-07",
-          "alt": "A home in Dresher — photo 7"
+          "alt": "Living room with a grey sofa, wall TV and light wood floors"
         },
         {
           "n": 44,
           "name": "photo-08",
-          "alt": "A home in Dresher — photo 8"
+          "alt": "Bathroom with marble tile and a pedestal sink"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-abington-may-2021",
-  "title": "A Home in Abington — May 2021",
+  "title": "A Cheerful Blue Cottage with a Covered Patio — Abington",
   "type": "Commercial",
   "locality": "Abington, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Abington, photographed in May 2021.",
+  "description": "Photography of a blue cottage-style home with a covered patio, white kitchen and colourful bedroom in Abington, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Abington: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Abington home in May 2021.",
+    "A blue-sided cottage with a long driveway, a covered patio with teal walls, a white kitchen and a bright blue bedroom stand out."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Abington — photo 1"
+          "alt": "Blue cottage-style home with a long driveway"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Abington — photo 2"
+          "alt": "Blue home with a landscaped front"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "A home in Abington — photo 3"
+          "alt": "Covered patio with teal walls and a dining set"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "A home in Abington — photo 4"
+          "alt": "Backyard lawn with a detached garage"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "A home in Abington — photo 5"
+          "alt": "White kitchen with a breakfast table"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "A home in Abington — photo 6"
+          "alt": "Bedroom with bright blue walls"
         },
         {
           "n": 23,
           "name": "photo-07",
-          "alt": "A home in Abington — photo 7"
+          "alt": "Bathroom with a dark vanity and tile"
         },
         {
           "n": 27,
           "name": "photo-08",
-          "alt": "A home in Abington — photo 8"
+          "alt": "Blue cottage framed by trees and lawn"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-new-hope-may-2021",
-  "title": "A Home in New Hope — May 2021",
+  "title": "A Stone-Accented Manor on Rolling Lawns — New Hope",
   "type": "Commercial",
   "locality": "New Hope, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in New Hope, photographed in May 2021.",
+  "description": "Photography of a stone-accented manor home set on broad green lawns with a paver patio in New Hope, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in New Hope: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this New Hope home in May 2021.",
+    "Wide front lawns, a stone-and-siding facade with multiple gables, a Palladian window above the rear patio and a three-car garage stand out."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in New Hope — photo 1"
+          "alt": "Manor home across a wide green front lawn"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A home in New Hope — photo 2"
+          "alt": "Front facade with stone accents and multiple gables"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "A home in New Hope — photo 3"
+          "alt": "Closer view of the stone-and-siding front"
         },
         {
           "n": 6,
           "name": "photo-04",
-          "alt": "A home in New Hope — photo 4"
+          "alt": "Side of the home framed by leafy trees"
         },
         {
           "n": 8,
           "name": "photo-05",
-          "alt": "A home in New Hope — photo 5"
+          "alt": "Rear paver patio beneath a tall Palladian window"
         },
         {
           "n": 10,
           "name": "photo-06",
-          "alt": "A home in New Hope — photo 6"
+          "alt": "Rear lawn with mature trees and the home behind"
         },
         {
           "n": 11,
           "name": "photo-07",
-          "alt": "A home in New Hope — photo 7"
+          "alt": "Three-car garage and driveway"
         },
         {
           "n": 13,
           "name": "photo-08",
-          "alt": "A home in New Hope — photo 8"
+          "alt": "Front corner of the home with evergreen landscaping"
         }
       ]
     }

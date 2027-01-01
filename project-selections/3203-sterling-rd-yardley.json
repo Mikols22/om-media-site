@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3203 Sterling Rd in Yardley — listing photography for Martin Millner, June 2021.",
+  "description": "Real estate photography of 3203 Sterling Rd, a townhome with a garage, bright bedrooms and a green common lawn in Yardley, PA, listed by Martin Millner.",
   "intro": [
-    "Photographed for Martin Millner's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3203 Sterling Rd in Yardley in June 2021.",
+    "A landscaped front walk, a bedroom with a wood dresser, a convenient laundry room and a rear lawn with mature trees stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3203 Sterling Rd, Yardley — photo 1"
+          "alt": "Townhome with a garage and landscaped front walk"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "3203 Sterling Rd, Yardley — photo 2"
+          "alt": "Front entry with cream siding and shrubs"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "3203 Sterling Rd, Yardley — photo 3"
+          "alt": "Bedroom with a wood dresser and vanity mirror"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "3203 Sterling Rd, Yardley — photo 4"
+          "alt": "Upstairs landing with a lantern light and white railings"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "3203 Sterling Rd, Yardley — photo 5"
+          "alt": "Laundry room with a white washer and dryer"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "3203 Sterling Rd, Yardley — photo 6"
+          "alt": "Eat-in kitchen with a table and view to the living room"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "3203 Sterling Rd, Yardley — photo 7"
+          "alt": "Rear of the townhome row with patios"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "3203 Sterling Rd, Yardley — photo 8"
+          "alt": "Green common lawn with mature trees behind the townhomes"
         }
       ]
     }

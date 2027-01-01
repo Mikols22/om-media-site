@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-ambler-may-2021",
-  "title": "A Home in Ambler — May 2021",
+  "title": "A Renovated Home with a Botanical Mural — Ambler",
   "type": "Commercial",
   "locality": "Ambler, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Ambler, photographed in May 2021.",
+  "description": "Photography of a renovated Ambler, PA home with a dramatic botanical mural wall, modern baths and a custom walk-in closet, photographed by OM Media.",
   "intro": [
-    "Residential photography in Ambler: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Ambler home in May 2021.",
+    "A dark botanical mural wall, a bright bedroom with a ceiling fan, a white kitchen with pendant lights and a custom closet with an island stand out."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Ambler — photo 1"
+          "alt": "Home exterior with stone and white siding"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A home in Ambler — photo 2"
+          "alt": "Powder room with blue walls and a dark vanity"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "A home in Ambler — photo 3"
+          "alt": "Room with a dramatic dark botanical mural wall"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "A home in Ambler — photo 4"
+          "alt": "Bright bedroom with a ceiling fan and three windows"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "A home in Ambler — photo 5"
+          "alt": "Bathroom with a dark vanity and glass shower"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "A home in Ambler — photo 6"
+          "alt": "White kitchen with pendant lights"
         },
         {
           "n": 30,
           "name": "photo-07",
-          "alt": "A home in Ambler — photo 7"
+          "alt": "Hallway through a doorway with wood floors"
         },
         {
           "n": 35,
           "name": "photo-08",
-          "alt": "A home in Ambler — photo 8"
+          "alt": "Walk-in closet with white built-ins and an island"
         }
       ]
     }

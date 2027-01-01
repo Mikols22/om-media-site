@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "724-st-andrews-rd-philadelphia",
   title: "724 St Andrews Rd, Philadelphia",
   description:
-    "724 St Andrews Rd in Philadelphia — listing photography for Nina Furia, May 2021.",
+    "Real estate photography of 724 St Andrews Rd, a white farmhouse-style home with a plunge pool and stone patio in Philadelphia, PA, listed by Nina Furia.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Nina Furia's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 724 St Andrews Rd in Philadelphia in May 2021.",
+    "A white farmhouse facade, a mudroom with built-in cubbies, a dark-tiled shower and a plunge pool beside a stone chimney stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "724 St Andrews Rd, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "724 St Andrews Rd, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "724 St Andrews Rd, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "724 St Andrews Rd, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "724 St Andrews Rd, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "724 St Andrews Rd, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "724 St Andrews Rd, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "724 St Andrews Rd, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "White farmhouse-style home on a landscaped lot"),
+    image("main", "02-photo-02.jpg", "Grey panelled interior door"),
+    image("main", "03-photo-03.jpg", "Mudroom with built-in cubbies and hardwood floors"),
+    image("main", "04-photo-04.jpg", "Bathroom with dark tile, a glass shower and black vanity"),
+    image("main", "05-photo-05.jpg", "Staircase with white railings and a skylight"),
+    image("main", "06-photo-06.jpg", "White siding and black windows above a small pool"),
+    image("main", "07-photo-07.jpg", "French doors open to a patio and garden"),
+    image("main", "08-photo-08.jpg", "Plunge pool beside the white home and a stone chimney"),
   ],
 };

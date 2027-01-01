@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-hatfield-may-2021",
-  "title": "A Home in Hatfield — May 2021",
+  "title": "A Modern Farmhouse with a Stone Bar — Hatfield",
   "type": "Commercial",
   "locality": "Hatfield, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Hatfield, photographed in May 2021.",
+  "description": "Photography of a modern farmhouse with a stone-walled bar, white kitchen and serene primary bedroom in Hatfield, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Hatfield: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Hatfield home in May 2021.",
+    "A sliding barn door in the mudroom, a stone-walled bar with pendant lights, a white kitchen with a professional-style range and a broad back lawn stand out."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Hatfield — photo 1"
+          "alt": "Mudroom with a sliding barn door and slate floor"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A home in Hatfield — photo 2"
+          "alt": "Dining area with a lantern light and white trim"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "A home in Hatfield — photo 3"
+          "alt": "Hallway opening to a sitting room"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "A home in Hatfield — photo 4"
+          "alt": "Primary bedroom with a tufted bench and neutral bedding"
         },
         {
           "n": 13,
           "name": "photo-05",
-          "alt": "A home in Hatfield — photo 5"
+          "alt": "Bar with a stone wall, pendant lights and black stools"
         },
         {
           "n": 16,
           "name": "photo-06",
-          "alt": "A home in Hatfield — photo 6"
+          "alt": "Shingled outbuilding with a white door"
         },
         {
           "n": 19,
           "name": "photo-07",
-          "alt": "A home in Hatfield — photo 7"
+          "alt": "White kitchen with a professional-style range and hood"
         },
         {
           "n": 22,
           "name": "photo-08",
-          "alt": "A home in Hatfield — photo 8"
+          "alt": "Rear of the farmhouse with a cupola and green lawn"
         }
       ]
     }

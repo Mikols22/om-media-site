@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "Long Ln in Doylestown — listing photography for Jay Spaziano, April 2021.",
+  "description": "Aerial land photography of open farmland on Long Ln in Doylestown, PA, listed by Jay Spaziano.",
   "intro": [
-    "Photographed for Jay Spaziano's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed the Long Ln land in Doylestown in April 2021.",
+    "Drone views show broad tilled fields, hedgerows and the surrounding Bucks County countryside in early spring."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Long Ln, Doylestown — photo 1"
+          "alt": "Aerial of open farm fields under a blue sky"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "Long Ln, Doylestown — photo 2"
+          "alt": "Aerial of fields divided by hedgerows"
         },
         {
           "n": 4,
           "name": "photo-03",
-          "alt": "Long Ln, Doylestown — photo 3"
+          "alt": "Wide aerial over the fields to the horizon"
         },
         {
           "n": 6,
           "name": "photo-04",
-          "alt": "Long Ln, Doylestown — photo 4"
+          "alt": "Aerial of tilled fields beside woodland"
         },
         {
           "n": 7,
           "name": "photo-05",
-          "alt": "Long Ln, Doylestown — photo 5"
+          "alt": "Aerial of the farmland edged by trees"
         },
         {
           "n": 9,
           "name": "photo-06",
-          "alt": "Long Ln, Doylestown — photo 6"
+          "alt": "Drone view across fields toward distant hills"
         },
         {
           "n": 10,
           "name": "photo-07",
-          "alt": "Long Ln, Doylestown — photo 7"
+          "alt": "Aerial of fields beside a farm complex"
         },
         {
           "n": 12,
           "name": "photo-08",
-          "alt": "Long Ln, Doylestown — photo 8"
+          "alt": "Aerial of a tilled field and green lawn"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "532 Skunk Hollow Road in Chalfont — listing photography for Martin Millner, April 2021.",
+  "description": "Real estate photography of 532 Skunk Hollow Road, a white farmhouse with a wood-stove sunroom, patio pergola and open acreage in Chalfont, PA, listed by Martin Millner.",
   "intro": [
-    "Photographed for Martin Millner's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 532 Skunk Hollow Road in Chalfont in April 2021.",
+    "A white farmhouse on open grounds, a patio pergola, a vaulted sunroom with a wood stove and an aerial of the property stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "532 Skunk Hollow Road, Chalfont — photo 1"
+          "alt": "White farmhouse across a green lawn"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "532 Skunk Hollow Road, Chalfont — photo 2"
+          "alt": "Patio with a pergola beside the house"
         },
         {
           "n": 19,
           "name": "photo-03",
-          "alt": "532 Skunk Hollow Road, Chalfont — photo 3"
+          "alt": "Family room with a leather sofa and wood cabinet"
         },
         {
           "n": 28,
           "name": "photo-04",
-          "alt": "532 Skunk Hollow Road, Chalfont — photo 4"
+          "alt": "Vaulted sunroom with a wood stove and windows"
         },
         {
           "n": 37,
           "name": "photo-05",
-          "alt": "532 Skunk Hollow Road, Chalfont — photo 5"
+          "alt": "Bedroom with a ceiling fan and wood bed"
         },
         {
           "n": 46,
           "name": "photo-06",
-          "alt": "532 Skunk Hollow Road, Chalfont — photo 6"
+          "alt": "Bedroom with a blue armchair and white dresser"
         },
         {
           "n": 55,
           "name": "photo-07",
-          "alt": "532 Skunk Hollow Road, Chalfont — photo 7"
+          "alt": "Garage and long driveway"
         },
         {
           "n": 64,
           "name": "photo-08",
-          "alt": "532 Skunk Hollow Road, Chalfont — photo 8"
+          "alt": "Aerial of the home on open, tree-dotted acreage"
         }
       ]
     }

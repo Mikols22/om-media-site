@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-may-2021",
-  "title": "A Home in Philadelphia — May 2021",
+  "title": "A Bright Brick Townhome — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in May 2021.",
+  "description": "Photography of a brick townhome with sunny open rooms, hardwood floors and a compact kitchen in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia townhome in May 2021.",
+    "Sunlit rooms with honey-toned hardwood floors, a kitchen with dark wood cabinets and a bright bedroom with a home-office corner stand out."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Brick townhome exterior with a parking pad"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Living room with hardwood floors, a staircase and a front door"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Kitchen with dark wood cabinets and a small table"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Bedroom with a double closet and hardwood floors"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Open room with a kitchen island and bright windows"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Lower level with a staircase and white door"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Bathroom with a tub and white door"
         },
         {
           "n": 29,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Bright room with a desk chair and window"
         }
       ]
     }

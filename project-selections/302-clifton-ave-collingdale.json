@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "302 Clifton Ave in Collingdale — listing photography for Juliana Martell, June 2021.",
+  "description": "Real estate photography of 302 Clifton Ave, a twin home with a wood-ceilinged sunroom, refreshed kitchen and fenced backyard in Collingdale, PA, listed by Juliana Martell.",
   "intro": [
-    "Photographed for Juliana Martell's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 302 Clifton Ave in Collingdale in June 2021.",
+    "A wood-panelled sunroom ceiling, a white kitchen, warm hardwood floors and a fenced backyard patio with an umbrella stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "302 Clifton Ave, Collingdale — photo 1"
+          "alt": "Front of the twin home on a residential street"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "302 Clifton Ave, Collingdale — photo 2"
+          "alt": "Sunroom with a wood-panelled ceiling and windows"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "302 Clifton Ave, Collingdale — photo 3"
+          "alt": "White kitchen with a breakfast counter"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "302 Clifton Ave, Collingdale — photo 4"
+          "alt": "Hallway with warm wood floors and white doors"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "302 Clifton Ave, Collingdale — photo 5"
+          "alt": "Fenced backyard with a patio umbrella and lawn"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "302 Clifton Ave, Collingdale — photo 6"
+          "alt": "Staircase and dining area with hardwood floors"
         },
         {
           "n": 38,
           "name": "photo-07",
-          "alt": "302 Clifton Ave, Collingdale — photo 7"
+          "alt": "Kitchen with blue walls and a stainless refrigerator"
         },
         {
           "n": 44,
           "name": "photo-08",
-          "alt": "302 Clifton Ave, Collingdale — photo 8"
+          "alt": "Bright finished attic room with carpet"
         }
       ]
     }

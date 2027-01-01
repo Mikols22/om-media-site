@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-sellersville-may-2021",
-  "title": "A Home in Sellersville — May 2021",
+  "title": "A Garden-Front Townhome with a Fireplace — Sellersville",
   "type": "Commercial",
   "locality": "Sellersville, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Sellersville, photographed in May 2021.",
+  "description": "Photography of a townhome with a colourful front garden, fireplace living room and backyard play area in Sellersville, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Sellersville: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Sellersville home in May 2021.",
+    "A flower-lined front walk, a living room with a fireplace and ceiling fan, a warm wood kitchen and a backyard playset stand out."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Sellersville — photo 1"
+          "alt": "Townhome community with landscaped entry"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "A home in Sellersville — photo 2"
+          "alt": "Front walk lined with red and white flowering shrubs"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "A home in Sellersville — photo 3"
+          "alt": "Living room with a fireplace and ceiling fan"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "A home in Sellersville — photo 4"
+          "alt": "Dining area with a round table and wood floors"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "A home in Sellersville — photo 5"
+          "alt": "Kitchen with wood cabinets and white appliances"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "A home in Sellersville — photo 6"
+          "alt": "Bedroom with grey walls and a dark dresser"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "A home in Sellersville — photo 7"
+          "alt": "Bedroom with a tufted headboard and mirrored closet"
         },
         {
           "n": 21,
           "name": "photo-08",
-          "alt": "A home in Sellersville — photo 8"
+          "alt": "Backyard with a wooden playset"
         }
       ]
     }

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "35 Rope Walk Rd in Upper Black Eddy — listing photography for Georgi Sensing, June 2021.",
+  "description": "Real estate photography of 35 Rope Walk Rd, a stone cottage on deeply wooded land in Upper Black Eddy, PA, listed by Georgi Sensing.",
   "intro": [
-    "Photographed for Georgi Sensing's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 35 Rope Walk Rd in Upper Black Eddy in June 2021.",
+    "A stone cottage with dormers, woodland paths and drone views over a sea of green treetops and rolling countryside stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "35 Rope Walk Rd, Upper Black Eddy — photo 1"
+          "alt": "Stone cottage with dormer windows framed by green shrubs"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "35 Rope Walk Rd, Upper Black Eddy — photo 2"
+          "alt": "Stone outbuilding tucked among the trees"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "35 Rope Walk Rd, Upper Black Eddy — photo 3"
+          "alt": "Woodland view with a stone structure among ferns and saplings"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "35 Rope Walk Rd, Upper Black Eddy — photo 4"
+          "alt": "Grassy clearing at the edge of the woods"
         },
         {
           "n": 10,
           "name": "photo-05",
-          "alt": "35 Rope Walk Rd, Upper Black Eddy — photo 5"
+          "alt": "Sunlit meadow path through tall trees"
         },
         {
           "n": 12,
           "name": "photo-06",
-          "alt": "35 Rope Walk Rd, Upper Black Eddy — photo 6"
+          "alt": "Aerial view over dense green forest canopy"
         },
         {
           "n": 14,
           "name": "photo-07",
-          "alt": "35 Rope Walk Rd, Upper Black Eddy — photo 7"
+          "alt": "Aerial view of wooded hills and fields to the horizon"
         },
         {
           "n": 16,
           "name": "photo-08",
-          "alt": "35 Rope Walk Rd, Upper Black Eddy — photo 8"
+          "alt": "Wide drone view over rolling countryside under a blue sky"
         }
       ]
     }

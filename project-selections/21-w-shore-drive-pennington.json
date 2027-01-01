@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "21 W. Shore Drive in Pennington — listing photography for Dave Marcolla, April 2021.",
+  "description": "Real estate photography of 21 W Shore Drive, a blue home with a wood staircase, island kitchen and wooded lawn in Pennington, NJ, listed by Dave Marcolla.",
   "intro": [
-    "Photographed for Dave Marcolla's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 21 W Shore Drive in Pennington in April 2021.",
+    "A blue-sided home with stone walls, a bright wood staircase, a white kitchen with a dark island and a wide lawn under mature trees stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "21 W. Shore Drive, Pennington — photo 1"
+          "alt": "Blue home with a stone retaining wall"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "21 W. Shore Drive, Pennington — photo 2"
+          "alt": "Wood staircase in a bright white entry"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "21 W. Shore Drive, Pennington — photo 3"
+          "alt": "White kitchen with a dark island and pendant"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "21 W. Shore Drive, Pennington — photo 4"
+          "alt": "Home behind a low stone wall and trees"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "21 W. Shore Drive, Pennington — photo 5"
+          "alt": "Wide lawn under mature trees"
         },
         {
           "n": 34,
           "name": "photo-06",
-          "alt": "21 W. Shore Drive, Pennington — photo 6"
+          "alt": "Upstairs landing with wood railings"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "21 W. Shore Drive, Pennington — photo 7"
+          "alt": "Bright attic room with wood floors"
         },
         {
           "n": 47,
           "name": "photo-08",
-          "alt": "21 W. Shore Drive, Pennington — photo 8"
+          "alt": "Detached garage with a long driveway"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "101-queen-st-philadelphia",
   title: "101 Queen St, Philadelphia",
   description:
-    "101 Queen St in Philadelphia — listing photography for Melanie Stecura, April 2021.",
+    "Real estate photography of 101 Queen St, a brick townhome with a brick fireplace and maple kitchen in Philadelphia, PA, listed by Melanie Stecura.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Melanie Stecura's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 101 Queen St in Philadelphia in April 2021.",
+    "A brick facade with a tall front door, a maple kitchen with a red backsplash, a brick fireplace and a private parking courtyard stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "101 Queen St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "101 Queen St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "101 Queen St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "101 Queen St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "101 Queen St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "101 Queen St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "101 Queen St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "101 Queen St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick townhome entrance with steps"),
+    image("main", "02-photo-02.jpg", "Kitchen with maple cabinets and a red backsplash"),
+    image("main", "03-photo-03.jpg", "Brick fireplace with a lit fire"),
+    image("main", "04-photo-04.jpg", "Kitchen with maple cabinets and white appliances"),
+    image("main", "05-photo-05.jpg", "Bedroom with white bedding and closet"),
+    image("main", "06-photo-06.jpg", "Bedroom with a dark wood bed and dresser"),
+    image("main", "07-photo-07.jpg", "Private parking courtyard beside the building"),
+    image("main", "08-photo-08.jpg", "Brick townhome on a tree-lined corner"),
   ],
 };

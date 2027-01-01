@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3450 Glengariff Ln in Riegelsville — listing photography for Petrina Unger, April 2021.",
+  "description": "Real estate photography of 3450 Glengariff Ln, a stone cottage with an outdoor fireplace, beamed living room and wooded setting in Riegelsville, PA, listed by Petrina Unger.",
   "intro": [
-    "Photographed for Petrina Unger's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3450 Glengariff Ln in Riegelsville in April 2021.",
+    "A storybook stone cottage, a flagstone patio with an outdoor stone fireplace, a white-beamed living room with a fireplace and skylights stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3450 Glengariff Ln, Riegelsville — photo 1"
+          "alt": "Wooded grounds with a stone outbuilding"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "3450 Glengariff Ln, Riegelsville — photo 2"
+          "alt": "Stone cottage with a covered entry"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "3450 Glengariff Ln, Riegelsville — photo 3"
+          "alt": "Garden path beside the cottage and trellis"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "3450 Glengariff Ln, Riegelsville — photo 4"
+          "alt": "Living room with white beams and a fireplace"
         },
         {
           "n": 22,
           "name": "photo-05",
-          "alt": "3450 Glengariff Ln, Riegelsville — photo 5"
+          "alt": "Bathroom with a skylight and tub"
         },
         {
           "n": 27,
           "name": "photo-06",
-          "alt": "3450 Glengariff Ln, Riegelsville — photo 6"
+          "alt": "Open living space with a chandelier and stairs"
         },
         {
           "n": 33,
           "name": "photo-07",
-          "alt": "3450 Glengariff Ln, Riegelsville — photo 7"
+          "alt": "Flagstone patio with an outdoor stone fireplace"
         },
         {
           "n": 38,
           "name": "photo-08",
-          "alt": "3450 Glengariff Ln, Riegelsville — photo 8"
+          "alt": "Sunlit trellis beside the cottage"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "20-n-3rd-st-philadelphia",
   title: "20 N 3rd St, Philadelphia",
   description:
-    "20 N 3rd St in Philadelphia — listing photography for Allen Kravitz, April 2021.",
+    "Real estate photography of 20 N 3rd St, an industrial loft with exposed brick, steel-framed windows and a stainless kitchen in Philadelphia, PA, listed by Allen Kravitz.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Allen Kravitz's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 20 N 3rd St in Philadelphia in April 2021.",
+    "Exposed brick walls, tall steel-framed windows, a stainless steel kitchen with a mosaic backsplash and a classic brick streetscape stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "20 N 3rd St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "20 N 3rd St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "20 N 3rd St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "20 N 3rd St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "20 N 3rd St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "20 N 3rd St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "20 N 3rd St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "20 N 3rd St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Stainless steel kitchen with a mosaic backsplash"),
+    image("main", "02-photo-02.jpg", "Loft workspace beside an exposed brick wall"),
+    image("main", "03-photo-03.jpg", "Living area with a chaise and steel-framed windows"),
+    image("main", "04-photo-04.jpg", "Bathroom with a tall window"),
+    image("main", "05-photo-05.jpg", "Black leather chair beside brick and plants"),
+    image("main", "06-photo-06.jpg", "Brick building on a city street"),
+    image("main", "07-photo-07.jpg", "Open loft office with track lighting"),
+    image("main", "08-photo-08.jpg", "Kitchen with a round bistro table"),
   ],
 };

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-jamison-june-2021",
-  "title": "A Home in Jamison — June 2021",
+  "title": "A Classic Colonial with a Stone Fireplace — Jamison",
   "type": "Commercial",
   "locality": "Jamison, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Jamison, photographed in June 2021.",
+  "description": "Photography of a classic colonial home with a stone fireplace, knotty-pine family room and wooded lot in Jamison, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Jamison: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Jamison home in June 2021.",
+    "Aerial views of the leafy lot, a knotty-pine family room, a fitness room and a living room anchored by a stone fireplace stand out."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Jamison — photo 1"
+          "alt": "Overhead aerial of the home on a green lot in a leafy neighbourhood"
         },
         {
           "n": 14,
           "name": "photo-02",
-          "alt": "A home in Jamison — photo 2"
+          "alt": "White siding and side entry beside a landscaped path"
         },
         {
           "n": 28,
           "name": "photo-03",
-          "alt": "A home in Jamison — photo 3"
+          "alt": "Aerial of the home tucked among mature trees"
         },
         {
           "n": 41,
           "name": "photo-04",
-          "alt": "A home in Jamison — photo 4"
+          "alt": "Family room with knotty-pine panelling and leather sofas"
         },
         {
           "n": 54,
           "name": "photo-05",
-          "alt": "A home in Jamison — photo 5"
+          "alt": "Lower-level room with a home gym and kitchenette"
         },
         {
           "n": 67,
           "name": "photo-06",
-          "alt": "A home in Jamison — photo 6"
+          "alt": "Bathroom with a light vanity and a patterned shower curtain"
         },
         {
           "n": 81,
           "name": "photo-07",
-          "alt": "A home in Jamison — photo 7"
+          "alt": "Living room with hardwood floors, a sofa and a piano"
         },
         {
           "n": 94,
           "name": "photo-08",
-          "alt": "A home in Jamison — photo 8"
+          "alt": "Stone fireplace with a wood mantel and white built-in cabinets"
         }
       ]
     }

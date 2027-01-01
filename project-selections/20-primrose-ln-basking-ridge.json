@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "20 Primrose Ln in Basking Ridge — listing photography for Jon Buryk, May 2021.",
+  "description": "Real estate photography of 20 Primrose Ln, a colonial with a large wooded backyard, deck and island kitchen in Basking Ridge, NJ, listed by Jon Buryk.",
   "intro": [
-    "Photographed for Jon Buryk's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 20 Primrose Ln in Basking Ridge in May 2021.",
+    "An aerial of the home among trees, sunny rooms with hardwood floors, a maple kitchen with an island and a backyard with a playset stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "20 Primrose Ln, Basking Ridge — photo 1"
+          "alt": "Aerial of the colonial on a wooded lot with a curving drive"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "20 Primrose Ln, Basking Ridge — photo 2"
+          "alt": "Living room with hardwood floors and a bay window"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "20 Primrose Ln, Basking Ridge — photo 3"
+          "alt": "Open room with hardwood floors and white doors"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "20 Primrose Ln, Basking Ridge — photo 4"
+          "alt": "Bright room with hardwood floors and windows on two sides"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "20 Primrose Ln, Basking Ridge — photo 5"
+          "alt": "Bedroom with an iron bed frame"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "20 Primrose Ln, Basking Ridge — photo 6"
+          "alt": "Kitchen with maple cabinets, an island and an arched window"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "20 Primrose Ln, Basking Ridge — photo 7"
+          "alt": "Deck with seating off the rear of the home"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "20 Primrose Ln, Basking Ridge — photo 8"
+          "alt": "Backyard lawn with a wooden playset and mature trees"
         }
       ]
     }

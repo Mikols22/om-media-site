@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "93-woosamonsa-rd-pennington",
   title: "93 Woosamonsa Rd, Pennington",
   description:
-    "93 Woosamonsa Rd in Pennington — listing photography for Dave Marcolla, June 2021.",
+    "Real estate photography of 93 Woosamonsa Rd, a ranch-style home on wooded acreage with a pond and a screened porch in Pennington, NJ, listed by Dave Marcolla.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dave Marcolla's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 93 Woosamonsa Rd in Pennington in June 2021.",
+    "A twilight aerial, a private pond, a white kitchen and a screened porch overlooking the trees stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "93 Woosamonsa Rd, Pennington — photo 1"),
-    image("main", "02-photo-02.jpg", "93 Woosamonsa Rd, Pennington — photo 2"),
-    image("main", "03-photo-03.jpg", "93 Woosamonsa Rd, Pennington — photo 3"),
-    image("main", "04-photo-04.jpg", "93 Woosamonsa Rd, Pennington — photo 4"),
-    image("main", "05-photo-05.jpg", "93 Woosamonsa Rd, Pennington — photo 5"),
-    image("main", "06-photo-06.jpg", "93 Woosamonsa Rd, Pennington — photo 6"),
-    image("main", "07-photo-07.jpg", "93 Woosamonsa Rd, Pennington — photo 7"),
-    image("main", "08-photo-08.jpg", "93 Woosamonsa Rd, Pennington — photo 8"),
+    image("main", "01-photo-01.jpg", "Twilight aerial of the lit home at the end of a long driveway under a pink sky"),
+    image("main", "02-photo-02.jpg", "Overhead aerial of a pond surrounded by trees"),
+    image("main", "03-photo-03.jpg", "White kitchen with a long counter, stainless appliances and hardwood floors"),
+    image("main", "04-photo-04.jpg", "Living room with a grey sofa, wall-mounted TV and glass doors to the yard"),
+    image("main", "05-photo-05.jpg", "Sitting room with light sofas and a window onto greenery"),
+    image("main", "06-photo-06.jpg", "Front of the ranch-style home with a paver walkway and landscaped beds"),
+    image("main", "07-photo-07.jpg", "Side view of the home across a green lawn framed by trees"),
+    image("main", "08-photo-08.jpg", "Screened porch with a ceiling fan overlooking the wooded yard"),
   ],
 };

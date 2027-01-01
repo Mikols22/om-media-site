@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1380 Gilbert Rd in Meadowbrook — listing photography for Ryan Cortez, June 2021.",
+  "description": "Real estate photography of 1380 Gilbert Rd, a stone home with a wine room, formal living spaces and landscaped grounds in Meadowbrook, PA, listed by Ryan Cortez.",
   "intro": [
-    "Photographed for Ryan Cortez's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1380 Gilbert Rd in Meadowbrook in June 2021.",
+    "A stone facade among gardens, an aerial of the grounds, a wood-lined wine room with a round tasting table and chandelier-lit living spaces stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1380 Gilbert Rd, Meadowbrook — photo 1"
+          "alt": "Stone home above a sloping lawn and flowering shrubs"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "1380 Gilbert Rd, Meadowbrook — photo 2"
+          "alt": "Aerial of the home and gardens surrounded by trees"
         },
         {
           "n": 22,
           "name": "photo-03",
-          "alt": "1380 Gilbert Rd, Meadowbrook — photo 3"
+          "alt": "Living room with a chandelier and staircase with a black runner"
         },
         {
           "n": 32,
           "name": "photo-04",
-          "alt": "1380 Gilbert Rd, Meadowbrook — photo 4"
+          "alt": "Wine room lined with wood racks around a round table"
         },
         {
           "n": 42,
           "name": "photo-05",
-          "alt": "1380 Gilbert Rd, Meadowbrook — photo 5"
+          "alt": "Sitting room with white slipcovered chairs and a patterned rug"
         },
         {
           "n": 52,
           "name": "photo-06",
-          "alt": "1380 Gilbert Rd, Meadowbrook — photo 6"
+          "alt": "Bedroom with arched windows and a cosy seating area"
         },
         {
           "n": 63,
           "name": "photo-07",
-          "alt": "1380 Gilbert Rd, Meadowbrook — photo 7"
+          "alt": "Front lawn framed by mature trees and shrubs"
         },
         {
           "n": 73,
           "name": "photo-08",
-          "alt": "1380 Gilbert Rd, Meadowbrook — photo 8"
+          "alt": "Stone home with a gabled roof beside the driveway"
         }
       ]
     }

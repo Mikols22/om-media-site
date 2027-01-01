@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "0 McNeal Rd in Doylestown — listing photography for Doug Pearson, June 2021.",
+  "description": "Aerial land photography of 0 McNeal Rd, a wooded parcel with an open meadow in Doylestown, PA, listed by Doug Pearson.",
   "intro": [
-    "Photographed for Doug Pearson's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed the land at 0 McNeal Rd in Doylestown in June 2021.",
+    "Drone views from several angles show a golden meadow clearing set within dense green woodland and rolling Bucks County countryside."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "0 McNeal Rd, Doylestown — photo 1"
+          "alt": "Aerial view of a golden meadow clearing in dense green woodland"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "0 McNeal Rd, Doylestown — photo 2"
+          "alt": "Aerial of the meadow surrounded by trees under a clear blue sky"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "0 McNeal Rd, Doylestown — photo 3"
+          "alt": "Drone view across the wooded parcel toward the horizon"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "0 McNeal Rd, Doylestown — photo 4"
+          "alt": "High aerial showing the meadow at the edge of the woods"
         },
         {
           "n": 10,
           "name": "photo-05",
-          "alt": "0 McNeal Rd, Doylestown — photo 5"
+          "alt": "Aerial of the long meadow clearing from the side"
         },
         {
           "n": 12,
           "name": "photo-06",
-          "alt": "0 McNeal Rd, Doylestown — photo 6"
+          "alt": "Close aerial over the treetops and meadow"
         },
         {
           "n": 14,
           "name": "photo-07",
-          "alt": "0 McNeal Rd, Doylestown — photo 7"
+          "alt": "Aerial of the clearing with rolling countryside beyond"
         },
         {
           "n": 16,
           "name": "photo-08",
-          "alt": "0 McNeal Rd, Doylestown — photo 8"
+          "alt": "Wide drone view over the woodland canopy to distant hills"
         }
       ]
     }

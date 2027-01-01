@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "49-frankenfield-rd-ottsville",
   title: "49 Frankenfield Rd, Ottsville",
   description:
-    "49 Frankenfield Rd in Ottsville — listing photography for Cary Simons, June 2021.",
+    "Real estate photography of 49 Frankenfield Rd, a stone farmhouse with a large equipment barn and open acreage in Ottsville, PA, listed by Cary Simons.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 49 Frankenfield Rd in Ottsville in June 2021.",
+    "A stone-and-stucco farmhouse, a spacious pole barn, open fields and a landscaped lawn under a mature shade tree stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "49 Frankenfield Rd, Ottsville — photo 1"),
-    image("main", "02-photo-02.jpg", "49 Frankenfield Rd, Ottsville — photo 2"),
-    image("main", "03-photo-03.jpg", "49 Frankenfield Rd, Ottsville — photo 3"),
-    image("main", "04-photo-04.jpg", "49 Frankenfield Rd, Ottsville — photo 4"),
-    image("main", "05-photo-05.jpg", "49 Frankenfield Rd, Ottsville — photo 5"),
-    image("main", "06-photo-06.jpg", "49 Frankenfield Rd, Ottsville — photo 6"),
-    image("main", "07-photo-07.jpg", "49 Frankenfield Rd, Ottsville — photo 7"),
-    image("main", "08-photo-08.jpg", "49 Frankenfield Rd, Ottsville — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone and stucco farmhouse with a path across the front lawn"),
+    image("main", "02-photo-02.jpg", "Living room with built-in shelving and a large picture window"),
+    image("main", "03-photo-03.jpg", "Bedroom with hardwood floors, a yellow bedspread and a dark dresser"),
+    image("main", "04-photo-04.jpg", "Interior of a large pole barn with tractors and equipment"),
+    image("main", "05-photo-05.jpg", "Open field with a large barn under a blue sky"),
+    image("main", "06-photo-06.jpg", "Sitting area with a grey sofa and hardwood floors"),
+    image("main", "07-photo-07.jpg", "Walk-in closet with white shelving"),
+    image("main", "08-photo-08.jpg", "Landscaped lawn beneath a mature shade tree with a red barn beyond"),
   ],
 };

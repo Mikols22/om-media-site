@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3719 Spring Garden St in Philadelphia — listing photography for Melanie Stecura, April 2021.",
+  "description": "Real estate photography of 3719 Spring Garden St, a Victorian rowhome with a tin-tile kitchen and bright rooms in Philadelphia, PA, listed by Melanie Stecura.",
   "intro": [
-    "Photographed for Melanie Stecura's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3719 Spring Garden St in Philadelphia in April 2021.",
+    "A Victorian facade with a front porch, a kitchen with a pressed-tin backsplash, freshly painted white rooms and warm hardwood floors stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3719 Spring Garden St, Philadelphia — photo 1"
+          "alt": "Victorian rowhome with a front porch and spring tree"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "3719 Spring Garden St, Philadelphia — photo 2"
+          "alt": "Entry with a staircase and console table"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "3719 Spring Garden St, Philadelphia — photo 3"
+          "alt": "Kitchen with a pressed-tin backsplash and glass cabinets"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "3719 Spring Garden St, Philadelphia — photo 4"
+          "alt": "Kitchen with white appliances and a small dining table"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "3719 Spring Garden St, Philadelphia — photo 5"
+          "alt": "Bedroom with white walls and a closet"
         },
         {
           "n": 33,
           "name": "photo-06",
-          "alt": "3719 Spring Garden St, Philadelphia — photo 6"
+          "alt": "Hallway with hardwood floors leading to a bright room"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "3719 Spring Garden St, Philadelphia — photo 7"
+          "alt": "Bathroom with a white vanity and mirror"
         },
         {
           "n": 46,
           "name": "photo-08",
-          "alt": "3719 Spring Garden St, Philadelphia — photo 8"
+          "alt": "Brick side passage with a window"
         }
       ]
     }

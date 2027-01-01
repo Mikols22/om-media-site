@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-doylestown-june-2021",
-  "title": "A Home in Doylestown — June 2021",
+  "title": "A Hilltop Home with a Screened Sunroom — Doylestown",
   "type": "Commercial",
   "locality": "Doylestown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Doylestown, photographed in June 2021.",
+  "description": "Photography of a Doylestown, PA home with a wraparound sunroom overlooking the trees, a library-style den and a wide back lawn, photographed by OM Media.",
   "intro": [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Doylestown home in June 2021.",
+    "A deck with far-reaching views, a furnished sunroom wrapped in windows and a den lined with bookshelves stand out."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Doylestown — photo 1"
+          "alt": "Home set on a rise above a broad green lawn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Doylestown — photo 2"
+          "alt": "Deck dining table with views over the treetops"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "A home in Doylestown — photo 3"
+          "alt": "Bathroom with a glass shower and framed mirror"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "A home in Doylestown — photo 4"
+          "alt": "Sunroom wrapped in windows with a patterned rug and seating"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "A home in Doylestown — photo 5"
+          "alt": "Sunroom seating area surrounded by greenery"
         },
         {
           "n": 19,
           "name": "photo-06",
-          "alt": "A home in Doylestown — photo 6"
+          "alt": "Den with tall bookshelves and a wreath on the window"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "A home in Doylestown — photo 7"
+          "alt": "Rear of the grey home with a large gable window"
         },
         {
           "n": 26,
           "name": "photo-08",
-          "alt": "A home in Doylestown — photo 8"
+          "alt": "Back lawn with a picnic table under tall trees"
         }
       ]
     }

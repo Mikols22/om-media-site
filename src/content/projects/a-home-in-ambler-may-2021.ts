@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-ambler-may-2021",
-  title: "A Home in Ambler — May 2021",
+  title: "A Renovated Home with a Botanical Mural — Ambler",
   description:
-    "A home in Ambler, photographed in May 2021.",
+    "Photography of a renovated Ambler, PA home with a dramatic botanical mural wall, modern baths and a custom walk-in closet, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Ambler: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Ambler home in May 2021.",
+    "A dark botanical mural wall, a bright bedroom with a ceiling fan, a white kitchen with pendant lights and a custom closet with an island stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Ambler — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Ambler — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Ambler — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Ambler — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Ambler — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Ambler — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Ambler — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Ambler — photo 8"),
+    image("main", "01-photo-01.jpg", "Home exterior with stone and white siding"),
+    image("main", "02-photo-02.jpg", "Powder room with blue walls and a dark vanity"),
+    image("main", "03-photo-03.jpg", "Room with a dramatic dark botanical mural wall"),
+    image("main", "04-photo-04.jpg", "Bright bedroom with a ceiling fan and three windows"),
+    image("main", "05-photo-05.jpg", "Bathroom with a dark vanity and glass shower"),
+    image("main", "06-photo-06.jpg", "White kitchen with pendant lights"),
+    image("main", "07-photo-07.jpg", "Hallway through a doorway with wood floors"),
+    image("main", "08-photo-08.jpg", "Walk-in closet with white built-ins and an island"),
   ],
 };

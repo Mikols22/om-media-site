@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1192 Berwyn Paoli Rd in Berwyn — listing photography for Carol Ogelsby, June 2021.",
+  "description": "Real estate photography of 1192 Berwyn Paoli Rd, a grey colonial with a pool, koi pond gardens and a stone patio in Berwyn, PA, listed by Carol Ogelsby.",
   "intro": [
-    "Photographed for Carol Ogelsby's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1192 Berwyn Paoli Rd in Berwyn in June 2021.",
+    "An aerial of the kidney-shaped pool, a garden pond framed by lush plantings and a patio dining area under umbrellas stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1192 Berwyn Paoli Rd, Berwyn — photo 1"
+          "alt": "Grey colonial seen through mature trees"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "1192 Berwyn Paoli Rd, Berwyn — photo 2"
+          "alt": "Aerial of a kidney-shaped pool set in a lawn"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "1192 Berwyn Paoli Rd, Berwyn — photo 3"
+          "alt": "Shaded garden path beside the house"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "1192 Berwyn Paoli Rd, Berwyn — photo 4"
+          "alt": "Grey shingle facade with dark shutters and climbing greenery"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "1192 Berwyn Paoli Rd, Berwyn — photo 5"
+          "alt": "Garden pond among ferns and flowering shrubs"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "1192 Berwyn Paoli Rd, Berwyn — photo 6"
+          "alt": "Still garden pond reflecting the trees"
         },
         {
           "n": 39,
           "name": "photo-07",
-          "alt": "1192 Berwyn Paoli Rd, Berwyn — photo 7"
+          "alt": "Screened porch off the grey shingle home"
         },
         {
           "n": 45,
           "name": "photo-08",
-          "alt": "1192 Berwyn Paoli Rd, Berwyn — photo 8"
+          "alt": "Stone patio with umbrella-shaded dining tables beside a cottage wing"
         }
       ]
     }

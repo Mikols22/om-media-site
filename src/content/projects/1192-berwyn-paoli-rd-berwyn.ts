@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1192-berwyn-paoli-rd-berwyn",
   title: "1192 Berwyn Paoli Rd, Berwyn",
   description:
-    "1192 Berwyn Paoli Rd in Berwyn — listing photography for Carol Ogelsby, June 2021.",
+    "Real estate photography of 1192 Berwyn Paoli Rd, a grey colonial with a pool, koi pond gardens and a stone patio in Berwyn, PA, listed by Carol Ogelsby.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Carol Ogelsby's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1192 Berwyn Paoli Rd in Berwyn in June 2021.",
+    "An aerial of the kidney-shaped pool, a garden pond framed by lush plantings and a patio dining area under umbrellas stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1192 Berwyn Paoli Rd, Berwyn — photo 1"),
-    image("main", "02-photo-02.jpg", "1192 Berwyn Paoli Rd, Berwyn — photo 2"),
-    image("main", "03-photo-03.jpg", "1192 Berwyn Paoli Rd, Berwyn — photo 3"),
-    image("main", "04-photo-04.jpg", "1192 Berwyn Paoli Rd, Berwyn — photo 4"),
-    image("main", "05-photo-05.jpg", "1192 Berwyn Paoli Rd, Berwyn — photo 5"),
-    image("main", "06-photo-06.jpg", "1192 Berwyn Paoli Rd, Berwyn — photo 6"),
-    image("main", "07-photo-07.jpg", "1192 Berwyn Paoli Rd, Berwyn — photo 7"),
-    image("main", "08-photo-08.jpg", "1192 Berwyn Paoli Rd, Berwyn — photo 8"),
+    image("main", "01-photo-01.jpg", "Grey colonial seen through mature trees"),
+    image("main", "02-photo-02.jpg", "Aerial of a kidney-shaped pool set in a lawn"),
+    image("main", "03-photo-03.jpg", "Shaded garden path beside the house"),
+    image("main", "04-photo-04.jpg", "Grey shingle facade with dark shutters and climbing greenery"),
+    image("main", "05-photo-05.jpg", "Garden pond among ferns and flowering shrubs"),
+    image("main", "06-photo-06.jpg", "Still garden pond reflecting the trees"),
+    image("main", "07-photo-07.jpg", "Screened porch off the grey shingle home"),
+    image("main", "08-photo-08.jpg", "Stone patio with umbrella-shaded dining tables beside a cottage wing"),
   ],
 };

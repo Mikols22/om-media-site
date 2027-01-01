@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "560-e-evergreen-wyndmoor",
   title: "560 E Evergreen, Wyndmoor",
   description:
-    "560 E Evergreen in Wyndmoor — listing photography for Nina Furia, May 2021.",
+    "Real estate photography of 560 E Evergreen, a classic colonial with a fireplace living room and private patio in Wyndmoor, PA, listed by Nina Furia.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Nina Furia's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 560 E Evergreen in Wyndmoor in May 2021.",
+    "A welcoming front porch with planters, a living room with a white fireplace, a sunny window-lined sitting room and a shaded patio stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "560 E Evergreen, Wyndmoor — photo 1"),
-    image("main", "02-photo-02.jpg", "560 E Evergreen, Wyndmoor — photo 2"),
-    image("main", "03-photo-03.jpg", "560 E Evergreen, Wyndmoor — photo 3"),
-    image("main", "04-photo-04.jpg", "560 E Evergreen, Wyndmoor — photo 4"),
-    image("main", "05-photo-05.jpg", "560 E Evergreen, Wyndmoor — photo 5"),
-    image("main", "06-photo-06.jpg", "560 E Evergreen, Wyndmoor — photo 6"),
-    image("main", "07-photo-07.jpg", "560 E Evergreen, Wyndmoor — photo 7"),
-    image("main", "08-photo-08.jpg", "560 E Evergreen, Wyndmoor — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home with shutters behind landscaped beds"),
+    image("main", "02-photo-02.jpg", "Front porch with white columns and potted plants"),
+    image("main", "03-photo-03.jpg", "Bedroom with a ceiling fan and hardwood floors"),
+    image("main", "04-photo-04.jpg", "Living room with a white fireplace and light sofas"),
+    image("main", "05-photo-05.jpg", "Powder room with blue patterned wallpaper"),
+    image("main", "06-photo-06.jpg", "Sitting room lined with windows and a ceiling fan"),
+    image("main", "07-photo-07.jpg", "Rear lawn with mature trees and the home beyond"),
+    image("main", "08-photo-08.jpg", "Patio dining set beside the garage"),
   ],
 };

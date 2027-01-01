@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-jamison-may-2021",
-  "title": "A Home in Jamison — May 2021",
+  "title": "A Stone-Front Townhome with Meadow Views — Jamison",
   "type": "Commercial",
   "locality": "Jamison, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Jamison, photographed in May 2021.",
+  "description": "Photography of a stone-front townhome with an open kitchen, fireplace family room and deck overlooking a green meadow in Jamison, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Jamison: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Jamison home in May 2021.",
+    "A stone-and-siding facade, a white kitchen open to the living space, a family room with a fireplace and a deck view across open meadow stand out."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Jamison — photo 1"
+          "alt": "Stone-front townhome with a garage and landscaped entry"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A home in Jamison — photo 2"
+          "alt": "White kitchen open to a dining area"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "A home in Jamison — photo 3"
+          "alt": "Open living space above a white staircase railing"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "A home in Jamison — photo 4"
+          "alt": "Family room with a fireplace and wall-mounted TV"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "A home in Jamison — photo 5"
+          "alt": "Bedroom with a ceiling fan and white closet doors"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "A home in Jamison — photo 6"
+          "alt": "Vaulted bedroom with a dresser and TV"
         },
         {
           "n": 41,
           "name": "photo-07",
-          "alt": "A home in Jamison — photo 7"
+          "alt": "Deck view over a green meadow and treeline"
         },
         {
           "n": 48,
           "name": "photo-08",
-          "alt": "A home in Jamison — photo 8"
+          "alt": "Rear of the townhomes with decks and arched windows"
         }
       ]
     }

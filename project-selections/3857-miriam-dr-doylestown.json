@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3857 Miriam Dr in Doylestown — listing photography for Robyn O'Hara, May 2021.",
+  "description": "Real estate photography of 3857 Miriam Dr, a colonial with a flower-lined porch, pergola patio and finished lower level in Doylestown, PA, listed by Robyn O'Hara.",
   "intro": [
-    "Photographed for Robyn O'Hara's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3857 Miriam Dr in Doylestown in May 2021.",
+    "A front porch edged with flowers, a family room with a fireplace and built-ins, a lower-level game room and a stone patio under a pergola stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3857 Miriam Dr, Doylestown — photo 1"
+          "alt": "Colonial with a flower-lined front porch"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "3857 Miriam Dr, Doylestown — photo 2"
+          "alt": "Living room with blue sofas, a piano and drapes"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "3857 Miriam Dr, Doylestown — photo 3"
+          "alt": "Family room with leather sofas and a fireplace with built-ins"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "3857 Miriam Dr, Doylestown — photo 4"
+          "alt": "Finished lower level with a foosball table and TV"
         },
         {
           "n": 25,
           "name": "photo-05",
-          "alt": "3857 Miriam Dr, Doylestown — photo 5"
+          "alt": "Sitting area with a colourful floral painting"
         },
         {
           "n": 31,
           "name": "photo-06",
-          "alt": "3857 Miriam Dr, Doylestown — photo 6"
+          "alt": "Bedroom with a dresser and mirror"
         },
         {
           "n": 37,
           "name": "photo-07",
-          "alt": "3857 Miriam Dr, Doylestown — photo 7"
+          "alt": "Stone patio under a pergola behind the home"
         },
         {
           "n": 43,
           "name": "photo-08",
-          "alt": "3857 Miriam Dr, Doylestown — photo 8"
+          "alt": "Rear of the home with landscaped beds and lawn"
         }
       ]
     }

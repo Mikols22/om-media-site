@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3203-sterling-rd-yardley",
   title: "3203 Sterling Rd, Yardley",
   description:
-    "3203 Sterling Rd in Yardley — listing photography for Martin Millner, June 2021.",
+    "Real estate photography of 3203 Sterling Rd, a townhome with a garage, bright bedrooms and a green common lawn in Yardley, PA, listed by Martin Millner.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Martin Millner's listing in June 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3203 Sterling Rd in Yardley in June 2021.",
+    "A landscaped front walk, a bedroom with a wood dresser, a convenient laundry room and a rear lawn with mature trees stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3203 Sterling Rd, Yardley — photo 1"),
-    image("main", "02-photo-02.jpg", "3203 Sterling Rd, Yardley — photo 2"),
-    image("main", "03-photo-03.jpg", "3203 Sterling Rd, Yardley — photo 3"),
-    image("main", "04-photo-04.jpg", "3203 Sterling Rd, Yardley — photo 4"),
-    image("main", "05-photo-05.jpg", "3203 Sterling Rd, Yardley — photo 5"),
-    image("main", "06-photo-06.jpg", "3203 Sterling Rd, Yardley — photo 6"),
-    image("main", "07-photo-07.jpg", "3203 Sterling Rd, Yardley — photo 7"),
-    image("main", "08-photo-08.jpg", "3203 Sterling Rd, Yardley — photo 8"),
+    image("main", "01-photo-01.jpg", "Townhome with a garage and landscaped front walk"),
+    image("main", "02-photo-02.jpg", "Front entry with cream siding and shrubs"),
+    image("main", "03-photo-03.jpg", "Bedroom with a wood dresser and vanity mirror"),
+    image("main", "04-photo-04.jpg", "Upstairs landing with a lantern light and white railings"),
+    image("main", "05-photo-05.jpg", "Laundry room with a white washer and dryer"),
+    image("main", "06-photo-06.jpg", "Eat-in kitchen with a table and view to the living room"),
+    image("main", "07-photo-07.jpg", "Rear of the townhome row with patios"),
+    image("main", "08-photo-08.jpg", "Green common lawn with mature trees behind the townhomes"),
   ],
 };

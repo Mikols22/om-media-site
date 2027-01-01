@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "611-weymouth-ct-new-hope",
   title: "611 Weymouth Ct, New Hope",
   description:
-    "611 Weymouth Ct in New Hope — listing photography for Stefan Dahlmark, May 2021.",
+    "Real estate photography of 611 Weymouth Ct, a traditional home with a curved staircase, formal dining room and pond views in New Hope, PA, listed by Stefan Dahlmark.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stefan Dahlmark's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 611 Weymouth Ct in New Hope in May 2021.",
+    "A two-story foyer with a curved staircase, a formal dining room, a custom walk-in closet and a view across a pond stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "611 Weymouth Ct, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "611 Weymouth Ct, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "611 Weymouth Ct, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "611 Weymouth Ct, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "611 Weymouth Ct, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "611 Weymouth Ct, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "611 Weymouth Ct, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "611 Weymouth Ct, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-story foyer with a curved staircase and green front door"),
+    image("main", "02-photo-02.jpg", "Living room with traditional furniture and a patterned rug"),
+    image("main", "03-photo-03.jpg", "Pond surrounded by green lawn and trees"),
+    image("main", "04-photo-04.jpg", "Formal dining room with a wood table and chandelier"),
+    image("main", "05-photo-05.jpg", "Bedroom with coral walls and a patterned bedspread"),
+    image("main", "06-photo-06.jpg", "Walk-in closet with wood shelving and hanging rails"),
+    image("main", "07-photo-07.jpg", "Side of the home framed by a flowering tree"),
+    image("main", "08-photo-08.jpg", "Home with a two-car garage on a cul-de-sac"),
   ],
 };

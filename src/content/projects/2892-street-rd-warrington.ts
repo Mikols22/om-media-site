@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2892-street-rd-warrington",
   title: "2892 Street Rd., Warrington",
   description:
-    "2892 Street Rd. in Warrington — listing photography for Robyn O'Hara, May 2021.",
+    "Real estate photography of 2892 Street Rd, a refreshed colonial with a white kitchen, new flooring and a large covered carport in Warrington, PA, listed by Robyn O'Hara.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Robyn O'Hara's listing in May 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2892 Street Rd in Warrington in May 2021.",
+    "A white colonial on a leafy lot, a bright white kitchen with granite counters, freshly painted grey rooms with new floors and a spacious covered structure stand out.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2892 Street Rd., Warrington — photo 1"),
-    image("main", "02-photo-02.jpg", "2892 Street Rd., Warrington — photo 2"),
-    image("main", "03-photo-03.jpg", "2892 Street Rd., Warrington — photo 3"),
-    image("main", "04-photo-04.jpg", "2892 Street Rd., Warrington — photo 4"),
-    image("main", "05-photo-05.jpg", "2892 Street Rd., Warrington — photo 5"),
-    image("main", "06-photo-06.jpg", "2892 Street Rd., Warrington — photo 6"),
-    image("main", "07-photo-07.jpg", "2892 Street Rd., Warrington — photo 7"),
-    image("main", "08-photo-08.jpg", "2892 Street Rd., Warrington — photo 8"),
+    image("main", "01-photo-01.jpg", "White colonial on a wooded lot with a driveway"),
+    image("main", "02-photo-02.jpg", "Wide green lawn under mature trees"),
+    image("main", "03-photo-03.jpg", "Open living area with new flooring and a staircase"),
+    image("main", "04-photo-04.jpg", "White kitchen with granite counters and stainless appliances"),
+    image("main", "05-photo-05.jpg", "Bright empty room with grey walls and three windows"),
+    image("main", "06-photo-06.jpg", "Bathroom with a white vanity and window"),
+    image("main", "07-photo-07.jpg", "Empty room with grey walls and a window"),
+    image("main", "08-photo-08.jpg", "Large covered open-sided structure with a wood-beamed roof"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "13 Estates Dr in Doylestown — listing photography for Gina Spaziano, April 2021.",
+  "description": "Real estate photography of 13 Estates Dr, a brick-and-stone home with a freeform pool, spa and landscaped grounds in Doylestown, PA, listed by Gina Spaziano.",
   "intro": [
-    "Photographed for Gina Spaziano's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 13 Estates Dr in Doylestown in April 2021.",
+    "A stone-accented facade, an aerial of the freeform pool and spa, a billiard room and a paver pool deck with loungers stand out."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "13 Estates Dr, Doylestown — photo 1"
+          "alt": "Brick-and-stone home with landscaped front"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "13 Estates Dr, Doylestown — photo 2"
+          "alt": "Aerial of the home, freeform pool and lawn"
         },
         {
           "n": 17,
           "name": "photo-03",
-          "alt": "13 Estates Dr, Doylestown — photo 3"
+          "alt": "Living room with a patterned rug and bay windows"
         },
         {
           "n": 25,
           "name": "photo-04",
-          "alt": "13 Estates Dr, Doylestown — photo 4"
+          "alt": "Billiard room with burgundy walls"
         },
         {
           "n": 32,
           "name": "photo-05",
-          "alt": "13 Estates Dr, Doylestown — photo 5"
+          "alt": "Bedroom with a sitting area and built-in shelves"
         },
         {
           "n": 40,
           "name": "photo-06",
-          "alt": "13 Estates Dr, Doylestown — photo 6"
+          "alt": "Rear of the home with the pool and striped lawn"
         },
         {
           "n": 48,
           "name": "photo-07",
-          "alt": "13 Estates Dr, Doylestown — photo 7"
+          "alt": "Pool with a spa and stone waterfall"
         },
         {
           "n": 56,
           "name": "photo-08",
-          "alt": "13 Estates Dr, Doylestown — photo 8"
+          "alt": "Paver pool deck with lounge chairs"
         }
       ]
     }
