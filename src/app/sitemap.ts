@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { blogPosts } from "@/content/blog";
+import { CREATOR_APPLICATIONS_OPEN } from "@/content/creatorApplications";
 import { projects } from "@/content/projects";
 import { LANDING_PAGE_HREFS, industryItems } from "@/content/industries";
 import { serviceLines } from "@/content/services";
@@ -25,7 +26,9 @@ const staticRoutes: {
   { path: "/multifamily", changeFrequency: "monthly", priority: 0.8 },
   { path: "/about", changeFrequency: "monthly", priority: 0.6 },
   { path: "/contact", changeFrequency: "yearly", priority: 0.6 },
-  { path: "/creators", changeFrequency: "monthly", priority: 0.5 },
+  ...(CREATOR_APPLICATIONS_OPEN
+    ? [{ path: "/creators", changeFrequency: "monthly" as const, priority: 0.5 }]
+    : []),
   { path: "/careers/photo-editor", changeFrequency: "weekly", priority: 0.5 },
   { path: "/book", changeFrequency: "monthly", priority: 0.9 },
   { path: "/privacy", changeFrequency: "yearly", priority: 0.2 },
