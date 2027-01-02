@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "5074 Upper Mountain Rd in Holicong — listing photography for Dana Lansing, October 2020.",
+  "description": "Real estate photography of 5074 Upper Mountain Rd, a country property with barns, mature trees and a beamed kitchen in Holicong, PA, listed by Dana Lansing. Photographed by OM Media.",
   "intro": [
-    "Photographed for Dana Lansing's listing in October 2020: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 5074 Upper Mountain Rd for Dana Lansing in October 2020.",
+    "The photos show wide lawns under mature trees, a barn and outbuildings, a wood-beamed kitchen and a Palladian window over the stair."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "5074 Upper Mountain Rd, Holicong — photo 1"
+          "alt": "Wide lawn with mature trees"
         },
         {
           "n": 17,
           "name": "photo-02",
-          "alt": "5074 Upper Mountain Rd, Holicong — photo 2"
+          "alt": "Barn and outbuildings beyond a green lawn"
         },
         {
           "n": 34,
           "name": "photo-03",
-          "alt": "5074 Upper Mountain Rd, Holicong — photo 3"
+          "alt": "Aerial view of the property and countryside"
         },
         {
           "n": 50,
           "name": "photo-04",
-          "alt": "5074 Upper Mountain Rd, Holicong — photo 4"
+          "alt": "Grey barn on the lawn"
         },
         {
           "n": 66,
           "name": "photo-05",
-          "alt": "5074 Upper Mountain Rd, Holicong — photo 5"
+          "alt": "Kitchen with wood beams and cabinetry"
         },
         {
           "n": 82,
           "name": "photo-06",
-          "alt": "5074 Upper Mountain Rd, Holicong — photo 6"
+          "alt": "Bathroom with patterned wallpaper"
         },
         {
           "n": 99,
           "name": "photo-07",
-          "alt": "5074 Upper Mountain Rd, Holicong — photo 7"
+          "alt": "Bedroom with a four-poster bed"
         },
         {
           "n": 115,
           "name": "photo-08",
-          "alt": "5074 Upper Mountain Rd, Holicong — photo 8"
+          "alt": "Staircase with a Palladian window and leather seating"
         }
       ]
     }

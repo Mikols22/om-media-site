@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "111-s-15th-st-philadelphia",
   title: "111 S 15th St, Philadelphia",
   description:
-    "111 S 15th St in Philadelphia — listing photography for Caryn Black, March 2021.",
+    "Real estate photography of 111 S 15th St, a bright Center City condo with a marble lobby, bay windows and a modern kitchen in Philadelphia, PA, listed by Caryn Black. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Caryn Black's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 111 S 15th St for Caryn Black in March 2021.",
+    "The photos show an elegant lobby with a gilded mirror, a sunny living room with a wall of windows and a kitchen with light wood cabinets.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "111 S 15th St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "111 S 15th St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "111 S 15th St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "111 S 15th St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "111 S 15th St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "111 S 15th St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "111 S 15th St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "111 S 15th St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Building lobby with marble floors, a gilded mirror and seating"),
+    image("main", "02-photo-02.jpg", "Bright living space with white chairs by the windows"),
+    image("main", "03-photo-03.jpg", "Living room with a wall of windows and neutral seating"),
+    image("main", "04-photo-04.jpg", "Open living and dining area with a wall-mounted TV"),
+    image("main", "05-photo-05.jpg", "Kitchen with light wood cabinets and stainless appliances"),
+    image("main", "06-photo-06.jpg", "Bedroom with a white headboard and patterned bedding"),
+    image("main", "07-photo-07.jpg", "Bedroom with a large window and white bedding"),
+    image("main", "08-photo-08.jpg", "Bathroom with a dark vanity and framed mirror"),
   ],
 };

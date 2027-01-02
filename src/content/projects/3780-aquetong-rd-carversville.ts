@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3780-aquetong-rd-carversville",
   title: "3780 Aquetong Rd, Carversville",
   description:
-    "3780 Aquetong Rd in Carversville — listing photography for Doug Pearson, February 2021.",
+    "Real estate photography of 3780 Aquetong Rd, a grey colonial farmhouse with a red door, built-in bookcases and a black-and-white tiled kitchen in Carversville, PA, listed by Doug Pearson. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Doug Pearson's listing in February 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3780 Aquetong Rd for Doug Pearson in February 2021.",
+    "The photos show a living room lined with bookshelves and a fireplace, an open kitchen with hexagon tile floors and a cheerful red front door.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3780 Aquetong Rd, Carversville — photo 1"),
-    image("main", "02-photo-02.jpg", "3780 Aquetong Rd, Carversville — photo 2"),
-    image("main", "03-photo-03.jpg", "3780 Aquetong Rd, Carversville — photo 3"),
-    image("main", "04-photo-04.jpg", "3780 Aquetong Rd, Carversville — photo 4"),
-    image("main", "05-photo-05.jpg", "3780 Aquetong Rd, Carversville — photo 5"),
-    image("main", "06-photo-06.jpg", "3780 Aquetong Rd, Carversville — photo 6"),
-    image("main", "07-photo-07.jpg", "3780 Aquetong Rd, Carversville — photo 7"),
-    image("main", "08-photo-08.jpg", "3780 Aquetong Rd, Carversville — photo 8"),
+    image("main", "01-photo-01.jpg", "Grey colonial farmhouse with a red front door in the snow"),
+    image("main", "02-photo-02.jpg", "Living room with built-in bookcases, a fireplace and leather seating"),
+    image("main", "03-photo-03.jpg", "Open living and kitchen area with a fireplace"),
+    image("main", "04-photo-04.jpg", "Kitchen with black-framed windows and hexagon tile floor"),
+    image("main", "05-photo-05.jpg", "Staircase beside a hanging tapestry and candle sconce"),
+    image("main", "06-photo-06.jpg", "Bathroom with white subway tile and a pedestal sink"),
+    image("main", "07-photo-07.jpg", "Kitchen corner with a framed clock and fireplace"),
+    image("main", "08-photo-08.jpg", "Red front door flanked by white-trimmed windows"),
   ],
 };

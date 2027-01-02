@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "53-perry-st-lambertville",
   title: "53 Perry St, Lambertville",
   description:
-    "53 Perry St in Lambertville — listing photography for Stefan Dahlmark, March 2021.",
+    "Real estate photography of 53 Perry St, a charming twin home with a front porch, wood-beamed kitchen and backyard deck in Lambertville, NJ, listed by Stefan Dahlmark. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stefan Dahlmark's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 53 Perry St for Stefan Dahlmark in March 2021.",
+    "The photos show cosy living and dining rooms, a kitchen with wood ceiling beams and a deck overlooking the yard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "53 Perry St, Lambertville — photo 1"),
-    image("main", "02-photo-02.jpg", "53 Perry St, Lambertville — photo 2"),
-    image("main", "03-photo-03.jpg", "53 Perry St, Lambertville — photo 3"),
-    image("main", "04-photo-04.jpg", "53 Perry St, Lambertville — photo 4"),
-    image("main", "05-photo-05.jpg", "53 Perry St, Lambertville — photo 5"),
-    image("main", "06-photo-06.jpg", "53 Perry St, Lambertville — photo 6"),
-    image("main", "07-photo-07.jpg", "53 Perry St, Lambertville — photo 7"),
-    image("main", "08-photo-08.jpg", "53 Perry St, Lambertville — photo 8"),
+    image("main", "01-photo-01.jpg", "Living room with a blue sofa, red leather chair and patterned rug"),
+    image("main", "02-photo-02.jpg", "Dining room with a round table, ceiling fan and staircase"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood-panelled walls, ceiling beams and a white bistro table"),
+    image("main", "04-photo-04.jpg", "Backyard deck with seating and a garden"),
+    image("main", "05-photo-05.jpg", "Rear of the home with a fenced yard"),
+    image("main", "06-photo-06.jpg", "Bathroom with framed prints, a tub and white shutters"),
+    image("main", "07-photo-07.jpg", "Bedroom with soft yellow curtains and a patterned quilt"),
+    image("main", "08-photo-08.jpg", "Front porch of the home on Perry Street"),
   ],
 };

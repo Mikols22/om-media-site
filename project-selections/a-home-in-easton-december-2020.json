@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-easton-december-2020",
-  "title": "A Home in Easton — December 2020",
+  "title": "A Riverview Home with Classic Character — Easton",
   "type": "Commercial",
   "locality": "Easton, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Easton, photographed in December 2020.",
+  "description": "Photography of a classic home with a sunlit dining room, ornate chandeliers and a wooded lot overlooking the river in Easton, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Easton: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Easton home in December 2020.",
+    "The photos show a bright dining room with a brass chandelier, classic ceiling medallions, a spacious attic and wooded grounds above the river valley."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Easton — photo 1"
+          "alt": "Classic home on a lawn with bare trees"
         },
         {
           "n": 11,
           "name": "photo-02",
-          "alt": "A home in Easton — photo 2"
+          "alt": "Dining room with a brass chandelier and large windows"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "A home in Easton — photo 3"
+          "alt": "Wooded backyard overlooking the river valley"
         },
         {
           "n": 30,
           "name": "photo-04",
-          "alt": "A home in Easton — photo 4"
+          "alt": "Spacious attic with exposed rafters"
         },
         {
           "n": 40,
           "name": "photo-05",
-          "alt": "A home in Easton — photo 5"
+          "alt": "Ornate chandelier with a ceiling medallion"
         },
         {
           "n": 50,
           "name": "photo-06",
-          "alt": "A home in Easton — photo 6"
+          "alt": "River view from the property through the trees"
         },
         {
           "n": 59,
           "name": "photo-07",
-          "alt": "A home in Easton — photo 7"
+          "alt": "Covered porch entry with a lantern"
         },
         {
           "n": 69,
           "name": "photo-08",
-          "alt": "A home in Easton — photo 8"
+          "alt": "Path along the edge of the wooded property"
         }
       ]
     }

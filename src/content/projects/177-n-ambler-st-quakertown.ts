@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "177-n-ambler-st-quakertown",
   title: "177 N Ambler St, Quakertown",
   description:
-    "177 N Ambler St in Quakertown — listing photography for Clinton Polchan, March 2021.",
+    "Real estate photography of 177 N Ambler St, a classic foursquare with a front porch, exposed brick and a backyard fire pit in Quakertown, PA, listed by Clinton Polchan. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Clinton Polchan's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 177 N Ambler St for Clinton Polchan in March 2021.",
+    "The photos show original wood trim, a living room with an exposed brick wall, a white kitchen and a backyard patio with a fire pit.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "177 N Ambler St, Quakertown — photo 1"),
-    image("main", "02-photo-02.jpg", "177 N Ambler St, Quakertown — photo 2"),
-    image("main", "03-photo-03.jpg", "177 N Ambler St, Quakertown — photo 3"),
-    image("main", "04-photo-04.jpg", "177 N Ambler St, Quakertown — photo 4"),
-    image("main", "05-photo-05.jpg", "177 N Ambler St, Quakertown — photo 5"),
-    image("main", "06-photo-06.jpg", "177 N Ambler St, Quakertown — photo 6"),
-    image("main", "07-photo-07.jpg", "177 N Ambler St, Quakertown — photo 7"),
-    image("main", "08-photo-08.jpg", "177 N Ambler St, Quakertown — photo 8"),
+    image("main", "01-photo-01.jpg", "Bedroom with a red accent wall and wood-panelled ceiling"),
+    image("main", "02-photo-02.jpg", "Bedroom with blue walls and wood trim windows"),
+    image("main", "03-photo-03.jpg", "Living room with an exposed brick wall and a teal cabinet"),
+    image("main", "04-photo-04.jpg", "White kitchen with a black range"),
+    image("main", "05-photo-05.jpg", "Detail of original stained wood door trim"),
+    image("main", "06-photo-06.jpg", "Exposed brick wall beside a doorway"),
+    image("main", "07-photo-07.jpg", "Foursquare home with a wraparound front porch"),
+    image("main", "08-photo-08.jpg", "Backyard patio with a fire pit and lined evergreens"),
   ],
 };

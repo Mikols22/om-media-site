@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "16 Devonshire Dr in New Hope — listing photography for Caryn Black, January 2021.",
+  "description": "Real estate photography of 16 Devonshire Dr, a shingle-style colonial with a stone fireplace great room, walk-in closet and in-ground pool in New Hope, PA, listed by Caryn Black. Photographed by OM Media.",
   "intro": [
-    "Photographed for Caryn Black's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 16 Devonshire Dr for Caryn Black in January 2021.",
+    "The photos show a grand staircase, a great room with a floor-to-ceiling stone fireplace and arched windows, and a backyard pool framed by evergreens."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "16 Devonshire Dr, New Hope — photo 1"
+          "alt": "Staircase with a patterned runner beside the dining room"
         },
         {
           "n": 12,
           "name": "photo-02",
-          "alt": "16 Devonshire Dr, New Hope — photo 2"
+          "alt": "Great room with a stone fireplace, arched windows and leather seating"
         },
         {
           "n": 23,
           "name": "photo-03",
-          "alt": "16 Devonshire Dr, New Hope — photo 3"
+          "alt": "Primary suite with a linear fireplace and wall-mounted TV"
         },
         {
           "n": 34,
           "name": "photo-04",
-          "alt": "16 Devonshire Dr, New Hope — photo 4"
+          "alt": "Walk-in closet with dark wood shelving"
         },
         {
           "n": 44,
           "name": "photo-05",
-          "alt": "16 Devonshire Dr, New Hope — photo 5"
+          "alt": "Bathroom with an oval mirror and glass shower"
         },
         {
           "n": 55,
           "name": "photo-06",
-          "alt": "16 Devonshire Dr, New Hope — photo 6"
+          "alt": "Colonial home with a landscaped front lawn"
         },
         {
           "n": 66,
           "name": "photo-07",
-          "alt": "16 Devonshire Dr, New Hope — photo 7"
+          "alt": "Backyard pool with a stone patio and evergreen border"
         },
         {
           "n": 77,
           "name": "photo-08",
-          "alt": "16 Devonshire Dr, New Hope — photo 8"
+          "alt": "Mailbox and lawn at the foot of the driveway"
         }
       ]
     }

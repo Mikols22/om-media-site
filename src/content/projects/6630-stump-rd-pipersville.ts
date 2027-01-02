@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "6630-stump-rd-pipersville",
   title: "6630 Stump Rd, Pipersville",
   description:
-    "6630 Stump Rd in Pipersville — listing photography for Doug Pearson, February 2021.",
+    "Real estate photography of 6630 Stump Rd, a farmhouse with beamed ceilings, antique-filled rooms and a green-cabinet laundry in Pipersville, PA, listed by Doug Pearson. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Doug Pearson's listing in February 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 6630 Stump Rd for Doug Pearson in February 2021.",
+    "The photos show the farmhouse and outbuilding in the snow, rooms with exposed beams and oriental rugs, and charming antique-styled bedrooms.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "6630 Stump Rd, Pipersville — photo 1"),
-    image("main", "02-photo-02.jpg", "6630 Stump Rd, Pipersville — photo 2"),
-    image("main", "03-photo-03.jpg", "6630 Stump Rd, Pipersville — photo 3"),
-    image("main", "04-photo-04.jpg", "6630 Stump Rd, Pipersville — photo 4"),
-    image("main", "05-photo-05.jpg", "6630 Stump Rd, Pipersville — photo 5"),
-    image("main", "06-photo-06.jpg", "6630 Stump Rd, Pipersville — photo 6"),
-    image("main", "07-photo-07.jpg", "6630 Stump Rd, Pipersville — photo 7"),
-    image("main", "08-photo-08.jpg", "6630 Stump Rd, Pipersville — photo 8"),
+    image("main", "01-photo-01.jpg", "Farmhouse and outbuilding on a snowy lot"),
+    image("main", "02-photo-02.jpg", "Yellow outbuilding beside the pool area"),
+    image("main", "03-photo-03.jpg", "Sitting room with a staircase, wood furniture and oriental rug"),
+    image("main", "04-photo-04.jpg", "Dining room with exposed beams and a long wood table"),
+    image("main", "05-photo-05.jpg", "Bedroom with an iron bed and framed art"),
+    image("main", "06-photo-06.jpg", "Bedroom with white bedding and antique furniture"),
+    image("main", "07-photo-07.jpg", "Laundry room with green cabinets and washer-dryer"),
+    image("main", "08-photo-08.jpg", "Bathroom with a pedestal sink and framed mirror"),
   ],
 };

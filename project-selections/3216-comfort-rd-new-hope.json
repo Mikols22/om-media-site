@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3216 Comfort Rd in New Hope — listing photography for Linda Danese, January 2021.",
+  "description": "Real estate photography of 3216 Comfort Rd, a spacious home with wraparound porches, a game room and wooded grounds in New Hope, PA, listed by Linda Danese. Photographed by OM Media.",
   "intro": [
-    "Photographed for Linda Danese's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3216 Comfort Rd for Linda Danese in January 2021.",
+    "The photos show a yellow home with double porches, a vaulted living room, a billiards room and wooded grounds seen from the air."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3216 Comfort Rd, New Hope — photo 1"
+          "alt": "Yellow home with double porches on a landscaped lawn"
         },
         {
           "n": 14,
           "name": "photo-02",
-          "alt": "3216 Comfort Rd, New Hope — photo 2"
+          "alt": "Vaulted living room with neutral seating"
         },
         {
           "n": 27,
           "name": "photo-03",
-          "alt": "3216 Comfort Rd, New Hope — photo 3"
+          "alt": "Game room with a pool table and sectional"
         },
         {
           "n": 40,
           "name": "photo-04",
-          "alt": "3216 Comfort Rd, New Hope — photo 4"
+          "alt": "Backyard lawn bordered by woods"
         },
         {
           "n": 53,
           "name": "photo-05",
-          "alt": "3216 Comfort Rd, New Hope — photo 5"
+          "alt": "Sitting room with a chandelier"
         },
         {
           "n": 66,
           "name": "photo-06",
-          "alt": "3216 Comfort Rd, New Hope — photo 6"
+          "alt": "Front of the home from the road"
         },
         {
           "n": 79,
           "name": "photo-07",
-          "alt": "3216 Comfort Rd, New Hope — photo 7"
+          "alt": "Wooded grounds with tall trees"
         },
         {
           "n": 92,
           "name": "photo-08",
-          "alt": "3216 Comfort Rd, New Hope — photo 8"
+          "alt": "Aerial view of the home among trees"
         }
       ]
     }

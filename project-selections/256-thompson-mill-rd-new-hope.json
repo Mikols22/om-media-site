@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "256 Thompson Mill Rd in New Hope — listing photography for Caryn Black, February 2021.",
+  "description": "Real estate photography of 256 Thompson Mill Rd, a stone home with a red barn and a log cabin on wooded land with valley views in New Hope, PA, listed by Caryn Black. Photographed by OM Media.",
   "intro": [
-    "Photographed for Caryn Black's listing in February 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 256 Thompson Mill Rd for Caryn Black in February 2021.",
+    "Winter photos capture the stone-and-wood main house, a red barn, a rustic log cabin and wide views over the valley."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "256 Thompson Mill Rd, New Hope — photo 1"
+          "alt": "Stone home with wood siding in the snow"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "256 Thompson Mill Rd, New Hope — photo 2"
+          "alt": "Red barn with a covered entry among trees"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "256 Thompson Mill Rd, New Hope — photo 3"
+          "alt": "Stone corner of the home against a winter sky"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "256 Thompson Mill Rd, New Hope — photo 4"
+          "alt": "Aerial view over the wooded valley"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "256 Thompson Mill Rd, New Hope — photo 5"
+          "alt": "Red barn doors with stone and wood detailing"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "256 Thompson Mill Rd, New Hope — photo 6"
+          "alt": "Snowy woodland with long tree shadows"
         },
         {
           "n": 29,
           "name": "photo-07",
-          "alt": "256 Thompson Mill Rd, New Hope — photo 7"
+          "alt": "Log cabin set among snowy trees"
         },
         {
           "n": 34,
           "name": "photo-08",
-          "alt": "256 Thompson Mill Rd, New Hope — photo 8"
+          "alt": "Rustic log cabin with a covered porch"
         }
       ]
     }

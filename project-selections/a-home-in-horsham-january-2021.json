@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-horsham-january-2021",
-  "title": "A Home in Horsham — January 2021",
+  "title": "A Bright Two-Storey Home — Horsham",
   "type": "Commercial",
   "locality": "Horsham, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Horsham, photographed in January 2021.",
+  "description": "Photography of a two-storey home with light hardwood floors, sunny bedrooms and a white kitchen in Horsham, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Horsham: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Horsham home in January 2021.",
+    "The photos show bright, open rooms with light hardwood floors and ceiling fans, a cheerful yellow bath and a white kitchen with a tiled backsplash."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Horsham — photo 1"
+          "alt": "Two-storey home with a long driveway"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Horsham — photo 2"
+          "alt": "Bedroom with light hardwood floors and a ceiling fan"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "A home in Horsham — photo 3"
+          "alt": "Bathroom with yellow walls and a white vanity"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "A home in Horsham — photo 4"
+          "alt": "White kitchen with a tiled backsplash and yellow walls"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "A home in Horsham — photo 5"
+          "alt": "Backyard with a tall evergreen and fence"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "A home in Horsham — photo 6"
+          "alt": "Side entry with white siding"
         },
         {
           "n": 27,
           "name": "photo-07",
-          "alt": "A home in Horsham — photo 7"
+          "alt": "Bedroom with double closets and hardwood floors"
         },
         {
           "n": 31,
           "name": "photo-08",
-          "alt": "A home in Horsham — photo 8"
+          "alt": "Bedroom with a ceiling fan and window"
         }
       ]
     }

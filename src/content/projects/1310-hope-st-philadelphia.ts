@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1310-hope-st-philadelphia",
   title: "1310 Hope St, Philadelphia",
   description:
-    "1310 Hope St in Philadelphia — listing photography for Nina Furia, March 2021.",
+    "Real estate photography of 1310 Hope St, a modern townhome with a rooftop deck and skyline views in Philadelphia, PA, listed by Nina Furia. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Nina Furia's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1310 Hope St for Nina Furia in March 2021.",
+    "The photos show an open kitchen with dark cabinetry and stainless appliances, a whimsical forest-wallpaper bedroom and a rooftop deck with city views.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1310 Hope St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1310 Hope St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1310 Hope St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1310 Hope St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1310 Hope St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1310 Hope St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1310 Hope St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1310 Hope St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Modern townhome facade with garage and balconies"),
+    image("main", "02-photo-02.jpg", "Living area with a navy accent wall and open kitchen"),
+    image("main", "03-photo-03.jpg", "Kitchen with dark cabinetry, stainless appliances and a breakfast bar"),
+    image("main", "04-photo-04.jpg", "Bedroom with birch forest wallpaper and a twin bed"),
+    image("main", "05-photo-05.jpg", "Bathroom with a floating white vanity and tile walls"),
+    image("main", "06-photo-06.jpg", "Balcony walkway with black railings beside neighbouring townhomes"),
+    image("main", "07-photo-07.jpg", "Rooftop deck with seating and city views"),
+    image("main", "08-photo-08.jpg", "Bathroom with a double vanity and glass shower"),
   ],
 };

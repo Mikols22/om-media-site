@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "hilltop-site-newtown-zaveta",
   title: "A Hilltop Homesite — Newtown",
   description:
-    "Aerial photographs of a building site in Newtown for Zaveta Custom Homes, before construction.",
+    "Aerial photography of a hilltop homesite with a pond, open meadow and river valley views in Newtown, PA, captured before construction for Zaveta Custom Homes by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,17 +42,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Land photography from the air: the ponds, fields and tree lines that would shape the house.",
+    "OM Media photographed this Newtown homesite for Zaveta Custom Homes in January 2021, before construction began.",
+    "Drone views show the outlined parcel, its pond and woodland, the neighbouring golf course and long views over the river valley.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Hilltop Homesite — Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "A Hilltop Homesite — Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "A Hilltop Homesite — Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "A Hilltop Homesite — Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "A Hilltop Homesite — Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "A Hilltop Homesite — Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "A Hilltop Homesite — Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "A Hilltop Homesite — Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the pond and wooded land on the site"),
+    image("main", "02-photo-02.jpg", "Aerial view across the pond toward rolling countryside"),
+    image("main", "03-photo-03.jpg", "Wide aerial view over the valley and neighbouring homes"),
+    image("main", "04-photo-04.jpg", "Aerial view with the building parcel outlined in red beside a golf course"),
+    image("main", "05-photo-05.jpg", "High aerial view of the river winding through the valley"),
+    image("main", "06-photo-06.jpg", "Overhead view of meadow and trees on the site"),
+    image("main", "07-photo-07.jpg", "Ground-level view across the pond"),
+    image("main", "08-photo-08.jpg", "Bare trees and meadow on the homesite"),
   ],
 };

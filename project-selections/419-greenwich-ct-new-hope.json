@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "419 Greenwich Ct in New Hope — listing photography for Stefan Dahlmark, March 2021.",
+  "description": "Real estate photography of 419 Greenwich Ct, a townhome with an open kitchen, vaulted living room and bright bedrooms in New Hope, PA, listed by Stefan Dahlmark. Photographed by OM Media.",
   "intro": [
-    "Photographed for Stefan Dahlmark's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 419 Greenwich Ct for Stefan Dahlmark in March 2021.",
+    "The photos show a carpeted staircase, a kitchen with wood cabinets and a gas range, and a living room overlooked by an upper-floor balcony."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "419 Greenwich Ct, New Hope — photo 1"
+          "alt": "Townhome exterior with a snowy front lawn and evergreens"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "419 Greenwich Ct, New Hope — photo 2"
+          "alt": "Carpeted staircase with a white railing"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "419 Greenwich Ct, New Hope — photo 3"
+          "alt": "Kitchen with wood cabinets, black appliances and a gas range"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "419 Greenwich Ct, New Hope — photo 4"
+          "alt": "Living room with white sofas, a wood coffee table and TV"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "419 Greenwich Ct, New Hope — photo 5"
+          "alt": "Bedroom with a ceiling fan and large window"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "419 Greenwich Ct, New Hope — photo 6"
+          "alt": "View from the upper floor down into the living room"
         },
         {
           "n": 24,
           "name": "photo-07",
-          "alt": "419 Greenwich Ct, New Hope — photo 7"
+          "alt": "Hallway leading to a bathroom"
         },
         {
           "n": 28,
           "name": "photo-08",
-          "alt": "419 Greenwich Ct, New Hope — photo 8"
+          "alt": "Bedroom with a grey bed, ceiling fan and windows"
         }
       ]
     }

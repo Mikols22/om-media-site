@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "208 Rockwood Path in New Hope — listing photography for Linda Danese, January 2021.",
+  "description": "Real estate photography of 208 Rockwood Path, a stately colonial with a curved drive, marble bath and stone patio on wooded grounds in New Hope, PA, listed by Linda Danese. Photographed by OM Media.",
   "intro": [
-    "Photographed for Linda Danese's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 208 Rockwood Path for Linda Danese in January 2021.",
+    "The photos show a wet bar with glass cabinetry, a striped-floor game room, a marble primary bath and a stone patio with outdoor dining."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "208 Rockwood Path, New Hope — photo 1"
+          "alt": "Colonial home with a curved driveway and mature trees"
         },
         {
           "n": 13,
           "name": "photo-02",
-          "alt": "208 Rockwood Path, New Hope — photo 2"
+          "alt": "Wet bar with dark wood cabinets and glass doors"
         },
         {
           "n": 26,
           "name": "photo-03",
-          "alt": "208 Rockwood Path, New Hope — photo 3"
+          "alt": "Recreation room with a striped floor and fitness equipment"
         },
         {
           "n": 38,
           "name": "photo-04",
-          "alt": "208 Rockwood Path, New Hope — photo 4"
+          "alt": "Bathroom with a marble floor and double vanity"
         },
         {
           "n": 51,
           "name": "photo-05",
-          "alt": "208 Rockwood Path, New Hope — photo 5"
+          "alt": "Jetted tub by a window with swag curtains"
         },
         {
           "n": 63,
           "name": "photo-06",
-          "alt": "208 Rockwood Path, New Hope — photo 6"
+          "alt": "Aerial view of the home among trees"
         },
         {
           "n": 76,
           "name": "photo-07",
-          "alt": "208 Rockwood Path, New Hope — photo 7"
+          "alt": "Stone patio with an umbrella table and lanterns"
         },
         {
           "n": 88,
           "name": "photo-08",
-          "alt": "208 Rockwood Path, New Hope — photo 8"
+          "alt": "Covered entry with stone columns and a wreath"
         }
       ]
     }

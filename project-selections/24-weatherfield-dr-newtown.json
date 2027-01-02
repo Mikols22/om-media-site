@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "24 Weatherfield Dr in Newtown — listing photography for Linda Danese, January 2021.",
+  "description": "Real estate photography of 24 Weatherfield Dr, a large colonial with a white-and-black kitchen, spacious primary suite and home sauna in Newtown, PA, listed by Linda Danese. Photographed by OM Media.",
   "intro": [
-    "Photographed for Linda Danese's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 24 Weatherfield Dr for Linda Danese in January 2021.",
+    "The photos show a kitchen with a long island and black-framed windows, a primary bedroom with a sitting area, a nursery and an infrared sauna."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "24 Weatherfield Dr, Newtown — photo 1"
+          "alt": "Large colonial home with stone pillars at the driveway"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "24 Weatherfield Dr, Newtown — photo 2"
+          "alt": "Powder room with striped walls and framed art"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "24 Weatherfield Dr, Newtown — photo 3"
+          "alt": "Mudroom with built-in cabinets and a staircase"
         },
         {
           "n": 23,
           "name": "photo-04",
-          "alt": "24 Weatherfield Dr, Newtown — photo 4"
+          "alt": "Kitchen with a white island, black stools and black-framed windows"
         },
         {
           "n": 31,
           "name": "photo-05",
-          "alt": "24 Weatherfield Dr, Newtown — photo 5"
+          "alt": "Primary bedroom with a four-poster bed and sitting area"
         },
         {
           "n": 38,
           "name": "photo-06",
-          "alt": "24 Weatherfield Dr, Newtown — photo 6"
+          "alt": "Nursery with a white crib and soft green walls"
         },
         {
           "n": 46,
           "name": "photo-07",
-          "alt": "24 Weatherfield Dr, Newtown — photo 7"
+          "alt": "Infrared sauna beside a checkerboard-floored bath"
         },
         {
           "n": 53,
           "name": "photo-08",
-          "alt": "24 Weatherfield Dr, Newtown — photo 8"
+          "alt": "Bedroom with a sloped ceiling and daybed"
         }
       ]
     }

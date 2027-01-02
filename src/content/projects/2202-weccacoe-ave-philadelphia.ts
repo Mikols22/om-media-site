@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2202-weccacoe-ave-philadelphia",
   title: "2202 Weccacoe Ave, Philadelphia",
   description:
-    "2202 Weccacoe Ave in Philadelphia — listing photography for Caryn Black, October 2020.",
+    "Aerial real estate photography of 2202 Weccacoe Ave, an industrial property in South Philadelphia, PA, with skyline views, listed by Caryn Black. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Caryn Black's listing in October 2020: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2202 Weccacoe Ave for Caryn Black in October 2020.",
+    "Drone views show the property's buildings and lot, the surrounding industrial district and the Center City skyline in the distance.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2202 Weccacoe Ave, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "2202 Weccacoe Ave, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "2202 Weccacoe Ave, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "2202 Weccacoe Ave, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "2202 Weccacoe Ave, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "2202 Weccacoe Ave, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "2202 Weccacoe Ave, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "2202 Weccacoe Ave, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the property and surrounding buildings"),
+    image("main", "02-photo-02.jpg", "Aerial view of the rooftops and parking areas"),
+    image("main", "03-photo-03.jpg", "Aerial view of the property from another angle"),
+    image("main", "04-photo-04.jpg", "Aerial view along the street beside the property"),
+    image("main", "05-photo-05.jpg", "Aerial view of the buildings and yard"),
+    image("main", "06-photo-06.jpg", "High aerial view toward the Philadelphia skyline"),
+    image("main", "07-photo-07.jpg", "Wide aerial view of the surrounding district"),
+    image("main", "08-photo-08.jpg", "Aerial view with the skyline on the horizon"),
   ],
 };

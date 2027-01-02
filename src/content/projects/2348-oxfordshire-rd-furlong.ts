@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2348-oxfordshire-rd-furlong",
   title: "2348 Oxfordshire Rd, Furlong",
   description:
-    "2348 Oxfordshire Rd in Furlong — listing photography for Jay Spaziano, March 2021.",
+    "Real estate photography of 2348 Oxfordshire Rd, a two-storey home with a formal garden walkway and open grounds in Furlong, PA, listed by Jay Spaziano. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jay Spaziano's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2348 Oxfordshire Rd for Jay Spaziano in March 2021.",
+    "The photos show a bright two-storey living room, a cosy fireplace family room, a navy nursery and a garden path leading across the lawn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2348 Oxfordshire Rd, Furlong — photo 1"),
-    image("main", "02-photo-02.jpg", "2348 Oxfordshire Rd, Furlong — photo 2"),
-    image("main", "03-photo-03.jpg", "2348 Oxfordshire Rd, Furlong — photo 3"),
-    image("main", "04-photo-04.jpg", "2348 Oxfordshire Rd, Furlong — photo 4"),
-    image("main", "05-photo-05.jpg", "2348 Oxfordshire Rd, Furlong — photo 5"),
-    image("main", "06-photo-06.jpg", "2348 Oxfordshire Rd, Furlong — photo 6"),
-    image("main", "07-photo-07.jpg", "2348 Oxfordshire Rd, Furlong — photo 7"),
-    image("main", "08-photo-08.jpg", "2348 Oxfordshire Rd, Furlong — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-storey home with a front porch and two-car garage"),
+    image("main", "02-photo-02.jpg", "Two-storey living room with tall windows and neutral seating"),
+    image("main", "03-photo-03.jpg", "Family room with a fireplace, built-in shelves and beige sofas"),
+    image("main", "04-photo-04.jpg", "Primary bedroom with a tufted headboard and ceiling fan"),
+    image("main", "05-photo-05.jpg", "Nursery with navy walls, a crib and name lettering on the wall"),
+    image("main", "06-photo-06.jpg", "Lower-level family room with a sectional and framed posters"),
+    image("main", "07-photo-07.jpg", "Backyard lawn bordered by trees"),
+    image("main", "08-photo-08.jpg", "Brick garden path lined with shrubs across the lawn"),
   ],
 };

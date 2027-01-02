@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "53 Perry St in Lambertville — listing photography for Stefan Dahlmark, March 2021.",
+  "description": "Real estate photography of 53 Perry St, a charming twin home with a front porch, wood-beamed kitchen and backyard deck in Lambertville, NJ, listed by Stefan Dahlmark. Photographed by OM Media.",
   "intro": [
-    "Photographed for Stefan Dahlmark's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 53 Perry St for Stefan Dahlmark in March 2021.",
+    "The photos show cosy living and dining rooms, a kitchen with wood ceiling beams and a deck overlooking the yard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "53 Perry St, Lambertville — photo 1"
+          "alt": "Living room with a blue sofa, red leather chair and patterned rug"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "53 Perry St, Lambertville — photo 2"
+          "alt": "Dining room with a round table, ceiling fan and staircase"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "53 Perry St, Lambertville — photo 3"
+          "alt": "Kitchen with wood-panelled walls, ceiling beams and a white bistro table"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "53 Perry St, Lambertville — photo 4"
+          "alt": "Backyard deck with seating and a garden"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "53 Perry St, Lambertville — photo 5"
+          "alt": "Rear of the home with a fenced yard"
         },
         {
           "n": 23,
           "name": "photo-06",
-          "alt": "53 Perry St, Lambertville — photo 6"
+          "alt": "Bathroom with framed prints, a tub and white shutters"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "53 Perry St, Lambertville — photo 7"
+          "alt": "Bedroom with soft yellow curtains and a patterned quilt"
         },
         {
           "n": 32,
           "name": "photo-08",
-          "alt": "53 Perry St, Lambertville — photo 8"
+          "alt": "Front porch of the home on Perry Street"
         }
       ]
     }

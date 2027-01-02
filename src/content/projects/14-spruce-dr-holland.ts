@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "14-spruce-dr-holland",
   title: "14 Spruce Dr, Holland",
   description:
-    "14 Spruce Dr in Holland — listing photography for Gina Spaziano, January 2021.",
+    "Real estate photography of 14 Spruce Dr, a brick-front colonial with a two-storey foyer, elegant formal rooms and a rear deck in Holland, PA, listed by Gina Spaziano. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Gina Spaziano's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 14 Spruce Dr for Gina Spaziano in January 2021.",
+    "The photos show a soaring foyer with a curved staircase, a fireplace family room, a traditional living room and a deck overlooking the lawn.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "14 Spruce Dr, Holland — photo 1"),
-    image("main", "02-photo-02.jpg", "14 Spruce Dr, Holland — photo 2"),
-    image("main", "03-photo-03.jpg", "14 Spruce Dr, Holland — photo 3"),
-    image("main", "04-photo-04.jpg", "14 Spruce Dr, Holland — photo 4"),
-    image("main", "05-photo-05.jpg", "14 Spruce Dr, Holland — photo 5"),
-    image("main", "06-photo-06.jpg", "14 Spruce Dr, Holland — photo 6"),
-    image("main", "07-photo-07.jpg", "14 Spruce Dr, Holland — photo 7"),
-    image("main", "08-photo-08.jpg", "14 Spruce Dr, Holland — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick-front colonial at the end of a long driveway"),
+    image("main", "02-photo-02.jpg", "Two-storey foyer with a staircase and round table"),
+    image("main", "03-photo-03.jpg", "Family room with a fireplace and leather seating"),
+    image("main", "04-photo-04.jpg", "Living room with traditional furniture and draped windows"),
+    image("main", "05-photo-05.jpg", "Bedroom with a carved wood bed and matching dresser"),
+    image("main", "06-photo-06.jpg", "Bedroom with a wood bed and red bench"),
+    image("main", "07-photo-07.jpg", "Rear deck with black railings overlooking the yard"),
+    image("main", "08-photo-08.jpg", "Home seen across the back lawn"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "133 Riverwoods Drive in New Hope — listing photography for Beth Danese, February 2021.",
+  "description": "Real estate photography of 133 Riverwoods Drive, a two-storey colonial with a red front door, open living room and cherry-cabinet kitchen in New Hope, PA, listed by Beth Danese. Photographed by OM Media.",
   "intro": [
-    "Photographed for Beth Danese's listing in February 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 133 Riverwoods Drive for Beth Danese in February 2021.",
+    "The photos show a sunny living room with large windows, a kitchen with cherry cabinets and stainless appliances, and the home's private backyard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "133 Riverwoods Drive, New Hope — photo 1"
+          "alt": "Two-storey colonial with a two-car garage in winter"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "133 Riverwoods Drive, New Hope — photo 2"
+          "alt": "Front entry with a red door"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "133 Riverwoods Drive, New Hope — photo 3"
+          "alt": "Living room with black leather sofas and large windows"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "133 Riverwoods Drive, New Hope — photo 4"
+          "alt": "Kitchen with cherry cabinets, granite counters and stainless appliances"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "133 Riverwoods Drive, New Hope — photo 5"
+          "alt": "Bathroom with a white vanity and window"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "133 Riverwoods Drive, New Hope — photo 6"
+          "alt": "Home office corner with a desk and chair"
         },
         {
           "n": 35,
           "name": "photo-07",
-          "alt": "133 Riverwoods Drive, New Hope — photo 7"
+          "alt": "Rear of the home with a patio and tall trees"
         },
         {
           "n": 41,
           "name": "photo-08",
-          "alt": "133 Riverwoods Drive, New Hope — photo 8"
+          "alt": "Backyard view of the home in the snow"
         }
       ]
     }

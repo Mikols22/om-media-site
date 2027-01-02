@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "111 S 15th St in Philadelphia — listing photography for Caryn Black, March 2021.",
+  "description": "Real estate photography of 111 S 15th St, a bright Center City condo with a marble lobby, bay windows and a modern kitchen in Philadelphia, PA, listed by Caryn Black. Photographed by OM Media.",
   "intro": [
-    "Photographed for Caryn Black's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 111 S 15th St for Caryn Black in March 2021.",
+    "The photos show an elegant lobby with a gilded mirror, a sunny living room with a wall of windows and a kitchen with light wood cabinets."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "111 S 15th St, Philadelphia — photo 1"
+          "alt": "Building lobby with marble floors, a gilded mirror and seating"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "111 S 15th St, Philadelphia — photo 2"
+          "alt": "Bright living space with white chairs by the windows"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "111 S 15th St, Philadelphia — photo 3"
+          "alt": "Living room with a wall of windows and neutral seating"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "111 S 15th St, Philadelphia — photo 4"
+          "alt": "Open living and dining area with a wall-mounted TV"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "111 S 15th St, Philadelphia — photo 5"
+          "alt": "Kitchen with light wood cabinets and stainless appliances"
         },
         {
           "n": 14,
           "name": "photo-06",
-          "alt": "111 S 15th St, Philadelphia — photo 6"
+          "alt": "Bedroom with a white headboard and patterned bedding"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "111 S 15th St, Philadelphia — photo 7"
+          "alt": "Bedroom with a large window and white bedding"
         },
         {
           "n": 19,
           "name": "photo-08",
-          "alt": "111 S 15th St, Philadelphia — photo 8"
+          "alt": "Bathroom with a dark vanity and framed mirror"
         }
       ]
     }

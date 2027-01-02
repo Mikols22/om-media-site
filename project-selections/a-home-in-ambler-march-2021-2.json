@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-ambler-march-2021-2",
-  "title": "A Home in Ambler — March 2021 (2)",
+  "title": "A Classic Colonial with a Finished Lower Level — Ambler",
   "type": "Commercial",
   "locality": "Ambler, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Ambler, photographed in March 2021.",
+  "description": "Photography of a classic colonial with black shutters, a white kitchen and a finished lower-level family room in Ambler, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Ambler: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Ambler home in March 2021.",
+    "The photos show a traditional colonial facade, a white kitchen with an island, a four-poster primary bedroom and a comfortable lower-level family room."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Ambler — photo 1"
+          "alt": "Colonial home with black shutters and a curved driveway"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A home in Ambler — photo 2"
+          "alt": "Living room with a daybed, armchair and framed art"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "A home in Ambler — photo 3"
+          "alt": "White kitchen with an island, chandelier and built-in desk"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "A home in Ambler — photo 4"
+          "alt": "Bedroom with a four-poster bed and soft yellow walls"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "A home in Ambler — photo 5"
+          "alt": "Bathroom with a white vanity and sage walls"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "A home in Ambler — photo 6"
+          "alt": "Laundry room with a washer, dryer and shelving"
         },
         {
           "n": 38,
           "name": "photo-07",
-          "alt": "A home in Ambler — photo 7"
+          "alt": "Finished lower level with leather seating and carpet"
         },
         {
           "n": 44,
           "name": "photo-08",
-          "alt": "A home in Ambler — photo 8"
+          "alt": "Rear of the home with a deck and lawn"
         }
       ]
     }

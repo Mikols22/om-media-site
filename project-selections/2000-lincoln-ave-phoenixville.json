@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2000 Lincoln Ave in Phoenixville — listing photography for Ryan Cortez, December 2020.",
+  "description": "Real estate photography of 2000 Lincoln Ave, a loft condo in a converted brick factory with exposed beams, brick walls and a fitness room in Phoenixville, PA, listed by Ryan Cortez. Photographed by OM Media.",
   "intro": [
-    "Photographed for Ryan Cortez's listing in December 2020: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2000 Lincoln Ave for Ryan Cortez in December 2020.",
+    "The photos show a brick mill building, a loft with exposed ceiling joists and brick, a kitchen with wood cabinets and granite, and the building's fitness room."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2000 Lincoln Ave, Phoenixville — photo 1"
+          "alt": "Long brick mill building with parking"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "2000 Lincoln Ave, Phoenixville — photo 2"
+          "alt": "Loft living space with exposed ceiling and brick wall"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "2000 Lincoln Ave, Phoenixville — photo 3"
+          "alt": "Kitchen with wood cabinets and a granite island"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "2000 Lincoln Ave, Phoenixville — photo 4"
+          "alt": "Room with dark beamed ceiling and tall windows"
         },
         {
           "n": 13,
           "name": "photo-05",
-          "alt": "2000 Lincoln Ave, Phoenixville — photo 5"
+          "alt": "Kitchen with stainless refrigerator and a white door"
         },
         {
           "n": 16,
           "name": "photo-06",
-          "alt": "2000 Lincoln Ave, Phoenixville — photo 6"
+          "alt": "Bathroom with a stacked washer and dryer"
         },
         {
           "n": 19,
           "name": "photo-07",
-          "alt": "2000 Lincoln Ave, Phoenixville — photo 7"
+          "alt": "Fitness room with exercise machines"
         },
         {
           "n": 22,
           "name": "photo-08",
-          "alt": "2000 Lincoln Ave, Phoenixville — photo 8"
+          "alt": "Brick building facade with parked cars"
         }
       ]
     }

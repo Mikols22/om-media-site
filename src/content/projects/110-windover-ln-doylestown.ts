@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "110-windover-ln-doylestown",
   title: "110 Windover Ln, Doylestown",
   description:
-    "110 Windover Ln in Doylestown — listing photography for Jeff Lavine, December 2020.",
+    "Real estate photography of 110 Windover Ln, a home on a wooded lot with a gallery-wall family room, four-poster bedroom and home gym in Doylestown, PA, listed by Jeff Lavine. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jeff Lavine's listing in December 2020: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 110 Windover Ln for Jeff Lavine in December 2020.",
+    "The photos show a tree-lined drive, a vaulted family room with a gallery wall and skylights, restful bedrooms and a home gym.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "110 Windover Ln, Doylestown — photo 1"),
-    image("main", "02-photo-02.jpg", "110 Windover Ln, Doylestown — photo 2"),
-    image("main", "03-photo-03.jpg", "110 Windover Ln, Doylestown — photo 3"),
-    image("main", "04-photo-04.jpg", "110 Windover Ln, Doylestown — photo 4"),
-    image("main", "05-photo-05.jpg", "110 Windover Ln, Doylestown — photo 5"),
-    image("main", "06-photo-06.jpg", "110 Windover Ln, Doylestown — photo 6"),
-    image("main", "07-photo-07.jpg", "110 Windover Ln, Doylestown — photo 7"),
-    image("main", "08-photo-08.jpg", "110 Windover Ln, Doylestown — photo 8"),
+    image("main", "01-photo-01.jpg", "Tree-lined driveway leading to the home"),
+    image("main", "02-photo-02.jpg", "Foyer with a white staircase and glass front door"),
+    image("main", "03-photo-03.jpg", "Carved antique wood cabinet detail"),
+    image("main", "04-photo-04.jpg", "Vaulted family room with a gallery wall and skylights"),
+    image("main", "05-photo-05.jpg", "Bedroom with a four-poster bed and hardwood floors"),
+    image("main", "06-photo-06.jpg", "Bedroom with light blue walls and a TV"),
+    image("main", "07-photo-07.jpg", "Home gym with exercise equipment"),
+    image("main", "08-photo-08.jpg", "Home at the end of a wooded driveway"),
   ],
 };

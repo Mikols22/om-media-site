@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "academy-cir-philadelphia",
   title: "Academy Cir, Philadelphia",
   description:
-    "Academy Cir in Philadelphia — listing photography for Jay Spaziano, February 2021.",
+    "Real estate photography of a residence on Academy Cir, set in a grand columned Greek Revival-style building with a vaulted entry hall and balcony views in Philadelphia, PA, listed by Jay Spaziano. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jay Spaziano's listing in February 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed Academy Cir for Jay Spaziano in February 2021.",
+    "The photos show the columned building facade, a barrel-vaulted hallway, a living room with a teal sofa and a balcony overlooking the grounds.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Academy Cir, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "Academy Cir, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "Academy Cir, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "Academy Cir, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "Academy Cir, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "Academy Cir, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "Academy Cir, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "Academy Cir, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Columned classical building facade with a circular drive"),
+    image("main", "02-photo-02.jpg", "Barrel-vaulted hallway with arched ceilings and wall sconces"),
+    image("main", "03-photo-03.jpg", "Living room with a teal sectional and hardwood floors"),
+    image("main", "04-photo-04.jpg", "Staircase with white balusters"),
+    image("main", "05-photo-05.jpg", "Bedroom with a white closet and small TV"),
+    image("main", "06-photo-06.jpg", "Bathroom with a wood vanity and glass shower"),
+    image("main", "07-photo-07.jpg", "Round decorative ceiling medallion"),
+    image("main", "08-photo-08.jpg", "Balcony with a bistro set overlooking trees and buildings"),
   ],
 };

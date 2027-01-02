@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "bucks-rd-bedminster-township",
   title: "Bucks Rd, Bedminster Township",
   description:
-    "Bucks Rd in Bedminster Township — listing photography for Lisa Povlow, March 2021.",
+    "Real estate photography of a wooded parcel on Bucks Rd with sweeping countryside views in Bedminster Township, PA, listed by Lisa Povlow. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Lisa Povlow's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed Bucks Rd for Lisa Povlow in March 2021.",
+    "Aerial views capture the wooded acreage, open fields and rolling Bucks County farmland stretching to the horizon.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Bucks Rd, Bedminster Township — photo 1"),
-    image("main", "02-photo-02.jpg", "Bucks Rd, Bedminster Township — photo 2"),
-    image("main", "03-photo-03.jpg", "Bucks Rd, Bedminster Township — photo 3"),
-    image("main", "04-photo-04.jpg", "Bucks Rd, Bedminster Township — photo 4"),
-    image("main", "05-photo-05.jpg", "Bucks Rd, Bedminster Township — photo 5"),
-    image("main", "06-photo-06.jpg", "Bucks Rd, Bedminster Township — photo 6"),
-    image("main", "07-photo-07.jpg", "Bucks Rd, Bedminster Township — photo 7"),
-    image("main", "08-photo-08.jpg", "Bucks Rd, Bedminster Township — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view over woodland and fields toward rolling countryside"),
+    image("main", "02-photo-02.jpg", "Aerial view of open meadow and neighbouring homes under blue sky"),
+    image("main", "03-photo-03.jpg", "Aerial view across wooded land with homes at its edge"),
+    image("main", "04-photo-04.jpg", "Aerial view of a wooded parcel with a path cutting through the trees"),
+    image("main", "05-photo-05.jpg", "Overhead view of woodland bordering homes with pools"),
+    image("main", "06-photo-06.jpg", "Overhead view of the wooded lot beside a home with a pool"),
+    image("main", "07-photo-07.jpg", "Aerial view of a hilltop home surrounded by farmland"),
+    image("main", "08-photo-08.jpg", "Aerial view of a winding driveway through wooded land"),
   ],
 };

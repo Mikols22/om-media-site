@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2000-lincoln-ave-phoenixville",
   title: "2000 Lincoln Ave, Phoenixville",
   description:
-    "2000 Lincoln Ave in Phoenixville — listing photography for Ryan Cortez, December 2020.",
+    "Real estate photography of 2000 Lincoln Ave, a loft condo in a converted brick factory with exposed beams, brick walls and a fitness room in Phoenixville, PA, listed by Ryan Cortez. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Ryan Cortez's listing in December 2020: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 2000 Lincoln Ave for Ryan Cortez in December 2020.",
+    "The photos show a brick mill building, a loft with exposed ceiling joists and brick, a kitchen with wood cabinets and granite, and the building's fitness room.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2000 Lincoln Ave, Phoenixville — photo 1"),
-    image("main", "02-photo-02.jpg", "2000 Lincoln Ave, Phoenixville — photo 2"),
-    image("main", "03-photo-03.jpg", "2000 Lincoln Ave, Phoenixville — photo 3"),
-    image("main", "04-photo-04.jpg", "2000 Lincoln Ave, Phoenixville — photo 4"),
-    image("main", "05-photo-05.jpg", "2000 Lincoln Ave, Phoenixville — photo 5"),
-    image("main", "06-photo-06.jpg", "2000 Lincoln Ave, Phoenixville — photo 6"),
-    image("main", "07-photo-07.jpg", "2000 Lincoln Ave, Phoenixville — photo 7"),
-    image("main", "08-photo-08.jpg", "2000 Lincoln Ave, Phoenixville — photo 8"),
+    image("main", "01-photo-01.jpg", "Long brick mill building with parking"),
+    image("main", "02-photo-02.jpg", "Loft living space with exposed ceiling and brick wall"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets and a granite island"),
+    image("main", "04-photo-04.jpg", "Room with dark beamed ceiling and tall windows"),
+    image("main", "05-photo-05.jpg", "Kitchen with stainless refrigerator and a white door"),
+    image("main", "06-photo-06.jpg", "Bathroom with a stacked washer and dryer"),
+    image("main", "07-photo-07.jpg", "Fitness room with exercise machines"),
+    image("main", "08-photo-08.jpg", "Brick building facade with parked cars"),
   ],
 };

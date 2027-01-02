@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "550-hoffman-dr-bryn-mawr",
   title: "550 Hoffman Dr, Bryn Mawr",
   description:
-    "550 Hoffman Dr in Bryn Mawr — listing photography for Martin Millner, February 2021.",
+    "Real estate photography of 550 Hoffman Dr, a contemporary home on a wooded hillside with a sunroom, home gym and walls of windows in Bryn Mawr, PA, listed by Martin Millner. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Martin Millner's listing in February 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 550 Hoffman Dr for Martin Millner in February 2021.",
+    "The photos show a wooded setting, living spaces with built-in shelving and sliding glass doors, a sunlit breakfast room and a home gym.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "550 Hoffman Dr, Bryn Mawr — photo 1"),
-    image("main", "02-photo-02.jpg", "550 Hoffman Dr, Bryn Mawr — photo 2"),
-    image("main", "03-photo-03.jpg", "550 Hoffman Dr, Bryn Mawr — photo 3"),
-    image("main", "04-photo-04.jpg", "550 Hoffman Dr, Bryn Mawr — photo 4"),
-    image("main", "05-photo-05.jpg", "550 Hoffman Dr, Bryn Mawr — photo 5"),
-    image("main", "06-photo-06.jpg", "550 Hoffman Dr, Bryn Mawr — photo 6"),
-    image("main", "07-photo-07.jpg", "550 Hoffman Dr, Bryn Mawr — photo 7"),
-    image("main", "08-photo-08.jpg", "550 Hoffman Dr, Bryn Mawr — photo 8"),
+    image("main", "01-photo-01.jpg", "Contemporary home with a tiled roof set among trees"),
+    image("main", "02-photo-02.jpg", "Carved wood door panel in a bright hallway"),
+    image("main", "03-photo-03.jpg", "Living room with sculptural wood chairs and sliding glass doors"),
+    image("main", "04-photo-04.jpg", "Room with black bookcases, a desk and large windows"),
+    image("main", "05-photo-05.jpg", "Bedroom with a home office area and white shelving"),
+    image("main", "06-photo-06.jpg", "Sunlit breakfast room with a wood table and tall windows"),
+    image("main", "07-photo-07.jpg", "Home gym with framed artwork and a squat rack"),
+    image("main", "08-photo-08.jpg", "Dining area with a table beside bright windows"),
   ],
 };

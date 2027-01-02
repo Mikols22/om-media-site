@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "3780 Aquetong Rd in Carversville — listing photography for Doug Pearson, February 2021.",
+  "description": "Real estate photography of 3780 Aquetong Rd, a grey colonial farmhouse with a red door, built-in bookcases and a black-and-white tiled kitchen in Carversville, PA, listed by Doug Pearson. Photographed by OM Media.",
   "intro": [
-    "Photographed for Doug Pearson's listing in February 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 3780 Aquetong Rd for Doug Pearson in February 2021.",
+    "The photos show a living room lined with bookshelves and a fireplace, an open kitchen with hexagon tile floors and a cheerful red front door."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "3780 Aquetong Rd, Carversville — photo 1"
+          "alt": "Grey colonial farmhouse with a red front door in the snow"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "3780 Aquetong Rd, Carversville — photo 2"
+          "alt": "Living room with built-in bookcases, a fireplace and leather seating"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "3780 Aquetong Rd, Carversville — photo 3"
+          "alt": "Open living and kitchen area with a fireplace"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "3780 Aquetong Rd, Carversville — photo 4"
+          "alt": "Kitchen with black-framed windows and hexagon tile floor"
         },
         {
           "n": 22,
           "name": "photo-05",
-          "alt": "3780 Aquetong Rd, Carversville — photo 5"
+          "alt": "Staircase beside a hanging tapestry and candle sconce"
         },
         {
           "n": 27,
           "name": "photo-06",
-          "alt": "3780 Aquetong Rd, Carversville — photo 6"
+          "alt": "Bathroom with white subway tile and a pedestal sink"
         },
         {
           "n": 33,
           "name": "photo-07",
-          "alt": "3780 Aquetong Rd, Carversville — photo 7"
+          "alt": "Kitchen corner with a framed clock and fireplace"
         },
         {
           "n": 38,
           "name": "photo-08",
-          "alt": "3780 Aquetong Rd, Carversville — photo 8"
+          "alt": "Red front door flanked by white-trimmed windows"
         }
       ]
     }

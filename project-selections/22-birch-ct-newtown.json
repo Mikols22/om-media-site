@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "22 Birch Ct in Newtown — listing photography for Madeline Jones, February 2021.",
+  "description": "Real estate photography of 22 Birch Ct, a bright townhome with a brick fireplace, open kitchen and private patio in Newtown, PA, listed by Madeline Jones. Photographed by OM Media.",
   "intro": [
-    "Photographed for Madeline Jones's listing in February 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 22 Birch Ct for Madeline Jones in February 2021.",
+    "The photos show an airy living room with white seating, a brick fireplace beside the breakfast area and a fenced patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "22 Birch Ct, Newtown — photo 1"
+          "alt": "Living room with white sectional and large windows"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "22 Birch Ct, Newtown — photo 2"
+          "alt": "Living room with a white sofa and hardwood floors"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "22 Birch Ct, Newtown — photo 3"
+          "alt": "Breakfast area with a brick fireplace and wood table"
         },
         {
           "n": 8,
           "name": "photo-04",
-          "alt": "22 Birch Ct, Newtown — photo 4"
+          "alt": "Kitchen with white cabinets and a breakfast nook"
         },
         {
           "n": 11,
           "name": "photo-05",
-          "alt": "22 Birch Ct, Newtown — photo 5"
+          "alt": "Bathroom with a glass shower and white vanity"
         },
         {
           "n": 13,
           "name": "photo-06",
-          "alt": "22 Birch Ct, Newtown — photo 6"
+          "alt": "Bedroom with a ceiling fan and grey bedding"
         },
         {
           "n": 16,
           "name": "photo-07",
-          "alt": "22 Birch Ct, Newtown — photo 7"
+          "alt": "Fenced patio with a table and umbrella in the snow"
         },
         {
           "n": 18,
           "name": "photo-08",
-          "alt": "22 Birch Ct, Newtown — photo 8"
+          "alt": "Front of the townhome with a garage"
         }
       ]
     }

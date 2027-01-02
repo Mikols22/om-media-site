@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2202 Weccacoe Ave in Philadelphia — listing photography for Caryn Black, October 2020.",
+  "description": "Aerial real estate photography of 2202 Weccacoe Ave, an industrial property in South Philadelphia, PA, with skyline views, listed by Caryn Black. Photographed by OM Media.",
   "intro": [
-    "Photographed for Caryn Black's listing in October 2020: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2202 Weccacoe Ave for Caryn Black in October 2020.",
+    "Drone views show the property's buildings and lot, the surrounding industrial district and the Center City skyline in the distance."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2202 Weccacoe Ave, Philadelphia — photo 1"
+          "alt": "Aerial view of the property and surrounding buildings"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "2202 Weccacoe Ave, Philadelphia — photo 2"
+          "alt": "Aerial view of the rooftops and parking areas"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "2202 Weccacoe Ave, Philadelphia — photo 3"
+          "alt": "Aerial view of the property from another angle"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "2202 Weccacoe Ave, Philadelphia — photo 4"
+          "alt": "Aerial view along the street beside the property"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "2202 Weccacoe Ave, Philadelphia — photo 5"
+          "alt": "Aerial view of the buildings and yard"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "2202 Weccacoe Ave, Philadelphia — photo 6"
+          "alt": "High aerial view toward the Philadelphia skyline"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "2202 Weccacoe Ave, Philadelphia — photo 7"
+          "alt": "Wide aerial view of the surrounding district"
         },
         {
           "n": 21,
           "name": "photo-08",
-          "alt": "2202 Weccacoe Ave, Philadelphia — photo 8"
+          "alt": "Aerial view with the skyline on the horizon"
         }
       ]
     }

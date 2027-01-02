@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "119-e-saucon-street-hellertown",
   title: "119 E Saucon Street, Hellertown",
   description:
-    "119 E Saucon Street in Hellertown — listing photography for Beth Danese, March 2021.",
+    "Real estate photography of 119 E Saucon Street, a brick home with a white picket fence, exposed brick details and a covered porch in Hellertown, PA, listed by Beth Danese. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Beth Danese's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 119 E Saucon Street for Beth Danese in March 2021.",
+    "The photos show a cherry-cabinet kitchen, a bath with a clawfoot tub, an exposed brick wall and a furnished covered porch.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "119 E Saucon Street, Hellertown — photo 1"),
-    image("main", "02-photo-02.jpg", "119 E Saucon Street, Hellertown — photo 2"),
-    image("main", "03-photo-03.jpg", "119 E Saucon Street, Hellertown — photo 3"),
-    image("main", "04-photo-04.jpg", "119 E Saucon Street, Hellertown — photo 4"),
-    image("main", "05-photo-05.jpg", "119 E Saucon Street, Hellertown — photo 5"),
-    image("main", "06-photo-06.jpg", "119 E Saucon Street, Hellertown — photo 6"),
-    image("main", "07-photo-07.jpg", "119 E Saucon Street, Hellertown — photo 7"),
-    image("main", "08-photo-08.jpg", "119 E Saucon Street, Hellertown — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick home with a white picket fence on a tree-lined street"),
+    image("main", "02-photo-02.jpg", "Teal-painted staircase and hallway with hardwood floors"),
+    image("main", "03-photo-03.jpg", "Living room with leather seating, pendant lights and hardwood floors"),
+    image("main", "04-photo-04.jpg", "Kitchen with cherry cabinets, granite counters and a farmhouse sink"),
+    image("main", "05-photo-05.jpg", "Bathroom with a clawfoot tub, glass shower and radiator"),
+    image("main", "06-photo-06.jpg", "Bedroom with a dark headboard and soft grey walls"),
+    image("main", "07-photo-07.jpg", "Turned wood balusters in front of an exposed brick wall"),
+    image("main", "08-photo-08.jpg", "Covered porch with a ceiling fan and wicker seating"),
   ],
 };

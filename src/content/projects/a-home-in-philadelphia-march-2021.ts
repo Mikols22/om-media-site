@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-philadelphia-march-2021",
-  title: "A Home in Philadelphia — March 2021",
+  title: "A Classic Brick Townhome — Philadelphia",
   description:
-    "A home in Philadelphia, photographed in March 2021.",
+    "Photography of a three-storey brick townhome with a gas fireplace, hardwood floors and a tiled walk-in shower in Philadelphia, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Philadelphia townhome in March 2021.",
+    "The photos show a brick exterior, a living room with a white-mantel fireplace and built-in shelves, and warm, bright bedrooms.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Three-storey brick townhomes along a private lane"),
+    image("main", "02-photo-02.jpg", "Living room with a white-mantel fireplace, built-in shelves and hardwood floors"),
+    image("main", "03-photo-03.jpg", "Stair landing with white doors and a wood handrail"),
+    image("main", "04-photo-04.jpg", "Walk-in shower with earth-toned tile"),
+    image("main", "05-photo-05.jpg", "Brick townhome facade with garages below"),
+    image("main", "06-photo-06.jpg", "Living room with a wall-mounted TV above the fireplace"),
+    image("main", "07-photo-07.jpg", "Bedroom with golden walls, a ceiling fan and a patterned bedspread"),
+    image("main", "08-photo-08.jpg", "Home office with a wood desk beside a short staircase"),
   ],
 };

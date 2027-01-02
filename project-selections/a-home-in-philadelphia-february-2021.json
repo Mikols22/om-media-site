@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-february-2021",
-  "title": "A Home in Philadelphia — February 2021",
+  "title": "A City Condo with Skyline Views — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in February 2021.",
+  "description": "Photography of a city condo with a navy dining wall, a walk-in closet and views of neighbouring towers in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia condo in February 2021.",
+    "The photos show an elegant building lobby, a dining area with a navy accent wall, a generous walk-in closet and windows framing the surrounding skyline."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Home fitness corner with an exercise bike and patterned rug"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Walk-in closet with hanging rails and shoe shelving"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Window view of neighbouring high-rise towers"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Dining area with a navy accent wall"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Staircase with white balusters and a wood handrail"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Building corridor with wood panelling and a long runner"
         },
         {
           "n": 29,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Building facade with red awnings"
         },
         {
           "n": 34,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Building entrance with glass doors and lighting"
         }
       ]
     }

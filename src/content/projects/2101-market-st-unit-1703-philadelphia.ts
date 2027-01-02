@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "2101-market-st-unit-1703-philadelphia",
   title: "2101 Market St unit 1703, Philadelphia",
   description:
-    "2101 Market St unit 1703 in Philadelphia — listing photography for Jason Kravitz, April 2021.",
+    "Real estate photography of 2101 Market St unit 1703, a high-rise condo with floor-to-ceiling windows and Center City skyline views in Philadelphia, PA, listed by Jason Kravitz. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jason Kravitz's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed unit 1703 at 2101 Market St for Jason Kravitz in April 2021.",
+    "Floor-to-ceiling glass frames the Philadelphia skyline from the living room and bedroom, with a sleek walnut-and-white kitchen at the centre of the home.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "2101 Market St unit 1703, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "2101 Market St unit 1703, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "2101 Market St unit 1703, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "2101 Market St unit 1703, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "2101 Market St unit 1703, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "2101 Market St unit 1703, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "2101 Market St unit 1703, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "2101 Market St unit 1703, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Living room with a white sectional and floor-to-ceiling windows looking over the Philadelphia skyline"),
+    image("main", "02-photo-02.jpg", "Bedroom with a wall of glass and city tower views"),
+    image("main", "03-photo-03.jpg", "Bathroom with a white vanity, large mirror and tub"),
+    image("main", "04-photo-04.jpg", "Open living area with a white sofa, yellow accent chairs and corner windows"),
+    image("main", "05-photo-05.jpg", "Dining area with a wood table under globe pendant lights beside the kitchen"),
+    image("main", "06-photo-06.jpg", "Modern kitchen with walnut cabinetry, built-in ovens and a white island with yellow stools"),
+    image("main", "07-photo-07.jpg", "Hallway with framed colourful art and a decorative lizard wall sculpture"),
+    image("main", "08-photo-08.jpg", "Bedroom with a grey-covered bed, floor mirror and large abstract artwork"),
   ],
 };

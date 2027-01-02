@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "69 W Ferry Street in New Hope — listing photography for Jeff Lavine, February 2021.",
+  "description": "Real estate photography of 69 W Ferry Street, a stone home with exposed ceiling beams, warm wood cabinetry and a spiral staircase in New Hope, PA, listed by Jeff Lavine. Photographed by OM Media.",
   "intro": [
-    "Photographed for Jeff Lavine's listing in February 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 69 W Ferry Street for Jeff Lavine in February 2021.",
+    "The photos feature a stone facade, beamed ceilings throughout, a kitchen with wood cabinetry and a wooden spiral staircase."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "69 W Ferry Street, New Hope — photo 1"
+          "alt": "Stone home along a snowy street"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "69 W Ferry Street, New Hope — photo 2"
+          "alt": "Living room with exposed beams and hardwood floors"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "69 W Ferry Street, New Hope — photo 3"
+          "alt": "Kitchen with wood cabinets, beamed ceiling and an island"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "69 W Ferry Street, New Hope — photo 4"
+          "alt": "Dining room with a round table, blue walls and copper curtains"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "69 W Ferry Street, New Hope — photo 5"
+          "alt": "Sitting area with a window seat and colourful art"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "69 W Ferry Street, New Hope — photo 6"
+          "alt": "Room with beamed ceiling and wall of white closets"
         },
         {
           "n": 35,
           "name": "photo-07",
-          "alt": "69 W Ferry Street, New Hope — photo 7"
+          "alt": "Wooden spiral staircase seen from above"
         },
         {
           "n": 41,
           "name": "photo-08",
-          "alt": "69 W Ferry Street, New Hope — photo 8"
+          "alt": "Snowy hillside and tracks near the home"
         }
       ]
     }

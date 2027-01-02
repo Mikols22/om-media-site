@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "419-greenwich-ct-new-hope",
   title: "419 Greenwich Ct, New Hope",
   description:
-    "419 Greenwich Ct in New Hope — listing photography for Stefan Dahlmark, March 2021.",
+    "Real estate photography of 419 Greenwich Ct, a townhome with an open kitchen, vaulted living room and bright bedrooms in New Hope, PA, listed by Stefan Dahlmark. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stefan Dahlmark's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 419 Greenwich Ct for Stefan Dahlmark in March 2021.",
+    "The photos show a carpeted staircase, a kitchen with wood cabinets and a gas range, and a living room overlooked by an upper-floor balcony.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "419 Greenwich Ct, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "419 Greenwich Ct, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "419 Greenwich Ct, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "419 Greenwich Ct, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "419 Greenwich Ct, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "419 Greenwich Ct, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "419 Greenwich Ct, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "419 Greenwich Ct, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Townhome exterior with a snowy front lawn and evergreens"),
+    image("main", "02-photo-02.jpg", "Carpeted staircase with a white railing"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets, black appliances and a gas range"),
+    image("main", "04-photo-04.jpg", "Living room with white sofas, a wood coffee table and TV"),
+    image("main", "05-photo-05.jpg", "Bedroom with a ceiling fan and large window"),
+    image("main", "06-photo-06.jpg", "View from the upper floor down into the living room"),
+    image("main", "07-photo-07.jpg", "Hallway leading to a bathroom"),
+    image("main", "08-photo-08.jpg", "Bedroom with a grey bed, ceiling fan and windows"),
   ],
 };

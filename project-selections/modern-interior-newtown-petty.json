@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A modern interior in Newtown by Joel Petty — a spiral stair, open living and a white kitchen.",
+  "description": "Interior photography of a modern home in Newtown, PA, by Joel Petty, featuring a white kitchen with a large island, open living spaces and a spa-style bath, photographed by OM Media.",
   "intro": [
-    "Clean, bright rooms organised around a black spiral stair."
+    "OM Media photographed this Newtown interior for Joel Petty in January 2021.",
+    "The photos show a white kitchen with lantern pendants and beams, warm wood floors, a bedroom with a rattan mirror wall and a bath with a freestanding tub."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Modern Interior — Newtown — photo 1"
+          "alt": "Dining nook with a wood table and framed art"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A Modern Interior — Newtown — photo 2"
+          "alt": "White kitchen with a large island, lantern pendants and wood beams"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "A Modern Interior — Newtown — photo 3"
+          "alt": "Living area with a fireplace and wood floors"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "A Modern Interior — Newtown — photo 4"
+          "alt": "Sitting room with an orange ottoman and dark coffee table"
         },
         {
           "n": 21,
           "name": "photo-05",
-          "alt": "A Modern Interior — Newtown — photo 5"
+          "alt": "Hallway with a black barn door and wood floors"
         },
         {
           "n": 26,
           "name": "photo-06",
-          "alt": "A Modern Interior — Newtown — photo 6"
+          "alt": "Bedroom with round rattan mirrors and a wood dresser"
         },
         {
           "n": 31,
           "name": "photo-07",
-          "alt": "A Modern Interior — Newtown — photo 7"
+          "alt": "Bathroom with a freestanding tub and pebble tile floor"
         },
         {
           "n": 36,
           "name": "photo-08",
-          "alt": "A Modern Interior — Newtown — photo 8"
+          "alt": "Kitchen island with a farmhouse sink and open staircase beyond"
         }
       ]
     }

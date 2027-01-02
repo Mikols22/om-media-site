@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "24-weatherfield-dr-newtown",
   title: "24 Weatherfield Dr, Newtown",
   description:
-    "24 Weatherfield Dr in Newtown — listing photography for Linda Danese, January 2021.",
+    "Real estate photography of 24 Weatherfield Dr, a large colonial with a white-and-black kitchen, spacious primary suite and home sauna in Newtown, PA, listed by Linda Danese. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Linda Danese's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 24 Weatherfield Dr for Linda Danese in January 2021.",
+    "The photos show a kitchen with a long island and black-framed windows, a primary bedroom with a sitting area, a nursery and an infrared sauna.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "24 Weatherfield Dr, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "24 Weatherfield Dr, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "24 Weatherfield Dr, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "24 Weatherfield Dr, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "24 Weatherfield Dr, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "24 Weatherfield Dr, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "24 Weatherfield Dr, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "24 Weatherfield Dr, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Large colonial home with stone pillars at the driveway"),
+    image("main", "02-photo-02.jpg", "Powder room with striped walls and framed art"),
+    image("main", "03-photo-03.jpg", "Mudroom with built-in cabinets and a staircase"),
+    image("main", "04-photo-04.jpg", "Kitchen with a white island, black stools and black-framed windows"),
+    image("main", "05-photo-05.jpg", "Primary bedroom with a four-poster bed and sitting area"),
+    image("main", "06-photo-06.jpg", "Nursery with a white crib and soft green walls"),
+    image("main", "07-photo-07.jpg", "Infrared sauna beside a checkerboard-floored bath"),
+    image("main", "08-photo-08.jpg", "Bedroom with a sloped ceiling and daybed"),
   ],
 };

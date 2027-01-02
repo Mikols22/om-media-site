@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-perkasie-february-2021",
-  title: "A Home in Perkasie — February 2021",
+  title: "A Brick-Front Colonial with a Sunroom — Perkasie",
   description:
-    "A home in Perkasie, photographed in February 2021.",
+    "Photography of a brick-front colonial with a glass sunroom, two-storey foyer and spacious family room on a green lot in Perkasie, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Perkasie: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Perkasie home in February 2021.",
+    "The photos show a brick-front facade, a glass sunroom, a bright family room beside a cherry-cabinet kitchen and a spa-style primary bath.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Perkasie — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Perkasie — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Perkasie — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Perkasie — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Perkasie — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Perkasie — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Perkasie — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Perkasie — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of a brick-front colonial with a three-car garage"),
+    image("main", "02-photo-02.jpg", "Glass sunroom on the side of the home"),
+    image("main", "03-photo-03.jpg", "Two-storey foyer with a staircase and console table"),
+    image("main", "04-photo-04.jpg", "Family room with leather sofas open to the kitchen"),
+    image("main", "05-photo-05.jpg", "Kitchen detail with wood cabinets and blue cookware"),
+    image("main", "06-photo-06.jpg", "Powder room with a pedestal sink and oval mirror"),
+    image("main", "07-photo-07.jpg", "Primary bath with a soaking tub and glass shower"),
+    image("main", "08-photo-08.jpg", "Spacious unfinished lower level with storage"),
   ],
 };

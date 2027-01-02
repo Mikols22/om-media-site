@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "511 Red Oak Dr in Elkins Park — listing photography for Ali Jankowski, December 2020.",
+  "description": "Real estate photography of 511 Red Oak Dr, a large home with a stone fireplace, rear deck and a lower-level bar in Elkins Park, PA, listed by Ali Jankowski. Photographed by OM Media.",
   "intro": [
-    "Photographed for Ali Jankowski's listing in December 2020: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 511 Red Oak Dr for Ali Jankowski in December 2020.",
+    "The photos show open living spaces with light hardwood floors, a stone fireplace, a deck overlooking woods and a home bar with red stools."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "511 Red Oak Dr, Elkins Park — photo 1"
+          "alt": "Home with a two-car garage and long driveway"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "511 Red Oak Dr, Elkins Park — photo 2"
+          "alt": "Open living space with light hardwood floors and a china cabinet"
         },
         {
           "n": 8,
           "name": "photo-03",
-          "alt": "511 Red Oak Dr, Elkins Park — photo 3"
+          "alt": "Living room with a stone fireplace and white sofas"
         },
         {
           "n": 12,
           "name": "photo-04",
-          "alt": "511 Red Oak Dr, Elkins Park — photo 4"
+          "alt": "Rear deck with a table overlooking trees"
         },
         {
           "n": 15,
           "name": "photo-05",
-          "alt": "511 Red Oak Dr, Elkins Park — photo 5"
+          "alt": "Bathroom with a jetted tub and double vanity"
         },
         {
           "n": 19,
           "name": "photo-06",
-          "alt": "511 Red Oak Dr, Elkins Park — photo 6"
+          "alt": "Home office with wood cabinetry"
         },
         {
           "n": 22,
           "name": "photo-07",
-          "alt": "511 Red Oak Dr, Elkins Park — photo 7"
+          "alt": "Home bar with red stools"
         },
         {
           "n": 26,
           "name": "photo-08",
-          "alt": "511 Red Oak Dr, Elkins Park — photo 8"
+          "alt": "Rear of the home with a deck above the lawn"
         }
       ]
     }

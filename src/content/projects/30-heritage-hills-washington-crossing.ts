@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "30-heritage-hills-washington-crossing",
   title: "30 Heritage Hills, Washington Crossing",
   description:
-    "30 Heritage Hills in Washington Crossing — listing photography for Madeline Jones, April 2021.",
+    "Real estate photography of 30 Heritage Hills, a brick-front townhome with a two-car garage and a wooded rear deck in Washington Crossing, PA, listed by Madeline Jones. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Madeline Jones's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 30 Heritage Hills for Madeline Jones in April 2021.",
+    "The photos show warm hardwood floors, a white kitchen opening onto the deck, a sunny home office and a wooded backyard view.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "30 Heritage Hills, Washington Crossing — photo 1"),
-    image("main", "02-photo-02.jpg", "30 Heritage Hills, Washington Crossing — photo 2"),
-    image("main", "03-photo-03.jpg", "30 Heritage Hills, Washington Crossing — photo 3"),
-    image("main", "04-photo-04.jpg", "30 Heritage Hills, Washington Crossing — photo 4"),
-    image("main", "05-photo-05.jpg", "30 Heritage Hills, Washington Crossing — photo 5"),
-    image("main", "06-photo-06.jpg", "30 Heritage Hills, Washington Crossing — photo 6"),
-    image("main", "07-photo-07.jpg", "30 Heritage Hills, Washington Crossing — photo 7"),
-    image("main", "08-photo-08.jpg", "30 Heritage Hills, Washington Crossing — photo 8"),
+    image("main", "01-photo-01.jpg", "Brick-front townhome with white two-car garage doors and landscaped front beds"),
+    image("main", "02-photo-02.jpg", "Dining area with a dark wood table, chandelier and hardwood floors beside white columns"),
+    image("main", "03-photo-03.jpg", "White kitchen with a wood-top island and sliding doors to the deck"),
+    image("main", "04-photo-04.jpg", "Rear deck with a grill and chairs overlooking wooded open space"),
+    image("main", "05-photo-05.jpg", "Home office with a desk, armchair and large bright windows"),
+    image("main", "06-photo-06.jpg", "Bathroom with a jetted tub and a glimpse into the adjoining bedroom"),
+    image("main", "07-photo-07.jpg", "Stone patio and fenced backyard bordered by trees"),
+    image("main", "08-photo-08.jpg", "Bedroom with a patterned bedspread, lamps and a large window"),
   ],
 };

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-bethlehem-december-2020",
-  "title": "A Home in Bethlehem — December 2020",
+  "title": "A Brick Estate with a Sweeping Staircase — Bethlehem",
   "type": "Commercial",
   "locality": "Bethlehem, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Bethlehem, photographed in December 2020.",
+  "description": "Photography of a brick estate with an arched entry, beamed family room and a sweeping spiral staircase in Bethlehem, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Bethlehem: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Bethlehem home in December 2020.",
+    "The photos show a brick exterior with an arched wood door, a family room with a vaulted beamed ceiling and a sweeping curved staircase."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Bethlehem — photo 1"
+          "alt": "Aerial view of the home and neighbourhood with a dusting of snow"
         },
         {
           "n": 15,
           "name": "photo-02",
-          "alt": "A home in Bethlehem — photo 2"
+          "alt": "Brick home with multiple garages"
         },
         {
           "n": 30,
           "name": "photo-03",
-          "alt": "A home in Bethlehem — photo 3"
+          "alt": "Arched wood front door set in brick"
         },
         {
           "n": 44,
           "name": "photo-04",
-          "alt": "A home in Bethlehem — photo 4"
+          "alt": "Bedroom with French doors and a TV stand"
         },
         {
           "n": 59,
           "name": "photo-05",
-          "alt": "A home in Bethlehem — photo 5"
+          "alt": "Lower-level room with round porthole windows"
         },
         {
           "n": 73,
           "name": "photo-06",
-          "alt": "A home in Bethlehem — photo 6"
+          "alt": "Family room with a vaulted beamed ceiling and blue sectional"
         },
         {
           "n": 88,
           "name": "photo-07",
-          "alt": "A home in Bethlehem — photo 7"
+          "alt": "Sweeping spiral staircase beside arched wood doors"
         },
         {
           "n": 102,
           "name": "photo-08",
-          "alt": "A home in Bethlehem — photo 8"
+          "alt": "Upstairs landing with a small table and railing"
         }
       ]
     }

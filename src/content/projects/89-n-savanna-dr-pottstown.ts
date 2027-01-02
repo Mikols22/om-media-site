@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "89-n-savanna-dr-pottstown",
   title: "89 N Savanna Dr, Pottstown",
   description:
-    "89 N Savanna Dr in Pottstown — listing photography for Ali Jankowski, April 2021.",
+    "Real estate photography of 89 N Savanna Dr, a colonial townhome with red shutters, hardwood floors and open green space behind it in Pottstown, PA, listed by Ali Jankowski. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Ali Jankowski's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 89 N Savanna Dr for Ali Jankowski in April 2021.",
+    "The home features an open living and dining area with hardwood floors, a kitchen with wood cabinetry and a wide open lawn out back.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "89 N Savanna Dr, Pottstown — photo 1"),
-    image("main", "02-photo-02.jpg", "89 N Savanna Dr, Pottstown — photo 2"),
-    image("main", "03-photo-03.jpg", "89 N Savanna Dr, Pottstown — photo 3"),
-    image("main", "04-photo-04.jpg", "89 N Savanna Dr, Pottstown — photo 4"),
-    image("main", "05-photo-05.jpg", "89 N Savanna Dr, Pottstown — photo 5"),
-    image("main", "06-photo-06.jpg", "89 N Savanna Dr, Pottstown — photo 6"),
-    image("main", "07-photo-07.jpg", "89 N Savanna Dr, Pottstown — photo 7"),
-    image("main", "08-photo-08.jpg", "89 N Savanna Dr, Pottstown — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial townhome with red shutters, a garage and front landscaping"),
+    image("main", "02-photo-02.jpg", "Living room with blue sofas, hardwood floors and a gallery wall of framed photos"),
+    image("main", "03-photo-03.jpg", "Dining area with a wood table beside the living room"),
+    image("main", "04-photo-04.jpg", "Kitchen with wood cabinets, dark appliances and a view into the family room"),
+    image("main", "05-photo-05.jpg", "Bathroom with a soaking tub and glass shower"),
+    image("main", "06-photo-06.jpg", "Bathroom with a chevron shower curtain and white vanity"),
+    image("main", "07-photo-07.jpg", "Laundry area with wood cabinetry and a washer"),
+    image("main", "08-photo-08.jpg", "Wide open green lawn under a blue sky behind the home"),
   ],
 };

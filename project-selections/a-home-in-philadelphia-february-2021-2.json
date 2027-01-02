@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-february-2021-2",
-  "title": "A Home in Philadelphia — February 2021 (2)",
+  "title": "A Crisp Modern Home with a Butcher-Block Kitchen — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in February 2021.",
+  "description": "Photography of a crisp white modern home with a butcher-block kitchen island, subway tile and bright bedrooms in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia home in February 2021.",
+    "The photos show its white modern exterior, a kitchen with a wood island under woven pendants, white subway tile and light hardwood floors throughout."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "White modern home with a fenced front yard"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Kitchen with a butcher-block island and woven pendant lights"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "White kitchen cabinets with subway tile backsplash"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Lounge chair by sliding glass doors to a patio"
         },
         {
           "n": 16,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Bedroom with light hardwood floors and a small table"
         },
         {
           "n": 20,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Bedroom with built-in closet storage"
         },
         {
           "n": 24,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Bedroom with a desk area and large window"
         },
         {
           "n": 28,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Bathroom with white subway tile and a tub"
         }
       ]
     }

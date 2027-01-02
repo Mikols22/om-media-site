@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-doylestown-december-2020",
-  "title": "A Home in Doylestown — December 2020",
+  "title": "A Stone Farmhouse with Horse Pastures — Doylestown",
   "type": "Commercial",
   "locality": "Doylestown, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Doylestown, photographed in December 2020.",
+  "description": "Photography of a stone farmhouse with exposed stone interiors, outbuildings and fenced horse pastures in Doylestown, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Doylestown: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Doylestown farmhouse in December 2020.",
+    "The photos show the stone exterior in the snow, a room with exposed stone walls and a fireplace, a horse in the paddock and a cottage glowing at dusk."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Doylestown — photo 1"
+          "alt": "Stone farmhouse in the snow"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "A home in Doylestown — photo 2"
+          "alt": "Room with exposed stone walls and a fireplace"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "A home in Doylestown — photo 3"
+          "alt": "Barn overhang with a holiday wreath"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "A home in Doylestown — photo 4"
+          "alt": "Cape-style home with a snowy yard"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "A home in Doylestown — photo 5"
+          "alt": "Aerial view of the outbuildings in the snow"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "A home in Doylestown — photo 6"
+          "alt": "Horse in a fenced snowy pasture"
         },
         {
           "n": 41,
           "name": "photo-07",
-          "alt": "A home in Doylestown — photo 7"
+          "alt": "Garden with a small shed at sunset"
         },
         {
           "n": 48,
           "name": "photo-08",
-          "alt": "A home in Doylestown — photo 8"
+          "alt": "Cottage with glowing windows at dusk"
         }
       ]
     }

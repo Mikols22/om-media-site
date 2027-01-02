@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1001-n-3rd-st-philadelphia",
   title: "1001 N 3rd St, Philadelphia",
   description:
-    "1001 N 3rd St in Philadelphia — listing photography for Cary Simons, January 2021.",
+    "Real estate photography of 1001 N 3rd St, a brick townhome with a private balcony and a white kitchen near green space in Philadelphia, PA, listed by Cary Simons. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Cary Simons's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1001 N 3rd St for Cary Simons in January 2021.",
+    "The photos show the brick townhome row, a balcony with a grill, a bright white kitchen and the surrounding neighbourhood and park.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1001 N 3rd St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1001 N 3rd St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1001 N 3rd St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1001 N 3rd St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1001 N 3rd St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1001 N 3rd St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1001 N 3rd St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1001 N 3rd St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Row of brick townhomes on a street corner"),
+    image("main", "02-photo-02.jpg", "Balcony with a grill overlooking trees"),
+    image("main", "03-photo-03.jpg", "Bathroom with a double vanity and window"),
+    image("main", "04-photo-04.jpg", "Street view of the neighbourhood"),
+    image("main", "05-photo-05.jpg", "Green space near the home"),
+    image("main", "06-photo-06.jpg", "White kitchen with an island and pendant light"),
+    image("main", "07-photo-07.jpg", "Small balcony with black railing"),
+    image("main", "08-photo-08.jpg", "Park lawn with trees"),
   ],
 };

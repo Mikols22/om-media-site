@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "478-leverington-ave-philadelphia",
   title: "478 Leverington Ave, Philadelphia",
   description:
-    "478 Leverington Ave in Philadelphia — listing photography for Juliana Martell, March 2021.",
+    "Real estate photography of 478 Leverington Ave, a modern three-storey home with a front porch, open kitchen and fenced yard in Philadelphia, PA, listed by Juliana Martell. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Juliana Martell's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 478 Leverington Ave for Juliana Martell in March 2021.",
+    "The photos show a gas fireplace living room, an open dining area with pendant lights, a spa-style bath and a fenced backyard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "478 Leverington Ave, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "478 Leverington Ave, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "478 Leverington Ave, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "478 Leverington Ave, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "478 Leverington Ave, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "478 Leverington Ave, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "478 Leverington Ave, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "478 Leverington Ave, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Three-storey home with a covered front porch"),
+    image("main", "02-photo-02.jpg", "Living room with a blue fireplace wall and hardwood floors"),
+    image("main", "03-photo-03.jpg", "Dining area with a dark wood table under pendant lights"),
+    image("main", "04-photo-04.jpg", "Kitchen with a white counter and stainless range hood"),
+    image("main", "05-photo-05.jpg", "Bathroom with a soaking tub and glass shower"),
+    image("main", "06-photo-06.jpg", "Bathroom with a double vanity and glass shower"),
+    image("main", "07-photo-07.jpg", "Family room with a blue sectional and wall-mounted TV"),
+    image("main", "08-photo-08.jpg", "Rear of the home with a deck and fenced lawn"),
   ],
 };

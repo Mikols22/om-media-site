@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "69-w-ferry-street-new-hope",
   title: "69 W Ferry Street, New Hope",
   description:
-    "69 W Ferry Street in New Hope — listing photography for Jeff Lavine, February 2021.",
+    "Real estate photography of 69 W Ferry Street, a stone home with exposed ceiling beams, warm wood cabinetry and a spiral staircase in New Hope, PA, listed by Jeff Lavine. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Jeff Lavine's listing in February 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 69 W Ferry Street for Jeff Lavine in February 2021.",
+    "The photos feature a stone facade, beamed ceilings throughout, a kitchen with wood cabinetry and a wooden spiral staircase.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "69 W Ferry Street, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "69 W Ferry Street, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "69 W Ferry Street, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "69 W Ferry Street, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "69 W Ferry Street, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "69 W Ferry Street, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "69 W Ferry Street, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "69 W Ferry Street, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone home along a snowy street"),
+    image("main", "02-photo-02.jpg", "Living room with exposed beams and hardwood floors"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinets, beamed ceiling and an island"),
+    image("main", "04-photo-04.jpg", "Dining room with a round table, blue walls and copper curtains"),
+    image("main", "05-photo-05.jpg", "Sitting area with a window seat and colourful art"),
+    image("main", "06-photo-06.jpg", "Room with beamed ceiling and wall of white closets"),
+    image("main", "07-photo-07.jpg", "Wooden spiral staircase seen from above"),
+    image("main", "08-photo-08.jpg", "Snowy hillside and tracks near the home"),
   ],
 };

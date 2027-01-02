@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "511-red-oak-dr-elkins-park",
   title: "511 Red Oak Dr, Elkins Park",
   description:
-    "511 Red Oak Dr in Elkins Park — listing photography for Ali Jankowski, December 2020.",
+    "Real estate photography of 511 Red Oak Dr, a large home with a stone fireplace, rear deck and a lower-level bar in Elkins Park, PA, listed by Ali Jankowski. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Ali Jankowski's listing in December 2020: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 511 Red Oak Dr for Ali Jankowski in December 2020.",
+    "The photos show open living spaces with light hardwood floors, a stone fireplace, a deck overlooking woods and a home bar with red stools.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "511 Red Oak Dr, Elkins Park — photo 1"),
-    image("main", "02-photo-02.jpg", "511 Red Oak Dr, Elkins Park — photo 2"),
-    image("main", "03-photo-03.jpg", "511 Red Oak Dr, Elkins Park — photo 3"),
-    image("main", "04-photo-04.jpg", "511 Red Oak Dr, Elkins Park — photo 4"),
-    image("main", "05-photo-05.jpg", "511 Red Oak Dr, Elkins Park — photo 5"),
-    image("main", "06-photo-06.jpg", "511 Red Oak Dr, Elkins Park — photo 6"),
-    image("main", "07-photo-07.jpg", "511 Red Oak Dr, Elkins Park — photo 7"),
-    image("main", "08-photo-08.jpg", "511 Red Oak Dr, Elkins Park — photo 8"),
+    image("main", "01-photo-01.jpg", "Home with a two-car garage and long driveway"),
+    image("main", "02-photo-02.jpg", "Open living space with light hardwood floors and a china cabinet"),
+    image("main", "03-photo-03.jpg", "Living room with a stone fireplace and white sofas"),
+    image("main", "04-photo-04.jpg", "Rear deck with a table overlooking trees"),
+    image("main", "05-photo-05.jpg", "Bathroom with a jetted tub and double vanity"),
+    image("main", "06-photo-06.jpg", "Home office with wood cabinetry"),
+    image("main", "07-photo-07.jpg", "Home bar with red stools"),
+    image("main", "08-photo-08.jpg", "Rear of the home with a deck above the lawn"),
   ],
 };

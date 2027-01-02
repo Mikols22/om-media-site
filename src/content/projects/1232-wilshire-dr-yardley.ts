@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1232-wilshire-dr-yardley",
   title: "1232 Wilshire Dr, Yardley",
   description:
-    "1232 Wilshire Dr in Yardley — listing photography for Martin Millner, March 2021.",
+    "Real estate photography of 1232 Wilshire Dr, a stone-front colonial with an open kitchen and fireplace family room in Yardley, PA, listed by Martin Millner. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Martin Millner's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1232 Wilshire Dr for Martin Millner in March 2021.",
+    "The photos show a stone-trimmed entry, a kitchen with a blue island, a fireplace family room with a vaulted staircase and a twilight exterior.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1232 Wilshire Dr, Yardley — photo 1"),
-    image("main", "02-photo-02.jpg", "1232 Wilshire Dr, Yardley — photo 2"),
-    image("main", "03-photo-03.jpg", "1232 Wilshire Dr, Yardley — photo 3"),
-    image("main", "04-photo-04.jpg", "1232 Wilshire Dr, Yardley — photo 4"),
-    image("main", "05-photo-05.jpg", "1232 Wilshire Dr, Yardley — photo 5"),
-    image("main", "06-photo-06.jpg", "1232 Wilshire Dr, Yardley — photo 6"),
-    image("main", "07-photo-07.jpg", "1232 Wilshire Dr, Yardley — photo 7"),
-    image("main", "08-photo-08.jpg", "1232 Wilshire Dr, Yardley — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home with stone accents and a front lawn"),
+    image("main", "02-photo-02.jpg", "Front entry with a black door framed by stone"),
+    image("main", "03-photo-03.jpg", "Dining room with a crystal chandelier"),
+    image("main", "04-photo-04.jpg", "Kitchen with a blue island, farmhouse sink and view to the breakfast area"),
+    image("main", "05-photo-05.jpg", "Family room with a fireplace, ceiling fan and open staircase"),
+    image("main", "06-photo-06.jpg", "Sunny sitting room with patterned armchairs and a floor mirror"),
+    image("main", "07-photo-07.jpg", "Bedroom with a ceiling fan and neutral decor"),
+    image("main", "08-photo-08.jpg", "Colonial exterior glowing at twilight"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "242 Paxson Lane in Langhorne — listing photography for Martin Millner, March 2021.",
+  "description": "Real estate photography of 242 Paxson Lane, a classic two-storey colonial with a large rear deck and wide lawn in Langhorne, PA, listed by Martin Millner. Photographed by OM Media.",
   "intro": [
-    "Photographed for Martin Millner's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 242 Paxson Lane for Martin Millner in March 2021.",
+    "The photos show a rich jewel-toned study, a kitchen with stainless appliances and tile backsplash, warm bedrooms and a spacious deck overlooking the backyard."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "242 Paxson Lane, Langhorne — photo 1"
+          "alt": "Two-storey colonial with a broad front lawn and mature trees"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "242 Paxson Lane, Langhorne — photo 2"
+          "alt": "Study with rich patterned wallpaper, leather seating and a lantern light"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "242 Paxson Lane, Langhorne — photo 3"
+          "alt": "Kitchen with wood cabinetry, stainless appliances and a tiled backsplash"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "242 Paxson Lane, Langhorne — photo 4"
+          "alt": "Bedroom with a sleigh bed, ceiling fan and warm gold walls"
         },
         {
           "n": 22,
           "name": "photo-05",
-          "alt": "242 Paxson Lane, Langhorne — photo 5"
+          "alt": "Bedroom with sage walls and a golden bedspread"
         },
         {
           "n": 27,
           "name": "photo-06",
-          "alt": "242 Paxson Lane, Langhorne — photo 6"
+          "alt": "Primary bedroom with a sleigh bed and blue bedding"
         },
         {
           "n": 33,
           "name": "photo-07",
-          "alt": "242 Paxson Lane, Langhorne — photo 7"
+          "alt": "Rear deck with outdoor dining sets"
         },
         {
           "n": 38,
           "name": "photo-08",
-          "alt": "242 Paxson Lane, Langhorne — photo 8"
+          "alt": "Back of the home with a large deck and green lawn"
         }
       ]
     }

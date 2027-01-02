@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6630 Stump Rd in Pipersville — listing photography for Doug Pearson, February 2021.",
+  "description": "Real estate photography of 6630 Stump Rd, a farmhouse with beamed ceilings, antique-filled rooms and a green-cabinet laundry in Pipersville, PA, listed by Doug Pearson. Photographed by OM Media.",
   "intro": [
-    "Photographed for Doug Pearson's listing in February 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 6630 Stump Rd for Doug Pearson in February 2021.",
+    "The photos show the farmhouse and outbuilding in the snow, rooms with exposed beams and oriental rugs, and charming antique-styled bedrooms."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "6630 Stump Rd, Pipersville — photo 1"
+          "alt": "Farmhouse and outbuilding on a snowy lot"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "6630 Stump Rd, Pipersville — photo 2"
+          "alt": "Yellow outbuilding beside the pool area"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "6630 Stump Rd, Pipersville — photo 3"
+          "alt": "Sitting room with a staircase, wood furniture and oriental rug"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "6630 Stump Rd, Pipersville — photo 4"
+          "alt": "Dining room with exposed beams and a long wood table"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "6630 Stump Rd, Pipersville — photo 5"
+          "alt": "Bedroom with an iron bed and framed art"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "6630 Stump Rd, Pipersville — photo 6"
+          "alt": "Bedroom with white bedding and antique furniture"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "6630 Stump Rd, Pipersville — photo 7"
+          "alt": "Laundry room with green cabinets and washer-dryer"
         },
         {
           "n": 29,
           "name": "photo-08",
-          "alt": "6630 Stump Rd, Pipersville — photo 8"
+          "alt": "Bathroom with a pedestal sink and framed mirror"
         }
       ]
     }

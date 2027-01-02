@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "407 Poplar St in Philadelphia — listing photography for Melanie Stecura, March 2021.",
+  "description": "Real estate photography of 407 Poplar St, a modern brick townhome with a chef's kitchen, garage and rooftop deck with skyline views in Philadelphia, PA, listed by Melanie Stecura. Photographed by OM Media.",
   "intro": [
-    "Photographed for Melanie Stecura's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 407 Poplar St for Melanie Stecura in March 2021.",
+    "The photos show bright open rooms with light hardwood floors, a dark-cabinet kitchen with stainless appliances and a rooftop deck facing the Center City skyline."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "407 Poplar St, Philadelphia — photo 1"
+          "alt": "Brick townhome entry with steps and a recessed front door"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "407 Poplar St, Philadelphia — photo 2"
+          "alt": "Open living space with light hardwood floors and a staircase"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "407 Poplar St, Philadelphia — photo 3"
+          "alt": "Kitchen with dark cabinets, a stainless range hood and breakfast bar"
         },
         {
           "n": 21,
           "name": "photo-04",
-          "alt": "407 Poplar St, Philadelphia — photo 4"
+          "alt": "Bright hallway with light hardwood floors"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "407 Poplar St, Philadelphia — photo 5"
+          "alt": "Bedroom with a closet, built-in shelving and window shades"
         },
         {
           "n": 34,
           "name": "photo-06",
-          "alt": "407 Poplar St, Philadelphia — photo 6"
+          "alt": "Open room with light hardwood floors and glass doors"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "407 Poplar St, Philadelphia — photo 7"
+          "alt": "Rooftop deck with views of the Philadelphia skyline"
         },
         {
           "n": 47,
           "name": "photo-08",
-          "alt": "407 Poplar St, Philadelphia — photo 8"
+          "alt": "Garage with a wood-toned door and an interior entry"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-yardley-march-2021",
-  "title": "A Home in Yardley — March 2021",
+  "title": "A Classic Colonial with a Timber Barn — Yardley",
   "type": "Commercial",
   "locality": "Yardley, Penn",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Yardley, photographed in March 2021.",
+  "description": "Photography of a classic white colonial with red shutters, beamed interiors, stone fireplaces and a post-and-beam barn in Yardley, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Yardley: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Yardley home in March 2021.",
+    "The photos highlight exposed ceiling beams, a stone fireplace, rich hardwood floors and a timber-frame barn with a chandelier."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Yardley — photo 1"
+          "alt": "White colonial with red shutters on a green lawn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Yardley — photo 2"
+          "alt": "Staircase with white balusters and a wood handrail"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A home in Yardley — photo 3"
+          "alt": "Room with exposed wood beams, a stone fireplace and hardwood floors"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A home in Yardley — photo 4"
+          "alt": "Living room with a fireplace and hardwood floors"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "A home in Yardley — photo 5"
+          "alt": "Upstairs hallway with a white railing and hardwood floors"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "A home in Yardley — photo 6"
+          "alt": "Bathroom with a wood vanity and tiled tub surround"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "A home in Yardley — photo 7"
+          "alt": "Side view of the house and outbuilding among trees"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "A home in Yardley — photo 8"
+          "alt": "Post-and-beam barn interior with a chandelier"
         }
       ]
     }

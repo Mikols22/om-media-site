@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "208-rockwood-path-new-hope",
   title: "208 Rockwood Path, New Hope",
   description:
-    "208 Rockwood Path in New Hope — listing photography for Linda Danese, January 2021.",
+    "Real estate photography of 208 Rockwood Path, a stately colonial with a curved drive, marble bath and stone patio on wooded grounds in New Hope, PA, listed by Linda Danese. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Linda Danese's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 208 Rockwood Path for Linda Danese in January 2021.",
+    "The photos show a wet bar with glass cabinetry, a striped-floor game room, a marble primary bath and a stone patio with outdoor dining.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "208 Rockwood Path, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "208 Rockwood Path, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "208 Rockwood Path, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "208 Rockwood Path, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "208 Rockwood Path, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "208 Rockwood Path, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "208 Rockwood Path, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "208 Rockwood Path, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home with a curved driveway and mature trees"),
+    image("main", "02-photo-02.jpg", "Wet bar with dark wood cabinets and glass doors"),
+    image("main", "03-photo-03.jpg", "Recreation room with a striped floor and fitness equipment"),
+    image("main", "04-photo-04.jpg", "Bathroom with a marble floor and double vanity"),
+    image("main", "05-photo-05.jpg", "Jetted tub by a window with swag curtains"),
+    image("main", "06-photo-06.jpg", "Aerial view of the home among trees"),
+    image("main", "07-photo-07.jpg", "Stone patio with an umbrella table and lanterns"),
+    image("main", "08-photo-08.jpg", "Covered entry with stone columns and a wreath"),
   ],
 };

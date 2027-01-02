@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-glenside-march-2021",
-  "title": "A Home in Glenside — March 2021",
+  "title": "A Wooded Retreat with a Screened Porch — Glenside",
   "type": "Commercial",
   "locality": "Glenside, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Glenside, photographed in March 2021.",
+  "description": "Photography of a home set among mature trees with a red front door, a granite-island kitchen and a screened porch in Glenside, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Glenside: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Glenside home in March 2021.",
+    "The photos show a wooded lot, a welcoming red door, a kitchen with dark wood cabinets and a granite island, and a screened porch for dining."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Glenside — photo 1"
+          "alt": "Home among mature trees on a snowy lawn"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Glenside — photo 2"
+          "alt": "Entry with a red front door and a framed map"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "A home in Glenside — photo 3"
+          "alt": "Kitchen with dark wood cabinets and a granite island"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "A home in Glenside — photo 4"
+          "alt": "Screened porch with a dining table and ceiling fan"
         },
         {
           "n": 17,
           "name": "photo-05",
-          "alt": "A home in Glenside — photo 5"
+          "alt": "Bathroom with a double vanity and tile wainscot"
         },
         {
           "n": 21,
           "name": "photo-06",
-          "alt": "A home in Glenside — photo 6"
+          "alt": "Bathroom with a soaking tub and glass shower"
         },
         {
           "n": 25,
           "name": "photo-07",
-          "alt": "A home in Glenside — photo 7"
+          "alt": "Lower-level workshop with shelving and exposed ceiling"
         },
         {
           "n": 29,
           "name": "photo-08",
-          "alt": "A home in Glenside — photo 8"
+          "alt": "Rear of the home seen across the wooded yard"
         }
       ]
     }

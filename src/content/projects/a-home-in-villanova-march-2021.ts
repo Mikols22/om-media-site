@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-villanova-march-2021",
-  title: "A Home in Villanova — March 2021",
+  title: "A Gracious Colonial with a Chef's Kitchen — Villanova",
   description:
-    "A home in Villanova, photographed in March 2021.",
+    "Photography of a gracious colonial with a chef's kitchen, tufted-headboard primary suite and curved staircase in Villanova, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Villanova: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Villanova home in March 2021.",
+    "Highlights include a cream kitchen with double ovens and an island, a primary bedroom with a chandelier and a graceful white staircase.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Villanova — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Villanova — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Villanova — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Villanova — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Villanova — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Villanova — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Villanova — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Villanova — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home with dormers set on a lawn among trees"),
+    image("main", "02-photo-02.jpg", "Bright bonus room with pink accents and modern seating"),
+    image("main", "03-photo-03.jpg", "Cream kitchen with double wall ovens, an island and pendant light"),
+    image("main", "04-photo-04.jpg", "Mudroom with built-in cubbies"),
+    image("main", "05-photo-05.jpg", "Primary bedroom with a tufted headboard and chandelier"),
+    image("main", "06-photo-06.jpg", "Bathroom with a double vanity and pink patterned wallpaper"),
+    image("main", "07-photo-07.jpg", "Decorative round mirror wall arrangement above a white console"),
+    image("main", "08-photo-08.jpg", "Curved white staircase seen through an archway"),
   ],
 };

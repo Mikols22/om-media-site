@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1310 Hope St in Philadelphia — listing photography for Nina Furia, March 2021.",
+  "description": "Real estate photography of 1310 Hope St, a modern townhome with a rooftop deck and skyline views in Philadelphia, PA, listed by Nina Furia. Photographed by OM Media.",
   "intro": [
-    "Photographed for Nina Furia's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1310 Hope St for Nina Furia in March 2021.",
+    "The photos show an open kitchen with dark cabinetry and stainless appliances, a whimsical forest-wallpaper bedroom and a rooftop deck with city views."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1310 Hope St, Philadelphia — photo 1"
+          "alt": "Modern townhome facade with garage and balconies"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "1310 Hope St, Philadelphia — photo 2"
+          "alt": "Living area with a navy accent wall and open kitchen"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "1310 Hope St, Philadelphia — photo 3"
+          "alt": "Kitchen with dark cabinetry, stainless appliances and a breakfast bar"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "1310 Hope St, Philadelphia — photo 4"
+          "alt": "Bedroom with birch forest wallpaper and a twin bed"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "1310 Hope St, Philadelphia — photo 5"
+          "alt": "Bathroom with a floating white vanity and tile walls"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "1310 Hope St, Philadelphia — photo 6"
+          "alt": "Balcony walkway with black railings beside neighbouring townhomes"
         },
         {
           "n": 36,
           "name": "photo-07",
-          "alt": "1310 Hope St, Philadelphia — photo 7"
+          "alt": "Rooftop deck with seating and city views"
         },
         {
           "n": 42,
           "name": "photo-08",
-          "alt": "1310 Hope St, Philadelphia — photo 8"
+          "alt": "Bathroom with a double vanity and glass shower"
         }
       ]
     }

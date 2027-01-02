@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "116 Cedarbrook Rd in Ardmore — listing photography for Carol Ogelsby, January 2021.",
+  "description": "Real estate photography of 116 Cedarbrook Rd, a stone-and-siding colonial with a grand piano living room, open kitchen and landscaped yard in Ardmore, PA, listed by Carol Ogelsby. Photographed by OM Media.",
   "intro": [
-    "Photographed for Carol Ogelsby's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 116 Cedarbrook Rd for Carol Ogelsby in January 2021.",
+    "The photos show a living room with a grand piano and blue velvet chairs, a kitchen with an island and pendants, and a charming stone entry with black shutters."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "116 Cedarbrook Rd, Ardmore — photo 1"
+          "alt": "Colonial home on a corner lot with a front lawn"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "116 Cedarbrook Rd, Ardmore — photo 2"
+          "alt": "Aerial view of the home in its tree-lined neighbourhood"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "116 Cedarbrook Rd, Ardmore — photo 3"
+          "alt": "Living room with blue velvet seating and a grand piano"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "116 Cedarbrook Rd, Ardmore — photo 4"
+          "alt": "Kitchen with a long island, pendant lights and dining seating"
         },
         {
           "n": 25,
           "name": "photo-05",
-          "alt": "116 Cedarbrook Rd, Ardmore — photo 5"
+          "alt": "Bedroom with a patterned rug and white bedding"
         },
         {
           "n": 31,
           "name": "photo-06",
-          "alt": "116 Cedarbrook Rd, Ardmore — photo 6"
+          "alt": "Blue accent hallway with a view of the staircase"
         },
         {
           "n": 37,
           "name": "photo-07",
-          "alt": "116 Cedarbrook Rd, Ardmore — photo 7"
+          "alt": "Rear of the home with a patio and lawn"
         },
         {
           "n": 43,
           "name": "photo-08",
-          "alt": "116 Cedarbrook Rd, Ardmore — photo 8"
+          "alt": "Stone entry with black shutters and a white portico"
         }
       ]
     }

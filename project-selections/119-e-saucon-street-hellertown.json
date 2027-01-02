@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "119 E Saucon Street in Hellertown — listing photography for Beth Danese, March 2021.",
+  "description": "Real estate photography of 119 E Saucon Street, a brick home with a white picket fence, exposed brick details and a covered porch in Hellertown, PA, listed by Beth Danese. Photographed by OM Media.",
   "intro": [
-    "Photographed for Beth Danese's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 119 E Saucon Street for Beth Danese in March 2021.",
+    "The photos show a cherry-cabinet kitchen, a bath with a clawfoot tub, an exposed brick wall and a furnished covered porch."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "119 E Saucon Street, Hellertown — photo 1"
+          "alt": "Brick home with a white picket fence on a tree-lined street"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "119 E Saucon Street, Hellertown — photo 2"
+          "alt": "Teal-painted staircase and hallway with hardwood floors"
         },
         {
           "n": 14,
           "name": "photo-03",
-          "alt": "119 E Saucon Street, Hellertown — photo 3"
+          "alt": "Living room with leather seating, pendant lights and hardwood floors"
         },
         {
           "n": 20,
           "name": "photo-04",
-          "alt": "119 E Saucon Street, Hellertown — photo 4"
+          "alt": "Kitchen with cherry cabinets, granite counters and a farmhouse sink"
         },
         {
           "n": 27,
           "name": "photo-05",
-          "alt": "119 E Saucon Street, Hellertown — photo 5"
+          "alt": "Bathroom with a clawfoot tub, glass shower and radiator"
         },
         {
           "n": 33,
           "name": "photo-06",
-          "alt": "119 E Saucon Street, Hellertown — photo 6"
+          "alt": "Bedroom with a dark headboard and soft grey walls"
         },
         {
           "n": 40,
           "name": "photo-07",
-          "alt": "119 E Saucon Street, Hellertown — photo 7"
+          "alt": "Turned wood balusters in front of an exposed brick wall"
         },
         {
           "n": 46,
           "name": "photo-08",
-          "alt": "119 E Saucon Street, Hellertown — photo 8"
+          "alt": "Covered porch with a ceiling fan and wicker seating"
         }
       ]
     }

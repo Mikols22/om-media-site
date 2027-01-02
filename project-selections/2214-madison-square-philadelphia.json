@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2214 Madison Square in Philadelphia — listing photography for Caryn Black, March 2021.",
+  "description": "Real estate photography of 2214 Madison Square, a red-brick rowhome with an arched entry, white kitchen and finished lower level in Philadelphia, PA, listed by Caryn Black. Photographed by OM Media.",
   "intro": [
-    "Photographed for Caryn Black's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2214 Madison Square for Caryn Black in March 2021.",
+    "The photos show a classic arched wooden door, a fireplace living room, a white kitchen with subway tile and a private patio."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2214 Madison Square, Philadelphia — photo 1"
+          "alt": "Red-brick rowhomes on a tree-lined block"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "2214 Madison Square, Philadelphia — photo 2"
+          "alt": "Arched wooden front door with a transom"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "2214 Madison Square, Philadelphia — photo 3"
+          "alt": "Living room with a fireplace, wall-mounted TV and hardwood floors"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "2214 Madison Square, Philadelphia — photo 4"
+          "alt": "Dining area with a chandelier and view into the kitchen"
         },
         {
           "n": 22,
           "name": "photo-05",
-          "alt": "2214 Madison Square, Philadelphia — photo 5"
+          "alt": "White kitchen with subway tile and stainless appliances"
         },
         {
           "n": 27,
           "name": "photo-06",
-          "alt": "2214 Madison Square, Philadelphia — photo 6"
+          "alt": "Staircase beside a dining nook with a round mirror"
         },
         {
           "n": 33,
           "name": "photo-07",
-          "alt": "2214 Madison Square, Philadelphia — photo 7"
+          "alt": "Finished lower level with laundry and stairs"
         },
         {
           "n": 38,
           "name": "photo-08",
-          "alt": "2214 Madison Square, Philadelphia — photo 8"
+          "alt": "Small rear patio with a bistro set"
         }
       ]
     }

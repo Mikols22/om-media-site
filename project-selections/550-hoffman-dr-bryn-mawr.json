@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "550 Hoffman Dr in Bryn Mawr — listing photography for Martin Millner, February 2021.",
+  "description": "Real estate photography of 550 Hoffman Dr, a contemporary home on a wooded hillside with a sunroom, home gym and walls of windows in Bryn Mawr, PA, listed by Martin Millner. Photographed by OM Media.",
   "intro": [
-    "Photographed for Martin Millner's listing in February 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 550 Hoffman Dr for Martin Millner in February 2021.",
+    "The photos show a wooded setting, living spaces with built-in shelving and sliding glass doors, a sunlit breakfast room and a home gym."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "550 Hoffman Dr, Bryn Mawr — photo 1"
+          "alt": "Contemporary home with a tiled roof set among trees"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "550 Hoffman Dr, Bryn Mawr — photo 2"
+          "alt": "Carved wood door panel in a bright hallway"
         },
         {
           "n": 19,
           "name": "photo-03",
-          "alt": "550 Hoffman Dr, Bryn Mawr — photo 3"
+          "alt": "Living room with sculptural wood chairs and sliding glass doors"
         },
         {
           "n": 28,
           "name": "photo-04",
-          "alt": "550 Hoffman Dr, Bryn Mawr — photo 4"
+          "alt": "Room with black bookcases, a desk and large windows"
         },
         {
           "n": 38,
           "name": "photo-05",
-          "alt": "550 Hoffman Dr, Bryn Mawr — photo 5"
+          "alt": "Bedroom with a home office area and white shelving"
         },
         {
           "n": 47,
           "name": "photo-06",
-          "alt": "550 Hoffman Dr, Bryn Mawr — photo 6"
+          "alt": "Sunlit breakfast room with a wood table and tall windows"
         },
         {
           "n": 56,
           "name": "photo-07",
-          "alt": "550 Hoffman Dr, Bryn Mawr — photo 7"
+          "alt": "Home gym with framed artwork and a squat rack"
         },
         {
           "n": 65,
           "name": "photo-08",
-          "alt": "550 Hoffman Dr, Bryn Mawr — photo 8"
+          "alt": "Dining area with a table beside bright windows"
         }
       ]
     }

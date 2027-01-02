@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6 Woodstream Court in Lambertville — listing photography for Beth Danese, January 2021.",
+  "description": "Real estate photography of 6 Woodstream Court, a home with a vaulted primary bedroom, fireplace living room and wooded rear deck in Lambertville, NJ, listed by Beth Danese. Photographed by OM Media.",
   "intro": [
-    "Photographed for Beth Danese's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 6 Woodstream Court for Beth Danese in January 2021.",
+    "The photos show a bedroom with a vaulted ceiling and large windows, a fireplace living room, a colourful sitting room and a deck overlooking the woods."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "6 Woodstream Court, Lambertville — photo 1"
+          "alt": "Vaulted bedroom with pale blue walls and large windows"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "6 Woodstream Court, Lambertville — photo 2"
+          "alt": "Living room with a lit fireplace and white mantel"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "6 Woodstream Court, Lambertville — photo 3"
+          "alt": "Dining room with a chandelier and dark wood table"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "6 Woodstream Court, Lambertville — photo 4"
+          "alt": "Breakfast nook with a round table and sliding doors"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "6 Woodstream Court, Lambertville — photo 5"
+          "alt": "Sitting room with a colourful patchwork sofa"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "6 Woodstream Court, Lambertville — photo 6"
+          "alt": "Rear deck overlooking woodland"
         },
         {
           "n": 38,
           "name": "photo-07",
-          "alt": "6 Woodstream Court, Lambertville — photo 7"
+          "alt": "Detached garage and driveway among trees"
         },
         {
           "n": 44,
           "name": "photo-08",
-          "alt": "6 Woodstream Court, Lambertville — photo 8"
+          "alt": "Home with landscaped front beds"
         }
       ]
     }

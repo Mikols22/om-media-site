@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "89 N Savanna Dr in Pottstown — listing photography for Ali Jankowski, April 2021.",
+  "description": "Real estate photography of 89 N Savanna Dr, a colonial townhome with red shutters, hardwood floors and open green space behind it in Pottstown, PA, listed by Ali Jankowski. Photographed by OM Media.",
   "intro": [
-    "Photographed for Ali Jankowski's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 89 N Savanna Dr for Ali Jankowski in April 2021.",
+    "The home features an open living and dining area with hardwood floors, a kitchen with wood cabinetry and a wide open lawn out back."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "89 N Savanna Dr, Pottstown — photo 1"
+          "alt": "Colonial townhome with red shutters, a garage and front landscaping"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "89 N Savanna Dr, Pottstown — photo 2"
+          "alt": "Living room with blue sofas, hardwood floors and a gallery wall of framed photos"
         },
         {
           "n": 6,
           "name": "photo-03",
-          "alt": "89 N Savanna Dr, Pottstown — photo 3"
+          "alt": "Dining area with a wood table beside the living room"
         },
         {
           "n": 9,
           "name": "photo-04",
-          "alt": "89 N Savanna Dr, Pottstown — photo 4"
+          "alt": "Kitchen with wood cabinets, dark appliances and a view into the family room"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "89 N Savanna Dr, Pottstown — photo 5"
+          "alt": "Bathroom with a soaking tub and glass shower"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "89 N Savanna Dr, Pottstown — photo 6"
+          "alt": "Bathroom with a chevron shower curtain and white vanity"
         },
         {
           "n": 17,
           "name": "photo-07",
-          "alt": "89 N Savanna Dr, Pottstown — photo 7"
+          "alt": "Laundry area with wood cabinetry and a washer"
         },
         {
           "n": 20,
           "name": "photo-08",
-          "alt": "89 N Savanna Dr, Pottstown — photo 8"
+          "alt": "Wide open green lawn under a blue sky behind the home"
         }
       ]
     }

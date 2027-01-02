@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-bethlehem-december-2020",
-  title: "A Home in Bethlehem — December 2020",
+  title: "A Brick Estate with a Sweeping Staircase — Bethlehem",
   description:
-    "A home in Bethlehem, photographed in December 2020.",
+    "Photography of a brick estate with an arched entry, beamed family room and a sweeping spiral staircase in Bethlehem, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Bethlehem: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Bethlehem home in December 2020.",
+    "The photos show a brick exterior with an arched wood door, a family room with a vaulted beamed ceiling and a sweeping curved staircase.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Bethlehem — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Bethlehem — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Bethlehem — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Bethlehem — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Bethlehem — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Bethlehem — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Bethlehem — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Bethlehem — photo 8"),
+    image("main", "01-photo-01.jpg", "Aerial view of the home and neighbourhood with a dusting of snow"),
+    image("main", "02-photo-02.jpg", "Brick home with multiple garages"),
+    image("main", "03-photo-03.jpg", "Arched wood front door set in brick"),
+    image("main", "04-photo-04.jpg", "Bedroom with French doors and a TV stand"),
+    image("main", "05-photo-05.jpg", "Lower-level room with round porthole windows"),
+    image("main", "06-photo-06.jpg", "Family room with a vaulted beamed ceiling and blue sectional"),
+    image("main", "07-photo-07.jpg", "Sweeping spiral staircase beside arched wood doors"),
+    image("main", "08-photo-08.jpg", "Upstairs landing with a small table and railing"),
   ],
 };

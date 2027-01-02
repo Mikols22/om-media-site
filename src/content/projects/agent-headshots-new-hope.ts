@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "agent-headshots-new-hope",
   title: "Agent Headshots — Keller Williams",
   description:
-    "Headshots for Keller Williams agents, shot in front of bookshelves for a warmer look.",
+    "Professional headshots of Keller Williams real estate agents in New Hope, PA, photographed by OM Media in front of bookshelves for a warm, approachable look.",
   type: "Commercial",
 
   shoots: [
@@ -42,12 +42,13 @@ export const project: Project = {
   ],
 
   intro: [
-    "A softer setting than a plain backdrop — a library wall, out of focus — gives these agent portraits a little more character.",
+    "OM Media photographed these headshots for Keller Williams agents in New Hope.",
+    "The portraits use soft light and a bookshelf backdrop for a warm, polished feel.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "Agent Headshots — Keller Williams — photo 1"),
-    image("main", "02-photo-02.jpg", "Agent Headshots — Keller Williams — photo 2"),
-    image("main", "03-photo-03.jpg", "Agent Headshots — Keller Williams — photo 3"),
+    image("main", "01-photo-01.jpg", "Agent headshot in a dark suit in front of bookshelves"),
+    image("main", "02-photo-02.jpg", "Agent headshot with glasses against a soft background"),
+    image("main", "03-photo-03.jpg", "Group portrait of five agents in dark attire"),
   ],
 };

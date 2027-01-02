@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "6279-pa-412-riegelsville",
   title: "6279 PA-412, Riegelsville",
   description:
-    "6279 PA-412 in Riegelsville — listing photography for Ali Jankowski, February 2021.",
+    "Real estate photography of 6279 PA-412, a home with exposed timber framing, stone walls and open farmland views in Riegelsville, PA, listed by Ali Jankowski. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Ali Jankowski's listing in February 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 6279 PA-412 for Ali Jankowski in February 2021.",
+    "The photos show timber-frame beams, a stone accent wall, a white kitchen with stainless appliances and aerial views over snowy fields.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "6279 PA-412, Riegelsville — photo 1"),
-    image("main", "02-photo-02.jpg", "6279 PA-412, Riegelsville — photo 2"),
-    image("main", "03-photo-03.jpg", "6279 PA-412, Riegelsville — photo 3"),
-    image("main", "04-photo-04.jpg", "6279 PA-412, Riegelsville — photo 4"),
-    image("main", "05-photo-05.jpg", "6279 PA-412, Riegelsville — photo 5"),
-    image("main", "06-photo-06.jpg", "6279 PA-412, Riegelsville — photo 6"),
-    image("main", "07-photo-07.jpg", "6279 PA-412, Riegelsville — photo 7"),
-    image("main", "08-photo-08.jpg", "6279 PA-412, Riegelsville — photo 8"),
+    image("main", "01-photo-01.jpg", "Entry hall with white doors and a lantern light"),
+    image("main", "02-photo-02.jpg", "Room with exposed wood beams and glass doors"),
+    image("main", "03-photo-03.jpg", "Open space with timber framing and a staircase"),
+    image("main", "04-photo-04.jpg", "White kitchen with a range and stainless hood"),
+    image("main", "05-photo-05.jpg", "Bathroom with a soaking tub beneath a stone wall"),
+    image("main", "06-photo-06.jpg", "Home with dormers in a snowy landscape"),
+    image("main", "07-photo-07.jpg", "Aerial view of snowy farmland around the property"),
+    image("main", "08-photo-08.jpg", "Home seen from the road in winter"),
   ],
 };

@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "110 Windover Ln in Doylestown — listing photography for Jeff Lavine, December 2020.",
+  "description": "Real estate photography of 110 Windover Ln, a home on a wooded lot with a gallery-wall family room, four-poster bedroom and home gym in Doylestown, PA, listed by Jeff Lavine. Photographed by OM Media.",
   "intro": [
-    "Photographed for Jeff Lavine's listing in December 2020: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 110 Windover Ln for Jeff Lavine in December 2020.",
+    "The photos show a tree-lined drive, a vaulted family room with a gallery wall and skylights, restful bedrooms and a home gym."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "110 Windover Ln, Doylestown — photo 1"
+          "alt": "Tree-lined driveway leading to the home"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "110 Windover Ln, Doylestown — photo 2"
+          "alt": "Foyer with a white staircase and glass front door"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "110 Windover Ln, Doylestown — photo 3"
+          "alt": "Carved antique wood cabinet detail"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "110 Windover Ln, Doylestown — photo 4"
+          "alt": "Vaulted family room with a gallery wall and skylights"
         },
         {
           "n": 30,
           "name": "photo-05",
-          "alt": "110 Windover Ln, Doylestown — photo 5"
+          "alt": "Bedroom with a four-poster bed and hardwood floors"
         },
         {
           "n": 37,
           "name": "photo-06",
-          "alt": "110 Windover Ln, Doylestown — photo 6"
+          "alt": "Bedroom with light blue walls and a TV"
         },
         {
           "n": 44,
           "name": "photo-07",
-          "alt": "110 Windover Ln, Doylestown — photo 7"
+          "alt": "Home gym with exercise equipment"
         },
         {
           "n": 51,
           "name": "photo-08",
-          "alt": "110 Windover Ln, Doylestown — photo 8"
+          "alt": "Home at the end of a wooded driveway"
         }
       ]
     }

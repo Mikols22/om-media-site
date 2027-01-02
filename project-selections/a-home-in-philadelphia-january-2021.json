@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-january-2021",
-  "title": "A Home in Philadelphia — January 2021",
+  "title": "A Garden-Courtyard Condo — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in January 2021.",
+  "description": "Photography of a condo with a cherry-cabinet kitchen and hardwood floors in a building with a landscaped courtyard in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia condo in January 2021.",
+    "The photos show a cherry-wood kitchen with stainless appliances, a sunny hardwood living space and a lush courtyard garden with a water feature."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Bathroom with a cherry vanity and mirror"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Kitchen with cherry cabinets, stainless refrigerator and courtyard view"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Bathroom with a glass-enclosed shower"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Empty room with yellow walls and hardwood floors"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Courtyard walkway with plantings"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Courtyard garden with a linear water feature"
         },
         {
           "n": 27,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Looking up at the courtyard between building wings"
         },
         {
           "n": 31,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Modern condo building exterior on a sunny day"
         }
       ]
     }

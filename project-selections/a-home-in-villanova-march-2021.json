@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-villanova-march-2021",
-  "title": "A Home in Villanova — March 2021",
+  "title": "A Gracious Colonial with a Chef's Kitchen — Villanova",
   "type": "Commercial",
   "locality": "Villanova, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Villanova, photographed in March 2021.",
+  "description": "Photography of a gracious colonial with a chef's kitchen, tufted-headboard primary suite and curved staircase in Villanova, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Villanova: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Villanova home in March 2021.",
+    "Highlights include a cream kitchen with double ovens and an island, a primary bedroom with a chandelier and a graceful white staircase."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Villanova — photo 1"
+          "alt": "Colonial home with dormers set on a lawn among trees"
         },
         {
           "n": 10,
           "name": "photo-02",
-          "alt": "A home in Villanova — photo 2"
+          "alt": "Bright bonus room with pink accents and modern seating"
         },
         {
           "n": 20,
           "name": "photo-03",
-          "alt": "A home in Villanova — photo 3"
+          "alt": "Cream kitchen with double wall ovens, an island and pendant light"
         },
         {
           "n": 29,
           "name": "photo-04",
-          "alt": "A home in Villanova — photo 4"
+          "alt": "Mudroom with built-in cubbies"
         },
         {
           "n": 38,
           "name": "photo-05",
-          "alt": "A home in Villanova — photo 5"
+          "alt": "Primary bedroom with a tufted headboard and chandelier"
         },
         {
           "n": 47,
           "name": "photo-06",
-          "alt": "A home in Villanova — photo 6"
+          "alt": "Bathroom with a double vanity and pink patterned wallpaper"
         },
         {
           "n": 57,
           "name": "photo-07",
-          "alt": "A home in Villanova — photo 7"
+          "alt": "Decorative round mirror wall arrangement above a white console"
         },
         {
           "n": 66,
           "name": "photo-08",
-          "alt": "A home in Villanova — photo 8"
+          "alt": "Curved white staircase seen through an archway"
         }
       ]
     }

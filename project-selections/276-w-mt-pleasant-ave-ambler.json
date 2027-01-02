@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "276 W Mt Pleasant Ave in Ambler — listing photography for Wendie Steffens, January 2021.",
+  "description": "Real estate photography of 276 W Mt Pleasant Ave, an elegant home with marble floors, a white chef's kitchen and a clawfoot-tub bath in Ambler, PA, listed by Wendie Steffens. Photographed by OM Media.",
   "intro": [
-    "Photographed for Wendie Steffens's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 276 W Mt Pleasant Ave for Wendie Steffens in January 2021.",
+    "The photos show a marble-floored foyer with a chandelier, a white kitchen with a hearth, a fireplace family room and a bath with a clawfoot tub."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "276 W Mt Pleasant Ave, Ambler — photo 1"
+          "alt": "Marble-floored foyer with a chandelier and arched doors"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "276 W Mt Pleasant Ave, Ambler — photo 2"
+          "alt": "Dining room with a round table and tall windows"
         },
         {
           "n": 9,
           "name": "photo-03",
-          "alt": "276 W Mt Pleasant Ave, Ambler — photo 3"
+          "alt": "White kitchen with marble island and a stone hearth"
         },
         {
           "n": 13,
           "name": "photo-04",
-          "alt": "276 W Mt Pleasant Ave, Ambler — photo 4"
+          "alt": "Family room with a fireplace and grey seating"
         },
         {
           "n": 18,
           "name": "photo-05",
-          "alt": "276 W Mt Pleasant Ave, Ambler — photo 5"
+          "alt": "Bathroom with a clawfoot tub and arched window"
         },
         {
           "n": 22,
           "name": "photo-06",
-          "alt": "276 W Mt Pleasant Ave, Ambler — photo 6"
+          "alt": "Bedroom with a starburst ceiling and pink accents"
         },
         {
           "n": 26,
           "name": "photo-07",
-          "alt": "276 W Mt Pleasant Ave, Ambler — photo 7"
+          "alt": "Writing desk with an upholstered chair"
         },
         {
           "n": 30,
           "name": "photo-08",
-          "alt": "276 W Mt Pleasant Ave, Ambler — photo 8"
+          "alt": "Tall wood built-in cabinetry with a chandelier"
         }
       ]
     }

@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "256-thompson-mill-rd-new-hope",
   title: "256 Thompson Mill Rd, New Hope",
   description:
-    "256 Thompson Mill Rd in New Hope — listing photography for Caryn Black, February 2021.",
+    "Real estate photography of 256 Thompson Mill Rd, a stone home with a red barn and a log cabin on wooded land with valley views in New Hope, PA, listed by Caryn Black. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Caryn Black's listing in February 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 256 Thompson Mill Rd for Caryn Black in February 2021.",
+    "Winter photos capture the stone-and-wood main house, a red barn, a rustic log cabin and wide views over the valley.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "256 Thompson Mill Rd, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "256 Thompson Mill Rd, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "256 Thompson Mill Rd, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "256 Thompson Mill Rd, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "256 Thompson Mill Rd, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "256 Thompson Mill Rd, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "256 Thompson Mill Rd, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "256 Thompson Mill Rd, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Stone home with wood siding in the snow"),
+    image("main", "02-photo-02.jpg", "Red barn with a covered entry among trees"),
+    image("main", "03-photo-03.jpg", "Stone corner of the home against a winter sky"),
+    image("main", "04-photo-04.jpg", "Aerial view over the wooded valley"),
+    image("main", "05-photo-05.jpg", "Red barn doors with stone and wood detailing"),
+    image("main", "06-photo-06.jpg", "Snowy woodland with long tree shadows"),
+    image("main", "07-photo-07.jpg", "Log cabin set among snowy trees"),
+    image("main", "08-photo-08.jpg", "Rustic log cabin with a covered porch"),
   ],
 };

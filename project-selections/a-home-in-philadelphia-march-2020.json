@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-march-2020",
-  "title": "A Home in Philadelphia — March 2020",
+  "title": "A Moody Designer High-Rise Condo — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in March 2020.",
+  "description": "Photography of a high-rise condo with dramatic black walls, crystal chandeliers and city views in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia condo in March 2020.",
+    "The photos show a living room with black walls, crystal chandeliers and bold artwork, tall windows with city views and a bright bedroom with coral prints."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Living room with black walls, crystal chandelier and bold art"
         },
         {
           "n": 3,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Living and dining area with city views"
         },
         {
           "n": 5,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Seating area with crystal chandelier"
         },
         {
           "n": 7,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "White sofa beneath a large abstract painting"
         },
         {
           "n": 10,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Tall window looking toward city buildings"
         },
         {
           "n": 12,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Bedroom with coral prints and a window view"
         },
         {
           "n": 14,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Built-in desk nook with a blue chair"
         },
         {
           "n": 16,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Entry with a round mirror and black walls"
         }
       ]
     }

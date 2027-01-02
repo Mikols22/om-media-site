@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-ambler-march-2021",
-  "title": "A Home in Ambler — March 2021",
+  "title": "A Bright Brick Townhome — Ambler",
   "type": "Commercial",
   "locality": "Ambler, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Ambler, photographed in March 2021.",
+  "description": "Photography of a brick-front townhome with a two-sided fireplace, hardwood floors and a cherry-cabinet kitchen in Ambler, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Ambler: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Ambler townhome in March 2021.",
+    "The photos show an open main floor with rich hardwood floors, a stone-faced fireplace, a kitchen with an island and a modern bath."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Ambler — photo 1"
+          "alt": "Row of brick-front townhomes with garages"
         },
         {
           "n": 9,
           "name": "photo-02",
-          "alt": "A home in Ambler — photo 2"
+          "alt": "View from beneath the deck onto the backyard"
         },
         {
           "n": 16,
           "name": "photo-03",
-          "alt": "A home in Ambler — photo 3"
+          "alt": "Staircase with white railings and hardwood treads"
         },
         {
           "n": 24,
           "name": "photo-04",
-          "alt": "A home in Ambler — photo 4"
+          "alt": "Open living area with a stone-faced fireplace and hardwood floors"
         },
         {
           "n": 31,
           "name": "photo-05",
-          "alt": "A home in Ambler — photo 5"
+          "alt": "Dining area with a chandelier and view to the stairs"
         },
         {
           "n": 39,
           "name": "photo-06",
-          "alt": "A home in Ambler — photo 6"
+          "alt": "Kitchen with cherry cabinets and a granite island"
         },
         {
           "n": 46,
           "name": "photo-07",
-          "alt": "A home in Ambler — photo 7"
+          "alt": "Bedroom with neutral carpet and a ceiling fan"
         },
         {
           "n": 54,
           "name": "photo-08",
-          "alt": "A home in Ambler — photo 8"
+          "alt": "Bathroom with a dark double vanity and glass shower"
         }
       ]
     }

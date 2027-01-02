@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A Victorian house in Newtown with a new addition by Joel Petty — the restored front and a modern kitchen behind.",
+  "description": "Architecture photography of a Victorian home in Newtown, PA, with a restored front porch and a new rear addition with a modern kitchen by Joel Petty, photographed by OM Media.",
   "intro": [
-    "The old front kept intact, with a new wing behind it holding a bright kitchen and living space."
+    "OM Media photographed this Newtown Victorian for Joel Petty in January 2021.",
+    "The photos show the restored porch facade, a bright new kitchen with a long island and ceiling beams, comfortable living rooms and the addition under construction."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Victorian and Its Addition — Newtown — photo 1"
+          "alt": "Victorian home with a wraparound front porch"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A Victorian and Its Addition — Newtown — photo 2"
+          "alt": "New kitchen with a long island, stools and pendant lights"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "A Victorian and Its Addition — Newtown — photo 3"
+          "alt": "White kitchen with wood ceiling beams and stainless appliances"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "A Victorian and Its Addition — Newtown — photo 4"
+          "alt": "Family room with an orange chair, TV and view into the kitchen"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "A Victorian and Its Addition — Newtown — photo 5"
+          "alt": "Living room with white sofas and a chandelier"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "A Victorian and Its Addition — Newtown — photo 6"
+          "alt": "New detached garage and site work behind the home"
         },
         {
           "n": 30,
           "name": "photo-07",
-          "alt": "A Victorian and Its Addition — Newtown — photo 7"
+          "alt": "Addition interior under construction with a new staircase"
         },
         {
           "n": 35,
           "name": "photo-08",
-          "alt": "A Victorian and Its Addition — Newtown — photo 8"
+          "alt": "Sitting room with a white sofa and gilded mirror"
         }
       ]
     }

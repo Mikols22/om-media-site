@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "5074-upper-mountain-rd-holicong",
   title: "5074 Upper Mountain Rd, Holicong",
   description:
-    "5074 Upper Mountain Rd in Holicong — listing photography for Dana Lansing, October 2020.",
+    "Real estate photography of 5074 Upper Mountain Rd, a country property with barns, mature trees and a beamed kitchen in Holicong, PA, listed by Dana Lansing. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Dana Lansing's listing in October 2020: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 5074 Upper Mountain Rd for Dana Lansing in October 2020.",
+    "The photos show wide lawns under mature trees, a barn and outbuildings, a wood-beamed kitchen and a Palladian window over the stair.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "5074 Upper Mountain Rd, Holicong — photo 1"),
-    image("main", "02-photo-02.jpg", "5074 Upper Mountain Rd, Holicong — photo 2"),
-    image("main", "03-photo-03.jpg", "5074 Upper Mountain Rd, Holicong — photo 3"),
-    image("main", "04-photo-04.jpg", "5074 Upper Mountain Rd, Holicong — photo 4"),
-    image("main", "05-photo-05.jpg", "5074 Upper Mountain Rd, Holicong — photo 5"),
-    image("main", "06-photo-06.jpg", "5074 Upper Mountain Rd, Holicong — photo 6"),
-    image("main", "07-photo-07.jpg", "5074 Upper Mountain Rd, Holicong — photo 7"),
-    image("main", "08-photo-08.jpg", "5074 Upper Mountain Rd, Holicong — photo 8"),
+    image("main", "01-photo-01.jpg", "Wide lawn with mature trees"),
+    image("main", "02-photo-02.jpg", "Barn and outbuildings beyond a green lawn"),
+    image("main", "03-photo-03.jpg", "Aerial view of the property and countryside"),
+    image("main", "04-photo-04.jpg", "Grey barn on the lawn"),
+    image("main", "05-photo-05.jpg", "Kitchen with wood beams and cabinetry"),
+    image("main", "06-photo-06.jpg", "Bathroom with patterned wallpaper"),
+    image("main", "07-photo-07.jpg", "Bedroom with a four-poster bed"),
+    image("main", "08-photo-08.jpg", "Staircase with a Palladian window and leather seating"),
   ],
 };

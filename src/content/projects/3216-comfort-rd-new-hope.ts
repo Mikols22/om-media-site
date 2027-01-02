@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "3216-comfort-rd-new-hope",
   title: "3216 Comfort Rd, New Hope",
   description:
-    "3216 Comfort Rd in New Hope — listing photography for Linda Danese, January 2021.",
+    "Real estate photography of 3216 Comfort Rd, a spacious home with wraparound porches, a game room and wooded grounds in New Hope, PA, listed by Linda Danese. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Linda Danese's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 3216 Comfort Rd for Linda Danese in January 2021.",
+    "The photos show a yellow home with double porches, a vaulted living room, a billiards room and wooded grounds seen from the air.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "3216 Comfort Rd, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "3216 Comfort Rd, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "3216 Comfort Rd, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "3216 Comfort Rd, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "3216 Comfort Rd, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "3216 Comfort Rd, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "3216 Comfort Rd, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "3216 Comfort Rd, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Yellow home with double porches on a landscaped lawn"),
+    image("main", "02-photo-02.jpg", "Vaulted living room with neutral seating"),
+    image("main", "03-photo-03.jpg", "Game room with a pool table and sectional"),
+    image("main", "04-photo-04.jpg", "Backyard lawn bordered by woods"),
+    image("main", "05-photo-05.jpg", "Sitting room with a chandelier"),
+    image("main", "06-photo-06.jpg", "Front of the home from the road"),
+    image("main", "07-photo-07.jpg", "Wooded grounds with tall trees"),
+    image("main", "08-photo-08.jpg", "Aerial view of the home among trees"),
   ],
 };

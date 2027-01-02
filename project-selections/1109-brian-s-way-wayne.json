@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1109 Brian's Way in Wayne — listing photography for Carol Ogelsby, March 2021.",
+  "description": "Real estate photography of 1109 Brian's Way, a carriage-style home with skylights, a rear deck and a finished lower level in Wayne, PA, listed by Carol Ogelsby. Photographed by OM Media.",
   "intro": [
-    "Photographed for Carol Ogelsby's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1109 Brian's Way for Carol Ogelsby in March 2021.",
+    "The photos show an open dining area with a fireplace, a vaulted room with skylights and glass doors, and a deck backed by tall evergreens."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1109 Brian's Way, Wayne — photo 1"
+          "alt": "White home with a two-car garage and dormer windows"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "1109 Brian's Way, Wayne — photo 2"
+          "alt": "Dining area with a round table, fireplace and staircase"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "1109 Brian's Way, Wayne — photo 3"
+          "alt": "Vaulted room with skylights, hardwood floors and glass doors"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "1109 Brian's Way, Wayne — photo 4"
+          "alt": "Rear deck with white railings and tall evergreens"
         },
         {
           "n": 25,
           "name": "photo-05",
-          "alt": "1109 Brian's Way, Wayne — photo 5"
+          "alt": "Bedroom with an arched window and soft neutral tones"
         },
         {
           "n": 31,
           "name": "photo-06",
-          "alt": "1109 Brian's Way, Wayne — photo 6"
+          "alt": "Living area with a grey sofa and modern coffee table"
         },
         {
           "n": 37,
           "name": "photo-07",
-          "alt": "1109 Brian's Way, Wayne — photo 7"
+          "alt": "Breakfast bar with stools and a chandelier"
         },
         {
           "n": 43,
           "name": "photo-08",
-          "alt": "1109 Brian's Way, Wayne — photo 8"
+          "alt": "Finished lower level with a sofa, carpet and staircase"
         }
       ]
     }

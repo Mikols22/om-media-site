@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "231 Ballytore Court in Yardley — listing photography for Beth Danese, January 2021.",
+  "description": "Real estate photography of 231 Ballytore Court, a contemporary home with a rear deck overlooking open lawn and a comfortable living room in Yardley, PA, listed by Beth Danese. Photographed by OM Media.",
   "intro": [
-    "Photographed for Beth Danese's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 231 Ballytore Court for Beth Danese in January 2021.",
+    "The photos show the home's contemporary exterior among mature trees, a deck facing the green lawn and a cosy living room with a piano."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "231 Ballytore Court, Yardley — photo 1"
+          "alt": "Contemporary home set among mature trees"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "231 Ballytore Court, Yardley — photo 2"
+          "alt": "Front of the home with evergreen plantings"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "231 Ballytore Court, Yardley — photo 3"
+          "alt": "Side view of the home with a tall chimney"
         },
         {
           "n": 18,
           "name": "photo-04",
-          "alt": "231 Ballytore Court, Yardley — photo 4"
+          "alt": "Covered entry with a bench"
         },
         {
           "n": 24,
           "name": "photo-05",
-          "alt": "231 Ballytore Court, Yardley — photo 5"
+          "alt": "Rear deck with chairs overlooking a green lawn"
         },
         {
           "n": 30,
           "name": "photo-06",
-          "alt": "231 Ballytore Court, Yardley — photo 6"
+          "alt": "Room with sliding doors and a ceiling fan"
         },
         {
           "n": 35,
           "name": "photo-07",
-          "alt": "231 Ballytore Court, Yardley — photo 7"
+          "alt": "Living room with a piano and upholstered seating"
         },
         {
           "n": 41,
           "name": "photo-08",
-          "alt": "231 Ballytore Court, Yardley — photo 8"
+          "alt": "Bathroom with a white vanity and vanity lighting"
         }
       ]
     }

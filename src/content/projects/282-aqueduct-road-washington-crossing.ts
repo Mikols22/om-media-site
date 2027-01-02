@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "282-aqueduct-road-washington-crossing",
   title: "282 Aqueduct Road, Washington Crossing",
   description:
-    "282 Aqueduct Road in Washington Crossing — listing photography for Sky Kiziltug, January 2021.",
+    "Real estate photography of 282 Aqueduct Road, a contemporary home with a stone fireplace, home gym and covered balcony overlooking wooded grounds in Washington Crossing, PA, listed by Sky Kiziltug. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Sky Kiziltug's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 282 Aqueduct Road for Sky Kiziltug in January 2021.",
+    "The photos show a primary bedroom with a wall of glass doors, a living room with a stone-clad fireplace, a home gym and a covered balcony with a hammock.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "282 Aqueduct Road, Washington Crossing — photo 1"),
-    image("main", "02-photo-02.jpg", "282 Aqueduct Road, Washington Crossing — photo 2"),
-    image("main", "03-photo-03.jpg", "282 Aqueduct Road, Washington Crossing — photo 3"),
-    image("main", "04-photo-04.jpg", "282 Aqueduct Road, Washington Crossing — photo 4"),
-    image("main", "05-photo-05.jpg", "282 Aqueduct Road, Washington Crossing — photo 5"),
-    image("main", "06-photo-06.jpg", "282 Aqueduct Road, Washington Crossing — photo 6"),
-    image("main", "07-photo-07.jpg", "282 Aqueduct Road, Washington Crossing — photo 7"),
-    image("main", "08-photo-08.jpg", "282 Aqueduct Road, Washington Crossing — photo 8"),
+    image("main", "01-photo-01.jpg", "Powder room with a framed beach print and wood mirror"),
+    image("main", "02-photo-02.jpg", "Bedroom with hardwood floors and sliding glass doors"),
+    image("main", "03-photo-03.jpg", "Living room with a stone-clad fireplace and open staircase"),
+    image("main", "04-photo-04.jpg", "Home gym with exercise equipment and mirrors"),
+    image("main", "05-photo-05.jpg", "Stone-tiled shower"),
+    image("main", "06-photo-06.jpg", "Covered balcony with a hammock overlooking the yard"),
+    image("main", "07-photo-07.jpg", "Contemporary home with stone accents and a garage"),
+    image("main", "08-photo-08.jpg", "Three-car garage with a deck above"),
   ],
 };

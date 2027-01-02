@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "1203 Waverly Walkway in Philadelphia — listing photography for Ryan Cortez, March 2021.",
+  "description": "Real estate photography of 1203 Waverly Walkway, a brick home on a quiet pedestrian walkway with red shutters and a private patio in Philadelphia, PA, listed by Ryan Cortez. Photographed by OM Media.",
   "intro": [
-    "Photographed for Ryan Cortez's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 1203 Waverly Walkway for Ryan Cortez in March 2021.",
+    "The photos show the brick-paved walkway, red-shuttered entry, a kitchen with wood cabinetry and a colourful, cheerful bedroom."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "1203 Waverly Walkway, Philadelphia — photo 1"
+          "alt": "Brick-paved walkway lined with brick homes and greenery"
         },
         {
           "n": 4,
           "name": "photo-02",
-          "alt": "1203 Waverly Walkway, Philadelphia — photo 2"
+          "alt": "Brick home with red shuttered doors and a dormer"
         },
         {
           "n": 7,
           "name": "photo-03",
-          "alt": "1203 Waverly Walkway, Philadelphia — photo 3"
+          "alt": "Red door and house number plaque on the brick facade"
         },
         {
           "n": 10,
           "name": "photo-04",
-          "alt": "1203 Waverly Walkway, Philadelphia — photo 4"
+          "alt": "Bathroom with a white vanity and framed art"
         },
         {
           "n": 12,
           "name": "photo-05",
-          "alt": "1203 Waverly Walkway, Philadelphia — photo 5"
+          "alt": "Kitchen with light wood cabinets opening to the living area"
         },
         {
           "n": 15,
           "name": "photo-06",
-          "alt": "1203 Waverly Walkway, Philadelphia — photo 6"
+          "alt": "Patio with a wood slat wall and a landscape mural"
         },
         {
           "n": 18,
           "name": "photo-07",
-          "alt": "1203 Waverly Walkway, Philadelphia — photo 7"
+          "alt": "Bedroom with a grey bed, yellow pillow and large window"
         },
         {
           "n": 21,
           "name": "photo-08",
-          "alt": "1203 Waverly Walkway, Philadelphia — photo 8"
+          "alt": "Colourful bedroom with bunting, cubby shelves and a patterned rug"
         }
       ]
     }

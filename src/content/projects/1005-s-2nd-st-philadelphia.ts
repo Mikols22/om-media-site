@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1005-s-2nd-st-philadelphia",
   title: "1005 S 2nd St, Philadelphia",
   description:
-    "1005 S 2nd St in Philadelphia — listing photography for Franz Rabauer, January 2021.",
+    "Real estate photography of 1005 S 2nd St, a city home with an open kitchen, private deck and spacious studio space in Philadelphia, PA, listed by Franz Rabauer. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Franz Rabauer's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1005 S 2nd St for Franz Rabauer in January 2021.",
+    "The photos show a kitchen with a large pendant and breakfast bar, a comfortable family room, a wooded rear deck and a large creative studio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1005 S 2nd St, Philadelphia — photo 1"),
-    image("main", "02-photo-02.jpg", "1005 S 2nd St, Philadelphia — photo 2"),
-    image("main", "03-photo-03.jpg", "1005 S 2nd St, Philadelphia — photo 3"),
-    image("main", "04-photo-04.jpg", "1005 S 2nd St, Philadelphia — photo 4"),
-    image("main", "05-photo-05.jpg", "1005 S 2nd St, Philadelphia — photo 5"),
-    image("main", "06-photo-06.jpg", "1005 S 2nd St, Philadelphia — photo 6"),
-    image("main", "07-photo-07.jpg", "1005 S 2nd St, Philadelphia — photo 7"),
-    image("main", "08-photo-08.jpg", "1005 S 2nd St, Philadelphia — photo 8"),
+    image("main", "01-photo-01.jpg", "Street view of the home on a Philadelphia corner"),
+    image("main", "02-photo-02.jpg", "Kitchen with a white pendant light and breakfast bar"),
+    image("main", "03-photo-03.jpg", "Rear deck beside a large tree"),
+    image("main", "04-photo-04.jpg", "Bathroom with a colourful abstract print"),
+    image("main", "05-photo-05.jpg", "Family room with sofas and a leather ottoman"),
+    image("main", "06-photo-06.jpg", "Covered entry with exposed beams"),
+    image("main", "07-photo-07.jpg", "Large studio space with exposed ceiling and work tables"),
+    image("main", "08-photo-08.jpg", "Bedroom with double closets and carpet"),
   ],
 };

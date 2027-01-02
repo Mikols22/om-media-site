@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "princeton-build-zaveta",
   title: "A Princeton Home Taking Shape",
   description:
-    "A large new house going up in Princeton for Zaveta Custom Homes, photographed from the air.",
+    "Aerial construction photography of a large new custom home under construction in Princeton, NJ, built by Zaveta Custom Homes and photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -42,15 +42,16 @@ export const project: Project = {
   ],
 
   intro: [
-    "Progress aerials of the brick house under construction and its neighbourhood.",
+    "OM Media photographed this Princeton build for Zaveta Custom Homes in March 2021.",
+    "Ground and drone views show the brick facade, multiple rooflines and hipped roof sections taking shape on a wooded lot.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A Princeton Home Taking Shape — photo 1"),
-    image("main", "02-photo-02.jpg", "A Princeton Home Taking Shape — photo 2"),
-    image("main", "03-photo-03.jpg", "A Princeton Home Taking Shape — photo 3"),
-    image("main", "04-photo-04.jpg", "A Princeton Home Taking Shape — photo 4"),
-    image("main", "05-photo-05.jpg", "A Princeton Home Taking Shape — photo 5"),
-    image("main", "06-photo-06.jpg", "A Princeton Home Taking Shape — photo 6"),
+    image("main", "01-photo-01.jpg", "Brick facade of the new home under construction with a dumpster on site"),
+    image("main", "02-photo-02.jpg", "Overhead aerial view of the build and its graded lot"),
+    image("main", "03-photo-03.jpg", "Aerial view of the home's rooflines and blue-tarped ground"),
+    image("main", "04-photo-04.jpg", "Aerial view across the rear of the home under construction"),
+    image("main", "05-photo-05.jpg", "High aerial view of the build site among mature trees"),
+    image("main", "06-photo-06.jpg", "Aerial view of the new home and surrounding wooded lot"),
   ],
 };

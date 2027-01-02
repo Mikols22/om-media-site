@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2101 Market St unit 1703 in Philadelphia — listing photography for Jason Kravitz, April 2021.",
+  "description": "Real estate photography of 2101 Market St unit 1703, a high-rise condo with floor-to-ceiling windows and Center City skyline views in Philadelphia, PA, listed by Jason Kravitz. Photographed by OM Media.",
   "intro": [
-    "Photographed for Jason Kravitz's listing in April 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed unit 1703 at 2101 Market St for Jason Kravitz in April 2021.",
+    "Floor-to-ceiling glass frames the Philadelphia skyline from the living room and bedroom, with a sleek walnut-and-white kitchen at the centre of the home."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2101 Market St unit 1703, Philadelphia — photo 1"
+          "alt": "Living room with a white sectional and floor-to-ceiling windows looking over the Philadelphia skyline"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "2101 Market St unit 1703, Philadelphia — photo 2"
+          "alt": "Bedroom with a wall of glass and city tower views"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "2101 Market St unit 1703, Philadelphia — photo 3"
+          "alt": "Bathroom with a white vanity, large mirror and tub"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "2101 Market St unit 1703, Philadelphia — photo 4"
+          "alt": "Open living area with a white sofa, yellow accent chairs and corner windows"
         },
         {
           "n": 22,
           "name": "photo-05",
-          "alt": "2101 Market St unit 1703, Philadelphia — photo 5"
+          "alt": "Dining area with a wood table under globe pendant lights beside the kitchen"
         },
         {
           "n": 27,
           "name": "photo-06",
-          "alt": "2101 Market St unit 1703, Philadelphia — photo 6"
+          "alt": "Modern kitchen with walnut cabinetry, built-in ovens and a white island with yellow stools"
         },
         {
           "n": 33,
           "name": "photo-07",
-          "alt": "2101 Market St unit 1703, Philadelphia — photo 7"
+          "alt": "Hallway with framed colourful art and a decorative lizard wall sculpture"
         },
         {
           "n": 38,
           "name": "photo-08",
-          "alt": "2101 Market St unit 1703, Philadelphia — photo 8"
+          "alt": "Bedroom with a grey-covered bed, floor mirror and large abstract artwork"
         }
       ]
     }

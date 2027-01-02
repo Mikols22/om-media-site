@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "1109-brian-s-way-wayne",
   title: "1109 Brian's Way, Wayne",
   description:
-    "1109 Brian's Way in Wayne — listing photography for Carol Ogelsby, March 2021.",
+    "Real estate photography of 1109 Brian's Way, a carriage-style home with skylights, a rear deck and a finished lower level in Wayne, PA, listed by Carol Ogelsby. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Carol Ogelsby's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 1109 Brian's Way for Carol Ogelsby in March 2021.",
+    "The photos show an open dining area with a fireplace, a vaulted room with skylights and glass doors, and a deck backed by tall evergreens.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "1109 Brian's Way, Wayne — photo 1"),
-    image("main", "02-photo-02.jpg", "1109 Brian's Way, Wayne — photo 2"),
-    image("main", "03-photo-03.jpg", "1109 Brian's Way, Wayne — photo 3"),
-    image("main", "04-photo-04.jpg", "1109 Brian's Way, Wayne — photo 4"),
-    image("main", "05-photo-05.jpg", "1109 Brian's Way, Wayne — photo 5"),
-    image("main", "06-photo-06.jpg", "1109 Brian's Way, Wayne — photo 6"),
-    image("main", "07-photo-07.jpg", "1109 Brian's Way, Wayne — photo 7"),
-    image("main", "08-photo-08.jpg", "1109 Brian's Way, Wayne — photo 8"),
+    image("main", "01-photo-01.jpg", "White home with a two-car garage and dormer windows"),
+    image("main", "02-photo-02.jpg", "Dining area with a round table, fireplace and staircase"),
+    image("main", "03-photo-03.jpg", "Vaulted room with skylights, hardwood floors and glass doors"),
+    image("main", "04-photo-04.jpg", "Rear deck with white railings and tall evergreens"),
+    image("main", "05-photo-05.jpg", "Bedroom with an arched window and soft neutral tones"),
+    image("main", "06-photo-06.jpg", "Living area with a grey sofa and modern coffee table"),
+    image("main", "07-photo-07.jpg", "Breakfast bar with stools and a chandelier"),
+    image("main", "08-photo-08.jpg", "Finished lower level with a sofa, carpet and staircase"),
   ],
 };

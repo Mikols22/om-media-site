@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-gladwyne-march-2021",
-  "title": "A Home in Gladwyne — March 2021",
+  "title": "A Stately Colonial Estate — Gladwyne",
   "type": "Commercial",
   "locality": "Gladwyne, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Gladwyne, photographed in March 2021.",
+  "description": "Photography of a stately colonial estate with a circular drive, bluestone patio and lit entrance gates in Gladwyne, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Gladwyne: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Gladwyne estate in March 2021.",
+    "The photos show a sweeping lawn and circular drive, a fireplace living room with built-ins, a home theatre and a twilight view of the gated entrance."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Gladwyne — photo 1"
+          "alt": "Colonial home with a circular driveway and expansive front lawn"
         },
         {
           "n": 16,
           "name": "photo-02",
-          "alt": "A home in Gladwyne — photo 2"
+          "alt": "Bluestone patio beside the house with open glass doors"
         },
         {
           "n": 31,
           "name": "photo-03",
-          "alt": "A home in Gladwyne — photo 3"
+          "alt": "White built-in shelving with decorative pieces"
         },
         {
           "n": 46,
           "name": "photo-04",
-          "alt": "A home in Gladwyne — photo 4"
+          "alt": "Living room with a fireplace, built-in bookcases and blue armchairs"
         },
         {
           "n": 60,
           "name": "photo-05",
-          "alt": "A home in Gladwyne — photo 5"
+          "alt": "Home theatre with a projector, screen and reclining sofa"
         },
         {
           "n": 75,
           "name": "photo-06",
-          "alt": "A home in Gladwyne — photo 6"
+          "alt": "Bright room with built-in white desks and cabinetry under dormer windows"
         },
         {
           "n": 90,
           "name": "photo-07",
-          "alt": "A home in Gladwyne — photo 7"
+          "alt": "Rear view of the home across a wide green lawn"
         },
         {
           "n": 105,
           "name": "photo-08",
-          "alt": "A home in Gladwyne — photo 8"
+          "alt": "Lit stone gateposts at the driveway entrance at twilight"
         }
       ]
     }

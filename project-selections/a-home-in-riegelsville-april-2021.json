@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-riegelsville-april-2021",
-  "title": "A Home in Riegelsville — April 2021",
+  "title": "A Storybook Cottage in the Woods — Riegelsville",
   "type": "Commercial",
   "locality": "Riegelsville, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Riegelsville, photographed in April 2021.",
+  "description": "Photography of a storybook-style cottage with stone details, wood trim and wooded grounds with garden beds in Riegelsville, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Riegelsville: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Riegelsville home in April 2021.",
+    "The photos capture its steeply pitched cottage roofline, warm wood doors and trim inside, and aerial views of the wooded lot and gardens."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Riegelsville — photo 1"
+          "alt": "Storybook-style cottage with a steep roofline surrounded by woods"
         },
         {
           "n": 16,
           "name": "photo-02",
-          "alt": "A home in Riegelsville — photo 2"
+          "alt": "Bathroom with a dark vanity, wood-framed glass doors and tile floor"
         },
         {
           "n": 30,
           "name": "photo-03",
-          "alt": "A home in Riegelsville — photo 3"
+          "alt": "Bedroom with a ceiling fan, white bedding and wood trim"
         },
         {
           "n": 45,
           "name": "photo-04",
-          "alt": "A home in Riegelsville — photo 4"
+          "alt": "Bright bathroom with a pedestal sink and a warm wood door"
         },
         {
           "n": 60,
           "name": "photo-05",
-          "alt": "A home in Riegelsville — photo 5"
+          "alt": "Stone walls and a wooden lattice trellis beside the house"
         },
         {
           "n": 75,
           "name": "photo-06",
-          "alt": "A home in Riegelsville — photo 6"
+          "alt": "Aerial view of a landscaped stone feature and lawn in the woods"
         },
         {
           "n": 89,
           "name": "photo-07",
-          "alt": "A home in Riegelsville — photo 7"
+          "alt": "Cottage and outbuildings with fenced garden plots seen across the lawn"
         },
         {
           "n": 104,
           "name": "photo-08",
-          "alt": "A home in Riegelsville — photo 8"
+          "alt": "Aerial view of a large circular garden bed on the grounds"
         }
       ]
     }

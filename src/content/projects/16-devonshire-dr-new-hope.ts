@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "16-devonshire-dr-new-hope",
   title: "16 Devonshire Dr, New Hope",
   description:
-    "16 Devonshire Dr in New Hope — listing photography for Caryn Black, January 2021.",
+    "Real estate photography of 16 Devonshire Dr, a shingle-style colonial with a stone fireplace great room, walk-in closet and in-ground pool in New Hope, PA, listed by Caryn Black. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Caryn Black's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 16 Devonshire Dr for Caryn Black in January 2021.",
+    "The photos show a grand staircase, a great room with a floor-to-ceiling stone fireplace and arched windows, and a backyard pool framed by evergreens.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "16 Devonshire Dr, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "16 Devonshire Dr, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "16 Devonshire Dr, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "16 Devonshire Dr, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "16 Devonshire Dr, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "16 Devonshire Dr, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "16 Devonshire Dr, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "16 Devonshire Dr, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Staircase with a patterned runner beside the dining room"),
+    image("main", "02-photo-02.jpg", "Great room with a stone fireplace, arched windows and leather seating"),
+    image("main", "03-photo-03.jpg", "Primary suite with a linear fireplace and wall-mounted TV"),
+    image("main", "04-photo-04.jpg", "Walk-in closet with dark wood shelving"),
+    image("main", "05-photo-05.jpg", "Bathroom with an oval mirror and glass shower"),
+    image("main", "06-photo-06.jpg", "Colonial home with a landscaped front lawn"),
+    image("main", "07-photo-07.jpg", "Backyard pool with a stone patio and evergreen border"),
+    image("main", "08-photo-08.jpg", "Mailbox and lawn at the foot of the driveway"),
   ],
 };

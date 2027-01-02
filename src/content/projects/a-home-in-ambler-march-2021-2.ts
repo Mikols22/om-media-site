@@ -15,9 +15,9 @@ function image(shoot: string, file: string, alt: string): ProjectImage {
  *  scripts/generate-project-pages.mjs. Source: CRM project undefined. */
 export const project: Project = {
   slug: "a-home-in-ambler-march-2021-2",
-  title: "A Home in Ambler — March 2021 (2)",
+  title: "A Classic Colonial with a Finished Lower Level — Ambler",
   description:
-    "A home in Ambler, photographed in March 2021.",
+    "Photography of a classic colonial with black shutters, a white kitchen and a finished lower-level family room in Ambler, PA, photographed by OM Media.",
   type: "Commercial",
 
   shoots: [
@@ -36,17 +36,18 @@ export const project: Project = {
 
 
   intro: [
-    "Residential photography in Ambler: the house from outside, the main rooms and the finishes.",
+    "OM Media photographed this Ambler home in March 2021.",
+    "The photos show a traditional colonial facade, a white kitchen with an island, a four-poster primary bedroom and a comfortable lower-level family room.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "A home in Ambler — photo 1"),
-    image("main", "02-photo-02.jpg", "A home in Ambler — photo 2"),
-    image("main", "03-photo-03.jpg", "A home in Ambler — photo 3"),
-    image("main", "04-photo-04.jpg", "A home in Ambler — photo 4"),
-    image("main", "05-photo-05.jpg", "A home in Ambler — photo 5"),
-    image("main", "06-photo-06.jpg", "A home in Ambler — photo 6"),
-    image("main", "07-photo-07.jpg", "A home in Ambler — photo 7"),
-    image("main", "08-photo-08.jpg", "A home in Ambler — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home with black shutters and a curved driveway"),
+    image("main", "02-photo-02.jpg", "Living room with a daybed, armchair and framed art"),
+    image("main", "03-photo-03.jpg", "White kitchen with an island, chandelier and built-in desk"),
+    image("main", "04-photo-04.jpg", "Bedroom with a four-poster bed and soft yellow walls"),
+    image("main", "05-photo-05.jpg", "Bathroom with a white vanity and sage walls"),
+    image("main", "06-photo-06.jpg", "Laundry room with a washer, dryer and shelving"),
+    image("main", "07-photo-07.jpg", "Finished lower level with leather seating and carpet"),
+    image("main", "08-photo-08.jpg", "Rear of the home with a deck and lawn"),
   ],
 };

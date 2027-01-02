@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "6462-deerfield-dr-new-hope",
   title: "6462 Deerfield Dr, New Hope",
   description:
-    "6462 Deerfield Dr in New Hope — listing photography for Stefan Dahlmark, March 2021.",
+    "Real estate photography of 6462 Deerfield Dr, a classic colonial with a detached garage, granite kitchen and wooded grounds in New Hope, PA, listed by Stefan Dahlmark. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Stefan Dahlmark's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 6462 Deerfield Dr for Stefan Dahlmark in February 2021.",
+    "The photos show a hardwood foyer with a white staircase, a kitchen with black granite counters, a finished lower level and a tree-lined lot.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "6462 Deerfield Dr, New Hope — photo 1"),
-    image("main", "02-photo-02.jpg", "6462 Deerfield Dr, New Hope — photo 2"),
-    image("main", "03-photo-03.jpg", "6462 Deerfield Dr, New Hope — photo 3"),
-    image("main", "04-photo-04.jpg", "6462 Deerfield Dr, New Hope — photo 4"),
-    image("main", "05-photo-05.jpg", "6462 Deerfield Dr, New Hope — photo 5"),
-    image("main", "06-photo-06.jpg", "6462 Deerfield Dr, New Hope — photo 6"),
-    image("main", "07-photo-07.jpg", "6462 Deerfield Dr, New Hope — photo 7"),
-    image("main", "08-photo-08.jpg", "6462 Deerfield Dr, New Hope — photo 8"),
+    image("main", "01-photo-01.jpg", "Classic colonial with a detached garage on a wide lot"),
+    image("main", "02-photo-02.jpg", "Foyer with hardwood floors, a white staircase and oriental rug"),
+    image("main", "03-photo-03.jpg", "Kitchen with white cabinets, black granite counters and stainless appliances"),
+    image("main", "04-photo-04.jpg", "Home office with a wood desk and ceiling fan"),
+    image("main", "05-photo-05.jpg", "Finished lower level with a sofa and coffee table"),
+    image("main", "06-photo-06.jpg", "Bathroom with a wood vanity and shower"),
+    image("main", "07-photo-07.jpg", "Tall evergreens along the edge of the property"),
+    image("main", "08-photo-08.jpg", "Long driveway leading to the detached garage"),
   ],
 };

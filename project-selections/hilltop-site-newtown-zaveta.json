@@ -14,9 +14,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "Aerial photographs of a building site in Newtown for Zaveta Custom Homes, before construction.",
+  "description": "Aerial photography of a hilltop homesite with a pond, open meadow and river valley views in Newtown, PA, captured before construction for Zaveta Custom Homes by OM Media.",
   "intro": [
-    "Land photography from the air: the ponds, fields and tree lines that would shape the house."
+    "OM Media photographed this Newtown homesite for Zaveta Custom Homes in January 2021, before construction began.",
+    "Drone views show the outlined parcel, its pond and woodland, the neighbouring golf course and long views over the river valley."
   ],
   "shoots": [
     {
@@ -31,42 +32,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A Hilltop Homesite — Newtown — photo 1"
+          "alt": "Aerial view of the pond and wooded land on the site"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A Hilltop Homesite — Newtown — photo 2"
+          "alt": "Aerial view across the pond toward rolling countryside"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "A Hilltop Homesite — Newtown — photo 3"
+          "alt": "Wide aerial view over the valley and neighbouring homes"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "A Hilltop Homesite — Newtown — photo 4"
+          "alt": "Aerial view with the building parcel outlined in red beside a golf course"
         },
         {
           "n": 25,
           "name": "photo-05",
-          "alt": "A Hilltop Homesite — Newtown — photo 5"
+          "alt": "High aerial view of the river winding through the valley"
         },
         {
           "n": 31,
           "name": "photo-06",
-          "alt": "A Hilltop Homesite — Newtown — photo 6"
+          "alt": "Overhead view of meadow and trees on the site"
         },
         {
           "n": 37,
           "name": "photo-07",
-          "alt": "A Hilltop Homesite — Newtown — photo 7"
+          "alt": "Ground-level view across the pond"
         },
         {
           "n": 43,
           "name": "photo-08",
-          "alt": "A Hilltop Homesite — Newtown — photo 8"
+          "alt": "Bare trees and meadow on the homesite"
         }
       ]
     }

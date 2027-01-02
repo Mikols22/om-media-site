@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-blue-bell-march-2021",
-  "title": "A Home in Blue Bell — March 2021",
+  "title": "A Stone Ranch with a Poolside Retreat — Blue Bell",
   "type": "Commercial",
   "locality": "Blue Bell, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Blue Bell, photographed in March 2021.",
+  "description": "Photography of a stone-and-siding ranch home with a sunroom, finished game room and in-ground pool in Blue Bell, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Blue Bell: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Blue Bell home in March 2021.",
+    "The photos show a long stone ranch on a wide lawn, a glass-walled shower, a wood-ceilinged sunroom and a backyard with a pool and pavilion."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Blue Bell — photo 1"
+          "alt": "Stone ranch home set back on a wide lawn"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "A home in Blue Bell — photo 2"
+          "alt": "Side view of the ranch with stone walls and landscaping"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "A home in Blue Bell — photo 3"
+          "alt": "Bathroom with a frameless glass shower and white tile"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "A home in Blue Bell — photo 4"
+          "alt": "Sunroom with a wood ceiling, ceiling fan and patterned seating"
         },
         {
           "n": 25,
           "name": "photo-05",
-          "alt": "A home in Blue Bell — photo 5"
+          "alt": "Bathroom with a dark dresser and pale yellow walls"
         },
         {
           "n": 31,
           "name": "photo-06",
-          "alt": "A home in Blue Bell — photo 6"
+          "alt": "Finished lower-level room with an air hockey table"
         },
         {
           "n": 37,
           "name": "photo-07",
-          "alt": "A home in Blue Bell — photo 7"
+          "alt": "Backyard pool under a cover beside a pavilion"
         },
         {
           "n": 43,
           "name": "photo-08",
-          "alt": "A home in Blue Bell — photo 8"
+          "alt": "Side entry with stone chimney and landscaped beds"
         }
       ]
     }

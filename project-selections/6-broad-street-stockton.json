@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6 Broad Street in Stockton — listing photography for Beth Danese, February 2021.",
+  "description": "Real estate photography of 6 Broad Street, a yellow colonial with green shutters, a cherry-cabinet kitchen and garden shed in Stockton, NJ, listed by Beth Danese. Photographed by OM Media.",
   "intro": [
-    "Photographed for Beth Danese's listing in February 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 6 Broad Street for Beth Danese in February 2021.",
+    "The photos show a classic yellow colonial facade, a kitchen with cherry cabinets and a green island, and a backyard with a shed."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "6 Broad Street, Stockton — photo 1"
+          "alt": "Yellow colonial with green shutters in the snow"
         },
         {
           "n": 5,
           "name": "photo-02",
-          "alt": "6 Broad Street, Stockton — photo 2"
+          "alt": "Street view of the yellow home"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "6 Broad Street, Stockton — photo 3"
+          "alt": "Kitchen with cherry cabinets, green island and stainless refrigerator"
         },
         {
           "n": 14,
           "name": "photo-04",
-          "alt": "6 Broad Street, Stockton — photo 4"
+          "alt": "Living room with an armoire and comfortable seating"
         },
         {
           "n": 19,
           "name": "photo-05",
-          "alt": "6 Broad Street, Stockton — photo 5"
+          "alt": "Bedroom with warm walls and a desk"
         },
         {
           "n": 23,
           "name": "photo-06",
-          "alt": "6 Broad Street, Stockton — photo 6"
+          "alt": "Side entry with white door and greenery"
         },
         {
           "n": 28,
           "name": "photo-07",
-          "alt": "6 Broad Street, Stockton — photo 7"
+          "alt": "Backyard garden shed in the snow"
         },
         {
           "n": 32,
           "name": "photo-08",
-          "alt": "6 Broad Street, Stockton — photo 8"
+          "alt": "Rear of the home with a porch and fence"
         }
       ]
     }

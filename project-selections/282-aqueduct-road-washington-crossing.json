@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "282 Aqueduct Road in Washington Crossing — listing photography for Sky Kiziltug, January 2021.",
+  "description": "Real estate photography of 282 Aqueduct Road, a contemporary home with a stone fireplace, home gym and covered balcony overlooking wooded grounds in Washington Crossing, PA, listed by Sky Kiziltug. Photographed by OM Media.",
   "intro": [
-    "Photographed for Sky Kiziltug's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 282 Aqueduct Road for Sky Kiziltug in January 2021.",
+    "The photos show a primary bedroom with a wall of glass doors, a living room with a stone-clad fireplace, a home gym and a covered balcony with a hammock."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "282 Aqueduct Road, Washington Crossing — photo 1"
+          "alt": "Powder room with a framed beach print and wood mirror"
         },
         {
           "n": 8,
           "name": "photo-02",
-          "alt": "282 Aqueduct Road, Washington Crossing — photo 2"
+          "alt": "Bedroom with hardwood floors and sliding glass doors"
         },
         {
           "n": 15,
           "name": "photo-03",
-          "alt": "282 Aqueduct Road, Washington Crossing — photo 3"
+          "alt": "Living room with a stone-clad fireplace and open staircase"
         },
         {
           "n": 22,
           "name": "photo-04",
-          "alt": "282 Aqueduct Road, Washington Crossing — photo 4"
+          "alt": "Home gym with exercise equipment and mirrors"
         },
         {
           "n": 28,
           "name": "photo-05",
-          "alt": "282 Aqueduct Road, Washington Crossing — photo 5"
+          "alt": "Stone-tiled shower"
         },
         {
           "n": 35,
           "name": "photo-06",
-          "alt": "282 Aqueduct Road, Washington Crossing — photo 6"
+          "alt": "Covered balcony with a hammock overlooking the yard"
         },
         {
           "n": 42,
           "name": "photo-07",
-          "alt": "282 Aqueduct Road, Washington Crossing — photo 7"
+          "alt": "Contemporary home with stone accents and a garage"
         },
         {
           "n": 49,
           "name": "photo-08",
-          "alt": "282 Aqueduct Road, Washington Crossing — photo 8"
+          "alt": "Three-car garage with a deck above"
         }
       ]
     }

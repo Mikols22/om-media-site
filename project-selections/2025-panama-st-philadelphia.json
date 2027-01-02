@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2025 Panama St in Philadelphia — listing photography for Valerie Patterson, January 2021.",
+  "description": "Real estate photography of 2025 Panama St, a renovated rowhome with a stainless-steel kitchen, fireplace and sunlit hardwood rooms in Philadelphia, PA, listed by Valerie Patterson. Photographed by OM Media.",
   "intro": [
-    "Photographed for Valerie Patterson's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2025 Panama St for Valerie Patterson in January 2021.",
+    "The photos show a white kitchen with stainless counters, a fireplace framed by Japanese-style screens and bright rooms with warm hardwood floors."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2025 Panama St, Philadelphia — photo 1"
+          "alt": "Hallway with a blue wall and view into a room with a fireplace"
         },
         {
           "n": 7,
           "name": "photo-02",
-          "alt": "2025 Panama St, Philadelphia — photo 2"
+          "alt": "White kitchen with stainless appliances and counters"
         },
         {
           "n": 13,
           "name": "photo-03",
-          "alt": "2025 Panama St, Philadelphia — photo 3"
+          "alt": "Kitchen with stainless worktables and white cabinets"
         },
         {
           "n": 19,
           "name": "photo-04",
-          "alt": "2025 Panama St, Philadelphia — photo 4"
+          "alt": "Bathroom with a modern sink and mirror"
         },
         {
           "n": 26,
           "name": "photo-05",
-          "alt": "2025 Panama St, Philadelphia — photo 5"
+          "alt": "Room with a fireplace, shoji-style screens and hardwood floors"
         },
         {
           "n": 32,
           "name": "photo-06",
-          "alt": "2025 Panama St, Philadelphia — photo 6"
+          "alt": "Bright room with tall windows and hardwood floors"
         },
         {
           "n": 38,
           "name": "photo-07",
-          "alt": "2025 Panama St, Philadelphia — photo 7"
+          "alt": "Empty bedroom with hardwood floors and a ceiling light"
         },
         {
           "n": 44,
           "name": "photo-08",
-          "alt": "2025 Panama St, Philadelphia — photo 8"
+          "alt": "Bathroom with a trough sink and tile floor"
         }
       ]
     }

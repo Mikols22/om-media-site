@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "2348 Oxfordshire Rd in Furlong — listing photography for Jay Spaziano, March 2021.",
+  "description": "Real estate photography of 2348 Oxfordshire Rd, a two-storey home with a formal garden walkway and open grounds in Furlong, PA, listed by Jay Spaziano. Photographed by OM Media.",
   "intro": [
-    "Photographed for Jay Spaziano's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 2348 Oxfordshire Rd for Jay Spaziano in March 2021.",
+    "The photos show a bright two-storey living room, a cosy fireplace family room, a navy nursery and a garden path leading across the lawn."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "2348 Oxfordshire Rd, Furlong — photo 1"
+          "alt": "Two-storey home with a front porch and two-car garage"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "2348 Oxfordshire Rd, Furlong — photo 2"
+          "alt": "Two-storey living room with tall windows and neutral seating"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "2348 Oxfordshire Rd, Furlong — photo 3"
+          "alt": "Family room with a fireplace, built-in shelves and beige sofas"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "2348 Oxfordshire Rd, Furlong — photo 4"
+          "alt": "Primary bedroom with a tufted headboard and ceiling fan"
         },
         {
           "n": 21,
           "name": "photo-05",
-          "alt": "2348 Oxfordshire Rd, Furlong — photo 5"
+          "alt": "Nursery with navy walls, a crib and name lettering on the wall"
         },
         {
           "n": 26,
           "name": "photo-06",
-          "alt": "2348 Oxfordshire Rd, Furlong — photo 6"
+          "alt": "Lower-level family room with a sectional and framed posters"
         },
         {
           "n": 31,
           "name": "photo-07",
-          "alt": "2348 Oxfordshire Rd, Furlong — photo 7"
+          "alt": "Backyard lawn bordered by trees"
         },
         {
           "n": 36,
           "name": "photo-08",
-          "alt": "2348 Oxfordshire Rd, Furlong — photo 8"
+          "alt": "Brick garden path lined with shrubs across the lawn"
         }
       ]
     }

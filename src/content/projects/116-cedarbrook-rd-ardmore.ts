@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "116-cedarbrook-rd-ardmore",
   title: "116 Cedarbrook Rd, Ardmore",
   description:
-    "116 Cedarbrook Rd in Ardmore — listing photography for Carol Ogelsby, January 2021.",
+    "Real estate photography of 116 Cedarbrook Rd, a stone-and-siding colonial with a grand piano living room, open kitchen and landscaped yard in Ardmore, PA, listed by Carol Ogelsby. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Carol Ogelsby's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 116 Cedarbrook Rd for Carol Ogelsby in January 2021.",
+    "The photos show a living room with a grand piano and blue velvet chairs, a kitchen with an island and pendants, and a charming stone entry with black shutters.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "116 Cedarbrook Rd, Ardmore — photo 1"),
-    image("main", "02-photo-02.jpg", "116 Cedarbrook Rd, Ardmore — photo 2"),
-    image("main", "03-photo-03.jpg", "116 Cedarbrook Rd, Ardmore — photo 3"),
-    image("main", "04-photo-04.jpg", "116 Cedarbrook Rd, Ardmore — photo 4"),
-    image("main", "05-photo-05.jpg", "116 Cedarbrook Rd, Ardmore — photo 5"),
-    image("main", "06-photo-06.jpg", "116 Cedarbrook Rd, Ardmore — photo 6"),
-    image("main", "07-photo-07.jpg", "116 Cedarbrook Rd, Ardmore — photo 7"),
-    image("main", "08-photo-08.jpg", "116 Cedarbrook Rd, Ardmore — photo 8"),
+    image("main", "01-photo-01.jpg", "Colonial home on a corner lot with a front lawn"),
+    image("main", "02-photo-02.jpg", "Aerial view of the home in its tree-lined neighbourhood"),
+    image("main", "03-photo-03.jpg", "Living room with blue velvet seating and a grand piano"),
+    image("main", "04-photo-04.jpg", "Kitchen with a long island, pendant lights and dining seating"),
+    image("main", "05-photo-05.jpg", "Bedroom with a patterned rug and white bedding"),
+    image("main", "06-photo-06.jpg", "Blue accent hallway with a view of the staircase"),
+    image("main", "07-photo-07.jpg", "Rear of the home with a patio and lawn"),
+    image("main", "08-photo-08.jpg", "Stone entry with black shutters and a white portico"),
   ],
 };

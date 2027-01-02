@@ -1,6 +1,6 @@
 {
   "slug": "a-home-in-philadelphia-march-2021-2",
-  "title": "A Home in Philadelphia — March 2021 (2)",
+  "title": "A Porch-Front Twin with Warm Wood Accents — Philadelphia",
   "type": "Commercial",
   "locality": "Philadelphia, PA",
   "industries": [
@@ -10,9 +10,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "A home in Philadelphia, photographed in March 2021.",
+  "description": "Photography of a porch-front twin home with hardwood floors, a cherry-cabinet kitchen and a fenced backyard in Philadelphia, PA, photographed by OM Media.",
   "intro": [
-    "Residential photography in Philadelphia: the house from outside, the main rooms and the finishes."
+    "OM Media photographed this Philadelphia home in March 2021.",
+    "The photos show a covered front porch, a living room with large windows, a dining room with a vintage round table and a kitchen with warm cherry cabinets."
   ],
   "shoots": [
     {
@@ -27,42 +28,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "A home in Philadelphia — photo 1"
+          "alt": "Twin home with a covered front porch and gabled roofline"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "A home in Philadelphia — photo 2"
+          "alt": "Living room with a black leather sofa and large windows"
         },
         {
           "n": 10,
           "name": "photo-03",
-          "alt": "A home in Philadelphia — photo 3"
+          "alt": "Dining room with a round wood table, pendant light and patterned rug"
         },
         {
           "n": 15,
           "name": "photo-04",
-          "alt": "A home in Philadelphia — photo 4"
+          "alt": "Kitchen with cherry cabinets and stainless appliances"
         },
         {
           "n": 20,
           "name": "photo-05",
-          "alt": "A home in Philadelphia — photo 5"
+          "alt": "Room with wall shelving and a white wardrobe"
         },
         {
           "n": 25,
           "name": "photo-06",
-          "alt": "A home in Philadelphia — photo 6"
+          "alt": "Bedroom with a radiator, wall sconces and soft grey bedding"
         },
         {
           "n": 29,
           "name": "photo-07",
-          "alt": "A home in Philadelphia — photo 7"
+          "alt": "Lower-level room with a red accent wall and dartboard"
         },
         {
           "n": 34,
           "name": "photo-08",
-          "alt": "A home in Philadelphia — photo 8"
+          "alt": "Rear of the home with a fenced backyard"
         }
       ]
     }

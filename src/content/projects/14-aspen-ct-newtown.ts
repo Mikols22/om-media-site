@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "14-aspen-ct-newtown",
   title: "14 Aspen Ct, Newtown",
   description:
-    "14 Aspen Ct in Newtown — listing photography for Madeline Jones, January 2021.",
+    "Real estate photography of 14 Aspen Ct, a townhome with a fireplace family room, updated kitchen and brick patio in Newtown, PA, listed by Madeline Jones. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Madeline Jones's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 14 Aspen Ct for Madeline Jones in January 2021.",
+    "The photos show a family room with a white-mantel fireplace, a kitchen with stainless appliances and a breakfast bar, and a private brick patio.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "14 Aspen Ct, Newtown — photo 1"),
-    image("main", "02-photo-02.jpg", "14 Aspen Ct, Newtown — photo 2"),
-    image("main", "03-photo-03.jpg", "14 Aspen Ct, Newtown — photo 3"),
-    image("main", "04-photo-04.jpg", "14 Aspen Ct, Newtown — photo 4"),
-    image("main", "05-photo-05.jpg", "14 Aspen Ct, Newtown — photo 5"),
-    image("main", "06-photo-06.jpg", "14 Aspen Ct, Newtown — photo 6"),
-    image("main", "07-photo-07.jpg", "14 Aspen Ct, Newtown — photo 7"),
-    image("main", "08-photo-08.jpg", "14 Aspen Ct, Newtown — photo 8"),
+    image("main", "01-photo-01.jpg", "Laundry room with white washer and dryer and shelving"),
+    image("main", "02-photo-02.jpg", "Dining area with a wood table and pendant light"),
+    image("main", "03-photo-03.jpg", "Family room with a white-mantel fireplace and braided rug"),
+    image("main", "04-photo-04.jpg", "Brick patio behind the townhome"),
+    image("main", "05-photo-05.jpg", "White kitchen with open shelving and a dark counter"),
+    image("main", "06-photo-06.jpg", "Kitchen with wood cabinets, stainless refrigerator and breakfast bar"),
+    image("main", "07-photo-07.jpg", "Bedroom with a four-poster bed, fireplace and treadmill"),
+    image("main", "08-photo-08.jpg", "Front of the townhome with a garage and front walk"),
   ],
 };

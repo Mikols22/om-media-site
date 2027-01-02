@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "8011 Stenton Avenue in Wyndmoor — listing photography for Team Whetzel, February 2021.",
+  "description": "Real estate photography of 8011 Stenton Avenue, a white stone colonial with a lamp-lit brick walk, elegant dining room and spa-like bath in Wyndmoor, PA, listed by Team Whetzel. Photographed by OM Media.",
   "intro": [
-    "Photographed for Team Whetzel's listing in February 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 8011 Stenton Avenue for Team Whetzel in February 2021.",
+    "The photos show a welcoming living room, a dining room with a chandelier, a glass-tiled bath and a twilight view of the brick entry steps."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "8011 Stenton Avenue, Wyndmoor — photo 1"
+          "alt": "Living room with a chandelier, cream sofa and large windows"
         },
         {
           "n": 20,
           "name": "photo-02",
-          "alt": "8011 Stenton Avenue, Wyndmoor — photo 2"
+          "alt": "White home with a lamppost and brick walk in the snow"
         },
         {
           "n": 38,
           "name": "photo-03",
-          "alt": "8011 Stenton Avenue, Wyndmoor — photo 3"
+          "alt": "Bathroom with a glass shower, mosaic tile and round mirror"
         },
         {
           "n": 57,
           "name": "photo-04",
-          "alt": "8011 Stenton Avenue, Wyndmoor — photo 4"
+          "alt": "Dining room with a chandelier and patterned wallpaper"
         },
         {
           "n": 76,
           "name": "photo-05",
-          "alt": "8011 Stenton Avenue, Wyndmoor — photo 5"
+          "alt": "Side of the home across a snowy garden"
         },
         {
           "n": 95,
           "name": "photo-06",
-          "alt": "8011 Stenton Avenue, Wyndmoor — photo 6"
+          "alt": "Starburst ceiling light fixture"
         },
         {
           "n": 113,
           "name": "photo-07",
-          "alt": "8011 Stenton Avenue, Wyndmoor — photo 7"
+          "alt": "Foyer with a white staircase and grandfather clock"
         },
         {
           "n": 132,
           "name": "photo-08",
-          "alt": "8011 Stenton Avenue, Wyndmoor — photo 8"
+          "alt": "Brick steps and lit windows at sunset"
         }
       ]
     }

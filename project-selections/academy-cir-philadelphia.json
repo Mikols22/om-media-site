@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "Academy Cir in Philadelphia — listing photography for Jay Spaziano, February 2021.",
+  "description": "Real estate photography of a residence on Academy Cir, set in a grand columned Greek Revival-style building with a vaulted entry hall and balcony views in Philadelphia, PA, listed by Jay Spaziano. Photographed by OM Media.",
   "intro": [
-    "Photographed for Jay Spaziano's listing in February 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed Academy Cir for Jay Spaziano in February 2021.",
+    "The photos show the columned building facade, a barrel-vaulted hallway, a living room with a teal sofa and a balcony overlooking the grounds."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "Academy Cir, Philadelphia — photo 1"
+          "alt": "Columned classical building facade with a circular drive"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "Academy Cir, Philadelphia — photo 2"
+          "alt": "Barrel-vaulted hallway with arched ceilings and wall sconces"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "Academy Cir, Philadelphia — photo 3"
+          "alt": "Living room with a teal sectional and hardwood floors"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "Academy Cir, Philadelphia — photo 4"
+          "alt": "Staircase with white balusters"
         },
         {
           "n": 22,
           "name": "photo-05",
-          "alt": "Academy Cir, Philadelphia — photo 5"
+          "alt": "Bedroom with a white closet and small TV"
         },
         {
           "n": 27,
           "name": "photo-06",
-          "alt": "Academy Cir, Philadelphia — photo 6"
+          "alt": "Bathroom with a wood vanity and glass shower"
         },
         {
           "n": 32,
           "name": "photo-07",
-          "alt": "Academy Cir, Philadelphia — photo 7"
+          "alt": "Round decorative ceiling medallion"
         },
         {
           "n": 37,
           "name": "photo-08",
-          "alt": "Academy Cir, Philadelphia — photo 8"
+          "alt": "Balcony with a bistro set overlooking trees and buildings"
         }
       ]
     }

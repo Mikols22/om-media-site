@@ -17,7 +17,7 @@ export const project: Project = {
   slug: "242-paxson-lane-langhorne",
   title: "242 Paxson Lane, Langhorne",
   description:
-    "242 Paxson Lane in Langhorne — listing photography for Martin Millner, March 2021.",
+    "Real estate photography of 242 Paxson Lane, a classic two-storey colonial with a large rear deck and wide lawn in Langhorne, PA, listed by Martin Millner. Photographed by OM Media.",
   type: "Real Estate",
 
   shoots: [
@@ -43,17 +43,18 @@ export const project: Project = {
   ],
 
   intro: [
-    "Photographed for Martin Millner's listing in March 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about.",
+    "OM Media photographed 242 Paxson Lane for Martin Millner in March 2021.",
+    "The photos show a rich jewel-toned study, a kitchen with stainless appliances and tile backsplash, warm bedrooms and a spacious deck overlooking the backyard.",
   ],
 
   images: [
-    image("main", "01-photo-01.jpg", "242 Paxson Lane, Langhorne — photo 1"),
-    image("main", "02-photo-02.jpg", "242 Paxson Lane, Langhorne — photo 2"),
-    image("main", "03-photo-03.jpg", "242 Paxson Lane, Langhorne — photo 3"),
-    image("main", "04-photo-04.jpg", "242 Paxson Lane, Langhorne — photo 4"),
-    image("main", "05-photo-05.jpg", "242 Paxson Lane, Langhorne — photo 5"),
-    image("main", "06-photo-06.jpg", "242 Paxson Lane, Langhorne — photo 6"),
-    image("main", "07-photo-07.jpg", "242 Paxson Lane, Langhorne — photo 7"),
-    image("main", "08-photo-08.jpg", "242 Paxson Lane, Langhorne — photo 8"),
+    image("main", "01-photo-01.jpg", "Two-storey colonial with a broad front lawn and mature trees"),
+    image("main", "02-photo-02.jpg", "Study with rich patterned wallpaper, leather seating and a lantern light"),
+    image("main", "03-photo-03.jpg", "Kitchen with wood cabinetry, stainless appliances and a tiled backsplash"),
+    image("main", "04-photo-04.jpg", "Bedroom with a sleigh bed, ceiling fan and warm gold walls"),
+    image("main", "05-photo-05.jpg", "Bedroom with sage walls and a golden bedspread"),
+    image("main", "06-photo-06.jpg", "Primary bedroom with a sleigh bed and blue bedding"),
+    image("main", "07-photo-07.jpg", "Rear deck with outdoor dining sets"),
+    image("main", "08-photo-08.jpg", "Back of the home with a large deck and green lawn"),
   ],
 };

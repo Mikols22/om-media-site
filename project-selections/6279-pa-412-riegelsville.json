@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "6279 PA-412 in Riegelsville — listing photography for Ali Jankowski, February 2021.",
+  "description": "Real estate photography of 6279 PA-412, a home with exposed timber framing, stone walls and open farmland views in Riegelsville, PA, listed by Ali Jankowski. Photographed by OM Media.",
   "intro": [
-    "Photographed for Ali Jankowski's listing in February 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 6279 PA-412 for Ali Jankowski in February 2021.",
+    "The photos show timber-frame beams, a stone accent wall, a white kitchen with stainless appliances and aerial views over snowy fields."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "6279 PA-412, Riegelsville — photo 1"
+          "alt": "Entry hall with white doors and a lantern light"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "6279 PA-412, Riegelsville — photo 2"
+          "alt": "Room with exposed wood beams and glass doors"
         },
         {
           "n": 11,
           "name": "photo-03",
-          "alt": "6279 PA-412, Riegelsville — photo 3"
+          "alt": "Open space with timber framing and a staircase"
         },
         {
           "n": 16,
           "name": "photo-04",
-          "alt": "6279 PA-412, Riegelsville — photo 4"
+          "alt": "White kitchen with a range and stainless hood"
         },
         {
           "n": 22,
           "name": "photo-05",
-          "alt": "6279 PA-412, Riegelsville — photo 5"
+          "alt": "Bathroom with a soaking tub beneath a stone wall"
         },
         {
           "n": 27,
           "name": "photo-06",
-          "alt": "6279 PA-412, Riegelsville — photo 6"
+          "alt": "Home with dormers in a snowy landscape"
         },
         {
           "n": 32,
           "name": "photo-07",
-          "alt": "6279 PA-412, Riegelsville — photo 7"
+          "alt": "Aerial view of snowy farmland around the property"
         },
         {
           "n": 37,
           "name": "photo-08",
-          "alt": "6279 PA-412, Riegelsville — photo 8"
+          "alt": "Home seen from the road in winter"
         }
       ]
     }

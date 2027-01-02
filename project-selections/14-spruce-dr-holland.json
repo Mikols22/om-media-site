@@ -15,9 +15,10 @@
     "Architectural photography",
     "Interior photography"
   ],
-  "description": "14 Spruce Dr in Holland — listing photography for Gina Spaziano, January 2021.",
+  "description": "Real estate photography of 14 Spruce Dr, a brick-front colonial with a two-storey foyer, elegant formal rooms and a rear deck in Holland, PA, listed by Gina Spaziano. Photographed by OM Media.",
   "intro": [
-    "Photographed for Gina Spaziano's listing in January 2021: the outside first, then the main rooms, the kitchen and baths, and the details buyers ask about."
+    "OM Media photographed 14 Spruce Dr for Gina Spaziano in January 2021.",
+    "The photos show a soaring foyer with a curved staircase, a fireplace family room, a traditional living room and a deck overlooking the lawn."
   ],
   "shoots": [
     {
@@ -32,42 +33,42 @@
         {
           "n": 1,
           "name": "photo-01",
-          "alt": "14 Spruce Dr, Holland — photo 1"
+          "alt": "Brick-front colonial at the end of a long driveway"
         },
         {
           "n": 6,
           "name": "photo-02",
-          "alt": "14 Spruce Dr, Holland — photo 2"
+          "alt": "Two-storey foyer with a staircase and round table"
         },
         {
           "n": 12,
           "name": "photo-03",
-          "alt": "14 Spruce Dr, Holland — photo 3"
+          "alt": "Family room with a fireplace and leather seating"
         },
         {
           "n": 17,
           "name": "photo-04",
-          "alt": "14 Spruce Dr, Holland — photo 4"
+          "alt": "Living room with traditional furniture and draped windows"
         },
         {
           "n": 23,
           "name": "photo-05",
-          "alt": "14 Spruce Dr, Holland — photo 5"
+          "alt": "Bedroom with a carved wood bed and matching dresser"
         },
         {
           "n": 28,
           "name": "photo-06",
-          "alt": "14 Spruce Dr, Holland — photo 6"
+          "alt": "Bedroom with a wood bed and red bench"
         },
         {
           "n": 34,
           "name": "photo-07",
-          "alt": "14 Spruce Dr, Holland — photo 7"
+          "alt": "Rear deck with black railings overlooking the yard"
         },
         {
           "n": 39,
           "name": "photo-08",
-          "alt": "14 Spruce Dr, Holland — photo 8"
+          "alt": "Home seen across the back lawn"
         }
       ]
     }
